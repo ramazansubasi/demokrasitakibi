@@ -14,6 +14,7 @@ from .base import Adaptor
 from .basaksehir import BasaksehirAdaptor
 from .besiktas import BesiktasAdaptor
 from .catalca import CatalcaAdaptor
+from .cityplus import CityPlusAdaptor
 from .eyupsultan import EyupsultanAdaptor
 from .fatih import FatihAdaptor
 from .ibb import IBBAdaptor
@@ -25,6 +26,7 @@ from .tuzla import TuzlaAdaptor
 
 ADAPTORLER: dict[str, type[Adaptor]] = {
     "tuzla_api": TuzlaAdaptor,
+    "cityplus": CityPlusAdaptor,
     "ibb_api": IBBAdaptor,
     "besiktas_api": BesiktasAdaptor,
     "catalca_html": CatalcaAdaptor,
