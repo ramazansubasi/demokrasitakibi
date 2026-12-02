@@ -7,6 +7,7 @@
     demokrasitakibi topla istanbul-tuzla --halk-ozeti   # toplarken Halk Özeti de yaz
     demokrasitakibi ozetle                   # özeti olmayan kararlara Halk Özeti yaz
     demokrasitakibi ozetle --karar ID --kuru # tek kararı dene, kaydetme
+    demokrasitakibi site --cikti site        # statik site için JSON üretir
 """
 from __future__ import annotations
 
@@ -41,12 +42,19 @@ def main(argv: list[str] | None = None) -> int:
     o.add_argument("--yeniden", action="store_true", help="özeti olanları da yeniden yaz")
     o.add_argument("--kuru", action="store_true", help="sonucu yazdır, havuza kaydetme")
     _model_secenekleri(o)
+    s = alt.add_parser("site")
+    s.add_argument("--cikti", default="site")
     a = p.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
 
     if a.komut == "belediyeler":
         for b in belediyeler().values():
             print(f"{b['kod']:28} {b['adaptor'] or '-':10} {b['durum']}")
+        return 0
+    if a.komut == "site":
+        from .site import disa_aktar
+        i = disa_aktar(a.veritabani, a.cikti)
+        print(f"{i['toplam_karar']} karar, {i['mahalleli_karar']} mahalle eşleşmeli karar → {a.cikti}/veri")
         return 0
     depo = Depo(a.veritabani)
     if a.komut == "ozetle":

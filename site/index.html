@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mahallem · Demokrasi Takibi</title>
+<meta name="description" content="İstanbul'daki belediye meclis kararlarını mahallene göre gör: Halk Özeti, karar metni ve kaynağı.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1020);--ink:light-dark(#121a33,#eef1fb);--mut:light-dark(#566079,#a3abc4);--line:light-dark(#e1e5ef,#232b45);--soft:light-dark(#f3f6fd,#121a30);--cob:light-dark(#1f3fae,#1a2f80);--lnk:light-dark(#1f3fae,#9db0ff);--tq:light-dark(#0f8f8f,#3cc9c4);--tom:light-dark(#d9361e,#ff6a4d)}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--lnk)}
+.in{max-width:1180px;margin:auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.hero{background:var(--cob);color:#fff;padding:calc(env(safe-area-inset-top,0px) + 20px) 0 28px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px;color:#cfd8ff}
+.top b{color:#fff;font-size:15px}
+.pick{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.pick label{color:#cfd8ff}
+.pick label:not(:first-child){margin-left:6px}
+.pick select{font:inherit;font-size:16px;padding:9px 12px;border:0;border-radius:8px;background:#fff;color:#121a33;max-width:100%;min-width:9em}
+.pick select:disabled{opacity:.6}
+.ilce{margin:28px 0 0;color:#cfd8ff;font-weight:500}
+h1{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em;margin:4px 0 14px}
+.kpis{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:22px}
+.kpis div{font-size:14px;color:#cfd8ff}
+.kpis b{display:block;font-family:Fraunces,Georgia,serif;font-size:32px;line-height:1.1;color:#fff}
+.strip{display:grid;gap:6px;align-items:end;height:150px;border-bottom:1px solid rgb(255 255 255/.35);padding-bottom:4px}
+.mo{display:flex;flex-direction:column-reverse;gap:3px;height:100%;font:inherit;background:none;border:0;padding:0;cursor:pointer;border-radius:4px;overflow:hidden}
+.mo:hover{background:rgb(255 255 255/.08)}
+.mo.on{background:rgb(255 255 255/.16);outline:2px solid #fff;outline-offset:2px}
+.mo.dim .seg{opacity:.35}
+.seg{border-radius:3px;flex:none;min-height:3px}
+.mlab{display:grid;gap:6px;font-size:13px;color:#cfd8ff;margin-top:6px;text-align:center}
+.ys{display:none}
+.keys{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:#e4e9ff;margin-top:12px}
+.keys i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+main{display:grid;gap:40px;padding-block:32px 56px}
+@media(min-width:900px){main{grid-template-columns:minmax(0,7fr) minmax(0,4fr)}}
+h2{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
+.lede{color:var(--mut);margin:0 0 18px}
+.fh{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.alert{display:flex;gap:14px;align-items:center;background:color-mix(in srgb,var(--tom) 10%,var(--bg));border:1.5px solid var(--tom);border-radius:12px;padding:14px 16px;margin-bottom:22px}
+.alert .n{flex:none;font-family:Fraunces,Georgia,serif;font-size:40px;line-height:1;color:var(--tom);white-space:nowrap}
+.alert p{margin:0;font-size:15px}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:7px}
+.tl li{position:relative;padding:0 0 28px 22px}
+.tl li::before{content:"";position:absolute;left:-9px;top:20px;width:16px;height:16px;border-radius:50%;background:var(--c);border:3px solid var(--bg)}
+.yh{display:flex;align-items:baseline;gap:10px}
+.tl li.yh{padding-bottom:14px}
+.tl li.yh::before{left:-6px;top:12px;width:10px;height:10px;background:var(--ink)}
+.yh span{font-family:Fraunces,Georgia,serif;font-size:28px;font-weight:800;line-height:1}
+.yh small{color:var(--mut);font-size:14px}
+.kart{border:1px solid var(--line);border-top:5px solid var(--c);border-radius:14px;padding:14px 18px 16px;background:var(--bg);box-shadow:0 1px 3px rgb(0 0 0/.07)}
+.when{font-size:14px;color:var(--mut);display:flex;justify-content:space-between;gap:4px 12px;flex-wrap:wrap;padding-bottom:10px;margin-bottom:12px;border-bottom:1px dashed var(--line)}
+.when b{color:var(--ink);font-weight:700;font-size:15px}
+.kart h3{font-size:20px;line-height:1.3;margin:0 0 10px;overflow-wrap:anywhere}
+.oz{background:var(--soft);border-radius:10px;padding:10px 14px;margin:0 0 10px}
+.oz b{display:inline-block;font-size:13px;font-weight:700;background:var(--cob);color:#fff;border-radius:5px;padding:1px 8px;margin-bottom:6px}
+.oz p{margin:0}
+.oz small{display:block;margin-top:8px;font-size:13px;color:var(--mut)}
+.oz.bos p{color:var(--mut)}
+.tags{display:flex;flex-wrap:wrap;gap:6px 8px;font-size:13px;border-top:1px solid var(--line);padding-top:12px;margin-top:4px}
+.tag{border-radius:99px;padding:2px 10px;background:var(--soft)}
+.tag i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
+.tag.ask{background:var(--tom);color:#fff;font-weight:600}
+.tag.oy{border:1px solid var(--line);background:none}
+details{margin-top:8px;font-size:15px}
+summary{cursor:pointer;color:var(--lnk);font-weight:600}
+.metin{white-space:pre-wrap;overflow-wrap:anywhere;max-height:420px;overflow:auto;background:var(--soft);border-radius:8px;padding:12px;font-size:14px}
+.yb{font:inherit;font-size:15px;font-weight:600;border:1.5px solid var(--lnk);color:var(--lnk);background:none;border-radius:8px;padding:9px 14px;cursor:pointer}
+.side{display:grid;gap:28px;align-content:start}
+.box{border-top:3px solid var(--ink);padding-top:12px}
+.bar{display:grid;grid-template-columns:8.5em minmax(0,1fr) 3.5em;gap:10px;align-items:center;font-size:14px;margin:7px 0}
+.bar span:nth-child(2){height:12px;border-radius:3px;background:var(--c)}
+.bar span:last-child{text-align:right;font-variant-numeric:tabular-nums;color:var(--mut)}
+.near{list-style:none;padding:0;margin:0}
+.near li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.near a{color:var(--ink)}
+.bos{color:var(--mut)}
+.note{color:var(--mut);font-size:14px;border-top:1px solid var(--line);padding-block:14px 32px}
+@media(max-width:760px){.yl{display:none}.ys{display:inline}}
+@media(max-width:600px){.strip{height:110px;gap:2px}.mlab{gap:2px}.kpis b{font-size:26px}.pick{display:grid;grid-template-columns:auto minmax(0,1fr);width:100%}.pick label:not(:first-child){margin-left:0}}
+</style>
+</head>
+<body>
+<section class="hero"><div class="in">
+  <div class="top"><span><b>Demokrasi Takibi</b> · İstanbul</span>
+    <div class="pick"><label for="ilc">İlçe</label><select id="ilc"></select><label for="sel">Mahalle</label><select id="sel"></select></div></div>
+  <p class="ilce" id="ilce"></p>
+  <h1 id="ad">Mahallem</h1>
+  <div class="kpis" id="kpis"></div>
+  <div id="seritkutu" hidden>
+    <div class="strip" id="strip" aria-label="Yıllara göre bu mahalleyi anan kararlar"></div>
+    <div class="mlab" id="mlab"></div>
+    <div class="keys" id="keys"></div>
+  </div>
+</div></section>
+
+<main class="in">
+  <section>
+    <div class="fh"><h2>Mahallene dair kararlar</h2><span id="yfx"></span></div>
+    <p class="lede" id="lede">İlçeni ve mahalleni seç; belediye meclislerinin mahalleni adıyla anan kararlarını gör.</p>
+    <div id="alert"></div>
+    <ol class="tl" id="tl"></ol>
+    <div id="more"></div>
+  </section>
+  <aside class="side">
+    <div class="box"><h2>Açık veri</h2><p class="lede" id="acik">Tüm veriler ve kod MIT lisansıyla açık.</p>
+      <p><a href="https://github.com/ramazansubasi/demokrasitakibi">GitHub'da proje</a> · <a id="jsonlink" href="veri/index.json">Bu sayfanın verisi (JSON)</a></p></div>
+    <div class="box"><h2>En çok karar çıkan mahalleler</h2><ul class="near" id="near"></ul></div>
+    <div class="box"><h2>Kararların konusu</h2><p class="lede">Havuzdaki, mahalleyle eşleşmiş kararlar.</p><div id="bars"></div></div>
+  </aside>
+</main>
+<p class="note in">Bağımsız bir çalışmadır. Halk Özeti yapay zekâ ile resmî metinden hazırlanır; bağlayıcı olan belediyenin yayımladığı metindir. Her kararın kaynağı kartında yer alır. <span id="guncel"></span></p>
+
+<script>
+{
+const CAT={'İmar':'#ff7a59','Ulaşım':'#7fd3ff','Park ve yeşil alan':'#5fe0b8','Bütçe':'#ffd166','Sosyal hizmet':'#c9a7ff','Kentsel dönüşüm':'#ff9fc4','İsim verme':'#e6ebff','Diğer':'#b8c2e0'};
+const CATD={'İmar':'#d9361e','Ulaşım':'#1f6fd1','Park ve yeşil alan':'#0f8f6f','Bütçe':'#b88600','Sosyal hizmet':'#7a4fd1','Kentsel dönüşüm':'#c2407a','İsim verme':'#6b7590','Diğer':'#8a93ad'};
+const AY=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'];
+const $=id=>document.getElementById(id);
+const esc=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const dark=()=>matchMedia('(prefers-color-scheme: dark)').matches;
+const col=c=>(dark()?CAT:CATD)[c]||CATD['Diğer'];
+const fmt=t=>{if(!t)return 'Tarih yok';const d=t.split('-');return `${+d[2]} ${AY[+d[1]-1]} ${d[0]}`};
+const TODAY=new Date();TODAY.setHours(0,0,0,0);
+const days=t=>Math.round((new Date(t)-TODAY)/864e5);
+const yr=k=>k.tarih?+k.tarih.slice(0,4):null;
+let IDX=null,cur=null,data=[];const st={year:null,lim:10};
+
+function fillIlce(){
+  $('ilc').innerHTML='<option value="">İlçe seç</option>'+IDX.ilceler.map(i=>{const n=i.mahalleler.reduce((a,m)=>a+m.sayi,0);return `<option value="${esc(i.slug)}">${esc(i.ad)}${n?'':' (henüz veri yok)'}</option>`}).join('');
+}
+function fillMah(ilceSlug,pick){
+  const i=IDX.ilceler.find(x=>x.slug===ilceSlug);const ms=i?i.mahalleler:[];
+  $('sel').disabled=!ms.length;
+  $('sel').innerHTML=ms.length?'<option value="">Mahalle seç</option>'+ms.map(m=>`<option value="${esc(m.slug)}">${esc(m.ad)}${m.sayi?` (${m.sayi})`:''}</option>`).join(''):`<option value="">${i?'Mahalle listesi yok':'Önce ilçe seç'}</option>`;
+  if(pick)$('sel').value=pick;
+}
+async function open(ilceSlug,mahSlug){
+  const i=IDX.ilceler.find(x=>x.slug===ilceSlug),m=i&&i.mahalleler.find(x=>x.slug===mahSlug);
+  if(!m)return;
+  $('ilc').value=ilceSlug;fillMah(ilceSlug,mahSlug);
+  cur={i,m};st.year=null;st.lim=10;
+  $('ilce').textContent=i.ad+' ilçesi';$('ad').textContent=m.ad+' Mahallesi';
+  document.title=`${m.ad}, ${i.ad} · Demokrasi Takibi`;
+  const url=`veri/mahalle/${i.slug}/${m.slug}.json`;$('jsonlink').href=m.sayi?url:'veri/index.json';
+  data=[];
+  if(m.sayi){try{const r=await fetch(url);data=r.ok?await r.json():[]}catch(e){data=[]}}
+  try{localStorage.setItem('mahallem',ilceSlug+'/'+mahSlug)}catch(e){}
+  render();
+}
+function card(k){
+  const oz=k.halk_ozeti?`<div class="oz"><b>Halk Özeti</b><p>${esc(k.halk_ozeti)}</p><small>Yapay zekâ ile resmî metinden hazırlandı. Bağlayıcı olan resmî metindir.</small></div>`:`<div class="oz bos"><b>Halk Özeti</b><p>Bu kararın Halk Özeti henüz hazırlanmadı. Konusu: ${esc(k.konu||k.baslik)}</p></div>`;
+  const others=(k.mahalleler||[]).filter(x=>!(x.ad===cur.m.ad&&x.ilce===cur.i.ad));
+  const src=[k.kaynak_url&&`<a href="${esc(k.kaynak_url)}" rel="noopener">Kaynak sayfa</a>`,...(k.belgeler||[]).map((b,n)=>`<a href="${esc(b)}" rel="noopener">Belge ${n+1}</a>`)].filter(Boolean).join(' · ');
+  return `<li style="--c:${col(k.kategori)}"><article class="kart">
+    <div class="when"><b>${fmt(k.tarih)}</b><span>${esc(k.belediye_ad)}${k.karar_no?' · Karar '+esc(k.karar_no):''}</span></div>
+    <h3>${esc(k.baslik)}</h3>${oz}
+    <div class="tags"><span class="tag"><i style="background:${col(k.kategori)}"></i>${esc(k.kategori)}</span>${k.oylama?`<span class="tag oy">${esc(k.oylama)} ile kabul</span>`:''}${k.aski_bitis&&days(k.aski_bitis)>=0?`<span class="tag ask">Askıda · ${days(k.aski_bitis)} gün</span>`:''}${others.slice(0,6).map(x=>`<span class="tag">+ ${esc(x.ad)}</span>`).join('')}</div>
+    <details><summary>Resmî metin ve kaynak</summary>${src?`<p>${src}</p>`:''}<div class="metin">${esc(k.metin||'Metin yok.')}${k.metin_kisaltildi?'\n\n[Metin kısaltıldı; tamamı kaynakta.]':''}</div></details>
+  </article></li>`;
+}
+function render(){
+  const all=data,name=cur.m.ad,ilce=cur.i.ad;
+  const ys=all.map(yr).filter(Boolean),Y1=new Date().getFullYear(),Y0=ys.length?Math.min(...ys):Y1;
+  const YRS=[];for(let y=Y0;y<=Y1;y++)YRS.push(y);
+  const ibb=all.filter(k=>k.belediye==='istanbul-ibb').length;
+  $('kpis').innerHTML=(all.length?[[all.length,`karar (${Y0}–${Y1})`],[all.filter(k=>yr(k)===Y1).length,'bu yıl'],[all.length-ibb,ilce+' meclisinden'],[ibb,'İBB meclisinden']]:[[0,'karar bulundu']]).map(x=>`<div><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join('');
+  $('seritkutu').hidden=!all.length;
+  if(all.length){
+    const tpl=`repeat(${YRS.length},minmax(0,1fr))`;$('strip').style.gridTemplateColumns=tpl;$('mlab').style.gridTemplateColumns=tpl;
+    const mx=Math.max(1,...YRS.map(y=>all.filter(k=>yr(k)===y).length));
+    $('strip').innerHTML=YRS.map(y=>{const h=all.filter(k=>yr(k)===y),c={};h.forEach(k=>c[k.kategori]=(c[k.kategori]||0)+1);
+      return `<button class="mo${st.year===y?' on':''}${st.year&&st.year!==y?' dim':''}" data-y="${y}" title="${y}: ${h.length} karar" aria-label="${y}, ${h.length} karar">${Object.entries(c).map(([k,n])=>`<span class="seg" style="background:${CAT[k]||CAT['Diğer']};height:${n/mx*100}%"></span>`).join('')}</button>`}).join('');
+    const step=YRS.length>12?Math.ceil(YRS.length/12):1;
+    $('mlab').innerHTML=YRS.map((y,n)=>`<span>${n%step&&n!==YRS.length-1?'':`<span class="yl">${y}</span><span class="ys">’${String(y).slice(2)}</span>`}</span>`).join('');
+    const used=[...new Set(all.map(k=>k.kategori))];
+    $('keys').innerHTML=used.map(c=>`<span><i style="background:${CAT[c]||CAT['Diğer']}"></i>${esc(c)}</span>`).join('')+'<span>Bir yıla dokun, o yılın kararları listelensin</span>';
+  }
+  $('lede').textContent=!all.length?`${name} Mahallesi'ni adıyla anan bir karar henüz havuzda yok. Toplanan belediyeler arttıkça bu sayfa dolacak.`:st.year?`${st.year} yılında ${ilce} Belediyesi ve İBB meclislerinin ${name} Mahallesi'ni adıyla anan kararları.`:`${ilce} Belediyesi ve İBB meclislerinin ${name} Mahallesi'ni adıyla anan tüm kararları, kaynakta ulaşılabilen en eski yıla kadar.`;
+  $('yfx').innerHTML=st.year?'<button class="yb" id="yall">Tüm yıllar</button>':'';
+  if(st.year)$('yall').onclick=()=>{st.year=null;st.lim=10;render()};
+  $('alert').innerHTML=all.filter(k=>k.aski_bitis&&days(k.aski_bitis)>=0).map(k=>`<div class="alert"><span class="n">${days(k.aski_bitis)} gün</span><p><b>İtiraz süresi işliyor.</b> “${esc(k.baslik)}” askıda. ${fmt(k.aski_bitis)} tarihine kadar belediyeye dilekçeyle itiraz edebilirsin.</p></div>`).join('');
+  const list=st.year?all.filter(k=>yr(k)===st.year):all;
+  let html='',last=-1;
+  list.slice(0,st.lim).forEach(k=>{const y=yr(k);if(y!==last){last=y;html+=`<li class="yh"><span>${y||'Tarihsiz'}</span><small>${list.filter(x=>yr(x)===y).length} karar</small></li>`}html+=card(k)});
+  $('tl').innerHTML=html;
+  $('more').innerHTML=list.length>st.lim?`<button class="yb" id="mb">Daha eski kararları göster (${list.length-st.lim} karar daha)</button>`:list.length&&list[list.length-1].tarih?`<p class="lede">Kaynakta ${esc(name)} için ulaşılabilen en eski karar: ${fmt(list[list.length-1].tarih)}.</p>`:'';
+  if(list.length>st.lim)$('mb').onclick=()=>{st.lim+=10;render()};
+}
+function side(){
+  const tot=Object.values(IDX.konular).reduce((a,b)=>a+b,0),mx=Math.max(1,...Object.values(IDX.konular));
+  $('bars').innerHTML=tot?Object.entries(IDX.konular).map(([c,n])=>`<div class="bar" style="--c:${col(c)}"><span>${esc(c)}</span><span style="width:${n/mx*100}%"></span><span>%${Math.round(n/tot*100)}</span></div>`).join(''):'<p class="bos">Henüz veri yok.</p>';
+  $('near').innerHTML=IDX.en_cok.length?IDX.en_cok.map(n=>`<li><a href="#${esc(n.ilce_slug)}/${esc(n.slug)}">${esc(n.ad)}, ${esc(n.ilce)}</a><span>${n.sayi} karar</span></li>`).join(''):'<li class="bos">Henüz veri yok.</li>';
+  $('acik').textContent=`Havuzda ${IDX.toplam_karar.toLocaleString('tr-TR')} karar var; ${IDX.mahalleli_karar.toLocaleString('tr-TR')} tanesi bir mahalleyle eşleşti. Tüm veriler ve kod MIT lisansıyla açık.`;
+  $('guncel').textContent='Son güncelleme: '+new Date(IDX.guncellendi).toLocaleString('tr-TR')+'.';
+}
+function route(){
+  const h=decodeURIComponent(location.hash.slice(1)).split('/');
+  if(h.length===2)return open(h[0],h[1]);
+  let s=null;try{s=localStorage.getItem('mahallem')}catch(e){}
+  if(s&&s.includes('/'))return open(...s.split('/'));
+  if(IDX.en_cok[0])return open(IDX.en_cok[0].ilce_slug,IDX.en_cok[0].slug);
+}
+$('ilc').onchange=e=>{fillMah(e.target.value);$('sel').focus()};
+$('sel').onchange=e=>{if(e.target.value)location.hash=$('ilc').value+'/'+e.target.value};
+$('strip').onclick=e=>{const b=e.target.closest('[data-y]');if(b){const y=+b.dataset.y;st.year=st.year===y?null:y;st.lim=10;render()}};
+addEventListener('hashchange',route);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{if(IDX)side();if(cur)render()});
+fetch('veri/index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{IDX=j;fillIlce();fillMah('');side();route()})
+ .catch(()=>{$('lede').textContent='Veri yüklenemedi. Site henüz ilk kez yayınlanıyor olabilir; biraz sonra tekrar dene.'});
+}
+</script>
+</body>
+</html>

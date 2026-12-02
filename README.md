@@ -32,9 +32,21 @@ python -m demokrasitakibi topla istanbul-ibb --tam  # bilinen kararlarda durmada
 python -m demokrasitakibi ozet                   # havuzdaki karar ve özet sayıları
 python -m demokrasitakibi ozetle                 # özeti olmayan kararlara Halk Özeti yaz (Ollama gerekir)
 python -m demokrasitakibi topla istanbul-tuzla --halk-ozeti   # toplarken özet de yaz
+python -m demokrasitakibi site --cikti site      # site için JSON üretir (site/veri/)
 ```
 
 Havuz `veri/kararlar.sqlite` dosyasıdır; indirilen belgeler `cache/` altında tutulur. Toplama her çalıştırmada yalnızca havuzda olmayan kararları işler. Yeniden eskiye sıralı kaynaklarda havuzda zaten olan 200 ardışık karar görülünce durur; `--sinir` ile yapılmış ya da yarıda kalmış bir ilk toplamadan sonra eksikleri tamamlamak için `--tam` kullanın. `.github/workflows/topla.yml` bunu her gün GitHub Actions'ta çalıştırır.
+
+## Web sitesi
+
+`site/index.html` mahalle odaklı sayfadır: önce ilçe, sonra mahalle seçilir; mahalleyi adıyla anan kararlar en eski kayda kadar yıl yıl listelenir. Her kararda Halk Özeti, konu, oylama sonucu, resmî metin ve kaynak bağlantısı yer alır. Sayfa, `site` komutunun ürettiği JSON dosyalarını okur:
+
+| Dosya | İçerik |
+|---|---|
+| `veri/index.json` | ilçeler, mahalleler ve karar sayıları, konu dağılımı, en çok karar çıkan mahalleler |
+| `veri/mahalle/<ilçe>/<mahalle>.json` | o mahalleyi anan kararlar, yeniden eskiye |
+
+Yerelde denemek için: `python -m demokrasitakibi site --cikti site && python -m http.server -d site`. `.github/workflows/site.yml` siteyi her `main` güncellemesinden ve her gece toplamadan sonra GitHub Pages'e yayınlar. Halk Özeti yazım kuralları: [docs/halk-ozeti-yazim-kilavuzu.md](docs/halk-ozeti-yazim-kilavuzu.md).
 
 ## Yapı
 
@@ -48,6 +60,8 @@ Havuz `veri/kararlar.sqlite` dosyasıdır; indirilen belgeler `cache/` altında 
 | `src/demokrasitakibi/depo.py` | SQLite havuz: `karar`, `karar_mahalle` ve `halk_ozeti` tabloları |
 | `src/demokrasitakibi/topla.py` | Toplama hattı: listele → indir → metin (gerekirse OCR) → mahalle → Halk Özeti → kaydet |
 | `src/demokrasitakibi/ozet/` | Halk Özeti motoru: istem, denetim, model sağlayıcıları (Ollama, OpenAI uyumlu, Anthropic) |
+| `src/demokrasitakibi/site.py` | Havuzdan site için JSON dışa aktarma |
+| `site/index.html` | Mahalle odaklı web sayfası |
 
 ## Yeni belediye eklemek
 
