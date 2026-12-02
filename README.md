@@ -10,7 +10,7 @@ Bağımsız bir çalışmadır. Resmî kayıt için her kararın belediyenin ken
 
 1. **Kaynaklar ve toplayıcı** (sürüyor): ortak karar şeması, belediye başına adaptör yapısı, SQLite havuz. Çalışan adaptörler: İBB, Tuzla, Beşiktaş, Çatalca, Sultangazi. 39 ilçenin envanteri: [docs/istanbul-envanter.md](docs/istanbul-envanter.md)
 2. **Mahalle eşleştirme**: resmi mahalle listeleri, karar–mahalle ilişkisi.
-3. **Yerel Halk Özeti motoru**: yerelde çalışan açık bir model (Ollama) ile sade dilde, kaynağa bağlı özet.
+3. **Yerel Halk Özeti motoru** (hazır): yerelde çalışan açık bir model (Ollama) ile sade dilde, kaynağa bağlı özet; mahalleleri metinden doğrular. Kurulum ve ayarlar: [docs/halk-ozeti-motoru.md](docs/halk-ozeti-motoru.md)
 4. **Açık yayın**: mahalleye göre arama yapılan web sayfası ve açık veri (JSON/CSV/SQLite).
 
 ## Kurulum
@@ -29,7 +29,9 @@ python -m demokrasitakibi belediyeler            # kayıt defteri ve adaptör du
 python -m demokrasitakibi topla istanbul-tuzla   # bir belediyenin kararlarını havuza ekler
 python -m demokrasitakibi topla --hepsi          # adaptörü olan tüm belediyeler
 python -m demokrasitakibi topla istanbul-ibb --tam  # bilinen kararlarda durmadan tüm kaynağı tara
-python -m demokrasitakibi ozet                   # havuzdaki karar sayıları
+python -m demokrasitakibi ozet                   # havuzdaki karar ve özet sayıları
+python -m demokrasitakibi ozetle                 # özeti olmayan kararlara Halk Özeti yaz (Ollama gerekir)
+python -m demokrasitakibi topla istanbul-tuzla --halk-ozeti   # toplarken özet de yaz
 ```
 
 Havuz `veri/kararlar.sqlite` dosyasıdır; indirilen belgeler `cache/` altında tutulur. Toplama her çalıştırmada yalnızca havuzda olmayan kararları işler. Yeniden eskiye sıralı kaynaklarda havuzda zaten olan 200 ardışık karar görülünce durur; `--sinir` ile yapılmış ya da yarıda kalmış bir ilk toplamadan sonra eksikleri tamamlamak için `--tam` kullanın. `.github/workflows/topla.yml` bunu her gün GitHub Actions'ta çalıştırır.
@@ -43,8 +45,9 @@ Havuz `veri/kararlar.sqlite` dosyasıdır; indirilen belgeler `cache/` altında 
 | `src/demokrasitakibi/data/belediyeler.json` | Belediye kayıt defteri: site, adaptör, durum |
 | `src/demokrasitakibi/data/mahalleler.json` | İlçe başına mahalle listeleri |
 | `src/demokrasitakibi/mahalle.py` | Metinden mahalle çıkarma |
-| `src/demokrasitakibi/depo.py` | SQLite havuz: `karar` ve `karar_mahalle` tabloları |
-| `src/demokrasitakibi/topla.py` | Toplama hattı: listele → indir → metin → mahalle → kaydet |
+| `src/demokrasitakibi/depo.py` | SQLite havuz: `karar`, `karar_mahalle` ve `halk_ozeti` tabloları |
+| `src/demokrasitakibi/topla.py` | Toplama hattı: listele → indir → metin (gerekirse OCR) → mahalle → Halk Özeti → kaydet |
+| `src/demokrasitakibi/ozet/` | Halk Özeti motoru: istem, denetim, model sağlayıcıları (Ollama, OpenAI uyumlu, Anthropic) |
 
 ## Yeni belediye eklemek
 

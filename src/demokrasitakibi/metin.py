@@ -1,6 +1,8 @@
 """PDF'ten metin çıkarma ve Türkçe metin normalleştirme."""
 from __future__ import annotations
 
+import logging
+import os
 import re
 import unicodedata
 
@@ -14,16 +16,51 @@ def kucuk(s: str) -> str:
     return norm(s).replace("I", "ı").replace("İ", "i").lower().replace("i̇", "i")
 
 
+def metin_parmak_izi(s: str) -> str:
+    """Metnin kısa özeti; metin değişince Halk Özeti'nin yenilenmesi için."""
+    import hashlib
+
+    return hashlib.sha1((s or "").encode("utf-8")).hexdigest()[:16]
+
+
 def bosluk(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
+_OCR_YOK = False  # Tesseract bulunamadıysa her sayfada yeniden denenmez
+
+
+def _ocr(sayfa) -> str:
+    """Taranmış sayfayı Tesseract ile okur (Türkçe dil paketi: tesseract-ocr-tur)."""
+    global _OCR_YOK
+    if _OCR_YOK or os.environ.get("DT_OCR", "1") == "0":
+        return ""
+    try:
+        tp = sayfa.get_textpage_ocr(language=os.environ.get("DT_OCR_DIL", "tur"), dpi=300, full=True)
+        return sayfa.get_text(textpage=tp)
+    except Exception as e:  # Tesseract kurulu değil ya da dil paketi eksik
+        _OCR_YOK = True
+        logging.getLogger(__name__).warning("OCR kullanılamıyor (%s); taranmış belgeler boş kalacak", e)
+        return ""
+
+
 def pdf_metni(veri: bytes) -> str:
-    """PDF baytlarından metni çıkarır. Taranmış (görüntü) PDF'lerde boş döner; OCR 3. adımda."""
+    """PDF baytlarından metni çıkarır.
+
+    Metin katmanı olmayan (taranmış) sayfalar, Tesseract kuruluysa OCR ile
+    okunur. Kurulu değilse bu sayfalar boş döner ve Halk Özeti "metin_yok"
+    olarak işaretlenir. DT_OCR=0 ile kapatılabilir.
+    """
     import pymupdf
 
     with pymupdf.open(stream=veri, filetype="pdf") as doc:
-        return "\n".join(p.get_text() for p in doc)
+        sayfalar = []
+        for p in doc:
+            t = p.get_text()
+            if len(t.strip()) < 20 and p.get_images():
+                t = _ocr(p) or t
+            sayfalar.append(t)
+        return "\n".join(sayfalar)
 
 
 _AYLAR = {"ocak": 1, "şubat": 2, "mart": 3, "nisan": 4, "mayıs": 5, "haziran": 6, "temmuz": 7,
