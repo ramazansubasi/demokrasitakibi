@@ -1,0 +1,28 @@
+name: Kararları topla
+on:
+  schedule:
+    - cron: "0 3 * * *"   # her gün 06:00 (Türkiye)
+  workflow_dispatch:
+jobs:
+  topla:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      # Önceki çalıştırmanın veritabanı ve PDF önbelleği: yalnızca yeni kararlar indirilir
+      - uses: actions/cache@v4
+        with:
+          path: |
+            veri
+            cache
+          key: havuz-${{ github.run_id }}
+          restore-keys: havuz-
+      - run: python -m demokrasitakibi topla --hepsi
+      - run: python -m demokrasitakibi ozet
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kararlar-sqlite
+          path: veri/kararlar.sqlite
