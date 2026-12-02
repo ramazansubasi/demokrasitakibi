@@ -35,7 +35,15 @@ def belge_indir(url: str, onbellek: Path) -> bytes:
 ARDISIK_BILINEN = 200
 
 
-def topla(belediye_kodu: str, depo: Depo, onbellek: Path = Path("cache/belgeler"),
+VARSAYILAN_ONBELLEK = Path("cache/belgeler")
+
+
+def belge_metni(url: str, belediye: str, onbellek: Path | None = None) -> str:
+    """Bir belgeyi (önbellekten ya da ağdan) alıp metnini döndürür; adaptörlerin `bol` adımı için."""
+    return pdf_metni(belge_indir(url, (onbellek or VARSAYILAN_ONBELLEK) / belediye))
+
+
+def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
           sinir: int | None = None, adaptor=None, tam: bool = False) -> dict:
     """Bir belediyenin yeni kararlarını havuza ekler.
 
@@ -52,7 +60,9 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = Path("cache/belgeler"
     sonuc = {"yeni": 0, "atlandi": 0, "hata": 0}
     ardisik = 0
     for k in adaptor.kararlari_listele():
-        if depo.var_mi(k.id):
+        # Toplu belgeler (bir PDF'te birçok karar) bölündükten sonra kendi kimliğiyle
+        # bulunmaz; bu yüzden işlenmiş kaynak kayıtları ayrıca tutulur.
+        if depo.var_mi(k.id) or (adaptor.toplu and depo.islendi_mi(k.belediye, k.kaynak_id)):
             sonuc["atlandi"] += 1
             ardisik += 1
             if adaptor.yeniden_eskiye and not tam and ardisik >= ARDISIK_BILINEN:
@@ -60,24 +70,34 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = Path("cache/belgeler"
                 break
             continue
         ardisik = 0
-        metinler = []
+        metinler, okunamayan = [], 0
         for b in k.belgeler:
             try:
                 metinler.append(pdf_metni(belge_indir(b.url, onbellek / belediye_kodu)))
             except Exception as e:
                 log.warning("belge okunamadı %s: %s", b.url, e)
                 sonuc["hata"] += 1
+                okunamayan += 1
+        if k.belgeler and okunamayan == len(k.belgeler) and not k.metin:
+            continue  # hiçbir belge alınamadı: kaydetme, sonraki çalıştırmada yeniden denensin
         # Bazı kaynaklar (ör. İBB) tam metni doğrudan verir; belge yoksa o metin korunur.
-        k.metin = bosluk(norm("\n".join([k.metin, *metinler])))
-        # Listede konu/tarih vermeyen kaynaklar için belgenin kendisinden
-        k.konu = k.konu or konu_bul(k.metin)
-        if k.karar_no is None:
-            k.karar_no = karar_no_bul(k.metin)
-        # Son çare: kaynağın yayın tarihi (karar tarihinden birkaç gün sonra olabilir)
-        k.tarih = k.tarih or tarih_bul(k.metin) or k.ham.get("yayin_tarihi")
-        k.mahalleler = mahalle_bul(k.metin, mah)
-        depo.kaydet(k)
-        sonuc["yeni"] += 1
+        ham_metin = norm("\n".join(x for x in [k.metin, *metinler] if x))
+        for p in adaptor.bol(k, ham_metin):
+            if p is not k and depo.var_mi(p.id):
+                continue  # güncellenen toplu sayfada önceden alınmış karar
+            p.metin = bosluk(p.metin)
+            # Listede konu/tarih vermeyen kaynaklar için belgenin kendisinden
+            p.konu = p.konu or konu_bul(p.metin)
+            if p.karar_no is None:
+                p.karar_no = karar_no_bul(p.metin)
+            # Son çare: kaynağın yayın tarihi (karar tarihinden birkaç gün sonra olabilir)
+            p.tarih = p.tarih or tarih_bul(p.metin) or p.ham.get("yayin_tarihi")
+            p.mahalleler = mahalle_bul(p.metin, mah)
+            depo.kaydet(p)
+            sonuc["yeni"] += 1
+        # Hâlâ yeni karar eklenen toplu sayfalar (ör. bu yılın sayfası) her seferinde yeniden okunur
+        if adaptor.toplu and not k.ham.get("degisebilir"):
+            depo.islendi(k.belediye, k.kaynak_id)
         if sinir and sonuc["yeni"] >= sinir:
             break
     return sonuc

@@ -11,6 +11,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      # Taranmış PDF'ler için OCR
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-tur
       - run: pip install -e .
       # Önceki çalıştırmanın veritabanı ve PDF önbelleği: yalnızca yeni kararlar indirilir
       - uses: actions/cache@v4
