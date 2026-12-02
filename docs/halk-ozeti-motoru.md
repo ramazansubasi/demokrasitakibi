@@ -14,6 +14,8 @@ Yazım kuralları: [halk-ozeti-yazim-kilavuzu.md](halk-ozeti-yazim-kilavuzu.md).
    ```
 
    Daha zayıf makinelerde `gemma3:4b`, alternatif olarak `qwen3:8b` kullanılabilir (aşağıya bakın).
+
+   2 Aralık 2026'da `gemma3:4b` ile gerçek İBB kararları üzerinde denendi (yalnızca CPU, karar başına birkaç dakika): sayılar doğru aktarıldı, denetim bir uydurma sayıyı yakalayıp düzelttirdi; ancak 4b model sık sık 4 cümle yazdı ve bir kez JSON'u bozdu (artık reddediliyor). Toplu üretim için 12b ya da üstü ve mümkünse GPU önerilir.
 3. Projeyi kurun ve havuzdaki kararlara özet yazın:
 
    ```
@@ -86,7 +88,8 @@ Tesseract yoksa bu kararlar havuza yine girer, özetleri `metin_yok` olarak işa
 2. **İstem**: Yazım kılavuzunun kuralları, belediye adı, karar tarihi/no, konu, kalıpla bulunan aday mahalleler ve ilçenin mahalle listesi modele verilir ([`ozet/istem.py`](../src/demokrasitakibi/ozet/istem.py)). Sıcaklık 0, yanıt JSON şemasına bağlı: `ozet`, `mahalleler` (`ilce`, `mahalle`), `ozet_belirsiz`.
 3. **Denetim** ([`ozet/denetim.py`](../src/demokrasitakibi/ozet/denetim.py)):
    - Özette geçen her sayı karar metninde (ya da künyesinde) geçmeli. Geçmiyorsa uydurmadır.
-   - En fazla 3 cümle (4 ve üstü reddedilir; 1 cümle uyarı).
+   - En fazla 3 cümle (5 ve üstü reddedilir; 1 ya da 4 cümle uyarı).
+   - Özetin içine JSON alan adları karışmışsa (bozuk yanıt) reddedilir.
    - Kılavuzdaki muğlak kalıplar ("bir park ya da oyun alanı", "düzenleme yapıldı", "çeşitli") ve hukuk dili ("mezkur", "istinaden") uyarı sayılır.
    - Sorun bulunursa model sorunların listesiyle bir kez daha çağrılır.
    - Sayı uydurması düzelmezse özet **kaydedilmez** (`reddedildi`); bir sonraki `ozetle` çalıştırmasında yeniden denenir.

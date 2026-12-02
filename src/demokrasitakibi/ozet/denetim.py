@@ -54,6 +54,11 @@ def uydurma_sayilar(ozet: str, kaynak: str) -> list[str]:
     return sonuc
 
 
+def json_artigi(ozet: str) -> bool:
+    """Küçük modeller bazen JSON'u bozup alan adlarını özetin içine taşır."""
+    return bool(re.search(r"[\"“”]\s*(ozet|mahalleler|ozet_belirsiz|ilce|mahalle)\s*[\"“”]\s*:", ozet))
+
+
 def muglak_ifadeler(ozet: str) -> list[str]:
     k = kucuk(ozet)
     bulunan = [re.search(x, k).group(0) for x in MUGLAK_KALIPLAR if re.search(x, k)]

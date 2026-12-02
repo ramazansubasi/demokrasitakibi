@@ -98,6 +98,8 @@ class HalkOzetiMotoru:
         ozet = d.get("ozet")
         if not isinstance(ozet, str) or not ozet.strip():
             return ["özet boş"], []
+        if denetim.json_artigi(ozet):
+            agir.append("özet metninin içine JSON alanları karışmış; yalnızca özet cümlelerini yaz")
         n = len(denetim.cumleler(ozet))
         if n > 4:
             agir.append(f"özet {n} cümle; en fazla 3 cümle yaz")
