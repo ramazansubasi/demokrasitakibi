@@ -30,9 +30,21 @@ python -m demokrasitakibi topla istanbul-tuzla   # bir belediyenin kararlarını
 python -m demokrasitakibi topla --hepsi          # adaptörü olan tüm belediyeler
 python -m demokrasitakibi topla istanbul-ibb --tam  # bilinen kararlarda durmadan tüm kaynağı tara
 python -m demokrasitakibi ozet                   # havuzdaki karar sayıları
+python -m demokrasitakibi site --cikti site      # site için JSON üretir (site/veri/)
 ```
 
 Havuz `veri/kararlar.sqlite` dosyasıdır; indirilen belgeler `cache/` altında tutulur. Toplama her çalıştırmada yalnızca havuzda olmayan kararları işler. Yeniden eskiye sıralı kaynaklarda havuzda zaten olan 200 ardışık karar görülünce durur; `--sinir` ile yapılmış ya da yarıda kalmış bir ilk toplamadan sonra eksikleri tamamlamak için `--tam` kullanın. `.github/workflows/topla.yml` bunu her gün GitHub Actions'ta çalıştırır.
+
+## Web sitesi
+
+`site/index.html` mahalle odaklı sayfadır: önce ilçe, sonra mahalle seçilir; mahalleyi adıyla anan kararlar en eski kayda kadar yıl yıl listelenir. Her kararda Halk Özeti, konu, oylama sonucu, resmî metin ve kaynak bağlantısı yer alır. Sayfa, `site` komutunun ürettiği JSON dosyalarını okur:
+
+| Dosya | İçerik |
+|---|---|
+| `veri/index.json` | ilçeler, mahalleler ve karar sayıları, konu dağılımı, en çok karar çıkan mahalleler |
+| `veri/mahalle/<ilçe>/<mahalle>.json` | o mahalleyi anan kararlar, yeniden eskiye |
+
+Yerelde denemek için: `python -m demokrasitakibi site --cikti site && python -m http.server -d site`. `.github/workflows/site.yml` siteyi her `main` güncellemesinden ve her gece toplamadan sonra GitHub Pages'e yayınlar. Halk Özeti yazım kuralları: [docs/halk-ozeti-yazim-kilavuzu.md](docs/halk-ozeti-yazim-kilavuzu.md).
 
 ## Yapı
 
@@ -44,6 +56,8 @@ Havuz `veri/kararlar.sqlite` dosyasıdır; indirilen belgeler `cache/` altında 
 | `src/demokrasitakibi/data/mahalleler.json` | İlçe başına mahalle listeleri |
 | `src/demokrasitakibi/mahalle.py` | Metinden mahalle çıkarma |
 | `src/demokrasitakibi/depo.py` | SQLite havuz: `karar` ve `karar_mahalle` tabloları |
+| `src/demokrasitakibi/site.py` | Havuzdan site için JSON dışa aktarma |
+| `site/index.html` | Mahalle odaklı web sayfası |
 | `src/demokrasitakibi/topla.py` | Toplama hattı: listele → indir → metin → mahalle → kaydet |
 
 ## Yeni belediye eklemek

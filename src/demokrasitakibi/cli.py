@@ -4,6 +4,7 @@
     demokrasitakibi topla istanbul-tuzla     # bir belediyenin kararlarını toplar
     demokrasitakibi topla --hepsi            # adaptörü olan tüm belediyeler
     demokrasitakibi ozet                     # havuzdaki karar sayıları
+    demokrasitakibi site --cikti site        # statik site için JSON üretir
 """
 from __future__ import annotations
 
@@ -28,12 +29,19 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("--tam", action="store_true",
                    help="bilinen kararlarda durmadan kaynağın tamamını tara (eksik tamamlama)")
     alt.add_parser("ozet")
+    s = alt.add_parser("site")
+    s.add_argument("--cikti", default="site")
     a = p.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
 
     if a.komut == "belediyeler":
         for b in belediyeler().values():
             print(f"{b['kod']:28} {b['adaptor'] or '-':10} {b['durum']}")
+        return 0
+    if a.komut == "site":
+        from .site import disa_aktar
+        i = disa_aktar(a.veritabani, a.cikti)
+        print(f"{i['toplam_karar']} karar, {i['mahalleli_karar']} mahalle eşleşmeli karar → {a.cikti}/veri")
         return 0
     depo = Depo(a.veritabani)
     if a.komut == "topla":
