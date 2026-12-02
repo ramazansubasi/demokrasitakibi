@@ -36,6 +36,14 @@ CREATE TABLE IF NOT EXISTS karar_mahalle (
     PRIMARY KEY (karar_id, mahalle)
 );
 CREATE INDEX IF NOT EXISTS mahalle_idx ON karar_mahalle (belediye, mahalle);
+
+-- Birçok karar içeren toplu belgeler (aylık PDF vb.): bölünüp işlendiğinde kaydedilir
+CREATE TABLE IF NOT EXISTS islenen (
+    belediye  TEXT NOT NULL,
+    kaynak_id TEXT NOT NULL,
+    tarih     TEXT DEFAULT (datetime('now')),
+    PRIMARY KEY (belediye, kaynak_id)
+);
 """
 
 
@@ -48,6 +56,14 @@ class Depo:
 
     def var_mi(self, karar_id: str) -> bool:
         return self.db.execute("SELECT 1 FROM karar WHERE id = ?", (karar_id,)).fetchone() is not None
+
+    def islendi_mi(self, belediye: str, kaynak_id: str) -> bool:
+        return self.db.execute("SELECT 1 FROM islenen WHERE belediye = ? AND kaynak_id = ?",
+                               (belediye, kaynak_id)).fetchone() is not None
+
+    def islendi(self, belediye: str, kaynak_id: str) -> None:
+        with self.db:
+            self.db.execute("INSERT OR IGNORE INTO islenen (belediye, kaynak_id) VALUES (?, ?)", (belediye, kaynak_id))
 
     def kaydet(self, k: Karar) -> None:
         with self.db:

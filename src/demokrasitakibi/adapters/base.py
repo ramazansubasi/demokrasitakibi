@@ -12,6 +12,8 @@ class Adaptor(ABC):
     # True ise kararlar yeniden eskiye sıralı gelir; toplayıcı havuzda zaten olan
     # kararlardan uzun bir seri görünce durabilir (günlük artımlı toplama).
     yeniden_eskiye = False
+    # True ise bir kayıt (ör. aylık PDF) birçok karar içerir ve `bol` ile ayrılır.
+    toplu = False
 
     def __init__(self, belediye: str, ayarlar: dict | None = None,
                  getir: Callable[[str], object] | None = None,
@@ -32,3 +34,12 @@ class Adaptor(ABC):
     @abstractmethod
     def kararlari_listele(self) -> Iterator[Karar]:
         """Kaynaktaki kararları (metinsiz) sırayla döndürür."""
+
+    def bol(self, karar: Karar, metin: str) -> list[Karar]:
+        """Belgeleri okunmuş kaydı kararlara ayırır. Varsayılan: kayıt tek karardır.
+
+        `metin` satır sonları korunmuş ham metindir; toplu belgeler için
+        alt sınıflar bunu "Karar No" başlıklarından böler (bkz. ortak.bol_kararlar).
+        """
+        karar.metin = metin
+        return [karar]
