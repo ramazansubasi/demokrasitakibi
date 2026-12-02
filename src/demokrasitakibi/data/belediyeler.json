@@ -9,8 +9,8 @@
       "ad": "İstanbul Büyükşehir Belediyesi",
       "site": "https://www.ibb.istanbul",
       "adaptor": "ibb_api",
-      "durum": "adaptör var, canlı doğrulanmadı",
-      "not": "API: https://webapi.ibb.istanbul/api/meclis-kararlari"
+      "durum": "adaptör var (API yapısı 02.12.2026 incelendi, canlı toplama denenmedi)",
+      "not": "Strapi API: https://webapi.ibb.istanbul/api/meclis-kararlari — 31.489 karar (2010–2026), tam metin HTML olarak geliyor"
     },
     {
       "kod": "istanbul-adalar",

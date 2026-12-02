@@ -21,14 +21,22 @@ def test_tuzla_sayfalama_ve_alanlar():
     assert k[0].id.startswith("istanbul-tuzla:")
 
 
-def test_ibb_farkli_alan_adlari():
+def test_ibb_strapi_sayfalama_ve_metin():
+    sayfalar = {
+        1: [{"id": 31911, "attributes": {"tarih": "2026-11-12", "kararNo": "1232", "dosyaNo": "1232",
+                                         "ozet": "Fatih İlçesi, Karagümrük Mahallesi, 2529 ada",
+                                         "detay": "<p>TEKLİF:<br>Karagümrük&nbsp;Mahallesi</p>", "slug": "x"}}],
+        2: [{"id": 5, "attributes": {"tarih": "1970-01-01", "kararNo": "", "ozet": "Eski", "detay": ""}}],
+    }
+
     def getir(url):
-        if url.endswith("page=1&pageSize=100"):
-            return {"data": [{"id": 3609, "kararNo": "880", "kararTarihi": "13.10.2021",
-                              "konu": "Orhanlı Bölgesi UİP Değişikliği", "pdfUrl": "/files/880.pdf"}]}
-        return {"data": []}
+        sayfa = int(url.split("pagination[page]=")[1].split("&")[0])
+        return {"data": sayfalar[sayfa], "meta": {"pagination": {"page": sayfa, "pageCount": 2}}}
 
     k = list(IBBAdaptor("istanbul-ibb", getir=getir).kararlari_listele())
-    assert len(k) == 1
-    assert (k[0].karar_no, k[0].tarih) == (880, "2021-10-13")
-    assert k[0].belgeler[0].url == "https://www.ibb.istanbul/files/880.pdf"
+    assert [x.kaynak_id for x in k] == ["31911", "5"]
+    assert (k[0].karar_no, k[0].tarih) == (1232, "2026-11-12")
+    assert k[0].metin == "TEKLİF:\nKaragümrük Mahallesi"
+    assert k[0].kaynak_url.endswith("/api/meclis-kararlari/31911")
+    assert "detay" not in k[0].ham
+    assert (k[1].tarih, k[1].karar_no) == (None, None)

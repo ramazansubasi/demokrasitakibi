@@ -7,8 +7,10 @@ Durum değerleri: **çalışıyor**, **adaptör var (doğrulanmadı)**, **incele
 
 | Belediye | Site | Kaynak / biçim | Durum |
 |---|---|---|---|
-| İBB | ibb.istanbul | JSON API `webapi.ibb.istanbul/api/meclis-kararlari` | adaptör var (doğrulanmadı) |
+| İBB | ibb.istanbul | Strapi JSON API `webapi.ibb.istanbul/api/meclis-kararlari`; 31.489 karar (2010–12.11.2026), tam metin HTML (`detay`), PDF yok | adaptör var (API incelendi, toplama denenmedi) |
 | Tuzla | tuzla.bel.tr | JSON API `/api/public/kurumsal/meclis-encumen/meclis-kararlari`, PDF ekler | çalışıyor |
+
+İBB kararları ilçe ve mahalle adlarını açıkça yazar ("Fatih İlçesi, Karagümrük Mahallesi"); mahalle eşleştirmede önce ilçe tespit edilmeli.
 
 Kalan 38 ilçe henüz incelenmedi. Liste için `python -m demokrasitakibi belediyeler`.
 
