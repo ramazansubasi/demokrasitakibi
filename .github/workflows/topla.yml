@@ -6,6 +6,7 @@ on:
 jobs:
   topla:
     runs-on: ubuntu-latest
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -13,7 +14,9 @@ jobs:
           python-version: "3.12"
       # Taranmış PDF'ler için OCR
       - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-tur
-      - run: pip install -e .
+      - run: pip install -e .[tarayici]
+      # CityPlus kaynakları (Kadıköy, Maltepe, Beylikdüzü) gerçek tarayıcıyla okunur
+      - run: python -m playwright install --with-deps chromium
       # Önceki çalıştırmanın veritabanı ve PDF önbelleği: yalnızca yeni kararlar indirilir
       - uses: actions/cache@v4
         with:
@@ -22,7 +25,10 @@ jobs:
             cache
           key: havuz-${{ github.run_id }}
           restore-keys: havuz-
-      - run: python -m demokrasitakibi topla --hepsi
+      # İlk tam toplama 6 saatlik iş sınırını aşabilir. Toplama 5 saatte kesilir ki
+      # önbellek yine kaydedilsin; kaldığı yerden ertesi gece devam eder.
+      - name: Topla
+        run: timeout 300m python -m demokrasitakibi topla --hepsi || [ $? -eq 124 ]
       - run: python -m demokrasitakibi ozet
       - uses: actions/upload-artifact@v4
         with:

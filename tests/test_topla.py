@@ -71,6 +71,18 @@ def test_bilinen_kararlarda_erken_durma(tmp_path, monkeypatch):
     assert s["yeni"] == 0 and a.okunan == 12      # --tam: sonuna kadar tarar
 
 
+def test_yarida_kalan_ilk_toplama_devam_eder(tmp_path, monkeypatch):
+    monkeypatch.setattr("demokrasitakibi.topla.ARDISIK_BILINEN", 3)
+    depo = Depo(tmp_path / "db.sqlite")
+    yap = lambda n: Sirali("istanbul-tuzla", getir=lambda u: None, n=n)
+    assert topla("istanbul-tuzla", depo, adaptor=yap(10), sinir=6)["yeni"] == 6  # ilk toplama kesildi
+    a = yap(10)
+    s = topla("istanbul-tuzla", depo, adaptor=a)
+    assert s["yeni"] == 4 and a.okunan == 10      # bilinenlerde durmadı, en eskiye kadar gitti
+    a = yap(11)
+    assert topla("istanbul-tuzla", depo, adaptor=a)["yeni"] == 1 and a.okunan == 4  # artık erken durur
+
+
 def test_eslestir_eski_kararlari_gunceller(tmp_path):
     import sqlite3
     from demokrasitakibi.topla import eslestir
