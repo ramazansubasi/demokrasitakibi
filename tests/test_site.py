@@ -1,0 +1,51 @@
+import json
+
+from demokrasitakibi.depo import Depo
+from demokrasitakibi.models import Belge, Karar
+from demokrasitakibi.site import disa_aktar, kategori, oylama, slug
+
+
+def test_slug():
+    assert slug("Evliya Çelebi") == "evliya-celebi"
+    assert slug("İçmeler") == "icmeler"
+    assert slug("Şifa") == "sifa"
+
+
+def test_kategori_ve_oylama():
+    assert kategori({"baslik": "Parka isim verilmesi"}) == "İsim verme"
+    assert kategori({"konu": "1/1000 ölçekli uygulama imar planı değişikliği"}) == "İmar"
+    assert kategori({"konu": "Otopark ücret tarifesi"}) == "Ulaşım"
+    assert kategori({"konu": "Meclis tatili"}) == "Diğer"
+    assert oylama("... teklifin kabulüne oybirliği ile karar verildi.") == "Oybirliği"
+    assert oylama("OY ÇOKLUĞU ile kabul edildi") == "Oy çokluğu"
+    assert oylama("") is None
+
+
+def test_disa_aktar(tmp_path):
+    db = tmp_path / "k.sqlite"
+    depo = Depo(db)
+    depo.kaydet(Karar(belediye="istanbul-tuzla", kaynak_id="a", tarih="2024-05-02", karar_no=12,
+                      konu="Aydınlı Mahallesi park yapımı", metin="Aydınlı Mahallesi ... oybirliği ile",
+                      mahalleler=["Aydınlı"], belgeler=[Belge(url="https://x/a.pdf")]))
+    depo.kaydet(Karar(belediye="istanbul-tuzla", kaynak_id="b", tarih="2026-01-10", konu="Bütçe",
+                      mahalleler=["Aydınlı", "Şifa"]))
+    depo.kaydet(Karar(belediye="istanbul-ibb", kaynak_id="c", tarih="2025-01-01", mahalleler=["Bilinmez"]))
+    depo.db.close()
+
+    i = disa_aktar(db, tmp_path / "site")
+    assert i["toplam_karar"] == 3 and i["mahalleli_karar"] == 2
+    tuzla = next(x for x in i["ilceler"] if x["kod"] == "istanbul-tuzla")
+    aydinli = next(m for m in tuzla["mahalleler"] if m["ad"] == "Aydınlı")
+    assert (aydinli["sayi"], aydinli["ilk"], aydinli["son"]) == (2, 2024, 2026)
+    assert len(i["ilceler"]) == 39
+    ks = json.loads((tmp_path / "site/veri/mahalle/tuzla/aydinli.json").read_text("utf-8"))
+    assert [k["tarih"] for k in ks] == ["2026-01-10", "2024-05-02"]
+    assert ks[1]["kategori"] == "Park ve yeşil alan" and ks[1]["oylama"] == "Oybirliği"
+    assert ks[1]["belgeler"] == ["https://x/a.pdf"]
+    assert {m["ad"] for m in ks[0]["mahalleler"]} == {"Aydınlı", "Şifa"}
+    assert i["en_cok"][0]["ad"] == "Aydınlı"
+
+
+def test_bos_havuz(tmp_path):
+    i = disa_aktar(tmp_path / "yok.sqlite", tmp_path / "site")
+    assert i["toplam_karar"] == 0 and (tmp_path / "site/veri/index.json").exists()
