@@ -27,5 +27,9 @@ def get(url: str, *, tries: int = 3, timeout: int = 60, wait: float = 2.0) -> by
     raise RuntimeError(f"{url} alınamadı: {err}")
 
 
+def get_text(url: str, **kw) -> str:
+    return get(url, **kw).decode("utf-8", errors="replace")
+
+
 def get_json(url: str, **kw):
     return json.loads(get(url, **kw))
