@@ -51,7 +51,8 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = Path("cache/belgeler"
             except Exception as e:
                 log.warning("belge okunamadı %s: %s", b.url, e)
                 sonuc["hata"] += 1
-        k.metin = bosluk(norm("\n".join(metinler)))
+        # Bazı kaynaklar (ör. İBB) tam metni doğrudan verir; belge yoksa o metin korunur.
+        k.metin = bosluk(norm("\n".join([k.metin, *metinler])))
         k.mahalleler = mahalle_bul(k.metin, mah)
         depo.kaydet(k)
         sonuc["yeni"] += 1
