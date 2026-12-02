@@ -25,6 +25,8 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("belediye", nargs="*")
     t.add_argument("--hepsi", action="store_true")
     t.add_argument("--sinir", type=int, help="en fazla bu kadar yeni karar işle (deneme için)")
+    t.add_argument("--tam", action="store_true",
+                   help="bilinen kararlarda durmadan kaynağın tamamını tara (eksik tamamlama)")
     alt.add_parser("ozet")
     a = p.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
@@ -41,7 +43,7 @@ def main(argv: list[str] | None = None) -> int:
         hata = 0
         for kod in kodlar:
             try:
-                print(kod, topla(kod, depo, sinir=a.sinir))
+                print(kod, topla(kod, depo, sinir=a.sinir, tam=a.tam))
             except Exception as e:  # bir belediyedeki sorun diğerlerini durdurmasın
                 logging.error("%s: %s", kod, e)
                 hata += 1

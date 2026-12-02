@@ -1,5 +1,5 @@
 {
-  "aciklama": "Belediye kayıt defteri. 'site' alanları tahmini; envanter adımında doğrulanır.",
+  "aciklama": "Belediye kayıt defteri. durum: çalışıyor (adaptör canlı denendi), incelendi (kaynak bulundu, adaptör yok), yayımlamıyor, erişilemedi (bulut IP’sinden açılmıyor). Envanter: docs/istanbul-envanter.md (02.12.2026).",
   "belediyeler": [
     {
       "kod": "istanbul-ibb",
@@ -8,9 +8,12 @@
       "tur": "büyükşehir",
       "ad": "İstanbul Büyükşehir Belediyesi",
       "site": "https://www.ibb.istanbul",
+      "durum": "çalışıyor",
       "adaptor": "ibb_api",
-      "durum": "adaptör var (API yapısı 02.12.2026 incelendi, canlı toplama denenmedi)",
-      "not": "Strapi API: https://webapi.ibb.istanbul/api/meclis-kararlari — 31.489 karar (2010–2026), tam metin HTML olarak geliyor"
+      "kaynak": "https://webapi.ibb.istanbul/api/meclis-kararlari",
+      "bicim": "json-api, tam metin HTML",
+      "platform": "Strapi v4",
+      "not": "31.489 karar (2010–12.11.2026). 02.12.2026: 200 karar canlı alındı. 16 kayıtta yer tutucu tarih (1970-01-01 / 2000-01-01) boş sayılıyor."
     },
     {
       "kod": "istanbul-adalar",
@@ -19,9 +22,12 @@
       "tur": "ilçe",
       "ad": "Adalar Belediyesi",
       "site": "https://www.adalar.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://adalar.bel.tr/meclis-kararlari",
+      "bicim": "yıl başına HTML sayfası, kararların tam metni sayfada",
+      "platform": "WordPress",
+      "not": "2015–2026. Kararlar \"Karar No : 2026/01 Karar Tarihi : ...\" başlıklarıyla ayrılıyor; HTML adaptörü kolay."
     },
     {
       "kod": "istanbul-arnavutkoy",
@@ -30,9 +36,12 @@
       "tur": "ilçe",
       "ad": "Arnavutköy Belediyesi",
       "site": "https://www.arnavutkoy.bel.tr",
+      "durum": "erişilemedi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": null,
+      "bicim": null,
+      "platform": null,
+      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (bağlantı sıfırlanıyor / 403). Türkiye IP’sinden incelenmeli."
     },
     {
       "kod": "istanbul-atasehir",
@@ -41,9 +50,12 @@
       "tur": "ilçe",
       "ad": "Ataşehir Belediyesi",
       "site": "https://www.atasehir.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://www.atasehir.bel.tr/kurumsal/liste/meclis-kararlari",
+      "bicim": "sayfalı HTML liste (?page=N, ~55 sayfa) → karar sayfası → PDF",
+      "platform": "\"upload/pages\" CMS (Maltepe sitesiyle aynı)",
+      "not": "2017–2026, karar başına PDF."
     },
     {
       "kod": "istanbul-avcilar",
@@ -52,9 +64,12 @@
       "tur": "ilçe",
       "ad": "Avcılar Belediyesi",
       "site": "https://www.avcilar.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://www.avcilar.bel.tr/meclis-kararlari",
+      "bicim": "yıl sayfası → ay başına bir PDF (taranmış, OCR katmanı gürültülü)",
+      "platform": "\"upload/files\" CMS",
+      "not": "2020–2026. Aylık toplu PDF’i karar karar bölmek gerekir."
     },
     {
       "kod": "istanbul-bagcilar",
@@ -63,9 +78,12 @@
       "tur": "ilçe",
       "ad": "Bağcılar Belediyesi",
       "site": "https://www.bagcilar.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://www.bagcilar.bel.tr/meclis-karar",
+      "bicim": "birleşim başına \"karar özetleri\" HTML sayfası (/Parliament/detail/{id}?type=2)",
+      "platform": "Netuce",
+      "not": "Karar no + özet metni; sayfalı liste."
     },
     {
       "kod": "istanbul-bahcelievler",
@@ -74,9 +92,12 @@
       "tur": "ilçe",
       "ad": "Bahçelievler Belediyesi",
       "site": "https://www.bahcelievler.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://www.bahcelievler.istanbul/meclis-kararlari",
+      "bicim": "ay başına \"karar özeti\" sayfası + PDF",
+      "platform": "Ulakbel",
+      "not": "2023–2026, yalnızca özetler."
     },
     {
       "kod": "istanbul-bakirkoy",
@@ -85,9 +106,12 @@
       "tur": "ilçe",
       "ad": "Bakırköy Belediyesi",
       "site": "https://www.bakirkoy.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://www.bakirkoy.bel.tr/meclis-kararlari",
+      "bicim": "HTML liste + karar başına PDF (dosya adında no, konu, tarih)",
+      "platform": "October CMS (Laravel)",
+      "not": "Sayfada son ~20 karar; eski kayıtlara erişim doğrulanmadı."
     },
     {
       "kod": "istanbul-basaksehir",
@@ -96,9 +120,12 @@
       "tur": "ilçe",
       "ad": "Başakşehir Belediyesi",
       "site": "https://www.basaksehir.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://www.basaksehir.bel.tr/meclis-karar-ozetleri",
+      "bicim": "tek HTML sayfasında tüm karar özetleri (tarih, no, özet, oylama sonucu)",
+      "platform": "özel ASP.NET CMS",
+      "not": "~2016–2026, yalnızca özetler; HTML adaptörü kolay."
     },
     {
       "kod": "istanbul-bayrampasa",
@@ -107,9 +134,12 @@
       "tur": "ilçe",
       "ad": "Bayrampaşa Belediyesi",
       "site": "https://www.bayrampasa.bel.tr",
+      "durum": "erişilemedi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": null,
+      "bicim": null,
+      "platform": null,
+      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (Cloudflare 1005 (ağ engeli)). Türkiye IP’sinden incelenmeli."
     },
     {
       "kod": "istanbul-besiktas",
@@ -118,9 +148,12 @@
       "tur": "ilçe",
       "ad": "Beşiktaş Belediyesi",
       "site": "https://www.besiktas.bel.tr",
-      "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "durum": "çalışıyor",
+      "adaptor": "besiktas_api",
+      "kaynak": "https://webbackend.besiktasplus.app/api/councilDecisions/list",
+      "bicim": "json-api + karar başına PDF",
+      "platform": "Next.js + özel API (besiktasplus.app)",
+      "not": "1.145 karar, 2006–2026. Listede gün yok; tarih, no ve konu PDF metninden çıkıyor. 02.12.2026: 5 karar canlı denendi."
     },
     {
       "kod": "istanbul-beykoz",
@@ -129,9 +162,12 @@
       "tur": "ilçe",
       "ad": "Beykoz Belediyesi",
       "site": "https://www.beykoz.bel.tr",
+      "durum": "yayımlamıyor",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://www.beykoz.bel.tr/kurumsal/meclis/meclis-gundemi",
+      "bicim": "yalnızca meclis gündemleri",
+      "platform": "Next.js + WordPress",
+      "not": "Karar sayfası yok."
     },
     {
       "kod": "istanbul-beylikduzu",
@@ -140,9 +176,12 @@
       "tur": "ilçe",
       "ad": "Beylikdüzü Belediyesi",
       "site": "https://www.beylikduzu.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://ebys.beylikduzu.bel.tr/ebelediye?cid=cp0204",
+      "bicim": "CityPlus e-Belediye (Beyaz Bilgisayar): liste + tam metin",
+      "platform": "CityPlus",
+      "not": "www.beylikduzu.bel.tr sertifikası süresi dolmuş; CityPlus erişilebilir, ≥1000 karar."
     },
     {
       "kod": "istanbul-beyoglu",
@@ -151,9 +190,12 @@
       "tur": "ilçe",
       "ad": "Beyoğlu Belediyesi",
       "site": "https://www.beyoglu.bel.tr",
+      "durum": "yayımlamıyor",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://beyoglu.bel.tr/kurumsal/belediye-meclisi/",
+      "bicim": "düzenli karar listesi yok",
+      "platform": "WordPress",
+      "not": "Yalnızca dağınık birkaç karar PDF’i (wp-json/wp/v2/media ile aranabilir)."
     },
     {
       "kod": "istanbul-buyukcekmece",
@@ -162,9 +204,12 @@
       "tur": "ilçe",
       "ad": "Büyükçekmece Belediyesi",
       "site": "https://www.buyukcekmece.bel.tr",
+      "durum": "erişilemedi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": "site adresi bcekmece.bel.tr olabilir, doğrulanacak"
+      "kaynak": null,
+      "bicim": null,
+      "platform": null,
+      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (vekil sunucu 502). Türkiye IP’sinden incelenmeli."
     },
     {
       "kod": "istanbul-catalca",
@@ -173,9 +218,12 @@
       "tur": "ilçe",
       "ad": "Çatalca Belediyesi",
       "site": "https://www.catalca.bel.tr",
-      "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "durum": "çalışıyor",
+      "adaptor": "catalca_html",
+      "kaynak": "https://catalca.bel.tr/belgeler/meclis-kararlari",
+      "bicim": "tek HTML liste + karar başına PDF",
+      "platform": "\"/source/\" site altyapısı (Silivri ile aynı)",
+      "not": "886 karar, 2014–2026, konu listede. 02.12.2026: 5 karar canlı denendi; karar no ve tarih PDF metninden."
     },
     {
       "kod": "istanbul-cekmekoy",
@@ -184,9 +232,12 @@
       "tur": "ilçe",
       "ad": "Çekmeköy Belediyesi",
       "site": "https://www.cekmekoy.bel.tr",
+      "durum": "erişilemedi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://cekmekoy.bel.tr/kurumsal/liste/meclis-gundemleri",
+      "bicim": "gündemler görünüyor; karar sayfası WAF ile engellendi",
+      "platform": "Next.js",
+      "not": "Türkiye IP’sinden yeniden bakılmalı."
     },
     {
       "kod": "istanbul-esenler",
@@ -195,9 +246,12 @@
       "tur": "ilçe",
       "ad": "Esenler Belediyesi",
       "site": "https://www.esenler.bel.tr",
+      "durum": "erişilemedi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": null,
+      "bicim": null,
+      "platform": null,
+      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (Cloudflare bot sınaması). Türkiye IP’sinden incelenmeli."
     },
     {
       "kod": "istanbul-esenyurt",
@@ -206,9 +260,12 @@
       "tur": "ilçe",
       "ad": "Esenyurt Belediyesi",
       "site": "https://www.esenyurt.bel.tr",
+      "durum": "erişilemedi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": null,
+      "bicim": null,
+      "platform": null,
+      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (TLS sertifikası geçersiz). Türkiye IP’sinden incelenmeli."
     },
     {
       "kod": "istanbul-eyupsultan",
@@ -217,9 +274,12 @@
       "tur": "ilçe",
       "ad": "Eyüpsultan Belediyesi",
       "site": "https://www.eyupsultan.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://eyupsultan.bel.tr/tr/main/pages/meclis-kararlari/28",
+      "bicim": "yıl → ay → karar sayfası, tam metin HTML",
+      "platform": "Beyaz Bilgisayar \"/tr/main\" site altyapısı",
+      "not": "2014–2026. Fatih ile aynı site ailesi."
     },
     {
       "kod": "istanbul-fatih",
@@ -228,9 +288,12 @@
       "tur": "ilçe",
       "ad": "Fatih Belediyesi",
       "site": "https://www.fatih.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://www.fatih.bel.tr/tr/main/meclis_kararlar",
+      "bicim": "?yil=&ay= liste → karar sayfası → PDF (/webfiles/fotograf/kararlar/)",
+      "platform": "Beyaz Bilgisayar \"/tr/main\" site altyapısı",
+      "not": "2010–2026, karar başına PDF."
     },
     {
       "kod": "istanbul-gaziosmanpasa",
@@ -239,9 +302,12 @@
       "tur": "ilçe",
       "ad": "Gaziosmanpaşa Belediyesi",
       "site": "https://www.gaziosmanpasa.bel.tr",
+      "durum": "erişilemedi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": null,
+      "bicim": null,
+      "platform": null,
+      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (403). Türkiye IP’sinden incelenmeli."
     },
     {
       "kod": "istanbul-gungoren",
@@ -250,9 +316,12 @@
       "tur": "ilçe",
       "ad": "Güngören Belediyesi",
       "site": "https://www.gungoren.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://www.gungoren.bel.tr/kurumsal/meclis-kararlari",
+      "bicim": "GraphQL (one.gungoren.bel.tr/graphql), birleşim başına karar özeti metni",
+      "platform": "Angular + NestJS GraphQL",
+      "not": "announcements, category=ParliamentDecisionAnnouncement; 100’den az kayıt, yalnızca özetler."
     },
     {
       "kod": "istanbul-kadikoy",
@@ -261,9 +330,12 @@
       "tur": "ilçe",
       "ad": "Kadıköy Belediyesi",
       "site": "https://www.kadikoy.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://eybs.kadikoy.bel.tr/ebelediye?cid=cp0204",
+      "bicim": "CityPlus e-Belediye (Beyaz Bilgisayar): liste + tam metin + üye/oy listesi",
+      "platform": "CityPlus",
+      "not": "Ana sitede yalnızca gündem ve komisyon raporları. CityPlus’ta ≥1000 karar, KARAR_METIN tam metin."
     },
     {
       "kod": "istanbul-kagithane",
@@ -272,9 +344,12 @@
       "tur": "ilçe",
       "ad": "Kağıthane Belediyesi",
       "site": "https://www.kagithane.bel.tr",
+      "durum": "erişilemedi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": null,
+      "bicim": null,
+      "platform": null,
+      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (TLS sertifikası geçersiz). Türkiye IP’sinden incelenmeli."
     },
     {
       "kod": "istanbul-kartal",
@@ -283,9 +358,12 @@
       "tur": "ilçe",
       "ad": "Kartal Belediyesi",
       "site": "https://www.kartal.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://e-belediye.kartal.bel.tr/BilgiSorgulama/MeclisKarar",
+      "bicim": "e-belediye HTML tablo (tarih, esas no, başlık, dosya)",
+      "platform": "özel e-belediye",
+      "not": "Bot koruması: curl reddediliyor, gerçek tarayıcı (Playwright) ile açılıyor."
     },
     {
       "kod": "istanbul-kucukcekmece",
@@ -294,9 +372,12 @@
       "tur": "ilçe",
       "ad": "Küçükçekmece Belediyesi",
       "site": "https://www.kucukcekmece.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://www.kucukcekmece.bel.tr/icerikler/meclis-kararlari",
+      "bicim": "yıl → ay sayfası → aylık \"karar özetleri\" PDF",
+      "platform": "özel ASP.NET CMS",
+      "not": "2014–2026, yalnızca özetler. Alan adı kucukcekmece.istanbul’a yönleniyor."
     },
     {
       "kod": "istanbul-maltepe",
@@ -305,9 +386,12 @@
       "tur": "ilçe",
       "ad": "Maltepe Belediyesi",
       "site": "https://www.maltepe.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://ebys.maltepe.bel.tr/ebelediye?cid=cp0204",
+      "bicim": "CityPlus e-Belediye (Beyaz Bilgisayar): liste + tam metin",
+      "platform": "CityPlus",
+      "not": "Ana sitenin meclis kararları sayfası hata veriyor; CityPlus’ta ≥1000 karar."
     },
     {
       "kod": "istanbul-pendik",
@@ -316,9 +400,12 @@
       "tur": "ilçe",
       "ad": "Pendik Belediyesi",
       "site": "https://www.pendik.bel.tr",
+      "durum": "erişilemedi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": null,
+      "bicim": null,
+      "platform": null,
+      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (bağlantı sıfırlanıyor / 503). Türkiye IP’sinden incelenmeli."
     },
     {
       "kod": "istanbul-sancaktepe",
@@ -327,9 +414,12 @@
       "tur": "ilçe",
       "ad": "Sancaktepe Belediyesi",
       "site": "https://www.sancaktepe.bel.tr",
+      "durum": "erişilemedi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": null,
+      "bicim": null,
+      "platform": null,
+      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (bağlantı sıfırlanıyor / 504). Türkiye IP’sinden incelenmeli."
     },
     {
       "kod": "istanbul-sariyer",
@@ -338,9 +428,12 @@
       "tur": "ilçe",
       "ad": "Sarıyer Belediyesi",
       "site": "https://www.sariyer.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://sariyer.bel.tr/meclis-kararlari",
+      "bicim": "JSON API /api/parliament-decision/public-list (sitenin token’ı gerekiyor) + karar başına PDF",
+      "platform": "Angular + özel API",
+      "not": "748 karar, 2000–2026; tarih, no, başlık listede."
     },
     {
       "kod": "istanbul-silivri",
@@ -349,9 +442,12 @@
       "tur": "ilçe",
       "ad": "Silivri Belediyesi",
       "site": "https://www.silivri.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://www.silivri.bel.tr/",
+      "bicim": "ana sayfada son kararlar (PDF); ayrıca CityPlus (ebys.silivri.bel.tr)",
+      "platform": "\"/source/\" site altyapısı + CityPlus",
+      "not": "Sitede arşiv sayfası bulunamadı; CityPlus’ta cp0204 boş döndü, modül kodu farklı olabilir."
     },
     {
       "kod": "istanbul-sultanbeyli",
@@ -360,9 +456,12 @@
       "tur": "ilçe",
       "ad": "Sultanbeyli Belediyesi",
       "site": "https://www.sultanbeyli.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://www.sultanbeyli.bel.tr/meclis-kararlari/",
+      "bicim": "birleşim başına karar PDF + karar özeti (docx/pdf)",
+      "platform": "WordPress",
+      "not": "2022–2026."
     },
     {
       "kod": "istanbul-sultangazi",
@@ -371,9 +470,12 @@
       "tur": "ilçe",
       "ad": "Sultangazi Belediyesi",
       "site": "https://www.sultangazi.bel.tr",
-      "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "durum": "çalışıyor",
+      "adaptor": "sultangazi_html",
+      "kaynak": "https://www.sultangazi.bel.tr/meclis-kararlari",
+      "bicim": "sayfalı HTML tablo + karar başına PDF (taranmış)",
+      "platform": "özel (EBYS entegrasyonu)",
+      "not": "1.077 karar, 2011–2026; no, tarih, konu, tür listede. PDF’ler taranmış görüntü: tam metin için OCR gerekli. 02.12.2026: 5 karar canlı denendi."
     },
     {
       "kod": "istanbul-sile",
@@ -382,9 +484,12 @@
       "tur": "ilçe",
       "ad": "Şile Belediyesi",
       "site": "https://www.sile.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://sile.bel.tr/tr/kurumsal/meclis-kararlari/",
+      "bicim": "tek sayfa, ay başına bir PDF",
+      "platform": "özel CMS",
+      "not": "~2024–2026 (33 ay)."
     },
     {
       "kod": "istanbul-sisli",
@@ -393,9 +498,12 @@
       "tur": "ilçe",
       "ad": "Şişli Belediyesi",
       "site": "https://www.sisli.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://www.sisli.bel.tr/kurumsal/meclis-kararlari",
+      "bicim": "aylık \"karar özetleri\" PDF; ayrıca CityPlus (eybs.sisli.bel.tr)",
+      "platform": "özel CMS + CityPlus",
+      "not": "Sitede yalnızca özetler; CityPlus’ta cp0204 boş döndü, modül kodu farklı olabilir."
     },
     {
       "kod": "istanbul-tuzla",
@@ -404,9 +512,12 @@
       "tur": "ilçe",
       "ad": "Tuzla Belediyesi",
       "site": "https://www.tuzla.bel.tr",
+      "durum": "çalışıyor",
       "adaptor": "tuzla_api",
-      "durum": "çalışıyor (önceki projede kullanıldı)",
-      "not": "API: /api/public/kurumsal/meclis-encumen/meclis-kararlari"
+      "kaynak": "https://www.tuzla.bel.tr/api/public/kurumsal/meclis-encumen/meclis-kararlari",
+      "bicim": "json-api + karar başına PDF",
+      "platform": "Next.js + özel API",
+      "not": "02.12.2026: 30 karar canlı alındı, PDF metni ve mahalleler çıktı."
     },
     {
       "kod": "istanbul-umraniye",
@@ -415,9 +526,12 @@
       "tur": "ilçe",
       "ad": "Ümraniye Belediyesi",
       "site": "https://www.umraniye.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://umraniye.bel.tr/kurumsal/meclis-kararlari/",
+      "bicim": "tek sayfada 518 PDF, birleşim başına (YYYYAAGG-ilkNo-sonNo.pdf)",
+      "platform": "WordPress",
+      "not": "2007–2026. Toplu PDF’leri karar karar bölmek gerekir."
     },
     {
       "kod": "istanbul-uskudar",
@@ -426,9 +540,12 @@
       "tur": "ilçe",
       "ad": "Üsküdar Belediyesi",
       "site": "https://www.uskudar.bel.tr",
+      "durum": "incelendi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": "https://ebelediye.uskudar.bel.tr/bilgilendirme/meclisOturumlari/list",
+      "bicim": "e-belediye JSON API (uskapiv2.uskudar.bel.tr): dönem ve oturum listesi",
+      "platform": "özel e-belediye",
+      "not": "Ana sitede karar yok. API: ebelediye/bilgilenme/meclis-donem, meclis-oturum?encumen=false&donemId=… Karar metni uç noktası henüz bulunmadı."
     },
     {
       "kod": "istanbul-zeytinburnu",
@@ -437,9 +554,12 @@
       "tur": "ilçe",
       "ad": "Zeytinburnu Belediyesi",
       "site": "https://www.zeytinburnu.bel.tr",
+      "durum": "erişilemedi",
       "adaptor": null,
-      "durum": "incelenmedi",
-      "not": ""
+      "kaynak": null,
+      "bicim": null,
+      "platform": null,
+      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (bağlantı sıfırlanıyor / 503). Türkiye IP’sinden incelenmeli."
     }
   ]
 }
