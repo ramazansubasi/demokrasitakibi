@@ -7,10 +7,19 @@ kaynağı okuyup ortak `Karar` şemasına çevirir. Yeni belediye eklemek için:
 2. Sınıfı aşağıdaki ADAPTORLER sözlüğüne ekleyin.
 3. `data/belediyeler.json` içinde belediyenin "adaptor" alanına bu adı yazın.
 """
+from .adalar import AdalarAdaptor
+from .atasehir import AtasehirAdaptor
+from .bagcilar import BagcilarAdaptor
 from .base import Adaptor
+from .basaksehir import BasaksehirAdaptor
 from .besiktas import BesiktasAdaptor
 from .catalca import CatalcaAdaptor
+from .eyupsultan import EyupsultanAdaptor
+from .fatih import FatihAdaptor
 from .ibb import IBBAdaptor
+from .ozet_pdf import (BahcelievlerAdaptor, KucukcekmeceAdaptor, SileAdaptor, SisliAdaptor,
+                       SultanbeyliAdaptor, UmraniyeAdaptor)
+from .son_kararlar import BakirkoyAdaptor
 from .sultangazi import SultangaziAdaptor
 from .tuzla import TuzlaAdaptor
 
@@ -20,7 +29,19 @@ ADAPTORLER: dict[str, type[Adaptor]] = {
     "besiktas_api": BesiktasAdaptor,
     "catalca_html": CatalcaAdaptor,
     "sultangazi_html": SultangaziAdaptor,
+    "adalar_html": AdalarAdaptor,
+    "atasehir_html": AtasehirAdaptor,
+    "bagcilar_html": BagcilarAdaptor,
+    "basaksehir_html": BasaksehirAdaptor,
+    "eyupsultan_html": EyupsultanAdaptor,
+    "fatih_html": FatihAdaptor,
+    "bahcelievler_pdf": BahcelievlerAdaptor,
+    "kucukcekmece_pdf": KucukcekmeceAdaptor,
+    "sile_pdf": SileAdaptor,
+    "sisli_pdf": SisliAdaptor,
+    "sultanbeyli_pdf": SultanbeyliAdaptor,
+    "umraniye_pdf": UmraniyeAdaptor,
+    "bakirkoy_son": BakirkoyAdaptor,
 }
 
-__all__ = ["Adaptor", "ADAPTORLER", "BesiktasAdaptor", "CatalcaAdaptor", "IBBAdaptor",
-           "SultangaziAdaptor", "TuzlaAdaptor"]
+__all__ = ["Adaptor", "ADAPTORLER"] + [a.__name__ for a in ADAPTORLER.values()]

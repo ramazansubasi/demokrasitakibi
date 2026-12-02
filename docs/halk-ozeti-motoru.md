@@ -54,8 +54,6 @@ Hepsi `--saglayici`, `--model`, `--yedek` seçeneklerini alır.
 | `DT_OZET_API_ADRESI` | `http://localhost:8000/v1` | `openai` sağlayıcısının adresi (vLLM, llama.cpp `llama-server`, LM Studio, barındırılan servis) |
 | `DT_OZET_API_ANAHTARI` | | `openai` sağlayıcısının anahtarı |
 | `ANTHROPIC_API_KEY` | | `anthropic` sağlayıcısı için |
-| `DT_OCR` | `1` | Taranmış PDF'leri Tesseract ile okumayı kapatmak için `0` |
-| `DT_OCR_DIL` | `tur` | Tesseract dil paketi |
 
 Örnekler:
 

@@ -11,7 +11,8 @@ USER_AGENT = "demokrasitakibi/0.1 (+https://github.com/ramazansubasi/demokrasita
 
 def _quote_url(url: str) -> str:
     p = urllib.parse.urlsplit(url)
-    return urllib.parse.urlunsplit(p._replace(path=urllib.parse.quote(p.path)))
+    # Zaten kodlanmış (%C4%B0) yolları ikinci kez kodlama
+    return urllib.parse.urlunsplit(p._replace(path=urllib.parse.quote(p.path, safe="/%")))
 
 
 def get(url: str, *, tries: int = 3, timeout: int = 60, wait: float = 2.0) -> bytes:
