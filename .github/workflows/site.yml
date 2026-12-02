@@ -1,0 +1,55 @@
+name: Siteyi yayınla
+# Havuzdan (topla.yml'in önbelleğindeki SQLite) JSON üretir ve site/ klasörünü GitHub Pages'e yükler.
+on:
+  push:
+    branches: [main]
+  workflow_run:
+    workflows: ["Kararları topla"]
+    types: [completed]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .
+      # topla.yml ile aynı yollar ve anahtar öneki: en son havuz geri yüklenir
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            veri
+            cache
+          key: havuz-site-${{ github.run_id }}
+          restore-keys: havuz-
+      # Henüz hiç toplama yapılmadıysa sitenin boş açılmaması için kısa bir ilk toplama
+      - name: İlk toplama (havuz yoksa)
+        run: |
+          if [ ! -f veri/kararlar.sqlite ]; then
+            python -m demokrasitakibi topla --hepsi --sinir 300 || true
+          fi
+      - run: python -m demokrasitakibi site --cikti site
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.yayin.outputs.page_url }}
+    steps:
+      - id: yayin
+        uses: actions/deploy-pages@v4
