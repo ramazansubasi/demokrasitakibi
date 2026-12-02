@@ -28,8 +28,11 @@ class Karar:
     kaynak_url: str = ""        # kararın yayınlandığı sayfa
     belgeler: list[Belge] = field(default_factory=list)
     metin: str = ""             # belgelerden çıkarılan tam metin
+    # İlçe belediyesi kararlarında "Aydınlı"; büyükşehir kararlarında "Fatih/Karagümrük"
     mahalleler: list[str] = field(default_factory=list)
     halk_ozeti: str = ""
+    ozet_belirsiz: bool = False  # metinde somut yer adı yoktu; özet genel kaldı
+    ozet_bilgi: dict = field(default_factory=dict)  # model, istem sürümü, tarih, uyarılar (ozet/motor.py)
     ham: dict = field(default_factory=dict)  # kaynağın döndürdüğü özgün kayıt
 
     @property
