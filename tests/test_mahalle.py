@@ -27,3 +27,49 @@ def test_mahalle_olarak_anilmayan_ad_sayilmaz():
 
 def test_bos_liste():
     assert mahalle_bul("Aydınlı Mahallesi", []) == []
+
+
+ILCELER = {
+    "istanbul-tuzla": (["Tuzla"], ["Aydınlı", "Fatih", "Cami"]),
+    "istanbul-kadikoy": (["Kadıköy"], ["Caferağa", "Fikirtepe"]),
+    "istanbul-eyupsultan": (["Eyüpsultan", "Eyüp"], ["Yeşilpınar", "Fatih"]),
+    "istanbul-fatih": (["Fatih"], ["Balat"]),
+}
+
+
+def test_ilce_ve_mahalle():
+    from demokrasitakibi.mahalle import ilce_mahalle_bul
+    m = "Kadıköy İlçesi, Caferağa Mahallesi, 12 ada 3 parsel ile Tuzla, Aydınlı Mah. 5 parsel"
+    assert ilce_mahalle_bul(m, ILCELER) == {"istanbul-kadikoy": ["Caferağa"], "istanbul-tuzla": ["Aydınlı"]}
+
+
+def test_eski_ilce_adi_ve_mahalle_adi_ilce_sayilmaz():
+    from demokrasitakibi.mahalle import ilce_mahalle_bul
+    # "Fatih Mahallesi" Fatih ilçesini anmaz; Eyüp eski adıyla geçiyor
+    m = "Eyüp İlçesi, Fatih Mahallesi ile Yeşilpınar Mahallesi sınırında"
+    assert ilce_mahalle_bul(m, ILCELER) == {"istanbul-eyupsultan": ["Fatih", "Yeşilpınar"]}
+
+
+def test_ayni_adli_mahalle_en_yakin_ilceye():
+    from demokrasitakibi.mahalle import ilce_mahalle_bul
+    m = ("Tuzla İlçesi, Cami Mahallesi, 1 parsel. " + "x " * 200 +
+         "Eyüp İlçesi, Fatih Mahallesi, 2 parsel.")
+    assert ilce_mahalle_bul(m, ILCELER) == {"istanbul-eyupsultan": ["Fatih"], "istanbul-tuzla": ["Cami"]}
+
+
+def test_buyuksehir_karari_ilce_koduyla_yazilir(tmp_path):
+    from demokrasitakibi.depo import Depo
+    from demokrasitakibi.models import Karar
+    d = Depo(tmp_path / "k.sqlite")
+    k = Karar(belediye="istanbul-ibb", kaynak_id="1", mahalleler=["Caferağa"],
+              ilce_mahalleler={"istanbul-kadikoy": ["Caferağa"]})
+    d.kaydet(k)
+    assert [x.id for x in d.mahalle_kararlari("istanbul-kadikoy", "Caferağa")] == [k.id]
+    assert d.getir(k.id).ilce_mahalleler == {"istanbul-kadikoy": ["Caferağa"]}
+
+
+def test_istanbul_mahalle_listeleri_dolu():
+    from demokrasitakibi.kayit import ilceler
+    il = ilceler("İstanbul")
+    assert len(il) == 39 and all(len(m) >= 5 for _, m in il.values())
+    assert "Eyüp" in il["istanbul-eyupsultan"][0]

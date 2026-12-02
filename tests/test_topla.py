@@ -69,3 +69,22 @@ def test_bilinen_kararlarda_erken_durma(tmp_path, monkeypatch):
     a = yap(12)
     s = topla("istanbul-tuzla", depo, adaptor=a, tam=True)
     assert s["yeni"] == 0 and a.okunan == 12      # --tam: sonuna kadar tarar
+
+
+def test_eslestir_eski_kararlari_gunceller(tmp_path):
+    import sqlite3
+    from demokrasitakibi.topla import eslestir
+    yol = tmp_path / "k.sqlite"
+    # Eski şema: karar_mahalle birincil anahtarında belediye yoktu
+    eski = sqlite3.connect(yol)
+    eski.execute("CREATE TABLE karar_mahalle (karar_id TEXT, belediye TEXT, mahalle TEXT, PRIMARY KEY (karar_id, mahalle))")
+    eski.commit()
+    eski.close()
+    d = Depo(yol)
+    d.kaydet(Karar(belediye="istanbul-ibb", kaynak_id="1",
+                   metin="Kadıköy İlçesi, Caferağa Mahallesi ile Tuzla, Aydınlı Mah. arasında"))
+    assert eslestir(d) == 1
+    assert eslestir(d) == 0  # liste değişmedi
+    k = d.getir(Karar(belediye="istanbul-ibb", kaynak_id="1").id)
+    assert k.ilce_mahalleler == {"istanbul-kadikoy": ["Caferağa"], "istanbul-tuzla": ["Aydınlı"]}
+    assert len(d.mahalle_kararlari("istanbul-tuzla", "Aydınlı")) == 1
