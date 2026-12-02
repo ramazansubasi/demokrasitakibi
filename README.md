@@ -8,7 +8,7 @@ Bağımsız bir çalışmadır. Resmî kayıt için her kararın belediyenin ken
 
 İlk pilot: **İstanbul** (İBB + 39 ilçe belediyesi). Yol haritası:
 
-1. **Kaynaklar ve toplayıcı** (sürüyor): ortak karar şeması, belediye başına adaptör yapısı, SQLite havuz. Tuzla adaptörü çalışıyor, İBB adaptörü canlı doğrulama bekliyor. Envanter: [docs/istanbul-envanter.md](docs/istanbul-envanter.md)
+1. **Kaynaklar ve toplayıcı** (sürüyor): ortak karar şeması, belediye başına adaptör yapısı, SQLite havuz. Çalışan adaptörler: İBB, Tuzla, Beşiktaş, Çatalca, Sultangazi. 39 ilçenin envanteri: [docs/istanbul-envanter.md](docs/istanbul-envanter.md)
 2. **Mahalle eşleştirme**: resmi mahalle listeleri, karar–mahalle ilişkisi.
 3. **Yerel Halk Özeti motoru**: yerelde çalışan açık bir model (Ollama) ile sade dilde, kaynağa bağlı özet.
 4. **Açık yayın**: mahalleye göre arama yapılan web sayfası ve açık veri (JSON/CSV/SQLite).
@@ -28,10 +28,11 @@ pytest
 python -m demokrasitakibi belediyeler            # kayıt defteri ve adaptör durumu
 python -m demokrasitakibi topla istanbul-tuzla   # bir belediyenin kararlarını havuza ekler
 python -m demokrasitakibi topla --hepsi          # adaptörü olan tüm belediyeler
+python -m demokrasitakibi topla istanbul-ibb --tam  # bilinen kararlarda durmadan tüm kaynağı tara
 python -m demokrasitakibi ozet                   # havuzdaki karar sayıları
 ```
 
-Havuz `veri/kararlar.sqlite` dosyasıdır; indirilen belgeler `cache/` altında tutulur. Toplama her çalıştırmada yalnızca havuzda olmayan kararları işler. `.github/workflows/topla.yml` bunu her gün GitHub Actions'ta çalıştırır.
+Havuz `veri/kararlar.sqlite` dosyasıdır; indirilen belgeler `cache/` altında tutulur. Toplama her çalıştırmada yalnızca havuzda olmayan kararları işler. Yeniden eskiye sıralı kaynaklarda havuzda zaten olan 200 ardışık karar görülünce durur; `--sinir` ile yapılmış ya da yarıda kalmış bir ilk toplamadan sonra eksikleri tamamlamak için `--tam` kullanın. `.github/workflows/topla.yml` bunu her gün GitHub Actions'ta çalıştırır.
 
 ## Yapı
 

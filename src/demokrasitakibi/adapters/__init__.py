@@ -8,12 +8,19 @@ kaynağı okuyup ortak `Karar` şemasına çevirir. Yeni belediye eklemek için:
 3. `data/belediyeler.json` içinde belediyenin "adaptor" alanına bu adı yazın.
 """
 from .base import Adaptor
+from .besiktas import BesiktasAdaptor
+from .catalca import CatalcaAdaptor
 from .ibb import IBBAdaptor
+from .sultangazi import SultangaziAdaptor
 from .tuzla import TuzlaAdaptor
 
 ADAPTORLER: dict[str, type[Adaptor]] = {
     "tuzla_api": TuzlaAdaptor,
     "ibb_api": IBBAdaptor,
+    "besiktas_api": BesiktasAdaptor,
+    "catalca_html": CatalcaAdaptor,
+    "sultangazi_html": SultangaziAdaptor,
 }
 
-__all__ = ["Adaptor", "ADAPTORLER", "IBBAdaptor", "TuzlaAdaptor"]
+__all__ = ["Adaptor", "ADAPTORLER", "BesiktasAdaptor", "CatalcaAdaptor", "IBBAdaptor",
+           "SultangaziAdaptor", "TuzlaAdaptor"]

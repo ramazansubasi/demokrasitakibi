@@ -28,6 +28,7 @@ def _tarih(s: str | None) -> str | None:
 class TuzlaAdaptor(Adaptor):
     VARSAYILAN_TABAN = "https://www.tuzla.bel.tr"
     VARSAYILAN_YOL = "/api/public/kurumsal/meclis-encumen/meclis-kararlari"
+    yeniden_eskiye = True  # API en yeni kararları ilk sayfada veriyor (02.12.2026'da doğrulandı)
 
     def kararlari_listele(self) -> Iterator[Karar]:
         taban = self.ayarlar.get("taban_url", self.VARSAYILAN_TABAN).rstrip("/")
