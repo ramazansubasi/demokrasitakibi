@@ -22,12 +22,12 @@
       "tur": "ilçe",
       "ad": "Adalar Belediyesi",
       "site": "https://www.adalar.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "adalar_html",
       "kaynak": "https://adalar.bel.tr/meclis-kararlari",
       "bicim": "yıl başına HTML sayfası, kararların tam metni sayfada",
       "platform": "WordPress",
-      "not": "2015–2026. Kararlar \"Karar No : 2026/01 Karar Tarihi : ...\" başlıklarıyla ayrılıyor; HTML adaptörü kolay."
+      "not": "2015–2026. Kararlar \"Karar No : 2026/01 Karar Tarihi : ...\" başlıklarıyla ayrılıyor; HTML adaptörü kolay. 02.12.2026: Yıl sayfaları bölünerek karar karar alınıyor (2006–2026)."
     },
     {
       "kod": "istanbul-arnavutkoy",
@@ -50,12 +50,12 @@
       "tur": "ilçe",
       "ad": "Ataşehir Belediyesi",
       "site": "https://www.atasehir.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "atasehir_html",
       "kaynak": "https://www.atasehir.bel.tr/kurumsal/liste/meclis-kararlari",
       "bicim": "sayfalı HTML liste (?page=N, ~55 sayfa) → karar sayfası → PDF",
       "platform": "\"upload/pages\" CMS (Maltepe sitesiyle aynı)",
-      "not": "2017–2026, karar başına PDF."
+      "not": "2017–2026, karar başına PDF. 02.12.2026: Karar başına PDF; çoğu taranmış, OCR ile okunuyor."
     },
     {
       "kod": "istanbul-avcilar",
@@ -78,12 +78,12 @@
       "tur": "ilçe",
       "ad": "Bağcılar Belediyesi",
       "site": "https://www.bagcilar.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "bagcilar_html",
       "kaynak": "https://www.bagcilar.bel.tr/meclis-karar",
       "bicim": "birleşim başına \"karar özetleri\" HTML sayfası (/Parliament/detail/{id}?type=2)",
       "platform": "Netuce",
-      "not": "Karar no + özet metni; sayfalı liste."
+      "not": "Karar no + özet metni; sayfalı liste. 02.12.2026: Birleşim özet sayfaları karar karar bölünüyor (2007–2026); yalnızca özet."
     },
     {
       "kod": "istanbul-bahcelievler",
@@ -92,12 +92,12 @@
       "tur": "ilçe",
       "ad": "Bahçelievler Belediyesi",
       "site": "https://www.bahcelievler.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "bahcelievler_pdf",
       "kaynak": "https://www.bahcelievler.istanbul/meclis-kararlari",
       "bicim": "ay başına \"karar özeti\" sayfası + PDF",
       "platform": "Ulakbel",
-      "not": "2023–2026, yalnızca özetler."
+      "not": "2023–2026, yalnızca özetler. 02.12.2026: Aylık özet PDF’leri (taranmış) OCR ile okunup bölünüyor; yalnızca özet."
     },
     {
       "kod": "istanbul-bakirkoy",
@@ -106,12 +106,12 @@
       "tur": "ilçe",
       "ad": "Bakırköy Belediyesi",
       "site": "https://www.bakirkoy.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "bakirkoy_son",
       "kaynak": "https://www.bakirkoy.bel.tr/meclis-kararlari",
       "bicim": "HTML liste + karar başına PDF (dosya adında no, konu, tarih)",
       "platform": "October CMS (Laravel)",
-      "not": "Sayfada son ~20 karar; eski kayıtlara erişim doğrulanmadı."
+      "not": "Sayfada son ~20 karar; eski kayıtlara erişim doğrulanmadı. 02.12.2026: Sitede yalnızca son kararlar var; günlük toplama ile geçmiş birikir."
     },
     {
       "kod": "istanbul-basaksehir",
@@ -120,12 +120,12 @@
       "tur": "ilçe",
       "ad": "Başakşehir Belediyesi",
       "site": "https://www.basaksehir.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "basaksehir_html",
       "kaynak": "https://www.basaksehir.bel.tr/meclis-karar-ozetleri",
       "bicim": "tek HTML sayfasında tüm karar özetleri (tarih, no, özet, oylama sonucu)",
       "platform": "özel ASP.NET CMS",
-      "not": "~2016–2026, yalnızca özetler; HTML adaptörü kolay."
+      "not": "~2016–2026, yalnızca özetler; HTML adaptörü kolay. 02.12.2026: Tek sayfadaki ~960 özet karar karar bölünüyor; yalnızca özet."
     },
     {
       "kod": "istanbul-bayrampasa",
@@ -274,12 +274,12 @@
       "tur": "ilçe",
       "ad": "Eyüpsultan Belediyesi",
       "site": "https://www.eyupsultan.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "eyupsultan_html",
       "kaynak": "https://eyupsultan.bel.tr/tr/main/pages/meclis-kararlari/28",
       "bicim": "yıl → ay → karar sayfası, tam metin HTML",
       "platform": "Beyaz Bilgisayar \"/tr/main\" site altyapısı",
-      "not": "2014–2026. Fatih ile aynı site ailesi."
+      "not": "2014–2026. Fatih ile aynı site ailesi. 02.12.2026: Karar sayfalarından tam metin (2014–2026)."
     },
     {
       "kod": "istanbul-fatih",
@@ -288,12 +288,12 @@
       "tur": "ilçe",
       "ad": "Fatih Belediyesi",
       "site": "https://www.fatih.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "fatih_html",
       "kaynak": "https://www.fatih.bel.tr/tr/main/meclis_kararlar",
       "bicim": "?yil=&ay= liste → karar sayfası → PDF (/webfiles/fotograf/kararlar/)",
       "platform": "Beyaz Bilgisayar \"/tr/main\" site altyapısı",
-      "not": "2010–2026, karar başına PDF."
+      "not": "2010–2026, karar başına PDF. 02.12.2026: Yıl/ay listesinden karar başına PDF (2010–2026)."
     },
     {
       "kod": "istanbul-gaziosmanpasa",
@@ -321,7 +321,7 @@
       "kaynak": "https://www.gungoren.bel.tr/kurumsal/meclis-kararlari",
       "bicim": "GraphQL (one.gungoren.bel.tr/graphql), birleşim başına karar özeti metni",
       "platform": "Angular + NestJS GraphQL",
-      "not": "announcements, category=ParliamentDecisionAnnouncement; 100’den az kayıt, yalnızca özetler."
+      "not": "announcements, category=ParliamentDecisionAnnouncement; 100’den az kayıt, yalnızca özetler. Kayıtlar yalnızca \"karar özeti ektedir\" duyurusu; ek PDF adresi bulunamadı (63 kayıt)."
     },
     {
       "kod": "istanbul-kadikoy",
@@ -372,12 +372,12 @@
       "tur": "ilçe",
       "ad": "Küçükçekmece Belediyesi",
       "site": "https://www.kucukcekmece.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "kucukcekmece_pdf",
       "kaynak": "https://www.kucukcekmece.bel.tr/icerikler/meclis-kararlari",
       "bicim": "yıl → ay sayfası → aylık \"karar özetleri\" PDF",
       "platform": "özel ASP.NET CMS",
-      "not": "2014–2026, yalnızca özetler. Alan adı kucukcekmece.istanbul’a yönleniyor."
+      "not": "2014–2026, yalnızca özetler. Alan adı kucukcekmece.istanbul’a yönleniyor. 02.12.2026: Aylık özet PDF’leri bölünüyor (2014–2026); yalnızca özet."
     },
     {
       "kod": "istanbul-maltepe",
@@ -442,12 +442,12 @@
       "tur": "ilçe",
       "ad": "Silivri Belediyesi",
       "site": "https://www.silivri.bel.tr",
-      "durum": "incelendi",
+      "durum": "yayımlamıyor",
       "adaptor": null,
       "kaynak": "https://www.silivri.bel.tr/",
       "bicim": "ana sayfada son kararlar (PDF); ayrıca CityPlus (ebys.silivri.bel.tr)",
       "platform": "\"/source/\" site altyapısı + CityPlus",
-      "not": "Sitede arşiv sayfası bulunamadı; CityPlus’ta cp0204 boş döndü, modül kodu farklı olabilir."
+      "not": "Ana sayfadaki \"Meclis Kararları\" bölümünde aslında toplantı gündemleri var; karar arşivi bulunamadı. CityPlus’ta (ebys.silivri.bel.tr) olabilir."
     },
     {
       "kod": "istanbul-sultanbeyli",
@@ -456,12 +456,12 @@
       "tur": "ilçe",
       "ad": "Sultanbeyli Belediyesi",
       "site": "https://www.sultanbeyli.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "sultanbeyli_pdf",
       "kaynak": "https://www.sultanbeyli.bel.tr/meclis-kararlari/",
       "bicim": "birleşim başına karar PDF + karar özeti (docx/pdf)",
       "platform": "WordPress",
-      "not": "2022–2026."
+      "not": "2022–2026. 02.12.2026: Birleşim PDF’leri (çoğu taranmış, OCR); karar ayrımı zayıf."
     },
     {
       "kod": "istanbul-sultangazi",
@@ -484,12 +484,12 @@
       "tur": "ilçe",
       "ad": "Şile Belediyesi",
       "site": "https://www.sile.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "sile_pdf",
       "kaynak": "https://sile.bel.tr/tr/kurumsal/meclis-kararlari/",
       "bicim": "tek sayfa, ay başına bir PDF",
       "platform": "özel CMS",
-      "not": "~2024–2026 (33 ay)."
+      "not": "~2024–2026 (33 ay). 02.12.2026: Aylık tam metin PDF’leri \"Karar No\" başlıklarından bölünüyor."
     },
     {
       "kod": "istanbul-sisli",
@@ -498,12 +498,12 @@
       "tur": "ilçe",
       "ad": "Şişli Belediyesi",
       "site": "https://www.sisli.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "sisli_pdf",
       "kaynak": "https://www.sisli.bel.tr/kurumsal/meclis-kararlari",
       "bicim": "aylık \"karar özetleri\" PDF; ayrıca CityPlus (eybs.sisli.bel.tr)",
       "platform": "özel CMS + CityPlus",
-      "not": "Sitede yalnızca özetler; CityPlus’ta cp0204 boş döndü, modül kodu farklı olabilir."
+      "not": "Sitede yalnızca özetler; CityPlus’ta cp0204 boş döndü, modül kodu farklı olabilir. 02.12.2026: Aylık özet PDF’leri bölünüyor; yalnızca özet. CityPlus’ta tam metin olabilir."
     },
     {
       "kod": "istanbul-tuzla",
@@ -526,12 +526,12 @@
       "tur": "ilçe",
       "ad": "Ümraniye Belediyesi",
       "site": "https://www.umraniye.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "umraniye_pdf",
       "kaynak": "https://umraniye.bel.tr/kurumsal/meclis-kararlari/",
       "bicim": "tek sayfada 518 PDF, birleşim başına (YYYYAAGG-ilkNo-sonNo.pdf)",
       "platform": "WordPress",
-      "not": "2007–2026. Toplu PDF’leri karar karar bölmek gerekir."
+      "not": "2007–2026. Toplu PDF’leri karar karar bölmek gerekir. 02.12.2026: Birleşim PDF’leri \"KARAR NO\" başlıklarından bölünüyor (2007–2026)."
     },
     {
       "kod": "istanbul-uskudar",

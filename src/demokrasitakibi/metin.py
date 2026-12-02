@@ -1,8 +1,6 @@
 """PDF'ten metin çıkarma ve Türkçe metin normalleştirme."""
 from __future__ import annotations
 
-import logging
-import os
 import re
 import unicodedata
 
@@ -27,40 +25,39 @@ def bosluk(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
-_OCR_YOK = False  # Tesseract bulunamadıysa her sayfada yeniden denenmez
+def ocr_var() -> bool:
+    import shutil
+    return shutil.which("tesseract") is not None
 
 
-def _ocr(sayfa) -> str:
-    """Taranmış sayfayı Tesseract ile okur (Türkçe dil paketi: tesseract-ocr-tur)."""
-    global _OCR_YOK
-    if _OCR_YOK or os.environ.get("DT_OCR", "1") == "0":
-        return ""
-    try:
-        tp = sayfa.get_textpage_ocr(language=os.environ.get("DT_OCR_DIL", "tur"), dpi=300, full=True)
-        return sayfa.get_text(textpage=tp)
-    except Exception as e:  # Tesseract kurulu değil ya da dil paketi eksik
-        _OCR_YOK = True
-        logging.getLogger(__name__).warning("OCR kullanılamıyor (%s); taranmış belgeler boş kalacak", e)
-        return ""
+def sayfa_ocr(sayfa, dpi: int = 300) -> str:
+    """Bir PDF sayfasını görüntüye çevirip Tesseract (Türkçe) ile okur."""
+    import subprocess
+
+    png = sayfa.get_pixmap(dpi=dpi, colorspace="gray").tobytes("png")
+    r = subprocess.run(["tesseract", "stdin", "stdout", "-l", "tur", "--psm", "6"],
+                       input=png, capture_output=True, timeout=300)
+    return r.stdout.decode("utf-8", errors="replace")
 
 
-def pdf_metni(veri: bytes) -> str:
+def pdf_metni(veri: bytes, ocr: bool | None = None) -> str:
     """PDF baytlarından metni çıkarır.
 
-    Metin katmanı olmayan (taranmış) sayfalar, Tesseract kuruluysa OCR ile
-    okunur. Kurulu değilse bu sayfalar boş döner ve Halk Özeti "metin_yok"
-    olarak işaretlenir. DT_OCR=0 ile kapatılabilir.
+    Metin katmanı olmayan (taranmış) sayfalar, Tesseract kuruluysa OCR ile okunur
+    (`apt install tesseract-ocr tesseract-ocr-tur`). ocr=False ile kapatılabilir.
     """
     import pymupdf
 
+    if ocr is None:
+        ocr = ocr_var()
+    parcalar = []
     with pymupdf.open(stream=veri, filetype="pdf") as doc:
-        sayfalar = []
-        for p in doc:
-            t = p.get_text()
-            if len(t.strip()) < 20 and p.get_images():
-                t = _ocr(p) or t
-            sayfalar.append(t)
-        return "\n".join(sayfalar)
+        for sayfa in doc:
+            t = sayfa.get_text()
+            if ocr and len(t.strip()) < 30 and sayfa.get_images():
+                t = sayfa_ocr(sayfa)
+            parcalar.append(t)
+    return "\n".join(parcalar)
 
 
 _AYLAR = {"ocak": 1, "şubat": 2, "mart": 3, "nisan": 4, "mayıs": 5, "haziran": 6, "temmuz": 7,
@@ -84,9 +81,11 @@ def tarih_cevir(s: str | None) -> str | None:
 
 
 def tarih_bul(metin: str) -> str | None:
-    """Karar metnindeki 'Karar Tarihi: 05.11.2026' ifadesinden tarihi çıkarır."""
-    m = re.search(r"KARAR\s+TAR[İI]H[İI]\s*:?\s*(\d{1,2}[./]\d{1,2}[./]\d{4})", metin, re.I)
-    return tarih_cevir(m.group(1)) if m else None
+    """Karar metnindeki 'Karar Tarihi: 05.11.2026' ya da 'Meclisinin 02.11.2026 tarihinde yapılan'
+    ifadesinden tarihi çıkarır."""
+    m = (re.search(r"KARAR\s+TAR[İI]H[İI]\s*:?\s*(\d{1,2}\s*[./]\s*\d{1,2}\s*[./]\s*\d{4})", metin, re.I)
+         or re.search(r"Meclis[İIi]n[İIi]n\s+(\d{1,2}[./]\d{1,2}[./]\d{4})\s+tarih", metin, re.I))
+    return tarih_cevir(re.sub(r"\s+", "", m.group(1))) if m else None
 
 
 def konu_bul(metin: str) -> str:
@@ -94,6 +93,8 @@ def konu_bul(metin: str) -> str:
     m = re.search(r"KARAR\s+KONUSU\s*:?\s*[“\"]([^”\"]{3,400})[”\"]", metin)
     if not m:
         m = re.search(r"\bKONU(?:SU)?\s*:\s*(.{3,400}?)(?:\s+TEKL[İI]F\b|\s+[İI]LG[İI]\b|$)", metin)
+    if not m:
+        m = re.search(r"TEKL[İIi]F[İIi]?N?\s+(?:ÖZÜ|Özü)[\s_:]*(.{3,400}?)\s*(?:TEKL[İI]F|Teklif|TALEP|RAPOR|GEREĞİ|Gereği)\b", metin)
     return bosluk(m.group(1)) if m else ""
 
 
