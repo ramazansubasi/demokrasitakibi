@@ -13,6 +13,8 @@ dependencies = ["pymupdf>=1.24"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8"]
+# CityPlus e-Belediye kaynakları için gerçek tarayıcı
+tarayici = ["playwright>=1.40"]
 
 [project.scripts]
 demokrasitakibi = "demokrasitakibi.cli:main"

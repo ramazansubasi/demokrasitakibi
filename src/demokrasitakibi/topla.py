@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import hashlib
 import logging
+from datetime import datetime
 from importlib import resources
 from pathlib import Path
 
@@ -48,8 +49,10 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
           sinir: int | None = None, adaptor=None, tam: bool = False) -> dict:
     """Bir belediyenin yeni kararlarını havuza ekler.
 
-    tam=True: erken durmadan kaynağın tamamını tarar (yarıda kalmış ya da
-    --sinir ile yapılmış bir ilk toplamadan sonra eksikleri tamamlamak için).
+    tam=True: erken durmadan kaynağın tamamını tarar. Kaynak bir kez sonuna
+    kadar taranmadıysa (ilk toplama yarıda kesildiyse ya da --sinir verildiyse)
+    erken durma zaten uygulanmaz; böylece kesilen toplama ertesi çalıştırmada
+    en eski kayda kadar devam eder.
     """
     bilgi = belediyeler()[belediye_kodu]
     if adaptor is None:
@@ -60,13 +63,15 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
     mah, ilce_listesi = _mahalle_kaynagi(belediye_kodu)
     sonuc = {"yeni": 0, "atlandi": 0, "hata": 0}
     ardisik = 0
+    sonuna_kadar = f"sonuna_kadar_tarandi:{belediye_kodu}"
+    erken_dur = adaptor.yeniden_eskiye and not tam and depo.ayar(sonuna_kadar) is not None
     for k in adaptor.kararlari_listele():
         # Toplu belgeler (bir PDF'te birçok karar) bölündükten sonra kendi kimliğiyle
         # bulunmaz; bu yüzden işlenmiş kaynak kayıtları ayrıca tutulur.
         if depo.var_mi(k.id) or (adaptor.toplu and depo.islendi_mi(k.belediye, k.kaynak_id)):
             sonuc["atlandi"] += 1
             ardisik += 1
-            if adaptor.yeniden_eskiye and not tam and ardisik >= ARDISIK_BILINEN:
+            if erken_dur and ardisik >= ARDISIK_BILINEN:
                 log.info("%s: %d ardışık bilinen karar, toplama durdu", belediye_kodu, ardisik)
                 break
             continue
@@ -101,6 +106,9 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
             depo.islendi(k.belediye, k.kaynak_id)
         if sinir and sonuc["yeni"] >= sinir:
             break
+    else:
+        # Kaynağın sonuna ulaşıldı: bundan sonra yalnızca yeni kararlar için taranır
+        depo.ayarla(sonuna_kadar, datetime.now().isoformat(timespec="seconds"))
     return sonuc
 
 

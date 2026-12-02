@@ -11,8 +11,8 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 
 | Durum | Sayı | Belediyeler |
 |---|---|---|
-| çalışıyor | 18 | İBB, Adalar, Ataşehir, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Beşiktaş, Çatalca, Eyüpsultan, Fatih, Küçükçekmece, Sultanbeyli, Sultangazi, Şile, Şişli, Tuzla, Ümraniye |
-| incelendi | 8 | Avcılar, Beylikdüzü, Güngören, Kadıköy, Kartal, Maltepe, Sarıyer, Üsküdar |
+| çalışıyor | 21 | İBB, Adalar, Ataşehir, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Beşiktaş, Beylikdüzü, Çatalca, Eyüpsultan, Fatih, Kadıköy, Küçükçekmece, Maltepe, Sultanbeyli, Sultangazi, Şile, Şişli, Tuzla, Ümraniye |
+| incelendi | 5 | Avcılar, Güngören, Kartal, Sarıyer, Üsküdar |
 | yayımlamıyor | 3 | Beyoğlu, Beykoz, Silivri (ana sitedeki "kararlar" aslında gündem) |
 | erişilemedi | 11 | Arnavutköy, Bayrampaşa, Büyükçekmece, Çekmeköy, Esenler, Esenyurt, Gaziosmanpaşa, Kağıthane, Pendik, Sancaktepe, Zeytinburnu |
 
@@ -22,7 +22,9 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
   Liste (`epa.dgr.doms`, XML: tarih, karar no, gündem sırası, karar id) ve karar formu
   (`epa.egr.doms`, JSON: `KARAR_METIN` tam metin HTML) ile **tam metin**, ayrıca kararda oy
   kullanan üyelerin listesi geliyor. İstekler oturum açılırken üretilen şifreli `_ekey`
-  parametresi taşıdığı için şimdilik yalnızca gerçek tarayıcıyla (Playwright) okunabiliyor.
+  parametresi taşıdığı için `cityplus` adaptörü sayfayı gerçek tarayıcıda (Playwright) açar,
+  listedeki satırlara tıklar ve sayfanın yüklediği karar formunu okur. Liste en fazla 1000 satır
+  veriyor (Kadıköy'de 2019'a kadar).
   Doğrulanan: **Kadıköy** (`eybs.kadikoy.bel.tr`), **Maltepe** (`ebys.maltepe.bel.tr`),
   **Beylikdüzü** (`ebys.beylikduzu.bel.tr`), her biri ≥1000 karar. **Şişli** (`eybs.sisli.bel.tr`)
   ve **Silivri** (`ebys.silivri.bel.tr`) da CityPlus kullanıyor ama `cp0204` boş döndü; modül kodu
@@ -49,14 +51,14 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 | Bahçelievler | [meclis-kararlari](https://www.bahcelievler.istanbul/meclis-kararlari) | ay başına karar özeti PDF | 2023–2026 | çalışıyor (`bahcelievler_pdf`) |
 | Bakırköy | [meclis-kararlari](https://www.bakirkoy.bel.tr/meclis-kararlari) | liste + karar başına PDF (adında no, konu, tarih) | son ~20 karar görünüyor | çalışıyor (`bakirkoy_son`) |
 | Başakşehir | [meclis-karar-ozetleri](https://www.basaksehir.bel.tr/meclis-karar-ozetleri) | tek sayfada tüm özetler (HTML) | ~2016–2026 | çalışıyor (`basaksehir_html`) |
-| Beylikdüzü | [CityPlus](https://ebys.beylikduzu.bel.tr/ebelediye?cid=cp0204) | CityPlus, tam metin | ≥1000 karar | incelendi |
+| Beylikdüzü | [CityPlus](https://ebys.beylikduzu.bel.tr/ebelediye?cid=cp0204) | CityPlus, tam metin | ≥1000 karar | çalışıyor (`cityplus`) |
 | Eyüpsultan | [meclis-kararlari](https://eyupsultan.bel.tr/tr/main/pages/meclis-kararlari/28) | yıl → ay → karar sayfası, tam metin HTML | 2014–2026 | çalışıyor (`eyupsultan_html`) |
 | Fatih | [meclis_kararlar](https://www.fatih.bel.tr/tr/main/meclis_kararlar) | `?yil=&ay=` liste → karar sayfası → PDF | 2010–2026 | çalışıyor (`fatih_html`) |
 | Güngören | [kurumsal/meclis-kararlari](https://www.gungoren.bel.tr/kurumsal/meclis-kararlari) | GraphQL, birleşim başına özet metni | <100 kayıt | incelendi |
-| Kadıköy | [CityPlus](https://eybs.kadikoy.bel.tr/ebelediye?cid=cp0204) | CityPlus, tam metin + oy listesi | ≥1000 karar | incelendi |
+| Kadıköy | [CityPlus](https://eybs.kadikoy.bel.tr/ebelediye?cid=cp0204) | CityPlus, tam metin + oy listesi | ≥1000 karar | çalışıyor (`cityplus`) |
 | Kartal | [e-belediye](https://e-belediye.kartal.bel.tr/BilgiSorgulama/MeclisKarar) | e-belediye tablosu (tarih, esas no, başlık, dosya); bot koruması | | incelendi (tarayıcı gerekli) |
 | Küçükçekmece | [meclis-kararlari](https://www.kucukcekmece.bel.tr/icerikler/meclis-kararlari) | yıl → ay → aylık karar özetleri PDF | 2014–2026 | çalışıyor (`kucukcekmece_pdf`) |
-| Maltepe | [CityPlus](https://ebys.maltepe.bel.tr/ebelediye?cid=cp0204) | CityPlus, tam metin | ≥1000 karar | incelendi |
+| Maltepe | [CityPlus](https://ebys.maltepe.bel.tr/ebelediye?cid=cp0204) | CityPlus, tam metin | ≥1000 karar | çalışıyor (`cityplus`) |
 | Sarıyer | [meclis-kararlari](https://sariyer.bel.tr/meclis-kararlari) | JSON API (sitenin token'ı gerekiyor) + PDF | 748 karar, 2000–2026 | incelendi |
 | Silivri | [ana sayfa](https://www.silivri.bel.tr/) | son kararlar (PDF), arşiv bulunamadı; CityPlus da var | yayımlamıyor |
 | Şile | [meclis-kararlari](https://sile.bel.tr/tr/kurumsal/meclis-kararlari/) | ay başına bir PDF | ~2024–2026 | çalışıyor (`sile_pdf`) |
@@ -87,8 +89,7 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 
 ## Önerilen sıra
 
-1. **CityPlus** (Kadıköy, Maltepe, Beylikdüzü): istekler şifreli `_ekey` taşıyor; sayfayı gerçek
-   tarayıcıyla açıp tabloyu okuyan bir yol denenecek.
+1. **CityPlus**: 1000 satırdan eski kararlar için tarih süzgeci; Şişli ve Silivri'nin modül kodu.
 2. Token/bot korumalı ya da uç noktası bulunamayan kaynaklar: Sarıyer, Kartal, Üsküdar, Güngören.
 3. Avcılar: zorla OCR ile aylık PDF bölme.
 4. Türkiye IP'sinden: erişilemeyen 11 belediyenin envanteri ve günlük toplama.

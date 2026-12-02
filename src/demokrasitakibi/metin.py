@@ -88,7 +88,10 @@ def konu_bul(metin: str) -> str:
         m = re.search(r"\bKONU(?:SU)?\s*:\s*(.{3,400}?)(?:\s+TEKL[İI]F\b|\s+[İI]LG[İI]\b|$)", metin)
     if not m:
         m = re.search(r"TEKL[İIi]F[İIi]?N?\s+(?:ÖZÜ|Özü)[\s_:]*(.{3,400}?)\s*(?:TEKL[İI]F|Teklif|TALEP|RAPOR|GEREĞİ|Gereği)\b", metin)
-    return bosluk(m.group(1)) if m else ""
+    if not m:  # Maltepe (CityPlus): "KARARIN ÖZÜ : ... . TEKLİF :"
+        m = re.search(r"KARARIN\s+ÖZÜ\s*:\s*(.{3,400}?)\s*\.?\s*(?:TEKL[İI]F|TALEP|İLGİ|$)", metin)
+        return bosluk(m.group(1)).rstrip(" .") if m else ""
+    return bosluk(m.group(1))
 
 
 def karar_no_bul(metin: str) -> int | None:

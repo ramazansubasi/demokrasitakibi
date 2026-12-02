@@ -176,12 +176,15 @@
       "tur": "ilçe",
       "ad": "Beylikdüzü Belediyesi",
       "site": "https://www.beylikduzu.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "cityplus",
       "kaynak": "https://ebys.beylikduzu.bel.tr/ebelediye?cid=cp0204",
       "bicim": "CityPlus e-Belediye (Beyaz Bilgisayar): liste + tam metin",
       "platform": "CityPlus",
-      "not": "www.beylikduzu.bel.tr sertifikası süresi dolmuş; CityPlus erişilebilir, ≥1000 karar."
+      "not": "www.beylikduzu.bel.tr sertifikası süresi dolmuş; CityPlus erişilebilir, ≥1000 karar. 02.12.2026: CityPlus sayfası tarayıcıda açılıp satırlara tıklanarak tam metin okunuyor (karar başına ~1 sn). Liste en fazla 1000 satır veriyor (Kadıköy'de 2019'a kadar); daha eskisi için tarih süzgeci denenecek.",
+      "ayarlar": {
+        "adres": "https://ebys.beylikduzu.bel.tr/ebelediye?cid=cp0204"
+      }
     },
     {
       "kod": "istanbul-beyoglu",
@@ -330,12 +333,15 @@
       "tur": "ilçe",
       "ad": "Kadıköy Belediyesi",
       "site": "https://www.kadikoy.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "cityplus",
       "kaynak": "https://eybs.kadikoy.bel.tr/ebelediye?cid=cp0204",
       "bicim": "CityPlus e-Belediye (Beyaz Bilgisayar): liste + tam metin + üye/oy listesi",
       "platform": "CityPlus",
-      "not": "Ana sitede yalnızca gündem ve komisyon raporları. CityPlus’ta ≥1000 karar, KARAR_METIN tam metin."
+      "not": "Ana sitede yalnızca gündem ve komisyon raporları. CityPlus’ta ≥1000 karar, KARAR_METIN tam metin. 02.12.2026: CityPlus sayfası tarayıcıda açılıp satırlara tıklanarak tam metin okunuyor (karar başına ~1 sn). Liste en fazla 1000 satır veriyor (Kadıköy'de 2019'a kadar); daha eskisi için tarih süzgeci denenecek.",
+      "ayarlar": {
+        "adres": "https://eybs.kadikoy.bel.tr/ebelediye?cid=cp0204"
+      }
     },
     {
       "kod": "istanbul-kagithane",
@@ -386,12 +392,15 @@
       "tur": "ilçe",
       "ad": "Maltepe Belediyesi",
       "site": "https://www.maltepe.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "cityplus",
       "kaynak": "https://ebys.maltepe.bel.tr/ebelediye?cid=cp0204",
       "bicim": "CityPlus e-Belediye (Beyaz Bilgisayar): liste + tam metin",
       "platform": "CityPlus",
-      "not": "Ana sitenin meclis kararları sayfası hata veriyor; CityPlus’ta ≥1000 karar."
+      "not": "Ana sitenin meclis kararları sayfası hata veriyor; CityPlus’ta ≥1000 karar. 02.12.2026: CityPlus sayfası tarayıcıda açılıp satırlara tıklanarak tam metin okunuyor (karar başına ~1 sn). Liste en fazla 1000 satır veriyor (Kadıköy'de 2019'a kadar); daha eskisi için tarih süzgeci denenecek.",
+      "ayarlar": {
+        "adres": "https://ebys.maltepe.bel.tr/ebelediye?cid=cp0204"
+      }
     },
     {
       "kod": "istanbul-pendik",
