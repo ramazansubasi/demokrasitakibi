@@ -13,7 +13,7 @@ permissions:
   id-token: write
 concurrency:
   group: pages
-  cancel-in-progress: true
+  cancel-in-progress: false  # uzun ilk toplama yeni bir push yüzünden yarıda kalmasın
 jobs:
   build:
     runs-on: ubuntu-latest
@@ -35,7 +35,8 @@ jobs:
       - name: İlk toplama (havuz yoksa)
         run: |
           if [ ! -f veri/kararlar.sqlite ]; then
-            python -m demokrasitakibi topla --hepsi --sinir 300 || true
+            # En fazla 20 dakika: site gecikmesin, kalanını gece toplaması tamamlar
+            timeout 1200 python -m demokrasitakibi topla --hepsi --sinir 300 || true
           fi
       - run: python -m demokrasitakibi site --cikti site
       - uses: actions/configure-pages@v5
