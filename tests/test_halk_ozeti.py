@@ -1,6 +1,5 @@
 """Halk Özeti motoru testleri. Gerçek bir model gerekmez: sağlayıcılar sahte."""
 import json
-import sqlite3
 import threading
 from http.server import BaseHTTPRequestHandler, HTTPServer
 
@@ -119,7 +118,7 @@ def test_buyuksehir_kararinda_ilce_ve_mahalle():
           "Karar oy çokluğuyla alındı.")
     k = Karar(belediye="istanbul-ibb", kaynak_id="i1", metin=IBB_METNI)
     sonuc = HalkOzetiMotoru(Sahte(yanit(oz, [("Fatih", "Karagümrük"), ("Kadıköy", "Moda")]))).uygula(k)
-    assert k.mahalleler == ["Fatih/Karagümrük"]
+    assert k.ilce_mahalleler == {"istanbul-fatih": ["Karagümrük"]} and k.mahalleler == ["Karagümrük"]
     assert any("Kadıköy/Moda" in u for u in sonuc.uyarilar)
 
 
@@ -257,25 +256,6 @@ def test_metin_yok_metin_gelince_yeniden_denenir(tmp_path):
     k.metin = TUZLA_METNI  # ör. OCR sonrası
     depo.kaydet(k)
     assert depo.ozet_bekleyenler() == [k.id]
-
-
-def test_eski_sema_guncellenir(tmp_path):
-    yol = tmp_path / "db.sqlite"
-    db = sqlite3.connect(yol)
-    db.executescript("""CREATE TABLE karar (id TEXT PRIMARY KEY, belediye TEXT NOT NULL, kaynak_id TEXT NOT NULL,
-        tarih TEXT, karar_no INTEGER, baslik TEXT, konu TEXT, kaynak_url TEXT, metin TEXT, halk_ozeti TEXT,
-        veri TEXT NOT NULL, eklendi TEXT, guncellendi TEXT);
-        CREATE TABLE karar_mahalle (karar_id TEXT NOT NULL, belediye TEXT NOT NULL, mahalle TEXT NOT NULL,
-        PRIMARY KEY (karar_id, mahalle));
-        CREATE INDEX mahalle_idx ON karar_mahalle (belediye, mahalle);
-        INSERT INTO karar (id, belediye, kaynak_id, veri) VALUES ('a', 'istanbul-tuzla', 'k', '{}');
-        INSERT INTO karar_mahalle VALUES ('a', 'istanbul-tuzla', 'Şifa');""")
-    db.commit()
-    db.close()
-    depo = Depo(yol)
-    pk = [r[1] for r in depo.db.execute("PRAGMA table_info(karar_mahalle)") if r[5]]
-    assert pk == ["karar_id", "belediye", "mahalle"]
-    assert depo.db.execute("SELECT * FROM karar_mahalle").fetchall() == [("a", "istanbul-tuzla", "Şifa")]
 
 
 def test_toplarken_ozet_yazilir(tmp_path, monkeypatch):

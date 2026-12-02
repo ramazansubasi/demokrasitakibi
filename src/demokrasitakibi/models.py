@@ -30,6 +30,8 @@ class Karar:
     metin: str = ""             # belgelerden çıkarılan tam metin
     # İlçe belediyesi kararlarında "Aydınlı"; büyükşehir kararlarında "Fatih/Karagümrük"
     mahalleler: list[str] = field(default_factory=list)
+    # Büyükşehir kararları için: ilçe belediye kodu → mahalleler (ör. {"istanbul-kadikoy": ["Moda"]})
+    ilce_mahalleler: dict[str, list[str]] = field(default_factory=dict)
     halk_ozeti: str = ""
     ozet_belirsiz: bool = False  # metinde somut yer adı yoktu; özet genel kaldı
     ozet_bilgi: dict = field(default_factory=dict)  # model, istem sürümü, tarih, uyarılar (ozet/motor.py)
@@ -40,6 +42,16 @@ class Karar:
         """Belediyeler arasında benzersiz, kararlı kimlik."""
         h = hashlib.sha1(self.kaynak_id.encode("utf-8")).hexdigest()[:12]
         return f"{self.belediye}:{h}"
+
+    def mahalle_satirlari(self) -> list[tuple[str, str, str]]:
+        """karar_mahalle tablosu için (karar_id, belediye, mahalle) satırları.
+
+        Büyükşehir kararında belediye sütunu mahallenin bağlı olduğu ilçe kodudur,
+        böylece bir mahallenin sayfası hem ilçe hem büyükşehir kararlarını bulur.
+        """
+        if self.ilce_mahalleler:
+            return [(self.id, ilce, m) for ilce, ms in self.ilce_mahalleler.items() for m in ms]
+        return [(self.id, self.belediye, m) for m in self.mahalleler]
 
     def to_dict(self) -> dict:
         d = asdict(self)

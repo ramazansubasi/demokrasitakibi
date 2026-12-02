@@ -3,6 +3,7 @@
     demokrasitakibi belediyeler              # kayıt defterini listeler
     demokrasitakibi topla istanbul-tuzla     # bir belediyenin kararlarını toplar
     demokrasitakibi topla --hepsi            # adaptörü olan tüm belediyeler
+    demokrasitakibi eslestir                 # havuzdaki kararların mahallelerini yeniden bulur
     demokrasitakibi ozet                     # havuzdaki karar sayıları
     demokrasitakibi topla istanbul-tuzla --halk-ozeti   # toplarken Halk Özeti de yaz
     demokrasitakibi ozetle                   # özeti olmayan kararlara Halk Özeti yaz
@@ -18,7 +19,7 @@ import sys
 
 from .depo import Depo
 from .kayit import belediyeler
-from .topla import topla
+from .topla import eslestir, topla
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -34,6 +35,7 @@ def main(argv: list[str] | None = None) -> int:
                    help="bilinen kararlarda durmadan kaynağın tamamını tara (eksik tamamlama)")
     t.add_argument("--halk-ozeti", action="store_true", help="yeni kararlara Halk Özeti de yaz (model gerekir)")
     _model_secenekleri(t)
+    alt.add_parser("eslestir", help="mahalle listeleri değişmese de tüm kararları yeniden eşleştir")
     alt.add_parser("ozet")
     o = alt.add_parser("ozetle", help="havuzdaki kararlara Halk Özeti yaz")
     o.add_argument("belediye", nargs="*", help="yalnızca bu belediyeler (boş: hepsi)")
@@ -64,6 +66,7 @@ def main(argv: list[str] | None = None) -> int:
         if not kodlar:
             p.error("belediye kodu verin ya da --hepsi kullanın")
         motor = _motor(a) if a.halk_ozeti else None
+        eslestir(depo)  # mahalle listeleri güncellendiyse eski kararlar da güncellenir
         hata = 0
         for kod in kodlar:
             try:
@@ -72,6 +75,9 @@ def main(argv: list[str] | None = None) -> int:
                 logging.error("%s: %s", kod, e)
                 hata += 1
         return 1 if hata == len(kodlar) else 0
+    if a.komut == "eslestir":
+        print(eslestir(depo, zorla=True), "karar yeniden eşleştirildi")
+        return 0
     if a.komut == "ozet":
         for kod, n in sorted(depo.sayim().items()):
             print(f"{kod:28} {n}")
