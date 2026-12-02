@@ -85,3 +85,48 @@ def test_varsayilan_bol_tek_karar():
     kayit = k()
     assert A("x", getir=lambda u: None, getir_metin=lambda u: "").bol(kayit, "metin") == [kayit]
     assert kayit.metin == "metin"
+
+
+def test_kararin_ozu_konu():
+    from demokrasitakibi.metin import konu_bul
+    assert konu_bul("KARARIN ÖZÜ: Emir ve Yasaklar Yönetmeliği . TEKLİF : Zabıta") == "Emir ve Yasaklar Yönetmeliği"
+
+
+def test_cityplus_satir_satir_okuma(tmp_path, monkeypatch):
+    import json
+    from demokrasitakibi.adapters import cityplus
+    from demokrasitakibi.depo import Depo
+    from demokrasitakibi.topla import topla
+
+    class SahteTarayici:
+        tiklanan = []
+
+        def __init__(self, adres):
+            self.acik = True
+
+        def satirlar(self):
+            yield "06.11.2026\t119\t1\t ", "oge119"
+            yield "başlık satırı", None
+            yield "06.11.2026\t118\t1\t ", "oge118"
+
+        def form(self, anahtar, oge):
+            self.tiklanan.append(oge)
+            if oge == "oge118":
+                return None  # yanıt gelmedi
+            govde = json.dumps({"meta": ["KARAR-KARAR_ID", "KARAR-KARAR_NO", "KARAR-KARAR_TARIH", "KARAR-KARAR_METIN"],
+                                "item": [["X1", "119", "06.11.2026", "<div><b>KARAR :</b> Kadıköy kararı</div>"]]})
+            return cityplus.form_coz(govde)
+
+        def kapat(self):
+            self.acik = False
+
+    monkeypatch.setattr(cityplus.CityPlusAdaptor, "tarayici_sinifi", SahteTarayici)
+    d = Depo(tmp_path / "k.sqlite")
+    a = cityplus.CityPlusAdaptor("istanbul-kadikoy", {"adres": "https://ornek/ebelediye"})
+    assert topla("istanbul-kadikoy", d, adaptor=a, onbellek=tmp_path) == {"yeni": 1, "atlandi": 0, "hata": 0}
+    k = d.getir(cityplus.Karar(belediye="istanbul-kadikoy", kaynak_id="06.11.2026/119").id)
+    assert (k.tarih, k.karar_no, k.metin, k.ham["karar_id"]) == ("2026-11-06", 119, "KARAR : Kadıköy kararı", "X1")
+    # yanıtı gelmeyen karar kaydedilmedi; ikinci çalıştırmada yalnızca o yeniden tıklanır
+    SahteTarayici.tiklanan.clear()
+    topla("istanbul-kadikoy", d, adaptor=a, onbellek=tmp_path)
+    assert SahteTarayici.tiklanan == ["oge118"]
