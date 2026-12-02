@@ -21,18 +21,11 @@ Mahallesi"); mahalle eşleştirmede ilçe de metinden çıkarılmalı (2. adım)
 """
 from __future__ import annotations
 
-import html
-import re
 from typing import Iterator
 
 from ..models import Karar
 from .base import Adaptor
-
-
-def html_metin(s: str) -> str:
-    s = re.sub(r"<\s*(br|/p|/li|/tr|/h\d)\s*/?>", "\n", s or "", flags=re.I)
-    s = html.unescape(re.sub(r"<[^>]+>", " ", s))
-    return "\n".join(re.sub(r"[^\S\n]+", " ", x).strip() for x in s.splitlines() if x.strip())
+from .ortak import html_metin
 
 
 # Kaynakta tarihi bilinmeyen kayıtlara konmuş yer tutucu tarihler

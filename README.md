@@ -8,7 +8,7 @@ Bağımsız bir çalışmadır. Resmî kayıt için her kararın belediyenin ken
 
 İlk pilot: **İstanbul** (İBB + 39 ilçe belediyesi). Yol haritası:
 
-1. **Kaynaklar ve toplayıcı** (sürüyor): ortak karar şeması, belediye başına adaptör yapısı, SQLite havuz. Çalışan adaptörler: İBB, Tuzla, Beşiktaş, Çatalca, Sultangazi. 39 ilçenin envanteri: [docs/istanbul-envanter.md](docs/istanbul-envanter.md)
+1. **Kaynaklar ve toplayıcı** (sürüyor): ortak karar şeması, belediye başına adaptör yapısı, SQLite havuz. Çalışan adaptörler (18): İBB, Adalar, Ataşehir, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Beşiktaş, Çatalca, Eyüpsultan, Fatih, Küçükçekmece, Sultanbeyli, Sultangazi, Şile, Şişli, Tuzla, Ümraniye. Taranmış PDF'ler Tesseract ile OCR'lanır (`apt install tesseract-ocr tesseract-ocr-tur`); toplu PDF'ler karar karar bölünür. 39 ilçenin envanteri: [docs/istanbul-envanter.md](docs/istanbul-envanter.md)
 2. **Mahalle eşleştirme**: resmi mahalle listeleri, karar–mahalle ilişkisi.
 3. **Yerel Halk Özeti motoru**: yerelde çalışan açık bir model (Ollama) ile sade dilde, kaynağa bağlı özet.
 4. **Açık yayın**: mahalleye göre arama yapılan web sayfası ve açık veri (JSON/CSV/SQLite).
