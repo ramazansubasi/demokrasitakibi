@@ -1,0 +1,50 @@
+"""Tüm belediyeler için ortak karar şeması.
+
+Her adaptör kendi kaynağını bu şemaya çevirir; sonraki adımlar (mahalle
+eşleştirme, Halk Özeti) yalnızca bu şemayı bilir.
+"""
+from __future__ import annotations
+
+from dataclasses import asdict, dataclass, field
+import hashlib
+
+
+@dataclass
+class Belge:
+    """Karara ekli bir dosya (çoğunlukla PDF)."""
+
+    url: str
+    dosya_adi: str = ""
+
+
+@dataclass
+class Karar:
+    belediye: str               # kayıt defterindeki kısa ad, ör. "istanbul-tuzla"
+    kaynak_id: str              # kaynağın kendi kimliği (API id'si, URL vb.)
+    baslik: str = ""
+    tarih: str | None = None    # YYYY-AA-GG
+    karar_no: int | None = None
+    konu: str = ""
+    kaynak_url: str = ""        # kararın yayınlandığı sayfa
+    belgeler: list[Belge] = field(default_factory=list)
+    metin: str = ""             # belgelerden çıkarılan tam metin
+    mahalleler: list[str] = field(default_factory=list)
+    halk_ozeti: str = ""
+    ham: dict = field(default_factory=dict)  # kaynağın döndürdüğü özgün kayıt
+
+    @property
+    def id(self) -> str:
+        """Belediyeler arasında benzersiz, kararlı kimlik."""
+        h = hashlib.sha1(self.kaynak_id.encode("utf-8")).hexdigest()[:12]
+        return f"{self.belediye}:{h}"
+
+    def to_dict(self) -> dict:
+        d = asdict(self)
+        d["id"] = self.id
+        return d
+
+    @classmethod
+    def from_dict(cls, d: dict) -> "Karar":
+        d = {k: v for k, v in d.items() if k != "id"}
+        d["belgeler"] = [Belge(**b) for b in d.get("belgeler", [])]
+        return cls(**d)
