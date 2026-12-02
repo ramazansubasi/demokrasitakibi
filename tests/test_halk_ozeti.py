@@ -131,6 +131,12 @@ def test_sayi_denetimi():
     assert denetim.uydurma_sayilar("5 yıllığına 750.000 TL", "5 yıl süreyle") == ["750.000"]
 
 
+def test_json_artigi_reddedilir():
+    bozuk = yanit(IYI_OZET + "”, “mahalleler”: [], “ilce” :")
+    sonuc = HalkOzetiMotoru(Sahte(bozuk, bozuk)).ozetle(tuzla_karari())
+    assert sonuc.durum == "reddedildi" and "JSON" in sonuc.uyarilar[0]
+
+
 def test_cumle_sayimi():
     assert len(denetim.cumleler(IYI_OZET)) == 2
     assert len(denetim.cumleler("Gül Sokağı'na 2.400 m²'lik park yapılacak.")) == 1
