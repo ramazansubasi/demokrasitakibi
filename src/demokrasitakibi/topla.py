@@ -6,22 +6,23 @@ yeni karara kaydedilmeden önce Halk Özeti yazılır.
 """
 from __future__ import annotations
 
+import hashlib
 import logging
+from importlib import resources
 from pathlib import Path
 
 from . import http
 from .adapters import ADAPTORLER
 from .depo import Depo
-from .kayit import belediyeler, mahalleler
-from .mahalle import mahalle_bul
+from .kayit import belediyeler, ilceler, mahalleler
+from .mahalle import ilce_mahalle_bul, mahalle_bul
+from .models import Karar
 from .metin import bosluk, karar_no_bul, konu_bul, norm, pdf_metni, tarih_bul
 
 log = logging.getLogger(__name__)
 
 
 def belge_indir(url: str, onbellek: Path) -> bytes:
-    import hashlib
-
     yol = onbellek / (hashlib.sha1(url.encode()).hexdigest() + ".pdf")
     if yol.exists() and yol.stat().st_size > 1000:
         return yol.read_bytes()
@@ -57,7 +58,7 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
         if not ad:
             raise SystemExit(f"{belediye_kodu} için henüz adaptör yok (durum: {bilgi['durum']})")
         adaptor = ADAPTORLER[ad](belediye_kodu, bilgi.get("ayarlar"))
-    mah = mahalleler(belediye_kodu)
+    mah, ilce_listesi = _mahalle_kaynagi(belediye_kodu)
     sonuc = {"yeni": 0, "atlandi": 0, "hata": 0}
     ardisik = 0
     for k in adaptor.kararlari_listele():
@@ -93,7 +94,7 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
                 p.karar_no = karar_no_bul(p.metin)
             # Son çare: kaynağın yayın tarihi (karar tarihinden birkaç gün sonra olabilir)
             p.tarih = p.tarih or tarih_bul(p.metin) or p.ham.get("yayin_tarihi")
-            p.mahalleler = mahalle_bul(p.metin, mah)
+            mahalleleri_ata(p, mah, ilce_listesi)
             if ozetleyici is not None:
                 try:
                     s = ozetleyici.uygula(p)
@@ -108,3 +109,56 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
         if sinir and sonuc["yeni"] >= sinir:
             break
     return sonuc
+
+
+# Eşleştirme kuralları değişince artırılır; mahalle listesi değişince de yeniden eşleştirilir
+ESLESTIRME_SURUMU = "2"
+
+
+def _mahalle_kaynagi(belediye_kodu: str):
+    bilgi = belediyeler()[belediye_kodu]
+    # Büyükşehir kararları ilçeleri de anar: mahalleler ilçe ilçe aranır
+    ilce_listesi = ilceler(bilgi["il"]) if bilgi.get("tur") == "büyükşehir" else None
+    return mahalleler(belediye_kodu), ilce_listesi
+
+
+def mahalleleri_ata(k: Karar, mah: list[str], ilce_listesi=None) -> None:
+    if ilce_listesi:
+        k.ilce_mahalleler = ilce_mahalle_bul(k.metin, ilce_listesi)
+        k.mahalleler = sorted({m for ms in k.ilce_mahalleler.values() for m in ms})
+    else:
+        k.ilce_mahalleler = {}
+        k.mahalleler = mahalle_bul(k.metin, mah)
+
+
+def _surum() -> str:
+    veri = resources.files(__package__).joinpath("data", "mahalleler.json").read_bytes()
+    return ESLESTIRME_SURUMU + ":" + hashlib.sha1(veri).hexdigest()[:12]
+
+
+def eslestir(depo: Depo, zorla: bool = False) -> int:
+    """Havuzdaki kararların mahallelerini yeniden bulur.
+
+    Mahalle listeleri ya da eşleştirme kuralları değiştiyse (veya `zorla`)
+    çalışır; önceden toplanmış kararlar yeniden indirilmeden güncellenir.
+    Dönen değer: yeniden eşleştirilen karar sayısı.
+    """
+    surum = _surum()
+    if not zorla and depo.ayar("eslestirme_surumu") == surum:
+        return 0
+    kaynaklar: dict[str, tuple] = {}
+    sayi = 0
+
+    def kararlar():
+        nonlocal sayi
+        for k in depo.kararlar():
+            if k.belediye not in kaynaklar:
+                kaynaklar[k.belediye] = _mahalle_kaynagi(k.belediye) if k.belediye in belediyeler() else ([], None)
+            mahalleleri_ata(k, *kaynaklar[k.belediye])
+            sayi += 1
+            yield k
+
+    depo.mahalleleri_yaz(kararlar())
+    depo.ayarla("eslestirme_surumu", surum)
+    log.info("%d kararın mahalleleri yeniden eşleştirildi", sayi)
+    return sayi

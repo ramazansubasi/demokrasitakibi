@@ -22,7 +22,7 @@ from dataclasses import dataclass, field
 from datetime import datetime, timezone
 
 from ..kayit import belediyeler, ilceler, mahalleler
-from ..metin import metin_parmak_izi
+from ..metin import kucuk, metin_parmak_izi
 from ..models import Karar
 from . import denetim, istem
 from .saglayici import Saglayici, SaglayiciHatasi
@@ -36,7 +36,9 @@ EN_AZ_METIN = 40  # bundan kısa metinden özet yazılmaz
 class OzetSonucu:
     durum: str                      # tamam | uyarili | metin_yok | reddedildi | hata
     ozet: str = ""
-    mahalleler: list[str] = field(default_factory=list)   # "Aydınlı" ya da büyükşehirde "Fatih/Karagümrük"
+    mahalleler: list[str] = field(default_factory=list)   # doğrulanmış mahalle adları
+    # Büyükşehir kararlarında ilçe belediye kodu → mahalleler (Karar.ilce_mahalleler ile aynı biçim)
+    ilce_mahalleler: dict[str, list[str]] = field(default_factory=dict)
     belirsiz: bool = False
     uyarilar: list[str] = field(default_factory=list)
     saglayici: str = ""
@@ -64,10 +66,12 @@ class HalkOzetiMotoru:
             raise ValueError("JSON nesnesi değil")
         return d
 
-    def _mahalleleri_dogrula(self, k: Karar, bel: dict, onerilen: list) -> tuple[list[str], list[str]]:
-        kabul, uyari = [], []
+    def _mahalleleri_dogrula(self, k: Karar, bel: dict, onerilen: list
+                             ) -> tuple[list[str], dict[str, list[str]], list[str]]:
+        kabul, ilce_kabul, uyari = [], {}, []
         buyuksehir = bel.get("tur") == "büyükşehir"
-        il_ilceleri = ilceler(bel.get("il")) if buyuksehir else {}
+        il_ilceleri = ({kucuk(ad): kod for kod, (adlar, _) in ilceler(bel.get("il")).items() for ad in adlar}
+                       if buyuksehir else {})
         for m in onerilen if isinstance(onerilen, list) else []:
             if isinstance(m, str):
                 m = {"ilce": "", "mahalle": m}
@@ -81,7 +85,8 @@ class HalkOzetiMotoru:
                     continue
                 dogru = denetim.mahalle_dogrula(ad, k.metin, mahalleler(kod))
                 if dogru:
-                    kabul.append(f"{belediyeler()[kod]['ilce']}/{dogru}")
+                    kabul.append(dogru)
+                    ilce_kabul.setdefault(kod, set()).add(dogru)
                 else:
                     uyari.append(f"metinde bulunmayan mahalle atlandı: {m.get('ilce')}/{ad}")
             else:
@@ -90,7 +95,7 @@ class HalkOzetiMotoru:
                     kabul.append(dogru)
                 else:
                     uyari.append(f"metinde bulunmayan mahalle atlandı: {ad}")
-        return sorted(set(kabul)), uyari
+        return sorted(set(kabul)), {kod: sorted(v) for kod, v in sorted(ilce_kabul.items())}, uyari
 
     def _denetle(self, d: dict, kaynak: str) -> tuple[list[str], list[str]]:
         """(ağır sorunlar, hafif sorunlar). Ağır sorun varsa özet kaydedilmez."""
@@ -125,7 +130,11 @@ class HalkOzetiMotoru:
             return temel
         # Kararın künyesi (tarih, numara) özette geçebilir; sayı denetimine eklenir
         kunye = " ".join(str(x) for x in (k.tarih, k.karar_no, k.baslik) if x)
-        aday = list(k.mahalleler)
+        if k.ilce_mahalleler:
+            bel_ad = {kod: b.get("ilce") or kod for kod, b in belediyeler().items()}
+            aday = [f"{bel_ad.get(kod, kod)}/{m}" for kod, ms in k.ilce_mahalleler.items() for m in ms]
+        else:
+            aday = list(k.mahalleler)
         bilinen = mahalleler(k.belediye)
         duzeltme: list[str] | None = None
         son: OzetSonucu | None = None
@@ -143,11 +152,12 @@ class HalkOzetiMotoru:
                 agir, hafif, d = [f"yanıt geçerli JSON değil ({e})"], [], {}
             else:
                 agir, hafif = self._denetle(d, kaynak + "\n" + kunye)
-            mah, mah_uyari = self._mahalleleri_dogrula(k, bel, d.get("mahalleler", []))
+            mah, ilce_mah, mah_uyari = self._mahalleleri_dogrula(k, bel, d.get("mahalleler", []))
             son = OzetSonucu(
                 durum="reddedildi" if agir else ("uyarili" if hafif or mah_uyari else "tamam"),
                 ozet=re.sub(r"\s+", " ", str(d.get("ozet", ""))).strip() if not agir else "",
                 mahalleler=mah,
+                ilce_mahalleler=ilce_mah,
                 belirsiz=bool(d.get("ozet_belirsiz")),
                 uyarilar=agir + hafif + mah_uyari,
                 saglayici=self.saglayici.ad,  # zincirde yanıtı veren sağlayıcı
@@ -179,11 +189,19 @@ class HalkOzetiMotoru:
             # Model metinde doğrulanmış bir liste verdiyse o esas alınır (ör. başvuru sahibinin
             # adresi gibi tesadüfen geçen mahalleler elenir). Boş liste verdiyse kalıpla
             # bulunanlar korunur: küçük modelin atlaması bir mahalleyi kaybettirmesin.
-            if s.mahalleler:
-                elenen = sorted(set(k.mahalleler) - set(s.mahalleler))
-                if elenen:
-                    bilgi["elenen_adaylar"] = elenen
+            if s.ilce_mahalleler:
+                once = {(i, m) for i, ms in k.ilce_mahalleler.items() for m in ms}
+                sonra = {(i, m) for i, ms in s.ilce_mahalleler.items() for m in ms}
+                elenen = sorted(f"{i}/{m}" for i, m in once - sonra)
+                k.ilce_mahalleler = s.ilce_mahalleler
                 k.mahalleler = s.mahalleler
+            elif s.mahalleler:
+                elenen = sorted(set(k.mahalleler) - set(s.mahalleler))
+                k.mahalleler = s.mahalleler
+            else:
+                elenen = []
+            if elenen:
+                bilgi["elenen_adaylar"] = elenen
         return s
 
 

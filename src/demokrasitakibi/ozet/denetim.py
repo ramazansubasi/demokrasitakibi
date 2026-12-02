@@ -82,7 +82,7 @@ def mahalle_dogrula(mahalle: str, metin: str, bilinen: list[str]) -> str | None:
 
 
 def ilce_dogrula(ilce: str, metin: str, ilceler: dict[str, str]) -> str | None:
-    """İlçe adını kayıt defterindeki koda çevirir; ad metinde geçmiyorsa None."""
+    """İlçe adını (ilceler: küçük harfli ad → kod) koda çevirir; ad metinde geçmiyorsa None."""
     k = kucuk(ilce.strip()).removesuffix(" ilçesi").strip()
     if k not in ilceler:
         return None

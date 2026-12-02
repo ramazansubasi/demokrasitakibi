@@ -16,14 +16,13 @@ def belediyeler() -> dict[str, dict]:
 
 
 @cache
-def ilceler(il: str | None) -> dict[str, str]:
-    """Bir ilin ilçe belediyeleri: küçük harfli ilçe adı → belediye kodu."""
-    from .metin import kucuk
-
-    return {kucuk(b["ilce"]): b["kod"] for b in belediyeler().values()
-            if b.get("il") == il and b.get("ilce")}
+def mahalleler(belediye: str) -> list[str]:
+    return _yukle("mahalleler.json").get(belediye, [])
 
 
 @cache
-def mahalleler(belediye: str) -> list[str]:
-    return _yukle("mahalleler.json").get(belediye, [])
+def ilceler(il: str) -> dict[str, tuple[list[str], list[str]]]:
+    """İldeki ilçe belediyeleri: kod → (ilçenin adları, mahalle listesi)."""
+    from .mahalle import ESKI_ILCE_ADLARI
+    return {b["kod"]: ([b["ilce"], *ESKI_ILCE_ADLARI.get(b["ilce"], [])], mahalleler(b["kod"]))
+            for b in belediyeler().values() if b.get("il") == il and b.get("tur") == "ilçe"}

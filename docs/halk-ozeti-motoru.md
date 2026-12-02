@@ -92,7 +92,7 @@ Tesseract yoksa bu kararlar havuza yine girer, özetleri `metin_yok` olarak işa
    - Sorun bulunursa model sorunların listesiyle bir kez daha çağrılır.
    - Sayı uydurması düzelmezse özet **kaydedilmez** (`reddedildi`); bir sonraki `ozetle` çalıştırmasında yeniden denenir.
 4. **Mahalleler**: Model yalnızca karar metninde "X Mahallesi / X Mah." olarak geçen mahalleleri ekleyebilir; ilçenin resmi listesi varsa ad listede de olmalı. Model doğrulanmış bir liste verirse esas alınır (başvuru sahibinin adresi gibi tesadüfen geçen mahalleler elenir ve `elenen_adaylar` olarak kaydedilir); boş verirse kalıpla bulunanlar korunur.
-5. **Büyükşehir kararları**: İBB kararları ilçe + mahalle adlarıyla gelir ("Fatih İlçesi, Karagümrük Mahallesi"). Model ilçeyi de verir, ilçe metinde geçmeli ve kayıt defterinde bulunmalı. Karar, `Fatih/Karagümrük` olarak kaydedilir ve `karar_mahalle` tablosunda **ilçe belediyesinin** (`istanbul-fatih`) mahallesine bağlanır; böylece mahalle sayfası hem ilçe hem büyükşehir kararlarını gösterir.
+5. **Büyükşehir kararları**: İBB kararları ilçe + mahalle adlarıyla gelir ("Fatih İlçesi, Karagümrük Mahallesi"). Toplayıcı önce ilçeyi, sonra o ilçenin mahallelerini kalıpla bulur (`Karar.ilce_mahalleler`). Model ilçeyi de verir; ilçe metinde geçmeli ve kayıt defterinde bulunmalı, mahalle de o ilçenin resmi listesinde olmalı. Sonuç `ilce_mahalleler` olarak yazılır ve `karar_mahalle` tablosunda **ilçe belediyesinin** (`istanbul-fatih`) mahallesine bağlanır; böylece mahalle sayfası hem ilçe hem büyükşehir kararlarını gösterir.
 
 ## Havuzda nerede
 
