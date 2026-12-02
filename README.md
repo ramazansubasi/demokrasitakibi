@@ -1,1 +1,63 @@
 # demokrasitakibi
+
+Türkiye'deki il ve ilçe belediyelerinin yayımladığı **belediye meclis kararlarını** tek bir açık havuzda toplayan, her kararın hangi **mahalleleri** etkilediğini çıkaran ve kararlara herkesin anlayabileceği bir **Halk Özeti** ekleyen açık kaynak proje.
+
+Bağımsız bir çalışmadır. Resmî kayıt için her kararın belediyenin kendi sitesindeki belgesi esas alınır; her kayıt kaynağına bağlantı verir.
+
+## Durum
+
+İlk pilot: **İstanbul** (İBB + 39 ilçe belediyesi). Yol haritası:
+
+1. **Kaynaklar ve toplayıcı** (sürüyor): ortak karar şeması, belediye başına adaptör yapısı, SQLite havuz. Tuzla adaptörü çalışıyor, İBB adaptörü canlı doğrulama bekliyor. Envanter: [docs/istanbul-envanter.md](docs/istanbul-envanter.md)
+2. **Mahalle eşleştirme**: resmi mahalle listeleri, karar–mahalle ilişkisi.
+3. **Yerel Halk Özeti motoru**: yerelde çalışan açık bir model (Ollama) ile sade dilde, kaynağa bağlı özet.
+4. **Açık yayın**: mahalleye göre arama yapılan web sayfası ve açık veri (JSON/CSV/SQLite).
+
+## Kurulum
+
+Python 3.11+:
+
+```
+pip install -e ".[dev]"
+pytest
+```
+
+## Kullanım
+
+```
+python -m demokrasitakibi belediyeler            # kayıt defteri ve adaptör durumu
+python -m demokrasitakibi topla istanbul-tuzla   # bir belediyenin kararlarını havuza ekler
+python -m demokrasitakibi topla --hepsi          # adaptörü olan tüm belediyeler
+python -m demokrasitakibi ozet                   # havuzdaki karar sayıları
+```
+
+Havuz `veri/kararlar.sqlite` dosyasıdır; indirilen belgeler `cache/` altında tutulur. Toplama her çalıştırmada yalnızca havuzda olmayan kararları işler. `.github/workflows/topla.yml` bunu her gün GitHub Actions'ta çalıştırır.
+
+## Yapı
+
+| Yol | İçerik |
+|---|---|
+| `src/demokrasitakibi/models.py` | Ortak `Karar` şeması |
+| `src/demokrasitakibi/adapters/` | Belediye adaptörleri (her kaynak için bir tane) |
+| `src/demokrasitakibi/data/belediyeler.json` | Belediye kayıt defteri: site, adaptör, durum |
+| `src/demokrasitakibi/data/mahalleler.json` | İlçe başına mahalle listeleri |
+| `src/demokrasitakibi/mahalle.py` | Metinden mahalle çıkarma |
+| `src/demokrasitakibi/depo.py` | SQLite havuz: `karar` ve `karar_mahalle` tabloları |
+| `src/demokrasitakibi/topla.py` | Toplama hattı: listele → indir → metin → mahalle → kaydet |
+
+## Yeni belediye eklemek
+
+1. `adapters/` altında `Adaptor` sınıfından türeyen bir sınıf yazın (`kararlari_listele` metodu `Karar` nesneleri döndürür).
+2. `adapters/__init__.py` içindeki `ADAPTORLER` sözlüğüne ekleyin.
+3. `data/belediyeler.json` içinde belediyenin `adaptor` alanını doldurun, `durum` alanını güncelleyin.
+4. Sahte yanıtla bir test ekleyin (`tests/test_adaptorler.py` örneklerine bakın).
+
+Aynı yazılım altyapısını kullanan belediyeler aynı adaptörü `ayarlar` alanıyla paylaşabilir.
+
+## Kökeni
+
+Bu proje, yalnızca Tuzla için yapılmış [demokrasitakip](https://github.com/ramazansubasi/demokrasitakip) denemesinin genelleştirilmiş halidir. Tuzla API'si, PDF okuma ve mahalle kalıpları oradan taşındı.
+
+## Lisans
+
+MIT. Bkz. [LICENSE](LICENSE).
