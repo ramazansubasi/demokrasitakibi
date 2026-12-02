@@ -11,7 +11,17 @@ from pathlib import Path
 
 from .models import Karar
 
-SEMA = """
+KARAR_MAHALLE = """
+CREATE TABLE IF NOT EXISTS karar_mahalle (
+    karar_id  TEXT NOT NULL REFERENCES karar(id) ON DELETE CASCADE,
+    belediye  TEXT NOT NULL,
+    mahalle   TEXT NOT NULL,
+    PRIMARY KEY (karar_id, belediye, mahalle)
+);
+CREATE INDEX IF NOT EXISTS mahalle_idx ON karar_mahalle (belediye, mahalle);
+"""
+
+SEMA = KARAR_MAHALLE + """
 CREATE TABLE IF NOT EXISTS karar (
     id          TEXT PRIMARY KEY,
     belediye    TEXT NOT NULL,
@@ -29,14 +39,6 @@ CREATE TABLE IF NOT EXISTS karar (
 );
 CREATE INDEX IF NOT EXISTS karar_belediye_tarih ON karar (belediye, tarih);
 
-CREATE TABLE IF NOT EXISTS karar_mahalle (
-    karar_id  TEXT NOT NULL REFERENCES karar(id) ON DELETE CASCADE,
-    belediye  TEXT NOT NULL,
-    mahalle   TEXT NOT NULL,
-    PRIMARY KEY (karar_id, mahalle)
-);
-CREATE INDEX IF NOT EXISTS mahalle_idx ON karar_mahalle (belediye, mahalle);
-
 -- Birçok karar içeren toplu belgeler (aylık PDF vb.): bölünüp işlendiğinde kaydedilir
 CREATE TABLE IF NOT EXISTS islenen (
     belediye  TEXT NOT NULL,
@@ -44,6 +46,8 @@ CREATE TABLE IF NOT EXISTS islenen (
     tarih     TEXT DEFAULT (datetime('now')),
     PRIMARY KEY (belediye, kaynak_id)
 );
+
+CREATE TABLE IF NOT EXISTS ayar (anahtar TEXT PRIMARY KEY, deger TEXT);
 """
 
 
@@ -77,8 +81,8 @@ class Depo:
                  k.halk_ozeti, json.dumps(k.to_dict(), ensure_ascii=False)),
             )
             self.db.execute("DELETE FROM karar_mahalle WHERE karar_id = ?", (k.id,))
-            self.db.executemany("INSERT INTO karar_mahalle VALUES (?,?,?)",
-                                [(k.id, k.belediye, m) for m in k.mahalleler])
+            self.db.executemany("INSERT OR IGNORE INTO karar_mahalle VALUES (?,?,?)",
+                                k.mahalle_satirlari())
 
     def getir(self, karar_id: str) -> Karar | None:
         r = self.db.execute("SELECT veri FROM karar WHERE id = ?", (karar_id,)).fetchone()
@@ -89,6 +93,36 @@ class Depo:
             """SELECT k.veri FROM karar k JOIN karar_mahalle m ON m.karar_id = k.id
                WHERE m.belediye = ? AND m.mahalle = ? ORDER BY k.tarih DESC""", (belediye, mahalle))
         return [Karar.from_dict(json.loads(r[0])) for r in rows]
+
+    def kararlar(self, belediye: str | None = None):
+        q = "SELECT veri FROM karar" + (" WHERE belediye = ?" if belediye else "")
+        for (v,) in self.db.execute(q, (belediye,) if belediye else ()).fetchall():
+            yield Karar.from_dict(json.loads(v))
+
+    def ayar(self, anahtar: str) -> str | None:
+        r = self.db.execute("SELECT deger FROM ayar WHERE anahtar = ?", (anahtar,)).fetchone()
+        return r[0] if r else None
+
+    def ayarla(self, anahtar: str, deger: str) -> None:
+        with self.db:
+            self.db.execute("INSERT OR REPLACE INTO ayar VALUES (?, ?)", (anahtar, deger))
+
+    def mahalleleri_yaz(self, kararlar) -> None:
+        """Yalnızca mahalle ilişkilerini yeniden yazar (liste güncellenince).
+
+        karar_mahalle tablosu da yeniden kurulur; eski veritabanlarında birincil
+        anahtar (karar_id, mahalle) idi, büyükşehir kararlarında aynı adlı iki ilçe
+        mahallesi için belediye de anahtara katıldı.
+        """
+        with self.db:
+            self.db.execute("DROP TABLE IF EXISTS karar_mahalle")
+            for ifade in KARAR_MAHALLE.split(";"):
+                if ifade.strip():
+                    self.db.execute(ifade)
+            for k in kararlar:
+                self.db.execute("UPDATE karar SET veri = ? WHERE id = ?",
+                                (json.dumps(k.to_dict(), ensure_ascii=False), k.id))
+                self.db.executemany("INSERT OR IGNORE INTO karar_mahalle VALUES (?,?,?)", k.mahalle_satirlari())
 
     def sayim(self) -> dict[str, int]:
         return dict(self.db.execute("SELECT belediye, COUNT(*) FROM karar GROUP BY belediye"))

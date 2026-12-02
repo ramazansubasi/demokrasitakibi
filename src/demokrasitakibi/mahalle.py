@@ -60,3 +60,45 @@ def mahalle_bul(metin: str, adlar: list[str]) -> list[str]:
             if k in sozluk:
                 bulunan.add(sozluk[k])
     return sorted(bulunan)
+
+
+# Kararlarda hâlâ geçen eski ilçe adları
+ESKI_ILCE_ADLARI = {"Eyüpsultan": ["Eyüp"]}
+_ILCE_DEGIL = r"(?!\s*(?:" + _MAHW + r"|sultan\b|caddesi|cad\.|sokağı|sok\.|camii))"
+
+
+def ilce_mahalle_bul(metin: str, ilceler: dict[str, tuple[list[str], list[str]]]) -> dict[str, list[str]]:
+    """Büyükşehir kararlarında ilçe ve mahalleyi birlikte bulur.
+
+    `ilceler`: ilçe belediye kodu → (ilçenin adları, mahalle listesi).
+    Önce metinde ilçe olarak anılan yerler bulunur ("Kadıköy İlçesi", "Çekmeköy,
+    Merkez Mahallesi"; "Fatih Mahallesi" ilçe sayılmaz). Sonra yalnızca bu
+    ilçelerin mahalleleri aranır. Aynı mahalle adı birden çok anılan ilçede
+    varsa ("Fatih", "Cumhuriyet"), metinde ona en yakın anılan ilçeye yazılır.
+    Dönen değer: ilçe kodu → mahalleler.
+    """
+    if not metin:
+        return {}
+    L = re.sub(r"\s+", " ", kucuk(metin))
+    anilan: dict[str, list[int]] = {}
+    for kod, (adlar, mah) in ilceler.items():
+        if not mah:
+            continue
+        for ad in adlar:
+            rx = _B + r"\s*".join(re.escape(kucuk(x)) for x in ad.split()) + _E + _ILCE_DEGIL
+            anilan.setdefault(kod, []).extend(m.start() for m in re.finditer(rx, L))
+    anilan = {k: v for k, v in anilan.items() if v}
+    adaylar: dict[str, list[tuple[str, int]]] = {}  # mahalle anahtarı → [(ilçe, uzaklık)]
+    for kod, yerler in anilan.items():
+        for m in mahalle_bul(metin, ilceler[kod][1]):
+            rx = _B + r"\s*-?\s*".join(re.escape(kucuk(x)) for x in m.split()) + _E
+            konumlar = [x.start() for x in re.finditer(rx, L)] or [0]
+            uzaklik = min(abs(a - b) for a in konumlar for b in yerler)
+            adaylar.setdefault(_anahtar(m) + "\0" + m, []).append((kod, uzaklik))
+    sonuc: dict[str, list[str]] = {}
+    for anahtar, liste in adaylar.items():
+        en_yakin = min(u for _, u in liste)
+        for kod, u in liste:
+            if u == en_yakin:
+                sonuc.setdefault(kod, []).append(anahtar.split("\0", 1)[1])
+    return {k: sorted(v) for k, v in sorted(sonuc.items())}

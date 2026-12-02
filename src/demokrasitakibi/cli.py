@@ -3,6 +3,7 @@
     demokrasitakibi belediyeler              # kayıt defterini listeler
     demokrasitakibi topla istanbul-tuzla     # bir belediyenin kararlarını toplar
     demokrasitakibi topla --hepsi            # adaptörü olan tüm belediyeler
+    demokrasitakibi eslestir                 # havuzdaki kararların mahallelerini yeniden bulur
     demokrasitakibi ozet                     # havuzdaki karar sayıları
     demokrasitakibi site --cikti site        # statik site için JSON üretir
 """
@@ -14,7 +15,7 @@ import sys
 
 from .depo import Depo
 from .kayit import belediyeler
-from .topla import topla
+from .topla import eslestir, topla
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -28,6 +29,7 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("--sinir", type=int, help="en fazla bu kadar yeni karar işle (deneme için)")
     t.add_argument("--tam", action="store_true",
                    help="bilinen kararlarda durmadan kaynağın tamamını tara (eksik tamamlama)")
+    alt.add_parser("eslestir", help="mahalle listeleri değişmese de tüm kararları yeniden eşleştir")
     alt.add_parser("ozet")
     s = alt.add_parser("site")
     s.add_argument("--cikti", default="site")
@@ -48,6 +50,7 @@ def main(argv: list[str] | None = None) -> int:
         kodlar = [k for k, b in belediyeler().items() if b.get("adaptor")] if a.hepsi else a.belediye
         if not kodlar:
             p.error("belediye kodu verin ya da --hepsi kullanın")
+        eslestir(depo)  # mahalle listeleri güncellendiyse eski kararlar da güncellenir
         hata = 0
         for kod in kodlar:
             try:
@@ -56,6 +59,9 @@ def main(argv: list[str] | None = None) -> int:
                 logging.error("%s: %s", kod, e)
                 hata += 1
         return 1 if hata == len(kodlar) else 0
+    if a.komut == "eslestir":
+        print(eslestir(depo, zorla=True), "karar yeniden eşleştirildi")
+        return 0
     if a.komut == "ozet":
         for kod, n in sorted(depo.sayim().items()):
             print(f"{kod:28} {n}")
