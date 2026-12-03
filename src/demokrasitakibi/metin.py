@@ -63,6 +63,11 @@ def pdf_metni(veri: bytes, ocr: bool | None = None, zorla: bool = False, psm: in
     # Bazı belediyeler (ör. Kağıthane) kararı PDF yerine taranmış JPEG/PNG olarak koyar.
     if veri[:3] == b"\xff\xd8\xff" or veri[:8] == b"\x89PNG\r\n\x1a\n":
         return goruntu_ocr(veri, psm=psm) if ocr else ""
+    # Word belgeleri (Bayrampaşa) ve arşivler (Pendik: ay başına RAR/ZIP, içinde karar başına PDF)
+    if veri[:4] == b"PK\x03\x04":
+        return zip_metni(veri, ocr)
+    if veri[:4] == b"Rar!":
+        return rar_metni(veri, ocr)
     parcalar = []
     with pymupdf.open(stream=veri, filetype="pdf") as doc:
         for sayfa in doc:
@@ -71,6 +76,95 @@ def pdf_metni(veri: bytes, ocr: bool | None = None, zorla: bool = False, psm: in
                 t = sayfa_ocr(sayfa, psm=psm)
             parcalar.append(t)
     return "\n".join(parcalar)
+
+
+# Arşivdeki her dosyanın metni bu başlıkla başlar; adaptörler dosya adından karar no/konu okur.
+DOSYA_BASLIGI = "[[DOSYA: {}]]"
+DOSYA_DESENI = r"\[\[DOSYA: (?P<dosya>[^\]]+)\]\]"
+_BELGE_UZANTILARI = (".pdf", ".docx", ".jpg", ".jpeg", ".png", ".zip", ".rar")
+
+
+def docx_metni(veri: bytes) -> str:
+    """Word (.docx) belgesinin paragraf ve tablo hücrelerini satır satır döndürür."""
+    import html
+    import io
+    import zipfile
+
+    with zipfile.ZipFile(io.BytesIO(veri)) as z:
+        x = z.read("word/document.xml").decode("utf-8", errors="replace")
+    x = re.sub(r"<w:tab/>", "\t", x)
+    x = re.sub(r"</w:p>|<w:br/>", "\n", x)
+    return html.unescape(re.sub(r"<[^>]+>", "", x))
+
+
+def _arsiv_dosyalari(dosyalar: list[tuple[str, bytes]], ocr: bool) -> str:
+    parcalar = []
+    for ad, icerik in sorted(dosyalar, key=lambda x: _dogal_sira(x[0])):
+        if not ad.lower().endswith(_BELGE_UZANTILARI) or not icerik:
+            continue
+        try:
+            t = pdf_metni(icerik, ocr)
+        except Exception:  # bozuk ya da tanınmayan dosya: arşivin geri kalanı okunsun
+            continue
+        parcalar.append(DOSYA_BASLIGI.format(ad.replace("\\", "/").rsplit("/", 1)[-1]) + "\n" + t)
+    return "\n".join(parcalar)
+
+
+def _dogal_sira(ad: str):
+    return [int(p) if p.isdigit() else p.lower() for p in re.split(r"(\d+)", ad)]
+
+
+def _zip_adi(info) -> str:
+    # Windows'ta sıkıştırılmış Türkçe adlar UTF-8 bayrağı olmadan cp857 ile yazılır
+    if info.flag_bits & 0x800:
+        return info.filename
+    try:
+        return info.filename.encode("cp437").decode("cp857")
+    except (UnicodeEncodeError, UnicodeDecodeError):
+        return info.filename
+
+
+def zip_metni(veri: bytes, ocr: bool) -> str:
+    """.docx ise Word metni, değilse arşivdeki belgelerin metni (dosya başlıklarıyla)."""
+    import io
+    import zipfile
+
+    with zipfile.ZipFile(io.BytesIO(veri)) as z:
+        if "word/document.xml" in z.namelist():
+            return docx_metni(veri)
+        dosyalar = [(_zip_adi(i), z.read(i)) for i in z.infolist() if not i.is_dir()]
+    return _arsiv_dosyalari(dosyalar, ocr)
+
+
+def rar_programi() -> str | None:
+    """RAR açabilen libarchive `bsdtar` (Linux: libarchive-tools; Windows 10+ `tar` budur)."""
+    import shutil
+    import sys
+
+    if shutil.which("bsdtar"):
+        return shutil.which("bsdtar")
+    if sys.platform == "win32":
+        return shutil.which("tar")
+    return None
+
+
+def rar_metni(veri: bytes, ocr: bool) -> str:
+    import subprocess
+    import tempfile
+    from pathlib import Path
+
+    prog = rar_programi()
+    if prog is None:
+        raise RuntimeError("RAR açmak için bsdtar gerekli (apt install libarchive-tools)")
+    with tempfile.TemporaryDirectory() as d:
+        arsiv = Path(d) / "a.rar"
+        arsiv.write_bytes(veri)
+        hedef = Path(d) / "x"
+        hedef.mkdir()
+        subprocess.run([prog, "-xf", str(arsiv), "-C", str(hedef)], check=True,
+                       capture_output=True, timeout=600)
+        dosyalar = [(str(p.relative_to(hedef)), p.read_bytes()) for p in hedef.rglob("*") if p.is_file()]
+    return _arsiv_dosyalari(dosyalar, ocr)
 
 
 _AYLAR = {"ocak": 1, "şubat": 2, "mart": 3, "nisan": 4, "mayıs": 5, "haziran": 6, "temmuz": 7,

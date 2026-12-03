@@ -12,10 +12,11 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 
 | Durum | Sayı | Belediyeler |
 |---|---|---|
-| çalışıyor | 30 | İBB, Adalar, Ataşehir, Avcılar, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Beşiktaş, Beylikdüzü, Büyükçekmece, Çatalca, Çekmeköy, Esenyurt, Eyüpsultan, Fatih, Güngören, Kadıköy, Kağıthane, Kartal, Küçükçekmece, Maltepe, Sarıyer, Sultanbeyli, Sultangazi, Şile, Şişli, Tuzla, Ümraniye, Üsküdar |
-| incelendi | 1 | Arnavutköy (reCAPTCHA: otomatik toplanmaz) |
-| yayımlamıyor | 3 | Beyoğlu, Beykoz, Silivri (ana sitedeki "kararlar" aslında gündem) |
-| erişilemedi | 6 | Pendik, Zeytinburnu, Sancaktepe, Esenler, Gaziosmanpaşa (coğrafi engel), Bayrampaşa (veri merkezi ağı engeli) |
+| çalışıyor | 33 | İBB, Adalar, Ataşehir, Avcılar, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Beşiktaş, Beylikdüzü, Büyükçekmece, Çatalca, Çekmeköy, Esenler\*, Esenyurt, Eyüpsultan, Fatih, Güngören, Kadıköy, Kağıthane, Kartal, Küçükçekmece, Maltepe, Pendik\*, Sarıyer, Sultanbeyli, Sultangazi, Şile, Şişli, Tuzla, Ümraniye, Üsküdar, Zeytinburnu\* |
+| incelendi | 2 | Arnavutköy (reCAPTCHA: otomatik toplanmaz), Bayrampaşa (Python istemcisine 403) |
+| yayımlamıyor | 5 | Beyoğlu, Beykoz, Gaziosmanpaşa (yalnızca gündem), Sancaktepe, Silivri (ana sitedeki "kararlar" aslında gündem) |
+
+\* Yalnızca Türkiye IP'sinden açılıyor; Türkiye'deki self-hosted runner'da toplanıyor ([self-hosted-runner.md](self-hosted-runner.md)).
 
 ## Ortak altyapılar (bir adaptör birden çok belediye)
 
@@ -74,8 +75,12 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 | Esenyurt | [e-belediye](https://ebelediye.esenyurt.bel.tr/MeclisEncumenKararlari/Index/) | ASP.NET form → tablo (no, tarih, konu, kısa metin) | yalnızca Kasım 2026 (sistem yeni) | çalışıyor (`esenyurt_form`) |
 | Çekmeköy | [Kararlar Takip Sistemi](https://webportal.cekmekoy.bel.tr/engine/index.php?param=kararlar) | Saysis portalı: tarayıcıda MECLİS + yıl + ay formu → tablo (no, tarih, özet) + karar PDF'i | en az 2012–2026 | çalışıyor (`cekmekoy_saysis`) |
 | Arnavutköy | [e-hizmetler](https://e-hizmetler.arnavutkoy.bel.tr/meclisencumenkararlari) | yıl/ay formu → API; her sorguda reCAPTCHA | 1990'lara kadar | incelendi (CAPTCHA yüzünden otomatik toplanamaz) |
-| Bayrampaşa | [ana sayfa](https://www.bayrampasa.bel.tr) | Cloudflare 1005: veri merkezi ağları engelli | | erişilemedi |
-| Pendik, Zeytinburnu, Sancaktepe, Esenler, Gaziosmanpaşa | | yalnızca Türkiye'den açılıyor | | erişilemedi |
+| Pendik | [meclis-kararlari](https://www.pendik.bel.tr/tr/meclis-kararlari) | ay başına RAR/ZIP, içinde karar başına PDF (dosya adı: no + konu) | 191 arşiv, 2007–2026 | çalışıyor (`pendik_arsiv`, Türkiye IP) |
+| Zeytinburnu | [meclis-kararlari](https://zeytinburnu.istanbul/zeytinburnu-kurumsal/belediye-meclisi/meclis-kararlari/) | tek sayfada oturum başına toplu PDF; künyede no, tarih, konu, özet | ~1.400 PDF, 2006–2026 (2019–2021 kısmen taranmış) | çalışıyor (`zeytinburnu_pdf`, Türkiye IP) |
+| Esenler | [meclis-karar-ve-ozetleri](https://esenler.bel.tr/e-belediye/meclis-karar-ve-ozetleri/) | oturum ya da karar başına sayfa + gömülü PDF; oturumlarda kısa özet tablosu | ~960 sayfa, 2014–2026 | çalışıyor (`esenler_html`, Türkiye IP) |
+| Bayrampaşa | [meclis-karar-ozetleri](https://www.bayrampasa.bel.tr/kurumsal/meclis-karar-ozetleri) | JSON API + oturum başına Word (.docx) karar özeti | 2021 öncesi–2026 | incelendi (Cloudflare Python istemcisine 403 veriyor) |
+| Sancaktepe | [belediye-meclisi](https://www.sancaktepe.bel.tr/kurumsal/belediye-meclisi/) | yalnızca meclis üyeleri | | yayımlamıyor |
+| Gaziosmanpaşa | [ana sayfa](https://www.gaziosmanpasa.bel.tr) | yalnızca aylık meclis gündemi | | yayımlamıyor |
 
 ## Önemli notlar
 
@@ -98,7 +103,8 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 1. **CityPlus**: 1000 satırdan eski kararlar için tarih süzgeci; Şişli ve Silivri'nin modül kodu.
 2. ~~Token/bot korumalı ya da uç noktası bulunamayan kaynaklar: Sarıyer, Kartal, Üsküdar, Güngören.~~ (3 Aralık 2026, aşağıda "Tarayıcıyla okunan kaynaklar")
 3. ~~Avcılar: zorla OCR ile aylık PDF bölme.~~ (3 Aralık 2026)
-4. Türkiye IP'sinden: coğrafi engelli 5 belediye (Pendik, Zeytinburnu, Sancaktepe, Esenler, Gaziosmanpaşa) ve Bayrampaşa.
+4. ~~Türkiye IP'sinden: coğrafi engelli 5 belediye ve Bayrampaşa.~~ (3 Aralık 2026: Pendik, Zeytinburnu, Esenler toplanıyor; Sancaktepe ve Gaziosmanpaşa yayımlamıyor)
+5. Bayrampaşa: belediyeden açık veri ya da erişim izni (Word özetleri hazır, yalnızca istemci engeli var).
 
 ## Tarayıcıyla okunan kaynaklar (3 Aralık 2026)
 

@@ -2,7 +2,8 @@
 
     demokrasitakibi belediyeler              # kayıt defterini listeler
     demokrasitakibi topla istanbul-tuzla     # bir belediyenin kararlarını toplar
-    demokrasitakibi topla --hepsi            # adaptörü olan tüm belediyeler
+    demokrasitakibi topla --hepsi            # adaptörü olan tüm belediyeler (Türkiye IP'si gerekenler hariç)
+    demokrasitakibi topla --turkiye          # yalnızca Türkiye IP'sinden açılan kaynaklar
     demokrasitakibi eslestir                 # havuzdaki kararların mahallelerini yeniden bulur
     demokrasitakibi ozet                     # havuzdaki karar sayıları
     demokrasitakibi topla istanbul-tuzla --halk-ozeti   # toplarken Halk Özeti de yaz
@@ -16,6 +17,7 @@ import argparse
 import json
 import logging
 import sys
+import time
 
 from .depo import Depo
 from .kayit import belediyeler
@@ -29,7 +31,10 @@ def main(argv: list[str] | None = None) -> int:
     alt.add_parser("belediyeler")
     t = alt.add_parser("topla")
     t.add_argument("belediye", nargs="*")
-    t.add_argument("--hepsi", action="store_true")
+    t.add_argument("--hepsi", action="store_true",
+                   help="adaptörü olan tüm belediyeler (yalnızca Türkiye'den açılanlar hariç)")
+    t.add_argument("--turkiye", action="store_true",
+                   help="yalnızca Türkiye IP'sinden açılan kaynaklar (self-hosted runner için)")
     t.add_argument("--sinir", type=int, help="en fazla bu kadar yeni karar işle (deneme için)")
     t.add_argument("--tam", action="store_true",
                    help="bilinen kararlarda durmadan kaynağın tamamını tara (eksik tamamlama)")
@@ -43,6 +48,8 @@ def main(argv: list[str] | None = None) -> int:
     o.add_argument("--sinir", type=int, help="en fazla bu kadar karar işle")
     o.add_argument("--yeniden", action="store_true", help="özeti olanları da yeniden yaz")
     o.add_argument("--kuru", action="store_true", help="sonucu yazdır, havuza kaydetme")
+    o.add_argument("--sure", type=float, metavar="DAKIKA",
+                   help="bu kadar dakika dolunca yeni karara başlamadan dur (gece işleri için)")
     _model_secenekleri(o)
     s = alt.add_parser("site")
     s.add_argument("--cikti", default="site")
@@ -62,9 +69,15 @@ def main(argv: list[str] | None = None) -> int:
     if a.komut == "ozetle":
         return ozetle(depo, a)
     if a.komut == "topla":
-        kodlar = [k for k, b in belediyeler().items() if b.get("adaptor")] if a.hepsi else a.belediye
+        kodlar = list(a.belediye)
+        for k, b in belediyeler().items():
+            if not b.get("adaptor") or k in kodlar:
+                continue
+            turkiye = b.get("erisim") == "türkiye"
+            if (a.hepsi and not turkiye) or (a.turkiye and turkiye):
+                kodlar.append(k)
         if not kodlar:
-            p.error("belediye kodu verin ya da --hepsi kullanın")
+            p.error("belediye kodu verin ya da --hepsi / --turkiye kullanın")
         motor = _motor(a) if a.halk_ozeti else None
         eslestir(depo)  # mahalle listeleri güncellendiyse eski kararlar da güncellenir
         hata = 0
@@ -105,7 +118,12 @@ def ozetle(depo: Depo, a) -> int:
     motor = _motor(a)
     kimlikler = a.karar or depo.ozet_bekleyenler(a.belediye or None, ISTEM_SURUMU, a.yeniden, a.sinir)
     sayac: dict[str, int] = {}
+    sure = getattr(a, "sure", None)
+    bitis = time.monotonic() + sure * 60 if sure is not None else None
     for i, kid in enumerate(kimlikler, 1):
+        if bitis is not None and time.monotonic() >= bitis:
+            logging.info("süre doldu: %d karar kaldı", len(kimlikler) - i + 1)
+            break
         k = depo.getir(kid)
         if k is None:
             logging.error("karar bulunamadı: %s", kid)

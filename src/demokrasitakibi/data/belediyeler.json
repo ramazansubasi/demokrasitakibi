@@ -134,12 +134,12 @@
       "tur": "ilçe",
       "ad": "Bayrampaşa Belediyesi",
       "site": "https://www.bayrampasa.bel.tr",
-      "durum": "erişilemedi",
+      "durum": "incelendi",
       "adaptor": null,
-      "kaynak": null,
-      "bicim": null,
+      "kaynak": "https://www.bayrampasa.bel.tr/kurumsal/meclis-karar-ozetleri",
+      "bicim": "JSON API (/sunucu/genel/icerikler/{id}) + oturum başına Word (.docx) karar özeti",
       "platform": null,
-      "not": "Coğrafi engel değil: Cloudflare 1005 (ağ/ASN engeli). Almanya, Hollanda, İngiltere, ABD sunucularından açılıyor; Google Cloud ve GitHub Actions (Microsoft) ağlarından açılmıyor. Türkiye'den ya da veri merkezi olmayan bir bağlantıdan incelenmeli."
+      "not": "3 Aralık 2026'da Türkiye IP'sinden (İstanbul, TurkNet) incelendi. Yıl sayfaları /sunucu/genel/icerikler/meclis-karar-ozetleri altında; her oturum bir .docx ('01 NOLU KARAR ÖZETİ: … KARAR: …'). Cloudflare, tarayıcı ve curl'e açık ama Python istemcisine 403 veriyor (istemci parmak izi engeli); adaptör yazılmadı, belediyeden erişim izni ya da açık veri istenmeli."
     },
     {
       "kod": "istanbul-besiktas",
@@ -249,12 +249,13 @@
       "tur": "ilçe",
       "ad": "Esenler Belediyesi",
       "site": "https://www.esenler.bel.tr",
-      "durum": "erişilemedi",
-      "adaptor": null,
-      "kaynak": null,
-      "bicim": null,
+      "durum": "çalışıyor",
+      "adaptor": "esenler_html",
+      "kaynak": "https://esenler.bel.tr/e-belediye/meclis-karar-ve-ozetleri/",
+      "bicim": "oturum ya da karar başına sayfa + gömülü PDF (özet tablosu)",
       "platform": null,
-      "not": "Gerçek coğrafi engel: 3 Aralık 2026'da Türkiye'den (ev bağlantısı ve check-host.net TR düğümü) açıldı; ABD, Almanya, Hollanda, İngiltere, Bulgaristan, Azerbaycan sunucularından ve GitHub Actions'tan açılmadı (Cloudflare 403 / JS sınaması). Toplama için Türkiye IP'li bir makine gerekiyor."
+      "not": "3 Aralık 2026'da Türkiye IP'sinden (İstanbul, TurkNet) incelendi. ~960 sayfa, 2014–2026. Oturum özetleri yalnızca kısa karar özeti veriyor; tekil kararlar tam metin. Eski PDF'lerin bir kısmı taranmış. Yalnızca Türkiye'den açılıyor.",
+      "erisim": "türkiye"
     },
     {
       "kod": "istanbul-esenyurt",
@@ -305,12 +306,12 @@
       "tur": "ilçe",
       "ad": "Gaziosmanpaşa Belediyesi",
       "site": "https://www.gaziosmanpasa.bel.tr",
-      "durum": "erişilemedi",
+      "durum": "yayımlamıyor",
       "adaptor": null,
-      "kaynak": null,
-      "bicim": null,
+      "kaynak": "https://www.gaziosmanpasa.bel.tr/2026-kasim-ayi-meclis-gundemi",
+      "bicim": "yalnızca aylık meclis gündemi",
       "platform": null,
-      "not": "Gerçek coğrafi engel: 3 Aralık 2026'da Türkiye'den (ev bağlantısı ve check-host.net TR düğümü) açıldı; ABD, Almanya, Hollanda, İngiltere, Bulgaristan, Azerbaycan sunucularından ve GitHub Actions'tan açılmadı (\"TR7 Forbidden\" 403; bir TR veri merkezi düğümü de engelli, yani veri merkezi engeli de var). Toplama için Türkiye IP'li bir makine gerekiyor."
+      "not": "3 Aralık 2026'da Türkiye IP'sinden (İstanbul, TurkNet) incelendi. Sitede yalnızca aylık meclis gündemleri var, karar ya da karar özeti yayımlanmıyor. Yalnızca Türkiye'den açılıyor."
     },
     {
       "kod": "istanbul-gungoren",
@@ -409,12 +410,13 @@
       "tur": "ilçe",
       "ad": "Pendik Belediyesi",
       "site": "https://www.pendik.bel.tr",
-      "durum": "erişilemedi",
-      "adaptor": null,
-      "kaynak": null,
-      "bicim": null,
+      "durum": "çalışıyor",
+      "adaptor": "pendik_arsiv",
+      "kaynak": "https://www.pendik.bel.tr/tr/meclis-kararlari",
+      "bicim": "ay başına RAR/ZIP arşivi, içinde karar başına PDF",
       "platform": null,
-      "not": "Gerçek coğrafi engel: 3 Aralık 2026'da Türkiye'den (ev bağlantısı ve check-host.net TR düğümü) açıldı; ABD, Almanya, Hollanda, İngiltere, Bulgaristan, Azerbaycan sunucularından ve GitHub Actions'tan açılmadı (bağlantı zaman aşımı / sıfırlama). Toplama için Türkiye IP'li bir makine gerekiyor."
+      "not": "3 Aralık 2026'da Türkiye IP'sinden (İstanbul, TurkNet) incelendi. 191 arşiv (178 RAR, 13 ZIP), 2007–2026; dosya adı karar no ve konuyu veriyor. Site yalnızca Türkiye'den açılıyor: toplama self-hosted runner'da (topla --turkiye). RAR için bsdtar gerekir.",
+      "erisim": "türkiye"
     },
     {
       "kod": "istanbul-sancaktepe",
@@ -423,12 +425,12 @@
       "tur": "ilçe",
       "ad": "Sancaktepe Belediyesi",
       "site": "https://www.sancaktepe.bel.tr",
-      "durum": "erişilemedi",
+      "durum": "yayımlamıyor",
       "adaptor": null,
       "kaynak": null,
       "bicim": null,
       "platform": null,
-      "not": "Gerçek coğrafi engel: 3 Aralık 2026'da Türkiye'den (ev bağlantısı ve check-host.net TR düğümü) açıldı; ABD, Almanya, Hollanda, İngiltere, Bulgaristan, Azerbaycan sunucularından ve GitHub Actions'tan açılmadı (bağlantı zaman aşımı; Türkiye'den de yavaş). Toplama için Türkiye IP'li bir makine gerekiyor."
+      "not": "3 Aralık 2026'da Türkiye IP'sinden (İstanbul, TurkNet) incelendi. Belediye Meclisi sayfasında yalnızca parti grupları ve üyeler var; karar, karar özeti ya da gündem yayımlanmıyor. Site yalnızca Türkiye'den açılıyor."
     },
     {
       "kod": "istanbul-sariyer",
@@ -563,12 +565,13 @@
       "tur": "ilçe",
       "ad": "Zeytinburnu Belediyesi",
       "site": "https://www.zeytinburnu.bel.tr",
-      "durum": "erişilemedi",
-      "adaptor": null,
-      "kaynak": null,
-      "bicim": null,
+      "durum": "çalışıyor",
+      "adaptor": "zeytinburnu_pdf",
+      "kaynak": "https://zeytinburnu.istanbul/zeytinburnu-kurumsal/belediye-meclisi/meclis-kararlari/",
+      "bicim": "oturum başına toplu karar PDF’i (künyede karar no, tarih, konu)",
       "platform": null,
-      "not": "Gerçek coğrafi engel: 3 Aralık 2026'da Türkiye'den (ev bağlantısı ve check-host.net TR düğümü) açıldı; ABD, Almanya, Hollanda, İngiltere, Bulgaristan, Azerbaycan sunucularından ve GitHub Actions'tan açılmadı (bağlantı zaman aşımı / sıfırlama; bir TR veri merkezi düğümü de engelli). Toplama için Türkiye IP'li bir makine gerekiyor."
+      "not": "3 Aralık 2026'da Türkiye IP'sinden (İstanbul, TurkNet) incelendi. Tek sayfada ~1.400 PDF, 2006–2026; 2019–2021 arası bir kısmı taranmış (OCR). Yalnızca Türkiye'den açılıyor.",
+      "erisim": "türkiye"
     }
   ]
 }
