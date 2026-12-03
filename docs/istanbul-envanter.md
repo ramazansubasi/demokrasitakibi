@@ -12,8 +12,8 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 
 | Durum | Sayı | Belediyeler |
 |---|---|---|
-| çalışıyor | 24 | İBB, Adalar, Ataşehir, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Beşiktaş, Beylikdüzü, Büyükçekmece, Çatalca, Esenyurt, Eyüpsultan, Fatih, Kadıköy, Kağıthane, Küçükçekmece, Maltepe, Sultanbeyli, Sultangazi, Şile, Şişli, Tuzla, Ümraniye |
-| incelendi | 7 | Arnavutköy (reCAPTCHA), Avcılar, Çekmeköy, Güngören, Kartal, Sarıyer, Üsküdar |
+| çalışıyor | 30 | İBB, Adalar, Ataşehir, Avcılar, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Beşiktaş, Beylikdüzü, Büyükçekmece, Çatalca, Çekmeköy, Esenyurt, Eyüpsultan, Fatih, Güngören, Kadıköy, Kağıthane, Kartal, Küçükçekmece, Maltepe, Sarıyer, Sultanbeyli, Sultangazi, Şile, Şişli, Tuzla, Ümraniye, Üsküdar |
+| incelendi | 1 | Arnavutköy (reCAPTCHA: otomatik toplanmaz) |
 | yayımlamıyor | 3 | Beyoğlu, Beykoz, Silivri (ana sitedeki "kararlar" aslında gündem) |
 | erişilemedi | 6 | Pendik, Zeytinburnu, Sancaktepe, Esenler, Gaziosmanpaşa (coğrafi engel), Bayrampaşa (veri merkezi ağı engeli) |
 
@@ -47,7 +47,7 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 | Sultangazi | [meclis-kararlari](https://www.sultangazi.bel.tr/meclis-kararlari) | sayfalı tablo (no, tarih, konu, tür) + PDF (**taranmış**) | 1.077 karar, 2011–2026 | çalışıyor (`sultangazi_html`) |
 | Adalar | [meclis-kararlari](https://adalar.bel.tr/meclis-kararlari) | yıl başına HTML sayfası, tam metin | 2015–2026 | çalışıyor (`adalar_html`) |
 | Ataşehir | [kurumsal/liste/meclis-kararlari](https://www.atasehir.bel.tr/kurumsal/liste/meclis-kararlari) | sayfalı liste (`?page=N`) → karar sayfası → PDF | 2017–2026 | çalışıyor (`atasehir_html`) |
-| Avcılar | [meclis-kararlari](https://www.avcilar.bel.tr/meclis-kararlari) | yıl → ay başına bir PDF (taranmış, gürültülü OCR) | 2020–2026 | incelendi |
+| Avcılar | [meclis-kararlari](https://www.avcilar.bel.tr/meclis-kararlari) | yıl → ay başına bir PDF (taranmış, tam metin); zorla OCR + karar tablosundan bölme | 2020–2026 | çalışıyor (`avcilar_pdf`) |
 | Bağcılar | [meclis-karar](https://www.bagcilar.bel.tr/meclis-karar) | birleşim başına karar özetleri (HTML) | çalışıyor (`bagcilar_html`) |
 | Bahçelievler | [meclis-kararlari](https://www.bahcelievler.istanbul/meclis-kararlari) | ay başına karar özeti PDF | 2023–2026 | çalışıyor (`bahcelievler_pdf`) |
 | Bakırköy | [meclis-kararlari](https://www.bakirkoy.bel.tr/meclis-kararlari) | liste + karar başına PDF (adında no, konu, tarih) | son ~20 karar görünüyor | çalışıyor (`bakirkoy_son`) |
@@ -55,24 +55,24 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 | Beylikdüzü | [CityPlus](https://ebys.beylikduzu.bel.tr/ebelediye?cid=cp0204) | CityPlus, tam metin | ≥1000 karar | çalışıyor (`cityplus`) |
 | Eyüpsultan | [meclis-kararlari](https://eyupsultan.bel.tr/tr/main/pages/meclis-kararlari/28) | yıl → ay → karar sayfası, tam metin HTML | 2014–2026 | çalışıyor (`eyupsultan_html`) |
 | Fatih | [meclis_kararlar](https://www.fatih.bel.tr/tr/main/meclis_kararlar) | `?yil=&ay=` liste → karar sayfası → PDF | 2010–2026 | çalışıyor (`fatih_html`) |
-| Güngören | [kurumsal/meclis-kararlari](https://www.gungoren.bel.tr/kurumsal/meclis-kararlari) | GraphQL, birleşim başına özet metni | <100 kayıt | incelendi |
+| Güngören | [kurumsal/meclis-kararlari](https://www.gungoren.bel.tr/kurumsal/meclis-kararlari) | GraphQL duyuru listesi + birleşim başına karar özeti PDF'i (`one.gungoren.bel.tr/file/view/<id>`) | 63 birleşim, 2023–2026 | çalışıyor (`gungoren_pdf`) |
 | Kadıköy | [CityPlus](https://eybs.kadikoy.bel.tr/ebelediye?cid=cp0204) | CityPlus, tam metin + oy listesi | ≥1000 karar | çalışıyor (`cityplus`) |
-| Kartal | [e-belediye](https://e-belediye.kartal.bel.tr/BilgiSorgulama/MeclisKarar) | e-belediye tablosu (tarih, esas no, başlık, dosya); bot koruması | | incelendi (tarayıcı gerekli) |
+| Kartal | [e-belediye](https://e-belediye.kartal.bel.tr/BilgiSorgulama/MeclisKarar) | e-belediye tablosu (tarih, esas no, başlık, PDF); tarayıcı dışı istemciler reddediliyor, tablo ve PDF'ler tarayıcı oturumuyla | 2.567 karar, 2023–2026 | çalışıyor (`kartal_tarayici`) |
 | Küçükçekmece | [meclis-kararlari](https://www.kucukcekmece.bel.tr/icerikler/meclis-kararlari) | yıl → ay → aylık karar özetleri PDF | 2014–2026 | çalışıyor (`kucukcekmece_pdf`) |
 | Maltepe | [CityPlus](https://ebys.maltepe.bel.tr/ebelediye?cid=cp0204) | CityPlus, tam metin | ≥1000 karar | çalışıyor (`cityplus`) |
-| Sarıyer | [meclis-kararlari](https://sariyer.bel.tr/meclis-kararlari) | JSON API (sitenin token'ı gerekiyor) + PDF | 748 karar, 2000–2026 | incelendi |
+| Sarıyer | [meclis-kararlari](https://sariyer.bel.tr/meclis-kararlari) | sayfalı liste (API yalnızca sitenin ön yüzüne açık; sayfa tarayıcıda gezilir) + karar başına PDF | 748 karar, 2000–2026 | çalışıyor (`sariyer_tarayici`) |
 | Silivri | [ana sayfa](https://www.silivri.bel.tr/) | son kararlar (PDF), arşiv bulunamadı; CityPlus da var | yayımlamıyor |
 | Şile | [meclis-kararlari](https://sile.bel.tr/tr/kurumsal/meclis-kararlari/) | ay başına bir PDF | ~2024–2026 | çalışıyor (`sile_pdf`) |
 | Şişli | [meclis-kararlari](https://www.sisli.bel.tr/kurumsal/meclis-kararlari) | aylık karar özetleri PDF; CityPlus da var | çalışıyor (`sisli_pdf`) |
 | Sultanbeyli | [meclis-kararlari](https://www.sultanbeyli.bel.tr/meclis-kararlari/) | birleşim başına PDF + karar özeti | 2022–2026 | çalışıyor (`sultanbeyli_pdf`) |
 | Ümraniye | [meclis-kararlari](https://umraniye.bel.tr/kurumsal/meclis-kararlari/) | 518 birleşim PDF'i (`YYYYAAGG-ilkNo-sonNo.pdf`) | 2007–2026 | çalışıyor (`umraniye_pdf`) |
-| Üsküdar | [e-belediye](https://ebelediye.uskudar.bel.tr/bilgilendirme/meclisOturumlari/list) | e-belediye JSON API: dönem ve oturum listesi; karar metni uç noktası bulunamadı | 2013–2026 | incelendi |
+| Üsküdar | [e-belediye](https://ebelediye.uskudar.bel.tr/bilgilendirme/meclisOturumlari/list) | e-belediye JSON API: dönem → oturum → karar (`uskapi…/api/YiMeclisKarar/select`), tam metin RTF | 2004–2026 | çalışıyor (`uskudar_api`) |
 | Beyoğlu | [belediye-meclisi](https://beyoglu.bel.tr/kurumsal/belediye-meclisi/) | düzenli karar listesi yok | yayımlamıyor |
 | Beykoz | [meclis-gundemi](https://www.beykoz.bel.tr/kurumsal/meclis/meclis-gundemi) | yalnızca gündemler | yayımlamıyor |
 | Büyükçekmece | [meclis-kararlari](https://www.bcekmece.bel.tr/kurumsal/liste/meclis-kararlari) | tek HTML tablo + karar başına PDF | 1.827 karar, 2009–2026 | çalışıyor (`buyukcekmece_html`) |
 | Kağıthane | [2026 kararları](https://www.kagithane.istanbul/kagithane_belediyesi/meclis-2026/2026-Meclis-Kararlari/672/0/0) | yıl başına HTML (tarih, no, özet) + karar başına taranmış JPEG/PNG ya da PDF (OCR) | 725 karar, 2019–2026 | çalışıyor (`kagithane_html`) |
 | Esenyurt | [e-belediye](https://ebelediye.esenyurt.bel.tr/MeclisEncumenKararlari/Index/) | ASP.NET form → tablo (no, tarih, konu, kısa metin) | yalnızca Kasım 2026 (sistem yeni) | çalışıyor (`esenyurt_form`) |
-| Çekmeköy | [Kararlar Takip Sistemi](https://webportal.cekmekoy.bel.tr/engine/index.php?param=kararlar) | Saysis portalı (çerçeveli, şifreli parametre); ana sitedeki liste boş | | incelendi (tarayıcı gerekli) |
+| Çekmeköy | [Kararlar Takip Sistemi](https://webportal.cekmekoy.bel.tr/engine/index.php?param=kararlar) | Saysis portalı: tarayıcıda MECLİS + yıl + ay formu → tablo (no, tarih, özet) + karar PDF'i | en az 2012–2026 | çalışıyor (`cekmekoy_saysis`) |
 | Arnavutköy | [e-hizmetler](https://e-hizmetler.arnavutkoy.bel.tr/meclisencumenkararlari) | yıl/ay formu → API; her sorguda reCAPTCHA | 1990'lara kadar | incelendi (CAPTCHA yüzünden otomatik toplanamaz) |
 | Bayrampaşa | [ana sayfa](https://www.bayrampasa.bel.tr) | Cloudflare 1005: veri merkezi ağları engelli | | erişilemedi |
 | Pendik, Zeytinburnu, Sancaktepe, Esenler, Gaziosmanpaşa | | yalnızca Türkiye'den açılıyor | | erişilemedi |
@@ -96,9 +96,37 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 ## Önerilen sıra
 
 1. **CityPlus**: 1000 satırdan eski kararlar için tarih süzgeci; Şişli ve Silivri'nin modül kodu.
-2. Token/bot korumalı ya da uç noktası bulunamayan kaynaklar: Sarıyer, Kartal, Üsküdar, Güngören.
-3. Avcılar: zorla OCR ile aylık PDF bölme.
-4. Türkiye IP'sinden: erişilemeyen 11 belediyenin envanteri ve günlük toplama.
+2. ~~Token/bot korumalı ya da uç noktası bulunamayan kaynaklar: Sarıyer, Kartal, Üsküdar, Güngören.~~ (3 Aralık 2026, aşağıda "Tarayıcıyla okunan kaynaklar")
+3. ~~Avcılar: zorla OCR ile aylık PDF bölme.~~ (3 Aralık 2026)
+4. Türkiye IP'sinden: coğrafi engelli 5 belediye (Pendik, Zeytinburnu, Sancaktepe, Esenler, Gaziosmanpaşa) ve Bayrampaşa.
+
+## Tarayıcıyla okunan kaynaklar (3 Aralık 2026)
+
+Bazı siteler kararları yalnızca JavaScript ile çizilen sayfalarda gösteriyor. Bunlar
+`adapters/tarayici.py` ile gerçek bir tarayıcıda (Playwright/Chromium) sıradan bir
+ziyaretçi gibi açılıyor; adaptör sayfanın gösterdiğini ya da kendi yüklediğini okuyor.
+CAPTCHA gibi insan doğrulaması isteyen kaynaklar (Arnavutköy) bu yolla toplanmıyor.
+
+- **Sarıyer:** liste API'si sitenin ön yüzüne özel bir başlık bekliyor. Sayfa açılıp "Sonraki sayfa"
+  düğmesiyle gezilir; sayfanın yüklediği liste yanıtları (no, tarih, başlık, PDF yolu) okunur.
+  PDF'ler herkese açık.
+- **Kartal:** e-belediye sitesi bir web uygulaması güvenlik duvarının arkasında; tarayıcı olmayan
+  istemciler "Request Rejected" alıyor. Tablonun "Hepsi" seçeneğiyle 2.567 satır bir kerede okunur;
+  PDF'ler (yonsis.kartal.bel.tr) aynı tarayıcı oturumuyla indirilir.
+- **Çekmeköy:** Saysis portalının istekleri oturumda şifrelenen parametreler taşıyor. Form
+  (MECLİS, yıl, ay) her ay için doldurulur; boş aylarda çıkan "Kayıt Bulunamadı" uyarısı kapatılır.
+  "Kararı yazdır" simgesi yeni kayıtlarda PDF'i indirir; eski kayıtlarda PDF'i tarayıcının
+  görüntüleyicisinde açıyor, aynı portal işlevi "indir" bayrağıyla (`xxindir='E'`) çağrılınca dosya
+  indirme olarak geliyor. 2012, 2019, 2025 ve 2026 kararları canlı denendi. Portal ara sertifikayı göndermediği için portal istekleri
+  tarayıcıdan Python'un doğrulayan bağlantısına aktarılıyor (`TarayiciOturumu(aracili=…)`).
+
+Tarayıcı gerekmeyenler:
+
+- **Üsküdar:** oturumun "Gündem" düğmesi kararları `uskapi.uskudar.bel.tr/api/YiMeclisKarar/select`
+  uç noktasından (POST, oturum açmadan) yüklüyor; karar metni base64 RTF. `metin.rtf_metin` ile düz metne çevriliyor.
+- **Güngören:** duyuruların `pdfIds` alanı ek dosyanın kimliği; dosya `one.gungoren.bel.tr/file/view/<id>`.
+- **Avcılar:** aylık PDF'ler taranmış görüntü. Görüntülü her sayfa OCR'lanır (`zorla`); Tesseract'ın
+  sütun kipi (psm 4) karar başlığı tablosundaki numarayı varsayılan kipten daha iyi okuyor.
 
 ## İnceleme notları için şablon
 

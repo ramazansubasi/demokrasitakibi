@@ -64,12 +64,12 @@
       "tur": "ilçe",
       "ad": "Avcılar Belediyesi",
       "site": "https://www.avcilar.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "avcilar_pdf",
       "kaynak": "https://www.avcilar.bel.tr/meclis-kararlari",
-      "bicim": "yıl sayfası → ay başına bir PDF (taranmış, OCR katmanı gürültülü)",
+      "bicim": "yıl sayfası → ay başına bir PDF (taranmış, tam metin)",
       "platform": "\"upload/files\" CMS",
-      "not": "2020–2026. Aylık toplu PDF’i karar karar bölmek gerekir."
+      "not": "2020–2026. Aylık PDF zorla OCR'lanıp (Tesseract psm 4) \"Karar No / Karar Tarihi / Karar Konusu\" tablosundan karar karar bölünüyor. 03.12.2026: Kasım 2026 belgesi (6 karar) canlı denendi."
     },
     {
       "kod": "istanbul-bagcilar",
@@ -235,12 +235,12 @@
       "tur": "ilçe",
       "ad": "Çekmeköy Belediyesi",
       "site": "https://www.cekmekoy.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "cekmekoy_saysis",
       "kaynak": "https://webportal.cekmekoy.bel.tr/engine/index.php?param=kararlar",
-      "bicim": "Saysis 'Kararlar Takip Sistemi' (çerçeveli, şifreli parametreli portal); ana sitedeki meclis-kararlari listesi boş",
+      "bicim": "Saysis 'Kararlar Takip Sistemi': Karar Türü=MECLİS, yıl, ay formu → tablo (no, tarih, özet) + karar PDF'i (indirme)",
       "platform": "Saysis",
-      "not": "Buluttan erişiliyor; coğrafi engel yok. Portal sunucusu da Sectigo ara sertifikasını göndermiyor (düzeltildi). Adaptör için tarayıcı (Playwright) gerekecek."
+      "not": "Buluttan erişiliyor; coğrafi engel yok. Portal Sectigo ara sertifikasını göndermediği için tarayıcının portal istekleri Python'un doğrulayan bağlantısından geçiyor. 03.12.2026: form ay ay sorgulanıyor, karar PDF'i indirilip okunuyor; 2012, 2019, 2025 ve 2026 kararları canlı denendi."
     },
     {
       "kod": "istanbul-esenler",
@@ -319,12 +319,12 @@
       "tur": "ilçe",
       "ad": "Güngören Belediyesi",
       "site": "https://www.gungoren.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "gungoren_pdf",
       "kaynak": "https://www.gungoren.bel.tr/kurumsal/meclis-kararlari",
-      "bicim": "GraphQL (one.gungoren.bel.tr/graphql), birleşim başına karar özeti metni",
+      "bicim": "GraphQL duyuru listesi + birleşim başına karar özeti PDF'i (one.gungoren.bel.tr/file/view/<id>)",
       "platform": "Angular + NestJS GraphQL",
-      "not": "announcements, category=ParliamentDecisionAnnouncement; 100’den az kayıt, yalnızca özetler. Kayıtlar yalnızca \"karar özeti ektedir\" duyurusu; ek PDF adresi bulunamadı (63 kayıt)."
+      "not": "63 birleşim, Ocak 2023 – Kasım 2026; yalnızca özetler (S.No / Karar No / Kararın Özü tablosu). Duyurunun pdfIds alanı ekin adresini veriyor. 2023 belgeleri taranmış (OCR). 03.12.2026: 20 karar canlı denendi."
     },
     {
       "kod": "istanbul-kadikoy",
@@ -364,12 +364,12 @@
       "tur": "ilçe",
       "ad": "Kartal Belediyesi",
       "site": "https://www.kartal.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "kartal_tarayici",
       "kaynak": "https://e-belediye.kartal.bel.tr/BilgiSorgulama/MeclisKarar",
-      "bicim": "e-belediye HTML tablo (tarih, esas no, başlık, dosya)",
+      "bicim": "e-belediye tablosu (tarih, esas no, başlık, PDF); tarayıcıda \"Hepsi\" seçilerek okunuyor",
       "platform": "özel e-belediye",
-      "not": "Bot koruması: curl reddediliyor, gerçek tarayıcı (Playwright) ile açılıyor."
+      "not": "Web uygulaması güvenlik duvarı tarayıcı olmayan istemcileri reddediyor; sayfa ve PDF'ler gerçek tarayıcı oturumuyla alınıyor. 03.12.2026: 2.567 karar (2023–2026), 8 karar canlı denendi, PDF'ler metinli."
     },
     {
       "kod": "istanbul-kucukcekmece",
@@ -437,12 +437,12 @@
       "tur": "ilçe",
       "ad": "Sarıyer Belediyesi",
       "site": "https://www.sariyer.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "sariyer_tarayici",
       "kaynak": "https://sariyer.bel.tr/meclis-kararlari",
-      "bicim": "JSON API /api/parliament-decision/public-list (sitenin token’ı gerekiyor) + karar başına PDF",
+      "bicim": "Angular sayfası (sayfa başına 10 karar) + karar başına PDF; liste tarayıcıda okunuyor",
       "platform": "Angular + özel API",
-      "not": "748 karar, 2000–2026; tarih, no, başlık listede."
+      "not": "748 karar, 2000–2026; tarih, no, başlık listede. Liste API'si yalnızca sitenin ön yüzünden gelen istekleri kabul ediyor; 03.12.2026: sayfa tarayıcıda açılıp \"Sonraki sayfa\" ile geziliyor, sayfanın yüklediği liste okunuyor. PDF'ler metinli, doğrudan indiriliyor. 25 karar canlı denendi."
     },
     {
       "kod": "istanbul-silivri",
@@ -549,12 +549,12 @@
       "tur": "ilçe",
       "ad": "Üsküdar Belediyesi",
       "site": "https://www.uskudar.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "uskudar_api",
       "kaynak": "https://ebelediye.uskudar.bel.tr/bilgilendirme/meclisOturumlari/list",
-      "bicim": "e-belediye JSON API (uskapiv2.uskudar.bel.tr): dönem ve oturum listesi",
+      "bicim": "e-belediye JSON API: dönem → oturum → karar (YiMeclisKarar/select), tam metin RTF",
       "platform": "özel e-belediye",
-      "not": "Ana sitede karar yok. API: ebelediye/bilgilenme/meclis-donem, meclis-oturum?encumen=false&donemId=… Karar metni uç noktası henüz bulunmadı."
+      "not": "Ana sitede karar yok. Dönemler 2004'ten beri. Kararlar oturumun \"Gündem\" düğmesinin yüklediği herkese açık uç noktadan (uskapi.uskudar.bel.tr/api/YiMeclisKarar/select) tam metin (RTF) olarak geliyor. 03.12.2026: 15 karar canlı denendi."
     },
     {
       "kod": "istanbul-zeytinburnu",
