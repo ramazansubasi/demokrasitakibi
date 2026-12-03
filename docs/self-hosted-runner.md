@@ -21,7 +21,7 @@ Ayarlar (depo → Settings → Secrets and variables → Actions → Variables):
 
 | Değişken | Varsayılan | Açıklama |
 |---|---|---|
-| `DT_OZET_MODEL` | `gemma3:12b` | Ollama modeli |
+| `DT_OZET_MODEL` | `gemma3:4b` | Ollama modeli (bu makinede 12b belleğe sığmıyor, aşağıya bakın) |
 | `DT_OZET_DAKIKA` | `960` | Gece başına özet süresi; `0` özet yazmaz |
 
 ## Kurulum (Windows)
@@ -31,7 +31,7 @@ Gerekenler: Python 3.12, Git for Windows, [Ollama](https://ollama.com/download),
 Windows'un kendi `tar` aracı (libarchive) yeterli.
 
 ```
-ollama pull gemma3:12b
+ollama pull gemma3:4b
 ```
 
 Runner'ı kaydetmek için depo yöneticisinin `gh` oturumu gerekir:
@@ -55,7 +55,14 @@ Depo herkese açık. Fork'lardan gelen PR'lar bu makinede kod çalıştıraması
   (Settings → Actions → General → "Require approval for all external contributors").
 - Runner yalnızca `turkiye` etiketli işleri alır.
 
-## Hız
+## Hız (3 Aralık 2026 ölçümü)
 
-Bu makinede (Xeon E-2224G, 4 çekirdek, 16 GB RAM, Quadro P620 2 GB) `gemma3:12b` GPU'ya sığmıyor ve
-işlemcide çalışıyor. Ölçülen hız ve havuzun ne kadar sürede biteceği README'deki durum bölümünde.
+Makine: Xeon E-2224G (4 çekirdek), 16 GB RAM, Quadro P620 (2 GB). İkisi de tamamen işlemcide çalışıyor:
+
+| Model | İstem işleme | Üretim | Karar başına |
+|---|---|---|---|
+| `gemma3:12b` | 2,7 token/sn | 1,9 token/sn | 10–20 dk; zaman aşımı. Model 8,4 GB, RAM doluyor ve diske taşıyor |
+| `gemma3:4b` | 66 token/sn | 5,7 token/sn | ~1,5 dk (Zeytinburnu'nda 4 kararın 4'ü denetimden geçti) |
+
+`gemma3:4b` ile gece başına 16 saatte ~600 karar. 12b ve üstü için en az 32 GB RAM ya da 12 GB+ belleği olan
+bir ekran kartı gerekir.

@@ -24,7 +24,7 @@ jobs:
     env:
       PYTHONIOENCODING: utf-8
       PYTHONUTF8: "1"
-      DT_OZET_MODEL: ${{ vars.DT_OZET_MODEL || 'gemma3:12b' }}
+      DT_OZET_MODEL: ${{ vars.DT_OZET_MODEL || 'gemma3:4b' }}  # 16 GB RAM'de 12b belleğe sığmıyor
     defaults:
       run:
         shell: powershell
