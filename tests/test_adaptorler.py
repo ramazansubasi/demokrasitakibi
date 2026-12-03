@@ -95,3 +95,81 @@ def test_sultangazi_sayfali_tablo():
                                getir_metin=lambda u: sayfalar[int(u.rsplit("=", 1)[1])]).kararlari_listele())
     assert [(x.karar_no, x.tarih, x.ham["tur"]) for x in k] == [(77, "2026-11-05", "İmar Planı")]
     assert k[0].belgeler[0].url.endswith("/123.pdf")
+
+
+def test_buyukcekmece_tablo():
+    from demokrasitakibi.adapters import BuyukcekmeceAdaptor
+    sayfa = '''<table><tbody>
+      <tr><td><p>04 Kas&#x131;m, 2026</p><h5>BAH&#xC7;E D&#xDC;ZENLEME PROJELER&#x130;-04.11.2026-(112)</h5></td>
+          <td><a href="/upload/files/bahce-112.pdf" target="_blank">İndir</a></td></tr>
+      <tr><td><p>06 Ocak, 2009</p><h5>ENC&#xDC;MEN &#xDC;YES&#x130; SE&#xC7;&#x130;M&#x130;-(3)</h5></td>
+          <td><a href="/upload/files/encumen-3.pdf">İndir</a></td></tr>
+      <tr><td>başlık satırı</td></tr>
+    </tbody></table>'''
+    k = list(BuyukcekmeceAdaptor("istanbul-buyukcekmece", getir_metin=lambda u: sayfa).kararlari_listele())
+    assert [(x.karar_no, x.tarih, x.ham["yayin_tarihi"]) for x in k] == [
+        (112, "2026-11-04", "2026-11-04"), (3, None, "2009-01-06")]
+    assert k[0].konu == "BAHÇE DÜZENLEME PROJELERİ-04.11.2026-(112)"
+    assert k[0].belgeler[0].url == "https://www.bcekmece.bel.tr/upload/files/bahce-112.pdf"
+
+
+def test_kagithane_yil_sayfalari():
+    from demokrasitakibi.adapters import KagithaneAdaptor
+    menu = ('<a href="/kagithane_belediyesi/meclis-2026/2026-Meclis-Kararlari/672/0/0">2026</a>'
+            '<a href="https://www.kagithane.istanbul/kagithane_belediyesi/meclis/2019-Meclis-Kararlari/196/0/0">2019</a>')
+    kart = '''<div class="item"><a class="zoom" href="/images/meclisler/Meclis-kararlari/{y}/Meclis-karari-{n}.{u}">
+      <div class="Mec-En"><span>TARİH </span>{t}</div>
+      <div class="Mec-En"><span>KARAR NO </span>{n}</div>
+      <div class="Mec-En"><span>KARAR ÖZET </span>{o}</div></a></div>'''
+    sayfalar = {
+        "672": menu + kart.format(y=2026, n=89, u="pdf", t="08 Ekim 2026", o="Mali Yılı Bütçesi"),
+        "196": menu + kart.format(y=2019, n=2, u="jpg", t="07 Ocak 2019", o="Denetim Komisyonu"),
+    }
+    k = list(KagithaneAdaptor("istanbul-kagithane",
+                              getir_metin=lambda u: sayfalar[u.split("/")[-3]]).kararlari_listele())
+    assert [(x.ham["yil"], x.karar_no, x.tarih, x.konu) for x in k] == [
+        (2026, 89, "2026-10-08", "Mali Yılı Bütçesi"), (2019, 2, "2019-01-07", "Denetim Komisyonu")]
+    assert k[1].belgeler[0].url.endswith("/2019/Meclis-karari-2.jpg")
+
+
+def test_esenyurt_form():
+    from demokrasitakibi.adapters import EsenyurtAdaptor
+
+    class Sahte(EsenyurtAdaptor):
+        def _oturum_ac(self):
+            return ('<input name="__RequestVerificationToken" type="hidden" value="T1" />'
+                    '<select id="meclisYil" name="Yil"><option value="">Seçiniz</option>'
+                    '<option value="2026">2026</option></select>')
+
+        def _post(self, yol, veri):
+            assert self._token == "T1"
+            if "Donemler" in yol:
+                return '[{"Id":21,"Value":"2026 Meclis"}]'
+            assert veri["Donem"] == "21" and veri["Yil"] == "2026"
+            return '''<table id="detayTablosu"><tr><th>KararNo</th></tr>
+              <tr> <td> 139 </td> <td> 03.11.2026 </td> <td> Şartlı Bağış </td>
+                   <td> <div><span>Hibe kapsamında&nbsp;bağışların kabulü.</span></div> </td> </tr></table>'''
+
+    k = list(Sahte("istanbul-esenyurt").kararlari_listele())
+    assert [(x.karar_no, x.tarih, x.konu, x.metin) for x in k] == [
+        (139, "2026-11-03", "Şartlı Bağış", "Hibe kapsamında bağışların kabulü.")]
+    assert k[0].kaynak_id == "2026/21/139" and k[0].belgeler == []
+
+
+def test_tarih_virgullu_ay_adi():
+    from demokrasitakibi.metin import tarih_cevir
+    assert tarih_cevir("04 Kasım, 2026") == "2026-11-04"
+
+
+def test_goruntu_belgesi_ocr_yolu(monkeypatch):
+    from demokrasitakibi import metin
+    monkeypatch.setattr(metin, "goruntu_ocr", lambda b: "OCR:" + str(len(b)))
+    jpeg = b"\xff\xd8\xff\xe0" + b"0" * 10
+    assert metin.pdf_metni(jpeg, ocr=True) == "OCR:14"
+    assert metin.pdf_metni(jpeg, ocr=False) == ""
+
+
+def test_ara_sertifika_yuklenir():
+    from demokrasitakibi.http import ssl_baglami
+    konular = [dict(x[0] for x in c["subject"]).get("commonName") for c in ssl_baglami().get_ca_certs()]
+    assert "Sectigo Public Server Authentication CA DV R36" in konular

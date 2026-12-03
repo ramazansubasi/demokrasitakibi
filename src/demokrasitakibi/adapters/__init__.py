@@ -13,11 +13,14 @@ from .bagcilar import BagcilarAdaptor
 from .base import Adaptor
 from .basaksehir import BasaksehirAdaptor
 from .besiktas import BesiktasAdaptor
+from .buyukcekmece import BuyukcekmeceAdaptor
 from .catalca import CatalcaAdaptor
 from .cityplus import CityPlusAdaptor
+from .esenyurt import EsenyurtAdaptor
 from .eyupsultan import EyupsultanAdaptor
 from .fatih import FatihAdaptor
 from .ibb import IBBAdaptor
+from .kagithane import KagithaneAdaptor
 from .ozet_pdf import (BahcelievlerAdaptor, KucukcekmeceAdaptor, SileAdaptor, SisliAdaptor,
                        SultanbeyliAdaptor, UmraniyeAdaptor)
 from .son_kararlar import BakirkoyAdaptor
@@ -44,6 +47,9 @@ ADAPTORLER: dict[str, type[Adaptor]] = {
     "sultanbeyli_pdf": SultanbeyliAdaptor,
     "umraniye_pdf": UmraniyeAdaptor,
     "bakirkoy_son": BakirkoyAdaptor,
+    "buyukcekmece_html": BuyukcekmeceAdaptor,
+    "kagithane_html": KagithaneAdaptor,
+    "esenyurt_form": EsenyurtAdaptor,
 }
 
 __all__ = ["Adaptor", "ADAPTORLER"] + [a.__name__ for a in ADAPTORLER.values()]
