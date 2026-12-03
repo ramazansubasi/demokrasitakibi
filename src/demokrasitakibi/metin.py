@@ -14,6 +14,13 @@ def kucuk(s: str) -> str:
     return norm(s).replace("I", "ı").replace("İ", "i").lower().replace("i̇", "i")
 
 
+def metin_parmak_izi(s: str) -> str:
+    """Metnin kısa özeti; metin değişince Halk Özeti'nin yenilenmesi için."""
+    import hashlib
+
+    return hashlib.sha1((s or "").encode("utf-8")).hexdigest()[:16]
+
+
 def bosluk(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
