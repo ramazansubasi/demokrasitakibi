@@ -4,7 +4,8 @@
 
 `site/` klasöründeki sayfa (index.html) bu dosyaları okur:
 
-    veri/index.json                          ilçeler, mahalleler, sayılar, konu dağılımı
+    veri/index.json                          ilçeler, mahalleler, sayılar, konu dağılımları
+                                             (`konular`: mahalleyle eşleşenler, `konular_tum`: tüm havuz)
     veri/mahalle/<ilce-slug>/<mahalle-slug>.json   o mahalleyi anan kararlar (yeniden eskiye)
 
 Bir kararın hangi mahalle sayfasında görüneceğini `karar_mahalle` tablosu
@@ -104,9 +105,14 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
             r.setdefault("mahalleler", []).append({"ilce": ilceler[bel]["ilce"], "ad": mah})
             gruplar[(bel, mah)].append(r)
         toplam = db.execute("SELECT COUNT(*) FROM karar").fetchone()[0]
+        konular_tum = Counter()
+        for (veri,) in db.execute("SELECT veri FROM karar"):
+            k = json.loads(veri)
+            konular_tum[k.get("kategori") or kategori(k)] += 1
         db.close()
     else:
         toplam = 0
+        konular_tum = Counter()
 
     mdir = cikti / "mahalle"
     index_ilceler = []
@@ -133,6 +139,7 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
         "mahalleli_karar": len(tum),
         "ilceler": index_ilceler,
         "konular": dict(konular.most_common()),
+        "konular_tum": dict(konular_tum.most_common()),
         "en_cok": [{"ilce": i, "ad": m, "slug": slug(m), "ilce_slug": slug(i), "sayi": n} for n, i, m in en_cok],
     }
     cikti.mkdir(parents=True, exist_ok=True)
