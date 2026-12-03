@@ -24,7 +24,8 @@ jobs:
           python-version: "3.12"
       - run: pip install -e .
       # topla.yml ile aynı yollar ve anahtar öneki: en son havuz geri yüklenir
-      - uses: actions/cache/restore@v4
+      - id: havuz
+        uses: actions/cache/restore@v4
         with:
           path: |
             veri
@@ -38,6 +39,14 @@ jobs:
             # En fazla 20 dakika: site gecikmesin, kalanını gece toplaması tamamlar
             timeout 1200 python -m demokrasitakibi topla --hepsi --sinir 300 || true
           fi
+      # İlk toplamayı önbelleğe yaz: sonraki yayınlar ve gece toplaması baştan başlamasın
+      - if: steps.havuz.outputs.cache-matched-key == '' && hashFiles('veri/kararlar.sqlite') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            veri
+            cache
+          key: havuz-${{ github.run_id }}
       - run: python -m demokrasitakibi site --cikti site
       - uses: actions/configure-pages@v5
         with:
