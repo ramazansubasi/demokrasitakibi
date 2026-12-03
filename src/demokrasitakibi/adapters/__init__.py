@@ -19,6 +19,7 @@ from .catalca import CatalcaAdaptor
 from .cekmekoy import CekmekoyAdaptor
 from .cityplus import CityPlusAdaptor
 from .esenyurt import EsenyurtAdaptor
+from .esenler import EsenlerAdaptor
 from .eyupsultan import EyupsultanAdaptor
 from .fatih import FatihAdaptor
 from .gungoren import GungorenAdaptor
@@ -28,10 +29,12 @@ from .kartal import KartalAdaptor
 from .ozet_pdf import (BahcelievlerAdaptor, KucukcekmeceAdaptor, SileAdaptor, SisliAdaptor,
                        SultanbeyliAdaptor, UmraniyeAdaptor)
 from .sariyer import SariyerAdaptor
+from .pendik import PendikAdaptor
 from .son_kararlar import BakirkoyAdaptor
 from .sultangazi import SultangaziAdaptor
 from .tuzla import TuzlaAdaptor
 from .uskudar import UskudarAdaptor
+from .zeytinburnu import ZeytinburnuAdaptor
 
 ADAPTORLER: dict[str, type[Adaptor]] = {
     "tuzla_api": TuzlaAdaptor,
@@ -62,6 +65,10 @@ ADAPTORLER: dict[str, type[Adaptor]] = {
     "uskudar_api": UskudarAdaptor,
     "gungoren_pdf": GungorenAdaptor,
     "avcilar_pdf": AvcilarAdaptor,
+    # Yalnızca Türkiye IP'sinden açılanlar (kayıt defterinde "erisim": "türkiye")
+    "pendik_arsiv": PendikAdaptor,
+    "zeytinburnu_pdf": ZeytinburnuAdaptor,
+    "esenler_html": EsenlerAdaptor,
 }
 
 __all__ = ["Adaptor", "ADAPTORLER"] + [a.__name__ for a in ADAPTORLER.values()]

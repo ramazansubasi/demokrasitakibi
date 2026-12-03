@@ -1,0 +1,68 @@
+name: Türkiye kaynakları ve Halk Özetleri
+# Yalnızca Türkiye IP'sinden açılan belediyeler (kayıt defterinde "erisim": "türkiye") ve
+# Halk Özeti yazımı, Türkiye'deki bir self-hosted runner'da (Windows, Ollama kurulu) çalışır.
+# Gece toplaması bitince başlar, havuzu (Actions önbelleği) alır, yeni kararları ekler,
+# özet yazar ve havuzu geri kaydeder; ardından "Siteyi yayınla" çalışır.
+# Kurulum: docs/self-hosted-runner.md
+on:
+  workflow_run:
+    workflows: ["Kararları topla"]
+    types: [completed]
+  workflow_dispatch:
+    inputs:
+      ozet_dakika:
+        description: "Halk Özeti için süre (dakika); 0 = özet yazma"
+        default: "960"
+# Havuzu aynı anda iki iş yazmasın: gece toplaması ile bu iş sırayla çalışır
+concurrency:
+  group: havuz
+  cancel-in-progress: false
+jobs:
+  turkiye:
+    runs-on: [self-hosted, windows, turkiye]
+    timeout-minutes: 1260
+    env:
+      PYTHONIOENCODING: utf-8
+      PYTHONUTF8: "1"
+      DT_OZET_MODEL: ${{ vars.DT_OZET_MODEL || 'gemma3:4b' }}  # 16 GB RAM'de 12b belleğe sığmıyor
+    defaults:
+      run:
+        shell: powershell
+    steps:
+      - uses: actions/checkout@v4
+      # Linux'ta kaydedilen havuzun Windows'ta açılabilmesi için enableCrossOsArchive gerekir
+      - id: havuz
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            veri
+            cache
+          key: havuz-turkiye-${{ github.run_id }}
+          restore-keys: havuz-
+          enableCrossOsArchive: true
+      - name: Havuz bulundu mu
+        run: |
+          if (-not (Test-Path veri/kararlar.sqlite)) { throw "Havuz önbellekten alınamadı; boş havuzla devam edilmez" }
+          "Önbellek: ${{ steps.havuz.outputs.cache-matched-key }}"
+      - name: Kurulum
+        run: |
+          python -m venv .venv
+          .venv/Scripts/python -m pip install -q -e .
+      - name: Türkiye kaynaklarını topla
+        timeout-minutes: 240
+        run: .venv/Scripts/python -m demokrasitakibi topla --turkiye
+      - name: Halk Özetleri
+        timeout-minutes: 1000
+        run: |
+          $dk = "${{ github.event.inputs.ozet_dakika || vars.DT_OZET_DAKIKA || '960' }}"
+          if ($dk -eq "0") { "Özet yazımı kapalı"; exit 0 }
+          .venv/Scripts/python -m demokrasitakibi ozetle --sure $dk
+      - run: .venv/Scripts/python -m demokrasitakibi ozet
+      - if: always() && hashFiles('veri/kararlar.sqlite') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            veri
+            cache
+          key: havuz-turkiye-${{ github.run_id }}
+          enableCrossOsArchive: true
