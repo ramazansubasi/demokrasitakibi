@@ -9,6 +9,7 @@ import json
 import sqlite3
 from pathlib import Path
 
+from .metin import metin_parmak_izi
 from .models import Karar
 
 KARAR_MAHALLE = """
@@ -39,6 +40,21 @@ CREATE TABLE IF NOT EXISTS karar (
 );
 CREATE INDEX IF NOT EXISTS karar_belediye_tarih ON karar (belediye, tarih);
 
+-- Halk Özeti'nin nasıl üretildiği: hangi model, hangi istem sürümü, hangi metinden
+CREATE TABLE IF NOT EXISTS halk_ozeti (
+    karar_id     TEXT PRIMARY KEY REFERENCES karar(id) ON DELETE CASCADE,
+    durum        TEXT NOT NULL,          -- tamam | uyarili | metin_yok | reddedildi | hata
+    ozet         TEXT,
+    belirsiz     INTEGER DEFAULT 0,
+    saglayici    TEXT,
+    model        TEXT,
+    istem_surumu TEXT,
+    metin_izi    TEXT,
+    uyarilar     TEXT,                   -- JSON liste
+    kaynak_url   TEXT,
+    uretildi     TEXT
+);
+
 -- Birçok karar içeren toplu belgeler (aylık PDF vb.): bölünüp işlendiğinde kaydedilir
 CREATE TABLE IF NOT EXISTS islenen (
     belediye  TEXT NOT NULL,
@@ -56,6 +72,7 @@ class Depo:
         Path(yol).parent.mkdir(parents=True, exist_ok=True)
         self.db = sqlite3.connect(yol)
         self.db.execute("PRAGMA foreign_keys = ON")
+        self.db.create_function("iz", 1, metin_parmak_izi, deterministic=True)
         self.db.executescript(SEMA)
 
     def var_mi(self, karar_id: str) -> bool:
@@ -83,6 +100,15 @@ class Depo:
             self.db.execute("DELETE FROM karar_mahalle WHERE karar_id = ?", (k.id,))
             self.db.executemany("INSERT OR IGNORE INTO karar_mahalle VALUES (?,?,?)",
                                 k.mahalle_satirlari())
+            b = k.ozet_bilgi
+            if b:
+                self.db.execute(
+                    """INSERT OR REPLACE INTO halk_ozeti
+                       (karar_id, durum, ozet, belirsiz, saglayici, model, istem_surumu, metin_izi, uyarilar,
+                        kaynak_url, uretildi) VALUES (?,?,?,?,?,?,?,?,?,?,?)""",
+                    (k.id, b.get("durum", ""), k.halk_ozeti, int(k.ozet_belirsiz), b.get("saglayici"),
+                     b.get("model"), b.get("istem_surumu"), b.get("metin_izi"),
+                     json.dumps(b.get("uyarilar", []), ensure_ascii=False), k.kaynak_url, b.get("uretildi")))
 
     def getir(self, karar_id: str) -> Karar | None:
         r = self.db.execute("SELECT veri FROM karar WHERE id = ?", (karar_id,)).fetchone()
@@ -93,6 +119,31 @@ class Depo:
             """SELECT k.veri FROM karar k JOIN karar_mahalle m ON m.karar_id = k.id
                WHERE m.belediye = ? AND m.mahalle = ? ORDER BY k.tarih DESC""", (belediye, mahalle))
         return [Karar.from_dict(json.loads(r[0])) for r in rows]
+
+    def ozet_bekleyenler(self, belediyeler: list[str] | None = None, istem_surumu: str | None = None,
+                         yeniden: bool = False, sinir: int | None = None) -> list[str]:
+        """Halk Özeti olmayan (ya da eski istem sürümüyle yazılmış) kararların kimlikleri, yeniden eskiye.
+
+        "metin_yok" durumundakiler metin değişmedikçe (ör. OCR ile okununcaya dek) atlanır; "hata" ve "reddedildi" yeniden denenir.
+        """
+        kosul = ["1=1"]
+        arg: list = []
+        if belediyeler:
+            kosul.append("k.belediye IN (%s)" % ",".join("?" * len(belediyeler)))
+            arg += belediyeler
+        if not yeniden:
+            kosul.append("""(o.karar_id IS NULL OR o.durum IN ('hata', 'reddedildi')
+                             OR (o.durum = 'metin_yok' AND o.metin_izi != iz(COALESCE(k.metin, '')))
+                             OR (? IS NOT NULL AND o.durum IN ('tamam', 'uyarili') AND o.istem_surumu != ?))""")
+            arg += [istem_surumu, istem_surumu]
+        sql = (f"SELECT k.id FROM karar k LEFT JOIN halk_ozeti o ON o.karar_id = k.id WHERE {' AND '.join(kosul)} "
+               "ORDER BY k.tarih DESC, k.id")
+        if sinir:
+            sql += f" LIMIT {int(sinir)}"
+        return [r[0] for r in self.db.execute(sql, arg)]
+
+    def ozet_sayim(self) -> dict[str, int]:
+        return dict(self.db.execute("SELECT durum, COUNT(*) FROM halk_ozeti GROUP BY durum"))
 
     def kararlar(self, belediye: str | None = None):
         q = "SELECT veri FROM karar" + (" WHERE belediye = ?" if belediye else "")

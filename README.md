@@ -10,7 +10,7 @@ Bağımsız bir çalışmadır. Resmî kayıt için her kararın belediyenin ken
 
 1. **Kaynaklar ve toplayıcı** (sürüyor): ortak karar şeması, belediye başına adaptör yapısı, SQLite havuz. Çalışan adaptörler (21): İBB, Adalar, Ataşehir, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Beşiktaş, Beylikdüzü, Çatalca, Eyüpsultan, Fatih, Kadıköy, Küçükçekmece, Maltepe, Sultanbeyli, Sultangazi, Şile, Şişli, Tuzla, Ümraniye. Taranmış PDF'ler Tesseract ile OCR'lanır (`apt install tesseract-ocr tesseract-ocr-tur`); toplu PDF'ler karar karar bölünür. CityPlus e-Belediye kaynakları (Kadıköy, Maltepe, Beylikdüzü) gerçek tarayıcıyla okunur: `pip install -e .[tarayici]` ve `python -m playwright install chromium`. 39 ilçenin envanteri: [docs/istanbul-envanter.md](docs/istanbul-envanter.md)
 2. **Mahalle eşleştirme** (İstanbul hazır): 39 ilçenin 975 mahallesi `mahalleler.json`'da. İBB kararlarında önce ilçe, sonra o ilçenin mahalleleri bulunur ve `karar_mahalle.belediye` sütununa ilçe kodu yazılır; böylece bir mahallenin sayfası hem ilçe hem İBB kararlarını gösterir. Liste değişince `topla` eski kararları kendiliğinden yeniden eşleştirir (elle: `python -m demokrasitakibi eslestir`).
-3. **Yerel Halk Özeti motoru**: yerelde çalışan açık bir model (Ollama) ile sade dilde, kaynağa bağlı özet.
+3. **Yerel Halk Özeti motoru** (hazır): yerelde çalışan açık bir model (Ollama) ile sade dilde, kaynağa bağlı özet; mahalleleri metinden doğrular. Kurulum ve ayarlar: [docs/halk-ozeti-motoru.md](docs/halk-ozeti-motoru.md)
 4. **Açık yayın**: mahalleye göre arama yapılan web sayfası ve açık veri (JSON/CSV/SQLite).
 
 ## Kurulum
@@ -29,7 +29,9 @@ python -m demokrasitakibi belediyeler            # kayıt defteri ve adaptör du
 python -m demokrasitakibi topla istanbul-tuzla   # bir belediyenin kararlarını havuza ekler
 python -m demokrasitakibi topla --hepsi          # adaptörü olan tüm belediyeler
 python -m demokrasitakibi topla istanbul-ibb --tam  # bilinen kararlarda durmadan tüm kaynağı tara
-python -m demokrasitakibi ozet                   # havuzdaki karar sayıları
+python -m demokrasitakibi ozet                   # havuzdaki karar ve özet sayıları
+python -m demokrasitakibi ozetle                 # özeti olmayan kararlara Halk Özeti yaz (Ollama gerekir)
+python -m demokrasitakibi topla istanbul-tuzla --halk-ozeti   # toplarken özet de yaz
 python -m demokrasitakibi site --cikti site      # site için JSON üretir (site/veri/)
 ```
 
@@ -55,10 +57,11 @@ Yerelde denemek için: `python -m demokrasitakibi site --cikti site && python -m
 | `src/demokrasitakibi/data/belediyeler.json` | Belediye kayıt defteri: site, adaptör, durum |
 | `src/demokrasitakibi/data/mahalleler.json` | İlçe başına mahalle listeleri |
 | `src/demokrasitakibi/mahalle.py` | Metinden mahalle çıkarma |
-| `src/demokrasitakibi/depo.py` | SQLite havuz: `karar` ve `karar_mahalle` tabloları |
+| `src/demokrasitakibi/depo.py` | SQLite havuz: `karar`, `karar_mahalle` ve `halk_ozeti` tabloları |
+| `src/demokrasitakibi/topla.py` | Toplama hattı: listele → indir → metin (gerekirse OCR) → mahalle → Halk Özeti → kaydet |
+| `src/demokrasitakibi/ozet/` | Halk Özeti motoru: istem, denetim, model sağlayıcıları (Ollama, OpenAI uyumlu, Anthropic) |
 | `src/demokrasitakibi/site.py` | Havuzdan site için JSON dışa aktarma |
 | `site/index.html` | Mahalle odaklı web sayfası |
-| `src/demokrasitakibi/topla.py` | Toplama hattı: listele → indir → metin → mahalle → kaydet |
 
 ## Yeni belediye eklemek
 

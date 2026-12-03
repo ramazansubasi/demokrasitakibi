@@ -1,7 +1,8 @@
 """Toplama hattı: adaptörden kararları al → PDF metnini çıkar → mahalleleri bul → havuza yaz.
 
 Yalnızca havuzda olmayan kararlar işlenir; böylece her gece çalıştırıldığında
-sadece yeni kararlar indirilir. Halk Özeti bu hatta 3. adımda eklenecek.
+sadece yeni kararlar indirilir. `ozetleyici` verilirse (bkz. ozet/motor.py) her
+yeni karara kaydedilmeden önce Halk Özeti yazılır.
 """
 from __future__ import annotations
 
@@ -46,7 +47,7 @@ def belge_metni(url: str, belediye: str, onbellek: Path | None = None) -> str:
 
 
 def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
-          sinir: int | None = None, adaptor=None, tam: bool = False) -> dict:
+          sinir: int | None = None, adaptor=None, tam: bool = False, ozetleyici=None) -> dict:
     """Bir belediyenin yeni kararlarını havuza ekler.
 
     tam=True: erken durmadan kaynağın tamamını tarar. Kaynak bir kez sonuna
@@ -99,6 +100,12 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
             # Son çare: kaynağın yayın tarihi (karar tarihinden birkaç gün sonra olabilir)
             p.tarih = p.tarih or tarih_bul(p.metin) or p.ham.get("yayin_tarihi")
             mahalleleri_ata(p, mah, ilce_listesi)
+            if ozetleyici is not None:
+                try:
+                    s = ozetleyici.uygula(p)
+                    sonuc[f"ozet_{s.durum}"] = sonuc.get(f"ozet_{s.durum}", 0) + 1
+                except Exception as e:  # özet hatası kararın havuza girmesini engellemesin
+                    log.warning("%s: Halk Özeti yazılamadı: %s", p.id, e)
             depo.kaydet(p)
             sonuc["yeni"] += 1
         # Hâlâ yeni karar eklenen toplu sayfalar (ör. bu yılın sayfası) her seferinde yeniden okunur

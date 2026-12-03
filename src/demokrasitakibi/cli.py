@@ -5,11 +5,15 @@
     demokrasitakibi topla --hepsi            # adaptörü olan tüm belediyeler
     demokrasitakibi eslestir                 # havuzdaki kararların mahallelerini yeniden bulur
     demokrasitakibi ozet                     # havuzdaki karar sayıları
+    demokrasitakibi topla istanbul-tuzla --halk-ozeti   # toplarken Halk Özeti de yaz
+    demokrasitakibi ozetle                   # özeti olmayan kararlara Halk Özeti yaz
+    demokrasitakibi ozetle --karar ID --kuru # tek kararı dene, kaydetme
     demokrasitakibi site --cikti site        # statik site için JSON üretir
 """
 from __future__ import annotations
 
 import argparse
+import json
 import logging
 import sys
 
@@ -29,8 +33,17 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("--sinir", type=int, help="en fazla bu kadar yeni karar işle (deneme için)")
     t.add_argument("--tam", action="store_true",
                    help="bilinen kararlarda durmadan kaynağın tamamını tara (eksik tamamlama)")
+    t.add_argument("--halk-ozeti", action="store_true", help="yeni kararlara Halk Özeti de yaz (model gerekir)")
+    _model_secenekleri(t)
     alt.add_parser("eslestir", help="mahalle listeleri değişmese de tüm kararları yeniden eşleştir")
     alt.add_parser("ozet")
+    o = alt.add_parser("ozetle", help="havuzdaki kararlara Halk Özeti yaz")
+    o.add_argument("belediye", nargs="*", help="yalnızca bu belediyeler (boş: hepsi)")
+    o.add_argument("--karar", action="append", help="yalnızca bu karar kimliği (tekrarlanabilir)")
+    o.add_argument("--sinir", type=int, help="en fazla bu kadar karar işle")
+    o.add_argument("--yeniden", action="store_true", help="özeti olanları da yeniden yaz")
+    o.add_argument("--kuru", action="store_true", help="sonucu yazdır, havuza kaydetme")
+    _model_secenekleri(o)
     s = alt.add_parser("site")
     s.add_argument("--cikti", default="site")
     a = p.parse_args(argv)
@@ -46,15 +59,18 @@ def main(argv: list[str] | None = None) -> int:
         print(f"{i['toplam_karar']} karar, {i['mahalleli_karar']} mahalle eşleşmeli karar → {a.cikti}/veri")
         return 0
     depo = Depo(a.veritabani)
+    if a.komut == "ozetle":
+        return ozetle(depo, a)
     if a.komut == "topla":
         kodlar = [k for k, b in belediyeler().items() if b.get("adaptor")] if a.hepsi else a.belediye
         if not kodlar:
             p.error("belediye kodu verin ya da --hepsi kullanın")
+        motor = _motor(a) if a.halk_ozeti else None
         eslestir(depo)  # mahalle listeleri güncellendiyse eski kararlar da güncellenir
         hata = 0
         for kod in kodlar:
             try:
-                print(kod, topla(kod, depo, sinir=a.sinir, tam=a.tam))
+                print(kod, topla(kod, depo, sinir=a.sinir, tam=a.tam, ozetleyici=motor))
             except Exception as e:  # bir belediyedeki sorun diğerlerini durdurmasın
                 logging.error("%s: %s", kod, e)
                 hata += 1
@@ -65,7 +81,47 @@ def main(argv: list[str] | None = None) -> int:
     if a.komut == "ozet":
         for kod, n in sorted(depo.sayim().items()):
             print(f"{kod:28} {n}")
+        for durum, n in sorted(depo.ozet_sayim().items()):
+            print(f"halk özeti: {durum:18} {n}")
         return 0
+    return 0
+
+
+def _model_secenekleri(p: argparse.ArgumentParser) -> None:
+    p.add_argument("--saglayici", help="ollama (varsayılan), openai ya da anthropic; ortam: DT_OZET_SAGLAYICI")
+    p.add_argument("--model", help="ör. gemma3:12b, qwen3:8b; ortam: DT_OZET_MODEL")
+    p.add_argument("--yedek", help="birincil ulaşılamazsa denenecek sağlayıcı; ortam: DT_OZET_YEDEK")
+
+
+def _motor(a):
+    from .ozet import HalkOzetiMotoru, ortamdan
+
+    return HalkOzetiMotoru(ortamdan(a.saglayici, a.model, a.yedek))
+
+
+def ozetle(depo: Depo, a) -> int:
+    from .ozet import ISTEM_SURUMU
+
+    motor = _motor(a)
+    kimlikler = a.karar or depo.ozet_bekleyenler(a.belediye or None, ISTEM_SURUMU, a.yeniden, a.sinir)
+    sayac: dict[str, int] = {}
+    for i, kid in enumerate(kimlikler, 1):
+        k = depo.getir(kid)
+        if k is None:
+            logging.error("karar bulunamadı: %s", kid)
+            continue
+        s = motor.uygula(k)
+        sayac[s.durum] = sayac.get(s.durum, 0) + 1
+        if a.kuru:
+            print(json.dumps({"id": kid, "durum": s.durum, "ozet": s.ozet, "mahalleler": k.mahalleler,
+                              "belirsiz": s.belirsiz, "uyarilar": s.uyarilar}, ensure_ascii=False, indent=2))
+        else:
+            depo.kaydet(k)
+            logging.info("[%d/%d] %s %s", i, len(kimlikler), kid, s.durum)
+        if s.durum == "hata" and sayac["hata"] >= 3 and not sayac.get("tamam") and not sayac.get("uyarili"):
+            logging.error("model sunucusuna ulaşılamıyor, durduruldu: %s", "; ".join(s.uyarilar))
+            return 1
+    print("halk özeti:", sayac or "bekleyen karar yok")
     return 0
 
 
