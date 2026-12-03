@@ -26,12 +26,16 @@ from .metin import kucuk
 # Sıra önemli: ilk eşleşen kategori seçilir ("parka isim verilmesi" → İsim verme).
 KATEGORILER: list[tuple[str, str]] = [
     ("İsim verme", r"isim veril|ad[ıi] veril|adının veril|isminin veril|isimlendir"),
-    ("Bütçe", r"bütçe|kesin hesap|borçlanma|kredi kullan|ek ödenek"),
-    ("Kentsel dönüşüm", r"riskli alan|riskli yapı|kentsel dönüşüm|kentsel yenileme"),
+    ("Bütçe", r"bütçe|kesin hesap|borçlanma|kredi kullan|ödenek"),
+    ("Kentsel dönüşüm", r"riskli alan|riskli yapı|rezerv yapı|kentsel dönüşüm|kentsel yenileme"),
+    ("Taşınmaz", r"taşınmaz|tahsis|satış|devr|devir|bağış|kiraya|kiralan|irtifak|takas"),
     ("İmar", r"imar|plan değişikli|plan tadilat|parselasyon|\bparsel|\bada\b"),
     ("Ulaşım", r"otopark|trafik|ulaşım|otobüs|metro|tramvay|durak|tek yön|yol\b|cadde|sokak"),
     ("Park ve yeşil alan", r"park|yeşil alan|ağaç|bahçe|koru"),
     ("Sosyal hizmet", r"kreş|sosyal|yardım|engelli|yaşlı|öğrenci|burs|kurs|gıda"),
+    ("Ücret tarifesi", r"tarife"),
+    ("Protokol ve işbirliği", r"protokol|kardeş şehir|işbirliği|hibe|birliği"),
+    ("Kurumsal işleyiş", r"yönetmeli|yönerge|komisyon|encümen|seçimi|kadro|ihdas|huzur hakkı|faaliyet raporu|stratejik plan|performans program"),
 ]
 METIN_SINIRI = 20000
 
