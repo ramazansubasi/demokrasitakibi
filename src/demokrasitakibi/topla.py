@@ -77,6 +77,12 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
                 break
             continue
         ardisik = 0
+        try:
+            adaptor.hazirla(k)  # ör. belge adresini kararın kendi sayfasından okur
+        except Exception as e:
+            log.warning("%s hazırlanamadı: %s", k.kaynak_url or k.kaynak_id, e)
+            sonuc["hata"] += 1
+            continue
         metinler, okunamayan = [], 0
         for b in k.belgeler:
             try:

@@ -41,6 +41,13 @@ class Adaptor(ABC):
     belge_getir: Callable[[str], bytes] | None = None
     belge_metni: Callable[[bytes], str] | None = None
 
+    def hazirla(self, karar: Karar) -> None:
+        """Havuzda olmayan bir karar indirilmeden hemen önce çağrılır.
+
+        Listede yalnızca kararın sayfası olan kaynaklar (ör. Esenler) belge adresini
+        burada doldurur; böylece bilinen kararların sayfaları her gece yeniden açılmaz.
+        """
+
     def bol(self, karar: Karar, metin: str) -> list[Karar]:
         """Belgeleri okunmuş kaydı kararlara ayırır. Varsayılan: kayıt tek karardır.
 

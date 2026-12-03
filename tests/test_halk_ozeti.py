@@ -288,3 +288,15 @@ def test_ozetle_komutu(tmp_path, monkeypatch, capsys):
     # ikinci çalıştırmada bekleyen yok, model çağrılmaz
     assert cli.main(["--veritabani", str(db), "ozetle"]) == 0
     assert "bekleyen karar yok" in capsys.readouterr().out
+
+
+def test_ozetle_sure_dolunca_durur(tmp_path, monkeypatch, capsys):
+    db = tmp_path / "db.sqlite"
+    depo = Depo(db)
+    depo.kaydet(tuzla_karari())
+    depo.db.close()
+    sahte = Sahte(yanit(IYI_OZET, [("", "Şifa")]))
+    monkeypatch.setattr("demokrasitakibi.ozet.ortamdan", lambda *a, **k: sahte)
+    assert cli.main(["--veritabani", str(db), "ozetle", "--sure", "0"]) == 0
+    assert "bekleyen karar yok" in capsys.readouterr().out
+    assert Depo(db).getir(tuzla_karari().id).halk_ozeti == ""
