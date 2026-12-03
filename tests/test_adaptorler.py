@@ -163,7 +163,7 @@ def test_tarih_virgullu_ay_adi():
 
 def test_goruntu_belgesi_ocr_yolu(monkeypatch):
     from demokrasitakibi import metin
-    monkeypatch.setattr(metin, "goruntu_ocr", lambda b: "OCR:" + str(len(b)))
+    monkeypatch.setattr(metin, "goruntu_ocr", lambda b, **kw: "OCR:" + str(len(b)))
     jpeg = b"\xff\xd8\xff\xe0" + b"0" * 10
     assert metin.pdf_metni(jpeg, ocr=True) == "OCR:14"
     assert metin.pdf_metni(jpeg, ocr=False) == ""

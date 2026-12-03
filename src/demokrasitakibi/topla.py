@@ -23,11 +23,11 @@ from .metin import bosluk, karar_no_bul, konu_bul, norm, pdf_metni, tarih_bul
 log = logging.getLogger(__name__)
 
 
-def belge_indir(url: str, onbellek: Path) -> bytes:
+def belge_indir(url: str, onbellek: Path, getir=None) -> bytes:
     yol = onbellek / (hashlib.sha1(url.encode()).hexdigest() + ".pdf")
     if yol.exists() and yol.stat().st_size > 1000:
         return yol.read_bytes()
-    veri = http.get(url)
+    veri = (getir or http.get)(url)
     yol.parent.mkdir(parents=True, exist_ok=True)
     yol.write_bytes(veri)
     return veri
@@ -80,7 +80,11 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
         metinler, okunamayan = [], 0
         for b in k.belgeler:
             try:
-                metinler.append(pdf_metni(belge_indir(b.url, onbellek / belediye_kodu)))
+                if adaptor.belge_getir is None:
+                    veri = belge_indir(b.url, onbellek / belediye_kodu)
+                else:
+                    veri = belge_indir(b.url, onbellek / belediye_kodu, adaptor.belge_getir)
+                metinler.append((adaptor.belge_metni or pdf_metni)(veri))
             except Exception as e:
                 log.warning("belge okunamadı %s: %s", b.url, e)
                 sonuc["hata"] += 1

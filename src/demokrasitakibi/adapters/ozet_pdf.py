@@ -59,7 +59,7 @@ class TopluPdfAdaptor(Adaptor):
                 continue
             if self.OZET:
                 # Özet satırı: tarih ve numaradan sonrası kararın konusu
-                p.metin = re.sub(self.DESEN, "", p.metin, count=1, flags=re.I).strip()
+                p.metin = re.sub(self.DESEN, "", p.metin, count=1, flags=re.I | re.M).strip()
                 p.konu = p.baslik = bosluk(p.metin)[:300]
             else:
                 p.baslik = f"{p.ham.get('yil') or ''} {karar.baslik} karar {p.karar_no}".strip()

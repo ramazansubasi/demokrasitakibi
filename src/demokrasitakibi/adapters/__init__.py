@@ -9,23 +9,29 @@ kaynağı okuyup ortak `Karar` şemasına çevirir. Yeni belediye eklemek için:
 """
 from .adalar import AdalarAdaptor
 from .atasehir import AtasehirAdaptor
+from .avcilar import AvcilarAdaptor
 from .bagcilar import BagcilarAdaptor
 from .base import Adaptor
 from .basaksehir import BasaksehirAdaptor
 from .besiktas import BesiktasAdaptor
 from .buyukcekmece import BuyukcekmeceAdaptor
 from .catalca import CatalcaAdaptor
+from .cekmekoy import CekmekoyAdaptor
 from .cityplus import CityPlusAdaptor
 from .esenyurt import EsenyurtAdaptor
 from .eyupsultan import EyupsultanAdaptor
 from .fatih import FatihAdaptor
+from .gungoren import GungorenAdaptor
 from .ibb import IBBAdaptor
 from .kagithane import KagithaneAdaptor
+from .kartal import KartalAdaptor
 from .ozet_pdf import (BahcelievlerAdaptor, KucukcekmeceAdaptor, SileAdaptor, SisliAdaptor,
                        SultanbeyliAdaptor, UmraniyeAdaptor)
+from .sariyer import SariyerAdaptor
 from .son_kararlar import BakirkoyAdaptor
 from .sultangazi import SultangaziAdaptor
 from .tuzla import TuzlaAdaptor
+from .uskudar import UskudarAdaptor
 
 ADAPTORLER: dict[str, type[Adaptor]] = {
     "tuzla_api": TuzlaAdaptor,
@@ -50,6 +56,12 @@ ADAPTORLER: dict[str, type[Adaptor]] = {
     "buyukcekmece_html": BuyukcekmeceAdaptor,
     "kagithane_html": KagithaneAdaptor,
     "esenyurt_form": EsenyurtAdaptor,
+    "sariyer_tarayici": SariyerAdaptor,
+    "kartal_tarayici": KartalAdaptor,
+    "cekmekoy_saysis": CekmekoyAdaptor,
+    "uskudar_api": UskudarAdaptor,
+    "gungoren_pdf": GungorenAdaptor,
+    "avcilar_pdf": AvcilarAdaptor,
 }
 
 __all__ = ["Adaptor", "ADAPTORLER"] + [a.__name__ for a in ADAPTORLER.values()]
