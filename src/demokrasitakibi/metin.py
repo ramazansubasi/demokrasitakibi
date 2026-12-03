@@ -90,14 +90,16 @@ def tarih_cevir(s: str | None) -> str | None:
 def tarih_bul(metin: str) -> str | None:
     """Karar metnindeki 'Karar Tarihi: 05.11.2026' ya da 'Meclisinin 02.11.2026 tarihinde yapılan'
     ifadesinden tarihi çıkarır."""
-    m = (re.search(r"KARAR\s+TAR[İI]H[İI]\s*:?\s*(\d{1,2}\s*[./]\s*\d{1,2}\s*[./]\s*\d{4})", metin, re.I)
+    m = (re.search(r"KARAR\s+TAR[İI]H[İI]\s*[:.…]*\s*(\d{1,2}\s*[./]\s*\d{1,2}\s*[./]\s*\d{4})", metin, re.I)
          or re.search(r"Meclis[İIi]n[İIi]n\s+(\d{1,2}[./]\d{1,2}[./]\d{4})\s+tarih", metin, re.I))
     return tarih_cevir(re.sub(r"\s+", "", m.group(1))) if m else None
 
 
 def konu_bul(metin: str) -> str:
-    """Karar metnindeki 'KARAR KONUSU “...”' ya da 'KONU : ...' ifadesinden konuyu çıkarır."""
-    m = re.search(r"KARAR\s+KONUSU\s*:?\s*[“\"]([^”\"]{3,400})[”\"]", metin)
+    """Karar metnindeki 'KARAR(IN) KONUSU “...”' ya da 'KONU : ...' ifadesinden konuyu çıkarır."""
+    m = re.search(r"KARAR(?:IN)?\s+KONUSU\s*:?\s*[“\"]([^”\"]{3,400})[”\"]", metin)
+    if not m:  # Tuzla 2021-2024: tırnaksız "KARARIN KONUSU ... Belediye meclisini teşkil eden"
+        m = re.search(r"KARAR(?:IN)?\s+KONUSU\s*:?\s*(.{3,400}?)\s+(?:Belediye\s+meclisini|BELEDİYE\s+MECLİSİNİ)", metin)
     if not m:
         m = re.search(r"\bKONU(?:SU)?\s*:\s*(.{3,400}?)(?:\s+TEKL[İI]F\b|\s+[İI]LG[İI]\b|$)", metin)
     if not m:
@@ -109,6 +111,6 @@ def konu_bul(metin: str) -> str:
 
 
 def karar_no_bul(metin: str) -> int | None:
-    """'Karar No 118', 'KARAR NO : 2026/118' gibi ifadelerden karar numarası."""
-    m = re.search(r"KARAR\s+(?:NO|SAYISI)\s*[:.]?\s*(?:\d{4}\s*/\s*)?(\d{1,4})\b", metin, re.I)
+    """'Karar No 118', 'KARAR NO : 2026/118', 'KARAR NO ....084...' gibi ifadelerden karar numarası."""
+    m = re.search(r"KARAR\s+(?:NO|SAYISI)\s*[:.…]*\s*(?:\d{4}\s*/\s*)?(\d{1,4})\b", metin, re.I)
     return int(m.group(1)) if m else None

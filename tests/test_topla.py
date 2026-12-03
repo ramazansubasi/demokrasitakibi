@@ -41,6 +41,11 @@ def test_metinden_konu_tarih_no():
     assert (tarih_bul(t), karar_no_bul(t), konu_bul(t)) == ("2026-10-09", 136, "Bütçe Tasarısı (2027-2029)")
     b = "Karar Tarihi 05.01.2026 MECLİS KARARI Karar No 2026 / 1 KONU : Denetim Komisyonunun oluşturulması. TEKLİF : Yazı"
     assert (tarih_bul(b), karar_no_bul(b), konu_bul(b)) == ("2026-01-05", 1, "Denetim Komisyonunun oluşturulması.")
+    # Tuzla 2021-2024 biçimi: noktalı boşluklar ve "KARARIN KONUSU"
+    e = "TUZLA BELEDİYE BAŞKANLIĞI MECLİS KARARI KARAR TARİHİ ...07.09.2023.... KARAR NO ....084... KARARIN KONUSU “Ek Ödenek” Belediye"
+    assert (tarih_bul(e), karar_no_bul(e), konu_bul(e)) == ("2023-09-07", 84, "Ek Ödenek")
+    f = "KARAR NO ....84... KARARIN KONUSU 2022 Yılı Performans Programı Belediye meclisini teşkil eden zevat"
+    assert konu_bul(f) == "2022 Yılı Performans Programı"
     assert tarih_cevir("5 Kasım 2026") == "2026-11-05"
 
 
