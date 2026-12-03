@@ -28,17 +28,17 @@ from .metin import kucuk
 KATEGORILER: list[tuple[str, str]] = [
     ("İsim verme", r"isim veril|ismi veril|ad[ıi] veril|ad[ıi]n[ıi]n\b.{0,40}veril|isminin|isimlendir"),
     ("Şirket ve iştirak", r"sermaye|rüçhan|iştirak|şirket"),
-    ("Bütçe", r"bütçe|kesin hesap|borçlanma|kredi kullan|ödenek|gelir hesab|tahakkuk|mali destek|nakdi destek|aktarım"),
-    ("Kentsel dönüşüm", r"riskli alan|riskli yapı|rezerv yapı|kentsel dönüşüm|kentsel yenileme"),
+    ("Bütçe", r"bütçe|kesin hesa|yıllara sari|haciz|haczed|borçlanma|kredi kullan|ödenek|gelir hesab|tahakkuk|mali destek|nakdi destek|aktarım"),
+    ("Kentsel dönüşüm", r"riskli alan|riskli yapı|yenileme alanı|rezerv yapı|kentsel dönüşüm|kentsel yenileme"),
     ("Taşınmaz", r"taşınmaz|gayrimenkul|tahsis|satış|devr|devir|bağış|kira|irtifak|takas|trampa|kamulaştır"),
     ("İmar", r"imar|plan değişikli|plan tadilat|plan not|plan teklif|\bn[iı]p\b|\bu\.?[iı]\.?p\b|kanip|kauip|ölçekli"
-             r"|parselasyon|\bparsel|\bada\b|yapılaşma|kırsal yerleşik|mahalle sınır"),
+             r"|parselasyon|\bparsel|\bada\b|yapılaşma|kırsal yerleşik|mahalle sınır|ticaret uygulaması|zemin kat"),
     ("Ruhsat ve denetim", r"içkili yer|ruhsat|özel güvenlik|umuma açık|zabıta|denetim"),
     ("Ulaşım", r"otopark|trafik|ulaşım|otobüs|metro|tramvay|durak|tek yön|yol\b|cadde|sokak|deniz araç|gemi|iett"),
     ("Ücret tarifesi", r"tarife"),
     ("Altyapı ve temizlik", r"doğalgaz|doğal gaz|alt ?yapı|kanalizasyon|içme suyu|yağmur suyu|elektrik|aydınlatma|çöp|atık|temizlik"),
     ("Park ve yeşil alan", r"park|yeşil alan|ağaç|bahçe|koru"),
-    ("Sosyal hizmet", r"kreş|sosyal|yardım|engelli|yaşlı|öğrenci|burs|kurs|gıda|sağlık|spor|kültür|eğitim|çocuk|genç|kadın|kent lokanta|tohum|tarım"),
+    ("Sosyal hizmet", r"kreş|sosyal|yardım|engelli|yaşlı|öğrenci|burs|kurs|gıda|sağlık|spor|kültür|eğitim|çocuk|genç|kadın|kent lokanta|tohum|tarım|tiyatro|yarışma|festival"),
     ("Protokol ve işbirliği", r"protokol|kardeş şehir|kardeş kent|iş ?birliği|hibe|(?<!oy)(?<!oy )birliği"),
     ("Kurumsal işleyiş", r"yönetmeli|yönerge|komisyon|encümen|seçimi|kadro|ihdas|huzur hakkı|faaliyet raporu|stratejik plan|performans program"
                          r"|başkan vekil|başkanlık divan|tatil|yetki|vekil|yurt ?dışı|görevlendir|pasaport|birim ad|müdürlü|karar özet|kent konsey"

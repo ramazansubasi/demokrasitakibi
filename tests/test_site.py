@@ -37,6 +37,7 @@ def test_kategori_ve_oylama():
                               "TEKLİF_____: Belediyemiz, imar ..."}) == "Kurumsal işleyiş"
     assert kategori({"baslik": "Meclis Kararı Alınması.",
                      "metin": "... yazısında; BAŞKANLIK MAKAMINA İstanbul Barosu ile Belediyemiz arasında protokol ..."}) == "Protokol ve işbirliği"
+    assert kategori({"konu": "2025 MALİ YILI KESİN HESABI-08.05.2026-(58)"}) == "Bütçe"
     assert kategori({"konu": "Yangın tatbikatı", "metin": "oybirliği ile kabul edildi"}) == "Diğer"
     assert oylama("... teklifin kabulüne oybirliği ile karar verildi.") == "Oybirliği"
     assert oylama("OY ÇOKLUĞU ile kabul edildi") == "Oy çokluğu"
