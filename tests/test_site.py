@@ -48,8 +48,12 @@ def test_disa_aktar(tmp_path):
     assert ks[1]["belgeler"] == ["https://x/a.pdf"]
     assert {m["ad"] for m in ks[0]["mahalleler"]} == {"Aydınlı", "Şifa"}
     assert i["en_cok"][0]["ad"] == "Aydınlı"
+    # Mahalle grafiği yalnız eşleşenleri, tüm-havuz grafiği İBB kararı dahil hepsini sayar.
+    assert sum(i["konular"].values()) == 2
+    assert i["konular_tum"] == {"Park ve yeşil alan": 1, "Bütçe": 1, "Diğer": 1}
 
 
 def test_bos_havuz(tmp_path):
     i = disa_aktar(tmp_path / "yok.sqlite", tmp_path / "site")
     assert i["toplam_karar"] == 0 and (tmp_path / "site/veri/index.json").exists()
+    assert i["konular_tum"] == {}

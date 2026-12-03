@@ -111,7 +111,8 @@ summary{cursor:pointer;color:var(--lnk);font-weight:600}
     <div class="box"><h2>Açık veri</h2><p class="lede" id="acik">Tüm veriler ve kod MIT lisansıyla açık.</p>
       <p><a href="https://github.com/ramazansubasi/demokrasitakibi">GitHub'da proje</a> · <a id="jsonlink" href="veri/index.json">Bu sayfanın verisi (JSON)</a></p></div>
     <div class="box"><h2>En çok karar çıkan mahalleler</h2><ul class="near" id="near"></ul></div>
-    <div class="box"><h2>Kararların konusu</h2><p class="lede">Havuzdaki, mahalleyle eşleşmiş kararlar.</p><div id="bars"></div></div>
+    <div class="box"><h2>Kararların konusu</h2><p class="lede" id="bars-not">Havuzdaki, mahalleyle eşleşmiş kararlar.</p><div id="bars"></div></div>
+    <div class="box" id="tum-box" hidden><h2>Tüm kararların konusu</h2><p class="lede" id="bars-tum-not">Havuzdaki bütün kararlar, mahalleyle eşleşmeyenler de dahil.</p><div id="bars-tum"></div></div>
   </aside>
 </main>
 <p class="note in">Bağımsız bir çalışmadır. Halk Özeti yapay zekâ ile resmî metinden hazırlanır; bağlayıcı olan belediyenin yayımladığı metindir. Her kararın kaynağı kartında yer alır. <span id="guncel"></span></p>
@@ -192,9 +193,17 @@ function render(){
   $('more').innerHTML=list.length>st.lim?`<button class="yb" id="mb">Daha eski kararları göster (${list.length-st.lim} karar daha)</button>`:list.length&&list[list.length-1].tarih?`<p class="lede">Kaynakta ${esc(name)} için ulaşılabilen en eski karar: ${fmt(list[list.length-1].tarih)}.</p>`:'';
   if(list.length>st.lim)$('mb').onclick=()=>{st.lim+=10;render()};
 }
+function bars(id,d){
+  const tot=Object.values(d).reduce((a,b)=>a+b,0),mx=Math.max(1,...Object.values(d));
+  $(id).innerHTML=tot?Object.entries(d).map(([c,n])=>`<div class="bar" style="--c:${col(c)}" title="${n.toLocaleString('tr-TR')} karar"><span>${esc(c)}</span><span style="width:${n/mx*100}%"></span><span>%${Math.round(n/tot*100)}</span></div>`).join(''):'<p class="bos">Henüz veri yok.</p>';
+  return tot;
+}
 function side(){
-  const tot=Object.values(IDX.konular).reduce((a,b)=>a+b,0),mx=Math.max(1,...Object.values(IDX.konular));
-  $('bars').innerHTML=tot?Object.entries(IDX.konular).map(([c,n])=>`<div class="bar" style="--c:${col(c)}"><span>${esc(c)}</span><span style="width:${n/mx*100}%"></span><span>%${Math.round(n/tot*100)}</span></div>`).join(''):'<p class="bos">Henüz veri yok.</p>';
+  const tr=n=>n.toLocaleString('tr-TR');
+  const m=bars('bars',IDX.konular);
+  if(m)$('bars-not').textContent=`Yalnız bir mahalleyle eşleşmiş ${tr(m)} karar.`;
+  if(IDX.konular_tum){$('tum-box').hidden=false;const t=bars('bars-tum',IDX.konular_tum);
+    if(t)$('bars-tum-not').textContent=`Havuzdaki ${tr(t)} kararın tamamı; mahalleyle eşleşmeyenler de dahil.`}
   $('near').innerHTML=IDX.en_cok.length?IDX.en_cok.map(n=>`<li><a href="#${esc(n.ilce_slug)}/${esc(n.slug)}">${esc(n.ad)}, ${esc(n.ilce)}</a><span>${n.sayi} karar</span></li>`).join(''):'<li class="bos">Henüz veri yok.</li>';
   $('acik').textContent=`Havuzda ${IDX.toplam_karar.toLocaleString('tr-TR')} karar var; ${IDX.mahalleli_karar.toLocaleString('tr-TR')} tanesi bir mahalleyle eşleşti. Tüm veriler ve kod MIT lisansıyla açık.`;
   $('guncel').textContent='Son güncelleme: '+new Date(IDX.guncellendi).toLocaleString('tr-TR')+'.';
