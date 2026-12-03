@@ -15,11 +15,29 @@ def test_kategori_ve_oylama():
     assert kategori({"baslik": "Parka isim verilmesi"}) == "İsim verme"
     assert kategori({"konu": "1/1000 ölçekli uygulama imar planı değişikliği"}) == "İmar"
     assert kategori({"konu": "Otopark ücret tarifesi"}) == "Ulaşım"
-    assert kategori({"konu": "Meclis tatili"}) == "Diğer"
+    assert kategori({"konu": "Meclis tatili"}) == "Kurumsal işleyiş"
+    assert kategori({"konu": "Çeltik ekimi"}) == "Diğer"
     assert kategori({"konu": "Aydınlı Mah. 6070 Ada 2 Parsel - Tahsis"}) == "Taşınmaz"
     assert kategori({"konu": "2026 Mali Yılı Ücret Tarife Tekliflerinin Hazırlanması"}) == "Ücret tarifesi"
     assert kategori({"konu": "Kardeş Şehir (Zonguldak Kilimli Muslu Belediyesi)"}) == "Protokol ve işbirliği"
     assert kategori({"konu": "Halkla İlişkiler Müdürlüğü Görev ve Çalışma Yönetmeliği"}) == "Kurumsal işleyiş"
+    # Yeni kurallar: kısaltmalı plan adları, şirketler, ruhsat, isim verme kalıpları
+    assert kategori({"konu": "Kartal E-5 Kuzeyi 1/5000 Ölçekli NİP Değişikliği Hk."}) == "İmar"
+    assert kategori({"konu": "Sultanbeyli İlçesi, Çatı Alanlarına Yönelik Plan Notu Değişikliği"}) == "İmar"
+    assert kategori({"konu": "İSFALT Sermaye Artırımından Doğan Rüçhan Hakkı"}) == "Şirket ve iştirak"
+    assert kategori({"konu": "İçkili Yer Bölge Krokisi/Büyükada"}) == "Ruhsat ve denetim"
+    assert kategori({"konu": "Müslüm Şahin Adının Parka Verilmesi"}) == "İsim verme"
+    assert kategori({"konu": "Gayrimenkul Kiraları"}) == "Taşınmaz"
+    assert kategori({"konu": "Belediye Başkan Vekili Seçimi"}) == "Kurumsal işleyiş"
+    # Komisyon adı konuyu yanıltmaz ("Plan ve Bütçe Komisyonu" → Bütçe değil)
+    assert kategori({"konu": "Plan ve Bütçe Komisyonunun, Sokak Aydınlatma raporu"}) == "Ulaşım"
+    # Başlık bilgi taşımıyorsa metindeki konu satırı kullanılır
+    assert kategori({"baslik": "Adalar Belediye Meclisi kararı 2026/3",
+                     "metin": "Karar No : 2026/03 ADALAR BELEDİYESİ MECLİS KARARI TEKLİF ÖZÜ_____ : Dolu -Boş Kadro Değişikliği "
+                              "TEKLİF_____: Belediyemiz, imar ..."}) == "Kurumsal işleyiş"
+    assert kategori({"baslik": "Meclis Kararı Alınması.",
+                     "metin": "... yazısında; BAŞKANLIK MAKAMINA İstanbul Barosu ile Belediyemiz arasında protokol ..."}) == "Protokol ve işbirliği"
+    assert kategori({"konu": "Yangın tatbikatı", "metin": "oybirliği ile kabul edildi"}) == "Diğer"
     assert oylama("... teklifin kabulüne oybirliği ile karar verildi.") == "Oybirliği"
     assert oylama("OY ÇOKLUĞU ile kabul edildi") == "Oy çokluğu"
     assert oylama("") is None

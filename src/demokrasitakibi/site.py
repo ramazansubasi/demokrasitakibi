@@ -26,18 +26,33 @@ from .metin import kucuk
 
 # Sıra önemli: ilk eşleşen kategori seçilir ("parka isim verilmesi" → İsim verme).
 KATEGORILER: list[tuple[str, str]] = [
-    ("İsim verme", r"isim veril|ad[ıi] veril|adının veril|isminin veril|isimlendir"),
-    ("Bütçe", r"bütçe|kesin hesap|borçlanma|kredi kullan|ödenek"),
+    ("İsim verme", r"isim veril|ismi veril|ad[ıi] veril|ad[ıi]n[ıi]n\b.{0,40}veril|isminin|isimlendir"),
+    ("Şirket ve iştirak", r"sermaye|rüçhan|iştirak|şirket"),
+    ("Bütçe", r"bütçe|kesin hesap|borçlanma|kredi kullan|ödenek|gelir hesab|tahakkuk|mali destek|nakdi destek|aktarım"),
     ("Kentsel dönüşüm", r"riskli alan|riskli yapı|rezerv yapı|kentsel dönüşüm|kentsel yenileme"),
-    ("Taşınmaz", r"taşınmaz|tahsis|satış|devr|devir|bağış|kiraya|kiralan|irtifak|takas"),
-    ("İmar", r"imar|plan değişikli|plan tadilat|parselasyon|\bparsel|\bada\b"),
-    ("Ulaşım", r"otopark|trafik|ulaşım|otobüs|metro|tramvay|durak|tek yön|yol\b|cadde|sokak"),
-    ("Park ve yeşil alan", r"park|yeşil alan|ağaç|bahçe|koru"),
-    ("Sosyal hizmet", r"kreş|sosyal|yardım|engelli|yaşlı|öğrenci|burs|kurs|gıda"),
+    ("Taşınmaz", r"taşınmaz|gayrimenkul|tahsis|satış|devr|devir|bağış|kira|irtifak|takas|trampa|kamulaştır"),
+    ("İmar", r"imar|plan değişikli|plan tadilat|plan not|plan teklif|\bn[iı]p\b|\bu\.?[iı]\.?p\b|kanip|kauip|ölçekli"
+             r"|parselasyon|\bparsel|\bada\b|yapılaşma|kırsal yerleşik|mahalle sınır"),
+    ("Ruhsat ve denetim", r"içkili yer|ruhsat|özel güvenlik|umuma açık|zabıta|denetim"),
+    ("Ulaşım", r"otopark|trafik|ulaşım|otobüs|metro|tramvay|durak|tek yön|yol\b|cadde|sokak|deniz araç|gemi|iett"),
     ("Ücret tarifesi", r"tarife"),
-    ("Protokol ve işbirliği", r"protokol|kardeş şehir|işbirliği|hibe|birliği"),
-    ("Kurumsal işleyiş", r"yönetmeli|yönerge|komisyon|encümen|seçimi|kadro|ihdas|huzur hakkı|faaliyet raporu|stratejik plan|performans program"),
+    ("Altyapı ve temizlik", r"doğalgaz|doğal gaz|alt ?yapı|kanalizasyon|içme suyu|yağmur suyu|elektrik|aydınlatma|çöp|atık|temizlik"),
+    ("Park ve yeşil alan", r"park|yeşil alan|ağaç|bahçe|koru"),
+    ("Sosyal hizmet", r"kreş|sosyal|yardım|engelli|yaşlı|öğrenci|burs|kurs|gıda|sağlık|spor|kültür|eğitim|çocuk|genç|kadın|kent lokanta|tohum|tarım"),
+    ("Protokol ve işbirliği", r"protokol|kardeş şehir|kardeş kent|iş ?birliği|hibe|(?<!oy)(?<!oy )birliği"),
+    ("Kurumsal işleyiş", r"yönetmeli|yönerge|komisyon|encümen|seçimi|kadro|ihdas|huzur hakkı|faaliyet raporu|stratejik plan|performans program"
+                         r"|başkan vekil|başkanlık divan|tatil|yetki|vekil|yurt ?dışı|görevlendir|pasaport|birim ad|müdürlü|karar özet|kent konsey"
+                         r"|meclis toplantı|dilek|önerge"),
 ]
+# Bilgi taşımayan başlıklar: "Adalar Belediye Meclisi kararı 2026/3", "08.01.2026 tarihli ve 2026/011 sayılı karar"
+_BOS_BASLIK = re.compile(r"^(?:.*meclis(?:i)? kararı\s*\d+/\d+|meclis kararı(?:\s*\d+/\d+)?|[\d.,]+ tarihli ve [\d/]+ sayılı karar"
+                         r"|meclis kararı alınması|meclise takdim|teklif)\W*$")
+# Karar metninde konuyu söyleyen satır: "TEKLİF ÖZÜ : ...", "KONU : ...", İBB'de "BAŞKANLIK MAKAMINA ..."
+_OZ = re.compile(r"(?:teklif(?:in)?\s*özü|kararın konusu|\bkonu)\s*[_\s]*:\s*[_\s]*(.{4,200}?)(?=\s+teklif(?:in)?[\s_]*:|\n|$)")
+# "Plan ve Bütçe Komisyonu", "Sağlık ve Sosyal Hizmet Komisyonu" gibi adlar konuyu yanıltmasın
+_KOMISYON = re.compile(r"(?:plan ve bütçe|imar ve bayındırlık|imar|hukuk|sağlık ve sosyal hizmet|sosyal hizmet|eğitim|kültür|gençlik|spor"
+                       r"|engelliler|kadın|çevre|ulaşım|kentsel dönüşüm|tarife)[\w ,]{0,40}?\s+komisyon\w*")
+_MAKAM = re.compile(r"başkanlık makamına\s*(.{20,400})")
 METIN_SINIRI = 20000
 
 _TR = str.maketrans("çğıöşüâîû", "cgiosuaiu")
@@ -47,10 +62,27 @@ def slug(s: str) -> str:
     return re.sub(r"[^a-z0-9]+", "-", kucuk(s).translate(_TR)).strip("-")
 
 
-def kategori(k: dict) -> str:
-    metin = kucuk(" ".join([k.get("baslik") or "", k.get("konu") or ""])) or kucuk((k.get("metin") or "")[:600])
+def _eslestir(metin: str) -> str | None:
     for ad, rx in KATEGORILER:
         if re.search(rx, metin):
+            return ad
+    return None
+
+
+def kategori(k: dict) -> str:
+    """Başlık ve konudan, bunlar bilgi taşımıyorsa karar metninin konu satırından kategori."""
+    baslik = " ".join(p for p in (kucuk(k.get("baslik") or "").strip(), kucuk(k.get("konu") or "").strip())
+                      if p and not _BOS_BASLIK.match(p))
+    metin = kucuk((k.get("metin") or "")[:3000])
+    adaylar = [baslik]
+    if m := _OZ.search(metin):
+        adaylar.append(m.group(1))
+    if m := _MAKAM.search(metin):
+        adaylar.append(m.group(1))
+    if not baslik:
+        adaylar.append(metin[:600])
+    for a in adaylar:
+        if a and (ad := _eslestir(_KOMISYON.sub(" ", a)) or _eslestir(a)):
             return ad
     return "Diğer"
 
