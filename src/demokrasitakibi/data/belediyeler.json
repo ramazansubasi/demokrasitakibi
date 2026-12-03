@@ -1,5 +1,5 @@
 {
-  "aciklama": "Belediye kayıt defteri. durum: çalışıyor (adaptör canlı denendi), incelendi (kaynak bulundu, adaptör yok), yayımlamıyor, erişilemedi (bulut IP’sinden açılmıyor). Envanter: docs/istanbul-envanter.md (02.12.2026).",
+  "aciklama": "Belediye kayıt defteri. durum: çalışıyor (adaptör canlı denendi), incelendi (kaynak bulundu, adaptör yok), yayımlamıyor, erişilemedi (bulut ve yurt dışı ağlardan açılmıyor; nedeni her kaydın notunda). Envanter: docs/istanbul-envanter.md (03.12.2026).",
   "belediyeler": [
     {
       "kod": "istanbul-ibb",
@@ -36,12 +36,12 @@
       "tur": "ilçe",
       "ad": "Arnavutköy Belediyesi",
       "site": "https://www.arnavutkoy.bel.tr",
-      "durum": "erişilemedi",
+      "durum": "incelendi",
       "adaptor": null,
-      "kaynak": null,
-      "bicim": null,
+      "kaynak": "https://e-hizmetler.arnavutkoy.bel.tr/meclisencumenkararlari",
+      "bicim": "e-hizmetler formu (yıl, ay) → API; her sorgu reCAPTCHA doğrulaması istiyor",
       "platform": null,
-      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (bağlantı sıfırlanıyor / 403). Türkiye IP’sinden incelenmeli."
+      "not": "Coğrafi engel değil: Almanya, Hollanda, İngiltere, ABD sunucularından ve GitHub Actions'tan açılıyor, yalnızca Google Cloud ağını engelliyor. Karar listesi reCAPTCHA arkasında olduğu için otomatik toplanamıyor (CAPTCHA aşılmaz); 1990'lara kadar arşiv var."
     },
     {
       "kod": "istanbul-atasehir",
@@ -139,7 +139,7 @@
       "kaynak": null,
       "bicim": null,
       "platform": null,
-      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (Cloudflare 1005 (ağ engeli)). Türkiye IP’sinden incelenmeli."
+      "not": "Coğrafi engel değil: Cloudflare 1005 (ağ/ASN engeli). Almanya, Hollanda, İngiltere, ABD sunucularından açılıyor; Google Cloud ve GitHub Actions (Microsoft) ağlarından açılmıyor. Türkiye'den ya da veri merkezi olmayan bir bağlantıdan incelenmeli."
     },
     {
       "kod": "istanbul-besiktas",
@@ -206,13 +206,13 @@
       "ilce": "Büyükçekmece",
       "tur": "ilçe",
       "ad": "Büyükçekmece Belediyesi",
-      "site": "https://www.buyukcekmece.bel.tr",
-      "durum": "erişilemedi",
-      "adaptor": null,
-      "kaynak": null,
-      "bicim": null,
+      "site": "https://www.bcekmece.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "buyukcekmece_html",
+      "kaynak": "https://www.bcekmece.bel.tr/kurumsal/liste/meclis-kararlari",
+      "bicim": "tek HTML tablo (tarih, başlık, karar no) + karar başına PDF",
       "platform": null,
-      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (vekil sunucu 502). Türkiye IP’sinden incelenmeli."
+      "not": "Önceki envanterde yanlış alan adı (buyukcekmece.bel.tr diye bir alan adı yok) yüzünden erişilemedi sanılmıştı. 1.827 karar, 2009–2026."
     },
     {
       "kod": "istanbul-catalca",
@@ -235,12 +235,12 @@
       "tur": "ilçe",
       "ad": "Çekmeköy Belediyesi",
       "site": "https://www.cekmekoy.bel.tr",
-      "durum": "erişilemedi",
+      "durum": "incelendi",
       "adaptor": null,
-      "kaynak": "https://cekmekoy.bel.tr/kurumsal/liste/meclis-gundemleri",
-      "bicim": "gündemler görünüyor; karar sayfası WAF ile engellendi",
-      "platform": "Next.js",
-      "not": "Türkiye IP’sinden yeniden bakılmalı."
+      "kaynak": "https://webportal.cekmekoy.bel.tr/engine/index.php?param=kararlar",
+      "bicim": "Saysis 'Kararlar Takip Sistemi' (çerçeveli, şifreli parametreli portal); ana sitedeki meclis-kararlari listesi boş",
+      "platform": "Saysis",
+      "not": "Buluttan erişiliyor; coğrafi engel yok. Portal sunucusu da Sectigo ara sertifikasını göndermiyor (düzeltildi). Adaptör için tarayıcı (Playwright) gerekecek."
     },
     {
       "kod": "istanbul-esenler",
@@ -254,7 +254,7 @@
       "kaynak": null,
       "bicim": null,
       "platform": null,
-      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (Cloudflare bot sınaması). Türkiye IP’sinden incelenmeli."
+      "not": "Gerçek coğrafi engel: 3 Aralık 2026'da Türkiye'den (ev bağlantısı ve check-host.net TR düğümü) açıldı; ABD, Almanya, Hollanda, İngiltere, Bulgaristan, Azerbaycan sunucularından ve GitHub Actions'tan açılmadı (Cloudflare 403 / JS sınaması). Toplama için Türkiye IP'li bir makine gerekiyor."
     },
     {
       "kod": "istanbul-esenyurt",
@@ -263,12 +263,12 @@
       "tur": "ilçe",
       "ad": "Esenyurt Belediyesi",
       "site": "https://www.esenyurt.bel.tr",
-      "durum": "erişilemedi",
-      "adaptor": null,
-      "kaynak": null,
-      "bicim": null,
+      "durum": "çalışıyor",
+      "adaptor": "esenyurt_form",
+      "kaynak": "https://ebelediye.esenyurt.bel.tr/MeclisEncumenKararlari/Index/",
+      "bicim": "ASP.NET form: yıl → dönem → tablo (no, tarih, konu, kısa karar metni)",
       "platform": null,
-      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (TLS sertifikası geçersiz). Türkiye IP’sinden incelenmeli."
+      "not": "Sunucu Sectigo ara sertifikasını göndermiyor; coğrafi engel değil. Ara sertifika http.ssl_baglami'nda tamamlanıyor. 3 Aralık 2026'da sistemde yalnızca 2026 dönemi (Kasım toplantısı) vardı."
     },
     {
       "kod": "istanbul-eyupsultan",
@@ -310,7 +310,7 @@
       "kaynak": null,
       "bicim": null,
       "platform": null,
-      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (403). Türkiye IP’sinden incelenmeli."
+      "not": "Gerçek coğrafi engel: 3 Aralık 2026'da Türkiye'den (ev bağlantısı ve check-host.net TR düğümü) açıldı; ABD, Almanya, Hollanda, İngiltere, Bulgaristan, Azerbaycan sunucularından ve GitHub Actions'tan açılmadı (\"TR7 Forbidden\" 403; bir TR veri merkezi düğümü de engelli, yani veri merkezi engeli de var). Toplama için Türkiye IP'li bir makine gerekiyor."
     },
     {
       "kod": "istanbul-gungoren",
@@ -349,13 +349,13 @@
       "ilce": "Kağıthane",
       "tur": "ilçe",
       "ad": "Kağıthane Belediyesi",
-      "site": "https://www.kagithane.bel.tr",
-      "durum": "erişilemedi",
-      "adaptor": null,
-      "kaynak": null,
-      "bicim": null,
+      "site": "https://www.kagithane.istanbul",
+      "durum": "çalışıyor",
+      "adaptor": "kagithane_html",
+      "kaynak": "https://www.kagithane.istanbul/kagithane_belediyesi/meclis-2026/2026-Meclis-Kararlari/672/0/0",
+      "bicim": "yıl başına HTML sayfası (tarih, no, özet) + karar başına taranmış JPEG/PNG ya da PDF (OCR)",
       "platform": null,
-      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (TLS sertifikası geçersiz). Türkiye IP’sinden incelenmeli."
+      "not": "Eski kagithane.bel.tr adresinin sertifikası 8 Haziran 2026'da doldu (Türkiye'den de açılmıyor); site kagithane.istanbul'a taşınmış. 725 karar, 2019–2026."
     },
     {
       "kod": "istanbul-kartal",
@@ -414,7 +414,7 @@
       "kaynak": null,
       "bicim": null,
       "platform": null,
-      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (bağlantı sıfırlanıyor / 503). Türkiye IP’sinden incelenmeli."
+      "not": "Gerçek coğrafi engel: 3 Aralık 2026'da Türkiye'den (ev bağlantısı ve check-host.net TR düğümü) açıldı; ABD, Almanya, Hollanda, İngiltere, Bulgaristan, Azerbaycan sunucularından ve GitHub Actions'tan açılmadı (bağlantı zaman aşımı / sıfırlama). Toplama için Türkiye IP'li bir makine gerekiyor."
     },
     {
       "kod": "istanbul-sancaktepe",
@@ -428,7 +428,7 @@
       "kaynak": null,
       "bicim": null,
       "platform": null,
-      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (bağlantı sıfırlanıyor / 504). Türkiye IP’sinden incelenmeli."
+      "not": "Gerçek coğrafi engel: 3 Aralık 2026'da Türkiye'den (ev bağlantısı ve check-host.net TR düğümü) açıldı; ABD, Almanya, Hollanda, İngiltere, Bulgaristan, Azerbaycan sunucularından ve GitHub Actions'tan açılmadı (bağlantı zaman aşımı; Türkiye'den de yavaş). Toplama için Türkiye IP'li bir makine gerekiyor."
     },
     {
       "kod": "istanbul-sariyer",
@@ -568,7 +568,7 @@
       "kaynak": null,
       "bicim": null,
       "platform": null,
-      "not": "Bulut/yurt dışı IP’sinden erişilemiyor (bağlantı sıfırlanıyor / 503). Türkiye IP’sinden incelenmeli."
+      "not": "Gerçek coğrafi engel: 3 Aralık 2026'da Türkiye'den (ev bağlantısı ve check-host.net TR düğümü) açıldı; ABD, Almanya, Hollanda, İngiltere, Bulgaristan, Azerbaycan sunucularından ve GitHub Actions'tan açılmadı (bağlantı zaman aşımı / sıfırlama; bir TR veri merkezi düğümü de engelli). Toplama için Türkiye IP'li bir makine gerekiyor."
     }
   ]
 }

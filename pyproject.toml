@@ -23,7 +23,7 @@ demokrasitakibi = "demokrasitakibi.cli:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-demokrasitakibi = ["data/*.json"]
+demokrasitakibi = ["data/*.json", "data/*.pem"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
