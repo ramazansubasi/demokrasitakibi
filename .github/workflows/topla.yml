@@ -3,6 +3,10 @@ on:
   schedule:
     - cron: "0 3 * * *"   # her gün 06:00 (Türkiye)
   workflow_dispatch:
+# Havuzu (önbellek) aynı anda iki iş yazmasın; Türkiye işi (turkiye.yml) de bu grupta
+concurrency:
+  group: havuz
+  cancel-in-progress: false
 jobs:
   topla:
     runs-on: ubuntu-latest

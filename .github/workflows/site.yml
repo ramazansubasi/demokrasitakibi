@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
   workflow_run:
-    workflows: ["Kararları topla"]
+    workflows: ["Kararları topla", "Türkiye kaynakları ve Halk Özetleri"]
     types: [completed]
   workflow_dispatch:
 permissions:
