@@ -154,7 +154,7 @@ async function open(ilceSlug,mahSlug){
   render();
 }
 function card(k){
-  const oz=k.halk_ozeti?`<div class="oz"><b>Halk Özeti</b><p>${esc(k.halk_ozeti)}</p><small>Yapay zekâ ile resmî metinden hazırlandı. Bağlayıcı olan resmî metindir.</small></div>`:`<div class="oz bos"><b>Halk Özeti</b><p>Bu kararın Halk Özeti henüz hazırlanmadı. Konusu: ${esc(k.konu||k.baslik)}</p></div>`;
+  const oz=k.halk_ozeti?`<div class="oz"><b>Halk Özeti</b><p>${esc(k.halk_ozeti)}</p><small>Yapay zekâ ile resmî metinden hazırlandı. Bağlayıcı olan resmî metindir.</small></div>`:`<div class="oz bos"><b>Halk Özeti</b><p>Bu kararın Halk Özeti henüz hazırlanmadı.${k.konu&&k.konu!==k.baslik?' Konusu: '+esc(k.konu):''}</p></div>`;
   const others=(k.mahalleler||[]).filter(x=>!(x.ad===cur.m.ad&&x.ilce===cur.i.ad));
   const src=[k.kaynak_url&&`<a href="${esc(k.kaynak_url)}" rel="noopener">Kaynak sayfa</a>`,...(k.belgeler||[]).map((b,n)=>`<a href="${esc(b)}" rel="noopener">Belge ${n+1}</a>`)].filter(Boolean).join(' · ');
   return `<li style="--c:${col(k.kategori)}"><article class="kart">
