@@ -7,6 +7,9 @@
     veri/index.json                          ilçeler, mahalleler, sayılar, konu dağılımları
                                              (`konular`: mahalleyle eşleşenler, `konular_tum`: tüm havuz)
     veri/mahalle/<ilce-slug>/<mahalle-slug>.json   o mahalleyi anan kararlar (yeniden eskiye)
+    veri/kapsam/istanbul/<yil>.json          o yılın bütün kararları ("Tüm ilçeler")
+    veri/kapsam/<ilce-slug>/<yil>.json       ilçe belediyesinin ve ilçenin mahallelerini anan
+                                             İBB kararları ("Tüm mahalleler"); tarihsizler <yil>=tarihsiz
 
 Bir kararın hangi mahalle sayfasında görüneceğini `karar_mahalle` tablosu
 belirler: satırdaki `belediye`, mahallenin bağlı olduğu ilçe belediyesinin kodudur
@@ -39,6 +42,7 @@ KATEGORILER: list[tuple[str, str]] = [
     ("Kurumsal işleyiş", r"yönetmeli|yönerge|komisyon|encümen|seçimi|kadro|ihdas|huzur hakkı|faaliyet raporu|stratejik plan|performans program"),
 ]
 METIN_SINIRI = 20000
+KAPSAM_METIN_SINIRI = 3000  # İstanbul ve ilçe listelerinde (yıl dosyaları) metin bu kadar
 
 _TR = str.maketrans("çğıöşüâîû", "cgiosuaiu")
 
@@ -85,6 +89,35 @@ def _kayit(k: dict, ad: dict[str, str]) -> dict:
     }
 
 
+def _yillar(ks: list[dict]) -> dict[str, dict[str, int]]:
+    """{yıl: {kategori: sayı}}; tarihsiz kararlar "tarihsiz" anahtarında."""
+    d: dict[str, Counter] = defaultdict(Counter)
+    for r in ks:
+        d[(r["tarih"] or "")[:4] or "tarihsiz"][r["kategori"]] += 1
+    return {y: dict(c.most_common()) for y, c in sorted(d.items(), reverse=True)}
+
+
+def _kapsam_yaz(kdir: Path, ks: list[dict]) -> dict:
+    """Bir kapsamın (İstanbul ya da ilçe) kararlarını yıl yıl dosyalara yazar.
+
+    Bu listeler büyük olabildiği için resmî metin KAPSAM_METIN_SINIRI'nda kesilir;
+    tamamı mahalle dosyasında ve kaynakta durur.
+    """
+    yillar = _yillar(ks)
+    for y in yillar:
+        parca = [r for r in ks if ((r["tarih"] or "")[:4] or "tarihsiz") == y]
+        parca.sort(key=lambda r: (r["tarih"] or "", r["id"]), reverse=True)
+        hafif = []
+        for r in parca:
+            r = dict(r)
+            if len(r["metin"]) > KAPSAM_METIN_SINIRI:
+                r["metin"], r["metin_kisaltildi"] = r["metin"][:KAPSAM_METIN_SINIRI], True
+            hafif.append(r)
+        kdir.mkdir(parents=True, exist_ok=True)
+        (kdir / f"{y}.json").write_text(json.dumps(hafif, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    return {"sayi": len(ks), "yillar": yillar}
+
+
 def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
     """Havuzu siteye uygun JSON dosyalarına yazar, index içeriğini döndürür."""
     cikti = Path(cikti) / "veri"
@@ -93,26 +126,31 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
     ilceler = {k: b for k, b in kayit.items() if b.get("ilce")}
 
     gruplar: dict[tuple[str, str], list[dict]] = defaultdict(list)
-    tum: dict[str, dict] = {}
+    tum: dict[str, dict] = {}       # mahalleyle eşleşen kararlar
+    hepsi: dict[str, dict] = {}     # havuzdaki bütün kararlar
+    ilce_kararlari: dict[str, dict[str, dict]] = defaultdict(dict)
     if Path(veritabani).exists():
         db = sqlite3.connect(veritabani)
-        rows = db.execute("SELECT m.belediye, m.mahalle, k.veri FROM karar_mahalle m JOIN karar k ON k.id = m.karar_id")
-        for bel, mah, veri in rows:
-            if bel not in ilceler:
-                continue  # ilçesi bilinmeyen eşleşme (ör. yalnız İBB kodu): sayfası yok
-            k = json.loads(veri)
-            r = tum.setdefault(k["id"], _kayit(k, ad))
-            r.setdefault("mahalleler", []).append({"ilce": ilceler[bel]["ilce"], "ad": mah})
-            gruplar[(bel, mah)].append(r)
-        toplam = db.execute("SELECT COUNT(*) FROM karar").fetchone()[0]
-        konular_tum = Counter()
+        eslesme: dict[str, list[tuple[str, str]]] = defaultdict(list)
+        for kid, bel, mah in db.execute("SELECT karar_id, belediye, mahalle FROM karar_mahalle ORDER BY rowid"):
+            if bel in ilceler:  # ilçesi bilinmeyen eşleşme (ör. yalnız İBB kodu): sayfası yok
+                eslesme[kid].append((bel, mah))
         for (veri,) in db.execute("SELECT veri FROM karar"):
             k = json.loads(veri)
-            konular_tum[k.get("kategori") or kategori(k)] += 1
+            r = hepsi[k["id"]] = _kayit(k, ad)
+            if k["belediye"] in ilceler:
+                ilce_kararlari[k["belediye"]][r["id"]] = r
+            if es := eslesme.get(k["id"]):
+                tum[r["id"]] = r
+                r["mahalleler"] = [{"ilce": ilceler[bel]["ilce"], "ad": mah} for bel, mah in es]
+                for bel, mah in es:
+                    gruplar[(bel, mah)].append(r)
+                    ilce_kararlari[bel][r["id"]] = r  # İBB kararları da ilgili ilçede görünür
+        toplam = len(hepsi)
         db.close()
     else:
         toplam = 0
-        konular_tum = Counter()
+    konular_tum = Counter(r["kategori"] for r in hepsi.values())
 
     mdir = cikti / "mahalle"
     index_ilceler = []
@@ -128,8 +166,9 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
                 yol = mdir / slug(b["ilce"]) / f"{slug(m)}.json"
                 yol.parent.mkdir(parents=True, exist_ok=True)
                 yol.write_text(json.dumps(ks, ensure_ascii=False, separators=(",", ":")), "utf-8")
+        kapsam = _kapsam_yaz(cikti / "kapsam" / slug(b["ilce"]), list(ilce_kararlari[kod].values()))
         index_ilceler.append({"kod": kod, "ad": b["ilce"], "slug": slug(b["ilce"]), "belediye_ad": b["ad"],
-                              "durum": b.get("durum"), "mahalleler": liste})
+                              "durum": b.get("durum"), **kapsam, "mahalleler": liste})
 
     konular = Counter(r["kategori"] for r in tum.values())
     en_cok = sorted(((len(v), ilceler[k[0]]["ilce"], k[1]) for k, v in gruplar.items()), reverse=True)[:8]
@@ -137,6 +176,7 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
         "guncellendi": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "toplam_karar": toplam,
         "mahalleli_karar": len(tum),
+        "istanbul": _kapsam_yaz(cikti / "kapsam" / "istanbul", list(hepsi.values())),
         "ilceler": index_ilceler,
         "konular": dict(konular.most_common()),
         "konular_tum": dict(konular_tum.most_common()),
