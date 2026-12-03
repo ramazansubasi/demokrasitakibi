@@ -30,18 +30,22 @@ def ocr_var() -> bool:
     return shutil.which("tesseract") is not None
 
 
-def sayfa_ocr(sayfa, dpi: int = 300) -> str:
-    """Bir PDF sayfasını görüntüye çevirip Tesseract (Türkçe) ile okur."""
+def goruntu_ocr(goruntu: bytes) -> str:
+    """PNG/JPEG baytlarını Tesseract (Türkçe) ile okur."""
     import subprocess
 
-    png = sayfa.get_pixmap(dpi=dpi, colorspace="gray").tobytes("png")
     r = subprocess.run(["tesseract", "stdin", "stdout", "-l", "tur", "--psm", "6"],
-                       input=png, capture_output=True, timeout=300)
+                       input=goruntu, capture_output=True, timeout=300)
     return r.stdout.decode("utf-8", errors="replace")
 
 
+def sayfa_ocr(sayfa, dpi: int = 300) -> str:
+    """Bir PDF sayfasını görüntüye çevirip OCR ile okur."""
+    return goruntu_ocr(sayfa.get_pixmap(dpi=dpi, colorspace="gray").tobytes("png"))
+
+
 def pdf_metni(veri: bytes, ocr: bool | None = None) -> str:
-    """PDF baytlarından metni çıkarır.
+    """PDF (ya da taranmış JPEG/PNG) baytlarından metni çıkarır.
 
     Metin katmanı olmayan (taranmış) sayfalar, Tesseract kuruluysa OCR ile okunur
     (`apt install tesseract-ocr tesseract-ocr-tur`). ocr=False ile kapatılabilir.
@@ -50,6 +54,9 @@ def pdf_metni(veri: bytes, ocr: bool | None = None) -> str:
 
     if ocr is None:
         ocr = ocr_var()
+    # Bazı belediyeler (ör. Kağıthane) kararı PDF yerine taranmış JPEG/PNG olarak koyar.
+    if veri[:3] == b"\xff\xd8\xff" or veri[:8] == b"\x89PNG\r\n\x1a\n":
+        return goruntu_ocr(veri) if ocr else ""
     parcalar = []
     with pymupdf.open(stream=veri, filetype="pdf") as doc:
         for sayfa in doc:
@@ -65,7 +72,7 @@ _AYLAR = {"ocak": 1, "şubat": 2, "mart": 3, "nisan": 4, "mayıs": 5, "haziran":
 
 
 def tarih_cevir(s: str | None) -> str | None:
-    """'05.11.2026', '05/11/2026', '2026-11-05' ya da '5 Kasım 2026' → '2026-11-05'."""
+    """'05.11.2026', '05/11/2026', '2026-11-05' ya da '5 Kasım 2026' / '05 Kasım, 2026' → '2026-11-05'."""
     if not s:
         return None
     m = re.search(r"(\d{4})-(\d{2})-(\d{2})", s)
@@ -74,7 +81,7 @@ def tarih_cevir(s: str | None) -> str | None:
     m = re.search(r"(\d{1,2})[./](\d{1,2})[./](\d{4})", s)
     if m:
         return f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
-    m = re.search(r"(\d{1,2})\s+([A-Za-zÇĞİÖŞÜçğıöşü]+)\s+(\d{4})", s)
+    m = re.search(r"(\d{1,2})\s+([A-Za-zÇĞİÖŞÜçğıöşü]+),?\s+(\d{4})", s)
     if m and kucuk(m.group(2)) in _AYLAR:
         return f"{m.group(3)}-{_AYLAR[kucuk(m.group(2))]:02d}-{int(m.group(1)):02d}"
     return None

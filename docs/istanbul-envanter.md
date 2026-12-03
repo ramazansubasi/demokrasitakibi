@@ -1,20 +1,21 @@
 # İstanbul kaynak envanteri
 
 Her belediyenin meclis kararlarını nerede ve hangi biçimde yayımladığı. Bu tablo
-`src/demokrasitakibi/data/belediyeler.json` ile birlikte güncellenir. Son tarama: **2 Aralık 2026**,
-bulut sunucusundan (yurt dışı IP).
+`src/demokrasitakibi/data/belediyeler.json` ile birlikte güncellenir. İlk tarama: **2 Aralık 2026**,
+bulut sunucusundan (yurt dışı IP). Erişilemeyen siteler **3 Aralık 2026**'da yeniden ölçüldü
+(aşağıda "Erişim doğrulaması").
 
 Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (kaynak bulundu, adaptör yok),
-**yayımlamıyor**, **erişilemedi** (bulut IP'sinden açılmıyor).
+**yayımlamıyor**, **erişilemedi** (bulut ve yurt dışı ağlardan açılmıyor).
 
 ## Özet
 
 | Durum | Sayı | Belediyeler |
 |---|---|---|
-| çalışıyor | 21 | İBB, Adalar, Ataşehir, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Beşiktaş, Beylikdüzü, Çatalca, Eyüpsultan, Fatih, Kadıköy, Küçükçekmece, Maltepe, Sultanbeyli, Sultangazi, Şile, Şişli, Tuzla, Ümraniye |
-| incelendi | 5 | Avcılar, Güngören, Kartal, Sarıyer, Üsküdar |
+| çalışıyor | 24 | İBB, Adalar, Ataşehir, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Beşiktaş, Beylikdüzü, Büyükçekmece, Çatalca, Esenyurt, Eyüpsultan, Fatih, Kadıköy, Kağıthane, Küçükçekmece, Maltepe, Sultanbeyli, Sultangazi, Şile, Şişli, Tuzla, Ümraniye |
+| incelendi | 7 | Arnavutköy (reCAPTCHA), Avcılar, Çekmeköy, Güngören, Kartal, Sarıyer, Üsküdar |
 | yayımlamıyor | 3 | Beyoğlu, Beykoz, Silivri (ana sitedeki "kararlar" aslında gündem) |
-| erişilemedi | 11 | Arnavutköy, Bayrampaşa, Büyükçekmece, Çekmeköy, Esenler, Esenyurt, Gaziosmanpaşa, Kağıthane, Pendik, Sancaktepe, Zeytinburnu |
+| erişilemedi | 6 | Pendik, Zeytinburnu, Sancaktepe, Esenler, Gaziosmanpaşa (coğrafi engel), Bayrampaşa (veri merkezi ağı engeli) |
 
 ## Ortak altyapılar (bir adaptör birden çok belediye)
 
@@ -68,15 +69,20 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 | Üsküdar | [e-belediye](https://ebelediye.uskudar.bel.tr/bilgilendirme/meclisOturumlari/list) | e-belediye JSON API: dönem ve oturum listesi; karar metni uç noktası bulunamadı | 2013–2026 | incelendi |
 | Beyoğlu | [belediye-meclisi](https://beyoglu.bel.tr/kurumsal/belediye-meclisi/) | düzenli karar listesi yok | yayımlamıyor |
 | Beykoz | [meclis-gundemi](https://www.beykoz.bel.tr/kurumsal/meclis/meclis-gundemi) | yalnızca gündemler | yayımlamıyor |
-| Çekmeköy | [meclis-gundemleri](https://cekmekoy.bel.tr/kurumsal/liste/meclis-gundemleri) | gündemler var; karar sayfası WAF ile engellendi | | erişilemedi |
-| Arnavutköy, Bayrampaşa, Büyükçekmece, Esenler, Esenyurt, Gaziosmanpaşa, Kağıthane, Pendik, Sancaktepe, Zeytinburnu | | bulut IP'sinden açılmıyor (bağlantı sıfırlama, Cloudflare engeli, geçersiz sertifika, 5xx) | | erişilemedi |
+| Büyükçekmece | [meclis-kararlari](https://www.bcekmece.bel.tr/kurumsal/liste/meclis-kararlari) | tek HTML tablo + karar başına PDF | 1.827 karar, 2009–2026 | çalışıyor (`buyukcekmece_html`) |
+| Kağıthane | [2026 kararları](https://www.kagithane.istanbul/kagithane_belediyesi/meclis-2026/2026-Meclis-Kararlari/672/0/0) | yıl başına HTML (tarih, no, özet) + karar başına taranmış JPEG/PNG ya da PDF (OCR) | 725 karar, 2019–2026 | çalışıyor (`kagithane_html`) |
+| Esenyurt | [e-belediye](https://ebelediye.esenyurt.bel.tr/MeclisEncumenKararlari/Index/) | ASP.NET form → tablo (no, tarih, konu, kısa metin) | yalnızca Kasım 2026 (sistem yeni) | çalışıyor (`esenyurt_form`) |
+| Çekmeköy | [Kararlar Takip Sistemi](https://webportal.cekmekoy.bel.tr/engine/index.php?param=kararlar) | Saysis portalı (çerçeveli, şifreli parametre); ana sitedeki liste boş | | incelendi (tarayıcı gerekli) |
+| Arnavutköy | [e-hizmetler](https://e-hizmetler.arnavutkoy.bel.tr/meclisencumenkararlari) | yıl/ay formu → API; her sorguda reCAPTCHA | 1990'lara kadar | incelendi (CAPTCHA yüzünden otomatik toplanamaz) |
+| Bayrampaşa | [ana sayfa](https://www.bayrampasa.bel.tr) | Cloudflare 1005: veri merkezi ağları engelli | | erişilemedi |
+| Pendik, Zeytinburnu, Sancaktepe, Esenler, Gaziosmanpaşa | | yalnızca Türkiye'den açılıyor | | erişilemedi |
 
 ## Önemli notlar
 
-- **Yurt dışı IP engeli:** 11 belediye sitesi bulut sunucusundan açılmıyor. Bu siteler Türkiye'den
-  büyük olasılıkla açılıyor; envanterleri Türkiye IP'li bir makineden tamamlanmalı. GitHub Actions
-  da yurt dışında çalıştığı için günlük toplama bu belediyeler için Türkiye'de çalışan bir
-  makineye (ör. kendi sunucu ya da self-hosted runner) ihtiyaç duyacak.
+- **Yurt dışı IP engeli (3 Aralık 2026'da düzeltildi):** İlk taramada 11 site "yalnızca Türkiye'den
+  açılıyor" diye işaretlenmişti; bu sonuç büyük ölçüde yanlıştı. Ayrıntı aşağıda "Erişim doğrulaması"nda.
+  Gerçek coğrafi engel 5 sitede var (Pendik, Zeytinburnu, Sancaktepe, Esenler, Gaziosmanpaşa); bunlar
+  için toplama Türkiye IP'li bir makinede (ör. self-hosted runner) çalışmalı.
 - **Taranmış PDF'ler:** metin katmanı olmayan sayfalar Tesseract (`tur`) ile OCR'lanıyor (sayfa başına
   ~2,5 sn). Sultangazi, Ataşehir, Bahçelievler, Sultanbeyli bu yolla okunuyor. Avcılar'ın PDF'lerinde
   bozuk bir OCR katmanı var; zorla OCR gerekecek.
@@ -100,3 +106,28 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 - **Biçim:** JSON API / HTML liste + PDF / yalnızca PDF / taranmış PDF / e-belediye portalı
 - **Kapsam:** hangi yıldan beri, eksik dönemler
 - **Ortak altyapı:** başka belediyelerle aynı yazılım mı (aynı adaptör kullanılabilir mi)
+
+## Erişim doğrulaması (3 Aralık 2026)
+
+Önceki taramada "erişilemedi" denen 11 site üç yerden ölçüldü: bu projenin bulut oturumu
+(ABD, Google Cloud), Türkiye'deki bir ev bağlantısı (İstanbul, TurkNet, tarayıcı) ve
+[check-host.net](https://check-host.net) üzerinden 8 sunucu (TR×2, DE, NL, UK, US, BG, AZ).
+Ayrıca GitHub Actions (ABD, Microsoft) üzerinde bir sonda çalıştırıldı. Farklı User-Agent'lar ve
+HTTP/1.1 ile HTTP/2 hiçbir sitede sonucu değiştirmedi, yani engeller bot tanımaya değil ağa bağlı.
+
+| İlçe | Bulut | Türkiye (ev) | Diğer ülkeler | GitHub Actions | Gerçek neden |
+|---|---|---|---|---|---|
+| Büyükçekmece | ✗ | ✗ | – | ✓ (doğru adres) | yanlış alan adı: doğrusu `bcekmece.bel.tr` (`buyukcekmece.bel.tr` NXDOMAIN) |
+| Kağıthane | ✗ | ✗ | – | ✓ (yeni adres) | `kagithane.bel.tr` sertifikası 8 Haziran 2026'da dolmuş; site `kagithane.istanbul`'a taşınmış |
+| Esenyurt | ✗ | ✓ | – | ✗ | sunucu Sectigo ara sertifikasını göndermiyor; tarayıcı tamamlıyor, kodda düzeltildi |
+| Çekmeköy | ✓ | ✓ | – | ✓ | engel yok; karar portalı (Saysis) aynı ara sertifika eksikliğine sahip |
+| Arnavutköy | ✗ | ✓ | ✓ DE, NL, UK, US | ✓ | yalnızca Google Cloud ağı engelli; karar listesi reCAPTCHA arkasında |
+| Bayrampaşa | ✗ | ✓ | ✓ DE, NL, UK, US | ✗ | Cloudflare 1005: veri merkezi ağları (Google, Microsoft) engelli |
+| Pendik | ✗ | ✓ | ✗ yalnız TR | ✗ | coğrafi engel |
+| Zeytinburnu | ✗ | ✓ | ✗ yalnız TR | ✗ | coğrafi engel (bir TR veri merkezi de engelli) |
+| Sancaktepe | ✗ | ✓ | ✗ yalnız TR | ✗ | coğrafi engel |
+| Esenler | ✗ | ✓ | ✗ yalnız TR | ✗ | coğrafi engel (Cloudflare kuralı) |
+| Gaziosmanpaşa | ✗ | ✓ | ✗ ("TR7 Forbidden") | ✗ | coğrafi engel + veri merkezi engeli |
+
+Not: Bulut oturumunun çıkışı bir vekil sunucudan geçiyor, ama bu siteler için TLS uçtan uca
+geçiriliyor (openssl ile sitenin kendi sertifikası görüldü), yani sertifika bulguları gerçek.
