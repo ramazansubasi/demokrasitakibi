@@ -51,6 +51,36 @@ def test_disa_aktar(tmp_path):
     # Mahalle grafiği yalnız eşleşenleri, tüm-havuz grafiği İBB kararı dahil hepsini sayar.
     assert sum(i["konular"].values()) == 2
     assert i["konular_tum"] == {"Park ve yeşil alan": 1, "Bütçe": 1, "Diğer": 1}
+    # "Tüm ilçeler" ve "Tüm mahalleler" görünümleri için yıl yıl dosyalar
+    assert i["istanbul"]["sayi"] == 3 and list(i["istanbul"]["yillar"]) == ["2026", "2025", "2024"]
+    assert i["istanbul"]["yillar"]["2024"] == {"Park ve yeşil alan": 1}
+    assert (tuzla["sayi"], list(tuzla["yillar"])) == (2, ["2026", "2024"])
+    ist = json.loads((tmp_path / "site/veri/kapsam/istanbul/2025.json").read_text("utf-8"))
+    assert [k["belediye"] for k in ist] == ["istanbul-ibb"]
+    tz = json.loads((tmp_path / "site/veri/kapsam/tuzla/2024.json").read_text("utf-8"))
+    assert tz[0]["mahalleler"] == [{"ilce": "Tuzla", "ad": "Aydınlı"}]
+
+
+def test_kapsam_ibb_ve_uzun_metin(tmp_path):
+    db = tmp_path / "k.sqlite"
+    depo = Depo(db)
+    depo.kaydet(Karar(belediye="istanbul-ibb", kaynak_id="c", tarih="2025-03-01", konu="Park",
+                      metin="x" * 5000, mahalleler=[]))
+    depo.kaydet(Karar(belediye="istanbul-tuzla", kaynak_id="d", konu="Tarihsiz karar"))
+    depo.db.close()
+    db2 = __import__("sqlite3").connect(db)  # İBB kararını Tuzla'nın mahallesine bağla
+    kid = db2.execute("SELECT id FROM karar WHERE belediye='istanbul-ibb'").fetchone()[0]
+    db2.execute("INSERT INTO karar_mahalle VALUES (?, 'istanbul-tuzla', 'Aydınlı')", (kid,))
+    db2.commit()
+    db2.close()
+    i = disa_aktar(db, tmp_path / "site")
+    tuzla = next(x for x in i["ilceler"] if x["kod"] == "istanbul-tuzla")
+    assert tuzla["sayi"] == 2 and set(tuzla["yillar"]) == {"2025", "tarihsiz"}
+    ks = json.loads((tmp_path / "site/veri/kapsam/tuzla/2025.json").read_text("utf-8"))
+    assert len(ks[0]["metin"]) == 3000 and ks[0]["metin_kisaltildi"]
+    # Mahalle dosyasında metin kesilmez
+    m = json.loads((tmp_path / "site/veri/mahalle/tuzla/aydinli.json").read_text("utf-8"))
+    assert len(m[0]["metin"]) == 5000
 
 
 def test_bos_havuz(tmp_path):

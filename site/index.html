@@ -66,6 +66,8 @@ h2{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.15;margin:0 0
 .tag{border-radius:99px;padding:2px 10px;background:var(--soft)}
 .tag i{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:6px}
 .tag.ask{background:var(--tom);color:#fff;font-weight:600}
+.tags a.tag{color:inherit;text-decoration:none}
+.tags a.tag:hover{text-decoration:underline}
 .tag.oy{border:1px solid var(--line);background:none}
 details{margin-top:8px;font-size:15px}
 summary{cursor:pointer;color:var(--lnk);font-weight:600}
@@ -130,68 +132,117 @@ const fmt=t=>{if(!t)return 'Tarih yok';const d=t.split('-');return `${+d[2]} ${A
 const TODAY=new Date();TODAY.setHours(0,0,0,0);
 const days=t=>Math.round((new Date(t)-TODAY)/864e5);
 const yr=k=>k.tarih?+k.tarih.slice(0,4):null;
-let IDX=null,cur=null,data=[];const st={year:null,lim:10};
+let IDX=null,cur=null,data=[],seq=0;const st={year:null,lim:10};
+const ykey=k=>k.tarih?k.tarih.slice(0,4):'tarihsiz';
+const ysum=c=>Object.values(c||{}).reduce((a,b)=>a+b,0);
+// JSON'da "2026" gibi anahtarlar sayısal sırayla gelir: yeniden eskiye, tarihsizler en sonda
+const yorder=o=>Object.keys(o).sort((a,b)=>a==='tarihsiz'?1:b==='tarihsiz'?-1:b-a);
 
 function fillIlce(){
-  $('ilc').innerHTML='<option value="">İlçe seç</option>'+IDX.ilceler.map(i=>{const n=i.mahalleler.reduce((a,m)=>a+m.sayi,0);return `<option value="${esc(i.slug)}">${esc(i.ad)}${n?'':' (henüz veri yok)'}</option>`}).join('');
+  $('ilc').innerHTML='<option value="">Tüm ilçeler</option>'+IDX.ilceler.map(i=>`<option value="${esc(i.slug)}">${esc(i.ad)}${i.sayi??i.mahalleler.reduce((a,m)=>a+m.sayi,0)?'':' (henüz veri yok)'}</option>`).join('');
 }
 function fillMah(ilceSlug,pick){
   const i=IDX.ilceler.find(x=>x.slug===ilceSlug);const ms=i?i.mahalleler:[];
-  $('sel').disabled=!ms.length;
-  $('sel').innerHTML=ms.length?'<option value="">Mahalle seç</option>'+ms.map(m=>`<option value="${esc(m.slug)}">${esc(m.ad)}${m.sayi?` (${m.sayi})`:''}</option>`).join(''):`<option value="">${i?'Mahalle listesi yok':'Önce ilçe seç'}</option>`;
-  if(pick)$('sel').value=pick;
+  $('sel').disabled=!i;
+  $('sel').innerHTML=i?'<option value="">Tüm mahalleler</option>'+ms.map(m=>`<option value="${esc(m.slug)}">${esc(m.ad)}${m.sayi?` (${m.sayi})`:''}</option>`).join(''):'<option value="">Tüm mahalleler</option>';
+  $('sel').value=pick||'';
+}
+function remember(r){try{localStorage.setItem('mahallem',r)}catch(e){}}
+function begin(c){
+  cur=c;st.year=null;st.lim=10;data=[];
+  $('ilc').value=c.i?c.i.slug:'';fillMah(c.i?c.i.slug:'',c.m?c.m.slug:'');
 }
 async function open(ilceSlug,mahSlug){
   const i=IDX.ilceler.find(x=>x.slug===ilceSlug),m=i&&i.mahalleler.find(x=>x.slug===mahSlug);
-  if(!m)return;
-  $('ilc').value=ilceSlug;fillMah(ilceSlug,mahSlug);
-  cur={i,m};st.year=null;st.lim=10;
+  if(!m)return i?openScope(i):openScope(null);
+  const my=++seq;begin({kind:'mahalle',i,m,yillar:{}});
   $('ilce').textContent=i.ad+' ilçesi';$('ad').textContent=m.ad+' Mahallesi';
   document.title=`${m.ad}, ${i.ad} · Demokrasi Takibi`;
   const url=`veri/mahalle/${i.slug}/${m.slug}.json`;$('jsonlink').href=m.sayi?url:'veri/index.json';
-  data=[];
-  if(m.sayi){try{const r=await fetch(url);data=r.ok?await r.json():[]}catch(e){data=[]}}
-  try{localStorage.setItem('mahallem',ilceSlug+'/'+mahSlug)}catch(e){}
+  let d=[];
+  if(m.sayi){try{const r=await fetch(url);d=r.ok?await r.json():[]}catch(e){d=[]}}
+  if(my!==seq)return;
+  data=d;cur.yillar={};d.forEach(k=>{const c=cur.yillar[ykey(k)]??={};c[k.kategori]=(c[k.kategori]||0)+1});
+  remember(ilceSlug+'/'+mahSlug);
   render();
+}
+// "Tüm ilçeler" (i=null) ya da bir ilçenin "Tüm mahalleler" görünümü: kararlar yıl yıl yüklenir
+function openScope(i){
+  const k=i||IDX.istanbul||{sayi:0,yillar:{}};
+  begin({kind:i?'ilce':'tum',i,m:null,slug:i?i.slug:'istanbul',yillar:k.yillar||{},sayi:k.sayi||0,cache:{}});
+  $('ilce').textContent=i?'Tüm mahalleler':'Tüm ilçeler';$('ad').textContent=i?i.ad+' ilçesi':'İstanbul';
+  document.title=(i?i.ad+' · ':'')+'Demokrasi Takibi';
+  const y0=yorder(cur.yillar)[0];$('jsonlink').href=y0?`veri/kapsam/${cur.slug}/${y0}.json`:'veri/index.json';
+  remember(i?i.slug:'istanbul');
+  render();
+}
+async function loadYear(y){
+  const c=cur;if(c.cache[y])return c.cache[y];
+  let d=[];try{const r=await fetch(`veri/kapsam/${c.slug}/${y}.json`);d=r.ok?await r.json():[]}catch(e){}
+  return c.cache[y]=d;
+}
+async function listItems(){
+  if(cur.kind==='mahalle'){const l=st.year?data.filter(k=>yr(k)===st.year):data;return{items:l.slice(0,st.lim),total:l.length}}
+  if(st.year){const d=await loadYear(String(st.year));return{items:d.slice(0,st.lim),total:d.length}}
+  const out=[];for(const y of yorder(cur.yillar)){if(out.length>=st.lim)break;out.push(...await loadYear(y))}
+  return{items:out.slice(0,st.lim),total:cur.sayi};
+}
+function mtag(x){
+  const i=IDX.ilceler.find(z=>z.ad===x.ilce),m=i&&i.mahalleler.find(z=>z.ad===x.ad);
+  const t=esc(x.ad)+(cur.kind==='tum'?`, ${esc(x.ilce)}`:'');
+  return m?`<a class="tag" href="#${esc(i.slug)}/${esc(m.slug)}">${t}</a>`:`<span class="tag">${t}</span>`;
 }
 function card(k){
   const oz=k.halk_ozeti?`<div class="oz"><b>Halk Özeti</b><p>${esc(k.halk_ozeti)}</p><small>Yapay zekâ ile resmî metinden hazırlandı. Bağlayıcı olan resmî metindir.</small></div>`:`<div class="oz bos"><b>Halk Özeti</b><p>Bu kararın Halk Özeti henüz hazırlanmadı.${k.konu&&k.konu!==k.baslik?' Konusu: '+esc(k.konu):''}</p></div>`;
-  const others=(k.mahalleler||[]).filter(x=>!(x.ad===cur.m.ad&&x.ilce===cur.i.ad));
+  const others=(k.mahalleler||[]).filter(x=>!(cur.m&&x.ad===cur.m.ad&&x.ilce===cur.i.ad));
   const src=[k.kaynak_url&&`<a href="${esc(k.kaynak_url)}" rel="noopener">Kaynak sayfa</a>`,...(k.belgeler||[]).map((b,n)=>`<a href="${esc(b)}" rel="noopener">Belge ${n+1}</a>`)].filter(Boolean).join(' · ');
   return `<li style="--c:${col(k.kategori)}"><article class="kart">
     <div class="when"><b>${fmt(k.tarih)}</b><span>${esc(k.belediye_ad)}${k.karar_no?' · Karar '+esc(k.karar_no):''}</span></div>
     <h3>${esc(k.baslik)}</h3>${oz}
-    <div class="tags"><span class="tag"><i style="background:${col(k.kategori)}"></i>${esc(k.kategori)}</span>${k.oylama?`<span class="tag oy">${esc(k.oylama)} ile kabul</span>`:''}${k.aski_bitis&&days(k.aski_bitis)>=0?`<span class="tag ask">Askıda · ${days(k.aski_bitis)} gün</span>`:''}${others.slice(0,6).map(x=>`<span class="tag">+ ${esc(x.ad)}</span>`).join('')}</div>
+    <div class="tags"><span class="tag"><i style="background:${col(k.kategori)}"></i>${esc(k.kategori)}</span>${k.oylama?`<span class="tag oy">${esc(k.oylama)} ile kabul</span>`:''}${k.aski_bitis&&days(k.aski_bitis)>=0?`<span class="tag ask">Askıda · ${days(k.aski_bitis)} gün</span>`:''}${others.slice(0,6).map(x=>(cur.m?'+ ':'')+mtag(x)).join('')}${others.length>6?`<span class="tag">+${others.length-6} mahalle</span>`:''}</div>
     <details><summary>Resmî metin ve kaynak</summary>${src?`<p>${src}</p>`:''}<div class="metin">${esc(k.metin||'Metin yok.')}${k.metin_kisaltildi?'\n\n[Metin kısaltıldı; tamamı kaynakta.]':''}</div></details>
   </article></li>`;
 }
-function render(){
-  const all=data,name=cur.m.ad,ilce=cur.i.ad;
-  const ys=all.map(yr).filter(Boolean),Y1=new Date().getFullYear(),Y0=ys.length?Math.min(...ys):Y1;
+async function render(){
+  const my=++seq,c=cur,Y=c.yillar,total=c.kind==='mahalle'?data.length:c.sayi;
+  const name=c.m?c.m.ad:'',ilce=c.i?c.i.ad:'';
+  const ys=Object.keys(Y).filter(y=>y!=='tarihsiz').map(Number),Y1=new Date().getFullYear(),Y0=ys.length?Math.min(...ys):Y1;
   const YRS=[];for(let y=Y0;y<=Y1;y++)YRS.push(y);
-  const ibb=all.filter(k=>k.belediye==='istanbul-ibb').length;
-  $('kpis').innerHTML=(all.length?[[all.length,`karar (${Y0}–${Y1})`],[all.filter(k=>yr(k)===Y1).length,'bu yıl'],[all.length-ibb,ilce+' meclisinden'],[ibb,'İBB meclisinden']]:[[0,'karar bulundu']]).map(x=>`<div><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join('');
-  $('seritkutu').hidden=!all.length;
-  if(all.length){
+  const buyil=ysum(Y[Y1]);
+  let kp;
+  if(!total)kp=[[0,'karar bulundu']];
+  else if(c.kind==='mahalle'){const ibb=data.filter(k=>k.belediye==='istanbul-ibb').length;kp=[[total,`karar (${Y0}–${Y1})`],[buyil,'bu yıl'],[total-ibb,ilce+' meclisinden'],[ibb,'İBB meclisinden']]}
+  else if(c.kind==='ilce')kp=[[total,`karar (${Y0}–${Y1})`],[buyil,'bu yıl'],[c.i.mahalleler.filter(m=>m.sayi).length,'mahalle adıyla anıldı'],[c.i.mahalleler.length,'mahalle']];
+  else kp=[[total,`karar (${Y0}–${Y1})`],[buyil,'bu yıl'],[IDX.ilceler.filter(i=>i.sayi).length,'ilçeden karar var'],[IDX.mahalleli_karar,'mahalleyle eşleşti']];
+  $('kpis').innerHTML=kp.map(x=>`<div><b>${esc(typeof x[0]==='number'?x[0].toLocaleString('tr-TR'):x[0])}</b>${esc(x[1])}</div>`).join('');
+  $('seritkutu').hidden=!ys.length;
+  if(ys.length){
     const tpl=`repeat(${YRS.length},minmax(0,1fr))`;$('strip').style.gridTemplateColumns=tpl;$('mlab').style.gridTemplateColumns=tpl;
-    const mx=Math.max(1,...YRS.map(y=>all.filter(k=>yr(k)===y).length));
-    $('strip').innerHTML=YRS.map(y=>{const h=all.filter(k=>yr(k)===y),c={};h.forEach(k=>c[k.kategori]=(c[k.kategori]||0)+1);
-      return `<button class="mo${st.year===y?' on':''}${st.year&&st.year!==y?' dim':''}" data-y="${y}" title="${y}: ${h.length} karar" aria-label="${y}, ${h.length} karar">${Object.entries(c).map(([k,n])=>`<span class="seg" style="background:${CAT[k]||CAT['Diğer']};height:${n/mx*100}%"></span>`).join('')}</button>`}).join('');
+    const mx=Math.max(1,...YRS.map(y=>ysum(Y[y])));
+    $('strip').innerHTML=YRS.map(y=>{const h=Y[y]||{},n=ysum(h);
+      return `<button class="mo${st.year===y?' on':''}${st.year&&st.year!==y?' dim':''}" data-y="${y}" title="${y}: ${n} karar" aria-label="${y}, ${n} karar">${Object.entries(h).map(([k,v])=>`<span class="seg" style="background:${CAT[k]||CAT['Diğer']};height:${v/mx*100}%"></span>`).join('')}</button>`}).join('');
     const step=YRS.length>12?Math.ceil(YRS.length/12):1;
     $('mlab').innerHTML=YRS.map((y,n)=>`<span>${n%step&&n!==YRS.length-1?'':`<span class="yl">${y}</span><span class="ys">’${String(y).slice(2)}</span>`}</span>`).join('');
-    const used=[...new Set(all.map(k=>k.kategori))];
+    const used=[...new Set(Object.values(Y).flatMap(Object.keys))];
     $('keys').innerHTML=used.map(c=>`<span><i style="background:${CAT[c]||CAT['Diğer']}"></i>${esc(c)}</span>`).join('')+'<span>Bir yıla dokun, o yılın kararları listelensin</span>';
   }
-  $('lede').textContent=!all.length?`${name} Mahallesi'ni adıyla anan bir karar henüz havuzda yok. Toplanan belediyeler arttıkça bu sayfa dolacak.`:st.year?`${st.year} yılında ${ilce} Belediyesi ve İBB meclislerinin ${name} Mahallesi'ni adıyla anan kararları.`:`${ilce} Belediyesi ve İBB meclislerinin ${name} Mahallesi'ni adıyla anan tüm kararları, kaynakta ulaşılabilen en eski yıla kadar.`;
+  const kim=c.kind==='mahalle'?`${ilce} Belediyesi ve İBB meclislerinin ${name} Mahallesi'ni adıyla anan`:c.kind==='ilce'?`${c.i.belediye_ad} meclisinin ve İBB meclisinin ${ilce} mahallelerini anan`:`İstanbul'daki ilçe belediyeleri ve İBB meclislerinin`;
+  const bos=c.kind==='mahalle'?`${name} Mahallesi'ni adıyla anan bir karar henüz havuzda yok. Toplanan belediyeler arttıkça bu sayfa dolacak.`:c.kind==='ilce'?`${ilce} için henüz karar toplanmadı. Toplanan belediyeler arttıkça bu sayfa dolacak.`:'Havuzda henüz karar yok.';
+  $('lede').textContent=!total?bos:st.year?`${st.year} yılında ${kim} kararları.`:`${kim} tüm kararları, kaynakta ulaşılabilen en eski yıla kadar.`+(c.kind==='mahalle'?'':' Daraltmak için yukarıdan ilçe ya da mahalle seç.');
   $('yfx').innerHTML=st.year?'<button class="yb" id="yall">Tüm yıllar</button>':'';
   if(st.year)$('yall').onclick=()=>{st.year=null;st.lim=10;render()};
-  $('alert').innerHTML=all.filter(k=>k.aski_bitis&&days(k.aski_bitis)>=0).map(k=>`<div class="alert"><span class="n">${days(k.aski_bitis)} gün</span><p><b>İtiraz süresi işliyor.</b> “${esc(k.baslik)}” askıda. ${fmt(k.aski_bitis)} tarihine kadar belediyeye dilekçeyle itiraz edebilirsin.</p></div>`).join('');
-  const list=st.year?all.filter(k=>yr(k)===st.year):all;
+  $('alert').innerHTML='';
+  if(c.kind!=='mahalle'&&!st.year&&st.lim===10)$('tl').innerHTML='<li class="bos">Kararlar yükleniyor…</li>';
+  const {items,total:n}=await listItems();
+  if(my!==seq||c!==cur)return;
+  const pool=c.kind==='mahalle'?data:items;
+  $('alert').innerHTML=pool.filter(k=>k.aski_bitis&&days(k.aski_bitis)>=0).map(k=>`<div class="alert"><span class="n">${days(k.aski_bitis)} gün</span><p><b>İtiraz süresi işliyor.</b> “${esc(k.baslik)}” askıda. ${fmt(k.aski_bitis)} tarihine kadar belediyeye dilekçeyle itiraz edebilirsin.</p></div>`).join('');
   let html='',last=-1;
-  list.slice(0,st.lim).forEach(k=>{const y=yr(k);if(y!==last){last=y;html+=`<li class="yh"><span>${y||'Tarihsiz'}</span><small>${list.filter(x=>yr(x)===y).length} karar</small></li>`}html+=card(k)});
+  items.forEach(k=>{const y=yr(k);if(y!==last){last=y;html+=`<li class="yh"><span>${y||'Tarihsiz'}</span><small>${ysum(Y[ykey(k)])} karar</small></li>`}html+=card(k)});
   $('tl').innerHTML=html;
-  $('more').innerHTML=list.length>st.lim?`<button class="yb" id="mb">Daha eski kararları göster (${list.length-st.lim} karar daha)</button>`:list.length&&list[list.length-1].tarih?`<p class="lede">Kaynakta ${esc(name)} için ulaşılabilen en eski karar: ${fmt(list[list.length-1].tarih)}.</p>`:'';
-  if(list.length>st.lim)$('mb').onclick=()=>{st.lim+=10;render()};
+  const lastK=items[items.length-1];
+  $('more').innerHTML=n>st.lim?`<button class="yb" id="mb">Daha eski kararları göster (${(n-st.lim).toLocaleString('tr-TR')} karar daha)</button>`:lastK&&lastK.tarih?`<p class="lede">Kaynakta ${esc(name||ilce||'İstanbul')} için ulaşılabilen en eski karar: ${fmt(lastK.tarih)}.</p>`:'';
+  if(n>st.lim)$('mb').onclick=()=>{st.lim+=10;$('mb').disabled=true;render()};
 }
 function bars(id,d){
   const tot=Object.values(d).reduce((a,b)=>a+b,0),mx=Math.max(1,...Object.values(d));
@@ -209,14 +260,15 @@ function side(){
   $('guncel').textContent='Son güncelleme: '+new Date(IDX.guncellendi).toLocaleString('tr-TR')+'.';
 }
 function route(){
-  const h=decodeURIComponent(location.hash.slice(1)).split('/');
-  if(h.length===2)return open(h[0],h[1]);
-  let s=null;try{s=localStorage.getItem('mahallem')}catch(e){}
-  if(s&&s.includes('/'))return open(...s.split('/'));
-  if(IDX.en_cok[0])return open(IDX.en_cok[0].ilce_slug,IDX.en_cok[0].slug);
+  let h=decodeURIComponent(location.hash.slice(1));
+  if(!h){try{h=localStorage.getItem('mahallem')||''}catch(e){}}
+  const [a,b]=h.split('/');
+  if(a&&b)return open(a,b);
+  return openScope(IDX.ilceler.find(x=>x.slug===a)||null);
 }
-$('ilc').onchange=e=>{fillMah(e.target.value);$('sel').focus()};
-$('sel').onchange=e=>{if(e.target.value)location.hash=$('ilc').value+'/'+e.target.value};
+const go=r=>{if(decodeURIComponent(location.hash.slice(1))===r)route();else location.hash=r};
+$('ilc').onchange=e=>go(e.target.value||'istanbul');
+$('sel').onchange=e=>go($('ilc').value+(e.target.value?'/'+e.target.value:''));
 $('strip').onclick=e=>{const b=e.target.closest('[data-y]');if(b){const y=+b.dataset.y;st.year=st.year===y?null:y;st.lim=10;render()}};
 addEventListener('hashchange',route);
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{if(IDX)side();if(cur)render()});
