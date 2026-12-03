@@ -9,20 +9,14 @@ from __future__ import annotations
 import re
 from typing import Iterator
 
+from ..metin import tarih_cevir
 from ..models import Belge, Karar
 from .base import Adaptor
 
 
 def _tarih(s: str | None) -> str | None:
-    if not s:
-        return None
-    m = re.search(r"(\d{4})-(\d{2})-(\d{2})", s)
-    if m:
-        return m.group(0)
-    m = re.search(r"(\d{1,2})[./](\d{1,2})[./](\d{4})", s)
-    if m:
-        return f"{m.group(3)}-{int(m.group(2)):02d}-{int(m.group(1)):02d}"
-    return None
+    # "05.11.2026", "2026-11-05" ve "06 Kasım 2025" biçimleri
+    return tarih_cevir(s)
 
 
 class TuzlaAdaptor(Adaptor):

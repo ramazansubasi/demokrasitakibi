@@ -171,8 +171,8 @@ class Depo:
                 if ifade.strip():
                     self.db.execute(ifade)
             for k in kararlar:
-                self.db.execute("UPDATE karar SET veri = ? WHERE id = ?",
-                                (json.dumps(k.to_dict(), ensure_ascii=False), k.id))
+                self.db.execute("UPDATE karar SET veri = ?, konu = ?, karar_no = ? WHERE id = ?",
+                                (json.dumps(k.to_dict(), ensure_ascii=False), k.konu, k.karar_no, k.id))
                 self.db.executemany("INSERT OR IGNORE INTO karar_mahalle VALUES (?,?,?)", k.mahalle_satirlari())
 
     def sayim(self) -> dict[str, int]:

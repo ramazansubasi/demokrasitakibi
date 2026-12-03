@@ -16,6 +16,10 @@ def test_kategori_ve_oylama():
     assert kategori({"konu": "1/1000 ölçekli uygulama imar planı değişikliği"}) == "İmar"
     assert kategori({"konu": "Otopark ücret tarifesi"}) == "Ulaşım"
     assert kategori({"konu": "Meclis tatili"}) == "Diğer"
+    assert kategori({"konu": "Aydınlı Mah. 6070 Ada 2 Parsel - Tahsis"}) == "Taşınmaz"
+    assert kategori({"konu": "2026 Mali Yılı Ücret Tarife Tekliflerinin Hazırlanması"}) == "Ücret tarifesi"
+    assert kategori({"konu": "Kardeş Şehir (Zonguldak Kilimli Muslu Belediyesi)"}) == "Protokol ve işbirliği"
+    assert kategori({"konu": "Halkla İlişkiler Müdürlüğü Görev ve Çalışma Yönetmeliği"}) == "Kurumsal işleyiş"
     assert oylama("... teklifin kabulüne oybirliği ile karar verildi.") == "Oybirliği"
     assert oylama("OY ÇOKLUĞU ile kabul edildi") == "Oy çokluğu"
     assert oylama("") is None

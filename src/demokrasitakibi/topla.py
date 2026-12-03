@@ -120,7 +120,7 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
 
 
 # Eşleştirme kuralları değişince artırılır; mahalle listesi değişince de yeniden eşleştirilir
-ESLESTIRME_SURUMU = "2"
+ESLESTIRME_SURUMU = "3"  # 3: eksik konu ve karar no da metinden doldurulur
 
 
 def _mahalle_kaynagi(belediye_kodu: str):
@@ -145,7 +145,7 @@ def _surum() -> str:
 
 
 def eslestir(depo: Depo, zorla: bool = False) -> int:
-    """Havuzdaki kararların mahallelerini yeniden bulur.
+    """Havuzdaki kararların mahallelerini yeniden bulur; boş konu ve karar numarasını metinden doldurur.
 
     Mahalle listeleri ya da eşleştirme kuralları değiştiyse (veya `zorla`)
     çalışır; önceden toplanmış kararlar yeniden indirilmeden güncellenir.
@@ -163,6 +163,10 @@ def eslestir(depo: Depo, zorla: bool = False) -> int:
             if k.belediye not in kaynaklar:
                 kaynaklar[k.belediye] = _mahalle_kaynagi(k.belediye) if k.belediye in belediyeler() else ([], None)
             mahalleleri_ata(k, *kaynaklar[k.belediye])
+            # Metinden çıkarma kuralları iyileşince boş kalan alanlar yeniden indirmeden dolar
+            k.konu = k.konu or konu_bul(k.metin or "")
+            if k.karar_no is None:
+                k.karar_no = karar_no_bul(k.metin or "")
             sayi += 1
             yield k
 
