@@ -47,6 +47,25 @@ def get(url: str, *, tries: int = 3, timeout: int = 60, wait: float = 2.0) -> by
     raise RuntimeError(f"{url} alınamadı: {err}")
 
 
+def post(url: str, veri: bytes, *, headers: dict | None = None, tries: int = 3, timeout: int = 60,
+         wait: float = 2.0) -> bytes:
+    err: Exception | None = None
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, data=veri, method="POST",
+                                         headers={"User-Agent": USER_AGENT, **(headers or {})})
+            return urllib.request.urlopen(req, timeout=timeout, context=ssl_baglami()).read()
+        except Exception as e:
+            err = e
+            time.sleep(wait * (i + 1))
+    raise RuntimeError(f"{url} alınamadı: {err}")
+
+
+def post_json(url: str, govde) -> object:
+    """JSON gövdeli POST; JSON yanıt döndürür (GraphQL ve e-belediye API'leri için)."""
+    return json.loads(post(url, json.dumps(govde).encode(), headers={"Content-Type": "application/json"}))
+
+
 def get_text(url: str, **kw) -> str:
     return get(url, **kw).decode("utf-8", errors="replace")
 

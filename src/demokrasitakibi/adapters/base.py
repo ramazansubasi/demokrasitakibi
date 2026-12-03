@@ -35,6 +35,12 @@ class Adaptor(ABC):
     def kararlari_listele(self) -> Iterator[Karar]:
         """Kaynaktaki kararları (metinsiz) sırayla döndürür."""
 
+    # İsteğe bağlı kancalar; None ise toplayıcı varsayılanı kullanır.
+    # belge_getir(url) -> bytes: belgeyi yalnızca tarayıcı oturumuyla veren kaynaklar (ör. Kartal).
+    # belge_metni(veri) -> str: özel OCR ayarı gereken kaynaklar (ör. Avcılar).
+    belge_getir: Callable[[str], bytes] | None = None
+    belge_metni: Callable[[bytes], str] | None = None
+
     def bol(self, karar: Karar, metin: str) -> list[Karar]:
         """Belgeleri okunmuş kaydı kararlara ayırır. Varsayılan: kayıt tek karardır.
 
