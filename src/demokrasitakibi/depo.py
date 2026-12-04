@@ -121,7 +121,8 @@ class Depo:
         return [Karar.from_dict(json.loads(r[0])) for r in rows]
 
     def ozet_bekleyenler(self, belediyeler: list[str] | None = None, istem_surumu: str | None = None,
-                         yeniden: bool = False, sinir: int | None = None) -> list[str]:
+                         yeniden: bool = False, sinir: int | None = None,
+                         yillar: list[int] | None = None) -> list[str]:
         """Halk Özeti olmayan (ya da eski istem sürümüyle yazılmış) kararların kimlikleri, yeniden eskiye.
 
         "metin_yok" durumundakiler metin değişmedikçe (ör. OCR ile okununcaya dek) atlanır; "hata" ve "reddedildi" yeniden denenir.
@@ -131,6 +132,9 @@ class Depo:
         if belediyeler:
             kosul.append("k.belediye IN (%s)" % ",".join("?" * len(belediyeler)))
             arg += belediyeler
+        if yillar:
+            kosul.append("substr(k.tarih, 1, 4) IN (%s)" % ",".join("?" * len(yillar)))
+            arg += [str(y) for y in yillar]
         if not yeniden:
             kosul.append("""(o.karar_id IS NULL OR o.durum IN ('hata', 'reddedildi')
                              OR (o.durum = 'metin_yok' AND o.metin_izi != iz(COALESCE(k.metin, '')))
