@@ -35,6 +35,8 @@ jobs:
       # önbellek yine kaydedilsin; kaldığı yerden ertesi gece devam eder. Her kaynağa en
       # fazla 20 dakika: tek bir büyük kaynak (ör. İBB'nin 31 bin kararı) bütün geceyi yiyip
       # sıradaki ilçeleri (ör. Tuzla) hiç başlatmadan bırakmasın.
+      # Hazır karar dosyaları (tohum/, ör. önceki projeden 634 Tuzla kararı): havuzda olmayanlar eklenir
+      - run: python -m demokrasitakibi ice-aktar
       - name: Topla
         run: timeout 300m python -m demokrasitakibi topla --hepsi --kaynak-suresi 20 || [ $? -eq 124 ]
       - run: python -m demokrasitakibi ozet

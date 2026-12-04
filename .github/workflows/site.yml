@@ -47,6 +47,8 @@ jobs:
             veri
             cache
           key: havuz-${{ github.run_id }}
+      # tohum/ kararları gece toplamasını beklemeden sitede görünsün (havuz önbelleğine burada yazılmaz)
+      - run: python -m demokrasitakibi ice-aktar
       - run: python -m demokrasitakibi site --cikti site
       - uses: actions/configure-pages@v5
         with:
