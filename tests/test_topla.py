@@ -105,3 +105,27 @@ def test_eslestir_eski_kararlari_gunceller(tmp_path):
     k = d.getir(Karar(belediye="istanbul-ibb", kaynak_id="1").id)
     assert k.ilce_mahalleler == {"istanbul-kadikoy": ["Caferağa"], "istanbul-tuzla": ["Aydınlı"]}
     assert len(d.mahalle_kararlari("istanbul-tuzla", "Aydınlı")) == 1
+
+
+def test_sure_dolunca_durur_ve_sonra_devam_eder(tmp_path, monkeypatch):
+    monkeypatch.setattr("demokrasitakibi.topla.ARDISIK_BILINEN", 3)
+    saat = iter(range(0, 1000, 10))  # her okumada 10 sn ilerler
+    monkeypatch.setattr("demokrasitakibi.topla.time.monotonic", lambda: next(saat))
+    depo = Depo(tmp_path / "db.sqlite")
+    yap = lambda n: Sirali("istanbul-tuzla", getir=lambda u: None, n=n)
+    s = topla("istanbul-tuzla", depo, adaptor=yap(10), sure=35)
+    assert s["sure_doldu"] and 0 < s["yeni"] < 10
+    assert depo.ayar("sonuna_kadar_tarandi:istanbul-tuzla") is None  # tamamlanmış sayılmaz
+    topla("istanbul-tuzla", depo, adaptor=yap(10))  # süre sınırı yok: kalanlar alınır
+    assert len(list(depo.kararlar())) == 10
+
+
+def test_toplu_calistirmada_eksik_kaynaklar_one_alinir(tmp_path):
+    from demokrasitakibi.topla import siralama
+    depo = Depo(tmp_path / "db.sqlite")
+    for i in range(3):
+        depo.kaydet(Karar(belediye="istanbul-ibb", kaynak_id=str(i), metin="x"))
+    depo.kaydet(Karar(belediye="istanbul-adalar", kaynak_id="1", metin="x"))
+    depo.ayarla("sonuna_kadar_tarandi:istanbul-ibb", "2026-12-04")
+    assert siralama(["istanbul-ibb", "istanbul-adalar", "istanbul-tuzla"], depo) == \
+        ["istanbul-ibb", "istanbul-tuzla", "istanbul-adalar"]
