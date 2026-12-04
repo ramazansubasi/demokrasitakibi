@@ -53,6 +53,7 @@ def main(argv: list[str] | None = None) -> int:
     o.add_argument("--sinir", type=int, help="en fazla bu kadar karar işle")
     o.add_argument("--yeniden", action="store_true", help="özeti olanları da yeniden yaz")
     o.add_argument("--kuru", action="store_true", help="sonucu yazdır, havuza kaydetme")
+    o.add_argument("--yil", type=int, action="append", help="yalnızca bu yılın kararları (tekrarlanabilir)")
     o.add_argument("--sure", type=float, metavar="DAKIKA",
                    help="bu kadar dakika dolunca yeni karara başlamadan dur (gece işleri için)")
     _model_secenekleri(o)
@@ -129,7 +130,8 @@ def ozetle(depo: Depo, a) -> int:
     from .ozet import ISTEM_SURUMU
 
     motor = _motor(a)
-    kimlikler = a.karar or depo.ozet_bekleyenler(a.belediye or None, ISTEM_SURUMU, a.yeniden, a.sinir)
+    kimlikler = a.karar or depo.ozet_bekleyenler(a.belediye or None, ISTEM_SURUMU, a.yeniden, a.sinir,
+                                                        getattr(a, "yil", None))
     sayac: dict[str, int] = {}
     sure = getattr(a, "sure", None)
     bitis = time.monotonic() + sure * 60 if sure is not None else None
