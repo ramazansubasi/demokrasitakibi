@@ -8,6 +8,7 @@ from __future__ import annotations
 
 import hashlib
 import logging
+import time
 from datetime import datetime
 from importlib import resources
 from pathlib import Path
@@ -47,14 +48,20 @@ def belge_metni(url: str, belediye: str, onbellek: Path | None = None) -> str:
 
 
 def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
-          sinir: int | None = None, adaptor=None, tam: bool = False, ozetleyici=None) -> dict:
+          sinir: int | None = None, adaptor=None, tam: bool = False, ozetleyici=None,
+          sure: float | None = None) -> dict:
     """Bir belediyenin yeni kararlarını havuza ekler.
 
     tam=True: erken durmadan kaynağın tamamını tarar. Kaynak bir kez sonuna
     kadar taranmadıysa (ilk toplama yarıda kesildiyse ya da --sinir verildiyse)
     erken durma zaten uygulanmaz; böylece kesilen toplama ertesi çalıştırmada
     en eski kayda kadar devam eder.
+
+    sure: saniye cinsinden süre sınırı. Dolunca toplama kaynağın sonuna ulaşmış
+    sayılmadan durur; ertesi çalıştırma kaldığı yerden sürer. Gece işinde tek bir
+    yavaş kaynağın bütün süreyi yiyip ötekilere sıra bırakmamasını önler.
     """
+    bitis = time.monotonic() + sure if sure else None
     bilgi = belediyeler()[belediye_kodu]
     if adaptor is None:
         ad = bilgi.get("adaptor")
@@ -67,6 +74,10 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
     sonuna_kadar = f"sonuna_kadar_tarandi:{belediye_kodu}"
     erken_dur = adaptor.yeniden_eskiye and not tam and depo.ayar(sonuna_kadar) is not None
     for k in adaptor.kararlari_listele():
+        if bitis is not None and time.monotonic() > bitis:
+            log.info("%s: süre doldu, kalan kararlar sonraki çalıştırmada", belediye_kodu)
+            sonuc["sure_doldu"] = True
+            break
         # Toplu belgeler (bir PDF'te birçok karar) bölündükten sonra kendi kimliğiyle
         # bulunmaz; bu yüzden işlenmiş kaynak kayıtları ayrıca tutulur.
         if depo.var_mi(k.id) or (adaptor.toplu and depo.islendi_mi(k.belediye, k.kaynak_id)):
@@ -127,6 +138,16 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
         # Kaynağın sonuna ulaşıldı: bundan sonra yalnızca yeni kararlar için taranır
         depo.ayarla(sonuna_kadar, datetime.now().isoformat(timespec="seconds"))
     return sonuc
+
+
+def siralama(kodlar: list[str], depo: Depo) -> list[str]:
+    """Toplu çalıştırmada sıra: önce sonuna kadar taranmış kaynaklar (yalnızca yeni
+    kararlar, hızlı), sonra henüz tamamlanmamışlar havuzdaki karar sayısı az olandan
+    çoğa. Böylece kesilen bir gece işinde hiç alınmamış kaynak hep sona kalmaz."""
+    sayim = depo.sayim()
+    tamam = [k for k in kodlar if depo.ayar(f"sonuna_kadar_tarandi:{k}") is not None]
+    eksik = sorted((k for k in kodlar if k not in tamam), key=lambda k: sayim.get(k, 0))
+    return tamam + eksik
 
 
 # Eşleştirme kuralları değişince artırılır; mahalle listesi değişince de yeniden eşleştirilir

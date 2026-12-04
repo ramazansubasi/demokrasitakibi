@@ -21,7 +21,7 @@ import time
 
 from .depo import Depo
 from .kayit import belediyeler
-from .topla import eslestir, topla
+from .topla import eslestir, siralama, topla
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -38,6 +38,8 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("--sinir", type=int, help="en fazla bu kadar yeni karar işle (deneme için)")
     t.add_argument("--tam", action="store_true",
                    help="bilinen kararlarda durmadan kaynağın tamamını tara (eksik tamamlama)")
+    t.add_argument("--kaynak-suresi", type=float, metavar="DAKIKA",
+                   help="bir kaynağa en fazla bu kadar dakika ayır; kalan sonraki çalıştırmada")
     t.add_argument("--halk-ozeti", action="store_true", help="yeni kararlara Halk Özeti de yaz (model gerekir)")
     _model_secenekleri(t)
     alt.add_parser("eslestir", help="mahalle listeleri değişmese de tüm kararları yeniden eşleştir")
@@ -78,12 +80,15 @@ def main(argv: list[str] | None = None) -> int:
                 kodlar.append(k)
         if not kodlar:
             p.error("belediye kodu verin ya da --hepsi / --turkiye kullanın")
+        if a.hepsi or a.turkiye:
+            kodlar = siralama(kodlar, depo)
         motor = _motor(a) if a.halk_ozeti else None
         eslestir(depo)  # mahalle listeleri güncellendiyse eski kararlar da güncellenir
         hata = 0
         for kod in kodlar:
             try:
-                print(kod, topla(kod, depo, sinir=a.sinir, tam=a.tam, ozetleyici=motor))
+                print(kod, topla(kod, depo, sinir=a.sinir, tam=a.tam, ozetleyici=motor,
+                                 sure=a.kaynak_suresi * 60 if a.kaynak_suresi else None))
             except Exception as e:  # bir belediyedeki sorun diğerlerini durdurmasın
                 logging.error("%s: %s", kod, e)
                 hata += 1
