@@ -1,0 +1,75 @@
+"""Hazır karar dosyalarını (tohum) havuza aktarma.
+
+    python -m demokrasitakibi ice-aktar                 # tohum/ klasöründeki bütün dosyalar
+    python -m demokrasitakibi ice-aktar tohum/istanbul-tuzla.json.gz
+
+Dosya adı belediye kodudur (`istanbul-tuzla.json.gz`); içerik `Karar` alanlarını
+taşıyan kayıtların listesidir. `kaynak_id` adaptörün kullandığıyla aynı olmalı
+(Tuzla'da API kaydının kimliği); böylece adaptör aynı kararı sonradan bulduğunda
+yinelenmez, yalnızca tohumda olmayan yeni kararları ekler.
+
+İlk tohum: önceki demokrasitakip (yalnızca Tuzla) projesinde toplanan 634 Tuzla
+kararı (Nisan 2021 – Ekim 2026; ikisi bugünkü sitede olmayan, Wayback arşivinden
+alınmış kararlar).
+"""
+from __future__ import annotations
+
+import gzip
+import json
+import logging
+from pathlib import Path
+
+from .depo import Depo
+from .metin import bosluk, karar_no_bul, konu_bul, norm, tarih_bul
+from .models import Belge, Karar
+from .topla import _mahalle_kaynagi, mahalleleri_ata
+
+log = logging.getLogger(__name__)
+
+TOHUM_KLASORU = Path("tohum")
+
+
+def _oku(yol: Path) -> list[dict]:
+    acici = gzip.open if yol.suffix == ".gz" else open
+    with acici(yol, "rt", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def belediye_kodu(yol: Path) -> str:
+    return yol.name.split(".", 1)[0]
+
+
+def ice_aktar(depo: Depo, yol: str | Path) -> dict:
+    """Bir tohum dosyasını havuza ekler; havuzda zaten olan kararlara dokunmaz."""
+    yol = Path(yol)
+    kod = belediye_kodu(yol)
+    mah, ilce_listesi = _mahalle_kaynagi(kod)
+    sonuc = {"yeni": 0, "atlandi": 0}
+    for r in _oku(yol):
+        k = Karar(
+            belediye=kod,
+            kaynak_id=str(r["kaynak_id"]),
+            baslik=r.get("baslik") or "",
+            tarih=r.get("tarih"),
+            karar_no=r.get("karar_no"),
+            konu=r.get("konu") or "",
+            kaynak_url=r.get("kaynak_url") or "",
+            belgeler=[Belge(**b) for b in r.get("belgeler") or []],
+            metin=bosluk(norm(r.get("metin") or "")),
+            ham=r.get("ham") or {},
+        )
+        if depo.var_mi(k.id):
+            sonuc["atlandi"] += 1
+            continue
+        k.konu = k.konu or konu_bul(k.metin)
+        k.karar_no = k.karar_no if k.karar_no is not None else karar_no_bul(k.metin)
+        k.tarih = k.tarih or tarih_bul(k.metin)
+        mahalleleri_ata(k, mah, ilce_listesi)
+        depo.kaydet(k)
+        sonuc["yeni"] += 1
+    return sonuc
+
+
+def hepsini_ice_aktar(depo: Depo, yollar: list[str] | None = None) -> dict[str, dict]:
+    dosyalar = [Path(y) for y in yollar] if yollar else sorted(TOHUM_KLASORU.glob("*.json*"))
+    return {belediye_kodu(y): ice_aktar(depo, y) for y in dosyalar}
