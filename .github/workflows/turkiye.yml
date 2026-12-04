@@ -13,6 +13,16 @@ on:
       ozet_dakika:
         description: "Halk Özeti için süre (dakika); 0 = özet yazma"
         default: "960"
+      toplama:
+        description: "Önce Türkiye kaynaklarını topla"
+        type: boolean
+        default: true
+      ozet_belediye:
+        description: "Yalnızca bu belediyelerin özetleri (boşlukla ayrılmış kodlar, ör. istanbul-tuzla); boş = hepsi"
+        default: ""
+      ozet_yil:
+        description: "Yalnızca bu yılın kararları (ör. 2026); boş = hepsi"
+        default: ""
 # Havuzu aynı anda iki iş yazmasın: gece toplaması ile bu iş sırayla çalışır
 concurrency:
   group: havuz
@@ -48,7 +58,10 @@ jobs:
         run: |
           python -m venv .venv
           .venv/Scripts/python -m pip install -q -e .
+      # Depodaki tohum kararları (ör. Tuzla'nın önceki projeden gelen kararları) havuzda olsun
+      - run: .venv/Scripts/python -m demokrasitakibi ice-aktar
       - name: Türkiye kaynaklarını topla
+        if: github.event_name != 'workflow_dispatch' || github.event.inputs.toplama == 'true'
         timeout-minutes: 240
         run: .venv/Scripts/python -m demokrasitakibi topla --turkiye
       - name: Halk Özetleri
@@ -56,7 +69,10 @@ jobs:
         run: |
           $dk = "${{ github.event.inputs.ozet_dakika || vars.DT_OZET_DAKIKA || '960' }}"
           if ($dk -eq "0") { "Özet yazımı kapalı"; exit 0 }
-          .venv/Scripts/python -m demokrasitakibi ozetle --sure $dk
+          $ek = @()
+          foreach ($b in ("${{ github.event.inputs.ozet_belediye }}" -split "\s+")) { if ($b) { $ek += $b } }
+          foreach ($y in ("${{ github.event.inputs.ozet_yil }}" -split "\s+")) { if ($y) { $ek += @("--yil", $y) } }
+          .venv/Scripts/python -m demokrasitakibi ozetle --sure $dk @ek
       - run: .venv/Scripts/python -m demokrasitakibi ozet
       - if: always() && hashFiles('veri/kararlar.sqlite') != ''
         uses: actions/cache/save@v4
