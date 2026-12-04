@@ -129,3 +129,29 @@ def test_toplu_calistirmada_eksik_kaynaklar_one_alinir(tmp_path):
     depo.ayarla("sonuna_kadar_tarandi:istanbul-ibb", "2026-12-04")
     assert siralama(["istanbul-ibb", "istanbul-adalar", "istanbul-tuzla"], depo) == \
         ["istanbul-ibb", "istanbul-tuzla", "istanbul-adalar"]
+
+
+def test_tohum_ice_aktarma(tmp_path):
+    import gzip
+    import json
+    from demokrasitakibi.tohum import ice_aktar
+    yol = tmp_path / "istanbul-tuzla.json.gz"
+    kayitlar = [{"kaynak_id": "abc", "baslik": "Meclis Kararları 09.10.2026-130", "tarih": "2026-10-09", "karar_no": 130,
+                 "konu": "", "metin": "KARAR KONUSU “Park Yapımı” Aydınlı Mahallesi sınırında park yapılması",
+                 "belgeler": [{"url": "https://ornek/a.pdf", "dosya_adi": "a.pdf"}]}]
+    with gzip.open(yol, "wt", encoding="utf-8") as f:
+        json.dump(kayitlar, f)
+    depo = Depo(tmp_path / "db.sqlite")
+    assert ice_aktar(depo, yol) == {"yeni": 1, "atlandi": 0}
+    assert ice_aktar(depo, yol) == {"yeni": 0, "atlandi": 1}
+    # adaptörün aynı kayıt için ürettiği kimlikle aynı: sonradan yinelenmez
+    k = depo.getir(Karar(belediye="istanbul-tuzla", kaynak_id="abc").id)
+    assert k.konu == "Park Yapımı" and k.karar_no == 130
+    assert "Aydınlı" in k.mahalleler
+
+
+def test_tuzla_tohumu_okunur():
+    from pathlib import Path
+    from demokrasitakibi.tohum import _oku
+    d = _oku(Path(__file__).parent.parent / "tohum" / "istanbul-tuzla.json.gz")
+    assert len(d) >= 600 and all(r["kaynak_id"] for r in d)
