@@ -4,6 +4,7 @@
     demokrasitakibi topla istanbul-tuzla     # bir belediyenin kararlarını toplar
     demokrasitakibi topla --hepsi            # adaptörü olan tüm belediyeler (Türkiye IP'si gerekenler hariç)
     demokrasitakibi topla --turkiye          # yalnızca Türkiye IP'sinden açılan kaynaklar
+    demokrasitakibi ice-aktar                # tohum/ klasöründeki hazır kararları havuza ekler
     demokrasitakibi eslestir                 # havuzdaki kararların mahallelerini yeniden bulur
     demokrasitakibi ozet                     # havuzdaki karar sayıları
     demokrasitakibi topla istanbul-tuzla --halk-ozeti   # toplarken Halk Özeti de yaz
@@ -42,6 +43,8 @@ def main(argv: list[str] | None = None) -> int:
                    help="bir kaynağa en fazla bu kadar dakika ayır; kalan sonraki çalıştırmada")
     t.add_argument("--halk-ozeti", action="store_true", help="yeni kararlara Halk Özeti de yaz (model gerekir)")
     _model_secenekleri(t)
+    ia = alt.add_parser("ice-aktar", help="tohum/ klasöründeki hazır karar dosyalarını havuza ekler")
+    ia.add_argument("dosya", nargs="*", help="yalnızca bu dosyalar (boş: tohum/ altındakilerin hepsi)")
     alt.add_parser("eslestir", help="mahalle listeleri değişmese de tüm kararları yeniden eşleştir")
     alt.add_parser("ozet")
     o = alt.add_parser("ozetle", help="havuzdaki kararlara Halk Özeti yaz")
@@ -93,6 +96,11 @@ def main(argv: list[str] | None = None) -> int:
                 logging.error("%s: %s", kod, e)
                 hata += 1
         return 1 if hata == len(kodlar) else 0
+    if a.komut == "ice-aktar":
+        from .tohum import hepsini_ice_aktar
+        for kod, sonuc in hepsini_ice_aktar(depo, a.dosya).items():
+            print(kod, sonuc)
+        return 0
     if a.komut == "eslestir":
         print(eslestir(depo, zorla=True), "karar yeniden eşleştirildi")
         return 0
