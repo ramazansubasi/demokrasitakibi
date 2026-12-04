@@ -300,3 +300,11 @@ def test_ozetle_sure_dolunca_durur(tmp_path, monkeypatch, capsys):
     assert cli.main(["--veritabani", str(db), "ozetle", "--sure", "0"]) == 0
     assert "bekleyen karar yok" in capsys.readouterr().out
     assert Depo(db).getir(tuzla_karari().id).halk_ozeti == ""
+
+
+def test_ozet_bekleyenler_yil_suzgeci(tmp_path):
+    depo = Depo(tmp_path / "db.sqlite")
+    for i, t in enumerate(["2026-03-01", "2025-12-30", "2026-11-02"]):
+        depo.kaydet(Karar(belediye="istanbul-tuzla", kaynak_id=f"y{i}", tarih=t, metin="x"))
+    ids = depo.ozet_bekleyenler(["istanbul-tuzla"], yillar=[2026])
+    assert [depo.getir(i).tarih for i in ids] == ["2026-11-02", "2026-03-01"]
