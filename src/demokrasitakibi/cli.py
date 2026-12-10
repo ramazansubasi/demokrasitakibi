@@ -11,6 +11,8 @@
     demokrasitakibi topla istanbul-tuzla --halk-ozeti   # toplarken Halk Özeti de yaz
     demokrasitakibi ozetle                   # özeti olmayan kararlara Halk Özeti yaz
     demokrasitakibi ozetle --karar ID --kuru # tek kararı dene, kaydetme
+    demokrasitakibi api-ozet --tahmin        # Claude API ile kalan özetlerin maliyet tahmini
+    demokrasitakibi api-ozet --sirayla 1     # başlanmamış en küçük ilçeyi Claude API ile özetle
     demokrasitakibi site --cikti site        # statik site için JSON üretir
 """
 from __future__ import annotations
@@ -60,6 +62,17 @@ def main(argv: list[str] | None = None) -> int:
     o.add_argument("--sure", type=float, metavar="DAKIKA",
                    help="bu kadar dakika dolunca yeni karara başlamadan dur (gece işleri için)")
     _model_secenekleri(o)
+    ap = alt.add_parser("api-ozet", help="kalan kararlara Claude API (Message Batches) ile Halk Özeti yaz")
+    ap.add_argument("ilce", nargs="*", help="ilçe belediye kodları (istanbul-ibb: ilçesiz İBB kararları)")
+    ap.add_argument("--sirayla", type=int, metavar="N",
+                    help="özet dosyası olmayan ilçelerden en az bekleyeni olan N tanesi (0: hepsi)")
+    ap.add_argument("--sinir", type=int, help="ilçe başına en fazla bu kadar karar (deneme için)")
+    ap.add_argument("--model", default=None, help="varsayılan claude-opus-5-5; ortam: DT_API_MODEL")
+    ap.add_argument("--efor", default="low", choices=["low", "medium", "high"], help="düşünme eforu")
+    ap.add_argument("--tahmin", action="store_true", help="API'ye gitmeden maliyet tahmini yazdır")
+    ap.add_argument("--sure", type=float, metavar="DAKIKA", help="toplu isteklerin bitmesini en fazla bu kadar bekle")
+    ap.add_argument("--devam", action="append", metavar="MSGBATCH",
+                    help="önceki çalıştırmanın toplu isteğinin sonuçlarını topla (yeni istek göndermeden)")
     s = alt.add_parser("site")
     s.add_argument("--cikti", default="site")
     a = p.parse_args(argv)
@@ -77,6 +90,8 @@ def main(argv: list[str] | None = None) -> int:
     depo = Depo(a.veritabani)
     if a.komut == "ozetle":
         return ozetle(depo, a)
+    if a.komut == "api-ozet":
+        return api_ozet(depo, a)
     if a.komut == "topla":
         kodlar = list(a.belediye)
         for k, b in belediyeler().items():
@@ -170,6 +185,76 @@ def ozetle(depo: Depo, a) -> int:
             logging.error("model sunucusuna ulaşılamıyor, durduruldu: %s", "; ".join(s.uyarilar))
             return 1
     print("halk özeti:", sayac or "bekleyen karar yok")
+    return 0
+
+
+def api_ozet(depo: Depo, a) -> int:
+    import os
+
+    from .ozet import api
+
+    atla = api.tohumdaki_kimlikler() | api._ozetlenmis(depo)
+    if a.ilce:
+        kodlar = list(a.ilce)
+    else:
+        sira = api.ilce_sirasi(depo, set(atla))
+        for kod, n in sira:
+            logging.info("sıra: %-28s %6d karar", kod, n)
+        kodlar = [k for k, _ in sira]
+        if a.sirayla:
+            kodlar = kodlar[:a.sirayla]
+    if a.tahmin:
+        satirlar = api.tahmin(depo, [(k, 0) for k in kodlar], set(atla))
+        modeller = list(api.FIYAT)
+        print("| İlçe | Karar | Girdi token | " + " | ".join(f"{m} ($)" for m in modeller) + " |")
+        print("|---|---:|---:|" + "---:|" * len(modeller))
+        for r in satirlar:
+            print(f"| {r['ilce']} | {r['karar']} | {r['girdi_token']:,} | "
+                  + " | ".join(f"{r[m]:,.2f}" for m in modeller) + " |")
+        return 0
+    isler = []
+    for kod in kodlar:
+        is_ = api.ilce_isi(depo, kod, atla, a.sinir)
+        atla |= set(is_.kimlikler)
+        logging.info("%s: %d karar, %d grup", kod, len(is_.kimlikler), len(is_.gruplar))
+        if is_.kimlikler:
+            isler.append(is_)
+    kimlikler = [k for is_ in isler for k in is_.kimlikler]
+    if not kimlikler and not a.devam:
+        print("özetlenecek karar yok")
+        return 0
+    if not os.environ.get("ANTHROPIC_API_KEY"):
+        logging.error("ANTHROPIC_API_KEY tanımlı değil (GitHub'da depo sırrı olarak ekleyin)")
+        return 1
+    import anthropic
+
+    model = a.model or os.environ.get("DT_API_MODEL") or api.VARSAYILAN_MODEL
+    bitis = time.monotonic() + a.sure * 60 if a.sure else None
+    t = api.TopluOzetleyici(anthropic.Anthropic(), model, a.efor, bitis=bitis)
+    try:
+        sonuclar = t.calistir(depo, kimlikler, devam=a.devam)
+    finally:
+        print("toplu istekler:", " ".join(t.toplu_kimlikler))
+    if a.devam:  # önceki çalıştırmanın kararları: etkiledikleri ilk ilçeye (yoksa kendi belediyesine) yazılır
+        eksik = [k for k in sonuclar if k not in set(kimlikler)]
+        if eksik:
+            ek: dict[str, list[str]] = {}
+            for kid in eksik:
+                k = sonuclar[kid][0]
+                kod = k.belediye if k.belediye != api.IBB else (sorted(k.ilce_mahalleler) or [api.IBB])[0]
+                ek.setdefault(kod, []).append(kid)
+            isler += [api.IlceIsi(kod, [("ek", ids)]) for kod, ids in ek.items()]
+    yazilan = api.dosyalari_yaz(isler, sonuclar, model)
+    sayac: dict[str, int] = {}
+    for _, s in sonuclar.values():
+        sayac[s.durum] = sayac.get(s.durum, 0) + 1
+    sayac["yanitsiz"] = len(set(kimlikler) - set(sonuclar))
+    u = t.kullanim
+    print(f"halk özeti ({model}): {sayac}")
+    print(f"token: girdi {u.girdi:,}, önbellek yazma {u.onbellek_yazma:,}, önbellek okuma {u.onbellek_okuma:,}, "
+          f"çıktı {u.cikti:,} → yaklaşık ${u.dolar(model):,.2f} (toplu istek fiyatı)")
+    for y in yazilan:
+        print("yazıldı:", y)
     return 0
 
 
