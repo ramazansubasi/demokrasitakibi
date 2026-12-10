@@ -35,8 +35,16 @@ h1{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(40px,7vw,7
 .seg{border-radius:3px;flex:none;min-height:3px}
 .mlab{display:grid;gap:6px;font-size:13px;color:#cfd8ff;margin-top:6px;text-align:center}
 .ys{display:none}
-.keys{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px;color:#e4e9ff;margin-top:12px}
+.kh{margin:14px 0 4px;font-size:13px;font-weight:700;color:#fff;letter-spacing:.02em}
+.keys{display:flex;flex-wrap:wrap;gap:4px 6px;font-size:13px;color:#e4e9ff}
+.keys button{font:inherit;color:inherit;background:none;border:1px solid transparent;border-radius:99px;padding:2px 9px 2px 7px;cursor:pointer}
+.keys button:hover{background:rgb(255 255 255/.1)}
+.keys button.on{background:rgb(255 255 255/.18);border-color:#fff;color:#fff;font-weight:600}
+.keys button.dim{opacity:.55}
 .keys i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:5px;vertical-align:-1px}
+.keys small{color:#b9c4f0;font-size:12px;margin-left:3px;font-variant-numeric:tabular-nums}
+.keys button.on small{color:#fff}
+.ipucu{margin:8px 0 0;font-size:12px;color:#b9c4f0}
 main{display:grid;gap:40px;padding-block:32px 56px}
 @media(min-width:900px){main{grid-template-columns:minmax(0,7fr) minmax(0,4fr)}}
 h2{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
@@ -97,7 +105,9 @@ summary{cursor:pointer;color:var(--lnk);font-weight:600}
   <div id="seritkutu" hidden>
     <div class="strip" id="strip" aria-label="Yıllara göre bu mahalleyi anan kararlar"></div>
     <div class="mlab" id="mlab"></div>
-    <div class="keys" id="keys"></div>
+    <p class="kh" id="kh">Karar konuları</p>
+    <div class="keys" id="keys" role="group" aria-labelledby="kh"></div>
+    <p class="ipucu">Bir yıla ya da konuya dokun, o kararlar listelensin. Tekrar dokununca seçim kalkar.</p>
   </div>
 </div></section>
 
@@ -132,7 +142,7 @@ const fmt=t=>{if(!t)return 'Tarih yok';const d=t.split('-');return `${+d[2]} ${A
 const TODAY=new Date();TODAY.setHours(0,0,0,0);
 const days=t=>Math.round((new Date(t)-TODAY)/864e5);
 const yr=k=>k.tarih?+k.tarih.slice(0,4):null;
-let IDX=null,cur=null,data=[],seq=0;const st={year:null,lim:10};
+let IDX=null,cur=null,data=[],seq=0;const st={year:null,kat:null,lim:10};
 const ykey=k=>k.tarih?k.tarih.slice(0,4):'tarihsiz';
 const ysum=c=>Object.values(c||{}).reduce((a,b)=>a+b,0);
 // JSON'da "2026" gibi anahtarlar sayısal sırayla gelir: yeniden eskiye, tarihsizler en sonda
@@ -149,7 +159,7 @@ function fillMah(ilceSlug,pick){
 }
 function remember(r){try{localStorage.setItem('mahallem',r)}catch(e){}}
 function begin(c){
-  cur=c;st.year=null;st.lim=10;data=[];
+  cur=c;st.year=null;st.kat=null;st.lim=10;data=[];
   $('ilc').value=c.i?c.i.slug:'';fillMah(c.i?c.i.slug:'',c.m?c.m.slug:'');
 }
 async function open(ilceSlug,mahSlug){
@@ -181,11 +191,16 @@ async function loadYear(y){
   let d=[];try{const r=await fetch(`veri/kapsam/${c.slug}/${y}.json`);d=r.ok?await r.json():[]}catch(e){}
   return c.cache[y]=d;
 }
+// Seçili konuya göre süzgeç; yıllık sayı da o konunun sayısı olur
+const okat=k=>!st.kat||k.kategori===st.kat;
+const ycount=h=>st.kat?(h||{})[st.kat]||0:ysum(h);
 async function listItems(){
-  if(cur.kind==='mahalle'){const l=st.year?data.filter(k=>yr(k)===st.year):data;return{items:l.slice(0,st.lim),total:l.length}}
-  if(st.year){const d=await loadYear(String(st.year));return{items:d.slice(0,st.lim),total:d.length}}
-  const out=[];for(const y of yorder(cur.yillar)){if(out.length>=st.lim)break;out.push(...await loadYear(y))}
-  return{items:out.slice(0,st.lim),total:cur.sayi};
+  if(cur.kind==='mahalle'){const l=data.filter(k=>okat(k)&&(!st.year||yr(k)===st.year));return{items:l.slice(0,st.lim),total:l.length}}
+  if(st.year){const d=(await loadYear(String(st.year))).filter(okat);return{items:d.slice(0,st.lim),total:d.length}}
+  // Konu seçiliyse o konudan karar olmayan yılların dosyaları hiç indirilmez
+  const ys=yorder(cur.yillar).filter(y=>ycount(cur.yillar[y])>0),out=[];
+  for(const y of ys){if(out.length>=st.lim)break;out.push(...(await loadYear(y)).filter(okat))}
+  return{items:out.slice(0,st.lim),total:ys.reduce((a,y)=>a+ycount(cur.yillar[y]),0)};
 }
 function mtag(x){
   const i=IDX.ilceler.find(z=>z.ad===x.ilce),m=i&&i.mahalleler.find(z=>z.ad===x.ad);
@@ -220,28 +235,33 @@ async function render(){
     const tpl=`repeat(${YRS.length},minmax(0,1fr))`;$('strip').style.gridTemplateColumns=tpl;$('mlab').style.gridTemplateColumns=tpl;
     const mx=Math.max(1,...YRS.map(y=>ysum(Y[y])));
     $('strip').innerHTML=YRS.map(y=>{const h=Y[y]||{},n=ysum(h);
-      return `<button class="mo${st.year===y?' on':''}${st.year&&st.year!==y?' dim':''}" data-y="${y}" title="${y}: ${n} karar" aria-label="${y}, ${n} karar">${Object.entries(h).map(([k,v])=>`<span class="seg" style="background:${CAT[k]||CAT['Diğer']};height:${v/mx*100}%"></span>`).join('')}</button>`}).join('');
+      return `<button class="mo${st.year===y?' on':''}${st.year&&st.year!==y?' dim':''}" data-y="${y}" title="${y}: ${n} karar" aria-label="${y}, ${n} karar">${Object.entries(h).map(([k,v])=>`<span class="seg" style="background:${CAT[k]||CAT['Diğer']};height:${v/mx*100}%${st.kat&&st.kat!==k?';opacity:.2':''}"></span>`).join('')}</button>`}).join('');
     const step=YRS.length>12?Math.ceil(YRS.length/12):1;
     $('mlab').innerHTML=YRS.map((y,n)=>`<span>${n%step&&n!==YRS.length-1?'':`<span class="yl">${y}</span><span class="ys">’${String(y).slice(2)}</span>`}</span>`).join('');
-    const used=[...new Set(Object.values(Y).flatMap(Object.keys))];
-    $('keys').innerHTML=used.map(c=>`<span><i style="background:${CAT[c]||CAT['Diğer']}"></i>${esc(c)}</span>`).join('')+'<span>Bir yıla dokun, o yılın kararları listelensin</span>';
+    // Konu sayıları grafikteki bütün yılların toplamı (seçili ilçe/mahalleye göre), çoktan aza
+    const say={};Object.values(Y).forEach(h=>Object.entries(h).forEach(([k,v])=>say[k]=(say[k]||0)+v));
+    const used=Object.keys(say).sort((a,b)=>say[b]-say[a]||a.localeCompare(b,'tr'));
+    $('keys').innerHTML=used.map(k=>`<button type="button" data-k="${esc(k)}" class="${st.kat===k?'on':st.kat?'dim':''}" aria-pressed="${st.kat===k}" title="${esc(k)} konusundaki kararları listele"><i style="background:${CAT[k]||CAT['Diğer']}"></i>${esc(k)}<small>(${say[k].toLocaleString('tr-TR')})</small></button>`).join('');
   }
   const kim=c.kind==='mahalle'?`${ilce} Belediyesi ve İBB meclislerinin ${name} Mahallesi'ni adıyla anan`:c.kind==='ilce'?`${c.i.belediye_ad} meclisinin ve İBB meclisinin ${ilce} mahallelerini anan`:`İstanbul'daki ilçe belediyeleri ve İBB meclislerinin`;
   const bos=c.kind==='mahalle'?`${name} Mahallesi'ni adıyla anan bir karar henüz havuzda yok. Toplanan belediyeler arttıkça bu sayfa dolacak.`:c.kind==='ilce'?`${ilce} için henüz karar toplanmadı. Toplanan belediyeler arttıkça bu sayfa dolacak.`:'Havuzda henüz karar yok.';
-  $('lede').textContent=!total?bos:st.year?`${st.year} yılında ${kim} kararları.`:`${kim} tüm kararları, kaynakta ulaşılabilen en eski yıla kadar.`+(c.kind==='mahalle'?'':' Daraltmak için yukarıdan ilçe ya da mahalle seç.');
-  $('yfx').innerHTML=st.year?'<button class="yb" id="yall">Tüm yıllar</button>':'';
+  const konu=st.kat?`“${st.kat}” konulu `:'';
+  $('lede').textContent=!total?bos:st.year?`${st.year} yılında ${kim} ${konu}kararları.`:`${kim} ${st.kat?konu+'bütün':'tüm'} kararları, kaynakta ulaşılabilen en eski yıla kadar.`+(c.kind==='mahalle'?'':' Daraltmak için yukarıdan ilçe ya da mahalle seç.');
+  $('yfx').innerHTML=(st.kat?'<button class="yb" id="kall">Tüm konular</button> ':'')+(st.year?'<button class="yb" id="yall">Tüm yıllar</button>':'');
   if(st.year)$('yall').onclick=()=>{st.year=null;st.lim=10;render()};
+  if(st.kat)$('kall').onclick=()=>{st.kat=null;st.lim=10;render()};
   $('alert').innerHTML='';
-  if(c.kind!=='mahalle'&&!st.year&&st.lim===10)$('tl').innerHTML='<li class="bos">Kararlar yükleniyor…</li>';
+  if(c.kind!=='mahalle'&&st.lim===10)$('tl').innerHTML='<li class="bos">Kararlar yükleniyor…</li>';
   const {items,total:n}=await listItems();
   if(my!==seq||c!==cur)return;
   const pool=c.kind==='mahalle'?data:items;
   $('alert').innerHTML=pool.filter(k=>k.aski_bitis&&days(k.aski_bitis)>=0).map(k=>`<div class="alert"><span class="n">${days(k.aski_bitis)} gün</span><p><b>İtiraz süresi işliyor.</b> “${esc(k.baslik)}” askıda. ${fmt(k.aski_bitis)} tarihine kadar belediyeye dilekçeyle itiraz edebilirsin.</p></div>`).join('');
   let html='',last=-1;
-  items.forEach(k=>{const y=yr(k);if(y!==last){last=y;html+=`<li class="yh"><span>${y||'Tarihsiz'}</span><small>${ysum(Y[ykey(k)])} karar</small></li>`}html+=card(k)});
+  items.forEach(k=>{const y=yr(k);if(y!==last){last=y;html+=`<li class="yh"><span>${y||'Tarihsiz'}</span><small>${ycount(Y[ykey(k)]).toLocaleString('tr-TR')} ${st.kat?esc(st.kat)+' kararı':'karar'}</small></li>`}html+=card(k)});
   $('tl').innerHTML=html;
   const lastK=items[items.length-1];
-  $('more').innerHTML=n>st.lim?`<button class="yb" id="mb">Daha eski kararları göster (${(n-st.lim).toLocaleString('tr-TR')} karar daha)</button>`:lastK&&lastK.tarih?`<p class="lede">Kaynakta ${esc(name||ilce||'İstanbul')} için ulaşılabilen en eski karar: ${fmt(lastK.tarih)}.</p>`:'';
+  if(!items.length&&total)$('tl').innerHTML=`<li class="bos">Bu seçimde karar yok.</li>`;
+  $('more').innerHTML=n>st.lim?`<button class="yb" id="mb">Daha eski kararları göster (${(n-st.lim).toLocaleString('tr-TR')} karar daha)</button>`:lastK&&lastK.tarih?`<p class="lede">Kaynakta ${esc(name||ilce||'İstanbul')} için ulaşılabilen en eski ${st.kat?'“'+esc(st.kat)+'” konulu ':''}karar: ${fmt(lastK.tarih)}.</p>`:'';
   if(n>st.lim)$('mb').onclick=()=>{st.lim+=10;$('mb').disabled=true;render()};
 }
 function bars(id,d){
@@ -270,6 +290,7 @@ const go=r=>{if(decodeURIComponent(location.hash.slice(1))===r)route();else loca
 $('ilc').onchange=e=>go(e.target.value||'istanbul');
 $('sel').onchange=e=>go($('ilc').value+(e.target.value?'/'+e.target.value:''));
 $('strip').onclick=e=>{const b=e.target.closest('[data-y]');if(b){const y=+b.dataset.y;st.year=st.year===y?null:y;st.lim=10;render()}};
+$('keys').onclick=e=>{const b=e.target.closest('[data-k]');if(b){const k=b.dataset.k;st.kat=st.kat===k?null:k;st.lim=10;render()}};
 addEventListener('hashchange',route);
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{if(IDX)side();if(cur)render()});
 fetch('veri/index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{IDX=j;fillIlce();fillMah('');side();route()})
