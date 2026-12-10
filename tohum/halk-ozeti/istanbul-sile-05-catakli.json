@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sile:5c015e6b9fc5",
+   "ozet": "Çataklı Mahallesi'nde belediyeye ait 3258 ada 18 parselin 761,28 m²'lik alanının 257,17 m²'lik kısmı, foseptik tesisi yapılması için İSKİ Genel Müdürlüğü'ne 25 yılı geçmemek üzere bedelsiz verildi. Karar oy birliğiyle alındı. Bu parselde İSKİ atık su için foseptik tesisi kurabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çataklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

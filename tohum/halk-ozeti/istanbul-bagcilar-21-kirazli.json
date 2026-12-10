@@ -1,0 +1,1361 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-bagcilar:f1fb56461a5d",
+   "ozet": "Belediyeye ait Mahmutbey Mahallesi'ndeki 3312 ada 8 parsel ile 2160 ada 15 parsel ve Kirazlı Mahallesi'ndeki 3197 ada 1 ve 3 parsel, 0 ada 2168 parsel ve 0 ada 2217 parsel, belediyenin ve sermayesinin tamamı belediyeye ait Başak İnşaat A.Ş.'nin vergi borçlarına karşılık devredilecek; gerekirse bu taşınmazlar borç için teminat olarak da gösterilebilecek. Hukuk Komisyonu raporu oy çokluğuyla kabul edildi. Bu taşınmazlar belediyenin elinden çıkabilecek ve karşılığında belediyenin vergi borcu kapanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    },
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Mahmutbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:847af259f1ee",
+   "ozet": "Kirazlı Mahallesi'ndeki 3197 ada 1 parsel, 05.03.2026 tarihli ve 45 sayılı meclis kararıyla İstanbul İl Sağlık Müdürlüğü'ne 5 yıl süreyle kullanım için verilmişti; bu tahsis kaldırıldı. Karar oy birliğiyle alındı. Bu taşınmaz artık İl Sağlık Müdürlüğü'nün kullanımında olmayacak ve yeniden belediyenin kullanımına geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dda272b17932",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'nde, Tali İş Merkezleri Alanı'nda kalan 137,00 m² büyüklüğündeki 2635 ada 10 parsel ile 167,00 m² büyüklüğündeki 2635 ada 11 parsel, TAKS 0,50 ve KAKS 1,00 yapılaşma şartıyla Akaryakıt İstasyon Alanı'na alındı. Bu parseller, yanındaki 2635 ada 13 parseldeki çalışan akaryakıt istasyonuyla birleştirilerek tek bir istasyon olarak kullanılacak ve karar oybirliğiyle alındı. Mahallendeki istasyon büyüyecek; giriş ve çıkışlar için Ulaşım ve Trafik Düzenleme Komisyonu kararı alınması gerekiyor, bu da 2626. sokaktaki trafiği etkileyebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:24e67be8e49c",
+   "ozet": "Kirazlı Mahallesi'nde imar planında konut alanında kalan 3236 ada 13 parseldeki 1.176,68 m² büyüklüğündeki arsanın belediyeye ait 617/1200 hissesi, ortaklıktan doğan öncelikli satın alma hakkına (şufa hakkı) sahip kişiyle yapılacak bir anlaşmayla satılacak. Satış, hissenin doğrudan satışı ya da hasılat paylaşımı veya kat karşılığı yöntemiyle yapılabilecek ve anlaşmayı imzalama yetkisi Belediye Başkanı'na verildi; karar oy birliğiyle alındı. Bu parseldeki belediye payı özel mülke geçecek ve arsada konut yapımının önü açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:67535b2bedfa",
+   "ozet": "Kirazlı Mahallesi'ndeki 2338 ada 3 parsel, imar planında Park Alanı'ndan Cami Alanı'na alındı. İmar Komisyonu'nun raporu Belediye Meclisi'nde oy birliği ile kabul edildi. Bu parselde park yerine cami yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:fbe47ef801ee",
+   "ozet": "Kirazlı Mahallesi'ndeki 2757 ada 9 parselde bulunan İdari Tesis Alanı'nda binanın parsel sınırlarından bırakması gereken mesafe 3 m'den 1,5 m'ye düşürüldü. İmar Komisyonu'nun olumlu raporu meclise geldiği şekliyle oybirliğiyle kabul edildi. Bu parseldeki idari bina, parsel sınırlarına daha yakın yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:75d2fc585ca7",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'nde açık otopark alanında kalan 3215 ada 1 parsel, 2 parselin bir kısmı, 3199 ada 4 parsel ve bunların doğusundaki tapusuz alan, sanat galerisi gibi kapalı yapılar yapılabilmesi için Kültürel Tesis Alanı'na alındı ve binanın sınırlara uzaklığı 1,50 m olarak belirlendi; 3199 ada 3 parsel ise Park Alanı'na alındı. Bağcılar Belediyesi'nin hazırladığı plan değişikliği İmar ve Bayındırlık Komisyonu'nun önerisiyle oybirliğiyle kabul edildi. Şu an boş olan bu arsada otopark yerine kültürel tesis ve yaklaşık 250 m² büyüklüğünde park yapılabilecek, alanın altına katlı otopark da yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:edce1f387c0d",
+   "ozet": "Kirazlı Mahallesi'ndeki 2635 ada 10 ve 11 sayılı parseller, 21.10.2025 onaylı 1/5000 ölçekli Nazım İmar Planı değişikliğine uygun olarak 1/1000 ölçekli Uygulama İmar Planı'nda \"Akaryakıt Tesisi\" alanı olarak planlandı. İmar Komisyonu'nun raporu meclis toplantısında oy birliği ile kabul edildi. Bu iki parsele akaryakıt istasyonu yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:d7d042d95fa7",
+   "ozet": "Kirazlı Mahallesi'ndeki 3197 ada 1 parselde bulunan, imar planında İlköğretim Tesis Alanı'nda kalan 474,69 m²'lik belediye arsası, 112 Acil Sağlık Hizmetleri İstasyonu olarak kullanılmak üzere İstanbul İl Sağlık Müdürlüğü'ne 5 yıl süreyle tahsis edildi. Karar oy birliğiyle alındı. Mahallende bir 112 acil sağlık istasyonu kurulabilecek; bu da acil durumlarda ambulansın daha yakından gelmesini sağlayabilir.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:155a332d4bf7",
+   "ozet": "Kirazlı Mahallesi'nde 3199 ada 4 parsel ile çevresindeki 3215 ada 1 ve 2 parsellerin bir kısmı ve doğusundaki tapuya kayıtlı olmayan alan Kültürel Tesis Alanı'na, 3199 ada 3 parsel ise Park Alanı'na alındı. Bu 1/1000 ölçekli uygulama imar planı değişikliği, üst ölçekli 1/5000 nazım imar planı değişikliğine uygun bulunarak oy birliğiyle kabul edildi. Bu alanlara mahalle için kültür tesisi ve park yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:246249cf00c1",
+   "ozet": "Kirazlı Mahallesi'nde Büyükşehir Belediyesine ait 3300 ada 1A, 1, 9 parseller ile 3301 ada 4, 5, 2, 3A, 3 parsellerde pazar alanı olarak tasarlanan kısımlar, haftanın 2 günü zemin üstü açık pazar yeri olarak kullanılmak üzere 5 yıl süreyle bedelsiz olarak Bağcılar Belediyesine verildi. Haftanın diğer günlerinde bu alanı İstanbul Büyükşehir Belediyesi kullanacak ve karar oybirliğiyle alındı. Kirazlı'da oturanlar bu alanda haftada 2 gün kurulacak açık pazardan alışveriş yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6883adfd0f22",
+   "ozet": "Kirazlı Mahallesi'nde Tali İş Merkezleri Alanı'nda kalan 2635 ada 10 parsel (137.00 m²) ve 11 parsel (167.00 m²), yanındaki 2635 ada 13 parseldeki akaryakıt istasyonuyla birleştirilmek şartıyla Akaryakıt Tesisi Alanı'na alındı. Komisyon bu değişikliği fiili kullanıma uygun ve yoğunluğu azaltan bir düzenleme olarak görmüş, meclis raporu oybirliğiyle kabul etti. Bu iki parsel artık iş merkezi yerine yandaki istasyonla tek bir akaryakıt tesisi olarak kullanılabilecek; bina ve kullanım ayrıntıları uygulama planı değişikliğinde belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1382ff59a53e",
+   "ozet": "Kirazlı Mahallesi'nde otopark alanında kalan 3215 ada 1 parsel, 2 parselin bir kısmı ve 3199 ada 4 parsel Kültürel Tesis Alanı'na, 3199 ada 3 parsel Yeşil Alan'a alındı. Büyükşehir Ulaşım Planlama Şube Müdürlüğü otopark alanı azaldığı için olumsuz görüş verse de komisyon, yerlerin Bağcılar Belediyesi'ne ait olduğunu ve donatılar arasında yer değişikliği yapıldığını belirterek teklifi uygun buldu; karar oybirliğiyle alındı. Bu boş arsalara otopark yerine sanat galerisi, kütüphane gibi kültürel bir tesis ve yeşil alan yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f26518bd6c6d",
+   "ozet": "Kirazlı Mahallesi'nde içinde cami bulunan, Türkiye Diyanet Vakfı'na ait 788.00 m² büyüklüğündeki 2727 ada 21 parselde bina ile yol ve komşu parsel arasında bırakılacak mesafe 3 metreden Hoca Ahmet Yesevi Caddesi tarafında 2 metreye, Zübeyde Hanım Caddesi, 1153. Sokak ve komşu parsel tarafında 1,5 metreye indirildi. Büyükşehir Belediye Meclisi, Bağcılar Belediyesi'nin teklifini geldiği şekliyle oybirliğiyle kabul etti. Alan dini tesis alanı olarak kalıyor ama caminin oturabileceği taban alanı büyüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:9f2e6005070c",
+   "ozet": "Kirazlı Mahallesi'ndeki 2727 ada 21 parselde binanın yola ve komşuya bırakacağı mesafe Hoca Ahmet Yesevi Caddesi tarafında 2 metre, Zübeyde Hanım Caddesi, 1153. Sokak ve komşu parsel tarafında 1,5 metre olarak belirlendi. Bu imar planı değişikliği meclis tarafından oybirliğiyle kabul edildi. Bu parsele yapılacak bina, bu yeni mesafelere göre konumlandırılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6903e60d22ca",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'ndeki 2708 ada 41 parselde, toplam 1493,58 m²'lik ticaret ve konut alanında belediyeye ait 14,21 m²'lik hissenin (1421/149358 arsa payı) satışı onaylandı. Karar oybirliğiyle alındı. Bu küçük belediye payı, başvuru sahibine satılarak parseldeki ortaklık sona erecek; mahalleliden yapılması gereken bir şey yok.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:528b42d1083b",
+   "ozet": "Kirazlı Mahallesi'nde 3296 ada 1, 2 parseller ile 2701 ada 60, 61, 62, 63, 64 parsellerin Açık Otopark Alanı'nda kalan yaklaşık 630 m² kısmı iptal edilerek Konut Alanı'na alındı, tüm cephelerdeki 5 m'lik bina çekme mesafesi 3 m'ye indirildi; ilçe belediyesine yapılan itiraz üzerine hazırlanan bu teklif, planlama birimi yerine eşdeğer bir otopark alanı ayrılmadığı için yönetmeliğe aykırı bulsa da kabul edildi. Karar oy çokluğuyla alındı. Bu boş arsalarda otopark yerine konut yapılabilecek, ancak parseller birleştirilmeden inşaat yapılamayacak ve eski plandaki yol alanı inşaat hakkı hesabına katılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9fd853373897",
+   "ozet": "Kirazlı Mahallesi'nde mahkemenin imar planını iptal etmesiyle plansız kalan 2676 ada 54 parsel ile çevresindeki 2676 ada 58 parsel, 59 parselin bir kısmı, 2088 ve 3646 parseller için Tali İş Merkezleri, Sosyal Tesis Alanı, Park Çocuk Bahçesi Oyun Alanları ve Yol alanından oluşan yeni 1/5000 ölçekli nazım imar planı kabul edildi; Sosyal Tesis Alanı parselin güneybatısına taşındı. Meclisin daha önce Sosyal Tesis Alanı'nı kaldırıp Tali İş Merkezi yapan kararı yeniden ele alındı ve komisyon raporu CHP ve İYİ Parti Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Şu an boş olan bu alanda, kamuya ayrılacak yerler ve Sosyal Tesis Alanı İBB adına bedelsiz tescil edilmeden ve 1/1000 ölçekli uygulama imar planı yapılmadan inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:083f5d34a69b",
+   "ozet": "Kirazlı Mahallesi'nde 2701 ada ve 3296 adadaki imar planı değişikliğine yapılan itiraz değerlendirildi ve plana iki not eklenerek uygun bulundu: 15.09.2008 onaylı 1/1000 ölçekli Bağcılar Uygulama İmar Planı'nda yol alanında kalan kısım inşaat alanı hesabına katılmayacak ve parseller birleştirilmeden yapı yapılamayacak. Karar oyçokluğuyla kabul edildi. Bu adalarda bina yapmak isteyen arsa sahipleri önce parsellerini birleştirmek zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:d332fdc9035b",
+   "ozet": "Kirazlı Mahallesi'ndeki 3239 ada 1 parsel, 3239 ada 2 parsel ve 0 ada 2137 parsel için onaylanan uygulama imar planı değişikliğine yapılan itiraz, İmar ile Ulaşım ve Trafik komisyonlarınca uygun bulunmadı ve meclis bu raporu oybirliğiyle kabul etti. Bu parsellerde daha önce onaylanan imar planı değişikliği olduğu gibi geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:46a83636b130",
+   "ozet": "Bağcılar Kirazlı Mahallesi'nde belediyeye ait 3750 parselin 97,89 m²'lik bölümü, Bağcılar Yenimahalle Gençlik Merkezi ve Zeminaltı Otopark İnşaatı'nın elektriğini sağlayacak trafo merkezi için TEDAŞ Genel Müdürlüğü'ne 1 TL sembolik bedelle 25 yıllığına kullandırılacak. Karar oybirliğiyle alındı. Bu parsele trafo kurulacak ve yapılacak gençlik merkezi ile otoparkın elektrik ihtiyacı buradan karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:f65d23e62583",
+   "ozet": "Kirazlı Mahallesi'nde belediyeye ait 3439 ada 1 parseldeki 659,59 m² büyüklüğündeki arsanın 2886 sayılı Devlet İhale Kanunu'na göre ihaleyle satılması kabul edildi. Hukuk ve İmar komisyonlarının raporu meclisten oyçokluğuyla geçti. Bu arsa ihaleyle satışa çıkacak ve belediyenin mülkü olmaktan çıkacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:ebc1591eab25",
+   "ozet": "Kirazlı Mahallesi'ndeki 2720 ada 16 parselde bulunan, belediyeye ait 176,28 m² büyüklüğündeki taşınmazın 2886 sayılı Devlet İhale Kanunu'na göre ihaleyle satılması kabul edildi. Karar Hukuk ve İmar komisyonlarının raporu doğrultusunda oyçokluğuyla alındı. Belediye bu yeri ihaleye çıkaracak, isteyen ihaleye katılarak satın alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:64ccc7533460",
+   "ozet": "Bağcılar Kirazlı Mahallesi'nde mahkeme kararıyla planı iptal edilip plansız kalan 2676 ada 54 parsel ile çevresindeki 2676 ada 58 parsel, 59 parselin bir kısmı, 2088 ve 3646 parseller için yeni 1/5000 ölçekli nazım imar planı yapıldı; alan Tali İş Merkezleri, Park Çocuk Bahçesi Oyun Alanı ve Yol Alanı olarak ayrıldı, teklifteki Sosyal Tesis Alanı ise komisyonca iptal edilip Tali İş Merkezi alanına alındı. Karar CHP ve İYİ Parti Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Şu an boş olan bu alanda, kamuya ayrılan yerler kamuya geçmeden ve 1/1000 ölçekli uygulama imar planı yapılmadan inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cb58c376c77f",
+   "ozet": "Kirazlı Mahallesi'nde 3239 ada 1 parseldeki çocuk bahçesinin kuzey kısmı Tali İş Merkezi alanına alındı, 3239 ada 2 parselin yaklaşık 415 m²'lik güney kısmı ve 2137 parselin tamamı çocuk bahçesine çevrildi; plana \"Planlama alanı içerisinde meri plandaki fonksiyonların alansal büyüklükleri korunacaktır.\" notu eklendi. Karar CHP ve İYİ Parti grubunun karşı oyuna rağmen oy çokluğuyla kabul edildi. Çocuk bahçesi alanı tek parça hâline gelecek, 3239 ada 2 parselin hisseli sahipleri ise çocuk bahçesine alınan kısım için kamulaştırmayla karşılaşabilir.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:8c81b3af7026",
+   "ozet": "Kirazlı Mahallesi'nde 2687 ada 13 parseldeki belediyeye ait taşınmaz, Sağlıklı Yaşam Merkezi yapılması için Sağlık Bakanlığı'na 25 yıl süreyle tahsis edildi. Karar oybirliğiyle kabul edildi. Bu arsaya mahalleye hizmet verecek bir Sağlıklı Yaşam Merkezi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:cacfac2230d9",
+   "ozet": "Kirazlı Mahallesi'ndeki 2701 ve 3296 adaların kentsel dönüşüme uygun hale getirilmesi için hazırlanan 1/1000 ölçekli uygulama imar planı değişikliği, komisyonların düzeltmeleriyle kabul edildi. Karar oybirliğiyle alındı. Bu iki adada oturanlar için binaların yenilenmesi ve kentsel dönüşüm yolu açılıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8b32237f6906",
+   "ozet": "Kirazlı-Halkalı Metrosu inşaatı nedeniyle Hoca Ahmet Yesevi Caddesi çıkışındaki 31803 numaralı trafonun taşınması için Bağcılar Kirazlı Mahallesi 2765 ada 31 parselin bir kısmında TEDAŞ Genel Müdürlüğü'ne 1 TL bedelle 25 yıl süreyle kullanım hakkı verildi. Karar oybirliğiyle alındı. Trafo Kirazlı Metro İstasyonu yakınındaki bu yere taşınacak ve metro çalışmaları devam edebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:6d21ae4c69f7",
+   "ozet": "Kirazlı Mahallesi 2765 ada 6 parseldeki belediyeye ait 112 m2'lik arsa, 2886 sayılı Devlet İhale Kanunu'na göre ihaleyle satılacak. Arsa imar planında bitişik nizam 4 kat yapılaşma alanında kalıyor ve satış belediyeye gelir getirmek için yapılıyor; karar oyçokluğuyla kabul edildi. Bu arsa ihale sonunda yeni sahibine geçecek ve buraya 4 katlı bina yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:c672b56cf576",
+   "ozet": "Kirazlı Mahallesi'ndeki 2701 ve 3296 adalar için belediyenin hazırladığı imar planı değişikliği teklifi, İmar Komisyonu'nun olumlu raporuyla meclisten geçti. Karar oybirliğiyle alındı. Metinde değişikliğin ayrıntısı yer almıyor; bu adalarda mülkün varsa plandaki yeni durumu belediyeden öğrenebilirsin.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c8589da1ade1",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'nde 2706 ada 15 parseldeki 150,86 m²'lik taşınmazda Büyükşehir Belediyesi'ne ait 52,88 m²'lik hissenin satılmasına karar verildi; arsa imar planında tali iş merkezi alanında kalıyor. Belediye bu satışı, salgın döneminde borçlanmak yerine gelir elde etmek için yapıyor ve karar oybirliğiyle alındı. Bu hisse satılınca belediyenin bu parselde payı kalmayacak; mahalledeki kullanımda doğrudan bir değişiklik yok.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9eaa000bc0e7",
+   "ozet": "Kirazlı Mahallesi'nde 3403 ada 6 parseldeki Tali İş Merkezi alanı kaldırılıp Park Alanı'na alındı, 3403 ada 3 parseldeki park alanı ise 18.04.2008 onanlı eski plandaki Tali İş Merkezi alanına geri döndürüldü; böylece 1/5000 ölçekli plan, park alanını 1202m²'den 1582m²'ye çıkaran önceki meclis kararına uyduruldu. Karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. 3403 adadaki parsel sahipleri için 6 parsel artık park alanı sayılıyor, Tali İş Merkezi alanındaki yapılar 1215 Sokak'tan en az 5 metre geri çekilecek ve otopark ihtiyacını karşılamak zorunda olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:0cf3d74971cb",
+   "ozet": "Kirazlı Mahallesi 2687 ada 1, 2, 3 ve 13 parsellerdeki plan değişikliğine karşı yapılan ve 2687 ada 1, 2 ve 3 parsellerin Sağlık Tesis Alanı'ndan çıkarılmasını isteyen 5 adet itiraz, İmar Komisyonu raporu doğrultusunda reddedildi. Karar oybirliğiyle alındı. Bu parseller sağlık tesis alanı olarak kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:2a92c62351f8",
+   "ozet": "Kirazlı Mahallesi'nde belediyeye kayıtlı 3134 ada 9 parseldeki taşınmaz, Kirazlı – Halkalı Metrosu kapsamında yapılacak yer altı aktarma merkezi (otopark) ve depo alanı inşaatı için 31.10.2022 tarihine kadar İstanbul Büyükşehir Belediyesi Raylı Sistem Dairesi Başkanlığı'na geçici olarak verildi. Karar oybirliğiyle alındı. Bu arsa 31.10.2022 tarihine kadar metro inşaatı için kullanılacak, mahallede inşaat çalışmaları görülebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8ea10a65182f",
+   "ozet": "Bağcılar Kirazlı Mahallesi'ndeki 162 m² büyüklüğündeki 2753 ada 14 parselin doğu cephesindeki kademe hattı kaldırılarak yapılaşma koşulu İkiz nizam 4 kattan Bitişik nizam 4 kata çevrildi; kat sayısı değişmedi. Büyükşehir Belediye Meclisi teklifi, 5 numaralı plan notundaki 6306 sayılı Kanun'a yapılan atıf çıkarılarak düzeltilmiş haliyle oybirliğiyle kabul etti. Bu parselde yapılacak bina yandaki binalara bitişik inşa edilebilecek ve taban alanı büyüyebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:90d6ff0d935b",
+   "ozet": "Küçükçekmece Halkalı Mahallesi'nde 4979, 202, 214, 215, 216, 217, 218, 219, 220, 236, 237, 238, 239, 240 ve 241 parselleri ticaret alanı, park, otopark ve yapı yasaklı alana ayıran 15.02.2019 onaylı nazım imar planına Şehir Plancıları Odası'nın yaptığı itiraz reddedildi. Plana \"Ruhsatlı ve iskanlı mevcut binanın yapılaşma hakkı aşılmamak kaydıyla uygulama yapılacaktır\" notu eklendi ve karar oybirliğiyle alındı. Plan yürürlükte kalıyor; parsellerdeki mevcut ruhsatlı binalar bugünkü yapılaşma hakkını aşamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:0e6718614157",
+   "ozet": "Kirazlı Mahallesi'ndeki 2753 ada 14 parselde, taşınmazın doğu cephesindeki kademe hattının kaldırılmasını öngören 1/1000 ölçekli imar planı değişikliği kabul edildi. İmar Komisyonu raporu meclise geldiği şekliyle oylandı ve oyçokluğuyla kabul edildi. Bu parselin doğu tarafında kademe hattına bağlı sınırlama ortadan kalkıyor; parsel sahipleri yapılaşmada bu yeni plana göre hareket edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:4fa8f82831a4",
+   "ozet": "Kirazlı Mahallesi'nde 3239 ada 1 parseldeki çocuk bahçesi alanı, 0 ada 2137 adadaki çocuk bahçesi alanıyla birleştirilecek; 3239 ada 2 parselde de aynı büyüklükte imarlı alan ayrılacak. Uygulama imar planındaki bu değişiklik, eşit büyüklükte alan sağlanması şartıyla değiştirilerek kabul edildi ve karar oyçokluğuyla alındı. Bu adalardaki çocuk bahçesi tek alanda toplanacak, toplam çocuk bahçesi büyüklüğü azalmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0f397131f851",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'nde 2687 ada 1, 2, 3 ve 13 parsellerin İdari Tesis Alanı'nda kalan kısımları Sağlık Tesisi Alanı'na alındı ve Ahmet Kabaklı Caddesi ile sokaklardan çekme mesafeleri 3 metre olarak düzenlendi. Meclis, bir plan notunu İstanbul İmar Yönetmeliği'ne göre düzelterek teklifi oybirliğiyle kabul etti. Bu parsellerde idari bina yerine sağlık tesisi yapılabilecek ve tesisin otopark ihtiyacı yönetmeliğe göre karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:1c3b87d99678",
+   "ozet": "Kirazlı Mahallesi'ndeki 1156 Sokak'ın adının \"Şehit Cemil Kaçmaz Sokak\" olarak değiştirilmesi teklifi karara bağlanmadı, oybirliğiyle İmar ve Şehircilik Müdürlüğü'ne geri gönderildi. Sokağın adı şimdilik değişmiyor, 1156 Sokak'ta oturanların adresi aynı kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4917e44dece8",
+   "ozet": "Küçükçekmece Halkalı Mahallesi'ndeki 4979 parsel ile Bağcılar Kirazlı Mahallesi'ndeki 202, 214, 215, 216, 217, 218, 219, 220, 236, 237, 238, 239, 240 ve 241 parseller için mahkemenin iptal ettiği planın yerine ticaret alanı, park alanı, su kanalları koruma kuşağı, otopark alanı ve yapı yasaklı alan içeren nazım imar planı, İmar ve Bayındırlık Komisyonu'nun değiştirdiği haliyle kabul edildi. Ticaret alanında emsal 1,75 olacak ve inşaat alanı 4979 parselin ilk parsel alanının %60'ı olan 8100 m² üzerinden hesaplanacak; yapı yasaklı alan bağışa konu edilmeyecek, İSKİ hatları için geçiş hakkı kurulacak. Karar CHP Grubu'nun karşı oyuna rağmen oyçokluğuyla alındı; bu parsellerde yapılaşma ve park, otopark düzeni yeni plana göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:812d4999e032",
+   "ozet": "Kirazlı Mahallesi'ndeki 3218 ada 1 parselin park alanında kalan bir kısmı Belediye Hizmet Alanı'na alındı. İmar Komisyonu'nun olumlu raporu meclise geldiği şekliyle oyçokluğuyla kabul edildi. Bu parselin park olarak ayrılan bir bölümünde artık park yerine belediye hizmet binası yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a7b85b28728a",
+   "ozet": "Kirazlı Mahallesi'nde 3403 ada 3, 4 ve 6 parsellerin ticaret ve iş yeri alanında kalan bir kısmı parka, ada içindeki tapusuz park alanı ise ticaret ve iş yeri alanına alındı; park alanı 1202 m²'den 1582 m²'ye çıkarıldı. Plan değişikliği bina derinliği en fazla 30 metre olacak şekilde düzenlendi ve meclis kararı CHP Grubu'nun karşı oyuyla oyçokluğuyla aldı. Bu parsellerde ve yanındaki alanda yapılaşma yeni plana göre olacak, mahalleye daha büyük bir park alanı ayrılmış oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:26bc69815aa7",
+   "ozet": "Kirazlı Mahallesi'ndeki 3302 ada 4 parsel ile 3300 ada 9 parselin İstanbul Büyükşehir Belediyesi'ne devredilmesi kabul edildi. Karar oybirliğiyle alındı. Bu iki parselin sahibi artık Büyükşehir Belediyesi olacak; metinde parsellerin ne için kullanılacağı yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:06fdaa23b1fe",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'ndeki 2771 ada 3, 12, 19 ve 20 parsellerde kentsel dönüşüm için çekme mesafeleri ve yapılaşma şartları yeniden düzenlendi: parsellerin cephe aldığı tüm yollardan 1.5 metre çekme mesafesi uygulanacak, otopark ihtiyacı parselin içinde karşılanacak ve emsal hesabında İstanbul İmar Yönetmeliği uygulanacak. Planlama Müdürlüğü teklifin 25 metrelik yol yönünden uygun olmadığını ve inşaat alanını artıracağını belirtse de İmar ve Bayındırlık Komisyonu teklifi ilçeden geldiği haliyle uygun buldu ve meclis kararı oybirliğiyle kabul etti. Bu parsellerde, komşu inşaattaki kazı sırasında yıkılan ve hasar gören binaların yerine yeni ve daha fazla inşaat alanlı yapılar yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:c4e03eb6de20",
+   "ozet": "Kirazlı Mahallesi 2687 ada 1, 2, 3 ve 13 parsellerde İdari Tesis Alanı'nda kalan kısımlar Sağlık Tesis Alanı'na alındı ve binaların yola ve komşu parsele uzaklığı 3.00 metre olarak belirlendi. İmar Komisyonu'nun raporu meclis tarafından oybirliğiyle kabul edildi. Bu parsellerde idari bina yerine sağlık tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9ecc19e77398",
+   "ozet": "Bağcılar Kirazlı Mahallesi'nde çoğunlukla park, kısmen yol alanında kalan 2901 ada 1, 2 ve 13 parsellerde parkın yaklaşık 955 m²'sinin 650 ki/ha yoğunlukta konut alanına alınması teklifi reddedildi. Teklifin yeşil alanı azaltacağı, yapı ve nüfus yoğunluğunu artıracağı ve parkın yolla bağlantısını koparacağı gerekçesiyle karar oybirliğiyle alındı. Bu parseller park ve yol alanı olarak kalıyor, buraya konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:16d396ea835a",
+   "ozet": "Kirazlı Mahallesi'nde 2771 ada 3, 12, 19 ve 20 parsellerde çekme mesafeleri ve yönetmelikten kaynaklanan sorunları gidermek için uygulama imar planı değişikliği kabul edildi; parsellerin cephe aldığı tüm yollardan 1,5 metre çekme mesafesi uygulanacak, otopark ihtiyacı parselin içinde karşılanacak ve emsal hesabında İstanbul İmar Yönetmeliği uygulanacak. İmar Komisyonu raporu meclisçe oybirliğiyle kabul edildi. Bu parsellerde yapılacak binalar yola 1,5 metre geriden yapılacak ve otoparklarını kendi arsalarında sağlayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b95dd8f4592f",
+   "ozet": "Küçükçekmece İlçesi Halkalı Mahallesi'ndeki 4979 parsel ile tapuda Bağcılar Kirazlı Mahallesi'nde kayıtlı 202, 214, 215, 216, 217, 218, 219, 220, 236, 237, 238, 239, 240 ve 241 parsellerin Ticaret Alanı, Park Alanı, Otopark Alanı ve Su Kanalları Koruma Kuşağı'na alınması teklifi karara bağlanmadı. Meclis, İSKİ ve Ulaşım Planlama Müdürlüğü görüşleri alındıktan sonra yeniden görüşülmek üzere teklifi Planlama Müdürlüğü'ne geri gönderdi ve bu karar oybirliğiyle alındı. Şimdilik bu parsellerde hiçbir plan değişikliği yok, konu daha sonra yeniden meclise gelecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:af38a283bfa8",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'nde 2423 parselin tamamı, 2617 ada 5 ve 7 parsellerin bir kısmı ile tescil dışı bir alan, \"Park, Çocuk Bahçesi, Oyun Alanları\" kullanımından çıkarılıp 154/33 kV Güneşli GİS Trafo Merkezi için \"Trafo Merkezi Alanı\"na alındı. Planlama Müdürlüğü yerine eşdeğer park alanı ayrılmadığı için teklifin yönetmeliğe aykırı olduğunu yazmıştı; buna rağmen komisyon kamu yararı gerekçesiyle olumlu buldu ve rapor, CHP Grubu'nun karşı oyuyla oyçokluğuyla kabul edildi. Bu alanda park yerine kapalı tip bir elektrik trafo merkezi kurulabilecek ve mahalle bu park alanını kaybediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:be02b6cd79b2",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'ndeki 2687 ada 1, 2, 3 ve 13 parseller, 1/5000 ölçekli planda İdari Tesis Alanı'ndan çıkarılıp Sağlık Tesis Alanı yapıldı; amaç Bağcılar Kaymakamlığı Toplum Sağlığı Merkezi'nin istediği Sağlıklı Yaşam Merkezi'nin projelendirilebilmesi. Karar oybirliğiyle alındı. Bu parsellere Sağlıklı Yaşam Merkezi yapılabilecek, ancak 1/1000 ölçekli uygulama planı onaylanmadan inşaat başlayamaz.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:241e68fea178",
+   "ozet": "Kirazlı Mahallesi F21c22b pafta 3403 ada 3, 4 ve 6 parsellerde 1/1000 ölçekli uygulama imar planı değişikliği, \"bina derinliği en fazla 30 metreyi geçemez\" şeklinde eklenen plan notuyla birlikte kabul edildi. Karar İmar Komisyonu raporu doğrultusunda oybirliğiyle alındı. Bu parsellere yapılacak binaların derinliği en fazla 30 metre olabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:77735751462c",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'nde 2423 parsel ile 2617 ada 5 ve 7 parsellerin bir kısmının park, çocuk bahçesi ve oyun alanından çıkarılıp 153/33 kV Güneşli GİS Trafo Merkezi Alanı'na alınması teklifi onaylanmadı; kaldırılacak parkın yerine aynı bölgede eşdeğer park alanı ayrılmadığı için teklif Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik bu alan planda park olarak kalıyor, trafo merkezi ancak yerine eşdeğer bir park alanı gösterilirse yeniden görüşülebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dd84925e1094",
+   "ozet": "Kirazlı Mahallesi'nde Kirazlı Fetih Camii'nin bulunduğu 2695 ada 1, 2, 3, 23 ve 39 parseller, 2652 ada 1 parsel, 2092 parsel ve 39 parselin güneyindeki tapusuz alan için cami, park, yaya yolu ve genel otopark alanı öngören imar planı değişikliği, komisyonun düzeltmesiyle kabul edildi. Plan notu \"Açıklanmayan hususlarda meri imar planı ve meri imar yönetmeliği şartları geçerlidir\" olarak değiştirildi ve cami alanı bilgi paftasındaki şekliyle düzenlendi; karar oybirliğiyle alındı. Yıkılıp yeniden yapılacak Fetih Camii'nin çevresinde park, yaya yolu ve otopark düzenlenebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5797b3c4bca6",
+   "ozet": "Mahmutbey Mahallesi'nde 1751 ada 8 parselde ticaret alanında kalan yaklaşık 405,00 m²'lik kısmın dini tesis alanına alınmasına Milli Emlak'ın yaptığı itiraz, plan değişikliği kamu yararı taşıdığı gerekçesiyle reddedildi. Karar CHP Grubu'nun karşı oyuyla oyçokluğuyla alındı. Parselin tamamı dini tesis alanı olarak kalıyor; Hicret Camii'nin bulunduğu bu yerin açık otopark olarak kullanılan kısmında ticari yapı yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Mahmutbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:433f79f800ec",
+   "ozet": "Kirazlı Mahallesi Sazak Sokak No: 13'teki konağın giriş katı, Acil Yardım İstasyonu olarak kullanılmak üzere İl Sağlık Müdürlüğü'ne verildi. Karar oybirliğiyle alındı. Mahallede bu binada bir acil yardım istasyonu hizmet verebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3c44ae7a3f31",
+   "ozet": "Kirazlı Mahallesi'nde 3403 ada 3, 4 ve 6 parsellerin bir kısmını Tali İş Merkezi alanından Park Alanı'na alan, karşılığında eski 1650 parselden kalan tescil dışı alanın bir kısmını Park Alanı'ndan Tali İş Merkezi alanına çeviren 13.01.2017 onaylı 1/5000 ölçekli plan değişikliğine yapılan itiraz reddedildi. Eski 1650 parselin eski sahiplerinden biri adına yapılan itirazda, kamuya ayrılan yerin yeniden özel mülke açılması durumunda eski malike iade edilmesi isteniyordu; karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Plan değişikliği olduğu gibi yürürlükte kalıyor, bu adada park alanı ile iş merkezi alanının yer değiştirmesi geçerli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b29847202fc5",
+   "ozet": "Kirazlı Mahallesi'nde 2423 parselin tamamı, 2617 ada 5 ve 7 parsellerin bir kısmı ile tescil dışı alanın park, çocuk bahçesi ve oyun alanından TEİAŞ için Trafo Merkezi Alanı'na alınması teklifi onaylanmadı, Planlama Müdürlüğü'ne geri gönderildi. Kaldırılan parkın yerine eşdeğer yeni park alanı ayrılmadığı ve kurum görüşleri güncel olmadığı için görüşlerin yeniden alınması istendi; karar oybirliğiyle alındı. Şimdilik bu alan planda park olarak kalıyor, konu ileride yeniden meclise gelebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:62ca4c72fc95",
+   "ozet": "Kirazlı Mahallesi'nde 2695 ada 1, 2, 3, 23 ve 39 parseller, 2652 ada 1 parsel, 2092 parsel ve 2695 ada 39 parselin güneyindeki tapuya kayıtlı olmayan alan için hazırlanan 1/1000 ölçekli uygulama imar planı değişikliği teklifi, İmar Komisyonu raporu doğrultusunda kabul edildi. Karar oybirliğiyle alındı. Metinde değişikliğin içeriği yazmıyor; bu parsellerin çevresinde oturuyorsan yeni planın ayrıntılarını belediyeden öğrenebilirsin.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:e1c498f83a02",
+   "ozet": "Kirazlı Mahallesi Sazak Sokak No: 13'teki Mahalle Konağı'nın giriş katı, süreli olarak İl Sağlık Müdürlüğü'nün kullanımına verildi. Plan ve Proje Müdürlüğü'nün teklifi meclis toplantısında oybirliğiyle kabul edildi. Mahalle Konağı'nın giriş katı bundan sonra İl Sağlık Müdürlüğü'nün hizmetleri için kullanılacak; kullanım süresi karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:caefc8f60be7",
+   "ozet": "Bağcılar Yenimahalle'de 3180 ada 8 parsel, yanındaki kadastral boşluklar ve 2041 parselin Ortaöğretim Tesis Alanı'ndan çıkarılıp nikah salonu yapılmak üzere Sosyal ve Kültürel Tesis Alanı'na alınmasına meclis üyelerinin yaptığı itiraz reddedildi. İtirazda okul alanı yerine yeni okul yeri gösterilmediği ve arsanın 1997 yılında okul için bağışlandığı belirtilmişti; komisyon ise planın kamu yararı taşıdığını söyledi ve karar CHP Grubunun muhalefetiyle oy çokluğuyla alındı. Şu an açık otopark olarak kullanılan 6791,58 m²'lik bu arsaya okul yerine nikah salonu yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:97c2db92a880",
+   "ozet": "Bağcılar'ın Mahmutbey Mahallesi'ndeki 1751 ada 8 parselde (775 m²), Hicret Camii'nin bulunduğu parselin ticaret alanında (Tali İş Merkezi Alanı) kalan yaklaşık 430 m²'lik kısmı dini tesis alanına alındı; böylece caminin bulunduğu dini tesis alanı 2390 m²'ye ulaşıyor. Milli Emlak'ın olumsuz görüşüne rağmen meclis teklifi kamu yararı gerekçesiyle oyçokluğuyla kabul etti. Şu an kısmen açık otopark olarak kullanılan bu alanda, 1/1000 ölçekli uygulama imar planı onaylanmadan herhangi bir yapılaşma yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Mahmutbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b328b44ad33d",
+   "ozet": "Kirazlı Mahallesi F21C22B pafta 3403 adadaki 3, 4 ve 6 parsellerin bir kısmı Tali İş Merkezi Alanı'ndan park alanına alındı, karşılığında adadaki park alanının bir kısmı Tali İş Merkezi Alanı'na çevrildi; ticaret alanı 2001.42 m²'den 1920 m²'ye inerken park 1230 m²'den 1310 m²'ye çıkıyor. Planlama Müdürlüğü teklifin kamu yararı taşımadığını söylese de komisyon, mevcut toplam inşaat alanının aşılmaması ve yeni parkın yola en az 18m cepheyle açılması şartlarını ekleyerek onayladı; karar CHP Grubu'nun muhalefetiyle oyçokluğuyla alındı. Işık Sokak çevresindeki park ile ticaret alanının yeri değişecek, ancak 1/1000 ölçekli uygulama imar planı hazırlanmadan yapılaşma başlayamaz.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:63eacf41502a",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'nde Nalan Sokak'ta, 2754 ada ile 2778 ada arasındaki 7 m'lik imar yolunun kapatılıp Konut Alanı'na alınması, daha önceki kararın anlamı netleştirilerek yeniden onaylandı; yeni alanda 15.09.2008 tarihli Bağcılar Uygulama İmar Planı'ndaki yapılaşma şartları aşılamayacak ve \"Açıklanmayan hususlarda meri imar yönetmeliği şartları geçerlidir\" notu plana eklendi. Karar CHP Grubu'nun muhalefetiyle oyçokluğuyla alındı. Bu yol kapanacak ve yerine konut yapılabilecek; sokağı kullananlar için bu bölümdeki yol ortadan kalkacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6e26c13acdec",
+   "ozet": "Bağcılar Kirazlı Mahallesi'nde Nalan Sokak'ta 2754 ada ile 2778 ada arasındaki 7 m'lik imar yolunun kapatılıp B-4 düzeninde Konut Alanı'na alınması, 15.09.2008 tarihli Bağcılar Uygulama İmar Planı'ndaki yapılaşma şartlarını geçmemek kaydıyla yeniden onaylandı. Önceki meclis kararındaki belirsiz ifade düzeltildi, plana \"Açıklanmayan hususlarda meri imar yönetmeliği şartları geçerlidir.\" notu eklendi ve karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Bu yol artık yol olarak kalmayacak; yerinde konut parseli oluşturulabilecek ve çevredeki bina yoğunluğu artabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2b56c25b38f8",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'nde Nalan Sokak üzerinde, 2754 ada ile 2778 ada arasındaki 7 metrelik imar yolu kapatılarak B-4 yapılaşma şartlarında Konut Alanı'na alındı; değişiklik mevcut imar planının verdiği yapılaşma haklarını geçmemek şartıyla onaylandı. Ulaşım Planlama Müdürlüğü, bugün de kullanılan ve Nalan Sokak ile Şenay Sokak'ı bağlayan bu yolun kapanmasının trafik yükünü ve yürüme mesafesini artıracağı gerekçesiyle olumsuz görüş vermişti; karar CHP Grubu'nun karşı oyuyla oyçokluğuyla alındı. Bu yolu kullananlar için Nalan Sokak ile Şenay Sokak arasındaki bağlantı ortadan kalkabilir ve yolun yerine konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:65495f1ab9cf",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'nde F21C22A pafta 3196 ada 16 parselin (687.25m2) Özel Sağlık Tesisi Alanı'ndan Tali İş Merkezi Alanı ve konut alanına alınması teklifi, plan ilke ve kararlarına aykırı bulunarak reddedildi. Komisyon raporu oybirliğiyle kabul edildi. Parsel özel sağlık tesisi alanı olarak kalıyor; burada dükkân, iş yeri ya da konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:53403a172f57",
+   "ozet": "Kirazlı Mahallesi'nde 2754 ada ile 2778 ada arasındaki 7 metrelik imar yolunun kapatılmasına yönelik 1/1000 ölçekli imar planı değişikliği kabul edildi. Karar İmar Komisyonu'nun olumlu raporu üzerine oyçokluğuyla alındı. Bu iki ada arasındaki yol imar planından çıkarılacak; çevrede oturanlar ulaşımda bu yolu artık kullanamayabilir.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fa883caf5709",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'nde 1907 parselin bir kısmı ile parselin batısındaki tapuya kayıtlı olmayan alan, 4 katlı bitişik konut alanından çıkarılarak Park Alanı'na alındı. Değişiklik yeşil alanı artırıp yapı yoğunluğunu azalttığı ve kamu yararı taşıdığı için Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu alana konut yerine park yapılabilecek; parkın yeri kamuya bedelsiz bırakılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:155c9eecf05e",
+   "ozet": "Bağcılar Evren Mahallesi'nde 104, 107, 2398 parseller ile 3194 ada 1, 2, 4 (eski 3 ve 5) parseller ve 3254 ada 2 parselde, parseller birleştirilip yol, park gibi kamuya ayrılan alanlar ücretsiz bırakılırsa inşaat hakkının parsel alanlarının %60'ı üzerinden hesaplanmasını sağlayan plan değişikliği kabul edildi. Büyükşehir Belediye Meclisi kararı oybirliğiyle verdi. Bu parsellerin sahipleri kamuya ayrılan alanları ücretsiz bırakırsa yapılaşma hakkı yaklaşık 1150 m² artacak, kamuya ayrılan alanlar da belediyeye geçecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:673b52de6db8",
+   "ozet": "Kirazlı Mahallesi F21c22b4b pafta 1907 parselin batısındaki tapuya kayıtlı olmayan alan, 1907 parselin bir kısmıyla birlikte konut alanından çıkarılıp park alanına alındı. İmar Komisyonunun uygun bulduğu bu 1/1000 ölçekli uygulama imar planı değişikliği oybirliğiyle kabul edildi. Bu alana konut yerine mahalleye park yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:85be2195c2a3",
+   "ozet": "Kirazlı Mahallesi'nde 3104 ada 6 parselin park alanında kalan kısmının 650 ki/ha yoğunlukta konut alanına alınması teklifi, plan bütünlüğünü bozduğu gerekçesiyle reddedildi. Karar oybirliğiyle alındı. Parselin park alanı olarak ayrılan kısmı park olarak kalıyor, buraya konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:70032aa36f95",
+   "ozet": "Kirazlı Mahallesi 3403 adada park alanının güneyindeki kısmın Ticaret İmalat (TİM) alanına alınması, buna karşılık 3 parsel, 4 parsel ve 6 parselin bir kısmının park alanına alınması teklifi, değişikliğin 1/5000 ölçekli nazım imar planı kapsamında değerlendirilmesi gerektiği gerekçesiyle uygun bulunmadı. İmar Komisyonunun bu görüşü oybirliğiyle kabul edildi. Bu adadaki park alanı ve parsellerin kullanımı şimdilik değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:da3c1aabafe6",
+   "ozet": "Kirazlı Mahallesi'nde Bağcılar Belediyesi'ne ait 1266,85 m²'lik 3218 ada 1 parselin konut ve yeşil alandan Belediye Hizmet Alanı'na alınması teklifi, kurum görüşlerine göre yeniden değerlendirilmek üzere Bağcılar'a geri gönderildi. Teklif \"Kirazlı Bilgi Evi\" yapmak içindi, ancak bilgi evinin park alanında plan değişikliği olmadan da yapılabileceği belirtildi ve karar oybirliğiyle alındı. Şimdilik parselde bir değişiklik yok; bugün park ve yol olarak kullanılan alan planda konut ve park olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9c8cd2b55bf8",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'nde 17 pafta 490 parselin sahiplerinin, İkitelli-Ataköy Metro Hattı için yapılan ve arsalarının kullanımını kısıtladığını söyledikleri imar planı değişikliğine yaptığı itiraz, plan bütünlüğünü bozacağı gerekçesiyle reddedildi. Karar oybirliğiyle alındı. Metro hattının bu parselin altından geçen güzergâhı aynen kalıyor; hattın 20 m sağı ve solundaki parsellerde inşaat ruhsatı için Ulaşım Daire Başkanlığı'nın görüşü alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cb8cd444e068",
+   "ozet": "Bağcılar Yenimahalle'de 3282 ada 5 parsel (4045,48 m²) Ortaöğretim Tesis Alanı'ndan İlköğretim Tesis Alanı'na, 6 parsel (10024,77 m²) Meslek Lisesi Tesis Alanı'ndan Lise Tesis Alanı'na alındı; 6 parselin yanındaki yaklaşık 100 m²'lik alan yol cebi olarak planlandı. Karar oybirliğiyle alındı. Bu hazine arazilerine ilkokul-ortaokul ve lise yapılabilecek, ancak yakındaki metro hattı nedeniyle Raylı Sistemler Daire Başkanlığı'nın onayı olmadan inşaata başlanamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:7d04f9412462",
+   "ozet": "Kirazlı Mahallesi 14 pafta 1622 parselin 380 m2'lik kısmı dışında kalan 2004 m2'lik bölümü ile 1629 parselin tamamının tapusunun Bağcılar Belediyesi adına çıkarılması için, mahkeme kararlarından doğan 342.489,00 TL borcun İSKİ Genel Müdürlüğü'ne ödenmesi kabul edildi. Karar oybirliğiyle alındı. Borç ödenince bu parsellerin tapusu belediyeye geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:53a62b31a99b",
+   "ozet": "Kirazlı Mahallesi'nde 3282 ada 5 parsel (4045,48 m²) Ortaöğretim Tesis Alanı'ndan İlköğretim Tesis Alanı'na, 6 parsel (10024,77 m²) Meslek ve Teknik Öğretim Tesis Alanı'ndan Lise Alanı'na alındı; plana \"Raylı Sistemler Daire Başkanlığından uygun görüş alınmadan uygulama yapılamaz\" ve \"1/1000 ölçekli plan yapılmadan uygulama yapılamaz\" notları eklendi. Karar oybirliğiyle alındı. Hazineye ait bu iki parsele TOKİ bölgenin okul ihtiyacı için bir ilkokul ve bir lise yapacak, inşaat ise ayrıntılı plan yapıldıktan sonra başlayabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:30f06d74e68c",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'nde 9 pafta 2022 parselin imar planında park alanında kalan kısmı, uygulama imar planında Dini Tesis Alanı'na alındı. Hazineye ait 4840 m² büyüklüğündeki bu parselde Kirazlı Fetih Cami bulunuyor; park görünen 1.723,70 m²'lik kısım zaten cami lojmanı, şadırvan, gasilhane ve cami bahçesi olarak kullanılıyor ve karar oybirliğiyle alındı. Mahallede yeni bir yapılaşma beklenmiyor, caminin çevresindeki bu alan resmi olarak cami alanı sayılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f48fde426586",
+   "ozet": "Kirazlı Mahallesi'nde 2740 ada 9 parseldeki bina riskli yapı olduğu için yıkılıp yeniden yapılabilsin diye, bu parselin 11 parselle birlikte yapılaşma şartı kaldırıldı ve 51,24 m²'lik boş 2740 ada 11 parselin konut alanındaki kısmı yol alanına alındı. İmar ve Bayındırlık Komisyonu raporu oybirliğiyle kabul edildi. 9 parseldeki riskli bina tek başına yeniden yapılabilecek, 11 parsel ise konut yerine yol olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:778bdcbff22d",
+   "ozet": "Kirazlı Mahallesi'ndeki 1197, 1198 ve 1188 parsellerin Teknik Altyapı Alanı'ndan çıkarılıp 650 kişi/ha yoğunluklu Konut Alanı'na alınması teklifi, plan ilke ve kararlarına aykırı bulunduğu için reddedildi. Teklif donatı alanını azaltıp nüfus ve yapı yoğunluğunu artıracağı, yollara ilave trafik yükü getireceği gerekçesiyle uygun görülmedi ve karar oybirliğiyle alındı. Bu parseller teknik altyapı alanı olarak kalıyor, buralara konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:14ef23718ac9",
+   "ozet": "Kirazlı Mahallesi F21c22b2d (eski 9) pafta 2022 parselin park alanında kalan kısmı, imar planında Dini Tesis Alanı'na alındı. İmar Komisyonu'nun uygun bulduğu bu 1/1000 ölçekli plan değişikliği oybirliğiyle kabul edildi. Bu parselin park olarak ayrılan kısmında artık park yerine dini tesis yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:da0d166953d7",
+   "ozet": "Kirazlı Mahallesi 2740 ada 11 parselin konut alanında kalan kısmı iptal edilerek yol alanına alındı; bu 1/1000 ölçekli imar planı değişikliğini İmar Komisyonu uygun buldu. Meclis kararı oybirliğiyle kabul etti. Bu parselin ilgili kısmına konut yerine yol yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cd1b891a9b6f",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'ndeki 189,90 m² büyüklüğündeki 2737 ada 21 parselde, binanın yeşil alana bakan tarafında bırakılması gereken 3 metrelik boşluk kaldırıldı; bina artık yeşil alana bitişik yapılabilecek. Parsel 4 katlı bitişik nizam konut alanı olarak kalıyor ve Büyükşehir Belediye Meclisi değişikliği oybirliğiyle kabul etti. Yeşil alana komşu parsellerde oturanlar için binalar arası mesafe ve pencere açma durumu bu değişiklikten etkilenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:0064c722c020",
+   "ozet": "Kirazlı Mahallesi 2737 ada 21 parselde, binanın yeşil alana bakan tarafındaki bina ile parsel sınırı arasında bırakılması gereken mesafe sıfır olarak belirlendi; böylece bina yeşil alan tarafında parsel sınırına kadar yapılabilecek. Ön ve arka mesafelerin mevcut yapılaşmaya göre verilmesini öngören plan notu ise çıkarıldı, değişikliğin geri kalanı kabul edildi. Karar oyçokluğuyla alındı ve bu parselde yapılacak binalar yeni kurala göre yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:c52fa4a37ca4",
+   "ozet": "Belediyeye ait Kirazlı Mahallesi 3236 ada 13 parseldeki, imar planında 4 katlı ayrık nizam konut alanında kalan 1176,68 m² arsanın 43/100 hissesi, Kirazlı Mahallesi 2740 ada 11 parsel ile 2741 ada 17 parseldeki bir kişiye ait hisselerle takas edilecek. Takasta iki taşınmazın konumu ve rayiç değeri dikkate alınacak, başvuru sahibi sahip olduğu arsa miktarı kadar belediye arsasına hissedar yapılacak ve karar oybirliğiyle alındı. Bu takasla 2740 ada 11 parsel ile 2741 ada 17 parseldeki hisseler belediyeye geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0c996c452d13",
+   "ozet": "İSKİ'ye ait Bağcılar Kirazlı Mahallesi 14 pafta 1625, 1626, 1627 ve 1628 numaralı taşınmazlar ve üzerindeki binalar, Kirazlı Mahallesi 2645 ve 2654 numaralı adalarda yapılacak imar uygulamasıyla Bağcılar Belediyesi'ne geçecek taşınmaz ve belediyenin orada yapacağı yeni hizmet binalarıyla takas edilebilecek ya da devredilebilecek. Karar oyçokluğuyla alındı. Kirazlı Mahallesi'ndeki bu İSKİ binaları Bağcılar Belediyesi'ne geçebilecek, karşılığında İSKİ yeni yapılacak hizmet binalarını alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d029471030a5",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'nde 9 pafta 2022 parselin imar planında park görünen, ama fiilen cami lojmanı, şadırvan, gasilhane, cami bahçesi ve yeşil alan olarak kullanılan 1723,70 m²'lik kısmı Dini Tesis Alanı'na alındı. Karar oybirliğiyle kabul edildi. Kirazlı Fetih Camisi'nin bulunduğu bu parselde park alanı azalıyor, mevcut cami yapıları planla uyumlu hale geliyor; otopark ihtiyacının da cami alanı içinde karşılanması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:098e74f708be",
+   "ozet": "Bağcılar Kirazlı Mahallesi'nde 3371 ada 7 parselin (eski 5 ve 6 parseller) güneyindeki 1962, 1948 ve 1949 parsellerde, Parklar ve Dinlenmeler Alanı'nın bir kısmı Yol Alanı'na alınarak 8.00 m genişliğindeki imar yolunun park tarafına genişletilmesi onaylandı. Ulaşım Planlama Müdürlüğü yol güzergâhını ulaşım güvenliği açısından uygun bulmasa da meclis komisyon raporunu oybirliğiyle kabul etti. Bu bölgedeki parkın bir bölümü yola dönüşecek; zemin sorunu olan bu alanda uygulamadan önce ayrıntılı zemin etüdü yapılması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0d5d3045d1b1",
+   "ozet": "Bağcılar Evren Mahallesi'ndeki 2619 ada 1 parselin konut alanında kalan yaklaşık 17 m²'lik kısmı park alanına alındı, karşılığında parselin batısındaki tapuya kayıtlı olmayan parkın aynı büyüklükteki kısmı konut alanına geçti. İmar ve Bayındırlık Komisyonu raporu, plan notundaki bir ifade düzeltilerek oybirliğiyle kabul edildi. Mahalledeki park alanı küçülmüyor, yalnızca yer değiştiriyor; bu alanda yapılacak binalar zemin etüdü raporlarına uygun yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8547bdc0e454",
+   "ozet": "Kirazlı Mahallesi'nde Kirazlı Metro İstasyonu hattının kuzeyindeki 3297 ada 1 parsel, 3298 ada 1 parsel ve 3299 ada 1 parselin arasından geçen 7.00 m'lik imar yolu ile güneyinden geçen 10.00 m'lik imar yolu iptal edilip kısmen konut, kısmen Tali İş Merkezi alanına alındı ve alan 18. Madde Uygulama Sınırı içine alındı. Büyükşehir Belediye Meclisi değişikliği, plan paftalarındaki I-4 ve B-4 simgelerinin kaldırılması şartıyla oybirliğiyle kabul etti. Bu parsellerde yol yerine bina yapılabilecek, bölgede yapı ve nüfus yoğunluğu artabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:27b219646938",
+   "ozet": "Kirazlı Mahallesi F21c22b4b pafta 3266 ada 14 parselde bulunan ve 15.09.2008 onaylı imar planında TİM alanında kalan belediyeye ait taşınmazın, belediyeye gelir sağlamak amacıyla satılmasına karar verildi. Hukuk Komisyonu raporu meclise geldiği şekliyle oybirliğiyle kabul edildi. Bu arsa satışa çıkarılacak ve elde edilen gelir belediye bütçesine girecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:90240da0506d",
+   "ozet": "Kirazlı Mahallesi'nde 3371 ada 7 parselin (eski 5 ve 6 parseller) güneyindeki 8 metrelik yolun güzergâhı, 1/1000 ölçekli uygulama imar planında yapılan değişiklikle yeniden düzenlendi. İmar Komisyonu'nun raporu meclise geldiği şekliyle oybirliğiyle kabul edildi. Bu yolun geçtiği yer plana göre değişeceği için çevresindeki parsel sahiplerini doğrudan ilgilendiriyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:91b98cb4147b",
+   "ozet": "Kirazlı Mahallesi F21c22b3a paftada 3297 ada 1 parsel, 3298 ada 1 parsel ve 3299 ada 1 parselin arasından geçen 7.00 metrelik imar yolu ile bu parsellerin güneyinden geçen 10.00 metrelik imar yolu iptal edildi; yerleri kısmen konut, kısmen Tali İş Merkezi alanına alındı. Komisyonun değişikliğiyle 3300 ada 1 ve 1A parseller ile 3301 ada 4 parsel arasındaki imar yolu da iptal edilip konut alanına alındı ve karar oybirliğiyle kabul edildi. Bu parsellerin çevresinde planlanan yollar artık açılmayacak, bu alanlara konut ve iş yeri yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2d8f6a20ffc4",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'ndeki 1.368,87 m²'lik 696 parselin \"Konut Alanı\"ndan çıkarılıp zemin katı ticaret olan \"Tali İş Merkezi Alanı\"na alınması ve taban oturumunun 0.25'ten 0.40'a çıkarılması teklifi reddedildi. Teklif, plan bütünlüğünü bozduğu ve ulaşım birimine göre ek trafik yükü yaratacağı gerekçesiyle uygun bulunmadı; karar oybirliğiyle alındı. Parsel konut alanı olarak kalıyor, burada ticari kullanıma izin verilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:486b4322de45",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'nde 3293 ada 1 parselin batısındaki, bugün Dinçer Sokak ile Bal Sokak arasında 7.00 m genişliğinde yol olarak kullanılan yaklaşık 190 m2'lik tapusuz alan, 4 katlı konut alanından yeşil alana alındı. Altından elektrik kabloları geçtiği için bu alanın korunması amaçlanıyor; İmar ve Bayındırlık Komisyonu raporu oybirliğiyle kabul edildi. Bu alana bina yapılamayacak, yer park ve yeşil alan olarak kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:2295d46ca9c5",
+   "ozet": "Kirazlı Mahallesi 2766 ada 8 parselin 9 parselle birleştirilme şartını, 9 parseli yol alanına alarak kaldıran imar planı değişikliği teklifi, başvuru sahibi 10.05.2012 tarihli dilekçeyle talebinden vazgeçtiği için Plan ve Proje Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Bu parsellerin imar durumunda şimdilik hiçbir değişiklik olmuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:311b18314e8e",
+   "ozet": "Bağcılar Evren Mahallesi'nde Koçman Caddesi'ne cephesi olan 2040 m²'lik 3226 ada 6 parsel, E:2.00 Tali İş Merkezi Alanı'ndan TAKS:0.40, KAKS:2.30 koşullu Otel Alanı'na alındı; burada otel dışında kullanım olmayacak, konut ve dükkân yapılamayacak ve \"Birden fazla bağımsız bölüm yapılamaz\" notu eklendi. Büyükşehir Belediye Meclisi kararı oyçokluğuyla verdi. Parsele otel yapılabilecek; otelin otoparkı kendi parselinde karşılanacak ve inşaattan önce zemin etüdü yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d939b9877086",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'ndeki F21c22a pafta 3153 ada 5 parselde, Prestij Hizmet Alanı'nın yapılaşma hakkını en çok KAKS:2.00'den E:2.50'ye çıkarma teklifi reddedildi. Teklif yaklaşık 27.660 m² inşaat alanı artışı getireceği, çevredeki yapılaşmaya örnek olup trafiği ve nüfus yoğunluğunu artıracağı gerekçesiyle plan kararlarına aykırı bulundu; karar oybirliğiyle alındı. Bu parseldeki yapılaşma hakları mevcut planda olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:614577c72931",
+   "ozet": "Kirazlı Mahallesi'ndeki 2801 ada 25 parselde Koçman Caddesi cephesindeki ağaçlandırılacak alanın 15 metreden 5 metreye düşürülüp Tali İş Merkezi Alanı'na alınması teklifi kabul edilmedi; ağaçlandırılacak alan korunacak. Parseldeki mevcut binaya 09.05.2003 tarihli yapı ruhsatındaki inşaat alanı aşılmamak şartıyla tadilat ruhsatı ve yapı kullanma izni verilebilecek, karar oyçokluğuyla alındı. Bina yıkılıp yeniden yapılırsa 18.04.2008 tarihli plan kuralları geçerli olacak, caddedeki yeşil şerit korunuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:028d5b6f1bb2",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'ndeki 2687 adada bulunan İdari Tesis Alanı'nda binanın arka ve yan sınırlara olan uzaklığı 5 metreden 3 metreye düşürüldü. Meclis kararı oybirliğiyle verdi. Bu adada yapılacak belediye tesisi arka ve yan komşu sınırlarına daha yakın yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:229ab5007246",
+   "ozet": "Bağcılar'da Evren Mahallesi'ndeki 2522 ada 41 parselin trafo alanında kalan kısmı kaldırıldı ve bu kısım 4 katlı bitişik nizam (B-4) konut alanına alındı. Elektrik dağıtım şirketi BEDAŞ burada trafoya ihtiyacı olmadığını bildirdiği için karar oybirliğiyle kabul edildi. Parselin tamamına 4 katlı konut yapılabilecek, ancak yolda kalan kısım kamuya bedelsiz bırakılmadan inşaata başlanamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8a7f5a67e0ed",
+   "ozet": "Bağcılar Kirazlı Mahallesi'nde 3197 (887) ada 1 parsel, 3220 (910) ada 1 parsel ile 2168, 2217, 2202, 1823 ve 1824 parsellerin park alanında kalan kısımları İlköğretim Tesis Alanı'na alındı. Alanın altından metro tüneli geçtiği için Ulaşım Planlama Müdürlüğü ve İETT Genel Müdürlüğü'nün uygun görüşü olmadan yapı ruhsatı verilemeyecek; karar oybirliğiyle alındı. Bu parklık alana mahalle için ilkokul yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:57763953b91d",
+   "ozet": "Kirazlı Mahallesi 14 pafta 1584 ve 1585 parsellerin (toplam 1.623,23 m²) Teknik Altyapı Alanı'ndan çıkarılıp %60'ının Konut Alanı'na alınması teklifi, yaklaşık 1.948 m² inşaat alanı artışı getirdiği, yapı ve nüfus yoğunluğunu artırıp donatı alanını azalttığı için reddedildi. Karar oybirliğiyle alındı. Parseller teknik altyapı alanı olarak kalıyor, buraya konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:1cafdb995880",
+   "ozet": "Kirazlı Mahallesi F21c22b2c pafta 2687 adadaki İdari Tesis Alanı'nda binanın arka ve yan bahçe mesafesi 3 metreye düşürüldü. İmar Komisyonu'nun uygun bulduğu bu 1/1000 ölçekli imar planı değişikliği mecliste oybirliğiyle kabul edildi. Bu alana yapılacak belediye hizmet binası arka ve yan komşu sınırlarına 3 metreye kadar yaklaşabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:73d824aea860",
+   "ozet": "Kirazlı Mahallesi F21c22b3a pafta 2765 ada eski 19 parseldeki İlköğretim Tesis Alanı ile Ortaöğretim Tesis Alanı, parselin doğusundaki Açık Pazar Alanı ve kuzeydoğusundaki Park Alanı Belediye Hizmet Alanı'na alındı; güneydeki 2765 ada 31 ve 32 parsellerin Ortaöğretim Tesis Alanı'nda kalan kısımları ise Yeşil Alan oldu. İmar Komisyonu'nun uygun bulduğu 1/1000 ölçekli plan değişikliği meclisde oybirliğiyle kabul edildi. Bu alanda okul, pazar ve park yerine belediye hizmet binası yapılabilecek, 31 ve 32 parsellerin bir kısmı yeşil alan olarak kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:e6188832142a",
+   "ozet": "Kirazlı Mahallesi F21c22b3a pafta 3197 (887) ada 1 parsel, 3220 (910) ada 1 parsel ile 2168, 2217, 2202, 1823 ve 1824 numaralı parsellerin park alanında kalan kısımları 1/1000 ölçekli imar planında İlköğretim Tesis Alanı'na alındı. İmar Komisyonu'nun uygun bulduğu değişiklik meclisten oybirliğiyle geçti. Bu parsellerde park yerine mahalleye ilköğretim okulu yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e9c4ae2db467",
+   "ozet": "Bağcılar'da Kirazlı Mahallesi'ndeki 3226 ada 6 parsel, E:2.00 yapılanma koşullu Tali İş Merkezi Alanı'ndan Otel Alanı'na alındı; komisyon önerilen E:2.80 yerine TAKS:0.40 KAKS:2.30 yapılanma koşulunu getirdi. Komisyonun eklediği notlara göre parselde otel dışında kullanım olmayacak, konut ve ticaret birimi yapılamayacak, otopark parselin içinde karşılanmadan bodrum katlar kullanılamayacak ve 1/1000 ölçekli plan yapılmadan uygulama başlamayacak; karar oyçokluğuyla alındı. Bu parselde ileride otel yapılabilecek, ancak önce zemin etütleri ve alt ölçekli plan tamamlanmalı.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bc24f38dfe80",
+   "ozet": "Bağcılar'ın Kirazlı Mahallesi'ndeki 2384 ada 3 parselin (157.00 m²) Konut Alanı'ndan çıkarılıp 4 katlı Tali İş Merkezi Alanı'na alınması teklifi, plan bütünlüğünü bozduğu gerekçesiyle reddedildi. Komisyon raporu meclisçe oybirliğiyle kabul edildi. Parsel konut alanı olarak kalıyor, burada ticari kullanıma izin verilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:fbd2816c7246",
+   "ozet": "Bağcılar'da 15.09.2008 onanlı imar planında ilan edilen kentsel dönüşüm alanlarından yalnızca Kirazlı Mahallesi'ndeki kentsel dönüşüm alanı sınırı korundu, diğer kentsel dönüşüm alanı sınırları kaldırıldı. Karar, meclisin 04.02.2010 tarih ve 25 sayılı kararına ek olarak oybirliğiyle alındı. Kirazlı'daki dönüşüm alanı sürerken ilçedeki diğer bölgeler artık kentsel dönüşüm alanı sayılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d7ed992e932d",
+   "ozet": "Bağcılar Kirazlı Mahallesi'nde F21c22b3b pafta 2705 ada 1 parselin 2676 ada 54 parselle birleştirilme şartı kaldırıldı; bunun için imar yolu sınırı 2705 ada 1 parselin sınırına çekildi. Karar oybirliğiyle alındı. Parsel sahibi, yola düşen kısmı belediyeye bedelsiz bırakma ve zemin etüdüne uygun önlemleri alma koşuluyla komşu parsele bağlı kalmadan kendi parselinde 4 katlı bitişik konut yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d0226f9e35da",
+   "ozet": "Bağcılar'da Evren Mahallesi (bazı yazılarda Kirazlı Mahallesi olarak geçiyor) 3196 ada 16 parseldeki 687.25 m²'lik arsa, kısmen Tali İş Merkezi, kısmen Konut Alanı iken 1/1000 ölçekli planda Özel Sağlık Tesis Alanı'na alındı. Değişiklik Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Parselde bugün özel hastane olarak kullanılan mevcut bina aynen korunacak, bölgeye ek inşaat alanı gelmeyecek; hastanenin otoparkı yönetmeliğe göre karşılanacak, acil ve poliklinik giriş-çıkışları ayrı yerlerden olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:eadbab3f9124",
+   "ozet": "Kirazlı Mahallesi F21c22b3b pafta 2705 ada 1 parselin, 2076 ada 54 parselle birleştirilme zorunluluğu kaldırıldı; bunun için imar sınırı 2705 ada 1 parselin sınırına çekildi. İmar Komisyonunun uygun bulduğu 1/1000 ölçekli plan değişikliği meclisde oybirliğiyle kabul edildi. Bu parselin sahibi artık yandaki parselle birleştirme yapmadan kendi parselinde yapılaşma işlemi yürütebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:e74260243db3",
+   "ozet": "Kirazlı Mahallesi F21c22b3a pafta, 2753 (423) ada, 3 parsele 540 m² inşaat oturum alanı verilmesini öneren 1/1000 ölçekli imar planı değişikliği teklifi, 1/5000 ölçekli plan kararlarını etkilediği gerekçesiyle reddedildi. İmar Komisyonu raporu meclis tarafından oybirliğiyle kabul edildi. Bu parselde 540 m² oturum alanıyla bina yapılamayacak, mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:b679fd79ce39",
+   "ozet": "Kirazlı Mahallesi 9 pafta 2168 parsel, okul alanı olarak İl Özel İdare Müdürlüğü'ne bedelsiz verilmişti; bu kullanım mahkeme kararıyla iptal edildiği için geri alındı. Parsel, Otogar-Bağcılar raylı toplu taşıma sistemi inşaatı, elektromekanik işleri ve araç alımı için İstanbul Büyükşehir Belediyesi'ne verildi ve karar oybirliğiyle alındı. Bu parsel artık okul için değil, mahalleden geçecek raylı sistem çalışmaları için kullanılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:574b9752f168",
+   "ozet": "Kirazlı Mahallesi'nde 2735 (405), 2737 (407) ve 3293 numaralı adaların yanından doğu-batı yönünde geçen 12.50 metrelik yol, adaların kuzeyinden ve parsel sınırından geçecek şekilde kaydırıldı; yolun iptal edilen kısımları adaların yapılaşma koşullarına katıldı. Bu 1/1000 ölçekli imar planı değişikliği, 2737 (407) ada 4 parsel için yapılan teklif üzerine hazırlandı ve oybirliğiyle kabul edildi. Bu adalarda oturanlar ve mülk sahipleri için yolun yeri değişiyor, yoldan çıkan alanlara yapı yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:d91c2808b187",
+   "ozet": "Kirazlı Mahallesi F21c22b3b pafta 2720 ada 3 parselin kamulaştırılması ya da inşaat izni verilmesi için hazırlanan 1/1000 ölçekli imar planı değişikliği teklifi, İmar Komisyonu tarafından uygun bulunmadı ve meclis bu raporu oybirliğiyle kabul etti. Bu parselde plan değişikliği yapılmayacak, parselin durumu mevcut plandaki gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:88c4a31991d0",
+   "ozet": "Kirazlı Mahallesi'nde 1186 ada 1 ve 19 parseldeki Akaryakıt Alanı ile 3136 ada 5 parselin arkasındaki Çocuk Bahçesi'nin kaldırılmasını öngören imar planı değişikliği teklifi, İmar Komisyonu'nun olumsuz görüşü doğrultusunda reddedildi. Karar oybirliğiyle alındı. Akaryakıt alanı ve çocuk bahçesi imar planında olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:99f2065a68b9",
+   "ozet": "Kirazlı Mahallesi'nde kuzeyde Zübeyde Hanım Caddesi, doğuda Mevlana Caddesi, güneyde Hoca Ahmet Yesevi Caddesi, batıda Danış Sokak ile Akın Sokağı arasında kalan 3297, 3298, 3299, 3300, 3301, 3302 ve 2765 (435) adalar, 1/1000 ölçekli imar planı değişikliğiyle Kentsel Dönüşüm ve Gelişim Projesi Alanı'na alındı. İmar Komisyonu'nun raporu meclise geldiği şekliyle oybirliğiyle kabul edildi. Bu adalarda oturan ya da mülkü olanlar, bölgede yapılacak kentsel dönüşüm projesinden etkilenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:1fc83e0f9729",
+   "ozet": "Kirazlı Mahallesi'nde F21c22b3a paftadaki 3302 ada 1, 2, 3 parseller, 3300 ada 1, 2, 3, 4 parseller, 3301 ada 1, 2, 3 parseller ve 2765 ada 20 parsel için hazırlanan 1/1000 ölçekli imar planı değişikliği, İmar Komisyonu uygun bulmadığı için kabul edilmedi. Komisyonun bu görüşü meclis tarafından oybirliğiyle kabul edildi. Bu parsellerde imar planı değişmiyor, mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:29fa68120eb2",
+   "ozet": "Kirazlı Mahallesi 2743 (413) ada 12 ve 13 parsellere ilişkin plan değişikliği, İmar Komisyonunun düzeltmesiyle kabul edildi: 12 parselin Tali İş Merkezi'nde kalan kısmında binanın güney cepheden 5 metre, doğudaki 7 metrelik yoldan 3 metre, kuzey cepheden 1 metre geri çekilmesi gerekecek, batı cephesinde ise geri çekilme uygulanmayacak ve bina imar hattına kadar yapılabilecek. Karar oyçokluğuyla alındı. Bu parsellerde yapılacak binalar bu yeni sınırlara göre konumlanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:a8777056495a",
+   "ozet": "Kirazlı Mahallesi'nde 245dt4a (F21c22b2c) pafta, (2693) 363 ada 1, 2, 3 ve 4 parsellerde imar planı değişikliği yapılması teklifine ilişkin İmar Komisyonu raporu kabul edildi. Karar oyçokluğuyla alındı. Metinde planın neyi değiştirdiği yazmıyor; bu parsellerin sahipleri ve komşuları yeni plan kurallarını belediyeden öğrenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:e2f62aa03a39",
+   "ozet": "Kirazlı Mahallesi F21c22b2d pafta, 3215 (905) ada, 4 parselde imar planı değişikliği yapılması teklifi üzerine İmar Komisyonu'nun hazırladığı rapor kabul edildi. Karar işaretli oylamayla, oyçokluğuyla alındı. Metinde değişikliğin içeriği yazmıyor; bu parselin çevresinde oturuyorsan plandaki yeni durumu belediyeden öğrenebilirsin.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:4818be660ec1",
+   "ozet": "Kirazlı Mahallesi F21c22b4b pafta 1976 parsel ile bu parselin güney batısındaki yeşil alanda imar planının değiştirilmesine ilişkin İmar Komisyonu raporu kabul edildi. Karar oybirliğiyle alındı. Metinde değişikliğin ayrıntısı yazmıyor; bu parselin ve yanındaki yeşil alanın plandaki kullanımı değişebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:c39d63ca5149",
+   "ozet": "Kirazlı Mahallesi F21c22b3a pafta, 2757 (427) ada, 13 parselde imar planının değiştirilmesi için İmar Komisyonu'nun hazırladığı rapor kabul edildi. Karar oybirliğiyle alındı. Metinde değişikliğin içeriği yazmıyor; bu parselin yakınında oturuyorsan plandaki değişikliği belediyenin İmar ve Planlama Müdürlüğü'nden öğrenebilirsin.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:9cfc2a1a01fe",
+   "ozet": "Kirazlı Mahallesi'nde F21c22b4b pafta, 3236 ada, 3 parselde imar planı değişikliği yapılmasına ilişkin İmar Komisyonu raporu kabul edildi. Karar oybirliğiyle alındı. Metinde planın neyi değiştirdiği yazmıyor; bu parselin çevresinde oturuyorsan değişikliğin ayrıntısını belediyeden öğrenebilirsin.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

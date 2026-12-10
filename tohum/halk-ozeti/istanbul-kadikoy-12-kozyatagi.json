@@ -1,0 +1,437 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-kadikoy:677aaea16c82",
+   "ozet": "Kozyatağı Mahallesi 3291 ada 185 parselde, kat karşılığı inşaat sözleşmesiyle belediye adına tapuya geçen A Blok Zemin +1+2 numaralı bağımsız bölümler kamuya tahsis edildi ve tapuya \"kamuya tahsislidir\" notu düşülmesi için Belediye Başkanı yetkilendirildi. Karar oybirliğiyle alındı. Bu bölümler satılmayacak, mahalleye sosyo kültürel tesis ve diğer belediye hizmetleri için kullanılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:90238e8420a3",
+   "ozet": "Kozyatağı Mahallesi'ndeki 3179 ada 76 parselin yanında, yoldan çıkarılıp belediye adına tescil edilecek 68,34 m²'lik alan, bir inşaat şirketiyle kat karşılığı inşaat sözleşmesi yapılarak değerlendirilecek. Sözleşme işlemlerini yürütmesi için Belediye Başkanı'na yetki verildi ve karar oybirliğiyle alındı. Belediye bu küçük arsa payı karşılığında parselde yapılacak binadan bağımsız bölüm alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1c46a9cd7778",
+   "ozet": "Kozyatağı Mahallesi'ndeki 1441 ada 28 parselde, 681 m² büyüklüğündeki ve üzerinde Z+6 katlı bina bulunan arsanın kullanımı \"Yönetim Merkezi Alanı\"ndan \"Yüksek Yoğunluklu Konut Alanı\"na çevrildi; inşaat alanı hakkı değişmiyor ama izin verilen en fazla kat sayısı 12'den 15'e çıkıyor. Büyükşehir Belediye Meclisi kararı oybirliğiyle aldı. Bu parselde artık konut yapılabilecek; arsa taşkına maruz alanda kaldığı için yapılaşmada su baskınına karşı önlem şartlarına uyulması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:99de6cab6514",
+   "ozet": "Bostancı Mahallesi'ndeki 364 ada 19 parselin \"Yönetim Merkezi Alanı\" olan kısmı iptal edildi ve parselin tamamı \"Yüksek Yoğunluklu Konut Alanı\" oldu; bu kısımda bina yüksekliği sınırı 12 kattan 15 kata çıkıyor, inşaat alanı hakkı ise değişmiyor. Büyükşehir Belediye Meclisi değişikliği ilçeden geldiği şekliyle oybirliğiyle kabul etti. 1858 m² büyüklüğündeki bu parselde bulunan 26 bağımsız bölümlü binanın arsası artık tamamen konut alanı sayılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Bostancı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c4e57671f863",
+   "ozet": "Kadıköy Bostancı Mahallesi'ndeki 715 ada 28 parselde, 2 bodrum kat, zemin kat ve 7 normal kattan oluşan binanın bulunduğu 1134,75 m²'lik arsanın \"Yönetim Merkezi Alanı\" kullanımı kaldırıldı; parsel kısmen \"Ticaret + Konut Alanı\", kısmen yol olarak planlandı. Yeni planda yapılaşma oranı 2.07 olarak aynı kalıyor ama izin verilen en yüksek kat sayısı 12 kattan 15 kata çıkıyor. Büyükşehir Belediye Meclisi kararı oybirliğiyle aldı; bu parselde artık muhtarlık ya da resmi kurum yerine konut ve dükkân yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Bostancı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:738fcfbb6a93",
+   "ozet": "Kozyatağı Mahallesi'nde Değirmen Sokağı ile Gülbahar Sokağı arasında kalan, 637 ada 116 parselden başlayıp 637 ada 33 parselin önündeki Gülbahar Sokağı'nda biten isimsiz yola, üzerindeki Ilgın Parkı'ndan dolayı \"Ilgın Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yoldaki binalar artık Ilgın Sokağı adresiyle anılacak, böylece adres ve posta işlerindeki karışıklık giderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bdca9405f683",
+   "ozet": "Kadıköy Kozyatağı Mahallesi'nde mahkeme kararıyla planı iptal edilip plansız kalan 1439 ada 157 parsel için yeni 1/5000 ölçekli nazım imar planı kabul edildi: 1634 m²'lik parselin çoğu TAKS 0.35, KAKS 2.07, en çok 15 kat koşullarıyla Yüksek Yoğunluklu Konut Alanı, batısındaki bir kısmı ise parkın bütünlüğü ve site içi yaya yolunun devamı için Parklar ve Dinlenme Alanı oldu. Karar AK Parti, MHP ve BBP grubunun muhalefetiyle oyçokluğuyla alındı. Parselde bulunan B+Z+5 katlı binada oturanlar için yeni uygulama ancak 1/1000 ölçekli uygulama imar planı onaylandıktan sonra yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9ebd73c45a1f",
+   "ozet": "Kadıköy'de Kozyatağı Mahallesi 1441 ada 28 parselin tamamı ile Suadiye Mahallesi 364 ada 19 parselin bir kısmı 'Yönetim Merkezi Alanı'ndan 'Yüksek Yoğunluklu Konut Alanı'na, Bostancı Mahallesi 715 ada 28 parselin bir kısmı ise 'Ticaret ve Konut Alanı'na alındı. Değişiklik, bu parsellerde ruhsatlı olarak yapılmış Zemin+6, Zemin+7 ve Zemin+12 katlı binaların mevcut haklarını korumak için yapıldı ve komisyon raporu oybirliğiyle kabul edildi. Bu binalarda oturanlar için yerleri artık plan üzerinde de konut ya da ticaret ve konut alanı sayılacak; Kozyatağı'ndaki parsel Turşucu Deresi nedeniyle taşkın önlemli yapılaşma alanında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Bostancı"
+    },
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    },
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Suadiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:78076637ce37",
+   "ozet": "Kadıköy'de İSKİ'ye ait 3139 ada 17 ve 53 parsellerin bir kısmını yeniden Kentsel Hizmet Alanı (İSKİ Sahası) yapan imar planı teklifi, meclis tarafından onaylanmadı ve dava süreci bitince değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi. Bu alanı Dini Tesis Alanı yapan 2017 plan değişikliğini iptal eden mahkeme kararı, Bölge İdare Mahkemesi'nin 30.10.2020 tarihli kararıyla kaldırıldığı için teklifin gerekçesi ortadan kalktı; karar oybirliğiyle alındı. Şimdilik parsellerde yeni bir plan değişikliği yok, Danıştay süreci tamamlandıktan sonra konu yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Göztepe"
+    },
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:25cc07e9be5e",
+   "ozet": "Kozyatağı Mahallesi 206 pafta 3291 ada 79 ve 80 parsellerin önündeki yaklaşık 450 m²'lik çıkmaz yol kaldırılarak T1 Ticaret Alanı'na alındı ve bu yol iki parselle birleştirilecek; böylece yaklaşık 930 m²'lik ek inşaat alanı doğuyor. Meclis, birleştirilen parsellerde toplam 800m² alanlı, en fazla 3 kat bahçeli bir kreş yapılıp ilçe belediyesine teslim edilmeden ticari birimlere iskân verilmemesi şartıyla planı oybirliğiyle kabul etti. Bu yol artık kullanılmayacak, parseller ticari yapılaşmaya açılacak ve mahalleye bir kreş kazandırılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bb26ac1eda94",
+   "ozet": "Kozyatağı Mahallesi'nde İSKİ'ye ait 3139 ada 17 ve 53 parsellerde imar planı değişti: 1926'dan beri hizmet veren ve korunması gereken kültür varlığı olarak tescil edilen Kayışdağı Suyu deposunun bulunduğu 17 parseldeki İbadet Yeri Alanı kaldırılarak İSKİ Hizmet Alanı'na alındı, ibadet yeri alanı ise 53 parselin bir kısmına taşındı. Karar oyçokluğuyla alındı. Tarihi su deposu korunacak, yapılacak cami gibi ibadet yeri ise komşu 53 parselde yer alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8e839c3bee76",
+   "ozet": "Kozyatağı Mahallesi'nde İSKİ'ye ait 3139 ada 17 ve 53 parsellerin yaklaşık 900 m²'lik kısmını Dini Tesisler Alanı (cami yeri) ve Kentsel Hizmet Alanı yapan 24.07.2017 onaylı imar planı değişikliğine İSKİ ve Kadıköy Belediyesi'nin yaptığı itirazlar reddedildi. Karar, CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Böylece bu parsellerde ibadet yeri yapılmasının önü açık kalıyor; yapının kat yüksekliği gibi koşulları çevredeki yapılara göre onaylanacak projede belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d6f328547216",
+   "ozet": "Kadıköy Bostancı Mahallesi'nde 1123 ada 44 parselin akaryakıt istasyonu alanından \"Ticaret Alanı (H:15.50m) + Akaryakıt ve Servis İstasyon Alanı\" olarak değiştirilmesi teklifi kabul edilmedi; meclis mevcut plan şartlarının korunmasına karar verdi. Teklifin, alt ölçekli planı üst ölçekli plana uydurmak yerine tersini yaptığı ve daha önce benzer tekliflerin de uygun bulunmadığı belirtildi, karar oybirliğiyle alındı. Üzerinde akaryakıt istasyonu ve 5 katlı bir yapı bulunan 2.356,00 m² büyüklüğündeki parselde akaryakıt istasyonu kullanımı aynen sürecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Bostancı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:26857b67ced9",
+   "ozet": "Kadıköy'ün Kozyatağı Mahallesi'nde imar planında yol olarak gösterilen ve bir kısmı açık olan isimsiz yola \"Şehit Yılmaz Ercan Sokağı\" adı verildi. Başta \"Sur Sokağı\" adının değiştirilmesi istenmişti ancak mahallede bu adda bir yol olmadığı anlaşıldı; karar oybirliğiyle alındı. Bu yol üzerindeki binalar artık Şehit Yılmaz Ercan Sokağı adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6895cf2b99c1",
+   "ozet": "Kozyatağı Mahallesi'nde Korkut Sokak ile Hacı Muhtar Sokak'a bakan, belediyeye ait 589 m²'lik boş 3169 ada 104 parselde Necip Fazıl Kısakürek Kültür Merkezi yapılabilmesi için yapılaşma hakkı (KAKS) 1.50'den 2.07'ye çıkarıldı; alan sosyo-kültürel tesis alanı olarak kalıyor ve altına parsel sınırına kadar yer altı otoparkı yapılabilecek. Komisyonların \"Kamu kullanımı dışında kullanılamaz\" notunu ekleyerek hazırladığı rapor oybirliğiyle kabul edildi. Bu arsaya kütüphane, sinema, tiyatro, kreş, kurs, yurt gibi yalnızca halkın kullanacağı bir tesis yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2c44217ba90a",
+   "ozet": "Kozyatağı Mahallesi 171 pafta, 1441 ada, 28 parselde bulunan 7 katlı ruhsatlı binanın arsasını Yönetim Merkezleri alanından Yüksek Yoğunluklu Konut Alanı'na (en fazla 15 kat) almak için verilen nazım imar planı değişikliği teklifi reddedildi. Kadıköy Belediyesi ve meclis komisyonu, teklifin kamu hizmet alanını azalttığı ve nüfus yoğunluğunu artırdığı gerekçesiyle olumsuz görüş verdi; karar oybirliğiyle alındı. Bu parsel planda Yönetim Merkezleri alanı olarak kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5cccd20c519c",
+   "ozet": "Kozyatağı Mahallesi'nde PTT Eğitim Merkezi binasının bulunduğu 1452 ada 128 parselin Yönetim Merkezi Alanı olarak kalıp yapılanma koşullarının avan projeye bırakıldığı 17.03.2017 onaylı plan değişikliğine Kadıköy Belediyesi'nin yaptığı itiraz kabul edildi. Parsele, emsal 2.07 ile en çok 15 katı aşmayacak şekilde yapılaşma sınırı getiren plan notu eklendi ve karar CHP Grubunun muhalefetiyle oy çokluğuyla alındı. Böylece Şemsettin Günaltay Caddesi ile Kaya Sultan Sokağı arasındaki bu PTT parselinde yapılacak yeni binanın yoğunluğu belirsiz kalmayacak, sınırlı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d137d30aea86",
+   "ozet": "Kozyatağı Mahallesi'nde İSKİ'ye ait 3139 ada 17 ve 53 parselin yaklaşık 1000 m²'lik boş kısmı, Kentsel Hizmet Alanı'ndan (İSKİ Sahası) Dini Tesis Alanı'na alındı; İSKİ, parsellerde Kozyatağı Su Deposu ve Kozyatağı Vakıfsu Deposu bulunduğu için değişikliğe karşı çıkmıştı. Plan değişikliği komisyonun düzelttiği şekliyle, CHP Grubu'nun muhalefetiyle oy çokluğuyla kabul edildi. Bu alana mahalle için cami yapılabilecek; otopark ihtiyacının parsel içinde karşılanması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ff97f126b2a2",
+   "ozet": "Kadıköy Kozyatağı Mahallesi'nde 171 pafta 1441 ada 28 parseldeki 681,00 m²'lik, üzerinde 7 katlı bina bulunan arsanın \"Yönetim Merkezleri\" alanından \"Yüksek Yoğunluklu Konut Alanı\"na alınması teklifi karara bağlanmadı; binanın yapı ruhsatı ve yapı kullanma belgeleri ilçe belediyesinin görüşüyle gelince yeniden incelenmek üzere Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik parselin imar durumu değişmiyor, bina yönetim merkezi alanında kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9e0ce0288237",
+   "ozet": "Kozyatağı Mahallesi'nde Büyükşehir Belediyesi'ne ait 2.695,75 m² büyüklüğündeki 1315 ada 1 parsel ile çevresindeki tescil dışı alanın altına, üstteki park ve yol korunarak zeminaltı katlı otopark (KAD-37) yapılmasını sağlayan 26.09.2016 onanlı plan değişikliğine Kadıköy Belediyesi'nin yaptığı itiraz reddedildi. Kadıköy Belediyesi görüşünün alınmadığını, giriş-çıkışların belli olmadığını, ağaçların korunamayacağını ve trafik sorunu çıkabileceğini öne sürmüştü; karar CHP Grubunun muhalefetiyle oy çokluğuyla alındı. Parkın altına otopark yapılabilecek; giriş-çıkışlar ve ağaçların korunması sonradan hazırlanacak projede belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2c433fe1ea14",
+   "ozet": "Kozyatağı Mahallesi 1452 ada 128 parselde, PTT Eğitim Merkezi binasının bulunduğu 1.795,00 m²'lik alanın \"Yönetim Merkezi Alanı\" kullanımı korunarak plan notu eklendi; bina yerleşimi, çekme mesafeleri ve yüksekliği gibi yapılanma koşullarını Büyükşehir Belediyesi'nin onaylayacağı ön proje belirleyecek. Komisyonun \"uygulama yürürlükteki 1/1000 ölçekli Uygulama İmar Planı'ndan yön alınarak yapılabilir\" notu eklenmesiyle değiştirdiği teklif oybirliğiyle kabul edildi. PTT bu parseli yeni bir eğitim merkezi olarak düzenleyebilecek, ön cephede halkın kullanacağı bir PTT bürosu açılması öngörülüyor; yapı yoğunluğunda artış yok.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:07746934f115",
+   "ozet": "Kozyatağı Mahallesi 176 pafta 3145 ada 364, 365 ve 366 parsellere ait 18.10.2015 onaylı plan değişikliğine (ticaret alanı ile park alanının yer değiştirmesi) meclis üyelerinin yaptığı itiraz reddedildi. Bu planla 364 ve 365 parseller park ve yeşil alana, 366 parsel kısmen T1 Ticaret Alanı'na, kısmen 400 m² park ve yeşil alana ayrılmıştı; karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Plan değişikliği geçerli kalıyor; yeşil alanda kalan kısımlar bedelsiz olarak kamuya geçmeden bu parsellerde yapılaşma olamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bf2a0d691f41",
+   "ozet": "Kozyatağı Mahallesi'nde İSKİ'ye ait 3139 ada 17 ve 53 parselin 1000 m²'lik kısmının Kentsel Hizmet Alanı'ndan Dini Tesis Alanı'na (cami yeri) alınması teklifi bu toplantıda karara bağlanmadı; teklif, İSKİ ile görüşülüp uzlaşma sağlandıktan sonra yeniden ele alınmak üzere Planlama Müdürlüğü'ne geri gönderildi. İSKİ, bu parsellerde Kozyatağı Su Deposu ve Kozyatağı Vakıfsu Deposu bulunduğu için değişikliğe karşı çıkmıştı ve meclis komisyon raporunu oybirliğiyle kabul etti. Şimdilik parsellerde hiçbir şey değişmiyor, alan İSKİ hizmet alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1b206c01d50d",
+   "ozet": "Dudullu-Ataşehir-Bostancı Metro Hattı için hazırlanan imar planı notu değişikliğine ilişkin İSKİ Genel Müdürlüğü görüşü, konu 23.09.2016 tarih ve 1594 sayılı meclis kararıyla zaten karara bağlandığı için yeniden görüşülmeden Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Bu karar mahallede yeni bir değişiklik getirmiyor; metro güzergâhındaki parsellerle ilgili asıl karar daha önce verilmişti.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2ce569179e51",
+   "ozet": "Dudullu-Ataşehir-Bostancı Metro Hattı için kamulaştırılacak alanda kalan parsellerin sahipleri, bu kısmı belediyeye bedelsiz bırakırsa, kalan arsalarında bırakılan alanın inşaat hakkını da kullanabilecek; ancak toplam inşaat alanı hakkı %50'den fazla artırılamayacak. Plan notu değişikliği, Kozyatağı Mahallesi 635 ada 45 parseldeki 121,79 m²'lik kamulaştırma talebinden yola çıkılarak hazırlandı ve oybirliğiyle kabul edildi. Metro güzergâhında arsası kamulaştırmaya giren mülk sahipleri, para yerine inşaat hakkı alma yolunu seçebilecek; bu da metro çalışmalarını hızlandıracak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:67917bd63bd6",
+   "ozet": "İl Sağlık Müdürlüğü, Göztepe-Ataşehir-Ümraniye Metro Hattı'nın Kozyatağı Mahallesi'ndeki 620 ada 269 parselde, 96.839,00 m²'lik Erenköy Ruh ve Sinir Hastalıkları Eğitim ve Araştırma Hastanesi arazisinin altından geçmesine itiraz ederek hattın parsel dışına kaydırılmasını istedi; meclis bu itirazı oybirliğiyle reddetti. Gerekçe olarak, hat üstündeki alanlarda mevcut imar kararlarının geçerli olduğu ve parselin \"Sağlık Tesisi Alanı\" olarak kaldığı, ilgili kurumların görüşünün 1/1000 ölçekli plan ve proje aşamasında alınacağı belirtildi. Metro hattının güzergâhı değişmiyor, hastane arazisi de sağlık tesisi alanı olarak korunuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b72659345135",
+   "ozet": "Kadıköy'de İstanbul Büyükşehir Belediyesi'ne ait 2.695,75 m²'lik 1315 ada 1 parsel ile yanındaki tescil dışı alanda, üstteki park ve yaya yolu aynen korunarak altına zeminaltı katlı otopark yapılmasına imkân veren imar planı değişikliği kabul edildi. KAD-37 kodlu bu alan için yaklaşık 250 araçlık kapasite öngörülüyor ve karar oybirliğiyle alındı. Bugün park, çocuk bahçesi ve spor alanı olarak kullanılan yer üstte yine park olarak kalacak, altına bölgedeki park sorununu azaltacak otopark yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bd6b940661d7",
+   "ozet": "Kozyatağı Mahallesi'nde 171 pafta 1418 ada 176 ve 177 parsellerin arasından geçip 106 parsele ulaşım sağlayan 3 m'lik imar yolu, mahkeme ve Danıştay kararı doğrultusunda plandan kaldırıldı ve bu alan en fazla TAKS 0.35, KAKS 2.07 yapılanma koşullu Yüksek Yoğunluklu Konut Alanı'na katıldı. Büyükşehir Belediye Meclisi kararı oybirliğiyle aldı. Bu değişiklikle 176 ve 177 parsellerde inşaat alanı yaklaşık 100'er m² artarken, 106 parselin yola bağlantısı kalmıyor ve bu parsele araç ve yaya erişimi sağlanamayabilir.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5a7c6914701d",
+   "ozet": "Kozyatağı Mahallesi 169 pafta 635 ada 24, 49 ve 50 parseller arasından geçen 3.00 metrelik yol, mahkeme kararları doğrultusunda plandan kaldırıldı ve bu alan TAKS 0.35, KAKS 2.07, yüksekliği serbest Konut Alanı'na alındı. Ulaşım Planlama Müdürlüğü 50 parselin yolsuz kalacağı gerekçesiyle olumsuz görüş verse de İmar ve Bayındırlık Komisyonu raporu oybirliğiyle kabul edildi. Bu parsellerde artık yol yerine konut yapılabilecek; 50 parselin yola bağlantısı olmadığı için araç ve yaya erişimi sorunu doğabilir.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:13c546fa928f",
+   "ozet": "Kozyatağı Mahallesi'nde D-100 (E-5) karayolu kenarındaki 3145 ada 364, 365 ve 366 parsellerde ticaret alanı ile park alanının yerlerini değiştiren 1/5000 ölçekli plan değişikliği, komisyonun değiştirdiği haliyle kabul edildi; 366 parselde en az 400m² yeşil alan ayrılacak. 364 ve 365 parseller ile 366 parselin yeşil alanda kalan kısımları bedelsiz olarak kamuya geçmeden, yapı yüksekliği için İmar Müdürlüğü'nün ve Raylı Sistemler Müdürlüğü'nün görüşü alınmadan inşaat yapılamayacak. Karar CHP Grubu'nun karşı oyuyla oyçokluğuyla alındı; şu an taksi durağı, oto yıkama ve otopark olarak kullanılan bu arsalarda ticaret yapısı ve park yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8762b704cacc",
+   "ozet": "Kozyatağı Mahallesi 176 pafta 3145 ada 366 (eski 47) parselde park ve dinlenme alanında kalan 880 m²'lik kısmın T1 Ticaret Alanı'na alınması teklifi, plan kararlarına aykırı olduğu, yeşil alanı azalttığı ve inşaat alanını 1.821,60 m² artırarak trafiği yükselteceği gerekçesiyle reddedildi. Karar oybirliğiyle alındı. Parselin bu kısmı park alanı olarak kalıyor ve burada ticari yapılaşma artmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:95ca07a6240e",
+   "ozet": "Kozyatağı Mahallesi'nde 170 pafta 612 ada 22 parseldeki tescilli Kazasker Camii'nin bitişiğindeki terk edilmiş alanın İbadet Yeri (cami) alanından çıkarılıp park alanı yapılması teklifi kabul edilmedi; alan mevcut planda Taks:0,35 - Kaks:2,07 koşullarıyla cami alanı olarak kalacak. Karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Bu alana park yapılmayacak, cami alanı olarak kullanılmaya devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:81f4aa427d16",
+   "ozet": "Kadıköy Kozyatağı Mahallesi'nde 172 pafta, 3120 ada, 29 parseldeki 1037,45 m² büyüklüğündeki vakıf arsası için 1/1000 ölçekli uygulama imar planı onaylandı ve arsa TAKS:0.25, KAKS:2.07 yapılaşma şartlarıyla Yüksek Yoğunluklu Konut Alanı oldu. Komisyonun isteğiyle otopark için her 50 m² için bir araç şartını koyan 10 numaralı plan notu kaldırıldı, yerine Otopark Yönetmeliği'ne uyulacağı yazıldı; karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Bu arsaya konut yapılabilecek, yola terk edilecek kısımlar bedelsiz verilecek ve inşaattan önce zemin incelemesi yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5a164b8d4c08",
+   "ozet": "Kadıköy'ün Kozyatağı Mahallesi'nde 176 pafta 3145 ada 364, 365 ve 366 parsellerde, 366 parselin parkta kalan 540 m²'lik kısmını T1 Ticaret Alanı'na, 364 ve 365 parselleri ise ticaret alanından Park ve Dinlenme Alanı'na almak isteyen plan değişikliği teklifi, plan bütünlüğüne aykırı bulunduğu için reddedildi. Teklifin 880 m²'lik parkı 340 ve 660 m²'lik iki parçaya böldüğü ve bodrum katları emsal dışında tutarak inşaat alanını artırdığı belirtildi; karar oybirliğiyle alındı. Bu parsellerde mevcut plan geçerli kalıyor, park alanının yeri değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4c3759bf8c20",
+   "ozet": "Kozyatağı Mahallesi'nde 176 pafta 3145 ada 364, 365 ve 366 parsellerde, 366 parseldeki park alanının 540 m²'lik kısmının ticaret alanına, 364 ve 365 parsellerin ticaret alanından park alanına alınması teklifi reddedildi. Teklif yeşil alanı bölüp bütünlüğünü bozduğu ve bina yoğunluğunu artırdığı için plan ilkelerine aykırı bulundu; karar oybirliğiyle alındı. Parseller mevcut planlardaki ticaret ve park alanı durumuyla kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9924f68dbd4b",
+   "ozet": "Kadıköy Kozyatağı Mahallesi'nde İl Özel İdaresi'ne ait 7801 m2 büyüklüğündeki 172 pafta, 3120 ada 27 parselin Yönetim Merkezi Alanı'ndaki kısmı iptal edildi ve parselin tamamı en fazla 12.50 m yükseklikle İlköğretim Tesis Alanı'na alındı. Plan değişikliği Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu parsele okul yapılabilecek, ancak uygulamadan önce Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu kararı alınması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:00186611e440",
+   "ozet": "Kadıköy Kozyatağı Mahallesi 178 pafta 1424 ada 91 parselde, üzerinde Özel Central Hospital Hastanesi bulunan 4109 m²'lik arsa, kısmen konut ve kısmen sağlık tesisi alanından çıkarılıp en fazla 0.35 taban alanı oranıyla Özel Sağlık Tesisi Alanı'na alındı. Plana otoparkın parsel içinde karşılanması, acil girişi ile poliklinik girişinin ayrı yerlerden yapılması ve binanın hastane dışında kullanılamayıp ayrı dükkân bölümü olamayacağı şartları eklendi; karar oybirliğiyle alındı. Hastane çevresinde oturanlar için bu parselde konut yapılamayacak, yalnızca özel sağlık tesisi olarak kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7fe0d0481d9d",
+   "ozet": "Kozyatağı Mahallesi'nde Mehmet Çavuş Vakfı'na ait, içinde cami ve anıt ağaçlar bulunan 5.877 m2'lik 3119 ada 15 parselin park kısmının Günübirlik Rekreasyon Alanı'na alınması ve cami alanında yapılaşmanın 0.35'ten 0.50'ye çıkarılması teklifi kabul edilmedi. Meclis, parselde 22.03.2007 onanlı plandaki park ve dini tesis kullanımının aynen korunmasına oybirliğiyle karar verdi. Bu parseldeki park alanı yeşil alan olarak kalıyor, buraya restoran ya da kafe gibi yeni yapı yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4dea1daedbe9",
+   "ozet": "Kozyatağı Mahallesi 178/2 pafta 3170 ada 105 parsel, Konut Alanı'ndan çıkarılıp kısmen Yüksek Yoğunluklu Konut Alanı, kısmen Parklar ve Dinlenme Alanı yapıldı; konut kısmında yapılaşma oranları TAKS 0.35, KAKS 2.07 ve serbest yükseklik olarak kaldı. Plana \"Kamuya ayrılan kısımlar kamu eline geçmeden uygulama yapılamaz\" notu eklendi ve karar oybirliğiyle alındı. Bu parselde yapı ve nüfus yoğunluğu azalacak, park alanı artacak; parkın yeri kamuya geçmeden parselde inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Kozyatağı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

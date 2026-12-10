@@ -1,0 +1,279 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:2f92663c7968",
+   "ozet": "Şile'nin Çayırbaşı Mahallesi'nde 3 isimsiz imar yoluna ad verildi: 691 ada 12 parsel ile 691 ada 20 parsel arasındaki yol Çayıroğlu Sokağı, 691 ada 20 parsel ile 691 ada 25 parsel arasındaki yol Kosovalı Sokağı, 691 ada 23 parsel ile 895 ada 1 parsel arasındaki yol Gülseren Sokağı oldu. Karar oybirliğiyle alındı. Bu yollardaki binalar artık bu sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:ee9daba9025a",
+   "ozet": "Çayırbaşı Mahallesi'nde 691 ada 12 parselin önündeki yol dahil adı olmayan imar yollarına Çayıroğlu Sokak, Kosovalı Sokak ve Gülseren Sokak adlarının verilmesi kabul edildi. Karar oy birliğiyle alındı ve son onay için Büyükşehir Belediyesi'ne gönderilecek. Büyükşehir onaylarsa bu yollardaki binalar bu sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:57a09d45543c",
+   "ozet": "Şile'de Ağva, Şile Merkez, Çayırbaşı Mahallesi ve Ahmetli, Meşrutiyet, Çavuş ve Balibey mahallelerini kapsayan 1/1000 ölçekli uygulama imar planlarına, 3 kat ve üzeri konut yapılabilen parsellerde çatı dairesi yapılmasına izin veren plan notları eklenmesi teklifi, saçak ucundan 3 metre (mansard çatılarda 1.5 metre) içindeki alanın emsal dışı sayılmasını sağlayan cümle çıkarılarak kabul edildi. Karar oybirliğiyle alındı; ancak dayanağı olan 13.03.2025 tarihli 414 sayılı meclis kararının yürütmesi İstanbul 14. İdare Mahkemesi'nin 06.01.2026 tarihli kararıyla durdurulmuş olduğundan, bu mahallelerde çatı dairesi yapmayı düşünüyorsan uygulamaya geçmeden önce belediyeye danışman iyi olur.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Ahmetli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Meşrutiyet"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çavuş"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:841b31bcb91c",
+   "ozet": "Şile'nin Çayırbaşı Mahallesi'ndeki 6 adet isimsiz imar yoluna Yeşil Ova Sokağı, Yeşil Deniz Sokağı, Kurbancılar Sokağı, Çoban Yolu Sokağı, Yeşil Belde Sokağı ve Çuha Çiçeği Sokağı adları verildi. Karar oybirliğiyle alındı. Bu yollardaki binalar artık bu sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:97a5b4e38f43",
+   "ozet": "Şile Merkez, Ağva, Çayırbaşı ile Ahmetli, Meşrutiyet, Çavuş ve Balibey mahallelerini kapsayan imar planlarına, 3 kat ve üzeri konut yapılabilen parsellerde çatı arasına ayrı daire olarak oturulabilecek çatı dairesi yapılabileceğine dair kural eklendi. Çatı dairesinin mahya yüksekliği 4.50 m'yi geçemeyecek, bu dairelere asansörün hizmet etmesi zorunlu olacak; saçak ucundan yatayda 3 metrelik alan oturulmazsa emsal dışı sayılacak, diğer çatı altı alanlar ve çatı terasları emsale dahil olacak. Karar oy çokluğuyla alındı ve onay için İstanbul Büyükşehir Belediyesi'ne gönderilecek; bu mahallelerde bina yapan ya da yenileyenler çatı katını konut olarak kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Ahmetli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Meşrutiyet"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çavuş"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:36a9c19f2853",
+   "ozet": "Çayırbaşı Mahallesi II. Etap imar planına yapılan itirazlarda, 3 numaralı itirazdaki parsellerde park alanı kaldırılıp E: 1.00, en çok 3 kat konut alanı yapıldı; 5 numaralı itirazla 6306 sayılı Kanun kapsamında riskli bina olarak tespit edilen yapılar yıkılıp yeniden yapılırken eski ruhsattaki inşaat alanı ve kat adedinin korunabileceği plan notu eklendi, 1 numaralı itirazdaki parsellerde parkın konuta çevrilmesi ise reddedildi. Büyükşehir Belediye Meclisi kararı oybirliğiyle aldı. Riskli bir binada oturuyorsan yıkıp yeniden yaparken eski ruhsattaki hakkını koruyabilirsin, 3 numaralı itirazdaki parsellerde ise park yerine konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:080a3e92d74a",
+   "ozet": "Belediyeye ait Çayırbaşı Mahallesi 692 ada 2 parseldeki 1.022,33 m² büyüklüğündeki arsa, fosseptik tesisi yapılması için İSKİ Genel Müdürlüğü'ne yirmibeş yılı geçmemek üzere ücretsiz olarak tahsis edildi. Karar oybirliğiyle alındı. Bu arsaya mahallenin atık suyu için fosseptik tesisi kurulabilecek; arsa başka amaçla kullanılırsa tahsis iptal edilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:9feb0a6654d8",
+   "ozet": "Çayırbaşı Mahallesi II. Etap uygulama imar planına askı süresinde yapılan itirazlardan 0 ada 623 parsel ve 0 ada 766 parselin itirazları ile riskli binaların yıkılıp eski ruhsattaki inşaat alanı ve kat sayısıyla yeniden yapılabilmesini sağlayan plan notu eklenmesi kabul edildi; 658 ada 1 parsel ile 657 ada 1 ve 2 parsellerin itirazları plana aykırı bulunarak reddedildi, İSKİ'nin taşkın itirazı ise imar planının konusu olmadığı için değerlendirmeye alınmadı. Karar oybirliğiyle alındı. Kabul edilen parsellerde plan ek paftadaki gibi düzenlenecek, riskli binada oturanlar yeniden yapımda eski ruhsatlarındaki hakları koruyabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:831b0f05808a",
+   "ozet": "Çayırbaşı Mahallesi'nde 660 ada 1 parselin yanından geçen yol ile numaralama paftasında işaretli adsız imar yollarına Yeşil Ova Sokak, Yeşil Deniz Sokak, Kurbancılar Sokak, Çoban Yolu Sokak, Yeşil Belde Sokak ve Çuha Çiçeği Sokak adlarının verilmesi kabul edildi. Karar oybirliğiyle alındı ve son onay için İstanbul Büyükşehir Belediyesi'ne gönderilecek. Büyükşehir de onaylarsa bu yollardaki binalar yeni sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:de514bb4d576",
+   "ozet": "Çayırbaşı Mahallesi'nde 660 ada 1 parselin yanından geçen yol ile numarataj paftasında işaretli isimsiz imar yollarına Yeşil Ova Sokak, Yeşil Deniz Sokak, Kurbancılar Sokak, Çoban Yolu Sokak, Yeşil Belde Sokak ve Çuha Çiçeği Sokak adlarının verilmesi kabul edildi. Karar oybirliğiyle alındı. Sokak adlarını vermek İstanbul Büyükşehir Belediyesi'nin yetkisinde olduğu için karar onaya gönderilecek; onaylanırsa bu yollardaki binalar bu adlarla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:0a9cd66d17ab",
+   "ozet": "Çayırbaşı Mahallesi II. Etap Uygulama İmar Planı'na 22.01.2024-20.02.2024 askı süresinde yapılan 6 itirazdan 1, 3 ve 5 sayılı olanlar (5 sayılı itirazla riskli yapı tespiti yapılmış binaların yıkılıp yeniden yapılmasında eski ruhsattaki inşaat alanı ve kat adedine göre uygulama yapılmasını sağlayan plan notu eklenmesi dahil) ek bilgi paftasındaki düzenlemeyle kabul edildi, 2 ve 4 sayılı itirazlar plan kararlarına aykırı bulunarak reddedildi, İSKİ'nin 6 sayılı itirazı ise imar planının konusu olmadığı için değerlendirilmedi. Karar oybirliğiyle alındı. Plan bu değişikliklerle yeniden çizilecek; mahallede riskli binada oturuyorsan binan yeniden yapılırken eski ruhsatındaki inşaat alanı ve kat adedini koruyabileceksin.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ff5ae4a7485c",
+   "ozet": "Şile'nin Çayırbaşı Mahallesi'nde daha önce hiç uygulama imar planı olmayan 32.79 hektarlık alan için 3451 kişilik nüfus öngören 1/1000 ölçekli II. Etap Uygulama İmar Planı, değişikliklerle onaylandı: lise alanı Meslek Lisesi Alanı olacak, park alanındaki 0,04 oranı 0,03'e indi, T-1 ticaret alanında Emsal:1.20, TAKS 0.40 ve en çok 3 kat, akaryakıt istasyonu alanında Emsal:0.60 şartı getirildi ve dere alanı İSKİ görüşüne göre yeniden düzenlenecek. Plan ile üst ölçekli nazım planı arasındaki uyumsuzlukları gidermek için Şehir Planlama Müdürlüğü yeni bir 1/5000 ölçekli nazım plan değişikliği hazırlayacak ve karar oybirliğiyle alındı. Çayırbaşı'nda bu alanda arsası ya da evi olanlar için yapılaşma kuralları artık bu planla belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:22e59aae82b9",
+   "ozet": "Şile Merkez Nazım İmar Planı içindeki Çayırbaşı ve Balibey mahallelerini kapsayan yaklaşık 111 ha alanda 1/1000 ölçekli uygulama imar planını yapma yetkisi, Şile Belediyesi'nin isteğiyle yeniden Şile Belediyesi'ne verildi. Büyükşehir Belediyesi'nin topladığı kurum görüşleri de Şile Belediyesi'ne iletilecek ve karar oybirliğiyle alındı. Bu iki mahallede imar sorunları yaşayanların planı artık Şile Belediyesi hazırlayacak, böylece işlemlerin hızlanması bekleniyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3188db3f9446",
+   "ozet": "Şile'nin Çayırbaşı Mahallesi'nde Maliye Hazinesi'ne ait 248 parselin kuzeybatısındaki Emsal 0.30 Yençok 2 kat Gelişme Konut Alanı'nın ada kenarı yeniden çizildi ve bu alanın bir kısmı 12 metrelik yola alındı. Şile Belediyesi'nin itirazı üzerine hazırlanan bu plan değişikliği İstanbul Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Değişiklik, 248 parselin bulunduğu adada yolun ve konut alanının sınırını netleştirerek planın uygulanmasını kolaylaştıracak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c9ca1d6def4b",
+   "ozet": "Şile'nin Çayırbaşı Mahallesi'ndeki Kuzey Yıldızı Sokak, çevresindeki parsellere yoldan cephe sağlamak için turizm tesisi, orman, park, rekreasyon ve Melen isale hattı alanlarından çıkarılıp 7 m genişliğinde yol alanı olarak planlandı; Planlama Müdürlüğü yolun bağlantısız olduğu ve İSKİ'nin olumsuz görüşü bulunduğu gerekçesiyle karşı görüş bildirmişti. İmar ve Bayındırlık ile Turizm komisyonlarının teklifi ilçeden geldiği şekliyle uygun bulan raporu, CHP ve İYİ Parti grubunun muhalefetiyle oyçokluğuyla kabul edildi. Sokak boyundaki parsellere yol cephesi kazandırılarak yapı izni alınabilmesinin önü açılıyor, ancak yol alanına düşen kısımlar kamuya bedelsiz bırakılmadan bu parsellerde yapılaşma yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a7e33171ae54",
+   "ozet": "Şile'nin Çayırbaşı Mahallesi'ndeki 1/1000 ölçekli uygulama imar planında, daha önce reddedilen 38 numaralı itiraz kabul edildi; 634 ve 576 parseller ile 663 ada 8 parsel ve 711 ada 6 parseldeki düzenleme, 13.07.2018'de onaylanan 1/5000 ölçekli nazım imar planına uygun bulundu. Bu parsellerin 04/10/2018'de Şile Belediyesi'ne devredildiği bildirildi; karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Bu parsellerin çevresindeki planlama artık yeni nazım plana göre uygulanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:67c39beaab44",
+   "ozet": "Şile'nin Çayırbaşı Mahallesi'ndeki uygulama imar planına askı süresinde yapılan itirazlardan 3, 15, 17, 20, 35, 44, 42, 48, 19 ve 47 numaralılar Şile'den geldiği gibi, 4 ve 23 numaralılar 464, 465 ve 466 sayılı parsellerde yol, park gibi kamu alanları belediyeye bedelsiz geçmeden yapılaşmaya izin verilmemesi şartıyla, 16, 37 ve 46 numaralılar ise bilgi paftasına göre kabul edildi; diğer itirazlar reddedildi. Kabul edilenler arasında bazı imar yollarının kaldırılması ya da genişletilmesi, orman sınırına göre alanların yeniden çizilmesi, 0/211 parselin güneyine Belediye Hizmet Alanı ayrılması ve ticaret-konut alanları için bina cephesi ve derinliği en fazla 20 metre gibi yapı kuralları var. Karar Cumhuriyet Halk Partisi grubunun karşı oyuna rağmen oy çokluğuyla alındı; Çayırbaşı'nda arsası olanlar, yapılaşmada bu yeni plan kurallarına uymak zorunda olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3b63a6da35b8",
+   "ozet": "Şile'nin Çayırbaşı Mahallesi'nde imar planında yol olarak görünen 23 adet isimsiz yola ad verildi ve 2 adet yolun aksı uzatıldı. Yeni adlar ilçede başka bir yolla aynı değil ve karar oybirliğiyle alındı. Bu yollardaki binalar yeni sokak adlarıyla adres alacak; verilen adlar karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d80e2e9097f3",
+   "ozet": "Şile İlçesi Çayırbaşı Mahallesi'nde 663 ada 8 parsel, 711 ada 6 parselin bir kısmı ile 576, 634 ve 635 parsellere ilişkin plan değişikliği teklifine eklenmek üzere gönderilen Yeşil Alan ve Tesisler Yapım Müdürlüğü görüşü, plan teklifi meclis tarafından 10.07.2018 tarihli 13 nolu raporla zaten karara bağlandığı için ilgili müdürlüğe geri gönderildi. Karar oybirliğiyle alındı. Bu karar yalnızca bir yazışma işlemi olup mahallede doğrudan bir değişiklik getirmiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ef79959d7d9a",
+   "ozet": "Şile Çayırbaşı Mahallesi'nde konut alanındaki 663 ada 8 parsel ile 576 ve 634 parseller Belediye Hizmet Alanı'na alındı; buna karşılık 711 ada 6 parselin belediye hizmet alanı ve 12 metrelik yolda kalan kısmı Emsal 0,50, en çok 2 katlı Turizm Tesis Alanı'na çevrildi, 635 parsel ise plan dışında bırakıldı. Mukaddes Sokak üzerindeki 15 metrelik yol nazım plana işlendi, 711 ada 6 parselden geçen 12 metrelik yol kaldırıldı ve karar oyçokluğuyla alındı. Özel mülkiyetteki konut parselleri takasla bedelsiz kamuya geçecek, ancak belediye hizmet alanı yaklaşık 10.000 m²'den yaklaşık 8.000 m²'ye düşüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4170ac2a2782",
+   "ozet": "Şile'nin Çayırbaşı Mahallesi için hazırlanan 1/1000 ölçekli Uygulama İmar Planı (PinNo:UİP-24301) kabul edildi; plan, mahallenin nüfusunu 1/5000 ölçekli Nazım İmar Planı'ndaki 6193 kişi yerine 8138 kişiye göre düzenliyor. 1/5000 ölçekli Nazım İmar Planı ile farklılıklar için İBB Şehir Planlama Müdürlüğü yeni bir nazım plan teklifi hazırlayıp meclise sunacak ve karar oybirliğiyle alındı. Çayırbaşı'nda arsası ya da evi olanlar için bina yükseklikleri, çekme mesafeleri ve bodrum kat gibi yapılaşma kuralları bu yeni plana göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5b03035cd0e1",
+   "ozet": "Şile'nin Çayırbaşı Mahallesi'ndeki Kuvvet Sokağı'nın aksı, 670 ada 2 parselin önünden geçen ve imar planında yol olarak görünen kısmı kapsayacak şekilde uzatıldı. Karar oybirliğiyle alındı. Uzatılan bölümdeki binalar artık Kuvvet Sokağı adresiyle numara alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

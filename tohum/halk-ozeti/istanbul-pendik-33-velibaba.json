@@ -1,0 +1,43 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:55f138ba2602",
+   "ozet": "Pendik'in Yayalar Mahallesi'nde yeni açılan imar yoluna Şehit Yıldıray Biroglu Sokağı adı verildi, Velibaba Mahallesi'nde imar planında yol olarak bulunmayan Ihlamurlar Sokağı'nın adı ise kaldırıldı. Harita ile Kültür ve Sanat komisyonlarının ortak raporu ekli listedeki değişikliklerle oybirliğiyle kabul edildi; Yayalar Mahallesi'ndeki parka Şehit Hasan Genç Parkı adı verilmesi için ise parkı yapan Pendik Belediyesi'nin karar alması gerektiği bildirildi. Yeni sokaktaki binalar bu adla adres alacak, Ihlamurlar Sokağı adı ise adreslerden çıkacak.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Velibaba"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yayalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:84db5dd05b88",
+   "ozet": "Pendik Velibaba Mahallesi'nde fiilen yol olarak kullanılan eski Serin Sokak, yeni adıyla Tarihçe Sokak, imar planında kısmen İlköğretim Alanı, kısmen Otopark Alanı, kısmen Konut Alanı olarak görünüyordu; sokakta oturanların talebiyle bu kullanımlar kaldırılıp sokak yeniden Yol Alanı'na alındı. Değişiklik Ulaşım Planlama Müdürlüğü'nün olumlu görüşüyle hazırlandı ve oyçokluğuyla kabul edildi. Okula giriş çıkışın ve Gürkan Sokak'taki camiye ulaşımın sağlandığı bu sokak planda da resmen yol olarak kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Velibaba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:64200eb7ff1c",
+   "ozet": "Pendik'te Dolayoba 8282 ada 1 ve 2 parseller ile kuzeylerindeki 7 m'lik yol alanının konut alanı ve orta öğretim tesis alanı olarak yeniden düzenlenmesine dair meclisin 13.01.2011 tarihli kararı, teklifin yalnız 2 parseli değil 1 ve 2 parselleri ile yolu kapsadığı için düzeltildi; 2 parselin konut kısmında yapılaşma E=1,75 olacak, yükseklik mania kriterlerini aşmamak koşuluyla serbest. Protokole göre Dolayoba Mahallesi 3738 parsele 24 derslikli okul ve spor salonu, Velibaba Mahallesi 8528 ada 1 parsele 40 derslikli okul ve spor salonu, 8282 ada 2 parseldeki yeni alana 16 derslikli okul yapılacak ve karar oybirliğiyle alındı. Okullar inşaat başladıktan en geç 12 ay içinde bitecek, bu alandaki konut ve ticaret binalarına oturma izni ancak okullar tamamlandıktan sonra verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Velibaba"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

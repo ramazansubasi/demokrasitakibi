@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:7b74575fecc5",
+   "ozet": "Şile'nin Çelebi Mahallesi'ndeki 1/1000 ölçekli uygulama imar planına yapılan itirazlarla ilgili Şile Belediyesi'nin teklifi onaylanmadı; tarım alanı olarak ayrılmış yaklaşık 26 ha'lık bölümün konut alanına çevrilmesi üst ölçekli 1/5000 nazım imar planını etkilediği için dosya, önce 1/5000 ölçekli nazım imar planı hazırlanması amacıyla ilgili müdürlüğe geri gönderildi. Karar oybirliğiyle alındı. Çelebi Mahallesi'nde itiraz edilen yol, konut ve tarım alanı değişiklikleri şimdilik yürürlüğe girmiyor, yeni nazım imar planı yapıldıktan sonra yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çelebi"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

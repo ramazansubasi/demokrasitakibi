@@ -1,0 +1,50 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:8178ffe21a3a",
+   "ozet": "Şile'nin Değirmençayırı Mahallesi'nde 9 adet isimsiz imar yoluna Gökkaya, Dinçerler, Duraklı, Sevgi Çiçeği, Sancaklı, Yiğitler, Magıf, Esenyel ve Serintepe sokakları adı verildi; Ziyapaşa Sokağı'nın güzergâhı 1761 ada 71 parselde bitecek şekilde değiştirildi, Bezirhane Sokağı ise 1715 ada 16 parsele kadar uzatıldı. Karar oybirliğiyle alındı. Bu yollardaki binalar yeni sokak adlarıyla adres alacak, Ziyapaşa ve Bezirhane sokaklarında oturanların adres bilgileri güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Değirmençayırı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:436c52b0f2cf",
+   "ozet": "Şile'nin Değirmençayırı Mahallesi'nde adı olmayan 8 imar yoluna Bulutoğulları Sokağı, Erginler Sokağı, Çıraklar Sokağı, Çakırlar Sokağı, Dağcı Sokağı, Yıldızlı Sokağı, Keşgek Deresi Sokağı ve Yamanlar Sokağı adları verildi. Karar oybirliğiyle alındı. Bu yollardaki binalar artık bu sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Değirmençayırı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:b553fd8e5fce",
+   "ozet": "Değirmençayırı Mahallesi'nde 1715 ada 13 parselin yanından geçenler başta olmak üzere adı olmayan imar yollarına Gökkaya, Dinçerler, Duraklı, Sevgi Çiçeği, Sancaklı, Yiğit Erdem, Magıf, Esenyel ve Serintepe sokak adları verildi; Ziyapaşa Sokak'ın güzergâhı imar planına göre düzeltildi, Bezirhane Sokak ise uzatıldı. Karar oybirliğiyle alındı ve son onay için İstanbul Büyükşehir Belediyesi'ne gönderilecek. Büyükşehir onaylarsa bu yollardaki binalar yeni sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Değirmençayırı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:50dbd481db63",
+   "ozet": "Değirmençayırı Mahallesi'nde 1750 ada çevresindeki isimsiz imar yollarına Bulutoğulları, Erginler, Çıraklar, Çakırlar, Dağcı, Yıldızlı, Keşgek Deresi ve Yamanlar sokak adları verilmesi kabul edildi. Karar oybirliğiyle alındı ve son onay için İstanbul Büyükşehir Belediyesi'ne gönderilecek. Büyükşehir onaylarsa bu yollardaki binalar yeni sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Değirmençayırı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

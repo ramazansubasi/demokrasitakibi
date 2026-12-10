@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:a861a31109a1",
+   "ozet": "Şile'nin Ulupelit Mahallesi'nde isimsiz 19 adet yola ad verildi; ilçe belediyesinin \"Cici Sokağı\" önerisi \"Kardeş Sokağı\" olarak değiştirildi, diğer 18 adet yol ilçenin önerdiği adları aldı. Ayrıca 1 adet yolun güzergâhı değiştirildi, 7 adet yolun güzergâhı uzatıldı ve karar oybirliğiyle alındı. Bu yollardaki binalar artık yeni sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Ulupelit"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6aaf329498e7",
+   "ozet": "Şile'nin Ulupelit Köyü'nde 133 parselin bir bölümünde ayrılan İtfaiye Alanı'nın 103 parselin kuzeyindeki Ağaçlandırılacak Alan'a taşınması ve 133 parselin bu bölümünün Tarımsal Nitelikli Turizm Alanı'na alınması teklifi kabul edilmedi. Değişikliğin önce 1/5000 ölçekli nazım planda ele alınması gerektiği için yürürlükteki 1/1000 ölçekli plan aynen korundu ve karar oybirliğiyle alındı. Şimdilik 133 parseldeki itfaiye alanı yerinde kalıyor, 103 parselin kuzeyi ağaçlandırılacak alan olarak duruyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Ulupelit"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e477d83f614a",
+   "ozet": "Şile'deki Ulupelit Köyü Uygulama İmar Planı'na yapılan 10, 11 ve 18 numaralı itirazlarla 4, 369 ve 283 parsellerin bitişikteki 3, 1 ve 282 parsellerle birleştirilme şartının kaldırılması istendi, ancak Büyükşehir Meclisi bu parsellerin tek başına bina yapılabilecek biçimde olmadığı gerekçesiyle mevcut planı korudu. Karar oybirliğiyle alındı. Bu parsellerin sahipleri bina yapabilmek için yine bitişikteki parselle birleşmek zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Ulupelit"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

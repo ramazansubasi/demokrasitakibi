@@ -1,0 +1,384 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:5dbcb4a5cdcc",
+   "ozet": "Kartal'da E-5 (D-100) Karayolu'nun kuzeyinde Soğanlık Yeni, Yakacık Yeni, Gümüşpınar, Orta, Cumhuriyet, Hürriyet mahalleleri ile Yakacık Çarşı ve Uğur Mumcu mahallelerinin bir kısmını kapsayan yaklaşık 1020 hektarlık alan için yeni 1/5000 ölçekli Kartal E-5 Kuzeyi Nazım İmar Planı kabul edildi; plan, çok sayıda değişiklikle bütünlüğünü yitiren eski planların yerine geçiyor, okul, park gibi kamu alanlarını artırmayı, depreme dayanıklı yapılaşmayı ve sağlıksız konutların yenilenmesini teşvik etmeyi amaçlıyor. Karar, AK Parti, MHP ve BBP grubunun karşı oyuna rağmen oyçokluğuyla alındı. Bu mahallelerde oturuyorsan, binanın ve arsanın yeni plandaki kullanımı ve yapılaşma koşulları değişebilir; kentsel dönüşüm ve yeni bina yapımı bu plana göre yürüyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Kartal",
+     "mahalle": "Gümüşpınar"
+    },
+    {
+     "ilce": "Kartal",
+     "mahalle": "Hürriyet"
+    },
+    {
+     "ilce": "Kartal",
+     "mahalle": "Orta"
+    },
+    {
+     "ilce": "Kartal",
+     "mahalle": "Soğanlık Yeni"
+    },
+    {
+     "ilce": "Kartal",
+     "mahalle": "Uğur Mumcu"
+    },
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yakacık Yeni"
+    },
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yakacık Çarşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:576fdacd6056",
+   "ozet": "Eğitim (Tuğlacıbaşı) Mahallesi'nde Göztepe Prof Süleyman Yalçın Şehir Hastanesi'nin bitişiğindeki 1229 ada 78 parsel, idari hizmet alanından Sağlık Tesisi Alanı'na alındı; hastanenin bulunduğu 75 parselde ise yapılaşma koşulları KAKS:2.50 ve en çok 12 kat olarak yeniden düzenlendi. Plan değişikliği, hastanenin 2. faz inşaatının yapılabilmesi için İstanbul İl Sağlık Müdürlüğü'nün isteğiyle hazırlandı ve oybirliğiyle kabul edildi. Bugün otopark ve 1 katlı yapıların bulunduğu 78 parsele yeni hastane binaları yapılabilecek, parseldeki tescilli tarihi su terazisi ise korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3eee834d9a1d",
+   "ozet": "Kadıköy'de Eğitim (Tuğlacıbaşı) Mahallesi 143 pafta 1276 ada 53 parselin kuzeydoğusundaki 35,28 m²'lik kısım, AYEDAŞ'ın isteğiyle Konut Alanı'ndan Trafo Alanı'na alındı; parselin geri kalanı en çok 15 katlı Konut Alanı olarak kaldı. İmar planı değişikliği Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Parseldeki mevcut trafonun yeri elektrik dağıtım şirketine devredilebilecek ve bunun için kamulaştırma işlemleri sürdürülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:981e59390935",
+   "ozet": "Kadıköy Eğitim Mahallesi'ndeki 1,85 hektarlık Fikirtepe Höyüğü arkeolojik sit alanının koruma planında, Kadıköy Belediyesi'nin itirazı üzerine A ve B harfli alanları Yüksek Yoğunluklu Konut Alanı yapan (A alanlarında en fazla 15 kat) plan notu değişikliği Büyükşehir Meclisi'nde oybirliğiyle uygun görüldü. Koruma Bölge Kurulu bu değişikliği 08.11.2018 tarihli kararıyla uygun bulmamıştı; komisyon ise kurulun 01.11.2018 tarihli 5748 sayılı kararını esas aldı. Höyük çevresinde oturanlar için alanın konut mu yoksa arkeolojik sergi ve park alanı mı olacağı bu plan notlarına göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e85ead987a8e",
+   "ozet": "Kadıköy'de Hasanpaşa ve Eğitim mahallelerinin bir kısmını kapsayan Kurbağlıdere-Hasanpaşa Kentsel Sit Alanı için hazırlanan 1/1000 ölçekli koruma amaçlı uygulama imar planı, Kadıköy Belediyesi'nden geldiği şekliyle onaylandı ve karar oybirliğiyle alındı. Planda tescilli tarihi yapılar korunuyor, tescilli olmayan binalarda ise 1999 planından gelen yapılaşma hakları korunarak en fazla 2 kat izin veriliyor. Bu alanda binası olanlar yeni yapı ya da yenileme yaparken 2 kat sınırına ve koruma kurallarına uymak zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    },
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:58e2b6548902",
+   "ozet": "Kadıköy'deki Fikirtepe Höyüğü için 16.06.2017'de onaylanan 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı'na Kadıköy Belediyesi'nin yaptığı itiraz kabul edildi; A rumuzlu alanlar en çok 15 kat, TAKS 0.35 ve KAKS 2.07 ile Yüksek Yoğunluklu Konut Alanı oldu, B rumuzlu alanlarda ise Fikirtepe ve Çevresi imar planlarına göre uygulama yapılacak ve bu alanlar Arkeolojik Sergi ve Park Alanı olarak ayrılacak. Karar oybirliğiyle alındı. Höyük çevresinde inşaat hakkının nereye aktarılacağı belli olduğu için plan uygulanabilir hale geliyor; park alanında bilimsel kazı dışında hiçbir kazı yapılamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:57696bdb03de",
+   "ozet": "Eğitim Mahallesi'nde Marmara Üniversitesi yerleşkesinin bulunduğu 1229 ada 3 ve 83 parsellerin tamamı ile 2 ve 4 parsellerin bir kısmını kapsayan imar planına, 83 parseldeki Marmara Üniversitesi Teknoloji Geliştirme Bölgesi-1 alanında Bilim, Sanayi ve Teknoloji Bakanlığı'nın 14.07.2015 tarihinde onayladığı planların geçerli olduğunu belirten bir not eklendi. Kadıköy Belediyesi'nin bu itirazı, teknoloji bölgesindeki yaklaşık 6000 m² alana verilen inşaat hakkının 6000 m²'den 18000 m²'ye çıkmasını önlemek için yapılmıştı ve Büyükşehir Meclisi teklifi oybirliğiyle kabul etti. Böylece teknoloji bölgesinde Bakanlık planındaki daha düşük yapılaşma hakkı geçerli olacak, yerleşkenin geri kalanında üniversite alanı kuralları sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7a7d16194931",
+   "ozet": "Kadıköy'ün Eğitim Mahallesi'ndeki 1,85 hektarlık Fikirtepe Höyüğü için hazırlanan 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı, Koruma Bölge Kurulu'nun 30.03.2017 tarih 4424 sayılı kararındaki düzeltmelerle oybirliğiyle kabul edildi; plana göre A ve B rumuzlu alanlarda sahiplerin inşaat hakları başka yere aktarılacak ve bu alanlar Arkeolojik Sergi ve Park Alanı olacak, eğitim alanında bina yüksekliği en fazla 12,50 metre olacak. Höyük III. Derece arkeolojik sit alanı olduğu için buradan taş, toprak, kum alınamaz, moloz ya da çöp dökülemez; inşaat izninden önce müze uzmanları sondaj kazısı yapacak ve buluntu çıkarsa inşaat durdurulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:20ef015dd02a",
+   "ozet": "Kadıköy'de Hasanpaşa ve Eğitim mahallelerinin bir kısmını kapsayan Kurbağalıdere-Hasanpaşa Kentsel Sit Alanı Koruma Amaçlı Nazım İmar Planı'na, koruma kurulu müdürlüğünün itirazı kabul edildi ve plana eklenen \"Ahmet Rasim Sokak'ta kentsel sit alanına cephe veren parsellerde yeni yapı projeleri kurul görüşü alınmadan uygulanamaz\" notu kaldırıldı. Karar oybirliğiyle alındı. Ahmet Rasim Sokak'taki bu parsellerde yapılaşma için plandaki bu ek şart artık aranmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    },
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:668c5601fecc",
+   "ozet": "Kadıköy'deki Kurbağalıdere-Hasanpaşa Kentsel Sit Alanı koruma amaçlı planında konut alanı olarak ayrılan 450 adanın \"Ticaret+Konut Alanı\" yapılması için Kadıköy Belediyesi'nin yaptığı itiraz reddedildi. Alandaki 41 yapının 32'sinin konut olarak kullanıldığı ve çok sayıda tescilli bina bulunduğu için, tarihi konut dokusunun korunması gerekçe gösterildi; karar oybirliğiyle alındı. 450 ada konut alanı olarak kalıyor, buraya ticaret amaçlı yapı yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    },
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ac21ecbde1c5",
+   "ozet": "Eğitim Mahallesi'nde Marmara Üniversitesi Göztepe Yerleşkesi'nin bulunduğu 1229 ada 3 ve 83 parsellerin tamamı ile 2 ve 4 parsellerin bir kısmı, maxTAKS:0.35, KAKS:3.00 yapılanma koşullarıyla Üniversite Alanı olarak düzenlendi; tarihi hamam kalıntısının bulunduğu 1229 ada 4 parselde emsal değeri 0.85 olacak. Plan değişikliği İstanbul 5 Numaralı Kültür Varlıklarını Koruma Bölge Kurulu tarafından da uygun bulunmuştu ve meclis kararı oybirliğiyle aldı. Yerleşkede üniversite için daha fazla yapı yapılabilecek, otopark ihtiyacı yerleşkenin kendi içinde karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9c5e940e014c",
+   "ozet": "Kadıköy'de Hasanpaşa ve Eğitim mahallelerinin bir kısmını kapsayan Kurbağalıdere-Hasanpaşa Kentsel Sit Alanı'nın doğal sit kısmı çıkarıldıktan sonra kalan 4406 m²'lik bölümü için 1/5000 ölçekli koruma amaçlı nazım imar planı onaylandı. Plana, Ahmet Rasim Sokak'ta kentsel sit alanına cephe veren parsellerde Koruma Bölge Kurulu görüşü alınmadan uygulama yapılamayacağı notu eklendi ve karar oybirliğiyle alındı. Ahmet Rasim Sokak'ta bu parsellerde yeni bina yapılacaksa, cephe seçeneklerini içeren projenin önce Kurul'a sunulması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    },
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fa16a9f9e05a",
+   "ozet": "Kadıköy'ün Eğitim Mahallesi'nde, 1,85 hektarlık ve III. Derece arkeolojik sit alanı olan Fikirtepe Höyüğü için 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı kabul edildi; plan, İstanbul'un Neolitik Çağ'a uzanan en eski yerleşim izlerini koruyarak gelecek kuşaklara aktarmayı amaçlıyor. Karar oybirliğiyle alındı. Höyük, kentsel dönüşüm için riskli alan ilan edilen Fikirtepe bölgesinde konut alanı olarak planlanmıştı; artık bu alanda yapılacak işler bu koruma planına göre yürütülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0c810eaa0fbb",
+   "ozet": "Kadıköy Tuğlacıbaşı (Eğitim) Mahallesi'ndeki 1229 ada 75 parselde yapımı süren Göztepe Eğitim ve Araştırma Hastanesi için İl Sağlık Müdürlüğü'nün imar planına itirazı, \"Ulaşım Planlama Müdürlüğünden görüş alınmadan uygulama yapılamaz.\" notu eklenerek değiştirilip kabul edildi. Sağlık Müdürlüğü, inşaatı yüzde 35 ilerleyen hastane binasının Fahrettin Kerim Gökay Caddesi'nden 20 metre geri çekilmesinin mümkün olmadığını belirterek bu mesafenin 10 metre olmasını istemişti; karar oybirliğiyle alındı. Hastane yapımı sürecek, ancak uygulama için Ulaşım Planlama Müdürlüğü'nün onayı gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dfb6c44c19fc",
+   "ozet": "Kadıköy Eğitim Mahallesi'ndeki Marmara Üniversitesi Göztepe Yerleşkesi'nde, 1229 ada 3 ve 83 parsellerin tamamı ile 2 ve 4 parsellerin bir kısmı Yüksek Öğretim Tesisi Alanı'ndan TAKS:0.35, KAKS:3.00 yapılaşma koşullarıyla Üniversite Alanı'na alındı. Koruma Kurulu kararı gereği tarihi hamam kalıntısının bulunduğu 1229 ada 4 parselde emsal değeri 0,85 olarak sınırlandı ve karar oybirliğiyle kabul edildi. Üniversite yerleşkesinde depremde zarar görmüş eski binaların yıkılıp yeniden yapılması ve yeni eğitim binaları için yol açılıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f21f6a715f5e",
+   "ozet": "Kadıköy Tuğlacıbaşı (Eğitim) Mahallesi'nde Göztepe Eğitim ve Araştırma Hastanesi'nin bulunduğu 109705,96 m² büyüklüğündeki 1229 ada 75 parselde, sağlık tesisi alanı korunarak inşaat yoğunluğu (KAKS) 2.07'den 2.50'ye çıkarıldı. Komisyonun eklediği \"Yapı yüksekliği ile ilgili İBB İmar Müdürlüğünden uygun görüş alınmadan uygulama yapılamaz\" notuyla karar oybirliğiyle kabul edildi. Hastane alanında daha fazla bina alanı yapılabilecek; ancak 1/1000 ölçekli uygulama planı yapılmadan, zemin etüdü hazırlanmadan ve otopark ihtiyacı parsel içinde karşılanmadan inşaata başlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8393f71ff0fc",
+   "ozet": "Kadıköy'ün Eğitim Mahallesi'nde Kadıköy Belediyesi'ne ait 594 ada 24 ve 25 parsellerde (toplam 1519m2) yol alanı kaldırılarak bu yer Park Alanı yapıldı; alan \"Kadıköy Kompost Eğitim ve Uygulama Merkezi\" olarak da kullanılabilecek. Büyükşehir Planlama Müdürlüğü öncelikle 1/5000 ölçekli planın değişmesi gerektiğini belirtse de İmar ve Bayındırlık Komisyonu teklifi kamu yararı taşıdığı için uygun buldu ve Meclis oybirliğiyle kabul etti. Planlanan yol bu parsellerden geçmeyecek, yer mahalleye park ve solucanla kompost yapımının öğretildiği bir merkez olarak hizmet verebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a47be91fed07",
+   "ozet": "Kadıköy Eğitim (Tuğlacıbaşı) Mahallesi'nde 266 pafta 2179 ada 8 parselin plandaki park ve dinlenme alanında kalan kısmı da T1 Ticaret Alanı'na alındı; böylece 671.20m² büyüklüğündeki parselin tamamı ticaret alanı oldu. Parselde ruhsatlı bir bina bulunduğu ve değişiklik 14.06.2014 onaylı nazım imar planına uygun olduğu için karar oybirliğiyle kabul edildi. Mahallendeki bu parselde mevcut bina korunuyor, parselin bir kısmı artık park alanı olarak görünmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7e6532af7e40",
+   "ozet": "Kadıköy'de Hasanpaşa ve Eğitim mahallelerinin bir kısmını kapsayan Kurbağalıdere-Hasanpaşa Kentsel Sit Alanı'nın 4406 m²'lik (0,44 hektar) kısmı için 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı kabul edildi. Bu alan, 19.04.1994 tarihli koruma kurulu kararıyla kentsel sit alanı ilan edilmişti; dere çevresindeki doğal sit kısmı ayrı bir planla daha önce ele alınmıştı. Karar oybirliğiyle alındı ve bu alandaki yapılaşma artık tarihi dokuyu koruyan bu plana göre yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    },
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3d5499358364",
+   "ozet": "Kadıköy'de Hasanpaşa ve Eğitim mahallelerinin bir kısmını kapsayan 2,72 hektarlık Kurbağalıdere-Hasanpaşa 1. Derece Doğal Sit Alanı için koruma amaçlı 1/5000 ve 1/1000 ölçekli imar planları, Kurbağalıdere'nin dere ıslah projesiyle değişen güzergâhına göre güncellenerek oybirliğiyle kabul edildi. Planda park olarak ayrılan alan yeşil alan olacak, zemin üstünde hiçbir yapı yapılmayacak, yalnızca zemin altında 50 m²'yi geçmeyen tuvalet gibi birimler yapılabilecek. Dere çevresi yapılaşmaya kapalı, korunan yeşil alan olarak kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    },
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8f07d636be2e",
+   "ozet": "Kadıköy'de Eğitim (Tuğlacıbaşı) Mahallesi 266 pafta 2179 ada 8 parseldeki 671.20 m² arsanın kısmen T1 Ticaret Alanı, kısmen Park ve Dinlenme Alanı olan plandaki kullanımı tamamen T1 Ticaret Alanı'na çevrildi. Gerekçe, parselde 2002'de ruhsat ve 2005'te yapı kullanma izni almış, 2006 yılından beri Adliye Binası olarak kiralanan bodrum, zemin, asma ve 4 normal katlı binanın bulunması; Kadıköy Belediyesi daha önce yeşil alanı azalttığı için teklife karşı çıkmıştı. Karar oybirliğiyle alındı ve parseldeki mevcut binanın planda park alanında kalan kısmı artık ticaret alanı sayılacak, bu kısım park olarak kullanılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c536b040ac1c",
+   "ozet": "Kadıköy Eğitim Mahallesi'nde 143 pafta, 3057 ada 9, 10 ve 11 parseller arasında kalan ve 10 parsele giriş sağlamak için planlanan 3 metrelik imar yolu kaldırılarak bu alan Taks:0,35, Kaks:2,07, yüksekliği serbest konut alanına alındı; değişiklik İstanbul 3. İdare Mahkemesi kararı doğrultusunda hazırlandı ve Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Planlama Müdürlüğü ve Ulaşım Planlama Müdürlüğü, bu değişiklikle 10 parselin yola çıkışı olmadan kalacağını belirterek teklife olumsuz görüş vermişti, ancak İmar ve Bayındırlık Komisyonu teklifi uygun buldu. Bu parsellerde oturanlar için 3 metrelik yol planı kalkıyor, yolun yeri konut alanına katılıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b451de3da181",
+   "ozet": "Kadıköy Eğitim (Tuğlacıbaşı) Mahallesi 266 pafta 2179 ada 8 parselin bir kısmının Park ve Dinlenme Alanı'ndan T1 Ticaret Alanı'na alınması teklifi hakkında karar verilmedi; teklif kurum görüşlerine göre yeniden değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi. Parselde 2006 yılından beri adliye binası olarak kullanılan bir yapı var ve Kadıköy Belediyesi yeşil alanı azalttığı için teklife karşı çıktı. Karar oybirliğiyle alındı, şimdilik plan değişmiyor ve parselin bir kısmı park alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1b8c95afa935",
+   "ozet": "Kadıköy Eğitim (Tuğlacıbaşı) Mahallesi'nde 2006 yılından beri Adliye Binası olarak kullanılan 2179 ada 8 parselin kısmen park ve dinlenme alanında kalan bölümünün de T1 Ticaret Alanı'na alınması teklifi karara bağlanmadı; parselde ruhsatlı ve iskân izni alınmış bina bulunduğu için teklif Kadıköy Belediyesi'nin yeniden değerlendirmesi amacıyla ilgili müdürlüğe geri gönderildi. Karar oybirliğiyle alındı. Şimdilik parselin plandaki durumu değişmiyor, yeşil alan olarak görünen kısım park ve dinlenme alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dd68e5e13cd3",
+   "ozet": "Kadıköy Tuğlacıbaşı Mahallesi'nde 266 pafta 2179 ada 8 parseldeki, 2006 yılından beri Adliye Binası olarak kullanılan 17 bağımsız bölümlü binanın arsasında park alanında kalan kısmın da T1 Ticaret Alanı'na alınması teklifi bu toplantıda karara bağlanmadı. Parselde ruhsatlı ve iskânlı bina bulunduğu için ilgili kurumlardan ve Kadıköy Belediyesi'nden yeniden görüş alınması amacıyla teklif Planlama Müdürlüğü'ne geri gönderildi; karar oybirliğiyle alındı. Şimdilik bir değişiklik yok, parsel kısmen ticaret kısmen park alanı olarak kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a9f9de0fe5a8",
+   "ozet": "Kadıköy Eğitim Mahallesi'nde Marmara Üniversitesi Göztepe Yerleşkesi'nin bulunduğu 1229 ada 3 ve 83 parsellerin tamamı ile 2 ve 4 parsellerin bir kısmında, üniversite alanı kullanımı korunarak yapılaşma şartı TAKS:0.35, hmax:15.50 m'den TAKS:0.35, KAKS:3.00'e çıkarıldı; yaklaşık 147.500 m² alanda inşaat hakkı 258125 m²'den 442500 m²'ye yükseliyor. Karar, \"1/1000 ölçekli plan yapılmadan uygulama yapılamaz\" notu eklenerek oybirliğiyle alındı. Yerleşkede daha fazla bina yapılabilecek, ancak inşaat için önce 1/1000 ölçekli uygulama planının onaylanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7fc91ee6028f",
+   "ozet": "Kadıköy Eğitim Mahallesi'nde 3063 ada 22 parselin (eski 3061 ada 3 parsel) Fikirtepe Höyüğü 3. derece arkeolojik sit alanından çıkarılıp kentsel dönüşüm alanına alınması için yapılan itiraz reddedildi; çünkü sit sınırını belirleme yetkisi Büyükşehir Belediyesi'nde değil, Kültür Varlıklarını Koruma Bölge Kurulu'nda. Karar oybirliğiyle alındı. Bu parsel sit alanında kalmaya devam ediyor ve höyük çevresi için koruma amaçlı imar planı çalışması sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ff9a50a08a78",
+   "ozet": "Üsküdar'ın Boğaziçi gerigörünüm ve etkilenme bölgesi için hazırlanan 1/1000 ölçekli koruma amaçlı revizyon uygulama imar planı değişikliklerle kabul edildi: 16, 18, 20, 22, 23, 24 ve 25 numaralı maddelerdeki alanlar 1/5000 ölçekli plana uydurulacak, plan notlarındaki 18. madde iptal edildi. Ticaret alanlarında kat sayısı artırılmadan her kata en fazla 50 cm ek yükseklik verilebilecek, okul, sağlık gibi sosyal tesis alanlarında bina en fazla 4 kat olacak ve buralar yalnızca kamu kullanımına ayrılacak; karar oybirliğiyle alındı. Bu bölgede yapılaşma kuralları yeni plana göre belirlenecek, ancak bölge sit alanı olduğu için planın son onayı Çevre ve Şehircilik Bakanlığı'nda.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2f4211acb8e9",
+   "ozet": "Üsküdar'daki Boğaziçi geri görünüm ve etkilenme bölgesi için hazırlanan 1/1000 ölçekli Koruma Amaçlı Revizyon Uygulama İmar Planı teklifi onaylanmadı; teklifte 1/5000 ölçekli üst planla uyuşmayan maddeler bulunduğu için önce 1/5000 ölçekli planda düzenleme yapılması amacıyla Şehir Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Bu bölgede şimdilik yeni uygulama planı yürürlüğe girmiyor; üst plan düzeltilip meclise yeniden geldiğinde plan tekrar görüşülecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3a3413932d1b",
+   "ozet": "Kadıköy'deki Fikirtepe ve Çevresi Uygulama İmar Planı'na yapılan itiraz reddedildi: 3068 ada önündeki Murat Paşa Sokağı'nın 10 m yerine 12 m genişliğinde planlanması ve 3068 ada 19 parselin 1194 m² lik kısmının yeşil alan ve yol, kalanının konut olarak eski haline döndürülmesi istenmişti. Meclis, yol değişikliğinin plandaki yol düzenini bozacağı ve 19 parselin özel mülkiyette olduğu gerekçesiyle mevcut planı aynen korudu ve kararı oybirliğiyle aldı. Murat Paşa Sokağı planda 10 m genişlikte kalıyor, 19 parselin bir kısmı konut, bir kısmı yol alanı olarak kalmaya devam ediyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:32df574e50c4",
+   "ozet": "Kadıköy'de Hasanpaşa ve Eğitim mahallelerinin bir kısmını kapsayan, 19.04.1994 tarihinde I. derece doğal sit alanı ve kentsel sit alanı ilan edilen Kurbağalıdere-Hasanpaşa bölgesi için 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı kabul edildi. Komisyonun eklediği şartla bu alanda yapılacak günübirlik tesislerin toplam alanı 250 m²'yi aşamayacak ve karar oybirliğiyle alındı. Kurbağalıdere çevresindeki yapılaşma artık doğal ve tarihi dokuyu korumaya yönelik bu plana göre yürüyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    },
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2366cafc7016",
+   "ozet": "Kadıköy'ün Tuğlacıbaşı Mahallesi'nde, mahkeme kararıyla planı iptal edilip plansız kalan ve İl Özel İdaresi adına okul yeri olarak kayıtlı 588.14 m²'lik 143 pafta 3071 ada 11 parsel, en fazla 12.50 m yükseklik ve 0.35 taban alanı oranıyla İlköğretim Tesis Alanı'na alındı. Karar oybirliğiyle verildi. Bu parsele ilkokul yapılabilecek; otopark ihtiyacı parselin kendi içinde karşılanacak ve zemindeki kireçtaşı boşlukları nedeniyle inşaat öncesi zemin etüdü yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

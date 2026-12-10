@@ -1,0 +1,432 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:2d82b68c47cf",
+   "ozet": "Pendik Emirli Mahallesi'nde 48 parsel ve çevresinden geçen, yıllardır fiilen yol olarak kullanılan Şehiryolu Sokağı, imar planında 10 metre genişliğinde taşıt yolu olarak işlendi. Planlama birimi trafik güvenliği ve eksik izinler konusunda çekince bildirse de komisyon, fiili yolun plana işlenmesi gerekçesiyle teklifi ilçeden geldiği gibi kabul etti ve meclis kararı oybirliğiyle aldı. Sokağa komşu parsellerin yolda kalan küçük kısımları yola bırakılacak, Şehiryolu Sokağı planda resmi yol olarak yer alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Emirli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cf569d173ef4",
+   "ozet": "Pendik'te Kurna Mahallesi sınırlarında 2018'de plan dışına çıkarıldığı için yaklaşık 24 ha büyüklüğünde imar planı olmadan kalan alan için 1/5000 ölçekli ilave nazım imar planı kabul edildi; plan, 2B statüsüyle satılan yerleri alan 41 parsel sahibinin başvurusu üzerine hazırlandı. Karar oybirliğiyle alındı. Bu alanda arsası olanların yıllardır plansız kalan yerleri yeniden imar planına giriyor; kurum görüşlerinde Kurna Mahallesi'nde 3000 m² itfaiye alanı ayrılması da istenmişti.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ballıca"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Emirli"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurna"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurtdoğmuş"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yenişehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:557d3b0ed84c",
+   "ozet": "Pendik'in Ballıca Mahallesi'nde 614 parselin yaklaşık 600 m²'lik kısmı ile 612 parselin yaklaşık 5000 m²'lik kısmı Park Alanı'na alındı, karşılığında 612 parselin kuzeydoğusunda parkta kalan ve içinde yapılar bulunan yaklaşık 5600 m²'lik tapusuz alan 2 kat (6.50 m.) yükseklik sınırlı Gelişme Konut Alanı yapıldı. Büyükşehir Belediye Meclisi planı ilçeden geldiği şekliyle oybirliğiyle onayladı; bu değişiklikle toplam inşaat alanı 620 m²'den 560 m²'ye iniyor. Park ile konut alanının yeri değişse de büyüklükleri aynı kalıyor, ancak yeni park alanları 10 metrelik bir taşıt yoluyla bölünmüş olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ballıca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d0703ccdf1b3",
+   "ozet": "Pendik Emirli Mahallesi'ndeki 3637.00 m² büyüklüğündeki 1063 parselin uygulama imar planındaki \"Günübirlik Tesis Alanı\" kullanımı iptal edildi ve parsel \"Tarımsal Niteliği Korunacak Alan\" yapıldı. Değişiklik, İl Tarım ve Orman Müdürlüğü'nün görüşüyle 18.04.2025'te onaylanan nazım plan değişikliğine uyum için yapıldı ve Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu parselde artık çay bahçesi, kır lokantası gibi günübirlik tesisler yapılamayacak, yalnızca tarımsal amaçlı yapılara izin verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Emirli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6ba095ecefd9",
+   "ozet": "Pendik'te 18 ayrı 1/1000 ölçekli uygulama imar planına çatı daireleriyle ilgili yeni hükümler eklendi: konut yapılabilen parsellerde, mahya yüksekliği 4.50 m'yi geçmeyen iki eğimli çatıyla, bağımsız bölüm olarak oturulabilen çatı dairesi yapılabilecek ve bu dairelere asansörün hizmet etmesi zorunlu olacak. Pendik Belediye Meclisi'nin 10.07.2025 tarihli teklifi, Büyükşehir Meclisi'nin 13.03.2025 tarihli 414 sayılı kararına uygun bulunarak oybirliğiyle kabul edildi. Bu mahallelerde konut parselinde bina yapan ya da kentsel dönüşüme giren sen, çatı katını ayrı daire olarak yaptırıp kullanabileceksin.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ahmet Yesevi"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ballıca"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Emirli"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ertuğrul Gazi"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Güllü Bağlar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Güzelyalı"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kavakpınar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurna"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurtdoğmuş"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Velibaba"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yayalar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yenişehir"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Çamlık"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Çınardere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:19da4f5a17c7",
+   "ozet": "Pendik'te yürürlükteki 18 adet uygulama imar planına, kat yüksekliğinin 3 metre esas alınacağı ve emsal değeri, inşaat alanı, imar yönetmeliğindeki kat yükseklikleri ile havaalanı mania planı sınırlarını aşmamak şartıyla her kata 50 cm eklenebileceği plan notu eklendi; Pendik Merkez Uygulama İmar Planı'ndaki 35 cm'ye kadar döşeme kalınlığının kat yüksekliğine sayılmayacağı hükmü kaldırıldı. Büyükşehir planlama birimleri teklifin üst ölçekli planlara aykırı olduğunu ve güneş, ışık ve havalanmayı olumsuz etkileyebileceğini belirtse de meclis teklifi ilçeden geldiği şekliyle oybirliğiyle kabul etti. Bu planların geçerli olduğu Çınardere, Yayalar, Velibaba, Ertuğrul Gazi, Yenişehir, Çamlık, Güllü Bağlar, Güzelyalı, Fatih, Ahmet Yesevi, Kavakpınar, Ballıca, Emirli, Kurna ve Kurtdoğmuş mahallelerinde yeni yapılacak binalarda katlar daha yüksek olabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ahmet Yesevi"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ballıca"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Emirli"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ertuğrul Gazi"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Güllü Bağlar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Güzelyalı"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kavakpınar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurna"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurtdoğmuş"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Velibaba"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yayalar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yenişehir"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Çamlık"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Çınardere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:90b740a23ee6",
+   "ozet": "Pendik Kurna Mahallesi'nde Hazine'ye ait ve Türkiye Maarif Vakfı'na 30 yıl süreyle verilen 11490 ada 1 parselde, yaklaşık 6015 m²'lik Belediye Hizmet Alanı, 355 m²'lik karayolu koruma kuşağı ve yaklaşık 1807 m²'lik yol alanı iptal edilerek toplam yaklaşık 8177 m²'lik alan Taks:0.40, Emsal:0.40, en çok 12.50 metre yükseklikle Resmi Kurum Alanı yapıldı. Meclis, plandaki \"(Türkiye Maarif Vakfı)\" ifadelerini çıkararak değişikliği oybirliğiyle kabul etti. Şu an boş ve kısmen ağaçlık olan bu parsele eğitim hizmetleri için depo olarak kullanılacak bir kamu binası yapılabilecek; otopark parselin içinde karşılanacak ve kavşakta giriş-çıkış cebi düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e2a5c25eeedc",
+   "ozet": "Pendik Kurna Mahallesi'ndeki 11490 ada 1 parselde belediye hizmet alanı, kavşak düzenleme alanı ve yolun bir kısmı iptal edilerek yaklaşık 8146 m²'lik alan Taks:0.40, Emsal:0.40 ve Yençok:12.50 koşullarıyla Kamu Hizmet Alanı yapıldı. Maliye Hazinesi'ne ait parsel, eğitim hizmetlerinde kullanılacak depo için 30 yıl süreyle Türkiye Maarif Vakfı'na verilmişti ve teklif meclisçe oybirliğiyle kabul edildi. Şu an boş olan bu arsaya Türkiye Maarif Vakfı'nın kamu hizmet binası yapılabilecek; içme suyu koruma alanı kuralları burada da geçerli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b6576ddcd109",
+   "ozet": "Ballıca Mahallesi'nde 612 ve 614 parsellerin bir kısmını kapsayan yaklaşık 6062 m² konut alanı \"Park ve Yeşil Alanlar\"a alındı, Sokullu Caddesi'nin güneyindeki yaklaşık 6099 m² park alanı ise 25 kişi/ha yoğunluklu \"Gelişme Konut Alanı\" yapıldı; yani park ile konut alanının yeri değiştirildi. Komisyon, değişikliğin konut yoğunluğunu azalttığı gerekçesiyle olumlu görüş verdi ve karar oybirliğiyle kabul edildi. Mevcut yapıların bulunduğu eski park alanı konut alanına dönerken, şu an boş olan parsellerde yeni park alanı ayrılmış olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ballıca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f36f25fefd8c",
+   "ozet": "Pendik Ballıca Mahallesi'ndeki 0 ada 166 parselde, alanı korunarak cami alanının yaklaşık 50 m²'lik kısmı fiili duruma göre düzenlendi; ayrıca yaklaşık 630 m²'lik konut alanı kaldırılarak parsel içinde 5 metre genişliğinde çıkmaz yaya yolu planlandı. Belediye birimleri yolun dar olduğu ve yönetmeliğe uymadığı yönünde görüş bildirse de İmar ve Bayındırlık Komisyonu fiili kullanımdaki bölünmeyi sağlamak için uygun buldu ve rapor oybirliğiyle kabul edildi. Parselin hissedarları arsayı kendi aralarında bölebilecek ve oluşacak yeni parseller bu yaya yolundan giriş alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ballıca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9456e6451548",
+   "ozet": "Emirli Mahallesi 7 pafta 1063 parsel, 3637 m² büyüklüğündeki boş arsa, nazım imar planında Günübirlik Tesis Alanı'ndan Tarımsal Niteliği Korunacak Alan'a alındı. İl Tarım ve Orman Müdürlüğü, parselin tarım toprağı olduğunu bildiren görüşünün önceki planda dikkate alınmadığını tespit ettiği için bu düzeltme yapıldı ve karar oybirliğiyle kabul edildi. Bu parselde artık çay bahçesi, kır lokantası ya da piknik alanı gibi günübirlik tesisler yapılamayacak, yalnızca tarımsal amaçlı kullanım mümkün olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Emirli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0c9ff94eb2d9",
+   "ozet": "Pendik'te Kurna Mahallesi sınırları içinde, 2018'deki plan değişikliğiyle plan dışına çıkarılıp plansız kalan yaklaşık 24 ha'lık alan için hazırlanan nazım imar planı teklifi meclise geldi; teklif alanın bir kısmını Belediye Hizmet Alanı, geri kalanını 25 kişi/ha yoğunluklu Konut Alanı yapmayı öneriyordu. Meclis teklifi onaylamadı, mülkiyet durumu dikkate alınarak yeniden değerlendirilmek üzere oybirliğiyle Planlama Müdürlüğü'ne geri gönderdi. Bu alanda arsası olanlar için şimdilik bir imar planı yok, alan plansız kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dbe8ddfe63ca",
+   "ozet": "Pendik Yenişehir (Kurtköy) Mahallesi'nde ağaçlık koruluk içinde kalan 5698,90 m²'lik 9943 ada 3 parsel ticaret alanından park alanına alındı; buna karşılık park alanındaki 4012 ada 17 parselin 3.394,00 m²'lik kısmı akaryakıt ve servis istasyonu alanına, Çamlık Mahallesi'nde 833 parsel yanındaki tapusuz alanın 2.304,90 m²'lik kısmı ticaret alanına, 269,00 m²'lik kısmı trafo alanına çevrildi. Büyükşehir'in kendi planlama birimlerinin olumsuz görüşüne rağmen komisyon raporu CHP ve İYİ Parti grubunun muhalefetiyle oyçokluğuyla kabul edildi. Kurtköy'deki 4012 ada 17 parselde park yerine akaryakıt istasyonu yapılabilecek, istasyonda araç yıkama ve yağlama yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yenişehir"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Çamlık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:de8627f75ba1",
+   "ozet": "Pendik'te Yenişehir (Kurtköy) Mahallesi'ndeki 5698,90 m²'lik 9943 ada 3 parsel ticaret alanından çıkarılıp park ve yeşil alana alındı; buna karşılık aynı mahalledeki parkta kalan 4012 ada 17 parselin 3.394 m²'lik kısmı akaryakıt ve servis istasyonu alanına, Çamlık Mahallesi'nde 833 parselin yanındaki parkta kalan 2.304,90m2'lik alan ise ticaret alanına çevrildi. Belediyenin ilgili iki müdürlüğü park alanının eşdeğer yerde ayrılmadığı gerekçesiyle olumsuz görüş verse de karar, CHP ve İYİ Parti grubunun karşı oyuna rağmen oy çokluğuyla kabul edildi. Ağaçlık koruluktaki parsel park olarak kalacak, ancak 4012 ada 17 parseldeki parkın bir kısmına akaryakıt istasyonu, Çamlık'taki parka da ticari bina yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yenişehir"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Çamlık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:eb7d962ee05b",
+   "ozet": "Tuzla-Pendik ilçe sınırındaki Tepeören Mevkii'nde Sokak Hayvanları Barınağı için ayrılan alan 679.998,22 m²'den 203.000,00 m²'ye düşürüldü; bu kısım Sokak Hayvanları Bakımevi Tesis Alanı olarak planlanırken geri kalan orman alanlarına Devlet Ormanı işareti veriliyor. Plan notlarına barınak alanının \"Tahsis amacı dışında kullanılamaz\" ifadesi eklendi ve karar oybirliğiyle alındı. Barınak daha küçük bir alanda sürecek, kalan ormanlık alan korunacak; 6292 sayılı Kanun ile kişilere satılmış parseller Tarımsal Niteliği Korunacak Alan olarak kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0f35e731981d",
+   "ozet": "Pendik'te Ballıca, Emirli, Kurna ve Kurtdoğmuş mahallelerinin 1/1000 ölçekli uygulama imar planına askı süresince yapılan itirazlar, Pendik Belediye Meclisi'nin uygun bulduğu şekliyle kabul edildi; yol düzeltmeleri, Ayedaş trafo alanları, Kurtdoğmuş Cami önündeki yolun yeniden açılması ve Köy Konağı Projesi alanı plana işlenecek. Kısmen koruma alanı kısmen konut alanı olan parsellerde yeni yapının yalnızca konut kısmına yapılmasını sağlayan plan notu da eklendi; 1, 2, 6, 9, 10, 11, 14 ve 15 numaralı maddeler için ise Büyükşehir ayrıca 1/5000 ölçekli plan değişikliği hazırlayıp meclise getirecek. Karar oybirliğiyle alındı ve itirazı kabul edilen bu dört mahalledeki parsel sahiplerinin imar durumu yeni plana göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ballıca"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Emirli"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurna"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurtdoğmuş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e9333fe27aaf",
+   "ozet": "Pendik'te Ballıca, Emirli, Kurna ve Kurtdoğmuş mahallelerini kapsayan 1/1000 ölçekli Uygulama İmar Planı teklifi değiştirilerek kabul edildi: Kurna Mahallesi 0/246 parselin tamamı Aile Sağlığı Merkezi alanına alındı, 10 m genişliğindeki bir yol iptal edilip orman alanına, 9 m genişliğindeki bir yol iptal edilip tarım alanına çevrildi ve kültürel tesis alanlarına taziye evi yapılabilmesi plan kurallarına eklendi. Ticaret alanlarında pansiyon, sinema ve tiyatro yapılmasına izin veren ifade ile açık spor alanlarında kapalı tesis izni plandan çıkarıldı; karar oybirliğiyle alındı. Bu dört mahallede yapılaşma artık bu planın kurallarına göre olacak ve Kurna'da aile sağlığı merkezi için yer ayrılmış oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ballıca"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Emirli"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurna"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurtdoğmuş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:eeb6649bdb5b",
+   "ozet": "Pendik'te Yenişehir Mahallesi'nin bir kısmı ile Ballıca, Emirli, Kurna ve Kurtdoğmuş mahallelerini kapsayan 18/05/2018 onaylı 1/5000 ölçekli nazım imar planına 188, 189, 192 ve 193 adadaki parseller için yapılan 14 adet itiraz reddedildi; itirazlarda gelişme konut alanının plana geri işlenmesi, parsel bölmede en küçük büyüklüğün 3000 m²'den 1500 m² ya da 1000 m²'ye düşürülmesi ve yoğunluğun 25, 40 ya da 50 ki/ha yapılması isteniyordu. İmar ve Bayındırlık Komisyonu itirazları uygun bulmadı, Meclis raporu oybirliğiyle kabul etti. Bu parsellerde yoğunluk artmayacak, parseller küçük parçalara bölünemeyecek ve plan olduğu gibi kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ballıca"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Emirli"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurna"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurtdoğmuş"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yenişehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:91d85c3c00e5",
+   "ozet": "Sabiha Gökçen Havalimanı ile Kurtköy Kavşağı arasında yapılacak metro hattı için 1/5000 ölçekli nazım ve 1/1000 ölçekli uygulama imar planı değişikliği kabul edildi; planlara raylı toplu taşıma hattı, istasyonlar, istasyon koruma alanı ve kamulaştırma sınırı işlendi. Karar oybirliğiyle alındı. Hat, Pendik-Sabiha Gökçen Havalimanı raylı sisteminin devamı olacak ve Çekmeköy-Sultanbeyli metrosuna bağlanacak; güzergâh üzerinde kamulaştırma sınırında kalan yerler bu işlemden etkilenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurtköy"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yenişehir"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Çamlık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0707eddcd1c0",
+   "ozet": "Pendik Yenişehir Mahallesi'nin su havzasında kalan yaklaşık 51 hektarlık kısmı için hazırlanan UİP-31769 numaralı 1/1000 ölçekli uygulama imar planı, Pendik Belediyesi'nden geldiği şekliyle kabul edildi. Planda konut alanlarında 1.50 emsal var, yaklaşık 1000 m²'lik bir alan Park Alanı yapıldı, bir park alanının bir kısmı Cami Alanı'na alındı ve havza içinde en fazla 5598 kişinin yaşaması öngörüldü. Karar oybirliğiyle alındı; bu bölgede arsası olanlar artık bu plana göre ruhsat alıp yapı yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yenişehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:998e5a5fea22",
+   "ozet": "Pendik'te Yenişehir Mahallesi'nin bir kısmı ile Ballıca, Emirli, Kurna ve Kurtdoğmuş mahallelerini kapsayan 1/5000 ölçekli Nazım İmar Planı'na yapılan itirazlar karara bağlandı: tarım alanlarının ve SK-1, SK-3 koruma alanlarının konut ya da ticaret alanına alınması taleplerinin de bulunduğu itirazların çoğu reddedildi, Ballıca Köyü 497 parsel, Ballıca Atıksu Arıtma Tesisi ve Ballıca Su Deposu alanları gibi PEN-2, PEN-4, PEN-5, PEN-6 ve İSKİ-1, İSKİ-2, İSKİ-3, İSKİ-13 itirazları kabul edildi. Pendik Belediyesi'nin itirazıyla 15 kişi/ha yoğunluklu Gelişme Konut Alanı plan sınırı dışına çıkarılıp plansız bırakıldı ve karar oyçokluğuyla alındı. Bu mahallelerde tarım ve koruma alanındaki arazilerin çoğu konuta açılmıyor, itirazı kabul edilen yerlerde plan düzeltilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ballıca"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Emirli"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurna"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurtdoğmuş"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yenişehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:0a979a0fa9c2",
+   "ozet": "Fikirtepe Mahallesi'ndeki Akçay Sokağı, İlham Sokağı, Kumru Sokağı, Dicle Sokağı ve Kehribar Sokağı, kentsel dönüşümde 3446 ada 2 ve 3 parselde binalar yıkılıp yol olma özelliğini kaybettiği için haritadan ve adres sisteminden kaldırıldı. Karar oybirliğiyle alındı. Bu sokak adları artık adreslerde kullanılmayacak, dönüşüm alanında yapılacak yeni binalar yeni adreslerle numaralanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Fikirtepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b68d929fa63d",
+   "ozet": "Kadıköy'ün Eğitim Mahallesi'nde yol özelliğini kaybeden Sağlam Sokağı, Halimbey Sokağı, Temel Reis Sokağı ve Ayçiçeği Sokağı'nın aksları iptal edildi, Saygı Sokağı kısaltıldı ve Yeşilköşk Sokağı'nın güzergâhı Fikirtepe Mahallesi Riskli Alan ve Çevresi Uygulama İmar Planı'na uygun hale getirildi. Karar oybirliğiyle alındı. Bu sokaklarda oturanların adres bilgileri değişebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Eğitim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9e434fbc1801",
+   "ozet": "Kadıköy'ün Merdivenköy Mahallesi'nde yol özelliğini kaybeden 35 yolun aksı iptal edildi, 2 yolun aksı plana uygun şekilde kısaltıldı, Doktor Erkin Caddesi'nin aksı uzatıldı ve Girne Caddesi'nin aksı değiştirildi. Bu düzenleme Fikirtepe Mahallesi Riskli Alan ve Çevresi Uygulama İmar Planı çalışmaları nedeniyle yapıldı ve karar oybirliğiyle alındı. Bu yollarda oturanların adres ve kapı numarası bilgileri güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Merdivenköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:448cec767d33",
+   "ozet": "Fikirtepe Mahallesi'ndeki Erler Sokağı, Şen Sokağı, Kader Sokağı, Seven Sokağı, Kaya Sokağı ve Başyiğit Sokağı, Fikirtepe Riskli Alan ve Çevresi Uygulama İmar Planı çalışmaları nedeniyle yol özelliğini kaybettiği için kayıtlardan silindi, yani yol aksları iptal edildi. Karar oybirliğiyle alındı. Bu sokaklarda adresi olanların adres bilgileri değişebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Fikirtepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f1edd94dba7e",
+   "ozet": "Fikirtepe Mahallesi'nde, Fikirtepe Riskli Alan ve Çevresi Uygulama İmar Planı'na uyum için yol vasfını kaybeden 14 yolun aksı iptal edildi, 13 yolun aksı kısaltıldı, Narin Sokağı ile Yumurtacı Abdibey Caddesi'nin aksları ise uzatıldı. Karar oybirliğiyle alındı. Bu yollarda oturanların sokak adı ve kapı numarası bilgileri güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Fikirtepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2c9dd1cf2d32",
+   "ozet": "Üsküdar'daki Ünalan Mahallesi için hazırlanan 1/5000 ölçekli Ünalan Nazım İmar Planı teklifi onaylanmadı, Şehir Planlama Müdürlüğü'ne geri gönderildi. Üsküdar Belediyesi'nin görüşü doğrultusunda planın, kentsel dönüşümle ilgili yasal düzenleme tamamlandıktan sonra çevresiyle birlikte üst ölçekli planlarda ele alınmasına oybirliğiyle karar verildi. Şimdilik mahallede imar durumu değişmiyor, mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ünalan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:50e6c6cdc0c9",
+   "ozet": "Üsküdar'daki Ünalan Mahallesi için hazırlanan, bölgenin depreme dayanıksız yapılarının yenilenmesini ve dönüşümünü amaçlayan 1/5000 ölçekli Nazım İmar Planı teklifi henüz onaylanmadı; Üsküdar Belediyesi'nin görüşü alınmak üzere Şehir Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik mahallede plan değişmiyor, mevcut plan geçerli kalıyor; teklif Üsküdar Belediyesi'nin görüşünden sonra yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ünalan"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

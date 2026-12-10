@@ -1,0 +1,625 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:10a44765a571",
+   "ozet": "Üsküdar'da Altunizade, Üsküdar Merkez, Ünalan-Örnek-Esatpaşa-Fetih, Ünalan Mahallesi Güneyi nazım imar planları ile Bulgurlu, Cumhuriyet, Kısıklı, Ferah ve Küçük Çamlıca mahallelerini kapsayan planda, konutlarda izin verilen çatı dairesi kurallarından okul, hastane, sosyal hizmet ve idari bina gibi kamu yapılarının da yararlanabilmesi için plan notları eklendi. İstanbul Büyükşehir Belediye Meclisi kararı oybirliğiyle aldı. Bu plan alanlarındaki kamu binaları, mevcut yapılaşma hakları içinde çatı katlarını daha verimli kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ferah"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Küçük Çamlıca"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ünalan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:a15ad59992c8",
+   "ozet": "Bulgurlu ve Cumhuriyet mahallelerinin tamamı ile Kısıklı, Ferah ve Küçük Çamlıca mahallelerinin bir kısmını kapsayan uygulama imar planına askıda yapılan 113 itiraz görüşüldü; Plan ve Proje Müdürlüğü'nün önerdiği plan ve plan notu değişiklikleri kabul edildi, 79 ada 40 parsel ile 79 ada 5 ve 42 parselin kuzeyindeki boşluk Üniversite Alanı yapıldı, ibadet alanları 5 kat yükseklik sınırının dışında tutuldu. Kararla emsal verilen alanlarda ön bahçe mesafesi 5 m kalırken yan ve arka bahçe mesafesi 5 kata kadar 3 m, 5-7 kat arası 4 m, 8-10 kat arası 5 m olarak yeniden düzenlendi. Karar oy birliğiyle alındı; diğer itirazlarda 23.03.2026 onaylı plan aynen geçerli kalıyor, bu mahallelerde binasını yenileyecekler yeni kurallara göre ruhsat alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ferah"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Küçük Çamlıca"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fb78a9489354",
+   "ozet": "Üsküdar'da Altunizade, Üsküdar Merkez, Ünalan-Örnek-Esatpaşa-Fetih, Ünalan Mahallesi Güneyi nazım imar planları ile Bulgurlu ve Cumhuriyet mahallelerinin tamamı, Kısıklı, Ferah ve Küçük Çamlıca mahallelerinin bir kısmını kapsayan 1/5000 ölçekli plana çatı dairesi kuralı eklendi: konut parsellerinde çatıda ayrı daire olarak oturulabilen çatı dairesi yapılabilecek, mahya yüksekliği 4.50 m'yi geçemeyecek, ikinci çatı yüzeyi %20 eğimli olacak ve asansör zorunlu olacak. Komisyonun eklediği \"Çatı piyesi uygulamalarında da yukarıdaki hükümlere göre uygulama yapılabilir\" notuyla birlikte karar oybirliğiyle kabul edildi. Bu bölgelerde yeni bina yapacak ya da kentsel dönüşüme girecek konut sahipleri bu kurallara uyarak çatı dairesi yapabilecek; çatı daireleri plandaki bina yüksekliği sınırına sayılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ferah"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Küçük Çamlıca"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ünalan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9fe6a41c7e61",
+   "ozet": "Üsküdar'da Bulgurlu ve Cumhuriyet mahallelerinin tamamı ile Kısıklı, Ferah ve Küçük Çamlıca mahallelerinin bir kısmını kapsayan 1/5000 ölçekli Nazım İmar Planı İtiraz Planı'na yapılan itirazlar karara bağlandı; 92 ada 132 parseldeki (Pesaj Sitesi) Sosyal Tesis Alanı, fiili yapı bulunduğu için kaldırılıp 600 kişi/ha yoğunlukta Konut Alanı'na alındı. Diğer itirazlarda mevcut plan kararları büyük ölçüde korundu ve 13.03.2026 tarih 300 sayılı meclis kararında öngörülen düzenlemeler plana işlenecek; karar oybirliğiyle alındı. Pesaj Sitesi'nde oturanlar için sosyal tesis ayrılması kalkıyor, diğer itiraz sahiplerinin parsellerinde ise plan aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ferah"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Küçük Çamlıca"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ad1fadf692c5",
+   "ozet": "Üsküdar'ın Cumhuriyet ve Ferah mahallelerinde Ferah Mahallesi'ndeki Kuşçu Çıkmazı Sokağı imar planında yol olarak yer almadığı için iptal edildi; 1 yol aksı uzatıldı, 2 yol aksı değiştirildi, 12 yol aksı kısaltıldı, 2 yolun adı değiştirildi, 1 yolun adı ve türü değiştirildi ve 11 isimsiz yola ad verildi. Yeni adlar arasında Nezih, Dutdibi 1., Turunç, Nadir, Hayat, Gür, Sıcak, Asır, Bozkır, Bucak, Sazlı, Birol, Mevlevi ve Bilgili Çıkmazı bulunuyor; komisyon raporu oybirliğiyle kabul edildi. Bu yollarda oturanların adres bilgileri yeni adlara ve düzenlemelere göre güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ferah"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:dc20b9ef1cf0",
+   "ozet": "Bulgurlu ve Cumhuriyet mahallelerinin tamamını, Kısıklı, Ferah ve Küçük Çamlıca mahallelerinin bir kısmını kapsayan yaklaşık 317 hektarlık alan için yeni 1/1000 ölçekli uygulama imar planı kabul edildi; plan, 1998'den beri geçerli olan eski Bulgurlu - Kısıklı planının yerini alacak şekilde 21.10.2024 onaylı nazım plana göre hazırlandı. Planda konut, ticaret, ticaret-konut, ticaret-turizm ve sosyal tesis alanları yeniden belirlendi, tescilli anıt ağaçlar ve korunması gereken ağaçlar korundu; karar oy birliğiyle alındı. Özellikle site ve kooperatif binalarının yoğun olduğu bu mahallelerde yenileme ve kentsel dönüşüm işlerinin hızlanması bekleniyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ferah"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Küçük Çamlıca"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a3f926e35f48",
+   "ozet": "Üsküdar'ın Cumhuriyet Mahallesi ile Ümraniye'nin Esenevler Mahallesi sınırındaki Korupark Sokağı'nın 1988 ada 18 parsel ile Sultanfatih Sokağı arasındaki kısmı kısaltıldı, Cumhuriyet Mahallesi'ndeki Nurol Sokağı iptal edildi. Bu değişikliklerle oluşan yol ve Sultanfatih Sokağı ile Esatpaşa Caddesi arasındaki isimsiz yolun tamamına, Esenevler Caddesi'nin devamı olduğu için \"Esenevler Caddesi\" adı verildi; karar oybirliğiyle alındı. Bu yol üzerindeki binaların adresleri artık Esenevler Caddesi olarak güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Esenevler"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:51824b8d3697",
+   "ozet": "Üsküdar'da Bulgurlu ve Cumhuriyet mahallelerinin tamamı ile Kısıklı, Ferah ve Küçük Çamlıca mahallelerinin bir kısmını kapsayan 317,57 ha'lık nazım imar planına gelen toplam 1008 itiraz dilekçesi görüşüldü ve plan değiştirilerek kabul edildi: Alemdağ Yan Yolu ile Hacı Arifbey Sokak arasındaki adalarda yoğunluk 500 k/ha'dan 600 k/ha'ya çıkarıldı, Dostluk Parkı park alanı olarak düzenlendi, Bulgurlu Semt Konağı'nın bulunduğu 2239 ada 3 parsel Belediye Hizmet Alanı'na, 92 ada 128 ve 149 parseller Spor Tesis Alanı'na, 79 ada 5, 42 ve 52 parseller Yüksek Öğretim Tesis Alanı'na alındı; Altunizade-Bosna Bulvarı Metro Projesi ile Çamlıca-Libadiye Tüneli koruma bandı plana işlendi. Park ya da eğitim alanında kalan parsellerin bir kısmı konut veya ticaret+konut alanına alındı, diğer tüm itirazlar reddedildi ve karar oybirliğiyle alındı. Bu mahallelerde mülkün varsa parselinin yeni plandaki durumu değişmiş olabilir; Alemdağ Yan Yolu çevresinde daha yoğun yapılaşma mümkün olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ferah"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Küçük Çamlıca"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:451b6358a5a0",
+   "ozet": "Cumhuriyet Mahallesi'nde Korupark Sokağı'nın güzergâhı kısaltılarak yeniden düzenlendi, Nurol Sokağı'nın güzergâhı iptal edildi. Şair Mehmet Akif Ersoy Sokağı ile Korupark Sokağı arasındaki yola, Ümraniye'deki devamıyla bütünlük sağlamak için Esenevler Caddesi adı verildi ve karar oy birliğiyle alındı. Bu yollardaki binaların adres bilgileri yeni adlara göre güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:00e3ad31f469",
+   "ozet": "Cumhuriyet Mahallesi'nde yeni ayrılan sokaklara Nezih Sokak, Dutdibi 1. Sokak, Birol Sokak, Turunç Sokak ve Nadir Sokak adları verildi; Ferah Mahallesi'nde ise Gür, Hayat, Sazlı, Sıcak, Bozkır, Asır ve Bucak sokakları adlandırıldı, Bilgili Sokak'ın adı Bilgili Çıkmazı Sokak, Mevlevi Çıkmazı Sokak'ın adı Mevlevi Sokak oldu. Ferah Mahallesi'nde Kuşçu Çıkmazı Sokak ile Çeşme Sokağı'nın Anka Sokak ile Ferah Yolu Sokak arasındaki kısmı iptal edildi, Yamaçyol, Kuyu ve Şehit Mehmet Şevket Uzun sokakları kısaltıldı, Anka Sokak uzatıldı ve karar oy birliğiyle alındı. Bu sokaklarda oturuyorsan adresin yeni sokak adıyla güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ferah"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:55e734f811e4",
+   "ozet": "Üsküdar'da Bulgurlu ve Cumhuriyet mahallelerinin tamamını, Kısıklı, Ferah ve Küçük Çamlıca mahallelerinin bir kısmını kapsayan yaklaşık 317 hektarlık alan için yeni 1/5000 ölçekli Nazım İmar Planı kabul edildi; plan, 11.08.1998 tarihli eski Bulgurlu Kısıklı planının yerini alıyor ve Üsküdar Belediye Başkanlığı'nın görüşleri doğrultusunda kısmen yeniden düzenlendi. Karar oybirliğiyle alındı. Bu mahallelerde oturanlar için imar işlemlerinin daha hızlı yürümesi bekleniyor; planın ayrıntıları ve askı süreci metinde yer almıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ferah"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Küçük Çamlıca"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:bebc4f7f271e",
+   "ozet": "Belediyenin Yavuztürk (Çengelköy) Mahallesi 1640 ada 4 parsel ve 1652 ada 4 parsel, Küçüksu (Çengelköy) Mahallesi 1336 ada 34 parsel, Çengelköy Mahallesi 879 ada 137 parsel ile Cumhuriyet (Bulgurlu) Mahallesi 1882 ada 22 parseldeki arsalarına yaptığı dairelerin taksitle satışında uygulanacak vade farkı yıllık %24 olarak belirlendi. Karar oy çokluğuyla alındı. Bu dairelerden birini belediyeden taksitle almak istersen, satışı yapacak Belediye Encümeni taksitlere yıllık %24 vade farkı ekleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Küçüksu"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Yavuztürk"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Çengelköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:61a69b3f40b3",
+   "ozet": "Üsküdar'da Bulgurlu ve Cumhuriyet mahallelerinin tamamını, Kısıklı, Ferah ve Küçük Çamlıca mahallelerinin bir kısmını kapsayan yaklaşık 317 hektarlık 1/5000 ölçekli yeni Nazım İmar Planı teklifi onaylanmadı; Üsküdar Belediye Başkanlığı'nın görüşü alındıktan sonra yeniden değerlendirilmek üzere Şehir Planlama Şube Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Bu mahallelerde şimdilik 11.08.1998 tarihli eski plan geçerli kalıyor, plan askıya çıkmadığı için yapman gereken bir şey yok.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ferah"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Küçük Çamlıca"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:7ac68d8747c6",
+   "ozet": "Cumhuriyet Mahallesi'nde Nurol Sokak ile Korupark Sokak arasındaki bölüm Nurol Sokak'a katıldı; Nurol Sokak artık uzatılarak Korupark Sokak ile Ayık Sokak'ın kesiştiği noktada bitecek. Karar oy birliğiyle alındı. Bu bölümde oturanların adresi Nurol Sokak olarak güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:a9f902caf7ca",
+   "ozet": "Kısıklı Mahallesi'ndeki 964 ada 27 parsel için 17.10.2023'te onaylanan, parseli İkiz Nizam 2 kat Konut+Ticaret Alanı yapan imar planına İmar ve Şehircilik Müdürlüğünün yaptığı itiraz reddedildi. Parseldeki No:113 bina riskli yapı olarak onaylandığı ve plan belediyece hazırlandığı için değer artış payı alınamayacağı değerlendirildi; karar oy birliğiyle alındı. Bu parselde 17.10.2023 onaylı plan aynen geçerli kalıyor, riskli binanın yenilenmesi bu plana göre yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:de98c5fc0e9a",
+   "ozet": "Cumhuriyet Mahallesi Adem Yavuz Sokak No:2'deki spor tesislerinde gençlere spor ve eğitim faaliyetleri sunmak için Vadi Spor Kulübü ile belediye arasında işbirliği protokolü yapılacak; protokolü hazırlayıp imzalaması için Belediye Başkanı'na yetki verildi. Karar oy birliğiyle alındı. Protokol imzalandığında mahalledeki gençler bu tesislerde belediye ile kulübün ortak düzenlediği spor ve eğitim etkinliklerine katılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:34e508a87ecb",
+   "ozet": "Üsküdar'daki Bulgurlu Kısıklı Uygulama İmar Planı'nda \"A\" ile gösterilen yapı adalarına ilişkin plan notu değişikliğine yapılan 83 itiraz sonrası gelen teklif, iptal edilmek yerine değiştirilerek kabul edildi: bina yüksekliği 21.50 metre olarak kalıyor. Riskli yapı olduğu için yıkılıp yeniden yapılan binalarda en yüksek seviyede \"Sürdürülebilir Yeşil Bina Belgesi\" alınırsa, plandaki inşaat alanı aşılmadan bina yüksekliği 35,50 metreye (10 kat) kadar çıkabilecek. Karar oybirliğiyle alındı; bu alanda kentsel dönüşümle binasını yenileyecek olanlar ek kat için yeşil bina belgesi almak zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0d35bde4def2",
+   "ozet": "Kısıklı Mahallesi'nde mahkeme kararıyla imar planı iptal edilip plansız kalan 934 m² büyüklüğündeki 964 ada 27 parsel, yol kısmına dokunulmadan TAKS:0.10, KAKS:0.30 İkiz Nizam 2 kat koşullarıyla Konut+Ticaret Alanı'na alındı. Büyükşehir planlama birimi teklifin inşaat alanını eskisinin 3 katına çıkaracağını ve benzer parsellere örnek olacağını belirterek uygun bulmasa da İmar ve Bayındırlık Komisyonu raporu CHP ve İYİ Parti grubunun karşı oyuna rağmen oyçokluğuyla kabul edildi. Bu parselde artık konutla birlikte dükkân ya da işyeri de olan ikiz düzende 2 katlı bina yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0284938375fd",
+   "ozet": "Ümraniye'de isimsiz yollara ad verildi: Atatürk Mahallesi'nde Belediye Caddesi, Esenevler Mahallesi'nde Begonvil Sokağı, Yenişehir Mahallesi'nde Çamözü Sokağı, Aşağıdudullu Mahallesi'nde Alaçam ve Arı sokakları, İstiklal Mahallesi'nde Ladin Sokağı, Saray Mahallesi'nde Pamir Sokağı; ayrıca Hürriyet Caddesi, Aslanağzı, Okan, Diyar ve Murat sokakları uzatıldı, Papatya, Bülbül, Sude ve Fosfor sokakları kısaltıldı, Saray Mahallesi'ndeki Hisarüstü Sokağı'nın güzergâhı değişti, Çarşı Yeraltı Geçidi, Övünç ve Gazel sokakları kaldırıldı. Karar oybirliğiyle alındı; Yamanevler Mahallesi'ndeki yollar mahkeme süreci, Korupark Sokağı da sınır uyumsuzluğu nedeniyle karara alınmadı. Bu yollarda oturanların adres bilgileri yeni sokak adlarına ve güzergâhlara göre güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Aşağı Dudullu"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Esenevler"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Esenkent"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Namık Kemal"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Saray"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Yenişehir"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:36dff9576bef",
+   "ozet": "Üsküdar'daki Bulgurlu Kısıklı Uygulama İmar Planı'nda \"A\" ile gösterilen konut alanlarında taban alanını 0,25 ile sınırlayan kural kaldırıldı, yükseklik sınırı 21.50 olarak \"Yençok\" adıyla korundu ve yeni bir plan notu eklendi. Buna göre en üst sınıf \"Sürdürülebilir Yeşil Bina Belgesi\" alan ve 6306 sayılı yasa kapsamında yenilenen binalarda, mevcut ruhsattaki toplam inşaat alanı aşılmadan ilave 3 kat eklenebilecek; bina yüksekliği 35,50 m (10 kat) geçemeyecek. Karar oybirliğiyle alındı ve kentsel dönüşümü bu kurallar yüzünden takılan eski site ve binalarda yerinde yenilemenin önünü açıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b1d2e166d988",
+   "ozet": "Üsküdar'ın Cumhuriyet Mahallesi'nde 5 katlı 3 bloktan oluşan sitenin bulunduğu 45 ada 68 parselin İlköğretim Tesisleri Alanı'ndan brüt 250 ki/ha yoğunlukta Yerleşik Konut Alanı'na alınması teklifi karara bağlanmadı. Bölgede Bulgurlu ve Cumhuriyet mahallelerinin tamamını, Kısıklı, Ferah ve Küçük Çamlıca mahallelerinin bir kısmını kapsayan nazım imar planı yenileme çalışması sürdüğü için teklif o çalışma içinde değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi; karar oybirliğiyle alındı. Şimdilik parselin plandaki durumu değişmiyor, sitede oturanlar için sonuç bölge planı yenilendiğinde belli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:510fc0d5004d",
+   "ozet": "Bulgurlu - Kısıklı Uygulama İmar Planı'nda A Rumuzlu Konut Alanı olan yapı adalarına yeni bir plan notu eklendi: yeni yapılacak binalar en yüksek seviyede \"Sürdürülebilir Yeşil Bina Belgesi\" alırsa, toplam inşaat alanı artmadan 1 kat fazla yapılabilecek. Mevcut kurallar (taban alanı oranı 0,25, en fazla 21.50 m yükseklik, 4.00 m yan bahçe mesafesi) aynen korunuyor ve karar oybirliğiyle alındı. Planın kapsadığı Cumhuriyet, Bulgurlu, Kısıklı ve Ferah mahallelerinde eski site ve kooperatif binalarını kentsel dönüşümle yeniliyorsan, yeşil bina belgesi alarak bir kat daha yapma hakkın olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ferah"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:f3fc2f4c42f0",
+   "ozet": "Cumhuriyet Mahallesi Karlıdere Caddesi'ndeki 61/5 numaralı 2 katlı bina ile 61/4 numaralı 5 kat ve 1 bodrum katlı binayı bahçeleriyle birlikte Milli Emlak'tan kiralayan Kafkas Kültür ve Sosyal Yardım Vakfı, binaları belediyenin kullandığını söyleyerek 01/10/2018 - 30/08/2021 arasının kira bedeli için belediyeye dava açtı. Meclis, bu anlaşmazlığın mahkeme dışında uzlaşmayla çözülmesi ve protokol imzalanması için Belediye Başkanı'na yetki verdi; karar oyçokluğuyla alındı. Karar mahalleliye doğrudan bir yükümlülük getirmiyor, belediye ile vakıf arasındaki kira anlaşmazlığının çözülmesine yönelik.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:0541ea8ea7fd",
+   "ozet": "Bulgurlu (eski Cumhuriyet) Mahallesi'nde 78/1 pafta, 45 ada 2-3-4 ve 75 parsellerden park alanı olarak ayrılmış kısımlar Üsküdar Belediyesi adına Park Alanı olarak tapuya kaydedilecek. Belediye Encümeni'ne bu park alanını Yap-İşlet-Devret modeliyle ihale edip 30 yıl süreyle kullanım hakkı (irtifak hakkı) verme yetkisi tanındı ve karar oyçokluğuyla alındı. Parkta imar kurallarına göre çay bahçesi, büfe, oyun ve spor alanı ya da toprak altında kapalı otopark gibi tesisler yapılıp 30 yıl boyunca bir işletmeci tarafından işletilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:48455bcaae83",
+   "ozet": "Üsküdar Bulgurlu Mahallesi'nde 87 ada 24 parsel ile 1890 ada 1, 2 ve 3 parsellerde konut, özel yurt ve dar dini tesis alanı kaldırılarak Sosyal Tesis Alanı, İbadet Alanı, Park Alanı ve Yol Alanı oluşturan, zemin altında katlı otopark ve pazar alanı yapılmasına imkân veren imar planı değişikliği onaylandı. İstanbul 6 Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun istediği gibi tarihi Atik Valide Memba Suyu İsale Hattı'ndan 10 metre çekme mesafesi bırakılacak ve karar oybirliğiyle alındı. Mahallede bugün cami, park ve futbol sahası olan bu alana daha büyük bir cami, sosyal tesis, park, yer altı otoparkı ve pazar yeri yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:06fcd6ce5862",
+   "ozet": "Cumhuriyet Mahallesi'nde Adem Yavuz Sokak No:2 adresindeki spor tesislerinde gençlerin ve çocukların spor yapabilmesi için belediye ile Vadi Spor Kulübü arasında ortak işbirliği protokolü imzalaması için Belediye Başkanı'na yetki verildi. Karar oyçokluğuyla alındı. Protokol, ilçenin en büyük mülki amirinin, yani kaymakamın izni alındıktan sonra imzalanacak ve mahalledeki gençler ile çocuklar bu tesislerdeki spor etkinliklerine katılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:30a94094de8d",
+   "ozet": "Cumhuriyet Mahallesi'nde 86 ada 31 parseldeki parka \"Şehit Recep Büyük Parkı\" adı verildi. Karar oyçokluğuyla alındı. Mahallendeki bu park artık bu yeni adla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a17ca13ab817",
+   "ozet": "Bulgurlu Mahallesi'nde Şehit Özdemir Onarangil Caddesi'ne cepheli, 7077,96 m² büyüklüğündeki 45 ada 77 parselin Özel Sağlık Tesis Alanı'ndan E:1.50, Yençok:5 kat Özel Eğitim Alanı ve E:1.50, Yençok:7 kat Özel Sosyal Tesis Alanı'na alınması teklifi reddedildi. Komisyon raporu oybirliğiyle kabul edildi ve parselin 17.04.1995 tarihli 1/5000 ölçekli plandaki gibi Çocuk Bahçeleri alanına alınması uygun görüldü. Bu parsele özel okul ya da bakımevi yapılmayacak, alan çocuk bahçesi olarak ayrılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:7c26bfa3c35e",
+   "ozet": "Cumhuriyet Mahallesi'nde 86 ada 38 ve 40 parsellerde belediyenin yeni yaptığı parka \"Vadi Parkı\" adı verildi. Karar oyçokluğuyla alındı. Mahallendeki bu yeni park artık Vadi Parkı adıyla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3ae623daf238",
+   "ozet": "Üsküdar Bulgurlu Mahallesi'nde 87 ada 24 parsel ile 1890 ada 1, 2 ve 3 parsellerde konut ve özel yurt alanı kaldırılarak buralar tamamen kamuya ayrıldı: Sosyal Tesis Alanı, İbadet Alanı, Park Alanı ve Yol Alanı olacak, zemin altında katlı otopark ve haftanın belirli günleri kurulacak pazar yeri yapılabilecek. Komisyon, cami ve sosyal tesisin otoparkı kendi alanında karşılanmadan inşaat yapılamayacağı şartını ekledi ve rapor oybirliğiyle kabul edildi. Mevcut caminin yetersiz kalması ve bölgedeki otopark, pazar yeri ve park ihtiyacı gerekçesiyle yapılan değişiklikle, sokaklarda kurulan pazarın yer altına taşınması ve araç park sorununun azalması hedefleniyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7841266641ea",
+   "ozet": "Bulgurlu Mahallesi'ndeki 45 ada 66 parselin park alanında kalan kısmının konut alanına alınması teklifi karara bağlanmadı; parsel üzerindeki binaların ruhsatları ve önceki planlar hakkında Üsküdar Belediyesi'nin görüşü alınmak üzere dosya Planlama Müdürlüğü'ne geri gönderildi. İmar ve Bayındırlık Komisyonu raporu oybirliğiyle kabul edildi. Şimdilik parseldeki park alanı olduğu gibi kalıyor; parseldeki kooperatife ait 3 bloktaki 60 dairenin sahipleri için karar ilçe görüşü geldikten sonra yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8d99700f39df",
+   "ozet": "Üsküdar Cumhuriyet Mahallesi'nde 45 ada 4 parselin yanındaki yaklaşık 7800 m² büyüklüğündeki tapusuz alan park olarak kalacak, altına ise İstanbul geneli otopark çalışmasında USK-38 koduyla bilinen yer altı katlı otopark yapılabilecek. Otoparkın belirli katları haftanın belirli günleri semt pazarı, olağanüstü durumlarda sığınak olarak kullanılabilecek ve Libadiye Caddesi'nden en az 10 m geri çekilecek. Karar oyçokluğuyla alındı; mahallede park korunurken araç park yeri sıkıntısının azalması ve semt pazarı için kapalı bir alan açılması amaçlanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4233c2a1db59",
+   "ozet": "Bulgurlu Mahallesi'ndeki 45 ada 77 parselin Özel Sağlık Tesis Alanı'ndan, 5 katlı Özel Eğitim Alanı ve 7 katlı Özel Sosyal Tesis Alanı'na alınması teklifi hakkında meclis henüz karar vermedi; teklif İSKİ, İl Milli Eğitim Müdürlüğü ve Ruhsat Denetim Müdürlüğü'nün görüşü alınmak üzere Planlama Müdürlüğü'ne geri gönderildi. Komisyon raporu oybirliğiyle kabul edildi. Şimdilik parselin imar durumunda bir değişiklik yok, parsel özel sağlık tesisi alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:45556980240c",
+   "ozet": "Bulgurlu Mahallesi'nde Maliye Hazinesi'ne ait 656 m² büyüklüğündeki 37 ada 9 parsel, çoğunlukla park, kısmen yol alanı iken yol kısmı korunarak \"Resmi Kurum Alanı (Emniyet)\" yapıldı; burada 3 katı aşmayan, Kültür Varlıklarını Koruma Bölge Kurulunca onaylanan projeye göre bina yapılabilecek. Karar oybirliğiyle alındı. Bulgurlu köy içi kentsel sit alanındaki bu parselde park yerine bölgeye emniyet hizmeti verecek bir tesis yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6feca5d5223f",
+   "ozet": "Üsküdar Bulgurlu Mahallesi'nde 90 ada içindeki, 65 parselin yanında bulunan yaklaşık 1900 m²'lik alanın üstü park olarak korunacak, altına ise katlı yeraltı otoparkı yapılabilecek. Ulaşım Planlama Müdürlüğü bu alan için en uygun kapasiteyi 120 araç olarak belirledi ve karar oybirliğiyle alındı. Şu an boş duran ve açık otopark olarak kullanılan alanda park korunurken mahallenin park yeri sorununu azaltacak bir yeraltı otoparkının yolu açıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4c48fe628c31",
+   "ozet": "Ümraniye'deki Esenevler Mahallesi ile Üsküdar'daki Cumhuriyet Mahallesi arasında sınır olan ve Kayalar Sokağı'na kadar uzanan yolun adı her iki ilçede de Dadaş Sokağı oldu; bu yol Ümraniye'de Dadaş, Üsküdar'da Tufan Sokağı diye farklı adlarla anılıyordu ve Tufan Sokağı adı Ümraniye'de başka bir sokakla çakışıyordu. Karar oybirliğiyle alındı. Bu yolda oturanların adresi artık iki ilçede de Dadaş Sokağı olacak, adres karışıklığı sona erecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Esenevler"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:73c1e5ee51f9",
+   "ozet": "Cumhuriyet Mahallesi'nde Karlıdere Caddesi'nde, Emanet Alemdar Camii'nin arkasındaki 87 ada 24 parselde belediyenin yeni yaptığı parka \"Gençlik Parkı\" adı verildi. Karar oybirliğiyle alındı. Mahallendeki bu yeni park artık Gençlik Parkı adıyla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

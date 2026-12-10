@@ -1,0 +1,623 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:efaa96723bf4",
+   "ozet": "Hobyar Mahallesi'nde İstanbul Ticaret Borsası'na ait 406 ada 1 parselin bir kısmı, 2 parsel ve aradaki kadastral boşluğun 5 kat yapılanmalı Geleneksel Ticaret Alanı'na, sonra da Sosyal Kültürel Tesis Alanı'na alınması teklifi, İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun 16.09.2026 tarih ve 17613 sayılı kararıyla önerilen bina yüksekliği uygun bulunmadığı için Fatih Belediyesi'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik bu parsellerde imar durumu değişmiyor; teklifin kurul kararına göre ilçe belediyesince yeniden ele alınması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fbaa64cea25c",
+   "ozet": "Fatih'teki Hobyar Mahallesi'nde 968.10 m² büyüklüğündeki 389 ada 35 parselde H:9.50 m bina yüksekliği sınırı kaldırıldı ve parseldeki bina planda \"Korunması Gerekli, Tescilli Ahşap ve Kagir Sivil Mimarlık Örneği Yapı\" olarak işaretlendi; parsel Geleneksel Ticaret Alanı olarak kalıyor. Plan değişikliği, İstanbul 4 Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun 03.06.2026 tarihli 17105 sayılı kararı doğrultusunda oybirliğiyle kabul edildi. Parseldeki Z+5NK katlı tarihi bina korunacak; binada yapılacak işler, kurulun onayladığı restorasyon projesine göre yürütülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:45879ab2b52e",
+   "ozet": "Fatih İskenderpaşa Mahallesi'ndeki 905 ada 1 parselde bulunan binanın imar planındaki \"Korunması Gerekli, Tescilli Ahşap ve Kagir Sivil Mimarlık Örneği Yapılar\" işareti kaldırıldı; parsel konut alanı olarak kalıyor ve bina yüksekliği H:12.50 olarak belirlendi. İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun da uygun bulduğu değişiklik Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. 33 m²'lik ve riskli yapı olarak kayıtlı bu parseldeki bina artık tescilli eser sayılmayacak, yerine en fazla 12.50 metre yüksekliğinde konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "İskenderpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b9945d8249e0",
+   "ozet": "Cerrahpaşa Mahallesi'nde 1135 adanın bir kısmı ile yanındaki tapusuz boşluk alanda, kamulaştırılamadığı için açılamayan yolun bir kısmı park alanına ve yaya yoluna, parkın bir kısmı da yaya meydanına alındı; tarihi ağaçlar ve korunan tarihi yapı kayıtları korunuyor. Çıkmaz sokak fiili duruma uygun olarak Güzel Sebzeci Sokağı'na bağlanıyor, sokak sonunda yaya meydanı oluşuyor ve karar Koruma Kurulu onayının ardından oybirliğiyle kabul edildi. Bu sokaktaki 46 ve 51 parsel başta olmak üzere evlere araç ve yaya girişi artık planda da güvence altına alınmış olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cerrahpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2ec4a0677080",
+   "ozet": "Fatih Hobyar Mahallesi'nde İstanbul Ticaret Borsası'na ait 406 ada 1 parselin bir kısmı, 2 parsel ve aralarındaki yaklaşık 50 m² kadastral boşluk, 5 kat yükseklikte Sosyal Kültürel Tesis Alanı'na alındı; plan notlarına \"Kamu kullanımı hariç kullanım getirilemez.\" hükmü eklendi. Borsa önce Geleneksel Ticaret Alanı istemişti, sonra talebini sosyal kültürel tesis olarak değiştirdi ve meclis komisyon raporunu oybirliğiyle kabul etti. Riskli yapı olarak kayıtlı bu parsellerde ticaret yerine yalnızca kamuya açık kültürel bir tesis yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:2f72ac1c352a",
+   "ozet": "Hobyar Mahallesi'ndeki 406 ada 4 parselde bulunan Hidayet Camii'nin zemin katında ortaya çıkan eski sokak döşemeleri, Koruma Bölge Kurulu'nun 29.04.2026 tarihli kararıyla korunması gereken kültür varlığı olarak tescil edildi ve bu tescil 1/1000 ölçekli koruma amaçlı imar planına işlendi. Meclis kararı oybirliğiyle verdi. Vakıf adına kayıtlı 503,5 m² büyüklüğündeki bu parselde caminin altındaki tarihi döşemeler artık koruma altında olacak, yapılacak işlerde bu döşemelere dokunulamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9a9adf530e69",
+   "ozet": "İskenderpaşa Mahallesi'ndeki 905 ada 1 parselde bulunan binanın imar planındaki tescilli tarihi yapı işareti, Kültür Varlıklarını Koruma Yüksek Kurulu'nun binanın korunması gereken nitelik taşımadığına dair kararı üzerine kaldırıldı ve parsele 12,50 metre yükseklik sınırı tanımlandı. Parsel konut alanı olarak kalıyor, bina oturumu değişmiyor ve karar oybirliğiyle alındı. Tapuda riskli yapı olarak görünen bu 33 m²'lik parseldeki bina artık tescilli yapı kurallarına bağlı olmadan, 12,50 metre sınırı içinde yenilenebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "İskenderpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:247dd41d0b1c",
+   "ozet": "Fatih'in Hobyar Mahallesi'ndeki 3089,18 m² büyüklüğündeki 406 ada 24 parselin tamamı, burada yapılan kazılarda ortaya çıkan kalıntılar nedeniyle imar planında \"Korunması Gerekli, Tescilli Arkeolojik/Tarihi Sanat Değeri Olan Yeraltı-Yerüstü Yapı ve Kalıntıları\" olarak işaretlendi. Parselin sosyal kültürel tesis alanı olarak kullanımı ve en fazla 5 kat yapılaşma hakkı aynen korunuyor, karar Koruma Bölge Kurulu onayının ardından oybirliğiyle alındı. Bu arsada yapılacak her türlü inşaatta tarihi kalıntıların korunması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1ce264571a7e",
+   "ozet": "Hobyar Mahallesi'ndeki 835.65m2 büyüklüğündeki 307 ada 93 parselde tarihi eser tescil işaretinin plandan kaldırılması, binanın yerleşim çizgisinin yeniden çizilmesi ve parselin bir kısmının yaya yoluna alınması teklifi onaylanmadı; dosya, koruma kurulundan tescil iptaline ilişkin belgeler ve Fatih Belediyesi'nden binanın ruhsat belgeleri alındıktan sonra yeniden görüşülmek üzere ilçeye geri gönderildi. Karar oybirliğiyle alındı. Parselin imar durumu şimdilik değişmiyor; büyükşehir birimleri, 20.11.2024 tarihli iskân belgesindeki H:18.50m bina yüksekliğinin plandaki 12.50m sınırıyla uyuşmadığını ve teklifin mevcut binayı yasallaştırmaya yönelik olduğunu belirtti.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1e66177e89e1",
+   "ozet": "Fatih'in Cerrahpaşa Mahallesi'nde 1135 adanın bir kısmı ile yanındaki kadastral boşluk alanı, otoparklı park ve yol alanından çıkarılıp park, yaya meydanı ve yaya yoluna alındı; tarihi ağaçlar ve tescilli yapıların koruması sürüyor. Bu değişiklikle kamulaştırılamadığı için açılamayan yolun yerine, çıkmaz sokak fiili duruma uygun olarak Güzel Sebzeci Sokağı'na bağlanıyor ve sokak sonunda yaya meydanı oluşuyor; plan değişikliği Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. 1135 adadaki parsellerde oturanların sokağa ulaşımı plana da işlenmiş oluyor.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cerrahpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:5ee798d1bb69",
+   "ozet": "Hobyar Mahallesi'nde İstanbul Ticaret Borsası'na ait 406 ada 1 parselin bir kısmı, 2 parsel ve aralarındaki planda yol görünen kadastral boşluk, Geleneksel Ticaret Alanı olarak birleştirilip yeniden çizildi; Borsa burayı müze, ofis gibi kültürel ve ticari işlevlerle kullanmayı planlıyor. Plan değişikliği oyçokluğuyla kabul edildi. Bu alanda yol olarak gösterilen kısım artık ticaret alanına katılacak ve yapı yeni kullanım için düzenlenebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3255bd3ecef3",
+   "ozet": "Hobyar Mahallesi'nde İstanbul Ticaret Odası'na ait 3089,18 m² büyüklüğündeki 406 ada 24 parselin tamamı, kazıda ortaya çıkan taş döşeme, taş payeler, iskele duvarı ve ahşap iskele nedeniyle imar planında korunması gerekli tescilli arkeolojik ve tarihi kalıntı alanı olarak işaretlendi. Parselin en çok 5 katlı sosyal kültürel tesis alanı ve yol olarak belirlenen kullanımı aynen korunuyor; karar oybirliğiyle alındı. Şu an kısmen boş, kısmen şantiye olarak kullanılan bu parselde yapılacak her işte kalıntıların korunması gözetilecek ve kazı çalışmaları sürecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:96fc6d9a693d",
+   "ozet": "Hobyar Mahallesi'ndeki 307 ada 93 parselde, 836 m² büyüklüğündeki taşınmazın tarihi eser kaydı Kültür Varlıklarını Koruma Yüksek Kurulu kararıyla 28.07.2021 tarihinde iptal edildiği için imar planındaki tarihi eser işareti kaldırıldı. Parselde bina oturacak alan ve cephe çizgisi çevredeki yapılaşmaya göre yeniden düzenlendi, parsel ticaret alanı olarak kalıyor ve karar oyçokluğuyla alındı. Bu parselde artık tarihi eser kısıtı olmadan, çevre binalara uygun yapılaşma yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8a62eeae377a",
+   "ozet": "Fatih'te Cerrahpaşa (Hobyar) Mahallesi 1134 ada ile Davutpaşa Mahallesi 1157, 1159, 1160 ve 1163 adaları kapsayan, yaklaşık 3.5 hektarlık Davutpaşa Yenileme Alanı kaldırıldı; gerekçe, alanda kamu eliyle proje yapılmasının planlanmaması ve yenileme yasasının ek bürokrasiyle işleri geciktirmesi. Karar oybirliğiyle alındı ve Cumhurbaşkanı onayına gidecek. Onaylanırsa bu adalarda mülk sahipleri yenileme yasasının ek izin süreçleriyle uğraşmadan kendi yapılaşma işlerini yürütebilecek, ancak bu yasanın sağladığı vergi muafiyeti ve katkı payı desteği gibi kolaylıklar bu alan için sona erecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cerrahpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:37e24d119d0b",
+   "ozet": "Hobyar Mahallesi'nde İstanbul Ticaret Odası'na ait 3089,18 m² büyüklüğündeki 406 ada 24 parselde kazıda ortaya çıkan tarihi kalıntılar, koruma kurulunun tescil kararı gereği imar planına korunması gereken arkeolojik ve tarihi yapı kalıntısı olarak işlendi. Karar oybirliğiyle alındı. Parselin plandaki 5 kat sınırlı sosyal kültürel tesis alanı ve yol kullanımı sürüyor, ancak buradaki tarihi kalıntılar artık koruma altında olduğu için yapılacak işlerde bu kalıntılar korunmak zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:28b47e332e00",
+   "ozet": "Fatih'in Hobyar Mahallesi'ndeki 305 ada 4 parselde (eski 2 parsel) bulunan tarihi Şeker Han'ın yer altındaki taş odası ve hanın kargir ek yapısı, imar planına korunması gereken tescilli eser olarak işlendi. Bu parseldeki 9.50 metre yüksekliğe izin veren bina bloğu ve yaya yolu plandan kaldırıldı, alan yapı yapılamayan avlu alanına alındı. Karar, Kültür Varlıklarını Koruma Bölge Kurulu'nun onayı doğrultusunda oybirliğiyle alındı; bu parselde yeni bina yapılamayacak, tarihi yapılar koruma altında kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9bde06f5c83e",
+   "ozet": "Fatih Hobyar Mahallesi'nde İstanbul Erkek Lisesi'nin bulunduğu ortaöğretim alanındaki 300 ada 14 parsel ile 13 parselin bir kısmında H:9.50 yükseklik sınırı kaldırıldı; 14 parseldeki bina korunması gereken tescilli ahşap ve kagir sivil mimarlık örneği olarak plana işlendi, 13 parseldeki kısım ise koruma kurulunun 09.10.2024 tarihli kararı doğrultusunda bina yapılamayan avlu alanına alındı. Karar oybirliğiyle alındı. Alan okul alanı olarak kalıyor; 14 parseldeki tarihi yapı koruma altında olacak, 13 parseldeki bu kısma yeni bina yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cde9edf3c99a",
+   "ozet": "Hobyar Mahallesi'nde İstanbul Ticaret Borsası'na ait, riskli yapı olduğu için boşaltılan Güneş Han'ın bulunduğu 480,50 m²'lik 406 ada 1 parselde, ticaret alanında kalan kısmın bina yüksekliği H: 12.50 m'den en fazla 15.50 m'ye çıkarıldı. Değişiklik, Kültür Varlıklarını Koruma Yüksek Kurulu'nun 31.05.2024 tarihli kararı doğrultusunda oybirliğiyle kabul edildi. Mevcut 7 katlı Güneş Han yıkılarak yerine çevredeki tarihi dokuya ve deniz silüetine uygun yeni bir ticaret binası yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e4310083d600",
+   "ozet": "Hobyar Mahallesi'nde Yeni Cami ve Celal Bey caddelerine bakan 389 ada 35 parseldeki tarihi Vakıf Han'ın imar planına korunması gereken kültür varlığı olarak işlenmesi ve 9.50 m yükseklik sınırının kaldırılması teklifi karara bağlanmadı. Meclis, parsele ait proje, ruhsat ve kullanım bilgileri gönderildikten sonra yeniden görüşülmek üzere teklifi Fatih Belediyesi'ne geri gönderdi ve karar oybirliğiyle alındı. Şimdilik Vakıf Han'ın bulunduğu parselin imar planında bir değişiklik olmuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:317ed00ec943",
+   "ozet": "Fatih'teki Hobyar Mahallesi'nde Türk Standartları Enstitüsü'ne ait 305 ada (eski) 2 parsel (yeni) 4 parselin bir kısmında, yer altındaki taş oda ve han yapısının eki olan kargir yapı korunması gerekli kültür varlığı olarak imar planına işlendi; parseldeki H:9.50 m yükseklikli bina bloğu ile yaya yolu kaldırılarak yapı yapılamayan avlu alanına alındı. Plan değişikliği İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun kararı doğrultusunda hazırlandı ve Büyükşehir Belediye Meclisi'nde ilçeden geldiği şekliyle oybirliğiyle kabul edildi. Bu tarihi han parselinde artık taş oda ve kargir yapı koruma altında, yeni yapılaşma yerine avlu olarak korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a6e065cec821",
+   "ozet": "Fatih'in Hobyar Mahallesi'nde ortaöğretim tesisi alanında kalan 300 ada 14 parsel ile 13 parselin bir kısmındaki binalar korunması gerekli tescilli sivil mimarlık örneği yapı olarak imar planına işlendi; 9.50 metrelik yükseklik sınırı kaldırıldı ve iki parselin bina oturumları ayrıldı. Plan değişikliği, Kültür Varlıklarını Koruma Bölge Kurulu'nun 06.06.2023 tarihli 11711 ve 11712 sayılı tescil kararları gereği yapıldı ve oybirliğiyle kabul edildi. Alan okul alanı olarak kalıyor, bu yapılar artık korunacak ve yalnızca restorasyon projeleriyle müdahale edilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3fd46df4f362",
+   "ozet": "Fatih'in Hobyar Mahallesi'ndeki 36.00 m²'lik 413 ada 39 parselde, binanın tescilsiz kısmı için geçerli olan H:6.50 m yükseklik sınırı kaldırıldı ve parselin tamamı \"Korunması Gerekli, Tescilli Ahşap ve Kagir Sivil Mimarlık Örneği Yapılar\" olarak koruma altındaki Geleneksel Ticaret Alanı'na işlendi. Değişiklik, İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun onayı doğrultusunda oybirliğiyle kabul edildi. Bu parseldeki bina artık tamamen tescilli tarihi yapı sayılacak, yapılacak her işlemde koruma kurallarına uyulması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:651d8776fba0",
+   "ozet": "Hobyar Mahallesi'nde Türk Standartları Enstitüsü adına kayıtlı 335 m² büyüklüğündeki 305 ada 2 parselde, yer altındaki taş oda ile han yapısının eki sayılan kargir yapı, İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun 8546 sayılı kararı gereği korunması gereken tescilli yapı olarak imar planına işlendi. Parsel geleneksel ticaret alanı olarak kalıyor ve karar oybirliğiyle alındı. Bu parselde artık tarihi taş oda ve kargir yapı korunmak zorunda, yapılacak işlerde koruma kurallarına uyulması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:9cdd863ed2e2",
+   "ozet": "Hobyar Mahallesi'nde Maliye Hazinesi'ne ait 300 ada 14 parsel (88 m²) ile 13 parselin bir kısmındaki binalar, Kültür Varlıklarını Koruma Bölge Kurulu'nun 06.06.2023 tarihli kararları gereği koruma planına tescilli ahşap ve kagir sivil mimarlık örneği yapı olarak işlendi. Alan ortaöğretim tesisi alanı olarak kalıyor ve karar oybirliğiyle alındı. Bu parsellerdeki yapılar artık korunması gereken tarihi bina sayılacak, yıkılıp yerine yeni bina yapılamayacak ve onarımları koruma kuralına bağlı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7f178c0e3622",
+   "ozet": "Hobyar Mahallesi'nde Yeni Cami ve Celal Bey caddelerine bakan 389 ada 35 parseldeki Vakıf Han için H:9.50 m yükseklik değerinin kaldırılıp binanın korunması gerekli tescilli yapı olarak plana işlenmesi teklifi, güncel Kültür Varlıklarını Koruma Bölge Kurulu görüşü alınması için geri gönderildi. Karar oybirliğiyle alındı. Şimdilik planda bir değişiklik yok, teklif kurul görüşünden sonra yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a1f1472385de",
+   "ozet": "Fatih'te Hobyar Mahallesi 413 ada 39 parseldeki 36.00 m² büyüklüğündeki binanın tamamı, plandaki H:6.50 m yükseklik sınırı kaldırılarak \"Korunması Gerekli, Tescilli Ahşap ve Kagir Sivil Mimarlık Örneği Yapılar\" olarak işaretlendi; parsel Geleneksel Ticaret Alanı olarak kalıyor. Değişiklik İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun 22.03.2023 tarihli 11330 sayılı kararı doğrultusunda yapıldı ve oybirliğiyle kabul edildi. Bu bina artık korunması gereken tarihi yapı sayılıyor; yıkılıp yeniden yapılamaz, yapılacak işler koruma kurulu kurallarına bağlı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:26d2ee22879a",
+   "ozet": "Hobyar Mahallesi'nde Reşadiye Caddesi'ne cephesi olan, İstanbul Ticaret Borsası'na ait 480,50 m² büyüklüğündeki 406 ada 1 parselde bina yüksekliği H:12.50 m yerine en fazla 5 kat olarak değiştirildi; alan ticaret alanı olarak kalıyor. Belediyenin planlama birimi teklifin bina yüksekliğini ve yoğunluğu artırdığını belirtse de İmar ve Bayındırlık Komisyonu raporu CHP ve İYİ Parti Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Riskli yapı olduğu için boşaltılan 7 katlı Güneş Han yıkılıp yerine en fazla 5 katlı yeni bir bina yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:54414c3c368d",
+   "ozet": "Hobyar Mahallesi'ndeki 968 m² büyüklüğündeki 389 ada 35 parseldeki bina, Kültür Varlıklarını Koruma Bölge Kurulu'nun 17.07.2013 tarihli 1801 sayılı kararı gereği koruma planına tescilli tarihi yapı olarak işlendi. Parsel, H:9.50 yükseklikli geleneksel ticaret alanı olarak kalıyor ve artık korunması gereken tescilli ahşap ve kagir sivil mimarlık örneği yapı sayılıyor; karar oybirliğiyle alındı. Bu binada yapılacak her türlü onarım ve değişiklik tarihi yapı koruma kurallarına uygun olmak zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:1774b9ebbf6f",
+   "ozet": "Hobyar Mahallesi'ndeki 36 m² büyüklüğündeki 413 ada 39 parselde bulunan bina, İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun 22.03.2023 tarihli kararı gereği imar planında korunması gereken tescilli tarihi bina olarak işaretlendi. Parselin tamamı, korunması gereken tescilli ahşap ve kagir sivil mimarlık yapısı olarak Geleneksel Ticaret Alanı'nda kalıyor ve karar oybirliğiyle alındı. Bu binada yapılacak her türlü onarım ve değişiklik artık tarihi eser kurallarına göre yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:73d923749fc6",
+   "ozet": "Şeyhmehmet Geylani (Hobyar) Mahallesi'nde İstanbul Ticaret Borsası'na ait 480,50 m²'lik 406 ada 1 parselin ticaret alanında kalan kısmında bina yüksekliği sınırı 12.50 metreden en fazla 5 kata çıkarıldı, parselin bir kısmı da yaya meydanı olarak belirlendi. Karar oyçokluğuyla kabul edildi. Bu parselde daha yüksek bir ticari bina yapılabilecek; zemin durumu uygunsa bodrum kat da yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:67de6a669490",
+   "ozet": "Fatih'in Hobyar Mahallesi'nde İstanbul Ticaret Odası'na ait 3525,00 m² büyüklüğündeki 406 ada 24 parselde, elektrik dağıtım şirketi burada trafoya ihtiyaç olmadığını bildirdiği için plandaki trafo alanı kaldırılıp en fazla 5 katlı Sosyal Kültürel Tesis Alanı'na katıldı. Kültür Varlıklarını Koruma Bölge Kurulu'nun da uygun bulduğu değişiklik meclisten oybirliğiyle geçti. Bugün açık otopark olarak kullanılan bu parselde trafo yapılmayacak, alanın tamamı sosyal ve kültürel tesis ile yol için ayrılmış olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2d201417bd4c",
+   "ozet": "Fatih'te Sultanahmet Mahallesi Oyuncu Sokak yakınındaki 29,00 m²'lik 89 ada 8 parselde, imar planındaki H:6,50m yükseklikli bina hakkı kaldırıldı ve parsel \"Korunması Gerekli, Tescilli Ahşap ve Kâgir Sivil Mimarlık Örneği Yapılar\" olarak işlendi; parselin konut-konaklama kullanımı korundu. Koruma Bölge Kurulu'nun düzeltmeleriyle gelen plan değişikliği oybirliğiyle kabul edildi ve parselin koruma grubu 2 olarak belirlendi. Bu parseldeki tarihi kalıntı koruma altına alındığı için buraya yeni bina yapılamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9fed3a6d2f32",
+   "ozet": "Hobyar Mahallesi'ndeki 422 ada 8 parselde bulunan tarihi çeşme, imar planında Geleneksel Ticaret Alanı'ndan çıkarılarak Çeşme alanına alındı ve parselin tamamı korunması gerekli tescilli anıt eser olarak işlendi; parseldeki 12.50 m yükseklik hakkı da iptal edildi. Karar, Koruma Bölge Kurulu'nun 07.09.2022 tarihli 10070 sayılı kararı doğrultusunda oybirliğiyle alındı. Vakfa ait 10 m² büyüklüğündeki bu parsele ticari yapı yapılamayacak, tarihi çeşme koruma altında kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3113c7f452f5",
+   "ozet": "Fatih'in Hobyar Mahallesi'ndeki, İstanbul Ticaret Odası'na ait 3525,00 m² büyüklüğündeki 406 ada 24 parselde imar planındaki trafo alanı kaldırıldı ve bu kısım en fazla 5 katlı Sosyal Kültürel Tesis Alanı'na katıldı. Elektrik dağıtım şirketi burada trafo ihtiyacı olmadığını bildirdi, karar oybirliğiyle alındı. Bugün açık otopark olarak kullanılan parselde trafo yapılmayacak, alan sosyal ve kültürel tesis ile yol için ayrılmış olarak kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3413b8533e82",
+   "ozet": "Hobyar Mahallesi'ndeki 422 ada 8 parsel, Geleneksel Ticaret Alanı'ndan çıkarılarak Çeşme alanına alındı ve parselin tamamı korunması gereken tescilli anıt eser olarak plana işlendi; parseldeki 12.50 metrelik yükseklik hakkı da kaldırıldı. Vakıf mülkiyetindeki 10 m² büyüklüğündeki bu tarihi çeşme, Koruma Bölge Kurulu'nun 2013 tarihli tescil kararı doğrultusunda korunacak ve karar oybirliğiyle alındı. Bu parselde artık ticari yapı yapılamayacak, tarihi çeşme koruma altında kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7969dc00956d",
+   "ozet": "Fatih'te Sultanahmet Mahallesi 89 ada 8 parselde (29,00 m²) bulunan ve 1982'de korunması gereken kültür varlığı olarak tescil edilen tarihi kalıntı imar planına işlendi; parselin H:6,50m yükseklik değeri ve bina oturumu kaldırıldı, \"Konut-Konaklama Alanları\" kullanımı korundu. İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu kararı doğrultusundaki bu değişiklik Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Oyuncu Sokak'taki bu küçük parsel artık plan üzerinde de koruma altında görünecek, yanındaki 7 parseldeki restorasyon çalışmalarında kalıntının zarar görmemesi gerekecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cbb5f43e3ee7",
+   "ozet": "Fatih'teki Hobyar Mahallesi'nde, İstanbul Büyükşehir Belediyesi'ne ait 154,90 m² büyüklüğündeki 389 ada 34 parselde bulunan tarihi duvar kalıntısı, koruma kurulunun 28.07.2021 tarihli 8200 sayılı kararı doğrultusunda imar planına korunması gereken tescilli yapı olarak işlendi. İmar ve Bayındırlık Komisyonu raporu meclis tarafından oybirliğiyle kabul edildi. Parselin geleneksel ticaret alanı kullanımı sürüyor, ancak duvar kalıntısı artık plan üzerinde de koruma altında.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:1aac69213cd6",
+   "ozet": "Hobyar Mahallesi'ndeki 406 ada 24 parselde imar planında yer alan trafo alanı, TEDAŞ burada trafo merkezine ihtiyaç olmadığını bildirdiği için plandan kaldırıldı. İstanbul Ticaret Odası adına kayıtlı 3525 m² büyüklüğündeki parsel artık kısmen en fazla 5 kat yüksekliğe izin verilen Sosyal Kültürel Tesis Alanı, kısmen de yol alanı olacak ve karar oybirliğiyle alındı. Bu parselde trafo yapılmayacak, alan sosyal ve kültürel tesis için kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:4f8147b4be33",
+   "ozet": "Hobyar Mahallesi'ndeki 422 ada 8 parselde bulunan 10 m2 büyüklüğündeki vakıf çeşmesi, koruma amaçlı imar planına korunması gereken tescilli anıt eser olarak işlendi. Plan değişikliği, İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun 13.03.2013 tarihli kararı üzerine hazırlandı ve oybirliğiyle kabul edildi. Bu tarihi çeşme artık planda koruma altında; yerinde ona zarar verecek bir yapı yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:fb9b9ecbc309",
+   "ozet": "Hobyar Mahallesi'nde İstanbul Büyükşehir Belediyesi adına kayıtlı, 154,9 m² büyüklüğündeki 389 ada 34 parselin bir kısmında bulunan tarihi duvar kalıntısı, Kültür Varlıklarını Koruma Bölge Kurulu'nun 28.07.2021 tarihli kararı gereği korunması gereken kültür varlığı olarak imar planına işlendi. Bu kısım, geleneksel ticaret alanı içinde tescilli anıt eser olarak gösterilecek ve karar oybirliğiyle alındı. Parseldeki tarihi duvar artık planda koruma altında; burada yapılacak her işte bu koruma kurallarına uyulması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f2449cc99eb4",
+   "ozet": "Fatih'in Hobyar Mahallesi'nde Ankara Caddesi üzerindeki 304 ada 40 parselde, parselin güneyindeki 3 odalı yığma yapı ile kuzeyindeki moloz taş set duvarı, imar planına korunması gereken tescilli tarihi yapı olarak işlendi; parselin Geleneksel Ticaret Alanı kullanımı aynen kalıyor. Kültür Varlıklarını Koruma Bölge Kurulu'nun onayladığı plan değişikliği, CHP ve İYİ Parti grubunun karşı oyuna rağmen oyçokluğuyla kabul edildi. Bu yapılar artık planda da koruma altında, yıkılamaz ve değiştirilemez; parselin geri kalanındaki ticari kullanım sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f777e608836a",
+   "ozet": "Fatih'in Hobyar Mahallesi'nde Yalıköşkü Caddesi'ndeki 969 ada 60 parselde, 9.50 metre yükseklik sınırlı Geleneksel Ticaret Alanı kullanımı korunarak binanın planda \"Korunması Gerekli, Tescilli Ahşap ve Kagir Sivil Mimarlık Örneği Yapı\" olarak işaretlenmesine dair plan değişikliği, Koruma Bölge Kurulu'nun 11.03.2020 tarihli 7398 sayılı kararıyla birleştirilerek uygun bulundu. Karar oybirliğiyle alındı. Bu parseldeki bina tescilli tarihi yapı olarak korunacak, yapılacak işler koruma kurallarına bağlı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1dea4783479b",
+   "ozet": "Hobyar Mahallesi Yalıköşkü Caddesi'ndeki 35,50 m² büyüklüğündeki 969 ada 60 parseldeki bina, koruma kurulunun kararıyla korunması gereken tescilli tarihi yapı olarak imar planına işlendi ve parseldeki H:9.50 m yükseklik sınırı kaldırıldı. Parselin Geleneksel Ticaret Alanı kullanımı aynen korunuyor ve karar oybirliğiyle alındı. Bu bina artık tarihi eser olarak korunacak, üzerinde yapılacak her işlem için koruma kurulunun kurallarına uyulması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0aeee979a64d",
+   "ozet": "Hobyar Mahallesi'nde 304 ada 40 parselde, parselin güneyindeki 3 odalı yığma yapı ile kuzeyindeki moloz taş set duvarı, koruma kurulunun kararı doğrultusunda imar planına korunması gereken tescilli tarihi eser olarak işlendi; parselin Geleneksel Ticaret Alanı kullanımı aynen korunuyor. Karar, CHP ve İYİ Parti grubunun karşı oyuna rağmen oy çokluğuyla alındı. Bu yapı ve duvar artık planda da koruma altında olduğu için yıkılamayacak ve izinsiz değiştirilemeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:639a4147ceb7",
+   "ozet": "Fatih'in Hobyar Mahallesi'ndeki 35,50 m² büyüklüğündeki 969 ada 60 parsel, Koruma Bölge Kurulu kararıyla korunması gerekli kültür varlığı (II. grup eski eser) olarak tescil edildiği için imar planına korunması gereken tescilli tarihi yapı olarak işlendi ve parseldeki 9.50 metrelik yükseklik sınırı kaldırıldı. Parselin geleneksel ticaret alanı kullanımı korunuyor ve karar oybirliğiyle alındı. Bu parseldeki bina artık koruma altındaki tarihi yapı sayılacak, üzerinde yapılacak işler koruma kurallarına bağlı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e648ca1680f1",
+   "ozet": "Hobyar Mahallesi Aşirefendi Caddesi'ndeki 304 ada 62 (eski 38) parselde bulunan tescilli yığma yapı, ocak ve duvar kalıntısı korunması gereken kültür varlığı olarak imar planına işlendi; bu parselin 39 parselle birleştirilme şartı kaldırıldı ve 39 ile 63 (eski 41) parseller arasındaki boşluk Geleneksel Ticaret Alanı'ndan çıkarılıp yola dönüştürüldü. Plan değişikliği, Kültür Varlıklarını Koruma Bölge Kurulu kararı doğrultusunda CHP Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Böylece tarihi yapının bulunduğu parsel yoldan giriş alabilecek ve aslına uygun onarılması için yol açılmış olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c30b51d7dfe2",
+   "ozet": "Ayvansaray Mahallesi'nde Kasturya Sinagogu Vakfı yapısının bulunduğu 1109 m² büyüklüğündeki 2680 ada 2 parselde, tarihi bahçe duvarı ve kapıları korunması gereken anıt eser olarak plana işlendi ve parselin yaya yolunda kalan kısmı Kültürel Tesis Alanı'na alındı. Koruma kurulunun onayladığı değişiklik meclisten oybirliğiyle geçti. Mumhane Caddesi'ne bakan bu parseldeki tarihi duvar ve kapılar artık yol yapımına karşı koruma altında olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Ayvansaray"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e892cd3809fc",
+   "ozet": "Hobyar Mahallesi Türkocağı Caddesi'ndeki 300 ada 13 parselde bulunan İstanbul Erkek Lisesi bahçesinde, 3 kat yüksekliğindeki bina yerinin planı iptal edildi; yerine pansiyon binası ile Kültür ve Spor Merkezi binası için en fazla 1 kat ve en fazla 4 kat yüksekliğinde 2 bina planlandı. Koruma kurulunun istediği düzeltmelerle birlikte karar oybirliğiyle alındı. Alan okul alanı olarak kalıyor ve inşaata başlamadan önce Marmaray hattı için DLH İstanbul Bölge Müdürlüğü'nden uygunluk görüşü alınması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:21fe8b6be0dd",
+   "ozet": "Hobyar Mahallesi'nde 413 ada 10 parseldeki 499,50 m² büyüklüğündeki tarihi yapının (eski Osmanlı Bankası, bugün Garanti Bankası binası) imar planında Dini Tesis Alanı'nda kalan kısmı, tescilli Arpacılar Camii parseliyle sınırı düzeltilerek Geleneksel Ticaret Alanı'na alındı ve yapı korunması gerekli anıt eser olarak işlendi. Kültür Varlıklarını Koruma Bölge Kurulu bu değişikliği uygun bulmuştu, İlçe Müftülüğü ise yapının dini tesis alanında kalmasını istemişti; karar CHP Grubu'nun karşı oyuyla oyçokluğuyla alındı. Bina tamamen ticaret alanında kalacak ve yapının restorasyon projesi Koruma Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:09820cae9d5c",
+   "ozet": "Fatih'in Hobyar Mahallesi'nde Aşirefendi Caddesi'ndeki 304 ada 62 (eski 38) parselde bulunan tescilli tarihi yığma yapı ile ocak ve duvar kalıntısı imar planına işlendi, bu parselin 39 parselle birleştirilme şartı kaldırıldı ve 39 ile 63 (eski 41) parsel arasındaki boşluk Geleneksel Ticaret Alanı'ndan çıkarılarak yol alanına alındı. Karar oyçokluğuyla alındı. Böylece tarihi yapının bulunduğu parsel imar yolundan giriş alabilecek ve parsel Geleneksel Ticaret Alanı'nda kalmaya devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:104371bd7211",
+   "ozet": "Fatih'in Hobyar Mahallesi'ndeki 398 ada 7 parselde bulunan 632,50 m²'lik taşınmazın imar planındaki tescilli tarihi eser işareti kaldırıldı ve parsel H:9.50 metre yükseklik sınırlı Geleneksel Ticaret Alanı olarak düzenlendi. Plan değişikliği, Kültür Varlıklarını Koruma Bölge Kurulu'nun taşınmazın tarihi eser niteliği taşımadığı yönündeki kararına dayanıyor ve meclisten CHP Grubunun muhalefetiyle oyçokluğuyla geçti. Bu parseldeki yapı artık tarihi eser sayılmayacak ve 9.50 metre yükseklik sınırına göre ticaret yapısı olarak kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8355f9ab1b44",
+   "ozet": "Hobyar Mahallesi Türkocağı Caddesi'ndeki 300 ada 13 parselde bulunan İstanbul Erkek Lisesi bahçesinde, 3 katlı bina yerleşimi iptal edilerek yerine 1 katlı ve 4 katlı 2 bina yapılabilmesini sağlayan koruma amaçlı imar planı değişikliği onaylandı; alan orta öğretim alanı olarak kalıyor. Değişiklik, Kültür Varlıklarını Koruma Bölge Kurulu'nun pansiyon binası ve spor salonunun yıkılıp yeni pansiyon ile Kültür ve Spor Merkezi binası yapılmasına izin veren kararı doğrultusunda hazırlandı ve oybirliğiyle kabul edildi. Lise bahçesinde yeni binalar yapılabilecek; yıkım ve inşaat sırasında tarihi kalıntılar denetim altında korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c37dbb225438",
+   "ozet": "Fatih'te Hobyar Mahallesi Bankacılar Sokak'taki 413 ada 10 parselde, bugün Türkiye Garanti Bankası binasının bulunduğu 499,50 m²'lik taşınmazın bir kısmını kapsayan Dini Tesisler Alanı kaldırıldı ve parselin tamamı korunması gereken Anıt Eser Yapı olarak Geleneksel Ticaret Alanı'na alındı. Değişiklik, Kültür Varlıklarını Koruma Bölge Kurulu'nun onayladığı eski hâline göre çizim doğrultusunda hazırlandı ve Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu tarihi binanın restorasyon projesi artık koruma kurulunda değerlendirilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1b43b0a9ef8a",
+   "ozet": "Fatih'te Hobyar Mahallesi Büyük Postane Caddesi'ndeki 417 ada 25 parselde bulunan Kâgir Valide Han, koruma kurulu kararı doğrultusunda imar planına tescilli tarihi yapı olarak işlendi; parsel, tescilli sivil mimarlık örneği yapı bulunan geleneksel ticaret alanı oldu ve plandaki yükseklik sınırları kaldırıldı. Karar oy çokluğuyla alındı. 956,10 m² büyüklüğündeki bu parseldeki han artık korunması gereken kültür varlığı olarak planda yer alıyor ve üzerinde yapılacak işler koruma kurulunun kararlarına bağlı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:03470373f8b9",
+   "ozet": "Fatih'in Hobyar Mahallesi'ndeki 398 ada 7 parselde bulunan 8 katlı binanın tarihi eser (tescilli anıt eser) kaydı, koruma kurulunun 03.12.2014 tarihli 3060 sayılı kararı doğrultusunda imar planından kaldırıldı ve parsel H:9.50 metre yükseklik sınırlı Geleneksel Ticaret Alanı oldu. Karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Bu binada ruhsat gerektirmeyen basit onarımlar artık belediyenin denetiminde yapılabilecek, yeni yapılaşmada 9.50 metre yükseklik sınırı geçerli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1287305d35b0",
+   "ozet": "Fatih'in Hobyar Mahallesi'ndeki 417 ada 25 parselde bulunan tarihi Kagir Valide Han, Kültür Varlıklarını Koruma Bölge Kurulu kararı doğrultusunda imar planına korunması gereken tescilli yapı olarak işlendi. Büyükşehir Belediye Meclisi kararı CHP Grubunun karşı oyuna rağmen oyçokluğuyla kabul etti. Valide Han'ın bulunduğu 956,10 m² parsel geleneksel ticaret alanı olarak kalıyor, ancak yapı artık koruma altındaki tescilli bina olarak planda yer alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:56d0856ff432",
+   "ozet": "Hobyar Mahallesi'nde Aziziye Caddesi'ndeki 301 ada 15 (eski 14) parselde, plana yanlışlıkla işlenen \"korunması gerekli tescilli ahşap, kagir sivil mimarlık örneği yapılar\" işareti kaldırıldı; parsel H:12.50 m yükseklik sınırlı 2. Derece Ticaret Alanı olarak kaldı. Değişiklik, bu binanın tescilli tarihi eser olmadığını belirten İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun 13.02.2013 tarihli 1215 sayılı kararı üzerine hazırlandı ve meclis oybirliğiyle kabul etti. Vakıflar Genel Müdürlüğü'ne ait 92.50 m²'lik bu parseldeki 5 katlı bina artık tescilli yapı sayılmayacak, bu nedenle tarihi eserlere tanınan vergi muafiyetinden de yararlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

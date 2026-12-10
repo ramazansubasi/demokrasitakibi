@@ -1,0 +1,465 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sile:5f7b40598f63",
+   "ozet": "Balibey Mahallesi'nde 34 ada 7 parselin bir kısmı, 34 ada 14 parseldeki orman alanının bir kısmı ve tescil dışı bir alan için hazırlanan imar planı değişikliği teklifi, orman idaresinin 25 yıllığına izin verdiği 2.159,37 m²'lik ulaşım yolunun plana işlenmesi amacıyla değiştirilerek kabul edildi; parselin güneyindeki 20 m genişliğindeki ana yola bağlantının yeniden düzenlenmesi ve orman idaresi ile İstanbul Büyükşehir Belediyesi ulaşım biriminin görüşlerine göre düzeltme yapılması şartı kondu. Karar oybirliğiyle alındı. Turizm tesisi alanında kalan bu boş parsele orman içinden yol açılmasının önü açılıyor; ulaşım birimi bu yolun bölgede ek trafik yükü oluşturacağı uyarısında bulunmuştu.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:e72460140d68",
+   "ozet": "Balibey Mahallesi Ceyda Sokak No:9 adresindeki 266 ada 15 parseldeki taşınmazın belediyeye şartlı bağışı kabul edildi; yer, hayatını kaybeden bağışçının oğlu Umut Uludağ'ın adıyla kreş ya da çocuklar için etüt merkezi olarak kullanılacak ve bahçesine fotoğraflı siyah mermer anı taşı konacak. Devir işlemleri için Belediye Başkanı'na yetki verildi ve karar oybirliğiyle alındı. Mahallede çocuklar için yeni bir kreş ya da etüt merkezi açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:386e811b33f2",
+   "ozet": "Balibey Mahallesi'ndeki 42 ada 129 parselde (13.303,37 m²) belediyeye ait 6991,35 m²'lik hisse, 42 ada 130 parseldeki Yeni Belediye Hizmet Binası karşılığında Milli Emlak Dairesi Başkanlığı ile takas edilecek ve iki taraf arasında hesaplar denkleştirilecek. Plan Bütçe Komisyonu'nun uygun bulduğu rapor oybirliğiyle kabul edildi. Bu takasla Yeni Belediye Hizmet Binası'nın bulunduğu parselin mülkiyet işlemleri yoluna girecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:31ec6de85b43",
+   "ozet": "Çavuş Mahallesi Üsküdar Caddesi No:133'te bulunan ve 01.02.2025'te boşaltılan Şile 1 Nolu Aile Sağlığı Merkezi'nin prefabrik binası, Balibey Mahallesi Atatürk Caddesi'ndeki eski Şile Devlet Hastanesi Başhekimliği binasının bahçesine taşınacak. Taşıma işini belediye üstlenecek, masrafını belediye bütçesinden karşılayacak ve işi Fen İşleri Müdürlüğü yürütecek; karar oybirliğiyle alındı. Taşıma bittiğinde bu aile sağlığı merkezinin hizmetine Balibey'deki yeni yerinden ulaşabileceksin.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çavuş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:aaad4712358b",
+   "ozet": "Şile merkezinin 17.01.2024 onaylı 1/5000 ölçekli nazım imar planı revizyonuna Milli Savunma Bakanlığı, Milli Emlak Dairesi Başkanlığı ve Mezarlıklar Dairesi Başkanlığı askı süresinde itiraz etti; itirazlar Çavuş Mahallesi 70 ada ile Balibey Mahallesi 42, 38 ve 141 adalardaki askeri güvenlik bölgesinde kalan hazine arazilerini kapsıyor. Meclis, planların güncel askeri güvenlik bölgesi sınırlarına ve mezarlık görüşüne göre düzeltilmesi için 1/5000 ve 1/1000 ölçekli planların Şile Belediyesi'ne geri gönderilmesine oybirliğiyle karar verdi. Bu mahallelerdeki plan henüz kesinleşmedi, düzeltilmiş plan yeniden hazırlanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çavuş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:23a0538f53cc",
+   "ozet": "Şile'nin Balibey Mahallesi'nde 38 ada 57, 58, 59 parseller, 933 ada 1 parsel ve 934 ada 1, 2, 3, 4, 5 parselleri kapsayan \"18. Madde Uygulama Sınırı\" kaldırıldı; konut, park, idari tesis ve yol alanları olduğu gibi korunuyor. Planlama Müdürlüğü ile Ulaşım Planlama Şube Müdürlüğü teklifi eşitlik ilkesine aykırı ve teknik hatalı bulsa da komisyon raporu, CHP ve İYİ Parti Grubu'nun karşı çıkmasına rağmen oyçokluğuyla kabul edildi. Bu parsellerin sahipleri artık 18. madde düzenlemesi kapsamında yeniden arazi payı vermek zorunda kalmayacak, ancak uygulama öncesinde ayrıntılı jeolojik-jeoteknik etüt yapılıp onaylatılması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4e5ea1100d2c",
+   "ozet": "Şile'nin Balibey Mahallesi'ndeki 10 m genişliğindeki Tepe Sokak, genişliği değiştirilmeden 378 ada sınırına denk gelecek şekilde batıya kaydırıldı. Böylece 378 ada 6, 14, 15, 16 ve 17 parsellerin yaklaşık 450 m²'lik kısmı yoldan konut alanına alınırken 38 adanın yaklaşık 450 m²'lik kısmı konut alanından yola alındı; yapılaşma hakkında artış yok ve karar oybirliğiyle alındı. Bu parsellerin sahipleri ikinci kez yol için arazi bırakmak zorunda kalmayacak, ancak burada inşaat için önce ayrıntılı zemin etüdü yapılıp onaylatılması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2a8a15f1fccb",
+   "ozet": "Şile Balibey Mahallesi'ndeki 368 ada 7 parselin Turizm Tesisi Alanı'ndan Turizm Konut Alanı'na alındığı 25.09.2020 tarihli 1/5000 ölçekli plan değişikliğine yapılan itiraz, konuyla ilgili hukuki süreç devam ettiği için karara bağlanmadan Planlama Müdürlüğü'ne geri gönderildi. Komisyon raporu CHP ve İYİ Parti grubunun karşı oyuna rağmen oyçokluğuyla kabul edildi. Bu kararla itiraz hakkında şimdilik bir sonuç çıkmadı, parseldeki mevcut plan değişikliği yerinde duruyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7d77d02be346",
+   "ozet": "Şile'nin Balibey Mahallesi'ndeki 42 ada 120 parselde Belediye Hizmet Alanı kaldırılarak yerine belediye hizmet binası, kaymakamlık gibi resmi kurum binaları için İdari Tesis Alanı ayrıldı; yaklaşık 22.798 m² büyüklüğündeki bu parsel Şile Belediyesi'ne ait ve askeri güvenlik bölgesi içinde kalıyor. Teklif, komisyonun istediği fonksiyon çizgisi düzeltmesiyle birlikte oybirliğiyle kabul edildi. Bu parsele resmi kurum binaları yapılabilecek, ancak ayrıntılı jeolojik-jeoteknik zemin etüdü yapılmadan inşaata başlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9270ef04bcf4",
+   "ozet": "Şile'nin Balibey Mahallesi'nde 42 ada 85, 102, 127 ve 128 parsellerin bir kısmındaki park alanı kaldırılarak bir bölümü İdari Tesis Alanı (Emniyet Hizmet Alanı), bir bölümü 7m genişliğinde yol yapıldı; 42 ada 102 ile 103 parseller arasından geçen 10 metrelik imar yolu da iptal edilip Emniyet Hizmet Alanı'na katıldı. Değişiklik, İçişleri Bakanlığı'nın yapmayı düşündüğü İlçe Emniyet Müdürlüğü hizmet binası için hazırlandı ve İmar ve Bayındırlık Komisyonu raporu oybirliğiyle kabul edildi. Bu alana emniyet binası yapılabilecek, ancak mahalle buradaki park alanını ve 10 metrelik yolu kaybediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b3757e73b4bf",
+   "ozet": "Şile'nin Balibey Mahallesi'ndeki yaklaşık 22.798 m² büyüklüğündeki 42 ada 120 parselin belediye hizmet alanı olan kısmı, belediye hizmet binası ve kaymakamlık gibi resmi kurum binalarının yapılabileceği İdari Tesis Alanı'na alındı; Büyükşehir İmar ve Bayındırlık Komisyonu fonksiyon çizgisini düzenleyerek teklifi değiştirerek uygun buldu. Karar oybirliğiyle alındı. Askeri güvenlik bölgesinde kalan ve sık ağaçlık olan bu arsada, ayrıntılı jeolojik ve jeoteknik etüt yapılmadan inşaata başlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3d460350060a",
+   "ozet": "Şile'nin Balibey Mahallesi'nde Şehit Levent Birben Caddesi ile Fener Caddesi arasında kalan ve mahalle listelerinde \"Vadiiçi Park\" diye geçen isimsiz parka \"Kültür Parkı\" adı verildi. Ad değişikliğini Şile Çevre Gönüllüleri Derneği istedi ve karar oybirliğiyle alındı. Bu park artık resmi olarak Kültür Parkı adıyla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:507c104d0d35",
+   "ozet": "Şile'nin Balibey Mahallesi'nde Akmercan Sokak'ın doğusunda, 987 ada 1 parsel ile 988 ada 9 parsel arasındaki yaklaşık 2600 m²'lik kimseye ait olmayan alan, parktan çıkarılıp Belediye Hizmet Alanı'na alındı; burada ambalaj ayrıştırma tesisi yapılması planlanıyor. Ulaşım Planlama ve Yeşil Alan müdürlüklerinin olumsuz görüşüne rağmen komisyon raporu, CHP ve İYİ Parti grubunun karşı oyuyla oyçokluğuyla kabul edildi. Bu alanda park yerine belediye tesisi yapılabilecek, ancak önce ayrıntılı zemin etüdü yapılması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5bf982673243",
+   "ozet": "Şile'nin Balibey Mahallesi'nde imar planında park ve dinlenme alanı olan, Hazine'ye ait 17.164 m² büyüklüğündeki 42 ada 11 parsel ile yanındaki yaklaşık 1.898 m²'lik tescil dışı alan Mezarlık Alanı'na alındı. Plana, İl Sağlık Müdürlüğü'nün 06.12.2019 tarihli mezarlık yer seçim raporundaki şartlar yerine getirilmeden uygulama yapılamayacağı notu eklendi ve karar oybirliğiyle alındı. Şu an ağaçlık olan bu alanda park yerine mezarlık kurulacak; alanın %5'ini geçmemek üzere idari hizmet binası, otopark ve defin hizmet birimleri yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:abc97ffff99e",
+   "ozet": "Şile Balibey Mahallesi'nde Akmercan Sokak'ın doğusunda, 987 ada 1 parsel ile 988 ada 9 parsel arasındaki yaklaşık 2600 m²'lik tapusuz alan park alanından çıkarılıp Belediye Hizmet Alanı'na alındı; burada ambalaj ayrıştırma tesisi yapılması planlanıyor. Ulaşım Planlama ile Yeşil Alan ve Tesisler Yapım müdürlükleri olumsuz görüş verse de karar CHP ve İYİ Parti grubunun muhalefetine karşın oyçokluğuyla kabul edildi. Mahallendeki bu ağaçlık alan park olmayacak, ayrıntılı zemin etüdü yapılmadan burada inşaata başlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:72f98241eafc",
+   "ozet": "Şile Balibey Mahallesi'nde belediyeye ait 368 ada 7 parsel, 368 ada 6 parselin bir kısmı ve bir kısım kadastral boşluk, yaklaşık 36.500 m² büyüklüğündeki Turizm Tesisi Alanı'ndan Turizm-Konut Alanı'na ve 7 m genişliğinde yaya yoluna alındı; konut yapılırsa en küçük parsel büyüklüğü komisyonun değişikliğiyle 350 m² yerine 500 m² oldu. Karar oyçokluğuyla, CHP Grubu'nun muhalefetiyle alındı. Deniz kıyısına yaklaşık 150 metre mesafedeki bu boş ve kısmen ağaçlık alanda artık otel yerine konut ya da turizm tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:80ca9d381c26",
+   "ozet": "Şile'nin Balibey Mahallesi'nde Şile Belediyesi'ne ait 368 ada 7 parsel ile 368 ada 6 parselin bir kısmını kapsayan yaklaşık 36.500 m²'lik alan, 1/5000 ölçekli planda Turizm Tesisi Alanı'ndan Turizm Konut Alanı'na alındı. Planlama Müdürlüğü teklifin nüfusu artıracağı ve donatı alanı ayrılmadığı gerekçesiyle yeniden değerlendirilmesini önermişti, ancak İmar ve Bayındırlık Komisyonu raporu CHP ve İYİ Parti Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Bu alanda yalnızca otel yerine konut da yapılabilecek, en küçük parsel büyüklüğü 10000 m²'den konut için 350 m²'ye düşüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8c08849e51e9",
+   "ozet": "Şile'nin Balibey Mahallesi'nde, 42 ada 10 parselin bir kısmı ile yanındaki tescil dışı alan cami alanından parka, 1025 ada 4 parsel ile yanındaki tescil dışı alan ise parktan cami alanına alındı; değişiklikle yaklaşık 2060 m² alan parka, yaklaşık 3900 m² alan dini tesis alanına çevriliyor. Planlama Müdürlüğü park alanı azaldığı ve dava sürdüğü için ertelenmesini önerse de komisyon, cami zaten yapıldığı ve yer Diyanet İşleri Başkanlığı'na verildiği için teklifi uygun buldu ve karar oybirliğiyle kabul edildi. Mahallede mevcut caminin olduğu yer plana dini tesis alanı olarak işlenecek, ağaçlık alanın bulunduğu 42 ada 10 parseldeki kısım ise park olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:839914b75e6f",
+   "ozet": "Şile'nin Balibey Mahallesi'ndeki, İSKİ'ye ait 7231,97 m² büyüklüğündeki 42 ada 119 parsel, imar planında Askeri Alanlar'dan çıkarılıp Belediye Hizmet Alanı (İSKİ Hizmet Alanı) yapıldı. Karar, CHP Grubunun karşı oyuna rağmen oyçokluğuyla kabul edildi. Büyük kısmı ağaçlık olan bu parselde, ayrıntılı zemin etüdü yapıldıktan sonra İSKİ hizmet tesisi kurulabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:13224618e244",
+   "ozet": "Şile'nin Balibey Mahallesi'ndeki 7231,97 m² büyüklüğündeki 42 ada 119 parsel, imar planında Askeri Alan'dan Belediye Hizmet Alanı'na alındı; buradaki eski askeri lojmanlar kaldırılarak yerine İSKİ hizmet binası yapılması planlanıyor. Karar oyçokluğuyla alındı. Parselde ayrıntılı jeolojik-jeoteknik etüt yapılmadan inşaata başlanamayacak; bu çalışmanın ardından alanda belediye ve İSKİ hizmetleri verilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:26f44500da49",
+   "ozet": "Şile'nin Balibey Mahallesi'nde 4560 m² büyüklüğündeki 140 ada 1 parsel ile yanındaki tescil dışı alanın Askeri Alan'dan 400k/ha yoğunlukta E:1.00 yapılaşmalı K1 Konut Alanı'na alınmasına TMMOB Şehir Plancıları Odası İstanbul Şubesi'nin yaptığı itiraz reddedildi. İtirazda yoğunluğun çevredeki 300k/ha konut alanlarından yüksek olduğu ve yeni nüfus için donatı alanı ayrılmadığı belirtilmişti; karar CHP Grubu ve İYİ Parti'nin muhalefetiyle oyçokluğuyla alındı. Bugün 4 adet 4 katlı askeri lojmanın bulunduğu bu Şile Belediyesi arsası konut alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c512b29447da",
+   "ozet": "Şile'nin Balibey Mahallesi'ndeki belediyeye ait 22798,03 m²'lik 42 ada 120 parselin \"Askeri Alanlar\"dan \"Belediye Hizmet Alanı\"na alınmasını sağlayan 24.11.2017 tarihli 1/5000 ölçekli plan değişikliğine TMMOB Mimarlar Odası ile meclis üyelerinin yaptığı itirazlar reddedildi. Komisyon, İBB Üstyapı Projeler Müdürlüğü'nün çevredeki yapılaşmayı ve mevcut ağaç dokusunu dikkate alarak proje hazırladığını gerekçe gösterdi; karar CHP Grubu'nun muhalefetiyle oyçokluğuyla alındı. Plan değişikliği yürürlükte kalıyor; parseldeki eski askeri lojmanların kaldırılıp yerine yeni belediye hizmet binası yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c646b7cc0738",
+   "ozet": "Şile Balibey Mahallesi'nde 4560 m²'lik 140 ada 1 parselin ve yanındaki tapusuz alanın Askeri Alan'dan 400k/ha yoğunlukta, E:1.00 yapılaşmalı K1 Konut Alanı'na alınmasına Mimarlar Odası'nın yaptığı itiraz reddedildi. Komisyon, parselde zaten 4 adet 4 katlı askeri lojman binası bulunduğunu ve daha düşük yapılaşma verildiğini gerekçe gösterdi; karar CHP Grubunun karşı oyuna rağmen oyçokluğuyla alındı. Şile Belediyesi'ne ait bu arsa konut alanı olarak kalıyor ve burada konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0ad108a09202",
+   "ozet": "Şile Balibey Mahallesi'nde Maliye Hazinesi'ne ait 926 ada 2 parsel, 948 ada 1 parsel, 38 ada 52-53 parsellerin bir kısmı ve tescil dışı bir alan, konut, park ve yol alanından çıkarılarak İdari Tesis Alanı'na alındı; burada Şile için yeni Adalet Sarayı ve lojman yapılabilecek. Karar oybirliğiyle alındı. Bu alandaki konut ve park planı iptal edildiği için ayrıntılı zemin etüdü onaylandıktan sonra adliye binası inşa edilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:50e68542dc4b",
+   "ozet": "Balibey Mahallesi'nde 31 ada 11 parselin Dinlenme ve Rekreasyon Alanı'nda kalan yaklaşık 390 m²'lik kısmı Yol Alanı'na alındı; bu bölüm bugün yanındaki 34 ada 61 parseldeki otelin otoparkı olarak kullanılıyor. Komisyon, değişikliğin yol alanını artırdığı ve yaklaşık 7 metre genişliğindeki yolun devamını sağladığı gerekçesiyle teklifi uygun buldu, karar oyçokluğuyla alındı. Bu alan artık dinlenme ve rekreasyon alanı değil, yol olarak planlanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7025610b8c46",
+   "ozet": "Şile'nin Balibey Mahallesi'ndeki 140 ada 1 parsel ile yanındaki tapuya kayıtlı olmayan alan, imar planında \"Askeri Alanlar\"dan \"K1 Konut Alanı\"na alındı; komisyon, yapılaşma emsalinin 1.00 olacağı plan notunu ekleyerek teklifi değiştirerek uygun buldu. Şile Belediyesi'ne ait 4560 m² büyüklüğündeki bu parselde bugün 4 katlı 4 askeri lojman binası bulunuyor. Karar oyçokluğuyla alındı ve bu belediye arazisinde konut yapılmasının önü açıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fdfa3e976263",
+   "ozet": "Şile'nin Balibey Mahallesi'nde, üzerinde 4 adet 4 katlı askeri lojman bulunan ve Şile Belediyesi'ne ait 4560 m² büyüklüğündeki 140 ada 1 parsel, imar planında Askeri Alanlar'dan Konut Alanı'na alındı. İlçe belediyesinin önerdiği KAKS:1.20 yapılaşma hakkı KAKS:1,00'e düşürülerek ayrık nizam, 3 kat, ön bahçe 5m ve yan bahçe 3m şartlarıyla kabul edildi; karar CHP Grubu'nun karşı oyuyla oyçokluğuyla alındı. Bu parselde artık askeri lojman yerine en fazla 3 katlı konutlar yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:153304d70402",
+   "ozet": "Şile'nin Balibey Mahallesi'ndeki belediyeye ait 22798,03 m² büyüklüğündeki 42 ada 120 parselin askeri alan olan kısmı, 1/5000 ölçekli Nazım İmar Planı değişikliğiyle Belediye Hizmet Alanı'na alındı. Plana göre buradaki eski askeri lojmanlar kaldırılıp yerine yeni belediye hizmet binası yapılacak; ayrıntılı jeolojik-jeoteknik etüt yapılmadan inşaata başlanamayacak. Karar CHP Grubu'nun muhalefetine karşın oyçokluğuyla kabul edildi ve büyük bölümü ağaçlık olan bu alan belediye hizmetleri için yapılaşmaya açılmış oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2b8499cbbf72",
+   "ozet": "Şile'nin Balibey Mahallesi'nde Şile İtfaiye Grup Amirliği'nin bulunduğu 5207,00 m² büyüklüğündeki 29 ada 1 parsel ile yanındaki tapusuz alan, imar planında İdari Tesis Alanı'ndan Belediye Hizmet Alanı (İtfaiye Hizmet Alanı) olarak değiştirildi ve bu alanda binaların yola ve komşu parsele olan çekme mesafeleri serbest bırakıldı. Değişikliğin sebebi, itfaiye araçlarının uzun olması ve araçların manevra yapacak yeterli alanının olmamasıydı; karar oybirliğiyle alındı. Böylece itfaiye binasının hazırlanan projesi uygulanabilecek ve mahalledeki itfaiye istasyonu araçlarına daha uygun hale getirilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3a0127536696",
+   "ozet": "Şile'nin Balibey Mahallesi'ndeki 22798,03 m² büyüklüğündeki 42 ada 120 parselin imar planında Askeri Alanlar'da kalan kısmı Belediye Hizmet Alanı'na alındı; parselin bir kısmı 20m ve 17m genişliğindeki yol alanında kalmaya devam ediyor. Plana göre buradaki eski askeri lojmanlar kaldırılıp yerine yeni belediye hizmet binası yapılacak; Ulaşım Planlama Müdürlüğü ağaçlık alanın yapılaşmaya açılmasının trafiği artıracağı uyarısıyla olumsuz görüş vermişti ve karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Ayrıntılı jeolojik-jeoteknik etüt yapılmadan alanda inşaat başlayamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bc65e43d235d",
+   "ozet": "Balibey Mahallesi'nde 42 ada 10 parselin Dini Tesisler Alanı'nda kalan yaklaşık 1350 m²'lik kısmı Park Alanı'na, 226 ada 11 parselin doğusundaki yaklaşık 2070 m²'lik park alanı ise Dini Tesisler Alanı'na alındı. Yeşil alanlardan sorumlu müdürlük park alanının yaklaşık 720 m² azalacağı gerekçesiyle olumsuz görüş verse de meclis değişikliği donatı alanlarının yer değiştirmesi sayarak oybirliğiyle kabul etti. Bu iki alanda henüz yapılaşma yok; ileride parselin bir kısmına park, parkın yerine ise ibadet yeri yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dc8b37d8943b",
+   "ozet": "Şile'nin Balibey Mahallesi'ndeki 3 adet isimsiz yola \"Bahçecik Sokağı\", \"Atlas Çiçeği Sokağı\" ve \"Hatmi Çiçeği Sokağı\" adları verildi. Karar oybirliğiyle alındı. Bu yollardaki binalar artık bu sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a76f157b1032",
+   "ozet": "Şile'nin Balibey Mahallesi'ndeki 27 ada 80 parselde, kafeterya, değirmen, pazaryeri, otopark ve yürüyüş yolları içeren \"Şile Değirmeni ve Yakın Çevresi Düzenleme Projesi\" için plan değişikliği teklifi uygun bulundu: Tavanlı Caddesi, Havadar ve Kaya Sokak ile çevrili alanda park ve çocuk bahçesi kullanımı çoğunlukla korunuyor, sahil şeridinin ikinci 50 m'lik bölümü dışında kalan kısım E:0.20, 2 kat (en çok 7.50m) yapılaşmayla \"Günübirlik Alanlar\"a alınıyor ve çevredeki yollar 12 m genişlikte yeniden düzenleniyor. Karar, CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Alan Birinci Derece Doğal Sit Alanı ve sahil şeridinde kaldığı için planın yürürlüğe girmesi Çevre ve Şehircilik Bakanlığı'nın onayına bağlı; onaylanırsa çoğunlukla ağaçlık olan bu alanda değirmen ve günübirlik tesisler yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3b683397b9ec",
+   "ozet": "Şile Balibey Mahallesi'ndeki Mercanköşk Caddesi'nin güzergâhını değiştiren imar planı değişikliği, 230 adanın batısındaki yolun 17.00 m genişlikte kalması şartıyla değiştirilerek onaylandı. Caddenin 64, 42, 141, 195, 197 ve 198 adalar arasındaki kısmı genişliği değişmeden güneybatıya kaydırılıyor ve karar oybirliğiyle alındı. Caddeye cephesi olan parsellerin sahiplerinin yeniden arsa bırakmak zorunda kalması bu kısımda önleniyor, ancak 230 ada önünde yol daraltılmadığı için oradaki parseller 17.00 m'lik yol genişliğinden etkilenmeye devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6cc6a64b5c03",
+   "ozet": "Şile'nin Balibey Mahallesi'ndeki 42 ada 7 parselde parka ayrılmış yaklaşık 740 m²'lik kısmın 100 k/ha yoğunlukta K5 Konut Alanı'na alınması teklifi reddedildi. Teklif yeşil alanı azalttığı, yaklaşık 260 m² ek inşaat alanı getirdiği ve kamu yararı taşımadığı gerekçesiyle uygun bulunmadı; karar oybirliğiyle alındı. Parselin park alanı olarak ayrılan kısmı park olarak kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2dfccc709d2a",
+   "ozet": "Şile'nin Balibey Mahallesi'nde 165 sayılı parselin önünden geçen isimsiz yola Kuzey Yıldızı Sokağı adı verildi. Başta önerilen Canan Sokağı adı yerine komisyonun önerdiği bu ad oybirliğiyle kabul edildi. Bu yoldaki binalar artık Kuzey Yıldızı Sokağı adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d99e5cab5b49",
+   "ozet": "Şile'nin Balibey Mahallesi'ndeki 3802 m² büyüklüğündeki boş 39 ada 2 parselin Günübirlik Tesis Alanı'ndan Konut Alanı'na alınması teklifi reddedildi. Parselin 2. derece sahil şeridinde kalması, 570 m² ek inşaat alanı getirmesi ve yerine eşdeğer bir alan ayrılmaması gerekçe gösterildi; karar oybirliğiyle alındı. Parsel günübirlik tesis alanı olarak kalıyor, buraya konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2f8024fc012a",
+   "ozet": "Şile'nin Balibey Mahallesi'nde 11 pafta 142 ada 6 parsel (495 m2) ile 7 parsel (511 m2), 1/5000 ölçekli planda \"Konut Alanları (100 kişi/ha)\" kullanımından \"Emniyet Hizmet Alanı\"na alındı. Maliye Hazinesi'ne ait ve İçişleri Bakanlığı'na ayrılmış bu boş parsellerle ilgili karar oybirliğiyle alındı. Bu parsellere konut yerine emniyet hizmet binası yapılabilecek, ancak önce 1/1000 ölçekli uygulama imar planı hazırlanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f2a3e4042751",
+   "ozet": "Şile'nin Balibey Mahallesi'nde 11 pafta 27 ada 74 parsel (737 m2) ile 75 parsel (691m2), konut alanından Emniyet Hizmet Alanı'na alındı. Hazineye ait ve İçişleri Bakanlığı'na verilmiş bu boş arsalar için karar oybirliğiyle alındı. Burada emniyet binası yapılabilecek, ancak önce 1/1000 ölçekli uygulama imar planı hazırlanması ve zemin etüdü yapılması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d285b5695160",
+   "ozet": "Şile Belediyesi'nin, 17/12/2012 onaylı Şile Merkez Etkilenme Bölgesi nazım imar planında Çayırbaşı Köyü, İmrendere Köyü ve Balibey Mahallesi'ndeki Küçük Sanayi Alanı'na yaptığı itiraz kabul edildi; park, belediye hizmet, idari tesis, dini tesis ve sağlık tesisi alanlarının yerleri değişecek, 15 metrelik yolların yerine yeni ulaşım aksı çizilecek. Ancak Çayırbaşı Köyü'ndeki 630 parsel ve çevresindeki tescil dışı alan eski haliyle korunacak, 887 adadaki konut alanı ticaret alanı yapılacak; karar oybirliğiyle alındı. Balibey'de 384, 960, 961, 963 ve 964 adalardaki arsa sahipleri ve sanayi alanında iş yeri olanlar, parsellerinin yeni plandaki kullanımını kontrol etmeli.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e6af1b58661a",
+   "ozet": "Şile'nin Balibey Mahallesi'ndeki 60 ada 2 ve 3 parsellerin birleştirilerek tek bina yapılmasına ilişkin imar planı değişikliği teklifi onaylanmadı; dosya yeniden incelenmek üzere Planlama Müdürlüğü'ne geri gönderildi. Alan iki yola cepheli olduğu için Ulaşım Planlama Müdürlüğü'nün ulaşım bağlantılarını tekrar incelemesi ve Kamulaştırma Müdürlüğü'nün değerlendirme yapması istendi; karar oybirliğiyle alındı. Şimdilik bu parsellerde bir değişiklik yok, teklif yeniden incelendikten sonra meclise tekrar gelecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sile:1b265216570b",
+   "ozet": "Belediyenin Geredeli (4320 ada 17 parselde 2,04 m²), Değirmençayırı (1703 ada 172 parselde 19,94 m²), Teke (2056 ada 396 parselde 6,14 m²), Yaka (1800 ada 170 parselde 22,24 m²) ve Hacı Kasım (122 ada 55 parselde 172,10 m²) mahallelerindeki arsalarda sahip olduğu hisseler, parselin diğer ortaklarına değer biçilerek satılacak. Karar oybirliğiyle alındı. Bu arsalarda belediyeyle ortak olan sahipler belediyenin payını satın alarak parselin tamamına sahip olabilecek; almazlarsa pay ortaklığın giderilmesi yoluyla sattırılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Değirmençayırı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Geredeli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Hacı Kasım"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Teke"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:212461aad29a",
+   "ozet": "Belediyeye ait Ahmetli Mahallesi 602 ada 6 parsel, 3959 ada 66 parsel ve 3984 ada 33 parsel, Çavuş Mahallesi 988 ada 5 ve 7 parseller, Erenler Mahallesi 1508 ada 2 parsel, Kurfallı Mahallesi 2120 ada 133 parsel, Yaka Mahallesi 123 ada 4 parsel, Hasanlı Mahallesi 1983 ada 29 parsel, Korucuköy Mahallesi 1882 ada 21 parsel, Şuayipli Mahallesi 2877 ada 28 parsel ve 2874 ada 4 parsel, Geredeli Mahallesi 4244 ada 17 parsel ve 4245 ada 97 parsel, Üvezli Mahallesi 2380 ada 22 parsel, Değirmençayırı Mahallesi 1715 ada 9 parsel, Kabakoz Mahallesi 3465 ada 7 parsel ve Kadıköy Mahallesi 1531 ada 3 parsel için belediyeye satış yetkisi verildi. Karar oy çokluğuyla alındı. Bu belediye arsaları satışa çıkarılabilecek; satış bedeli ve tarihi kararda yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Ahmetli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Değirmençayırı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Erenler"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Geredeli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Hasanlı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kabakoz"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kadıköy"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kurfallı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yaka"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çavuş"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Üvezli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Şuayipli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f109591ca898",
+   "ozet": "Şile'deki Yaka Mahallesi'nde yaklaşık 35.280 m²'lik konut alanını çevreleyen ve parsellerden eşit oranda yol ve kamu alanı payı kesilmesini sağlayan 18. Madde Uygulama Sınırı, Yaka Köyü Uygulama İmar Planı'ndan kaldırıldı; Büyükşehir Planlama Müdürlüğü plan raporu, kurum görüşleri ve Koruma Bölge Kurulu görüşü eksik olduğu için olumsuz değerlendirse de İmar ve Bayındırlık Komisyonu uygulamayı kolaylaştırdığı gerekçesiyle değişikliği uygun buldu. Karar MHP Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Bu sınırdan etkilenen ve mağdur olduklarını söyleyen parsel sahipleri artık bu toplu düzenlemeyi beklemeden imar planına göre işlem yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:96efe9819a77",
+   "ozet": "Şile'de Yaka Mahallesi'ndeki (talepte Değirmençayırı Mahallesi olarak geçen) isimsiz yollara \"Şerife Bacı Sokağı\", \"Kara Fatma Sokağı\" ve \"Nene Hatun Sokağı\" adları verildi. Karar oybirliğiyle alındı. Bu yollardaki binalar artık bu sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Değirmençayırı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sile:b71f4ce57724",
+   "ozet": "Belediyenin hissedar olduğu arsalardaki küçük payların, parselin diğer hissedarlarına bedel biçilerek satılması kabul edildi: Ovacık 4165 ada 10 parselde 25,23 m², Ahmetli 3959 ada 149 parselde 11,57 m², Ovacık 4179 ada 74 parselde 4,96 m², Sofular 2475 ada 79 parselde 25,80 m², Kömürlük 1848 ada 46 parselde 1,34 m² ve Göçe 3613 ada 49 parselde 22,91 m². Karar oybirliğiyle alındı. Bu parsellerin diğer sahipleri belediyenin payını satın alarak arsanın tamamına sahip olabilecek; satın almazlarsa pay, ortaklığın giderilmesi yoluyla sattırılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Ahmetli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Göçe"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kömürlük"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Ovacık"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Sofular"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5f9b74c22a7e",
+   "ozet": "Şile'nin Sofular Mahallesi imar planına yapılan itirazlarda Şile Belediye Meclisi'nin kabul ettiği değişiklikler (212 ve 407 parsellerde Park Alanı'nın konuta çevrilmesi; 104 ada 2, 107 ada 1, 101 ada 2, 109 ada 1 parseller ile 52 parselin bitişiğindeki alanın Ağaçlandırılacak Alan'a alınması) uygulanmadı, 8.5 numaralı Ağaçlandırılacak Alan plan notu iptal edildi ve 106, 113, 117, 120, 122, 123, 124 numaralı itirazlarda mevcut plan şartları korundu. Karar CHP Grubunun muhalefetiyle oy çokluğuyla alındı. Bu parsellerde yapılaşma artmayacak; park alanı ve ağaçlandırılarak korunacak alanlar eskisi gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Sofular"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ebd0b4fb1c07",
+   "ozet": "Şile İlçesi Sofular Mahallesi için hazırlanan PinNo:UİP-25272 numaralı 1/1000 ölçekli uygulama imar planı teklifi, ilgili kurumların görüşleri doğrultusunda kabul edildi; teklifte plan nüfusu 1841 kişi iken üst ölçekli nazım planda 1552 kişi olduğu için aradaki farkların giderilmesi amacıyla büyükşehir belediyesi yeni bir 1/5000 ölçekli nazım imar planı hazırlayıp meclise sunacak. Karar oybirliğiyle alındı. Sofular'da yapılaşma kuralları bu planla belirlenecek, ancak plan nazım planla uyumlu hale getirilene kadar süreç devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Sofular"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

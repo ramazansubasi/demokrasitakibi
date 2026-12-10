@@ -1,0 +1,47 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:97ac4914d7be",
+   "ozet": "Ataşehir'deki Mustafa Kemal ve Aşık Veysel mahallelerinin 1/5000 ölçekli Revizyon Nazım İmar Planı'na yapılan toplam 248 itiraz karara bağlandı: 3001 Caddesi'ne cepheli konut adaları Ticaret+Konut Alanı'na alındı, dere hattı üzerine çizilen yollar yeniden düzenlendi, 2201 ve 2202 adalardaki İbadet Alanı Park Alanı'na çevrilip ibadet alanı 2178, 2179, 2182 ve 2183 adaların kesişimine taşındı, 2163 ada 19 ve 33 parseller parktan konuta alındı, 1019 adanın güneyindeki Sosyal Tesis Alanı'na cemevi yapılabilmesi için plan notlarına \"Cemevi\" ifadesi eklendi. Mahkeme kararları gereği 2201 ada 15, 16, 17, 18, 19 ve 29 parseller ile 2202 ada 19 ve 20 parseller Yüksek Yoğunluklu Konut Alanı'na (500 kişi/ha) alındı, sel riskli alanlarda bina giriş kotunun taşkın kotunun üzerinde olması şartı getirildi ve diğer tüm itirazlar reddedildi. Karar oyçokluğuyla alındı; bu iki mahallede mülkün varsa parselinin yeni plandaki durumunu kontrol etmen gerekebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a34f75c3bb79",
+   "ozet": "Ataşehir'deki Esatpaşa Mahallesi'nde bulunan Çiçekçi Çıkmazı, vatandaşa ait bir parselin üzerinden geçtiği için iptal edildi; 12.06.2013 tarihli 1209 numaralı kararda mahalle adı yanlışlıkla Aşıkveysel yazıldığı için bu hata düzeltildi. Karar oybirliğiyle alındı. Çiçekçi Çıkmazı adı artık Esatpaşa Mahallesi'nde kullanılmayacak, buradaki adres kayıtları güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Esatpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ee0a9d777351",
+   "ozet": "Ataşehir'de Aşıkveysel Mahallesi'ndeki Çiçekçi Çıkmazı ile Yenisahra Mahallesi'ndeki Doğuş Sokağı, vatandaşa ait parsellerin üzerinden geçtiği için iptal edildi; Küçükbakkalköy Mahallesi'ndeki Suat Uğur Sokağı'nın adı, vatandaşlardan gelen yoğun istek üzerine Çardak Sokağı olarak değiştirildi. Karar oybirliğiyle alındı. Bu sokaklardaki binaların adres bilgileri yeni duruma göre güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Aşıkveysel"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Küçükbakkalköy"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Yenisahra"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

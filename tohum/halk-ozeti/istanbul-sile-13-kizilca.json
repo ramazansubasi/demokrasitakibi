@@ -1,0 +1,72 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:b7e39717f534",
+   "ozet": "Şile'nin Kızılca Mahallesi'ndeki 15 metre genişliğinde ve 1400 metre uzunluğundaki Cemiyet Sokağı'nın adı Aydere Caddesi olarak değiştirildi, yol türü de sokaktan caddeye çevrildi. Karar oybirliğiyle alındı. Bu yoldaki 10 yapıda, 13 bağımsız bölümde kayıtlı 15 kişinin adres bilgisi değişecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Kızılca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:d4a822ddcdfd",
+   "ozet": "Kızılca Mahallesi'ndeki Cemiyet Sokak'ın adının Aydere Caddesi olarak değiştirilmesi, mahalle muhtarının dilekçesi üzerine kabul edildi. Karar oybirliğiyle alındı ve son onay için İstanbul Büyükşehir Belediyesi'ne gönderilecek. Büyükşehir meclisi onaylarsa bu yoldaki binaların adresi Aydere Caddesi olarak değişecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Kızılca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1a32f680b8fa",
+   "ozet": "Şile'nin İmrendere Mahallesi'ndeki isimsiz imar yollarına ad verildi: İmren Caddesi ile 4157 ada 1 parsel arasındaki yol Kördere Sokağı, Yeşildere Caddesi'nde 4134 ada 6 parsel ile 4134 ada 28 parsel arasındaki yol Portakal Çiçeği Sokağı, 4127 ada 19 parsel ile 4127 ada 3 parsel arasındaki yol Üzüm Bağları Sokağı oldu. Şile Belediyesi'nin talebi Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu yollardaki binalar artık bu sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "İmrendere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c52539b274ef",
+   "ozet": "Şile'nin Kızılca Mahallesi'nde adı olmayan yollara ad verildi: Kızılcaköy Caddesi ile 0 ada 967 parsel arasındaki yol Dereaçma Sokağı, Bozoklu Sokağı ile 2991 ada 3 parsel arasındaki yol Soğukçeşme Sokağı, 2990 ada 2 parsel ile 2988 ada 15 parsel arasındaki yol Dağ Sokağı oldu. Karar Büyükşehir Belediye Meclisinde oybirliğiyle alındı. Bu yollardaki binalar artık bu sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Kızılca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:10081b530e68",
+   "ozet": "Kızılca Mahallesi'nde 2989 ada 1 parselin yanından geçen ve adı olmayan imar yollarına Dereaçma Sokak, Dağ Sokak ve Soğukçeşme Sokak adlarının verilmesi kabul edildi. Karar oybirliğiyle alındı. Son onay İstanbul Büyükşehir Belediye Meclisi'nde verilecek; onaylanınca bu yollardaki binalar bu sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Kızılca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d476dba25e14",
+   "ozet": "Şile'nin Kızılca Mahallesi'nde Büşra Sokağı ile Cemiyet Sokağı arasında kalan isimsiz yola \"Uras Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yol üzerindeki binalar artık Uras Sokağı adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Kızılca"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

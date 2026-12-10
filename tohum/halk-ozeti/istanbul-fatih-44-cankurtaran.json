@@ -1,0 +1,697 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:6f2757b5ca24",
+   "ozet": "Fatih'in Cankurtaran Mahallesi'ndeki 74 ada 11 parselde (25 m², üzerinde 3 katlı ticari yapı bulunan) H:9.50 yükseklik sınırı kaldırıldı ve bina imar planına \"Korunması Gerekli, Tescilli Ahşap ve Kagir Sivil Mimarlık Örneği Yapılar\" olarak işlendi; parselin Konut ve Konaklama Alanı kullanımı aynen korunuyor. Karar, İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun 26.08.2026 tarihli 17518 sayılı uygun görüşü doğrultusunda oybirliğiyle alındı. Bu bina artık tescilli kültür varlığı sayılıyor; üzerinde yapılacak her türlü onarım ve değişiklik koruma kurulu kurallarına bağlı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e7275aeeff5b",
+   "ozet": "Cankurtaran Mahallesi'ndeki 183 m² büyüklüğündeki 66 ada 56 parselin tamamı, burada yapılan kazılarda ortaya çıkan kalıntılar nedeniyle imar planında korunması gereken tescilli arkeolojik ve tarihi yapı kalıntısı alanı olarak işaretlendi; parselin konaklama ve konut kullanımı ile H:9.50 m yükseklik sınırı aynen korunuyor. Kültür Varlıklarını Koruma Bölge Kurulu'nun da uygun bulduğu değişiklik, Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu parselde yapılacak her türlü yapı işinde artık tarihi kalıntıların korunması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bf71081379f6",
+   "ozet": "Fatih'in Şehsuvar Bey Mahallesi'ndeki 62 m²'lik 742 ada 3 parselde H:9.50 yükseklik sınırı kaldırıldı ve parsel planda \"Korunması Gerekli, Tescilli Ahşap ve Kagir Sivil Mimarlık Örneği Yapılar\" olarak işaretlendi; konut ve yol alanı kullanımı ile bina oturumu aynen korunuyor. Bu değişiklik Koruma Bölge Kurulunun 03.02.2015 tarihli tescil kararı gereği yapıldı ve Büyükşehir Belediye Meclisi tarafından oybirliğiyle kabul edildi. Şu an boş olan bu parsele yapılacak her uygulama tarihi yapı kurallarına uymak zorunda olacak ve öncesinde İSKİ görüşü alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehsuvar Bey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3154ef5667ab",
+   "ozet": "Fatih'in Cankurtaran Mahallesi'ndeki 25 m² büyüklüğündeki 74 ada 11 parselde, üzerindeki 3 katlı binanın İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu kararıyla korunması gerekli kültür varlığı olarak tescil edilmesi üzerine imar planındaki H:9.50 yükseklik sınırı kaldırıldı ve parsel \"Korunması Gerekli, Tescilli Ahşap ve Kagir Sivil Mimarlık Örneği Yapılar\" olarak işaretlendi. Parselin konut ve konaklama alanı kullanımı aynen korunuyor, karar oybirliğiyle alındı. Bu bina artık tescilli tarihi yapı sayıldığı için yıkılıp yeniden yapılamaz, yapılacak her onarım koruma kurallarına bağlı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:a21a1edf862f",
+   "ozet": "Cankurtaran Mahallesi 74 ada 11 parseldeki bina, İstanbul 4 Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun 04.02.2026 tarihli kararıyla korunması gereken kültür varlığı olarak tescil edildiği için bu tescil 1/1000 ölçekli Koruma Amaçlı Uygulama İmar Planı'na işlendi. Parsel planda H:9.50 yükseklik sınırlı Konut - Konaklama Alanı'nda kalıyor ve karar oybirliğiyle alındı. Bu parselde bundan sonra yapılacak her türlü yapı işi tescilli tarihi bina kurallarına göre yapılmak zorunda olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3add3b000f96",
+   "ozet": "Fatih'in Cankurtaran Mahallesi'ndeki 183 m² büyüklüğündeki 66 ada 56 parselin tamamı, burada yapılan kazılarda bulunan duvar kalıntısı nedeniyle imar planında korunması gereken tescilli arkeolojik ve tarihi kalıntı alanı olarak işaretlendi. Parselin 9.50 metre yükseklik sınırlı konaklama ve konut alanı kullanımı aynen korunuyor ve karar oybirliğiyle alındı. Bu parselde yapılacak her türlü yapım işi artık kültür varlıklarını koruma kurulunun kararlarına uymak zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:760c3942fa42",
+   "ozet": "Cankurtaran Mahallesi'nde İncili Köşk'ün bulunduğu, Milli Saraylar İdaresi Başkanlığı'na ait 36704 m²'lik 2 ada 34 parselin tamamı, imar planında korunması gereken arkeolojik ve tarihi kalıntı alanı olarak işaretlendi; parseldeki Saray Bahçesi, Tarihi Sur Duvarı, park, çeşme, Bostancılar Tabhanesi Mescidi ve yol alanları aynen korunuyor. Bu değişiklik, kazılarda ortaya çıkan fırınlar bölgesi kalıntıları ile Soteros Manastırı ve yanındaki sarnıcın tescil edilmesi üzerine yapıldı ve Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Alanın kullanımı değişmiyor, ancak parselin tamamında koruma kuralları geçerli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:7dd74aeed6cc",
+   "ozet": "Cankurtaran Mahallesi'ndeki 183,00 m² büyüklüğündeki 66 ada 56 parsel, İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun tescil kararı gereği koruma amaçlı imar planında korunması gereken tescilli tarihi ve arkeolojik yapı ve kalıntı alanı olarak işaretlendi. Parsel bugüne kadar 9.50 metre yükseklik sınırlı konaklama ve konut alanındaydı; plan değişikliği oybirliğiyle kabul edildi. Bu parseldeki yapılar artık tescilli olarak korunacak ve burada yapılacak her türlü yapım ya da onarım işi koruma kurulunun kurallarına bağlı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:ec486a683cc6",
+   "ozet": "Cankurtaran Mahallesi'nde Milli Saraylar İdaresi Başkanlığı'na ait 36.704,00 m²'lik 2 ada 34 parsel, koruma kurulu kararları gereği imar planında \"Korunması Gerekli, Tescilli Arkeolojik/Tarihi Sanat Değeri Olan Yeraltı-Yerüstü Yapı ve Kalıntıları\" olarak işaretlendi. Parsel planda Parklar ve Dinlenme Alanı'nda kalıyordu ve plan değişikliği oybirliğiyle kabul edildi. Bu alandaki tarihi yapı ve kalıntılar artık imar planında da koruma altında görünecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:71ea80bf628b",
+   "ozet": "Cankurtaran Mahallesi'nde 2 ada 86 parselde bulunan, tescilli kültür varlığı Bostancılar Tabhanesi Mescidi (Yedekçiler Mescidi), Koruma Kurulu'nun onayladığı projeye göre aslına uygun olarak yeniden inşa edilecek. Fatih İlçe Müftülüğü'nün talebi üzerine bu iş için protokol yapma yetkisi Belediye Başkanı'na verildi ve karar oybirliğiyle alındı. Protokol imzalandıktan sonra mahalledeki tarihi mescit yeniden ayağa kaldırılıp kullanıma açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:40f9fe80ca97",
+   "ozet": "Cankurtaran Mahallesi'nde Sultanahmet Arkeolojik Parkı Dünya Miras Alanı içindeki 2 ada 22 parseldeki 24,00 m² büyüklüğündeki yapı, koruma amaçlı imar planına \"Korunması Gerekli, Tescilli Ahşap ve Kagir Sivil Mimarlık Örneği Yapı\" olarak işlendi; parsel plandaki park ve dinlenme alanı kullanımında kalıyor. Koruma Bölge Kurulu'nun da onayladığı değişiklik, Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu tarihi binada izinsiz yıkım ve değişiklik yapılamayacak, yapılacak her işte koruma kurallarına uyulması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ca7ec3af49a9",
+   "ozet": "Cankurtaran Mahallesi'ndeki 139,00 m² büyüklüğündeki 76 ada 33 parselde bulunan binanın imar planındaki korunması gerekli tescilli sivil mimarlık örneği işareti kaldırıldı ve parsele H:9.50m yükseklik sınırı getirildi; parsel konut ve konaklama alanı olarak kalıyor. Kültür Varlıklarını Koruma Bölge Kurulu'nun binanın korunacak nitelik taşımadığı kararına dayanan değişiklik, CHP ve İYİ Parti grubunun karşı oyuna rağmen oy çokluğuyla kabul edildi. Bu parseldeki bina artık tescilli eser sayılmayacak ve en fazla 9.50 metre yükseklikte yapılaşma yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:73dd38797f97",
+   "ozet": "Fatih'te Ayvansaray Mahallesi 2647 ada 13 parseldeki 158.90 m²'lik binanın plandaki 9,50 metrelik yükseklik sınırı kaldırıldı ve bina, korunması gereken tescilli sivil mimarlık örneği olarak plana işlendi; parsel konut alanı olarak kalıyor. Koruma Bölge Kurulu'nun onayladığı plan değişikliğini Büyükşehir Belediye Meclisi oybirliğiyle kabul etti. Bu parseldeki bina artık tarihi eser olarak korunacak, yıkılıp yeniden yapılması ya da üzerinde değişiklik yapılması koruma kurallarına bağlı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Ayvansaray"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3f4ed2f1010b",
+   "ozet": "Fatih'teki Cankurtaran Mahallesi'nde, Gülhane Parkı'nı çevreleyen sur duvarlarının yanındaki 2 ada 22 parselde bulunan 24,00 m²'lik özel mülk bina, koruma planına \"Korunması Gerekli, Tescilli Ahşap ve Kagir Sivil Mimarlık Örneği Yapı\" olarak işlendi. Bu değişiklik, İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun binayı korunması gereken kültür varlığı olarak tescil etmesi üzerine yapıldı ve Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Parsel planda park ve dinlenme alanı olarak kalıyor; bina sahibi, Koruma Kurulu'nun onayıyla binayı onarıp koruyarak kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:624ec06de690",
+   "ozet": "Fatih'in Cankurtaran Mahallesi'ndeki 53 pafta 71 ada 10 parselde imar planındaki H:9.50 m yükseklik sınırı kaldırıldı ve parsel \"Korunması Gerekli, Tescilli Ahşap ve Kagir Sivil Mimarlık Örneği Yapılar\" olarak işaretlendi; parselin konut-konaklama alanı kullanımı aynen korunuyor. Değişiklik, İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun 11.04.2023 tarihli onayının ardından oybirliğiyle kabul edildi. Vakıf mülkiyetindeki 46,00 m²'lik bu parsel artık plan üzerinde de koruma altındaki tescilli yapı alanı olarak görünecek; burada yapılacak her işte koruma kurallarına uyulması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:09203a0b810d",
+   "ozet": "Fatih'te Küçük Ayasofya Mahallesi 120 ada 11 parseldeki Bizans dönemine ait duvar kalıntısı, imar planına korunması gereken tescilli tarihi kalıntı olarak işlendi; parsel konut alanı olarak kalıyor. Karar, İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun 10.01.2023 tarihli onayı doğrultusunda oybirliğiyle alındı. Bu parselde yapılacak her işte Bizans duvar kalıntısının korunması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Küçük Ayasofya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:54c1792c99a9",
+   "ozet": "Cankurtaran Mahallesi'ndeki 76 ada 33 parselde bulunan bina, Kültür Varlıklarını Koruma Bölge Kurulu korunması gereken kültür varlığı niteliği taşımadığını belirlediği için imar planında tescilli tarihi yapı olmaktan çıkarıldı ve parsele H:9.50 m yükseklik sınırı getirildi. Parsel konut ve konaklama alanı olarak kalıyor; karar CHP ve İYİ Parti grubunun muhalefetiyle oyçokluğuyla alındı. Şirkete ait 139,00 m² büyüklüğündeki bu parseldeki yapı artık tarihi eser olarak korunmayacak, en fazla 9.50 metre yüksekliğe kadar yeni yapı yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8d25b4c973c5",
+   "ozet": "Fatih'te Cankurtaran Mahallesi'ndeki 2 ada 41 parselde, Topkapı Sarayı Müzesi Alanı içinde kalan 20097.00 m² büyüklüğündeki arazinin kültürel tesis kullanımı korunarak plana \"Korunması Gerekli, Tescilli Arkeolojik/Tarihi Sanat Değeri Olan Yeraltı-Yerüstü Yapı ve Kalıntıları\" işareti eklendi. Bu değişiklik, Eski Şark Eserleri Müzesi binasının bodrum katındaki kalıntı ile İstanbul Arkeoloji Müzesi bahçesinin altındaki sarnıcın koruma kurulunca kültür varlığı olarak tescil edilmesi üzerine yapıldı ve Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Müze alanının kullanımı değişmiyor, bu tarihi kalıntılar artık imar planında da koruma altında görünecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0fb0a8a62cbe",
+   "ozet": "Ayvansaray Mahallesi'ndeki 2647 ada 13 parselde bulunan 158.90 m² büyüklüğündeki iki katlı kargir apartman, korunması gereken tescilli sivil mimarlık örneği olarak imar planına işlendi; parselin konut alanı kullanımı korunurken H: 9,50m yükseklik sınırı kaldırıldı. Kültür Varlıklarını Koruma Bölge Kurulu kararına dayanan değişiklik oybirliğiyle kabul edildi. Bu bina artık korunacak tarihi yapı sayılıyor; üzerinde yapılacak işler koruma kurallarına bağlı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Ayvansaray"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:93e35532e8c2",
+   "ozet": "Fatih'te Cankurtaran Mahallesi Akbıyık Caddesi'ndeki 66 ada 20 parseldeki 94.50 m²'lik kargir binanın korunması gereken tarihi yapı kaydı imar planından kaldırıldı ve binanın arka cephe hattı yandaki 19 nolu parsel hizasına çekildi. Koruma Bölge Kurulu da bu değişikliği uygun bulmuştu; Büyükşehir Belediye Meclisi kararı oyçokluğuyla aldı. Parsel H:9.50 yükseklik sınırlı Konut-Konaklama Alanı olarak kalıyor, ancak bina artık tarihi eser olarak korunmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:67469575771d",
+   "ozet": "Fatih'in Cankurtaran Mahallesi'ndeki 71 ada 10 parselde 9.50 metrelik bina yüksekliği sınırı kaldırıldı ve parsel, konut ve konaklama alanı olarak kalmak üzere planda korunması gereken tescilli tarihi ahşap ve kâgir sivil mimarlık yapısı olarak işaretlendi. Değişiklik, Kültür Varlıklarını Koruma Bölge Kurulu'nun 03.04.2013 tarihli kararı doğrultusunda hazırlandı ve Büyükşehir Meclisi'nde oybirliğiyle kabul edildi. Vakfa ait 46,00 m²'lik bu boş parsele yapılacak her işte artık tescilli tarihi yapı kuralları geçerli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:52a0ecb8ebc7",
+   "ozet": "Cankurtaran Mahallesi'ndeki 2 ada 22 parselde bulunan 24 m² büyüklüğündeki yapı, Kültür Varlıklarını Koruma Bölge Kurulu'nun 18.05.2022 tarihli 9481 sayılı kararı gereği koruma amaçlı imar planına tescilli (korunması gereken) ahşap ve kâgir sivil mimarlık örneği olarak işlendi. Parsel plandaki Parklar ve Dinlenme Alanları kullanımında kalmaya devam ediyor ve karar oybirliğiyle alındı. Bu yapı artık tescilli tarihi bina olarak korunacak, üzerinde yapılacak işler koruma kurallarına bağlı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6be9baa486fd",
+   "ozet": "Fatih Cankurtaran Mahallesi'ndeki 76 ada 33 parselde, 139,00 m²'lik şirkete ait binanın korunması gereken tescilli yapı işaretinin plandan kaldırılması ve yüksekliğin H:9.50m olarak işlenmesi teklifi onaylanmadı. Büyükşehir Meclisi, binanın tescilden çıkarılması kararının yeniden değerlendirilmesi için teklifi geri gönderdi ve karar oybirliğiyle alındı. Şimdilik bu parseldeki bina planda korunması gereken tescilli yapı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1a95ad74a660",
+   "ozet": "Cankurtaran Mahallesi'nde Akbıyık Caddesi'ndeki 66 ada 20 parseldeki 94.50 m²'lik binanın plandaki korunması gereken tarihi yapı (tescilli sivil mimarlık örneği) işareti kaldırıldı ve binanın arka cephe hattı yandaki 19 nolu parselin hizasına çekildi. Kültür Varlıklarını Koruma Bölge Kurulu binanın korunacak nitelik taşımadığına karar vermişti; parsel H:9.50 yükseklikli konut-konaklama alanı olarak kalıyor ve karar CHP ile İYİ Parti grubunun muhalefetiyle oyçokluğuyla alındı. Bu bina artık tarihi eser sayılmayacak, korunması zorunlu olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f9922496ec86",
+   "ozet": "Cankurtaran Mahallesi'nde Topkapı Sarayı Müzesi Alanı içindeki 20097.00 m² büyüklüğündeki 2 ada 41 parselde, kullanım amacı (kültürel tesis alanı) değiştirilmeden, Eski Şark Eserleri Müzesi binasının bodrum katındaki kalıntı ile İstanbul Arkeoloji Müzesi bahçesinin altındaki sarnıç korunması gereken tarihi yapı ve kalıntı olarak imar planına işlendi. Karar oybirliğiyle alındı. Bu parselde Arkeoloji Müzesi, Çinili Köşk Müzesi ve Eski Şark Eserleri Müzesi olduğu gibi müze olarak kalıyor, yeni bulunan kalıntılar artık planda koruma altında.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:979717423074",
+   "ozet": "Cankurtaran Mahallesi'ndeki 76 ada 33 parseldeki 139 m2'lik binanın koruma kurulunca tescili kaldırıldığı için, imar planındaki tescilli ahşap ve kagir sivil mimarlık örneği işareti silindi ve parsele H:9.50 yükseklikli konut ve konaklama alanı yapılaşma hakkı verildi. Komisyonlar, tescilin kaldırılmasına katılmadıklarını not düşerek plan değişikliğini uygun buldu ve karar oyçokluğuyla alındı. Bu parseldeki bina artık korunması gereken tarihi yapı sayılmayacak, yerine en fazla 9.50 metre yüksekliğinde konut ya da konaklama binası yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:fd0f4fcc540e",
+   "ozet": "Cankurtaran Mahallesi'ndeki 46 m² büyüklüğündeki 71 ada 10 parselde bulunan yapı, Koruma Bölge Kurulu kararı gereği imar planında korunması gereken tescilli ahşap ve kagir sivil mimarlık örneği olarak işaretlendi; parsel konut-konaklama alanı olarak kalıyor. Karar oyçokluğuyla kabul edildi. Bu parseldeki bina artık tescilli tarihi yapı olarak korunacak, üzerinde yapılacak her değişiklik koruma kurallarına bağlı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:3c2403806cb4",
+   "ozet": "Cankurtaran Mahallesi 2 ada 41 parseldeki Eski Şark Eserleri Müze Binası'nın bodrum katındaki kalıntı ile İstanbul Arkeoloji Müzesi bahçesinin altındaki sarnıç, koruma kurulunun tescil kararı üzerine korunması gereken tarihi yapı ve kalıntı olarak imar planına işlendi. Karar oybirliğiyle alındı. Hazine adına kayıtlı 20097 m² büyüklüğündeki parsel kültürel tesis alanı olarak kalıyor ve bu kalıntılar artık planda koruma altında görünecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:7dd6bb3201f2",
+   "ozet": "Cankurtaran Mahallesi'ndeki 139 m² büyüklüğündeki 76 ada 33 parselde, koruma kurulu tescil kaydını kaldırdığı için tarihi yapı işaretinin plandan silinip H:9.50 yükseklikli konut ve konaklama alanı yapılması teklif edilmişti. Meclis bu teklifi karara bağlamadı, yeniden değerlendirilmek üzere Plan ve Proje Müdürlüğü'ne geri gönderdi ve bu oybirliğiyle kabul edildi. Şimdilik parselin planındaki durum değişmiyor, teklif ileride yeniden meclise gelebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:f989e7ac7c92",
+   "ozet": "Cankurtaran Mahallesi'nde Akbıyık Caddesi'ndeki 94,50 m² büyüklüğündeki 66 ada 20 parseldeki yapının tarihi eser (tescilli sivil mimarlık örneği) kaydı, Koruma Bölge Kurulu kararıyla kaldırıldığı için imar planından da tescil işareti silindi ve parsel H:9.50 yükseklik sınırlı konut-konaklama alanı olarak düzenlendi. İmar Komisyonu, tescilin kaldırılmasına katılmadığını not düşerek teklifi uygun buldu ve meclis kararı oyçokluğuyla kabul etti. Bu parseldeki bina artık korunması gereken eser sayılmayacak ve çevredeki imar şartlarına göre yeniden yapılaşabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:c260078cf2ae",
+   "ozet": "Cankurtaran Mahallesi'ndeki Cankurtaran Su Terazisi, Cibali Mahallesi'ndeki Haraççı Çeşmesi, Zeyrek Mahallesi'ndeki İsmail Ağa Çeşmesi, Ayvansaray Mahallesi'ndeki Sultan Çeşmesi ile Hacıbekir Çeşmesi, Aksaray Mahallesi'ndeki Kürkçübaşı Külhanı Sokak Çeşmesi ve Balat Mahallesi'ndeki Vezir-i Azam Ali Paşa Çeşmesi'nin onarımı için İstanbul Valiliği'nden, emlak vergisinin %10'u oranında toplanan kültür varlıklarını koruma katkı payından para istenecek. Karar oybirliğiyle alındı. Ödenek sağlanırsa mahallendeki bu tarihi çeşmeler ve su terazisi restore edilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Aksaray"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Ayvansaray"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Balat"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cibali"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Zeyrek"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e996ecef144a",
+   "ozet": "Fatih'te Cankurtaran Mahallesi 74 ada 16 parselde kayıtlı, Büyükşehir Belediyesi'ne ait taşınmazın satılmasına karar verildi. Belediye, Covid-19 salgını nedeniyle daralan kaynakları borç almadan karşılamak için bu satışı istedi ve karar oybirliğiyle alındı. Taşınmaz satışa çıkarılacak, elde edilecek gelir belediye hizmetlerinde kullanılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2a40c4f9c7fd",
+   "ozet": "Fatih'in Cankurtaran Mahallesi'ndeki, Maliye Hazinesi'ne ait 50 m²'lik 66 ada 98 parsel, Bizans Dönemi Büyük Saray alanında olduğu ve Magnaura Sarayı kalıntılarının bir kısmını barındırdığı için imar planında korunması gereken anıt eser olarak işaretlendi; parseldeki çeşmenin bulunduğu alan bu kapsama alındı. Parselin park ve dinlenme alanı ile yol alanı kullanımı aynen korunuyor ve karar Koruma Bölge Kurulu onayının ardından oybirliğiyle alındı. Bu parselde tarihi kalıntılar koruma altında olacak, yeni yapılaşma yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fefd47cb7691",
+   "ozet": "Fatih'in Cankurtaran Mahallesi'ndeki 70 ada 85 parselde ve yanındaki yol alanında, kazıda ortaya çıkan tarihi kalıntılar imar planına \"korunması gerekli tescilli arkeolojik yapı ve kalıntı\" olarak işlendi; alanın 9.50 m yükseklikli \"Konut + Konaklama Alanı\" ve yol kullanımı aynen kalıyor. Plan değişikliği, Kültür Varlıklarını Koruma Bölge Kurulu'nun onayıyla Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu parselde yapılacak her işte tarihi kalıntıların korunması gerekecek, yapılaşma hakkı artmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1bb86249e47b",
+   "ozet": "Fatih'in Cankurtaran Mahallesi'nde İshakpaşa Hamamı'nın külhan kısmının bulunduğu 67 ada 7 ve 33 parseller, imar planında \"Tarihi Hamamlar\" kullanımı korunarak \"Korunması Gerekli, Tescilli Arkeolojik, Tarihi Sanat Değeri Olan Anıt Eser Yapılar\" olarak işaretlendi. Koruma Kurulu'nun da uygun bulduğu plan değişikliği oybirliğiyle kabul edildi. Bu parsellerdeki yapılar artık korunması gereken tarihi eser sayılacak ve üzerlerinde yapılacak her işte koruma kurallarına uyulması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:584d0a94f41e",
+   "ozet": "Cankurtaran Mahallesi'nde Kennedy Caddesi üzerindeki Sarayburnu Parkı'nda, 1 ada 16 parsel yanındaki yaklaşık 165 m²'lik alanda bulunan Mustafa Kemal Atatürk Anıt-Heykeli, imar planına korunması gereken tescilli anıt eser olarak işlendi; alan park ve dinlenme alanı olarak kalıyor. Kültür Varlıklarını Koruma Bölge Kurulu'nun da uygun bulduğu plan değişikliği oybirliğiyle kabul edildi. Parkın kullanımı değişmiyor, heykel ve çevresi artık imar planında da koruma altında.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:7692d04acacc",
+   "ozet": "Cankurtaran Mahallesi'nde 2 ada 40 parseldeki 2147 numaralı trafo merkezi, Gülhane Parkı içindeki Osman Hamdi Bey Sokağı'ndaki boş alana taşınacak ve bu yer 1 TL sembolik bedelle 25 yıllığına TEDAŞ Genel Müdürlüğü'ne verilecek. Karar oybirliğiyle alındı. Trafo, Gülhane Parkı'ndaki yeni yerinde 25 yıl boyunca bölgeye elektrik hizmeti verecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0171c7197986",
+   "ozet": "Cankurtaran Mahallesi'nde İshakpaşa Hamamı'nın külhan kısmının bulunduğu 67 ada 7 parsel (13 m²) ve 33 parsel (52 m²), imar planında Tarihi Hamamlar kullanımı korunarak \"Korunması Gerekli, Tescilli Arkeolojik, Tarihi Sanat Değeri Olan Anıt Eser Yapılar\" olarak işaretlendi. Karar, koruma kurulunun tescil kararı doğrultusunda oybirliğiyle alındı. Bu iki parsel artık planda da korunan tarihi yapı olarak görünecek; buralarda yapılacak her işte koruma kurallarına uymak gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6553d00ecdbe",
+   "ozet": "Fatih'in Cankurtaran Mahallesi'nde 70 ada 49, 64 ve 79 parseller, 9.50 metre yüksekliğe izin veren konut ve konaklama alanı ile yaya yolundan çıkarılarak Park ve Dinlenme Alanı'na alındı; 64 parseldeki tarihi çeşme planda korunması gereken anıt eser olarak işaretlendi. İmar ve Bayındırlık Komisyonu raporu Büyükşehir Meclisi'nde oybirliğiyle kabul edildi. Sultanahmet Dünya Miras Alanı içindeki bu parsellere konut ya da otel yapılamayacak, yer mahalleye yeşil alan olacak ve tarihi çeşme korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:80b638fe5ab0",
+   "ozet": "Fatih'teki Cankurtaran Mahallesi'nde Maliye Hazinesi'ne ait 50 m²'lik 66 ada 98 parselin üzerindeki çeşmenin bulunduğu alana imar planında \"Korunması Gerekli, Tescilli, Arkeolojik, Tarihi, Sanat Değeri Olan Anıt Eser Yapılar\" işareti eklendi; parselin park ve yol alanı kullanımı aynı kaldı. Parsel, Bizans Dönemi Büyük Saray alanında olduğu, Magnaura Sarayı kalıntılarının bir kısmını barındırdığı ve yapılan yer altı taramasında yoğun bulgular çıktığı için koruma kurulunca 1. derece kültür varlığı olarak tescil edilmişti ve meclis değişikliği oybirliğiyle kabul etti. Bu parsel artık korunan tarihi eser olarak planda yer alacak, üzerinde yapılacak her iş koruma kurallarına bağlı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b1791a1190d2",
+   "ozet": "Fatih'teki Cankurtaran Mahallesi'nde 70 ada 85 parsel ile yanındaki yol alanında, parselde ortaya çıkan tarihi kalıntılar korunması gerekli kültür varlığı olarak imar planına işlendi; alanın 9.50 m yükseklikteki Konut + Konaklama Alanı kullanımı ve yol alanı aynen korunuyor. Değişiklik, İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun 17.07.2019 tarihli 6951 sayılı kararı doğrultusunda yapıldı ve Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu 72.84 m² büyüklüğündeki parselde yapılacak her işte artık tarihi kalıntıların korunması gerekecek, yapılaşma hakkı ise artmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fa81c9a8f358",
+   "ozet": "Fatih'teki Cankurtaran Mahallesi 57 ada 1-2-3-4-5-6-7-8-9-10-11-12-13 parseller ile çevresindeki bir kısım alanda Ayasofya'nın imar planlarındaki \"Ayasofya Camii – Müze\" kullanımı kaldırıldı; yerine 1/5000 ölçekli planda İbadet Alanı, 1/1000 ölçekli planda Cami olarak \"Ayasofya Kebir Camii Şerifi ve Külliyesi\" işlendi. Değişiklik, Danıştay 10. Dairesi kararı ile Cumhurbaşkanlığının 10.07.2020 tarihli 2729 sayılı kararnamesi doğrultusunda yapıldı ve meclisçe oybirliğiyle kabul edildi. Ayasofya artık planlarda müze değil, cami ve külliyesi olarak yer alıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c897f1ec50a9",
+   "ozet": "Fatih'in Cankurtaran Mahallesi'nde İshakpaşa Caddesi'ndeki 71 ada 67 parselde bulunan Orta ve Geç Bizans dönemine ait duvar kalıntıları, imar planına \"Korunması Gerekli, Tescilli Arkeolojik/Tarihi Sanat Değeri Olan Yeraltı-Yerüstü Yapı ve Kalıntıları\" olarak işlendi. Parselin 9,50 metre yükseklikli konut ve konaklama alanı kullanımı ve yapılaşma hakları değişmedi; karar oybirliğiyle alındı. 259,74 m² büyüklüğündeki ve riskli yapı kaydı bulunan bu parselde yapılacak işlerde tarihi kalıntıların korunması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:05ef8ea874d9",
+   "ozet": "Cankurtaran Mahallesi'nde 2 ada 40 parselde bulunan, 1914 yılından sonra yıkılan ve zemin kat duvarları büyük ölçüde ayakta duran Darphane Köşkü, koruma amaçlı imar planına korunması gerekli tescilli anıt eser olarak işlendi; alan kültürel tesis alanı olarak kalıyor. Plan değişikliği, Kültür Varlıklarını Koruma Bölge Kurulu kararı doğrultusunda hazırlandığı için Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Hazineye ait bu ağaçlık alanda köşkün kalıntıları artık planda da koruma altında görünecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:12b657fc6d73",
+   "ozet": "Cankurtaran Mahallesi'nde Sarayburnu Parkı içindeki, 1 ada 16 parsel yanındaki yaklaşık 165 m²'lik alanda bulunan Mustafa Kemal Atatürk Anıt-Heykeli, imar planına korunması gereken tescilli anıt eser olarak işlendi; alan park olarak kalmaya devam ediyor. Karar, İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu kararı doğrultusunda oybirliğiyle alındı. Parkın kullanımı değişmiyor, heykel ve çevresi artık koruma altında.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6518ad629bb3",
+   "ozet": "Fatih'in Cankurtaran Mahallesi'ndeki 71 ada 67 parselde Orta ve Geç Bizans dönemine ait duvar kalıntıları ile Roma ve Osmanlı dönemlerinden seramik ve sütun parçaları bulunduğu için parsel imar planında korunması gereken tescilli arkeolojik kalıntı alanı olarak işaretlendi. Kararı Büyükşehir Belediye Meclisi oybirliğiyle aldı. 259,74 m² büyüklüğündeki boş parselin konut ve konaklama kullanımı ile 9.50 m yükseklik sınırı aynen kalıyor, ancak buradaki kalıntıların korunması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b13ffd86ef6d",
+   "ozet": "Cankurtaran Mahallesi'nde Cankurtaran Caddesi ile Yeni Saraçhane Çıkmazı Sokağı'na cepheli, 411,46 m² büyüklüğündeki boş 70 ada 107 parsel, imar planında korunması gereken tarihi ve arkeolojik kalıntı alanı olarak işaretlendi; parselde Bizans Dönemi'ne ait bir sarnıç kalıntısı ve eski duvar parçaları bulunuyor. Karar oybirliğiyle alındı. Parsel H:9.50 yükseklikte Konut+Konaklama Alanı olarak kalıyor, ancak bundan sonra buradaki yapılaşmada tarihi kalıntıların korunması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:58e70db33555",
+   "ozet": "Fatih'te Cankurtaran Mahallesi 2 ada 81 parseldeki Ahırkapı Deniz Feneri arazisinde bulunan koruma altındaki taş korkuluklar ile lojman yapısı, koruma amaçlı imar planına işlendi. Kültür Varlıklarını Koruma Bölge Kurulu'nun da uygun bulduğu bu plan değişikliği oybirliğiyle kabul edildi. Kıyı Emniyeti Genel Müdürlüğü'ne ait 2932 m² büyüklüğündeki bu alandaki tarihi yapılar artık planda da korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dcf616f3233a",
+   "ozet": "Cankurtaran Mahallesi'nde Amiral Taftil ve Şehit Hasan Kuyu sokaklarına cepheli 174 m2'lik 73 ada 3 parselin üzerindeki tescilli sivil mimarlık örneği işareti kaldırıldı; parsel en çok 9.50 m yükseklikte Konut+Konaklama Alanı olarak düzenlendi. Koruma Bölge Kurulu'nun da uygun bulduğu plan değişikliği, Büyükşehir Belediye Meclisi'nde CHP Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Bu parsele 9.50 m yüksekliğe kadar konut ya da konaklama binası yapılabilecek, ancak yanındaki tescilli yapı nedeniyle Koruma Kurulu görüşü alınmadan uygulama yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a09db9fde76f",
+   "ozet": "Fatih'in Cankurtaran Mahallesi'nde Cankurtaran Caddesi ile Yeni Saraçhane Çıkmazı Sokağı'na bakan 411,46 m²'lik 70 ada 107 parsel, imar planında korunması gereken tescilli arkeolojik kalıntı alanı olarak işaretlendi; parselde Bizans dönemine ait bir sarnıç kalıntısı ve eski duvar parçaları bulunuyor. Parsel H:9.50 yükseklik sınırıyla konut ve konaklama alanı olarak kalıyor ve karar oybirliğiyle alındı. Boş durumdaki bu parselde yapılacak her işte bu tarihi kalıntıların korunması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d9039bf7a6ca",
+   "ozet": "Fatih'te Cankurtaran Mahallesi Kütlüğün Sokak'taki 67 ada 39 parseldeki tarihi kalıntılar korunması gereken kültür varlığı olarak plana işlendi; parsel H:9,50 m yükseklik sınırlı Konut+Konaklama Alanı olarak kalıyor ve kalıntıların koruma grubu I olarak belirlendi. Koruma Kurulu'nun 04.01.2017 tarih 5424 sayılı kararına uygun bulunan plan değişikliği Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu parselde yapılacak yeni yapı kalıntılara zarar vermeyecek şekilde tasarlanmak zorunda ve uygulama başlayana kadar kalıntıların üzeri geçici bir örtüyle korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:77f76f46e774",
+   "ozet": "Fatih ilçesi Cankurtaran Mahallesi'ndeki 2 ada 86 parsel için, Tarihi Yarımada koruma amaçlı uygulama imar planına yapılan itiraz üzerine hazırlanan plan değişikliği uygun bulundu. Karar, koruma kurulunun görüşü doğrultusunda oybirliğiyle alındı. Bu parselde müze denetiminde temel kazısı yapılacak, kazıda çıkan kalıntılara göre hazırlanacak projeler koruma kuruluna sunulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:27c26eb6341c",
+   "ozet": "Fatih ilçesi Cankurtaran Mahallesi'ndeki 762 ada 25 parsel, Tarihi Yarımada koruma amaçlı imar planına yapılan itiraz üzerine \"Dini Tesis Alanı\" olarak belirlendi. Değişiklik İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun 06.12.2016 tarihli 3091 sayılı kararı doğrultusunda uygun bulundu ve meclis kararı oybirliğiyle verdi. Bu parsel artık plana göre dini tesis amacıyla kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e74b52150e40",
+   "ozet": "Fatih'te Cankurtaran Mahallesi Şehit Hasan Kuyu (Kuyulu) Sokağı'ndaki 174 m²'lik 73 ada 3 parselin üzerindeki tescilli sivil mimarlık örneği işareti, koruma kurulunun buradaki kalıntıları korunması gereken nitelikte bulmaması üzerine plandan kaldırıldı; parsel konut ve konaklama alanı olarak kaldı ve yapılara 9.50 metre yükseklik sınırı getirildi. Plan değişikliği İmar ve Bayındırlık Komisyonu raporuyla oyçokluğuyla kabul edildi. Bu boş parsele bina yapılabilecek, ancak yandaki tescilli tarihi yapı nedeniyle koruma kurulunun görüşü alınmadan hiçbir uygulama yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2b7b330653a3",
+   "ozet": "Cankurtaran Mahallesi'nde Kütlüğün Sokak'taki 177,50 m²'lik 67 ada 39 parseldeki kalıntılar, İstanbul IV Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun kararıyla korunması gerekli kültür varlığı olarak imar planına işlendi; parsel H:9,50 m yükseklik sınırlı Konut+Konaklama Alanı olarak kalıyor. Karar oybirliğiyle alındı. Bu parselde ve komşu 36 ile 21 parsellerde yapılacak işlerde tescilli kalıntıların korunması ve can, mal ve çevre güvenliği önlemlerinin alınması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:73c7f6efef97",
+   "ozet": "Cankurtaran Mahallesi'nde Gülhane Parkı Demirkapı girişinin yanındaki II Abdülhamit Han Çeşmesi, imar planında yanlışlıkla gösterildiği 2 ada 29 parselden gerçek yeri olan parselin güneybatısındaki kadastral boşluğa taşındı; 2 ada 29 parseldeki \"Çeşme\" ifadesi kaldırılarak parsel Park Alanı'na alındı ve boşlukta yanlışlıkla çizilmiş tescilli sur duvarı gösterimi iptal edildi. Plan değişikliği, Kültür Varlıklarını Koruma Bölge Kurulu kararı doğrultusunda hazırlandı ve Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu düzeltmeyle tarihi çeşmenin etrafının temizlenip restore edilmesinin önü açılıyor; 46 m²'lik parselde bulunan 3 katlı yapı park alanında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8cc0f2c580af",
+   "ozet": "Cankurtaran Mahallesi'nde 2 ada 81 parseldeki Ahırkapı Deniz Feneri arazisinde, koruma kurulunca tescil edilen Sis-Düdük Binası (bugün fener lojmanı) ve taş korkuluklar korunması gerekli kültür varlığı olarak imar planına işlendi. 2.932 m²'lik parsel Kıyı Emniyeti Genel Müdürlüğü'ne ait ve planda park alanında kalıyor; karar oybirliğiyle alındı. Bu tarihi yapılar artık planda koruma altında gösterilecek, yıkılamayacak ve değiştirilemeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a69d2f22e5f2",
+   "ozet": "Cankurtaran Mahallesi'nde 72 ada 14 parsel ile 12 parsel arasındaki kadastral boşluğun bir kısmının konut ve konaklama alanından yaya yoluna alınması teklifi kabul edilmedi, yürürlükteki 1/1000 ölçekli plan aynen korundu. Gerekçe, yeni oluşacak 3.00 m genişliğindeki yolun yönetmelikteki 7.00 m'den dar yollardan parsele giriş verilemeyeceği kuralına aykırı olması ve Sirkeci-Halkalı Banliyö Hattı'na çıkmaz yol oluşturmasıydı; karar oybirliğiyle alındı. Bu boşluk plana göre konut ve konaklama alanı olarak kalıyor, mahallede imar açısından bir değişiklik olmuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:43ea0c4733ac",
+   "ozet": "Fatih'te Cankurtaran Mahallesi'ndeki Gülhane Parkı içinde, Hazineye ait 2 ada 89 parseldeki 7.517,50 m² büyüklüğündeki taşınmazda bulunan Topkapı Sarayı Has Ahırlar binaları ile içindeki alet, eser maketleri ve eşyaların İslam Bilim ve Teknoloji Tarihi Müzesi olarak kullanılmak üzere Büyükşehir Belediyesi'ne devri için Kültür ve Turizm Bakanlığı ile imzalanan protokol iptal edildi. Belediye müzeyi devralmaktan vazgeçti ve karar oybirliğiyle alındı. Müze belediyeye geçmeyecek, Has Ahırlar Kültür ve Turizm Bakanlığı'nın elinde kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7375e2192b0c",
+   "ozet": "Fatih İlçesi Cankurtaran Mahallesi'nde Gülhane Parkı içindeki 2 ada 89 parselde, 7.517,50 m² büyüklüğündeki Hazine arazisinde bulunan Topkapı Sarayı Has Ahırlar bina grubu ile içindeki alet, eser maketleri ve demirbaşların özel İslam Bilim ve Teknoloji Tarihi Müzesi olarak kullanılmak üzere Büyükşehir Belediyesi'ne devri için Kültür ve Turizm Bakanlığı ile protokol yapma yetkisi Belediye Başkanı'na verildi. Karar CHP Grubu'nun muhalefetine karşın oyçokluğuyla alındı. Protokol imzalanırsa Has Ahırlar, Bakanlığın denetiminde belediye tarafından müze olarak işletilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7132fbcae633",
+   "ozet": "Fatih'teki Cankurtaran Mahallesi'nde, Gülhane Parkı içinde bulunan, Hazineye ait 2-3 pafta, 2 ada, 89 parseldeki 7.517,50 m² büyüklüğündeki taşınmaz ve üzerindeki İslam, Bilim ve Teknoloji Tarihi Müzesi için Büyükşehir Belediye Başkanı'na protokol yapma yetkisi verildi. Bu protokol belediye, Maliye Bakanlığı ve Kültür ve Turizm Bakanlığı arasında ayrı ayrı ya da birlikte yapılabilecek ve karar oybirliğiyle alındı. Müze ve çevresi müze, kültür, sanat, turizm ve tanıtım amacıyla kullanılmaya devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

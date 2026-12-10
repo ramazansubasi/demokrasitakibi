@@ -1,0 +1,29 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:d0fdc957df65",
+   "ozet": "Pendik'te Fatih Mahallesi'nde yeni açılan yola Candost Sokağı, Kurtdoğmuş Mahallesi'nde yeni açılan yola Köy Sokağı adı verildi; Kavakpınar Mahallesi'nde Kuvvet Sokağı ve Bakan Sokağı adları iptal edildi, Kavakpınar'daki Kasım Sokağı ile Güllübağlar Mahallesi'ndeki Uzungöl Sokağı uzatıldı. Kurtköy Mahallesi'ndeki Hicap Sokağı'nın adının Uygarlık Sokağı olarak değiştirilmesi ise adres karışıklığı yaratacağı gerekçesiyle kabul edilmedi; karar oybirliğiyle alındı. Bu sokaklardaki binaların adresleri yeni adlara göre güncellenecek, Hicap Sokağı'nda oturanların adresi ise değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kavakpınar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurtdoğmuş"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurtköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

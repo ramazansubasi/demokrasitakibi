@@ -1,0 +1,45 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sariyer:3aed9b0313f9",
+   "ozet": "Ayazağa, Demirciköy, Kilyos ve Uskumruköy mahallelerinde Orman Kanunu kapsamında başlayacak kadastro çalışmalarında kadastro ekibiyle birlikte görev yapmak üzere her mahalle için bir asil ve bir yedek bilirkişi seçildi. İmar, Hukuk ve Tarım komisyonlarının ortak raporu oybirliğiyle kabul edildi. Bu bir bilirkişi seçimi olduğu için mahalleliyi doğrudan etkilemiyor; seçilen bilirkişiler, bu mahallelerdeki ormanla ilgili ölçüm çalışmalarında taşınmazların eski ve yeni sahipleri ile yer adları konusunda bilgi verecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5d3687583af0",
+   "ozet": "Sarıyer'in Kumköy Mahallesi'nde (Sarıyer Belediyesi yazısında Kilyos Mahallesi olarak geçiyor) yeni açılan yollara 45 ad verildi, yol eksenleri ve bazı yolların türü değiştirildi, site içindeki yolların adlarının başına site adı getirildi. Eksen değişikliği nedeniyle Aydeniz Çıkmazı, Plaj Yolu Caddesi ve Osman Görgün Sokağı adları kaldırıldı; karar oybirliğiyle alındı. Bu yollarda oturanların adresleri yeni adlara göre güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Kumköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:147de389eae6",
+   "ozet": "Sarıyer'in Kumköy Mahallesi'nde Kilyos Caddesi No:346 ile 364 arasındaki 0 ada 46 parselde bulunan isimsiz yollara Dere Yolu Sokağı, Kil Çıkmazı Sokağı, Nil Çıkmazı Sokağı ve Mil Çıkmazı Sokağı adlarının verilmesi talebi reddedildi. Gerekçe, bu yolların imar planında yol değil yeşil alan olarak görünmesi ve ad verilirse Kilyos Caddesi'ne göre numaralanan binaların kapı numaralarının değişip adreslerin karışacak olması; karar oybirliğiyle alındı. Bu yollardaki binaların adresleri Kilyos Caddesi üzerinden aynen devam ediyor, mahallelinin yapması gereken bir şey yok.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Kumköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9560b02e6b27",
+   "ozet": "Sarıyer'in Kumköy Mahallesi'nde Kilyos Caddesi 46 parsel üzerindeki yola Kümbet Sokağı adı verilmesi talebi reddedildi; çünkü bu yol imar planında yol olarak görünmüyor ve Kilyos Caddesi'ndeki binaların kapı numaralarının değişmesi adres karışıklığına yol açacaktı. Karar oybirliğiyle alındı. Bu yoldaki ve Kilyos Caddesi'ndeki binaların adresleri ile kapı numaraları değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Kumköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

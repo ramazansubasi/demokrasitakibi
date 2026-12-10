@@ -1,0 +1,87 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:c75aac45b6a2",
+   "ozet": "Çatalca'da Başak Mahallesi'ndeki 16.08.2012 tarihli Başakköy Yerleşik Alan imar planında 18. Madde Uygulama Sınırı kaldırıldı; yerine arsa düzenlemesinin ilçe belediyesinin belirleyeceği sınırlarda etap etap yapılacağını söyleyen yeni plan notu getirildi ve etaplar arasındaki kesinti oranı farkının yüzde 5'i geçemeyeceği kuralı da kaldırıldı. Teklif, uygulamayı kolaylaştırdığı gerekçesiyle Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Başakköy'de arsası olanlar için arsa düzenlemesi artık bütün alan bitmeden, bölüm bölüm yapılabilecek; bu da yol, park ve okul gibi kamu alanlarının daha çabuk ayrılmasını ve yapılaşmanın hızlanmasını sağlayabilir.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Başak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-catalca:8e9671f7f262",
+   "ozet": "Bu kayıt tek bir karar değil, Çatalca Belediye Meclisi'nin 2021 yılında aldığı kararların özet listesi; içinde Başak, Yalıköy, Kaleiçi, İnceğiz ve Ferhatpaşa mahallelerinde sokak adları, Çiftlikköy Atatürk Meydanı ve Çakıl Mahallesi Faruk Sokak'taki Celal Azad İlaldı Parkı gibi isimlendirmeler, Ferhatpaşa, Kaleiçi ve Gökçeali mahallelerinde imar planı değişiklikleri ile Subaşı Mahallesi 147 ada 2 parseldeki Sıfır Atık Projesi için 1.500.000,00 TL bağış gibi kararlar yer alıyor. Ayrıca Ferhatpaşa'daki Mareşal Fevzi Çakmak Mesire Alanı için İller Bankası'ndan 3.000.000,00 TL bağış kabul edildi ve Çiftlikköy Mahallesi Akçaağaç Caddesi 2/B'deki belediye bürosu PTT şubesi olarak 10 yıl süreyle PTT'ye verildi. Kararların çoğu oybirliğiyle, imar planı itirazlarının bir kısmı oyçokluğuyla alındı; mahallendeki değişikliğin ayrıntısını ilgili kararın kendisinden öğrenebilirsin.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Başak"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Ferhatpaşa"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Gökçeali"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Kaleiçi"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Subaşı"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Yalıköy"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Çakıl"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Çiftlikköy"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "İnceğiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bb3e29ac93b7",
+   "ozet": "Çatalca'da isimsiz yollara ad verildi: Başak Mahallesi'nde Osmanlı Caddesi'nden 0 ada 176 parsele uzanan yola Torluk Sokağı, Yalıköy Mahallesi'nde 184 ile 186 numaralı adalar arasındaki yola Tülin Berbergil Sokağı, İnceğiz Mahallesi'nde Hanice Caddesi ile Birgül Sokağı arasındaki yola Şehit Piyade Er Erhan Çiyapul Sokağı, Kaleiçi Mahallesi'nde 215 ada 25 parsel ile 215 ada 117 parsel arasındaki yola Sığla Sokağı adı verildi; Ferhatpaşa Mahallesi'ndeki Şehit Ali Yılmaz Sokağı'nın adı Şehit J. Asteğmen Ali Yılmaz olarak değiştirildi. Muratbey Mahallesi 157 ada 1 parseldeki yollar için önerilen 1 Nolu Sokak ile 6 Nolu Sokak arası adlar uygun görülmedi ve karar oybirliğiyle alındı. Bu yollardaki binalar artık yeni sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Başak"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Ferhatpaşa"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Kaleiçi"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Yalıköy"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "İnceğiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

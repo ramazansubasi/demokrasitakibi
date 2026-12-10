@@ -1,0 +1,29 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:b691e55dddf7",
+   "ozet": "Sarıyer'de aynı adı taşıyan sokakların karışmaması için Bahçeköy Yeni Mahallesi'ndeki Ardıç Sokağı kaldırılıp Leylak Sokağı'na katıldı; Zekeriyaköy Mahallesi'nde Bıldırcın Sokağı'nın adı Edebali Sokağı, Kasaplar Sokağı'nın adı Şura Sokağı, Özeller Sokağı'nın adı Haktan Sokağı oldu. Tarabya Mahallesi'nde Gümüş Sokağı'nın adı Gümüş 1 Sokağı, Uskumruköy Mahallesi'nde Yağızcık Sokağı'nın adı Ebruli Sokağı olarak değiştirildi ve karar oybirliğiyle alındı. Bu sokaklarda oturuyorsan adresin yeni sokak adıyla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Bahçeköy Yeni"
+    },
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Tarabya"
+    },
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Uskumruköy"
+    },
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Zekeriyaköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

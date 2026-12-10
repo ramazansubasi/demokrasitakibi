@@ -1,0 +1,649 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-bagcilar:9d8f7a1d517e",
+   "ozet": "Barbaros Mahallesi'nde 1230 ada 10 ve 11 parsellerin önündeki ada kenarı düzeltilerek binaların yola göre konumlanacağı imar sınırı yeniden düzenlendi. Belediyenin hazırladığı plan değişikliği meclisten oy birliği ile kabul edildi. Bu parsellerde yapılacak binalar yeni sınıra göre yerleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:f7ae11ef7e7a",
+   "ozet": "Barbaros Mahallesi 180. Sokak No: 61'deki, Kazımkarabekir Muhtarlık Binası içinde bulunan belediye taşınmazı, 112 Acil Sağlık Hizmetleri İstasyonu olarak kullanılmak üzere İstanbul İl Sağlık Müdürlüğü'ne 5 yıl süreyle tahsis edildi ve karar oy birliğiyle kabul edildi. Bu binada mahalleye hizmet verecek bir 112 ambulans istasyonu açılabilecek, böylece acil durumlarda sağlık ekipleri bölgeye daha hızlı ulaşabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:61970ed49d6a",
+   "ozet": "Barbaros Mahallesi'nde belediyeye ait, imar planında Anaokulu Alanı'nda kalan 1244 ada 4 parseldeki 267,50 m²'lik taşınmaz, Acil Sağlık Hizmetleri İstasyonu olarak kullanılmak üzere İstanbul İl Sağlık Müdürlüğü'ne 3 yıl süreyle tahsis edildi. Karar oybirliğiyle alındı. Mahallende bu yerde ambulans hizmeti veren bir acil sağlık istasyonu açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:31df752f3308",
+   "ozet": "Belediyeye bağlı Güneşli Mahallesi 1332 Sokak No:24'teki Güneşli Otoparkı, Mahmutbey Mahallesi Hacı Bostan Caddesi No:70'teki Mahmutbey Tır Otoparkı ve Barbaros Mahallesi 169 Sokak No:37'deki Barbaros Yüzme Havuzu işletme şubeleri, faaliyetleri durdurulduğu için resmen kapatıldı ve bu şubelere atanan yetkilinin yetkileri iptal edildi. Karar oyçokluğuyla kabul edildi. Bu otoparklar ve yüzme havuzu artık belediye işletmesi olarak hizmet vermeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Güneşli"
+    },
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Mahmutbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:04a5c7bd3171",
+   "ozet": "Barbaros Mahallesi'nde 3304 ada 17 parselin yanındaki tapuya kayıtlı olmayan alanda kalan kısım, Aile Sağlığı Merkezi yapılması için 25 yıl süreyle Sağlık Bakanlığı'na verildi. Karar oybirliğiyle alındı. Bu alana mahalleye hizmet verecek bir aile sağlığı merkezi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5708a4477f9c",
+   "ozet": "Bağcılar Sancaktepe Mahallesi'nde belediyeye ait 167 ada 34 parselin tamamı ile 31 parselin bir kısmı konut alanından park alanına alındı; karşılığında 31 parselin güneyindeki tapuya kayıtlı olmayan alanın bir kısmı parktan Yerleşik Konut Alanı'na çevrildi. Büyükşehir Planlama Müdürlüğü teklifin üst ölçekli plana aykırı olduğunu belirtmişti, ancak meclis, bu alanın doğusunda 5 metrelik yol ayrılması şartıyla değiştirerek kabul etti ve karar oyçokluğuyla alındı. İlçe belediyesi bu bölgede bir Yaşlı Bakım Evi yapmayı planlıyor; park ile konut alanının yerleri değişecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Sancaktepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:663b8a418c41",
+   "ozet": "Bağcılar'ın Barbaros Mahallesi'nde eskiden park alanında kalan, mahkeme kararlarıyla planı iptal edildiği için plansız kalan 3304 ada 8, 9 ve 10 parseller ikiz düzende 4 katlı Konut Alanı'na alındı. Büyükşehir Belediye Meclisi kararı oybirliğiyle verdi. Bu parsellere artık 4 katlı konut yapılabilecek; otopark ihtiyacı parselin içinde karşılanacak ve plan değişikliğinden doğan değer artışı için değer artış payı alınması gündeme gelecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:704482b7dda1",
+   "ozet": "Barbaros Mahallesi'ndeki 3304 ada 8, 9 ve 10 parseller, ikiz nizam (I-4) 4 kat yapılaşma şartlarıyla konut alanına alındı. İmar Komisyonu'nun 1/1000 ölçekli uygulama imar planı teklifini uygun bulan raporu meclis tarafından oybirliğiyle kabul edildi. Bu parsellerde en fazla 4 katlı, ikiz düzende konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c71829f0947b",
+   "ozet": "Bağcılar'ın Barbaros Mahallesi'nde mahkeme kararlarıyla parka ayrılmış planları iptal edilip plansız kalan 3304 ada 8, 9 ve 10 parseller, yeni 1/5000 ölçekli Nazım İmar Planı'yla hektarda 650 kişi yoğunluklu Konut Alanı'na alındı. Karar oybirliğiyle kabul edildi. Bu parsellerde park yerine konut yapılabilecek, ancak önce 1/1000 ölçekli uygulama imar planının onaylanması ve ayrıntılı jeolojik ve jeoteknik etüt raporlarının hazırlanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:95cde89883c4",
+   "ozet": "Bağcılar Barbaros Mahallesi'ndeki 1186 ada 24 ve 25 parsellerde iptal edilen iki plan notunu geri getiren imar planı değişikliği kabul edildi: Tali İş Merkezi alanında TAKS:0.45, KAKS:2.00 yapılaşma şartı yeniden geçerli olacak ve yapılaşma hesabı, kamuya bırakılması gereken alanların kamuya geçmesi şartıyla eski 1575 parsel alanının %60'ı üzerinden yapılacak. Planlama Müdürlüğü teklifin bölge planına ve nazım plana aykırı olduğunu belirtse de İmar ve Bayındırlık Komisyonu teklifi uygun buldu ve rapor CHP ile İYİ Parti grubunun muhalefetine karşın oyçokluğuyla kabul edildi. Şu an üzerinde yapı bulunmayan bu iki parselde arsa sahipleri daha fazla inşaat alanıyla bina yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fce7b95fb269",
+   "ozet": "Bağcılar Barbaros Mahallesi'ndeki 1186 ada 24 ve 25 parseller için hazırlanan, kamuya bırakılacak alanların bedelsiz verilmesi şartıyla emsal hesabının eski 1575 parsel alanının %60'ı üzerinden yapılmasını öngören plan notunun kaldırılmasını içeren 1/5000 ölçekli nazım imar planı değişikliği teklifi reddedildi. İmar ve Bayındırlık Komisyonu teklifi uygun bulmadı, meclis de raporu oybirliğiyle kabul etti. Boş durumdaki bu iki parselin nazım plandaki mevcut durumu değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:7ce8fa05050a",
+   "ozet": "Barbaros Mahallesi'nde 220 Sokak No: 83 adresindeki parka \"Şehit Ahmet Alpaslan\" adı verildi. Park ve Bahçeler Müdürlüğü'nün teklifi oybirliğiyle kabul edildi. Mahallendeki bu park artık şehidin adıyla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:74715bf6eabd",
+   "ozet": "Barbaros Mahallesi 1186 ada 24 ve 25 parsellere ilişkin 21.11.2018 onaylı 1/1000 ölçekli imar planı değişikliğine yapılan itiraz kabul edildi; plan notlarının 1. maddesinden çıkarılan \"TAKS:0.45, KAKS: 2.00\" ifadesi ile tamamen silinen 2 numaralı plan notu yeniden eklendi. İmar Komisyonu raporu oyçokluğuyla kabul edildi. Bu parsellerde yapılaşma, 12.07.2013 onaylı 1/5000 ölçekli Nazım İmar Planı'na uygun olarak bu değerlerle yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:a88236146031",
+   "ozet": "Barbaros Mahallesi'nde 1186 ada 24 ve 25 parsellere ait 21.11.2018 onaylı 1/1000 ölçekli uygulama imar planı değişikliğine belediyenin Plan ve Proje Müdürlüğü itiraz etti; plan notlarından çıkarılan \"TAKS:0.45, KAKS: 2.00\" yapılaşma oranlarının ve tamamen silinen 2 numaralı plan notunun yeniden eklenmesi kabul edildi. İmar Komisyonu raporu meclis toplantısında oyçokluğuyla kabul edildi. Bu iki parselde bina taban alanı ve toplam inşaat alanı sınırları yeniden eski plan notlarına göre uygulanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:27dbab127f38",
+   "ozet": "Bağcılar Barbaros Mahallesi'nde Mahmutbey Caddesi'ne bakan 1186 ada 24 parsel Akaryakıt İstasyon Alanı'ndan Tali İş Merkezi Alanı'na alındı, 1186 ada 25 parselin cephe hattı geri çekilerek yol genişletildi. Teklif, ilçenin önerdiği TAKS 0,45 yapılaşma şartı ve 2 numaralı plan notu çıkarılarak değiştirilmiş haliyle oybirliğiyle kabul edildi. Bu boş parsellere benzinlik yerine iş merkezi yapılabilecek, önündeki yol da genişleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:c10707fb067c",
+   "ozet": "Barbaros Mahallesi F21c22b4c pafta 1186 ada 24 parsel, mahkeme kararıyla plansız kaldığı için 12.07.2013'te onaylanan Nazım İmar Planı değişikliğine uygun olarak TİM Alanı'na alındı; komşu 25 parselin yol hattı da bu yeni plana göre düzenlendi. Meclis, plan notlarındaki taban alanı oranını (TAKS) 0,60 yerine 0,45 olarak değiştirip teklifi oy çokluğuyla kabul etti. Bu parsellerde artık yapılaşma yeni plana göre ve arsanın daha küçük bir bölümüne bina oturtularak yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:f590ff397a8d",
+   "ozet": "Barbaros Mahallesi F21c22b3d pafta 1225 ada 25 parseldeki binanın İ-4 (İkiz Nizam) yerine B-4 (Bitişik Nizam) yapılaşmaya geçirilmesi teklifi, komşu parsellerle birlikte değerlendirilmesi gerektiği için Plan ve Proje Müdürlüğü'ne geri gönderildi. İmar Komisyonu raporu oybirliğiyle kabul edildi. Şimdilik bu parselde bir değişiklik yok; teklif komşu parsellerle birlikte yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:eef2dbfa0b09",
+   "ozet": "Barbaros Mahallesi'nde mahkeme kararıyla imar planı iptal edilip plansız kalan 1186 ada 24 parsel için hazırlanan 1/1000 ölçekli uygulama imar planı değişikliği teklifi onaylanmadı, yeniden düzenlenmesi için Plan ve Proje Müdürlüğü'ne geri gönderildi. Teklifin, komşu 1186 ada 25 parselin Mahmutbey Caddesi tarafındaki yapı hattıyla aynı olacak şekilde yeniden hazırlanması istendi ve karar oybirliğiyle alındı. Bu parselin imar durumu şimdilik belli değil; düzeltilmiş teklif meclise yeniden gelecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:83b438ccf969",
+   "ozet": "Barbaros Mahallesi 1199 ada 16 parselde yapılacak yeraltı katlı otoparkın yapımı için belediyeye ihale yetkisi verildi; teklifte geçen otuz (30) yıllık sürenin yasal sınırı aşmadığı belirtildi. Hukuk ve İmar Komisyonu raporu meclisçe oyçokluğuyla kabul edildi. Bu parselde yeraltı otoparkı yapımı için ihaleye çıkılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:529f9c3aaeee",
+   "ozet": "Bağcılar'da Barbaros Mahallesi 1199 ada 15-16 parseller ve doğusundaki tescil dışı alanın Eğitim Alanı'na, Mahmutbey Mahallesi 2032 parselin bir kısmının Park Çocuk Bahçesi Oyun Alanları'na alınması teklifi onaylanmadı; teklif bölge planı kapsamında yeniden değerlendirilmek üzere Bağcılar'a geri gönderildi. Karar oybirliğiyle alındı. Şimdilik bu alanlarda plan değişmiyor; Barbaros'taki alan için planlanan 174 araçlık yeraltı otoparkı ve mevcut plan durumu aynen sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Mahmutbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:dead35f05e3b",
+   "ozet": "Barbaros Mahallesi 16. Sokak No: 21/A adresindeki belediyeye ait yer, lojman olarak kullanılmak üzere beş yıl süreyle Bağcılar İlçe Müftülüğü'ne verildi; süre bitince belediyeye geri verilecek ve amacı dışında kullanılamayacak. Karar oybirliğiyle kabul edildi ve bu adresteki yer beş yıl boyunca müftülük lojmanı olarak kullanılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c11ea0944f23",
+   "ozet": "Barbaros Mahallesi'nde 1199 ada 15-16 parseller ile doğusundaki tescil dışı alanın Eğitim Alanı'na, Mahmutbey Mahallesi'ndeki 2032 parselin bir kısmının Park Çocuk Bahçesi Oyun Alanı'na alınması teklifi onaylanmadı, yeniden değerlendirilmek üzere Bağcılar Belediyesi'ne geri gönderildi. Ulaşım Planlama Müdürlüğü, bu alanın 174 araç kapasiteli yer altı katlı otopark olarak planlandığı ve ihalesinin yapıldığı gerekçesiyle teklife olumsuz görüş verdi; karar oybirliğiyle alındı. Şimdilik bu parsellerde mevcut imar durumu geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Mahmutbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:2931bcb216be",
+   "ozet": "Barbaros Mahallesi'nde F21c22c2a pafta 1245 ada 11 parseldeki binanın yapılaşma düzeninin ikiz nizam 4 kattan bitişik nizam 4 kata çevrilmesi teklifi uygun görülmedi. İmar Komisyonu'nun bu olumsuz raporu mecliste oyçokluğuyla kabul edildi. Bu parselde bina yine ikiz nizam ve 4 kat olarak yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e6f7f09465ba",
+   "ozet": "Bağcılar'ın Barbaros Mahallesi'nde 1242 ada 8, 9, 10, 11, 12 ve 13 parseller İlköğretim Alanı'ndan çıkarılıp ikiz nizam 4 katlı (İ-4) konut alanına alındı. Bu parsellerde ruhsatlı ve kısmen iskânlı binalar bulunduğu, Milli Eğitim'in de olumlu görüş verdiği belirtildi ve karar oybirliğiyle alındı. Bu parsellerdeki mevcut evler artık okul alanında değil konut alanında sayılacak, yan parseldeki Hızır Reis İlköğretim Okulu'nun yeniden yapımı da önünü açan bu değişiklikle yürüyebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:b50f3667c05c",
+   "ozet": "Barbaros Mahallesi'nde 1242 ada 8, 9, 10, 11, 12 ve 13 numaralı parseller, 1/1000 ölçekli plan değişikliğiyle 4 katlı konut alanına alındı; teklifte bitişik düzen (B-4) öneriliyordu, meclis bunu ikiz düzen (I-4) 4 kat olarak değiştirerek kabul etti. Karar Cumhuriyet Halk Partisi meclis üyelerinin karşı oyuyla oy çokluğuyla alındı. Bu parsellerde artık 4 katlı, ikişer ikişer bitişik binalar yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:86d905c1afaf",
+   "ozet": "Barbaros Mahallesi 7/3 Sokak No: 10'daki (3304 ada 13 parsel) belediyeye ait binanın bodrum katı, Aile Sağlık Merkezi olarak kullanılmak üzere 2 yıl süreyle İlçe Sağlık Müdürlüğü'ne verildi. Karar oybirliğiyle alındı. Bu binada mahalleliye hizmet verecek bir aile sağlık merkezi açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e9876bf61893",
+   "ozet": "Bağcılar'da mahkeme kararıyla akaryakıt istasyonu planı iptal edilip plansız kalan 1186 ada 1 parsel ile bitişiğindeki 19 parselin bir kısmı Tali İş Merkezi Alanı'na, kısmen de yol alanına alındı; parsellerin çevresindeki yol aksları fiili duruma göre düzeltildi. Kamuya ayrılması gereken alanların belediyeye bedelsiz verilmesi şartıyla yapılaşma hakkı eski 1575 parsel alanının % 60'ı üzerinden hesaplanacak ve İmar ve Bayındırlık Komisyonu raporu oybirliğiyle kabul edildi. Bu parsellerde akaryakıt istasyonu yerine iş merkezi yapılabilecek, ancak 1/1000 ölçekli plan yapılmadan inşaat başlayamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:37ca976e9994",
+   "ozet": "Barbaros Mahallesi'nde Medicine Hospital hastanesinin bulunduğu 1197 ada 9 parsel ile yanındaki konut alanındaki 1197 ada 1, 2 ve 3 parseller birleştirilerek Özel Sağlık Tesisi Alanı'na alındı; teklifteki bodrum katların açığa çıkmasına yol açacak 11 nolu not iptal edildi ve 13 nolu nottaki \"İstanbul İmar Yönetmeliği\" ifadesi \"Meri İmar Yönetmeliği\" olarak düzeltildi. Karar İmar ve Bayındırlık Komisyonu raporu doğrultusunda CHP Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Şu an konut binalarının bulunduğu 1, 2 ve 3 parsellerde artık konut yapılamayacak, bu alan hastaneyle birlikte özel sağlık tesisi olarak kullanılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:500606017bef",
+   "ozet": "Barbaros Mahallesi 6/1 Sokak No: 43 adresindeki 3304 ada, 16 parselde bulunan belediye taşınmazı, Toplum Sağlığı Merkezi olarak kullanılmak üzere Bağcılar Eğitim ve Araştırma Hastanesi'ne üç yıllığına tahsis edildi. Bina bu amaç dışında kullanılamayacak ve karar oybirliğiyle alındı. Mahallende bu adreste hastaneye bağlı bir toplum sağlığı merkezi hizmet verebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:fa7439cffd61",
+   "ozet": "Barbaros Mahallesi F21c22b3d pafta 1197 ada 1, 2, 3 ve 9 parsellerin 1/1000 ölçekli Bağcılar Uygulama İmar Planı'nda \"Özel Sağlık Tesis Alanı\"na alınması, İmar Komisyonu raporu doğrultusunda kabul edildi. Karar CHP grubunun ret oylarına karşı oyçokluğuyla alındı. Bu parsellerde özel hastane ya da benzeri özel sağlık tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b1e87953f93b",
+   "ozet": "Barbaros Mahallesi'nde konut alanındaki 1197 ada 1, 2 ve 3 parseller, yanındaki 1197 ada 9 parseldeki Medıcıne Hospıtal hastanesiyle birleştirilmek üzere Özel Sağlık Tesisi Alanı'na alındı; parsellere \"Özel Sağlık Tesis Alanı dışında iskan edilemez\" ve \"konut ve ticaret birimleri yapılamaz\" notları eklendi. Karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Bu parsellerde artık konut yapılamayacak, hastane genişletilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9322788353ed",
+   "ozet": "Bağcılar Barbaros Mahallesi'nde 1242 ada 8, 9, 10, 11, 12 ve 13 parseller, 21.01.2013 onaylı planla ilköğretim alanından park alanına alınmıştı; Bağcılar Belediyesi'nin itirazı üzerine bu parseller üzerinde ruhsatlı binalar olduğu için 650 kişi/ha yoğunlukta konut alanına alındı. Karar oybirliğiyle alındı. Bu parsellerdeki ruhsatlı binalar park alanında kalmayacak, konut olarak kullanılmaya devam edebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9f129e09cf23",
+   "ozet": "Bağcılar Barbaros Mahallesi'nde Hızır Reis İlköğretim Okulu'nun yanında, şahıslara ait 1242 ada 8, 9, 10, 11, 12 ve 13 parseller okul alanından çıkarılıp park alanına alındı; okulun bulunduğu 1, 6, 7, 15, 16 ve 17 parseller okul alanı olarak kaldı. Milli Eğitim Bakanlığı'nın onayıyla hazırlanan 1/5000 ölçekli plan değişikliği oybirliğiyle kabul edildi. Hızır Reis İlköğretim Okulu yıkılıp yeniden yapılacak, bu parsellerde mahalleye park yapılabilecek; ancak 1/1000 ölçekli plan onaylanmadan uygulama yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:538c6555a77c",
+   "ozet": "Bağcılar Barbaros Mahallesi'nde spor kompleksi ve Bağcılar Engelliler Rehabilitasyon Merkezi'nin bulunduğu 1194 ada 3, 4, 5, 7 parsellerde, 7 parselin park alanındaki kısmı Sosyal Kültürel Tesis Alanı'na alındı ve mevcut binalara 21.50 m, 12.50 m ve 15.50 m yükseklik verildi; 1199 ada 16 parselin teknik altyapı alanındaki kısmı ise park alanına alındı. Ayrıca 25.00 metrelik ve 12.00 metrelik imar yollarının sınırları düzenlendi ve karar Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Mevcut tesisler plana uygun hale gelirken 1199 ada 16 parselde mahalleye daha fazla park alanı ayrılmış oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e538d561b257",
+   "ozet": "Bağcılar'ın Barbaros Mahallesi'ndeki 1197 ada 9 parselde, Özel Sağlık Tesis Alanı'nda bulunan iskanlı hastane binası için çekme mesafeleri 5 metreden 3 metreye indirildi. Plan değişikliği, mevcut ruhsatlı binanın imar hattına taşar durumda kalmaması için yapıldı ve Büyükşehir Belediye Meclisi'nde oyçokluğuyla kabul edildi. Ahmet Yesevi Caddesi'ndeki hastane binası bugünkü haliyle plana uygun hale geliyor, mahallede yeni bir yapılaşma ya da yol değişikliği öngörülmüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6c75abca5510",
+   "ozet": "Bağcılar Barbaros Mahallesi'nde 1240 ada 18 parselin 7/2 Sokak'a bakan cephesindeki yapı sınırı, aynı adadaki komşu parsellerin hizasına çekildi. Büyükşehir Belediye Meclisi kararı oybirliğiyle aldı. Bu parselde yapılacak binada önündeki yaya-servis yolunun 9.00 m genişliği korunacak ve inşaat öncesinde ayrıntılı zemin etüdü yapılması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:1d80459f727e",
+   "ozet": "Barbaros Mahallesi'nde 1194 ada 7 parselin park alanında kalan kısmı sosyal ve kültürel tesis alanına alındı; buradaki binalara 25.00 metrelik imar yoluna bakan blokta en fazla 21.50 metre, onun güneyindeki blokta 12.50 metre, parktan alınan kısımdaki blokta 15.50 metre yükseklik verildi ve 1199 ada 16 parselin teknik altyapı alanında kalan kısmı park alanına alındı. 1194 ada 4 ve 5 parselin doğusundaki 12.00 metrelik yol kısmen düzenlendi, 25.00 metrelik yolun kuzey tarafı ise 15.09.2008 onaylı plandaki haliyle korundu; karar oybirliğiyle alındı. Bu parsellerin çevresinde oturanlar için tesis binalarının yükseklikleri ve yol sınırları bu yeni plana göre uygulanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:ba088992f4fe",
+   "ozet": "Barbaros Mahallesi'ndeki 1197 ada 9 parselde binanın yola ve komşu sınırlara bırakması gereken çekme mesafesi 5 metreden 3 metreye indirildi. Meclis bu 1/1000 ölçekli imar planı değişikliğini, CHP grubunun ret oyuna karşın oyçokluğuyla kabul etti. Bu parselde yapılacak bina, sınırlara daha yakın inşa edilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:ae1afe425563",
+   "ozet": "Barbaros Mahallesi'nde 1199 ada 16 parsel ve hemen yanındaki tapuya kayıtlı olmayan alanda yer altı otoparkı yapılmasına ve otoparkın 15 yıllığına kiraya verilmesine onay verildi. Hukuk Komisyonu 15 yıllık sürenin yasal sınırı aşmadığını belirtti, meclis raporu oybirliğiyle kabul etti. Bu parselin çevresinde oturanlar için yeni bir yer altı otoparkı yapılabilecek ve otopark 15 yıl boyunca kiracı tarafından işletilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:69ef08f525bf",
+   "ozet": "Barbaros Mahallesi F21c22c2a pafta 1240 ada 18 parselin yola bakan kısmında yapılaşma yönünü (istikamet) düzenleyen 1/1000 ölçekli imar planı değişikliği kabul edildi. İmar Komisyonunun olumlu raporu meclis tarafından oybirliğiyle onaylandı. Bu parselde yapılacak binaların yola göre konumu yeni plana göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:83fde178a31f",
+   "ozet": "Bağcılar'ın Barbaros Mahallesi'nde 1187 ada 1, 2, 3 parsellerin kuzeyindeki tapuya kayıtlı olmayan alan yeşil alandan çıkarılıp bitişik nizam 4 kat yapılaşmalı Tali İş Merkezi Alanı'na alındı ve bu alanın 1, 2, 3 parsellerle birleştirilmesi şartı getirildi. Ulaşım Planlama Müdürlüğü trafik yükünü artıracağı, Park ve Bahçeler Müdürlüğü ise mevcut plana sadık kalınması gerektiği görüşünü bildirse de meclis değişikliği oyçokluğuyla kabul etti. Bu yerdeki yeşil alan kaldırılıyor ve yerine 4 katlı iş merkezi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:98e806ca35c2",
+   "ozet": "Barbaros Mahallesi F21c22b3d pafta 1197 ada 9 parseldeki taşınmazın özel sağlık tesis alanından sağlık tesis alanına alınması için hazırlanan 1/1000 ölçekli plan değişikliği teklifi, İmar Komisyonu tarafından uygun bulunmadı. Meclis komisyonun bu görüşünü oyçokluğuyla kabul etti. Bu parsel imar planında özel sağlık tesis alanı olarak kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:13c06fef88c0",
+   "ozet": "Barbaros Mahallesi'nde 1187 ada 1, 2, 3 numaralı parsellerin kuzeyindeki yeşil alan, ada yapılanma şartlarıyla Tali İş Merkezi Alanı'na alındı; 1/1000 ölçekli plan değişikliği İmar Komisyonu raporu doğrultusunda oyçokluğuyla kabul edildi. Bu bölgedeki yeşil alanın yerine iş merkezi türü yapılar yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c25f991d39e0",
+   "ozet": "Barbaros Mahallesi'nde Engelliler Rehabilitasyon Merkezi'nin bulunduğu 553 m²'lik 1194 ada 7 parselin park alanında kalan kısmı sosyal ve kültürel tesis alanına alındı; buna karşılık yakındaki 1199 ada 16 parselin teknik altyapı alanında kalan kısmı yeşil alana çevrildi. Karar oybirliğiyle alındı. Rehabilitasyon merkezi bulunduğu arsada tamamen tesis alanına kavuşurken, mahalle kaybedilen yeşil alanın yerine 1199 ada 16 parselde yeni yeşil alan kazanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d63c3891956d",
+   "ozet": "Bağcılar Barbaros Mahallesi'nde 3750 m² büyüklüğündeki 1197 ada 9 parsel, 1/1000 ölçekli planda Sağlık Tesisi Alanı'ndan Özel Sağlık Tesis Alanı'na alındı; burada ayrık düzende 6 kata kadar yalnızca özel sağlık tesisi yapılabilecek, konut ve dükkân bölümü yer alamayacak. Meclis, kamuya geçmesi gereken alanlar kamuya geçmeden inşaat yapılamayacağı notunu ekleyerek kararı oyçokluğuyla kabul etti. Parselde zaten çalışan özel sağlık tesisi, otopark ihtiyacını kendi içinde karşılamak şartıyla bu kurallarla yapılaşabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:86d2c621e28a",
+   "ozet": "Barbaros Mahallesi'ndeki 1197 ada 9 parsel, 1/1000 ölçekli plan değişikliğiyle sağlık tesis alanından özel sağlık tesis alanına alındı. İmar Komisyonu'nun raporu, CHP grubu üyelerinin karşı oyu ve muhalefet şerhiyle oyçokluğuyla kabul edildi. Bu parselde kamu sağlık tesisi yerine özel hastane ya da özel sağlık tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:c040ba01b6f9",
+   "ozet": "Barbaros Mahallesi 16. Sokak no: 21/A adresindeki belediyeye ait taşınmaz, Ertuğrul Gazi Camii lojmanı olarak kullanılmak üzere bir protokolle beş (5) yıl süreyle Bağcılar İlçe Müftülüğü'ne verildi. Karar oy çokluğuyla alındı ve bu süre boyunca bina caminin görevlilerine konut olarak kullanılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8685396ea78e",
+   "ozet": "Bağcılar'ın Barbaros Mahallesi'ndeki 3750 m² büyüklüğündeki 1197 ada 9 parsel, imar planında Sağlık Tesisi Alanı'ndan Özel Sağlık Alanı'na alındı; parselde yapılaşma ayrık nizam 6 kat olacak, konut ve ticaret birimi yapılamayacak. Parselde halen çalışan bir özel sağlık tesisi bulunduğu ve İl Sağlık Müdürlüğü uygun görüş verdiği için komisyon raporu oyçokluğuyla kabul edildi. Bu parselde kamu sağlık tesisi yerine özel hastane hizmeti sürecek; 1/1000 ölçekli plan yapılmadan ve kamuya bırakılması gereken alanlar devredilmeden yeni inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:5bebba2b4f8f",
+   "ozet": "Barbaros Mahallesi 7/3 Sokak'taki eski Barbaros Mahallesi Muhtarlık binası, \"112 Ambulans Hizmetleri Acil Yardım İstasyonu\" olarak kullanılmak üzere iki yıllığına İstanbul İl Sağlık Müdürlüğü'ne verildi. Bina bu amaç dışında kullanılamayacak, süre dolunca belediyeye geri verilecek ve karar oybirliğiyle alındı. Mahallende bir ambulans istasyonu hizmet verecek, acil durumlarda ambulans daha yakından gelebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a2ef62b72916",
+   "ozet": "Bağcılar Barbaros Mahallesi'ndeki 1220 ada 5 parselin Teknik Altyapı Alanı'nda kalan kısmı İlköğretim Tesis Alanı'na alındı ve parseldeki 5.00 metrelik bina çekme mesafesi yeniden düzenlendi. İmar ve Bayındırlık Komisyonu raporu oybirliğiyle kabul edildi. Parselin tamamı okul alanı olacağı için burada ilköğretim okulu yatırımı hızlanabilecek; zemin önlemli alanda olduğundan inşaattan önce ayrıntılı zemin etüdü yapılması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:7c8cf4d75035",
+   "ozet": "Barbaros Mahallesi F21c22c2a pafta 1257 adada, 4 ve 5 parseller için istenen ve adanın yapılaşma şartını B-4 (bitişik nizam, 4 kat) yapacak imar planı değişikliği uygun bulunmadı. İmar Komisyonunun bu görüşü Belediye Meclisinde oybirliğiyle kabul edildi. Bu adada yapılaşma kuralları değişmiyor, mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:5409f5bb91c7",
+   "ozet": "Barbaros Mahallesi 8/5 Sokak No: 39 adresindeki, 1194 ada 5 parselde bulunan tek katlı 198.00 m2'lik belediye binası, Toplum Temelli Ruh Sağlığı Merkezi olarak kullanılmak üzere bir protokolle Sağlık Bakanlığı'na tahsis edildi. Karar oybirliğiyle alındı. Bu binada mahalleye ruh sağlığı hizmeti verecek bir merkez açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:5324cb34920e",
+   "ozet": "Barbaros Mahallesi'nde 1230 adanın kuzeyinden geçen 25.00 metrelik yol, 21.01.2007 tarihinde Büyükşehir Belediye Başkanı'nca onaylanan plandaki haliyle 15.09.2008 onaylı Bağcılar Uygulama İmar Planı'na işlendi. İmar Komisyonu'nun uygun bulduğu bu plan değişikliği oybirliğiyle kabul edildi. Bu yolun güzergâhı artık ilçenin uygulama planında da büyükşehir planıyla aynı görünecek; yol çevresinde oturanlar ve inşaat yapacaklar bu yeni çizime göre işlem görecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:008644d97eec",
+   "ozet": "Barbaros Mahallesi 16/A Sokak No: 21'deki belediyeye ait taşınmaz, bir protokolle on yıllığına Sağlık Grup Başkanlığı'na verildi. Hukuk Komisyonu'nun bu yöndeki raporu meclisde oybirliğiyle kabul edildi. Bina on yıl boyunca sağlık hizmetleri için kullanılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:030847fef8f5",
+   "ozet": "Barbaros Mahallesi 18. Sokak No: 11'deki 1194 ada 7 parselde belediyenin yaptırdığı Özürlü ve Rehabilitasyon Merkezi binası, Devlet İhale Kanunu'na göre ihaleyle beş yıllığına kiraya verilecek ve karar oybirliğiyle alındı. Bina ihaleyi kazanan kişi ya da kuruma beş yıl süreyle kiralanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:0b7865227a2d",
+   "ozet": "Barbaros Mahallesi'nde F21c22b3d pafta, 3304 ada, 12 parsel için hazırlanan 1/1000 ölçekli imar planı değişikliği, İmar Komisyonu'nun uygun bulan raporuyla kabul edildi. Karar oyçokluğuyla alındı. Metinde değişikliğin içeriği yazmadığından, bu parselde neyin değiştiğini belediyenin imar biriminden öğrenebilirsin.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:ec812d9da87e",
+   "ozet": "Barbaros Mahallesi'nde F21c22b3d-22c2a pafta, 3304 ve 1239 adalarda imar planının değiştirilmesine ilişkin İmar Komisyonu raporu kabul edildi. Karar oyçokluğuyla alındı. Metinde planda neyin değiştiği yazmadığından, bu adalarda oturanlar ya da mülkü olanlar ayrıntıyı belediyenin İmar ve Planlama Müdürlüğü'nden öğrenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

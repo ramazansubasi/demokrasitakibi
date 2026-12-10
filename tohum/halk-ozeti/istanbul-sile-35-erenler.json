@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:2b249d295034",
+   "ozet": "Şile'de Satmazlı, Korucuköy ve Erenler mahallelerini kapsayan 1/5000 ölçekli Merkez Etkilenme Bölgesi Nazım İmar Planı'nda, konut alanındaki yaklaşık 12080 m²'lik alan orman ile konutlar arasında tampon olsun diye \"Ağaçlandırılarak Korunacak Alan\" yapıldı, konut alanındaki 2414 m²'lik başka bir alan da \"Sosyal Tesis Alanı\"na çevrildi. Bu değişiklikler, Meclisin 17.06.2016 tarihli 1127 sayılı kararıyla onaylanan 1/1000 ölçekli uygulama planıyla uyum için yapıldı ve karar oybirliğiyle alındı. Bu iki alana konut yapılamayacak; biri ağaçlandırılıp korunacak, diğerine mahalle için sosyal tesis yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Erenler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:784cddcaff59",
+   "ozet": "Şile İlçesi'nde Satmazlı, Korucuköy ve Erenler mahallelerini kapsayan 1/1000 ölçekli uygulama imar planı, Şile Belediyesi'nden geldiği şekliyle kabul edildi; 1 ve 5 numaralı düzenlemelerdeki uyumsuzlukların giderilmesi için ayrıca 1/5000 ölçekli nazım plan teklifi hazırlanıp Büyükşehir Meclisi'ne sunulacak. Karar oybirliğiyle alındı. Planla bu üç mahallede plan nüfusu 3848 yerine 4084 kişiye göre düzenleniyor ve yapılaşma artık bu ayrıntılı plana göre yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Erenler"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:27bed4ed424f",
+   "ozet": "Şile'nin Yazımanayır Mahallesi'nde yeni açılan 21 adet isimsiz yola ad verildi, Yazımanayır Caddesi ile Ozanlar Caddesi'nin aksları uzatıldı. Adı \"Şehit Rüstem Sokağı\" olarak istenen yol \"İbrahimoğlu Rüstem Sokağı\" olarak adlandırıldı ve karar oybirliğiyle alındı. Bu yollardaki binalar artık yeni sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Yazımanayır"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

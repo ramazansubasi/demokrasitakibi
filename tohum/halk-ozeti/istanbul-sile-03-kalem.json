@@ -1,0 +1,32 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sile:52f91ed3db6b",
+   "ozet": "Belediyenin hissedar olduğu iki parseldeki belediye payları, parselin diğer hissedarlarına değer biçilerek satılacak: Kalem'de 3204 ada 27 parseldeki 332,06 m²'lik arsanın 38,52 m²'lik payı ve Sofular'da 2501 ada 16 parseldeki 728,47 m²'lik ahşap ev ve arsasının 17,62 m²'lik payı. Karar oybirliğiyle alındı. Bu parsellerin diğer hissedarları belediyenin payını satın alarak parselin tamamına sahip olabilecek; satın almazlarsa ortaklık satış yoluyla giderilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Kalem"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Sofular"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:76db2bb5ba4c",
+   "ozet": "Şile'nin Kalem Mahallesi'nde 1 yolun güzergâhı değiştirildi, 3 yolun güzergâhı uzatıldı ve adı olmayan 35 yola ad verildi; ilçede aynı adda başka sokak olduğu için önerilen \"Seda Sokağı\" adı \"Çubuk Sokağı\" yapıldı, \"Depo Yolu Sokağı\" diye önerilen yol ise Karagöz Sokağı'na eklendi. Karar oybirliğiyle alındı. Bu yollardaki binalar artık bu sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Kalem"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
