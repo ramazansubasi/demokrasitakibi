@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-sonnet-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:0f247625f39c",
+   "ozet": "Sultanbeyli'de Adil Mahallesi'ndeki 103 ada 1 parselin (2257.99 m²) konut alanına alınması talebi kabul edilmedi; parsel Sosyal ve Kültürel Tesis Alanı olarak kalacak. İstanbul Büyükşehir Belediye Meclisi, İmar ve Bayındırlık Komisyonu raporunu oybirliğiyle aynen kabul etti. Bu parselde mevcut plan geçerli olmaya devam ediyor, konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Adil"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9138c73d8add",
+   "ozet": "Sultanbeyli'de Adil Mahallesi'ndeki K3 Bölgesi 1/1000 ölçekli imar planında, fiili durumla plan arasındaki uyuşmazlıkları gidermek için 6 tadilat alanında değişiklik yapıldı; örneğin 6167 ada 1 parselde Engelsiz Yaşam Merkezi'nin bulunduğu alan plana işlendi, kamu yatırımlarının korunması ve kamulaştırma maliyetlerinin azaltılması amaçlandı. İstanbul Büyükşehir Belediye Meclisi İmar ve Bayındırlık Komisyonu raporunu aynen ve oybirliğiyle kabul etti. Bu alanlardaki parsellerde ve yollarda yeni plan geçerli olacak; plan uygulamayı kolaylaştıracak.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Adil"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b3d1b5a840cc",
+   "ozet": "Sultanbeyli'de Adil Mahallesi'ndeki 7224 ada 4 parsel ile komşuluğundaki tescil dışı alan, imar planında \"Özel Eğitim Tesisi Alanı\" olmaktan çıkarılıp kamusal eğitim alanına alındı. Parselde Şehit Vahit Kaşçıoğlu İmamhatip Orta Okulu ve Şehit İhsan Yıldız Anaokulu bulunuyor; 1/5000 ölçekli planda alan \"Eğitim Alanı\", 1/1000 ölçekli planda \"Ortaokul Alanı\" olarak düzenlendi ve karar oybirliğiyle alındı. Parselin boş kısmında ileride kamuya hizmet verecek eğitim yapıları yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Adil"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
