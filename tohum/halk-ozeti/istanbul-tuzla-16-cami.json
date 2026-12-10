@@ -1,0 +1,158 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:6d0e1050797b",
+   "ozet": "Tuzla 35 pafta 6800 parselin büyük bölümü KAKS:0.60 ile turizm tesis alanına, bir kısmı trafo alanına alındı. Parselde otel dışında iskân yapılamayacağı, konut ve ticari bağımsız bölüm yapılamayacağı notları eklendi; karar oybirliğiyle alındı. Arsada yalnızca otel yapılabilecek, konut çıkmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d362d337630f",
+   "ozet": "Cami Mahallesi 3720 parselin Az Yoğunluklu Konut Alanı'ndan Turizm Tesis Alanı'na alınması teklifi, plan ilkelerine aykırı bulunarak reddedildi. Karar oybirliğiyle alındı. Parsel konut alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Tuzla",
+     "mahalle": "Cami"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ae2636a6c153",
+   "ozet": "Merkez Mahallesi 21 pafta 5071 parseldeki Katlı Otopark Alanı'nın bir kısmının Ticaret+Hizmet Alanı'na alınması teklifi, plan ilkelerine aykırı bulunarak reddedildi. Karar oybirliğiyle alındı. Alan tamamen katlı otopark alanı olarak kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6bf7d2c9aa99",
+   "ozet": "Merkez Mahallesi 5605 ve 5606 parsellerin bir kısmıyla kadastral boşluktaki Park ve Dinlenme Alanı'nın Park+Rekreasyon+Ticaret Alanı yapılması teklifi, yeniden değerlendirilmek üzere Tuzla Belediyesi'ne geri gönderildi. Karar oybirliğiyle alındı. Parka ticaret alanı eklenmesi şimdilik durdu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ca1586854b2e",
+   "ozet": "Merkez Mahallesi 5605 ve 5606 parsellerin bir kısmındaki park alanı Belediye Hizmet Alanı'na, buna karşılık 7591 parseldeki Belediye Hizmet Alanı yeşil alana alındı; yeşil alan yaklaşık 3000m² arttı. Belediye hizmet alanında sosyal kültürel tesis, yeme içme ve seyir terasları yapılabilecek, Kıyı Kanunu'na uyulacak; karar oyçokluğuyla alındı. Konutların arasına daha büyük bir yeşil alan geliyor, kıyıdaki park alanına belediye tesisi yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8ed6202f8f84",
+   "ozet": "Tuzla Askeri Alanlar 1/5000 ölçekli nazım planında onama sınırı mülkiyet sorunlarını gidermek için yeniden çizildi; sınır içi yol, yeşil alan, günübirlik tesis alanı ve askeri alan olarak düzenlendi. Günübirlik tesis alanında E:0.03 ile yalnızca sökülüp takılabilir çay bahçesi ve kafeterya yapılabilecek; karar oybirliğiyle alındı. Askeri alanın bir bölümü halkın kullanabileceği yeşil alana ve çay bahçesine açılıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e2764d1ca5a5",
+   "ozet": "Merkez Mahallesi 5605 ve 5606 parsellerin bir kısmı, 7591 parsel ve kadastral boşluk için park ile belediye hizmet alanlarının yer değiştirdiği 1/1000 ölçekli uygulama planı onaylandı. Karar oyçokluğuyla alındı. Nazım planda yapılan yer değişikliği artık uygulamaya geçebilir.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:07b25d5e13da",
+   "ozet": "Tuzla'da İTÜ Denizcilik Fakültesi ile İDO İskelesi arasındaki kıyı düzenlemesi planlarına zemin altına otopark yapılabileceği notu eklendi. Karar oyçokluğuyla alındı. Sahil şeridinde araçlar yer altına alınabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b457eaa0b0fa",
+   "ozet": "Tuzla Marmara Denizi ile Demiryolu Arası nazım planı ve Dolgu Alanı uygulama planına, Tuzla merkezinin otopark ihtiyacını karşılamak için zemin altı otopark yapılabileceği notu eklendi. Karar oyçokluğuyla alındı. Merkezdeki otopark sıkıntısı için yer altı otoparkın önü açıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:29ee538975d4",
+   "ozet": "Tuzla Askeri Alanlar uygulama planında askeri alandan çıkarılan yaklaşık 104200 m² alan Günübirlik Tesis Alanı, yaklaşık 58170 m² alan Park Alanı yapıldı. Özel mülkiyetteki 7860 parselin %60'ı günübirlik tesis, %40'ı park alanı olarak düzenlendi; karar oyçokluğuyla alındı. Eski askeri alanın büyük bölümü halka açık park ve günübirlik tesis alanına dönüşüyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f27609f89a33",
+   "ozet": "Cami Mahallesi'ndeki isimsiz imar yoluna Ağırbaş Sokağı adı verildi; Aydınlı Mahallesi'nde planda yol olmayan Şahmeran Sokağı ve Kumlu Sokağı iptal edildi, Zengin Sokağı ile Atik Sokağı'nın aksları plana göre düzenlendi. Karar oybirliğiyle alındı. Bu sokaklarda oturanların adresleri değişebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Tuzla",
+     "mahalle": "Cami"
+    },
+    {
+     "ilce": "Tuzla",
+     "mahalle": "Aydınlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:59968d1e2579",
+   "ozet": "Cami Mahallesi'ndeki 4 isimsiz yola Şahide Sokağı, Türker Sokağı, Kahyaoğlu Sokağı ve Seher Vakti Sokağı adları verildi. Karar oybirliğiyle alındı. Bu yollardaki binalar artık sokak adıyla adres alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Tuzla",
+     "mahalle": "Cami"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-tuzla:93f06dfc94ea",
+   "ozet": "Merkez (Cami) Mahallesi 8163 parselde Dini Tesis Alanı'nda kalan, belediyeye ait 387.98m² hisse, Tuzla İlçe Müftülüğü kullanımı için Diyanet İşleri Başkanlığı'na 25 yıllığına tahsis edildi. Karar oybirliğiyle alındı. Bu alandaki dini tesisi bundan sonra müftülük kullanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Tuzla",
+     "mahalle": "Cami"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b65cfa72d897",
+   "ozet": "Tuzla Köyiçi Mevkii 40 pafta 2779, 2780 ve 5868 parsellerde koruma amaçlı uygulama imar planı değişikliği, Koruma Bölge Kurulu'nun 5342 sayılı görüşü doğrultusunda onaylandı. Karar oybirliğiyle alındı. Tarihi Köyiçi'ndeki bu parsellerde yapılaşma koruma kurulunun belirlediği kurallara göre olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1ba3277e3f03",
+   "ozet": "Cami Mahallesi'ndeki Aladdin Yavaşça Sokağı'nın adı, profesör doktor unvanı ve doğru yazımıyla Alaeddin Yavaşca Sokağı olarak düzeltildi. Karar oybirliğiyle alındı. Bu sokakta oturanların adresindeki sokak adının yazımı değişiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Tuzla",
+     "mahalle": "Cami"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-tuzla:e530aa0b371d",
+   "ozet": "Merkez (Cami) Mahallesi 7304 parseldeki 658,15m2'lik taşınmazda belediyeye ait 358,08m2 hisse, İlçe Milli Eğitim Müdürlüğü'nün talebiyle Milli Eğitim Bakanlığı'na 25 yıllığına tahsis edildi. Karar oybirliğiyle alındı. Arsa bundan sonra eğitim amacıyla kullanılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Tuzla",
+     "mahalle": "Cami"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-tuzla:d57e02992043",
+   "ozet": "Cami Mahallesi Şehitler Caddesi No:14'teki Tuzla Semiha Kibar Sosyal Yaşam Merkezi'nin bakım, onarım ve yenilenmesi için Assan Gayrimenkul Geliştirme ve Yatırım A.Ş.'nin bağışının kabulü ve protokol imzalanması için Belediye Başkanı'na yetki verildi. Karar oybirliğiyle alındı. Sosyal yaşam merkezi bağışla yenilenip yeniden hizmete açılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Tuzla",
+     "mahalle": "Cami"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-tuzla:61f866ecf406",
+   "ozet": "Cami Mahallesi Ova Sokak üzerinde yapımı biten yeni parka Drama Parkı adı verildi. Karar oybirliğiyle alındı. Mahalleye Drama Parkı adıyla yeni bir park açılıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Tuzla",
+     "mahalle": "Cami"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
