@@ -115,3 +115,10 @@ def test_tahmin_anahtarsiz_calisir(tmp_path):
     d, _ = _depo(tmp_path)
     satir = api.tahmin(d, [("istanbul-tuzla", 0)], set())
     assert satir[-1]["ilce"] == "TOPLAM" and satir[-1]["karar"] == 3 and satir[-1]["claude-opus-5-5"] > 0
+
+
+def test_kapsam_mahalle_ve_genel(tmp_path):
+    d, ks = _depo(tmp_path)
+    assert [g for g, _ in api.ilce_isi(d, "istanbul-tuzla", set(), kapsam="mahalle").gruplar] == ["Aydınlı", "Şifa"]
+    assert api.ilce_isi(d, "istanbul-tuzla", set(), kapsam="genel").kimlikler == [ks[2].id]
+    assert api.ilce_isi(d, api.IBB, set(), kapsam="mahalle").kimlikler == []

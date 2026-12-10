@@ -19,6 +19,11 @@ on:
         type: choice
         options: [claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5]
         default: claude-opus-5-5
+      kapsam:
+        type: choice
+        description: "mahalle: yalnız mahalleye bağlı kararlar; genel: yalnız ilçe geneli ve ilçesiz İBB"
+        options: [mahalle, genel, hepsi]
+        default: mahalle
       yayin:
         type: choice
         description: "main: doğrudan ana dala yaz; pr: ayrı dal ve çekme isteği"
@@ -68,9 +73,10 @@ jobs:
           MODEL: ${{ inputs.model }}
           TAHMIN: ${{ inputs.tahmin }}
           DEVAM: ${{ inputs.devam }}
+          KAPSAM: ${{ inputs.kapsam }}
         run: |
           set -o pipefail
-          arg=(--model "$MODEL" --sure 320)
+          arg=(--model "$MODEL" --sure 320 --kapsam "$KAPSAM")
           if [ -n "$ILCELER" ]; then arg+=($ILCELER); else arg+=(--sirayla "$ADET"); fi
           [ "$SINIR" != "0" ] && arg+=(--sinir "$SINIR")
           [ "$TAHMIN" = "true" ] && arg+=(--tahmin)
