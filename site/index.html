@@ -199,7 +199,7 @@ function card(k){
   return `<li style="--c:${col(k.kategori)}"><article class="kart">
     <div class="when"><b>${fmt(k.tarih)}</b><span>${esc(k.belediye_ad)}${k.karar_no?' · Karar '+esc(k.karar_no):''}</span></div>
     <h3>${esc(k.baslik)}</h3>${oz}
-    <div class="tags"><span class="tag"><i style="background:${col(k.kategori)}"></i>${esc(k.kategori)}</span>${k.oylama?`<span class="tag oy">${esc(k.oylama)} ile kabul</span>`:''}${k.aski_bitis&&days(k.aski_bitis)>=0?`<span class="tag ask">Askıda · ${days(k.aski_bitis)} gün</span>`:''}${others.slice(0,6).map(x=>(cur.m?'+ ':'')+mtag(x)).join('')}${others.length>6?`<span class="tag">+${others.length-6} mahalle</span>`:''}</div>
+    <div class="tags"><span class="tag"><i style="background:${col(k.kategori)}"></i>${esc(k.kategori)}</span>${k.oylama?`<span class="tag oy">${esc(k.oylama)} ile kabul</span>`:''}${k.aski_bitis&&days(k.aski_bitis)>=0?`<span class="tag ask">Askıda · ${days(k.aski_bitis)} gün</span>`:''}${k.ilce_geneli?`<span class="tag" title="Belirli bir mahalleyi anmıyor; bütün ilçeyi ilgilendiriyor">İlçe geneli</span>`:''}${others.slice(0,6).map(x=>(cur.m?'+ ':'')+mtag(x)).join('')}${others.length>6?`<span class="tag">+${others.length-6} mahalle</span>`:''}</div>
     <details><summary>Resmî metin ve kaynak</summary>${src?`<p>${src}</p>`:''}<div class="metin">${esc(k.metin||'Metin yok.')}${k.metin_kisaltildi?'\n\n[Metin kısaltıldı; tamamı kaynakta.]':''}</div></details>
   </article></li>`;
 }

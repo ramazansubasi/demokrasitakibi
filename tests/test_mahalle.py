@@ -21,6 +21,13 @@ def test_tesis_adi():
     assert mahalle_bul("Orhanlı sahili düzenlemesi", TUZLA) == ["Orhanlı"]
 
 
+def test_tapu_kunyesi():
+    assert mahalle_bul("Orhanlı 7747 Ada 6 Parselin Arsa Satışı", TUZLA) == ["Orhanlı"]
+    assert mahalle_bul("Aydınlı 181 Parseldeki 9125 m2 hisse", TUZLA) == ["Aydınlı"]
+    # "eski 154 yeni 1775 ada" künyesindeki "yeni" mahalle değildir
+    assert mahalle_bul("Mirgün Mahallesi eski 154 yeni 1775 ada 74 parsel", ["Mirgün", "Yeni"]) == ["Mirgün"]
+
+
 def test_mahalle_olarak_anilmayan_ad_sayilmaz():
     assert mahalle_bul("Fatih Sultan Mehmet Bulvarı ile Orta Doğu konferansı", TUZLA) == []
 

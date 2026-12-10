@@ -151,7 +151,7 @@ def siralama(kodlar: list[str], depo: Depo) -> list[str]:
 
 
 # Eşleştirme kuralları değişince artırılır; mahalle listesi değişince de yeniden eşleştirilir
-ESLESTIRME_SURUMU = "3"  # 3: eksik konu ve karar no da metinden doldurulur
+ESLESTIRME_SURUMU = "4"  # 3: eksik konu ve karar no; 4: "<mahalle> 7747 ada 6 parsel" künyeleri
 
 
 def _mahalle_kaynagi(belediye_kodu: str):
