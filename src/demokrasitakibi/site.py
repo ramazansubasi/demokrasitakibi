@@ -132,6 +132,14 @@ def _yillar(ks: list[dict]) -> dict[str, dict[str, int]]:
     return {y: dict(c.most_common()) for y, c in sorted(d.items(), reverse=True)}
 
 
+def _kaynak_sayfa(b: dict) -> str | None:
+    """Belediyenin meclis kararları sayfası; kaynak bir API ise belediyenin sitesi."""
+    k = b.get("kaynak") or ""
+    if k.startswith("http") and "api" not in k.lower():
+        return k
+    return b.get("site") or None
+
+
 def _kapsam_yaz(kdir: Path, ks: list[dict]) -> dict:
     """Bir kapsamın (İstanbul ya da ilçe) kararlarını yıl yıl dosyalara yazar.
 
@@ -150,7 +158,7 @@ def _kapsam_yaz(kdir: Path, ks: list[dict]) -> dict:
             hafif.append(r)
         kdir.mkdir(parents=True, exist_ok=True)
         (kdir / f"{y}.json").write_text(json.dumps(hafif, ensure_ascii=False, separators=(",", ":")), "utf-8")
-    return {"sayi": len(ks), "yillar": yillar}
+    return {"sayi": len(ks), "ozetli": sum(1 for r in ks if r["halk_ozeti"]), "yillar": yillar}
 
 
 def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
@@ -203,9 +211,13 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
                 yol = mdir / slug(b["ilce"]) / f"{slug(m)}.json"
                 yol.parent.mkdir(parents=True, exist_ok=True)
                 yol.write_text(json.dumps(ks, ensure_ascii=False, separators=(",", ":")), "utf-8")
-        kapsam = _kapsam_yaz(cikti / "kapsam" / slug(b["ilce"]), list(ilce_kararlari[kod].values()))
+        iks = list(ilce_kararlari[kod].values())
+        kapsam = _kapsam_yaz(cikti / "kapsam" / slug(b["ilce"]), iks)
         index_ilceler.append({"kod": kod, "ad": b["ilce"], "slug": slug(b["ilce"]), "belediye_ad": b["ad"],
-                              "durum": b.get("durum"), **kapsam, "mahalleler": liste})
+                              "durum": b.get("durum"), "kaynak": _kaynak_sayfa(b),
+                              "ilce_geneli": sum(1 for r in iks if r.get("ilce_geneli")),
+                              "ibb": sum(1 for r in iks if r["belediye"] != kod),
+                              **kapsam, "mahalleler": liste})
 
     konular = Counter(r["kategori"] for r in tum.values())
     en_cok = sorted(((len(v), ilceler[k[0]]["ilce"], k[1]) for k, v in gruplar.items()), reverse=True)[:8]
@@ -217,6 +229,7 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
         "ilceler": index_ilceler,
         "konular": dict(konular.most_common()),
         "konular_tum": dict(konular_tum.most_common()),
+        "ibb_kaynak": _kaynak_sayfa(kayit["istanbul-ibb"]) if "istanbul-ibb" in kayit else None,
         "en_cok": [{"ilce": i, "ad": m, "slug": slug(m), "ilce_slug": slug(i), "sayi": n} for n, i, m in en_cok],
     }
     cikti.mkdir(parents=True, exist_ok=True)
