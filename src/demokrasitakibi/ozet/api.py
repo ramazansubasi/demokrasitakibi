@@ -165,11 +165,14 @@ def _metinli(depo: Depo, kosul: str, arg: tuple) -> list[str]:
         "ORDER BY tarih DESC, id", (*arg, EN_AZ_METIN))]
 
 
-def ilce_isi(depo: Depo, kod: str, atla: set[str], sinir: int | None = None) -> IlceIsi:
+def ilce_isi(depo: Depo, kod: str, atla: set[str], sinir: int | None = None, kapsam: str = "hepsi") -> IlceIsi:
     """İlçenin bekleyen kararları: mahalleler az karardan çoğa, en sonda ilçe geneli.
 
     `kod` = istanbul-ibb: hiçbir ilçe mahallesiyle eşleşmeyen İBB kararları.
+    `kapsam`: "mahalle" yalnız mahalleye bağlı kararlar, "genel" yalnız ilçe geneli (ve ilçesiz İBB), "hepsi".
     """
+    if kod == IBB and kapsam == "mahalle":
+        return IlceIsi(kod)
     if kod == IBB:
         eslesen = {r[0] for r in depo.db.execute("SELECT DISTINCT karar_id FROM karar_mahalle")}
         ids = [i for i in _metinli(depo, "belediye = ?", (IBB,)) if i not in eslesen and i not in atla]
@@ -198,7 +201,8 @@ def ilce_isi(depo: Depo, kod: str, atla: set[str], sinir: int | None = None) -> 
             gruplar[min(ms, key=lambda m: yer[m])].append(i)
         elif i.startswith(kod + ":"):  # mahallesiz İBB kararı bu ilçeye ait değil
             genel.append(i)
-    is_ = IlceIsi(kod, [(m, ks) for m, ks in gruplar.items() if ks] + ([("İlçe geneli", genel)] if genel else []))
+    is_ = IlceIsi(kod, ([(m, ks) for m, ks in gruplar.items() if ks] if kapsam != "genel" else [])
+                  + ([("İlçe geneli", genel)] if genel and kapsam != "mahalle" else []))
     if sinir:
         kalan, kirpik = sinir, []
         for ad, ks in is_.gruplar:
@@ -210,18 +214,19 @@ def ilce_isi(depo: Depo, kod: str, atla: set[str], sinir: int | None = None) -> 
     return is_
 
 
-def ilce_sirasi(depo: Depo, atla: set[str], baslanmamis: bool = True) -> list[tuple[str, int]]:
+def ilce_sirasi(depo: Depo, atla: set[str], baslanmamis: bool = True, kapsam: str = "hepsi"
+                ) -> list[tuple[str, int]]:
     """(ilçe kodu, bekleyen karar sayısı) az bekleyenden çoğa; İBB'nin ilçesiz kararları en sonda."""
     dosyali = {p.name.split("-")[0] + "-" + p.name.split("-")[1] for p in OZET_KLASORU.glob("*.json*")}
     sonuc = []
     for kod in ilce_kodlari():
         if baslanmamis and kod in dosyali:
             continue
-        n = len(ilce_isi(depo, kod, atla).kimlikler)
+        n = len(ilce_isi(depo, kod, atla, kapsam=kapsam).kimlikler)
         if n:
             sonuc.append((kod, n))
     sonuc.sort(key=lambda x: (x[1], x[0]))
-    n = len(ilce_isi(depo, IBB, atla).kimlikler)
+    n = len(ilce_isi(depo, IBB, atla, kapsam=kapsam).kimlikler)
     if n and not (baslanmamis and IBB in dosyali):
         sonuc.append((IBB, n))
     return sonuc
@@ -310,24 +315,29 @@ class Kullanim:
                        + self.cikti * c) / 1e6
 
 
-def tahmin(depo: Depo, kodlar: list[tuple[str, int]], atla: set[str]) -> list[dict]:
-    """Anahtarsız kaba maliyet tahmini: Türkçe metinde ~3 karakter = 1 token varsayılır."""
-    sistem_tok = len(sistem_istemi()) / 3
+# Sultanbeyli denemesinde (10.12.2026, Opus 5.5) ölçülen: Türkçe karar metninde ~1,7 karakter = 1 token,
+# karar başına ~390 çıktı tokenı (düşünme dahil)
+KARAKTER_TOKEN = 1.7
+
+
+def tahmin(depo: Depo, kodlar: list[tuple[str, int]], atla: set[str], kapsam: str = "hepsi") -> list[dict]:
+    """Anahtarsız maliyet tahmini (oranlar gerçek bir denemeden)."""
+    sistem_tok = len(sistem_istemi()) / KARAKTER_TOKEN
     satirlar = []
     for kod, _ in kodlar:
-        ids = ilce_isi(depo, kod, atla).kimlikler
+        ids = ilce_isi(depo, kod, atla, kapsam=kapsam).kimlikler
         atla |= set(ids)
         girdi = 0.0
         for kid in ids:
             k = depo.getir(kid)
-            girdi += len(kullanici_istemi(k)) / 3
+            girdi += len(kullanici_istemi(k)) / KARAKTER_TOKEN
         satirlar.append({"ilce": kod, "karar": len(ids), "girdi_token": int(girdi)})
     toplam_karar = sum(s["karar"] for s in satirlar)
-    for model, cikti_tok in (("claude-opus-5-5", 600), ("claude-sonnet-5-5", 500), ("claude-haiku-5-5", 400)):
+    for model, cikti_tok in (("claude-opus-5-5", 400), ("claude-sonnet-5-5", 400), ("claude-haiku-5-5", 400)):
         for s in satirlar:
             u = Kullanim(girdi=int(s["girdi_token"]), onbellek_okuma=int(sistem_tok * s["karar"]),
                          cikti=cikti_tok * s["karar"])
-            s[model] = round(u.dolar(model) * 1.1, 2)  # %10 yeniden yazma payı
+            s[model] = round(u.dolar(model) * 1.05, 2)  # %5 yeniden yazma payı
     satirlar.append({"ilce": "TOPLAM", "karar": toplam_karar,
                      "girdi_token": sum(s["girdi_token"] for s in satirlar),
                      **{m: round(sum(s[m] for s in satirlar), 2) for m in FIYAT}})
