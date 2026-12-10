@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:7440c3195d63",
+   "ozet": "Sultanbeyli'de K-2, K-4, G-2 ve G-3 bölgelerinde mevcut durum ile imar planı arasındaki uyuşmazlıkları gidermek ve kamulaştırma maliyetlerini azaltmak için hazırlanan 1/5000 ölçekli nazım imar planı değişikliği teklifi kabul edildi; değişiklikler Battalgazi Mahallesi'nde 8782 ada, 5357 ada, 1596 parsel ile Varaklı Sokak ve Gözlüce Sokak güzergâhındaki parselleri kapsıyor. Teklifte K-2 ve G-3 bölgelerinde konut alanlarının park alanına çevrilmesi, K-4 bölgesinde ise yaklaşık 3000 m² yolun iptal edilerek konut, okul öncesi eğitim, ilköğretim ve otopark alanı olarak düzenlenmesi yer alıyor; karar İmar ve Bayındırlık Komisyonu raporu doğrultusunda oybirliğiyle alındı. Bu bölgelerde arsası olanların imar durumu değişebilir, kendi parselinin durumunu belediyeden öğrenebilirsin.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Battalgazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d7b9e40e0388",
+   "ozet": "Sultanbeyli'nin Yavuz Selim Mahallesi'ndeki \"Enver Ergün Sokağı\"nın adı, 2007'deki kararda yanlış yazıldığı için doğru haliyle \"Evner Ergun Sokağı\" olarak düzeltildi. Düzeltme Dışişleri Bakanlığı'nın talebiyle yapıldı ve karar oybirliğiyle alındı. Bu sokakta oturuyorsan adresindeki sokak adı \"Evner Ergun Sokağı\" olarak güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Yavuz Selim"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
