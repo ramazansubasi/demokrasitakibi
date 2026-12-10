@@ -117,3 +117,13 @@ sqlite3 veri/kararlar.sqlite "SELECT karar_id, ozet, uyarilar FROM halk_ozeti WH
 ```
 pytest tests/test_halk_ozeti.py
 ```
+
+## Hazır özetler (`tohum/halk-ozeti/`)
+
+Yerel model çalışmadığında özetler başka bir yerde yazılıp (ör. Claude ile, karar metni okunarak)
+`tohum/halk-ozeti/*.json` dosyalarına eklenebilir. `ice-aktar` (ya da yalnızca `ozet-ice-aktar`)
+bu dosyaları okur; her özet modelden gelmiş gibi aynı denetimden geçer (metinde olmayan sayı,
+cümle sayısı, metinde geçmeyen mahalle) ve `halk_ozeti` tablosuna dosyadaki model adıyla yazılır.
+İstem sürümü güncel kaydedildiği için Ollama işi bu kararları yeniden özetlemez.
+
+İlk dosyalar: Tuzla mahalleleri, karar sayısı en az olandan başlayarak (`istanbul-tuzla-01-fatih.json` …).
