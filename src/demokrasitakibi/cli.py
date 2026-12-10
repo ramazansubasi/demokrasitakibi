@@ -4,7 +4,8 @@
     demokrasitakibi topla istanbul-tuzla     # bir belediyenin kararlarını toplar
     demokrasitakibi topla --hepsi            # adaptörü olan tüm belediyeler (Türkiye IP'si gerekenler hariç)
     demokrasitakibi topla --turkiye          # yalnızca Türkiye IP'sinden açılan kaynaklar
-    demokrasitakibi ice-aktar                # tohum/ klasöründeki hazır kararları havuza ekler
+    demokrasitakibi ice-aktar                # tohum/ klasöründeki hazır kararları ve özetleri havuza ekler
+    demokrasitakibi ozet-ice-aktar           # yalnızca tohum/halk-ozeti/ altındaki hazır Halk Özetleri
     demokrasitakibi eslestir                 # havuzdaki kararların mahallelerini yeniden bulur
     demokrasitakibi ozet                     # havuzdaki karar sayıları
     demokrasitakibi topla istanbul-tuzla --halk-ozeti   # toplarken Halk Özeti de yaz
@@ -45,6 +46,8 @@ def main(argv: list[str] | None = None) -> int:
     _model_secenekleri(t)
     ia = alt.add_parser("ice-aktar", help="tohum/ klasöründeki hazır karar dosyalarını havuza ekler")
     ia.add_argument("dosya", nargs="*", help="yalnızca bu dosyalar (boş: tohum/ altındakilerin hepsi)")
+    oi = alt.add_parser("ozet-ice-aktar", help="tohum/halk-ozeti/ altındaki hazır Halk Özetlerini havuza yazar")
+    oi.add_argument("dosya", nargs="*", help="yalnızca bu dosyalar (boş: tohum/halk-ozeti/ altındakilerin hepsi)")
     alt.add_parser("eslestir", help="mahalle listeleri değişmese de tüm kararları yeniden eşleştir")
     alt.add_parser("ozet")
     o = alt.add_parser("ozetle", help="havuzdaki kararlara Halk Özeti yaz")
@@ -101,7 +104,11 @@ def main(argv: list[str] | None = None) -> int:
         from .tohum import hepsini_ice_aktar
         for kod, sonuc in hepsini_ice_aktar(depo, a.dosya).items():
             print(kod, sonuc)
+        if not a.dosya:  # kararlar eklendikten sonra hazır özetleri de yaz
+            return main_ozet_ice_aktar(depo, a)
         return 0
+    if a.komut == "ozet-ice-aktar":
+        return main_ozet_ice_aktar(depo, a)
     if a.komut == "eslestir":
         print(eslestir(depo, zorla=True), "karar yeniden eşleştirildi")
         return 0
@@ -111,6 +118,14 @@ def main(argv: list[str] | None = None) -> int:
         for durum, n in sorted(depo.ozet_sayim().items()):
             print(f"halk özeti: {durum:18} {n}")
         return 0
+    return 0
+
+
+def main_ozet_ice_aktar(depo: Depo, a) -> int:
+    from .ozet.hazir import hazir_ozetleri_uygula
+
+    for dosya, sonuc in hazir_ozetleri_uygula(depo, a.dosya or None).items():
+        print("halk özeti", dosya, sonuc)
     return 0
 
 
