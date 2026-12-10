@@ -1,0 +1,58 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:de1f411e661a",
+   "ozet": "Arnavutköy'ün Hadımköy, İmrahor ve Karaburun mahallelerinde imar planında yol olarak gösterilen ve yeni açılan 34 yola ad verildi, 4 yolun güzergâhı değiştirildi. Verilen adlar Arnavutköy'de daha önce kullanılmayan adlar arasından seçildi ve karar oybirliğiyle alındı. Bu yollardaki binalar yeni adlarla adres alacak, güzergâhı değişen yollarda oturanların adres bilgileri güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Karaburun"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:209e7e46dba4",
+   "ozet": "Arnavutköy'ün Karaburun Mahallesi'nde, İstanbul'un içme suyu için kurulması planlanan Terkos Denizsuyu Arıtma Tesisi'ne ait yaklaşık 21 hektarlık orman alanını Belediye Hizmet Alanı (İSKİ Hizmet Alanı) yapan imar planı teklifi onaylanmadı, Planlama Müdürlüğü'ne geri gönderildi. Komisyonun bu yöndeki raporu Meclis'te oybirliğiyle kabul edildi. Şimdilik bu alanda plan değişmiyor, orman alanı olarak kalıyor ve arıtma tesisi için yeni bir planın meclise gelmesi gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Karaburun"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:22125ceb1cdc",
+   "ozet": "Arnavutköy'ün Karaburun Mahallesi'nde imar planında park alanı olan, Arnavutköy Belediyesi'ne ait 5287 m² büyüklüğündeki 455 parsel Mezarlık Alanı'na alındı. Mezarlıkta tabanı 250 metreyi, yüksekliği 4.50 metreyi geçmeyen, gasilhane, güvenlik, tuvalet ve depo için tek katlı bir yapı yapılabilecek; otopark mezarlığın kendi alanında karşılanacak ve karar oybirliğiyle alındı. Şu an ağaçlık olan bu alan park yerine bölgenin mezarlık ihtiyacı için kullanılacak, ancak yapım öncesi zemin etüdü raporunun onaylanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Karaburun"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dbd626538d10",
+   "ozet": "Arnavutköy'ün Karaburun Mahallesi'ndeki 2382,69 m² büyüklüğündeki, İstanbul Su ve Kanalizasyon İdaresi'ne ait 113 ada 2 parsel, 2.Konut Alanı olmaktan çıkarılıp Dini Tesis Alanı'na alındı; bu karar İlçe Müftülüğü'nün çevre halkının ibadet yeri ihtiyacına dayanan talebiyle geldi. Parselde yapılacak binanın bodrum katlarında kütüphane, konferans salonu ve idari oda bulunabilecek, otopark ihtiyacı parselin kendi içinde karşılanacak. Karar oybirliğiyle alındı; bu parsele konut yerine mahalle için cami gibi bir ibadet yeri yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Karaburun"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:a289ddfc07ba",
+   "ozet": "Silivri Gazitepe Mahallesi'ndeki özel mülkiyetteki 342 parsel için hazırlanan 1/1000 ölçekli uygulama imar planı, plan notlarının 3. maddesi 1/5000 ölçekli nazım planın 14.6.2 maddesine göre düzeltilerek kabul edildi; parsel E:0.25 ve en fazla 2 katlı Tarım Dışı Çalışma Alanı oldu, güneyindeki Fabrikalar Caddesi 20 m genişliğinde planlandı. Karar oybirliğiyle alındı. Bu parselde tarım, hayvancılık, orman ve su ürünlerinin işlendiği, depolandığı tesisler ile tarım makinesi tamir atölyeleri yapılabilecek; Büyükçekmece Gölü Havzası koruma kuşağında kaldığı için suyu kirletebilecek tesislere izin verilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Gazitepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3658a30c0fc4",
+   "ozet": "Silivri Gazitepe Mahallesi'nde imar planı dışında kalan 320, 321, 387, 1543 ve kısmen 1558 parseller için 1/1000 ölçekli uygulama imar planı, Tarım Dışı Çalışma Alanı ve yol olarak onaylandı; yeni yapılarda emsal 0.25 ve en fazla 2 kat olacak, yol tarafında 10 metre, komşu ve arka tarafta 5 metre bahçe mesafesi bırakılacak. Komisyon, plan notundaki mevcut tesislerin \"mevcut halleri ile ruhsatlandırılarak\" ifadesini çıkardı, İSKİ içme suyu havzaları yönetmeliğine uyulması ve İSKİ'nin uygun görüşü olmadan uygulama yapılmaması şartını ekledi; karar oybirliğiyle alındı. Bu parsellerde yalnızca tarım, hayvancılık, orman ve su ürünlerinin işlendiği, paketlendiği, depolandığı ya da tarım aletlerinin tamir edildiği tesisler yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Gazitepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:38a423b9573b",
+   "ozet": "Silivri'nin Akören Mahallesi'ni kapsayan 1/5000 ölçekli Nazım İmar Planı, 16.01.2015 tarihli ve 162 sayılı Meclis kararı doğrultusunda değiştirildi; 1/1000 ölçekli planda yapılan düzenlemeler bu plana aktarıldı ve mera alanındaki 2666 parsel için mera kanunu ile yönetmeliğinin geçerli olacağı, mera olarak kullanım amacı değiştirilmeden planda gösterilen park ve teknik altyapı kullanımının uygulanamayacağı hükmü eklendi. Karar oybirliğiyle alındı. Akören Mahallesi'nde 2666 parselde mera durumu resmi olarak değişmeden park ya da altyapı yapımı başlayamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Akören"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

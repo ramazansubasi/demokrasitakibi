@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:a2dc70006221",
+   "ozet": "Esenyurt Selahaddin Eyyubi Mahallesi'nde belediyeye ait, boş duran 3637,00 m² büyüklüğündeki 348 ada 15 parselin Park Alanı ve Kültürel Tesis Alanı'ndan Bakım ve Akaryakıt İstasyonu Alanı'na alınması teklifi reddedildi. Teklif, park ve kültürel tesis alanını azalttığı, yerine eşdeğer alan önermediği, okul ve cami alanına yaklaşık 34 metre mesafede kaldığı ve kavşakta trafik yükü getireceği gerekçeleriyle uygun bulunmadı; karar oybirliğiyle alındı. Parsel park ve kültürel tesis alanı olarak kalıyor, buraya akaryakıt istasyonu yapılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Selahaddin Eyyubi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:873e374a7596",
+   "ozet": "Esenyurt'ta Selahaddin Eyyubi Mahallesi'ndeki 185 ada 13 parselin imar planında park alanında kalan kısmı ile yanındaki tescil dışı bir alan, mahkemenin eski planı iptal etmesi üzerine hazırlanan nazım plana uygun olarak Sanayi Alanı'na alındı. Parselde ek inşaat hakkı verilmedi; Yeşil Alan ve Tesisler Yapım Müdürlüğü olumsuz görüş verdi, karar CHP Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Mahallede bu kısımdaki park alanı kalkıyor ve yerine eşdeğer bir park önerilmedi, alanda sanayi yapılaşması yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Selahaddin Eyyubi"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:766f2342012b",
+   "ozet": "Arnavutköy'de Mareşal Fevzi Çakmak (Taşoluk) Mahallesi'nde 5779 ada 22 parselin çevresindeki yaklaşık 600 m² büyüklüğündeki, kimseye ait olmayan pasif yeşil alan 8 m genişliğinde yol alanına alındı; 5779 ada 14, 15, 16, 17 ve 18 parsellerin önündeki yol kenarı yeşil alan da kısmen daraltılarak yola katıldı. Büyükşehir Belediye Meclisi kararı oybirliğiyle verdi. Bu alan artık yeşil alan değil yol olarak kullanılabilecek, değişiklik Fatih Caddesi ve Arıcı Sokak çevresindeki ulaşım bağlantısını etkileyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mareşal Fevzi Çakmak"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2c58a48d0d65",
+   "ozet": "Arnavutköy Merkez Mahallesi'nde Gazi Fahrettin Paşa Caddesi'nin kuzeyi ile Ersoy Sokağı'nın güneyindeki 8 metrelik yolun bir kısmı, Bolluca Mahallesi'nde 395 ada 1 parseldeki 7 metrelik yol ve Taşoluk Mahallesi'nde 5823 ada 7 ve 8 parsellerin çevresindeki 7 metrelik yol imar planından çıkarılıp park alanı yapıldı; Taşoluk'ta Medine Caddesi çevresindeki park alanı ise kaldırılarak 7 metrelik yol 10 metre genişliğinde taşıt yolu olarak Güzelyalı Sokağı'na kadar uzatıldı. Büyükşehir Belediye Meclisi değişikliği oybirliğiyle kabul etti. Bu yerlerde yol yerine park yapılabilecek, Medine Caddesi ise genişletilip Güzelyalı Sokağı'na bağlanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Arnavutköy Merkez"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Bolluca"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:aeec0ef245b2",
+   "ozet": "Arnavutköy'ün Mareşal Fevzi Çakmak Mahallesi'ndeki Öğünç Sokağı'nın adı, aynı mahalledeki Övünç Sokağı ile karıştırıldığı için Sevdenur Sokağı olarak değiştirildi. Karar oybirliğiyle alındı. Bu sokakta oturanların adresi artık Sevdenur Sokağı olacak, adres bilgilerini güncellemeleri gerekebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mareşal Fevzi Çakmak"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

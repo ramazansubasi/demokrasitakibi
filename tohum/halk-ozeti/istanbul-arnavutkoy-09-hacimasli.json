@@ -1,0 +1,21 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:dbb62b5525e2",
+   "ozet": "Arnavutköy'de Sazlıbosna ve Hacımaşlı mahallelerindeki 56 ha büyüklüğündeki Filiboz Viranlığı I. Derece Arkeolojik Sit Alanı için hazırlanan 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı, İstanbul I Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun plan notlarında istediği değişikliklerle birlikte oybirliğiyle kabul edildi. Bu alanda yapılacak her işte koruma kurulunun kararlarına ve koruma mevzuatına uyulması gerekecek, bu da Filiboz Viranlığı'ndaki arkeolojik kalıntıların korunmasını sağlayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hacımaşlı"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Sazlıbosna"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

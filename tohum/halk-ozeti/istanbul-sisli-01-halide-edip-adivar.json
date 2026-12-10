@@ -1,0 +1,78 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:3e3dbb8552f6",
+   "ozet": "Şişli'de Dolapdere Piyalepaşa Bulvarı ve çevresi için 15.09.2023 onaylı 1/1000 ölçekli uygulama imar planına askıda yapılan 781 itiraz karara bağlandı; Bozkurt Mahallesi'nde 1306 ada 1 ve 2 parseldeki blok kaydırma inşaat alanını artırdığı için uygun bulunmadı, Merkez Mahallesi'nde 10255 ada 1 parselin Belediye Hizmet Alanı ile arasındaki mesafe 7 metreye çıkarıldı, Eskişehir Mahallesi'nde 1351 adadaki rekreasyon alanı parka çevrildi ve bir plan notunda en çok kat sayısı 6 kattan 12 kata çıkarıldı. Bazı itirazlar yeniden değerlendirilmek üzere Şişli Belediyesi'ne geri gönderildi, diğer itirazlar reddedildi ve İmar ve Bayındırlık Komisyonu raporu Büyükşehir Meclisi'nde oybirliğiyle kabul edildi. Bu bölgede mülkün varsa itirazının sonucu ve parselinin yeni yapılaşma kuralları değişmiş olabilir; çatı katına daire yapılmasıyla ilgili yeni kurallar da plana eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "Bozkurt"
+    },
+    {
+     "ilce": "Şişli",
+     "mahalle": "Eskişehir"
+    },
+    {
+     "ilce": "Şişli",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:f8953d0de18e",
+   "ozet": "Halide Edip Adıvar Mahallesi 10276 ada 12 parsel, Merkez Mahallesi 1740 ada 8 parsel, Meşrutiyet Mahallesi 979 ada 28 parsel ve Hacıhüsrev (Paşa) Mahallesi 1643 ada 55 parselin takas (trampa) yoluyla el değiştirmesi için Belediye Kanunu'nun 18. maddesi kapsamında meclis kararı alınması konusu görüşüldü. Metinde takasın kiminle yapılacağı, oylama sonucu ve takasın ayrıntıları yer almıyor. Bu parsellerin sahipliği değişebilir; mahalleye doğrudan etkisi metinde belirtilmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "Halide Edip Adıvar"
+    },
+    {
+     "ilce": "Şişli",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Şişli",
+     "mahalle": "Meşrutiyet"
+    },
+    {
+     "ilce": "Şişli",
+     "mahalle": "Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1c9f62343dca",
+   "ozet": "Şişli'de aynı adı taşıyan sokakların karışmaması için Gülbahar Mahallesi'ndeki Bahçeler Sokağı'nın adı Bahçeler 1 Sokağı, Halide Edip Adıvar Mahallesi'ndeki Efe Sokağı'nın adı Efe 1 Sokağı, Cumhuriyet Mahallesi'ndeki Yeni Yol Sokağı'nın adı Yeni Yol 1 Sokağı olarak değiştirildi. Karar oybirliğiyle alındı. Bu sokaklarda oturuyorsan adresin yeni sokak adıyla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Şişli",
+     "mahalle": "Gülbahar"
+    },
+    {
+     "ilce": "Şişli",
+     "mahalle": "Halide Edip Adıvar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:da8c7db5fa59",
+   "ozet": "Şişli'nin Halide Edip Adıvar Mahallesi'nde 10266 ada 13, 16, 18 ve 52 parsellerde, toplam 1.201 m²'lik alanda parsel sınırlarını eski hâline getiren imar planı değişikliği kabul edildi; 52 parseldeki ölçüm hatası yüzünden yapılan sınır düzenlemesi ve parsellerin birleştirilme şartı kaldırılıyor. Bina yüksekliği (5 kat) ve konut kullanımı değişmiyor, karar oybirliğiyle alındı. Bu parsellerin sahipleri kendi eski parsel sınırlarına göre yapı yapabilecek, ancak önce zemin etüdü yapılması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "Halide Edip Adıvar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

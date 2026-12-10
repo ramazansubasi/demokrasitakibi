@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:d7bc448bc613",
+   "ozet": "Beyoğlu Evliya Çelebi Mahallesi'nde, Refik Saydam Caddesi 293 ada 2 parselin batısındaki Şişhane Yeraltı Geçidi içindeki 15 adet dükkân ve WC, belediye hizmetlerinde kullanılmak üzere 5 yıl süreyle bedelsiz olarak Beyoğlu Belediyesi'ne verildi. Karar oybirliğiyle alındı. Yapılan incelemede geçitteki 14 dükkânın kapalı olduğu görülmüştü; bu boş dükkânlar artık Beyoğlu Belediyesi'nin hizmetleri için kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Evliya Çelebi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f2009a36d24e",
+   "ozet": "Beyoğlu'nda Evliya Çelebi Mahallesi 12 pafta 300 ada 12 parseldeki otel binasının yükseklik sınırının 21.50 metreden 24.50 metreye çıkarılması için yapılan plan itirazı, Kültür Varlıklarını Koruma Bölge Kurulu'nun plan bütünlüğünü bozduğu kararı doğrultusunda kabul edilmedi. Büyükşehir Belediye Meclisi kurul kararına uyulmasını oybirliğiyle kabul etti. Bu parselde bina yüksekliği sınırı 21.50 metre olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Evliya Çelebi"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

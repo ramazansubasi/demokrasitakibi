@@ -1,0 +1,52 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:c5e7413ed3f3",
+   "ozet": "Arnavutköy'de yol adları ve güzergâhları düzenlendi: Balaban Mahallesi'nde yeni yola İmbat Sokağı adı verildi, Kufalı Caddesi kısaltıldı, Harmanlar Caddesi'nin güzergâhı değişti ve yanlışlıkla iki kez kullanılan Neva Sokağı adı Kulaç Sokağı oldu; İmrahor Mahallesi'nde Mihrişah Sokağı uzatıldı, Kargı Sokağı değişti, Suhulet Sokağı iptal edildi; Karaburun Mahallesi'nde yeni yola Tayfa Sokağı adı verildi, Neşeli, Çukur, Atayolu ve Tufan sokakları uzatıldı, Burçak, Vişne ve Kiraz sokakları iptal edildi; Durusu Mahallesi'nde Açelya Caddesi uzatıldı, Sazlıbosna Mahallesi'nde Bennur Sokağı iptal edildi, Terkos Mahallesi'nde yeni yollara Mendirek, Yelkenli ve Kıyı Kuşu sokakları adları verildi. Karar oybirliğiyle alındı. Suhulet Sokağı'nda 10 yapı ve 24 bağımsız bölümün, Bennur Sokağı'nda 28 yapı ve 34 bağımsız bölümün adresi değişecek; bu sokaklarda oturuyorsan adres bilgilerin güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Balaban"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Durusu"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hacımaşlı"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Karaburun"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Sazlıbosna"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Terkos"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a83480cb768e",
+   "ozet": "Arnavutköy Durusu (Terkos) Mahallesi'nde 138 ada 1, 8 ve 9 parsellerdeki Durusu Mezarlığı'nın içinden geçen 7.00 metrelik yol, mezarlıktaki defnedilmiş kişiler taşınamadığı için parsellerin güneydoğu sınırına kaydırıldı ve boşalan yol alanı Ağaçlandırılacak Alan yapıldı. Yolun yeni geçtiği yerdeki konut alanının bir kısmı yola dönüştü; plan değişikliği meclis tarafından oybirliğiyle kabul edildi. Mezarlık olduğu gibi kalacak, yol yeni güzergâhtan geçecek ve 8 parseldeki konut alanının bir kısmı yola gidecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Durusu"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:8b208d6cf57e",
+   "ozet": "İstanbul Büyükşehir Belediyesi'ne ait ve ek listede ayrıntıları verilen taşınmazların satışına, takasına ve trampasına onay verildi; ancak Başakşehir Altınşehir Mahallesi 3083 ve 6016 parseller, Eyüpsultan Alibeyköy Mahallesi 192 ada 34 parsel ile Pendik Dolayoba Mahallesi 3938 ve 4138 parseller satış listesinden çıkarılıp Emlak Şube Müdürlüğü'ne geri gönderildi. Karar AK Parti, MHP ve BBP Grubunun karşı oyuna rağmen oyçokluğuyla alındı. Altınşehir, Alibeyköy ve Dolayoba'daki bu parseller şimdilik satılmayacak, ek listedeki diğer belediye taşınmazları ise satılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Altınşehir"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Alibeyköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:06054594a511",
+   "ozet": "İstanbul Yeni Havalimanı-Halkalı Metro Hattı'nın Ulaştırma ve Altyapı Bakanlığı tarafından güncellenen güzergâhı, Arnavutköy, Başakşehir ve Küçükçekmece ilçelerindeki 1/5000 ve 1/1000 ölçekli imar planlarına işlendi; 15.02.2019 tarihli Gayrettepe-İstanbul Yeni Havalimanı Metro Hattı planındaki eski hat kararları da iptal edildi. Ulaşım ve Trafik ile İmar ve Bayındırlık komisyonlarının raporu oybirliğiyle kabul edildi. Hattın geçtiği İmrahor, Başak ve Halkalı mahallelerinde imar planları artık metronun güncel güzergâhını gösterecek; Halkalı 842 ada 37 parseldeki plan kararlarında bir değişiklik yapılmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Başak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:5b24af1856c8",
+   "ozet": "Güvercintepe ve Altınşehir mahallelerinde otopark ücretlerinin belirlenmesine ilişkin İmar Bayındırlık ve Tarife Komisyonu'nun ortak raporu kabul edildi. Karar oybirliğiyle alındı. Bu iki mahallede otopark kullananlar belirlenen yeni ücretleri ödeyecek; ücret tutarları karar metninde yer almıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Altınşehir"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Güvercintepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:d858221ff168",
+   "ozet": "Belediye meclisi, belediyenin bir çalışma yönetmeliğine ilişkin teklifi Hukuk Komisyonu raporu doğrultusunda kabul etti. Karar mevcudun oybirliğiyle alındı. Bu karar belediyenin iç işleyişiyle ilgili olup mahalleyi doğrudan etkilemiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:987c951a467e",
+   "ozet": "Başakşehir Ziya Gökalp Mahallesi'ndeki G-1022 Caddesi'nin adı Şehit Eren Bülbül Caddesi, G-1021 Caddesi'nin adı Doktor Mimar Kadir Topbaş Caddesi oldu; Altınşehir ile Güvercintepe sınırındaki Nur Sokağı ve Altınşehir'deki Bilden Sokağı 5059 ve 5079 parselleri arasında uzatıldı, Esinti Sokağı'nın bir kısmı iptal edildi. Ziya Gökalp, Kayabaşı ve Güvercintepe mahallelerinde fiilen kapalı olan ve imar planında yol olarak görünmeyen 16 adet yol ile adları iptal edildi; karar oybirliğiyle alındı. Bu cadde ve sokaklarda oturanların adresleri yeni adlara ve yol düzenine göre güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Altınşehir"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Güvercintepe"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Kayabaşı"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:32bb61c2e396",
+   "ozet": "Bahçeşehir 1. Kısım Mahallesi'nde Asmalı Caddesi ile Zeytin Sokağı arasındaki geçici adı G-3006 Caddesi olan yola \"Başöğretmen Caddesi\", Altınşehir Mahallesi'nde Karacan Sokağı ile Göknar Sokağı arasındaki geçici adı G-5000 Sokak olan yola \"Şehit Er Şahin Çınar Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yollardaki binalar artık bu yeni adlarla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Altınşehir"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Bahçeşehir 1. Kısım"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:b9b812d70984",
+   "ozet": "Altınşehir Mahallesi Hasanoğluderesi mevkiinde imar planında park alanında kalan 140,00 m² büyüklüğündeki 2887 parselin tamamını belediyenin satın almasına karar verildi. Hukuk, Plan Bütçe ve İmar Bayındırlık komisyonlarının ortak raporu oyçokluğuyla kabul edildi. Bu arsa belediyeye geçince park olarak kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Altınşehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:575c58f7ca1c",
+   "ozet": "Altınşehir ve Güvercintepe mahallelerinde zaten dükkân ve iş yerleriyle ticari hale gelmiş yolların, Planlı Alanlar İmar Yönetmeliği'nin 19/f/2 maddesine göre resmen yol boyu ticaret alanı sayılmasına ilişkin Hukuk Komisyonu raporu kabul edildi. Karar oybirliğiyle alındı. Bu yolların kenarındaki binaların zemin katlarında dükkân ve iş yeri açılmasının önü açılıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Altınşehir"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Güvercintepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:df74de149cb7",
+   "ozet": "Mahmutbey-Bahçeşehir-Esenyurt Metro Projesi için Bağcılar, Küçükçekmece, Başakşehir, Avcılar ve Esenyurt ilçelerinden geçen güzergâhta istasyon ve hat alanlarını belirleyen 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı değişikliği kamu yararına uygun bulunarak oybirliğiyle kabul edildi. Planın bir kısmı toplu konut ve afet riskli alanda kaldığı için onay sürecinin tamamlanması amacıyla Çevre ve Şehircilik Bakanlığı'na gönderilecek. İstasyon çıkışları, viyadük ve havalandırma gibi yer üstü yapı alanları kamulaştırılabilecek; bu alanlardaki mülk sahipleri uygulama projesine göre kamulaştırmadan etkilenebilir.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3d0ab0932e62",
+   "ozet": "Başakşehir'in Altınşehir Mahallesi'nde kişilere ait 6016 parsel (1782,91 m²) ve 6023 parsel (248,77 m²) arsalar, belediye çalışmalarında kullanılmak üzere İstanbul Büyükşehir Belediyesi'ne ait İkitelli-2 Mahallesi 786 ada 1 parseldeki 2500,00 m²'lik arsayla takas edilecek. Karar, CHP Grubunun karşı oyuna rağmen oyçokluğuyla kabul edildi. Altınşehir'deki bu arsalar belediyenin olacak, İkitelli-2'deki belediye arsası ise kişilere geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Altınşehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6504701ca7e6",
+   "ozet": "Atışalanı Mahallesi'nde Çinçin Dere Caddesi üzerindeki, büyükşehir belediyesine ait 919 ada 15 ve 16 parsellerin park alanında kalan bir kısmının Akaryakıt ve Servis İstasyonu Alanı'na alınması teklifi hakkında karar verilmedi; teklif yeniden incelenmek üzere Planlama Müdürlüğü'ne geri gönderildi. Planlama birimi, teklifin yeşil alanı azalttığını, 25.00 metre derinlik şartını sağlamadığını, kavşakta kaldığını ve hemen karşısındaki İlköğretim Tesis Alanı ile arasında yalnızca 15 metrelik yol bulunduğunu belirtmişti; komisyon raporu oybirliğiyle kabul edildi. Şimdilik bu parsellerde bir değişiklik yok, alan planda park ve yol olarak kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9b6683713ef8",
+   "ozet": "Bağcılar'da Mahmutbey Mahallesi 1319 ada 14-16 parselleri de kapsayan Mahmutbey Metro İstasyonu planına yapılan itiraz reddedildi; parsel sahibi, akaryakıt istasyonu alanından çıkarılıp kısmen yola, kısmen Tali İş Merkezi Alanı'na alınan yerinin akaryakıt hakkının korunmasını ya da bu hakkın Başakşehir Altınşehir 11 pafta 6016-6023 parsellere taşınmasını istemişti. Meclis, plan kamu yararı taşıdığı için itirazı oybirliğiyle uygun bulmadı. 19.03.2012 onanlı plan aynen yürürlükte kalıyor ve metro istasyonu çevresindeki düzenleme değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Mahmutbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e5d8372f5f99",
+   "ozet": "Altınşehir-Güvercintepe Uygulama İmar Planı'na yapılan itiraz üzerine, Altınşehir Mahallesi'nde 4167 ile 4168 ve 4147 ile 6095 parseller arasında altyapı hatlarını korumak için 5.00 metre genişliğinde yeşil alan ayrıldı; 4016 parselin güneyindeki yol, Burçak ve Eren sokakları ile Güvercintepe Mahallesi'nde 410 ve 412 adalar arasındaki yol, mevcut genişlikleriyle yol alanı yapıldı. Ayrıca 5996 parseldeki Kültürel Tesis Alanı'na spor tesisi de yapılabilmesi için plan notunun 19. maddesine \"Spor Tesisi\" eklendi ve karar oybirliğiyle alındı. Bu parsellerin ve sokakların çevresinde oturanlar için altyapı hatlarının geçtiği yerler yeşil alan ve yol olarak korunacak, 5996 parselde spor tesisi de yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Altınşehir"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Güvercintepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:77503f5a293f",
+   "ozet": "Başakşehir Altınşehir Mahallesi'nde Eski İstanbul Caddesi'nin güneydoğu kısmında 10 metre genişliğinde yeni araç yolu açılmasını öngören \"Altınşehir Meydanı ve Çevresi Yol-Köprü Uygulama Projesi\" 1/1000 ölçekli plan değişikliği, alan Çevre ve Şehircilik Bakanlığı'nın belirlediği Rezerv Yapı Alanı'nda kaldığı için onaylanmadı ve Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Bu alanda plan yetkisi Bakanlık'ta olduğu için yol ve köprü düzenlemesi şimdilik belediye planıyla hayata geçmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Altınşehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ab4403c1ebd7",
+   "ozet": "Başakşehir'in Altınşehir Mahallesi'nde, 13 pafta 5933, 5958, 5959 ve 5943 parseller ile 18 pafta 5953 parsel arasındaki Eski İstanbul Caddesi'nin bir kısmında, Altınşehir Meydanı ve Çevresi Yol-Köprü Uygulama Projesi için 1/1000 ölçekli imar planı değişikliği kabul edildi; eski yol izleri kısmen kaldırılıp 10 metre genişliğinde yeni araç yolu ve yaya yolu planlandı. Planlama Müdürlüğü teklifte teknik hatalar olduğunu ve alanda yetkinin Çevre ve Şehircilik Bakanlığı'na geçtiğini belirtse de komisyon kamu yararı gördü ve karar oybirliğiyle alındı. Yol çalışmaları zemin etütlerine göre ve ilgili Koruma Kurulu kararı alınmadan başlamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Altınşehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4255d5f4f13f",
+   "ozet": "Bağcılar Mahmutbey Mahallesi'nde Mahmutbey Metro İstasyonu çevresindeki 1319 ada 14 ve 16 parsellerin Akaryakıt İstasyonu Alanı'ndan çıkarılıp kısmen yola, kısmen Tali İş Merkezi Alanı'na alındığı 19.03.2012 onaylı 1/5000 ölçekli plana parsel sahiplerinin yaptığı itiraz karara bağlanmadı. Parsel sahipleri akaryakıt hakkının korunmasını ya da bu hakkın Başakşehir Altınşehir'deki 6016-6023 parsellere taşınmasını istemişti; meclis, Emlak Yönetimi Daire Başkanlığı'nın görüşü alınması için dosyayı Planlama Müdürlüğü'ne geri gönderdi ve karar oybirliğiyle alındı. Şimdilik planda bir değişiklik yok, itiraz kurum görüşü geldikten sonra yeniden değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Mahmutbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a6c6cf64b5e9",
+   "ozet": "Başakşehir Altınşehir Mahallesi 12 pafta 6023 ve 6016 parsellerin park ve T1 ticaret alanından TAKS 0,15 KAKS 0,30 yapılanmalı Bakım ve Akaryakıt İstasyonu Alanı'na alınması teklifi karara bağlanmadı; bölge planı çalışması yapıldığında kurum görüşleriyle değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik bu parseller park ve ticaret alanı olarak kalıyor, akaryakıt istasyonu yapılamaz.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Altınşehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:75ad5126e745",
+   "ozet": "Başakşehir'de Altınşehir ve Güvercintepe mahallelerinde bölgenin elektrik ihtiyacı için park, spor tesisi, konut ve yol alanlarından trafo alanları ayrılmasını öngören 1/1000 ölçekli uygulama imar planı değişikliği teklifi, konu Büyükşehir Belediye Meclisi tarafından 11.09.2012 tarih 140 rapor numarasıyla zaten karara bağlandığı için işlem yapılmadan Başakşehir Belediyesi'ne geri gönderildi. Karar oybirliğiyle alındı. Bu karar mahallede yeni bir değişiklik getirmiyor; trafo alanlarıyla ilgili düzenleme önceki meclis kararına göre yürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Altınşehir"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Güvercintepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:2ca033acbb7e",
+   "ozet": "Altınşehir Mahallesi'nde elektrik trafosu yerleri ayırmak için 1/1000 ölçekli imar planında değişiklik yapılmasına ilişkin İmar Bayındırlık Komisyonu raporu kabul edildi. Karar oybirliğiyle alındı. Mahallende trafoların kurulacağı yerler imar planına işlenecek, ancak kararda bu yerlerin hangi sokak ya da parsellerde olduğu belirtilmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Altınşehir"
+    }
+   ],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:292dfc65388b",
+   "ozet": "Bağcılar'ın Mahmutbey Mahallesi'nde 2178, 2179, 2180, 2181, 1109, 1110, 1111, 1112, 1113, 1114 ve 1085 parseller ile 1319 ada 13-14-15-16 ve 3408 ada 3-5-6 parsellerde imar planı değiştirildi: metro hattının geçtiği 25 metrelik yol iptal edilip yaya yoluna çevrildi, akaryakıt istasyonu alanı kaldırılıp yol ve Tali İş Merkezi alanına alındı, park alanlarının bir kısmı iş merkezi ve konut alanına, iş merkezi alanının bir kısmı yola ve parka dönüştürüldü. Amaç, Mahmutbey metro istasyonu alanlarının kamulaştırma bedeli ödenmeden kamuya geçmesi ve yolu olmayan 2178 parsele yol bağlantısı sağlanması; karar oybirliğiyle alındı. Bu parsellerin sahipleri için arsa düzenlemesi (parselasyon) yeniden yapılacak ve arazilerinin bir kısmı ortak kullanım payı olarak metro, yol ve park için ayrılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Mahmutbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

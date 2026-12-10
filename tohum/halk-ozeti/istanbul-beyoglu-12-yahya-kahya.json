@@ -1,0 +1,42 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:ceab25abfedc",
+   "ozet": "Beyoğlu'nun Yahyakahya Mahallesi'nde 866 ada 8 parseldeki belediyeye ait 60,00 m²'lik konut alanının bir şirkete satılması teklifi onaylanmadı; satışı isteyen şirketin taşınmazla bağı bulunamadığı ve riskli yapı kanunu kapsamında belge sunmadığı için dosya Emlak Şube Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Taşınmaz şimdilik belediyenin elinde kalıyor ve satış yapılmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:196530af84da",
+   "ozet": "Beyoğlu Kentsel Sit Alanı koruma amaçlı uygulama imar planına yapılan itirazlardan Yahyakahya Mahallesi'ndeki 866 ada 177 parsel ile Tomtom Mahallesi'ndeki 327 ada 17 parsele ilişkin düzenlemeler, Beyoğlu Belediye Meclisi'nin 08.04.2011 gün 45 sayılı ve 05.08.2011 gün 74 sayılı kararları doğrultusunda uygulanmak üzere kabul edildi. Kılıçali Mahallesi'ndeki 52 ada 29 parsele ait park alanının bir kısmını arka bahçe yapma kararı ilçe meclisince yanlışlıkla alındığı için kaldırılmıştı; karar Büyükşehir Meclisi'nde oyçokluğuyla alındı. Bu parsellerde bina sınırları ve yapılaşma koşulları ilçe meclisinin kabul ettiği şekilde uygulanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Tomtom"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f45a41d55187",
+   "ozet": "Beyoğlu Kentsel Sit Alanı için 1/1000 ölçekli koruma amaçlı uygulama imar planına yapılan itirazlarda, Beyoğlu Belediye Meclisi'nin kabul ettiği düzeltmeler büyük ölçüde onaylandı; 36 ada 54 parselde mevcut plan şartları korunacak, Cihangir'deki 655 ada 70 parselde ise önce 2 Numaralı Koruma Kurulu'ndan ulaşım aksları dikkate alınarak yeniden görüş alınacak. Asmalımescit'teki 312 ada, Hacımimi'deki 144 ve 145 ada, Cihangir'deki 659 ada, Şahkulu'ndaki 284 ada ve Yahyakahya'daki 875 ada parsellerinde Beyoğlu Belediye Meclisi kararı doğrultusunda uygulama yapılacak ve karar oyçokluğuyla alındı. Bu parsellerin sahipleri için yapı sınırları, yükseklik ve kullanım düzeltmeleri ilçe belediyesinin kararındaki şekliyle uygulanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Hacımimi"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Şahkulu"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

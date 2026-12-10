@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:4b14fdae2709",
+   "ozet": "Turgut Özal Mahallesi'nde 1717 ada 8 parseldeki trafo alanının kaldırılıp Konut+Ticaret Alanı yapılması ve trafonun 1716 ada 1 parselin yaklaşık 100,00 m²'lik kısmına taşınması teklifi kabul edilmedi, mevcut plan aynen korundu. Karar, CHP ve İYİ Parti gruplarının karşı oyuna rağmen oy çokluğuyla alındı. Trafo alanı 1717 ada 8 parselde kalmaya devam ediyor, bölgede bir değişiklik olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Turgut Özal"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

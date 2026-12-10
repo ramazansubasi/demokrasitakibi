@@ -1,0 +1,130 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:26118a6e3a8c",
+   "ozet": "Silivri'de kırsal yerleşik alan sınırları, Silivri Belediyesi'nin genişletme teklifi ve yapılan itirazlar üzerine yeniden düzenlenerek kabul edildi; Büyükkılıçlı'da itfaiye için ayrılan İdari Tesis Alanı ile Park Alanı'nın tamamı, Büyüksinekli'de mahalle merkezinin güneydoğusundaki park alanı sınıra dahil edilirken, Yolçatı'da 4412 ada 2 parsel, Danamandıra'da 249 ada 13 ve 35 parseller, Gazitepe'de 4473 ada 1 parsel ile Akören, Çayırdere, Küçükkılıçlı ve Kadıköy'de tarımsal niteliği korunacak alandaki parseller sınır dışına çıkarıldı. Sayalar, Bekirli ve Kurfallı'da sınırlar 18. Madde Uygulama Sınırı'na oturacak şekilde güncellendi, Seymen, Fener ve Küçüksinekli'deki teklif sınırlar ise olduğu gibi uygun bulundu ve karar oybirliğiyle alındı. Sınır içinde kalan arsalarda kırsal yerleşim kurallarıyla yapılaşma mümkün olurken, sınır dışına çıkan tarım arazilerinde yapılaşma kapalı kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Akören"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Bekirli"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Beyciler"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Büyük Kılıçlı"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Büyük Sinekli"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Danamandıra"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Fener"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Gazitepe"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Kadıköy"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Kurfallı"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Küçük Kılıçlı"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Küçük Sinekli"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Sayalar"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Seymen"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yolçatı"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Çayırdere"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Çeltik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:542c1e957ad6",
+   "ozet": "Silivri'nin Çayırdere Mahallesi'nde 4170 ada 81 parsel ile 4205 ada 31 ve 33 parsellerin hayvancılık yapılan alanlar olarak kırsal yerleşik alan sınırına eklenmesi talebi, ilçeden geldiği şekliyle uygun bulundu. Büyükşehir Harita Şube Müdürlüğü bu parsellerin mutlak tarım alanında kaldığını belirterek eklemeyi uygun görmemişti, ancak komisyonlar talebi onayladı ve meclis raporu oybirliğiyle kabul etti. Bu parseller artık kırsal yerleşik alan içinde sayılacak; tarım arazisi niteliğindeki yerleri tarım dışında kullanmak isteyenlerin İl Tarım ve Orman Müdürlüğü'nden izin alması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Çayırdere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5abc4c747810",
+   "ozet": "Silivri'de Beyciler, Gazitepe, Küçükkılıçlı, Yolçatı ve Çeltik mahallelerinin 1/1000 ölçekli imar planlarındaki konut alanları için konan en küçük parsel büyüklüğü kuralı (1000 m2, 500 m2 ve 400 m2 sınırları) kaldırıldı. İmar ve Bayındırlık Komisyonu değişikliği uygulamayı kolaylaştırdığı için uygun buldu ve meclis oybirliğiyle kabul etti. Bu mahallelerde parseli bu sınırların altında kalan ev sahipleri artık tek başına yapı izni alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Beyciler"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Gazitepe"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Küçük Kılıçlı"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yolçatı"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Çeltik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e2b84656c72a",
+   "ozet": "Silivri'deki Beyciler Köyü için 162,4 ha alanı kapsayan 1/1000 ölçekli uygulama imar planı, komisyonun düzeltmeleriyle kabul edildi: konut alanlarında yapı emsali 0.12'den 0.10'a, 0.30'dan 0.25'e ve 0.40'tan 0.35'e düşürüldü, en küçük ifraz şartı 1.500 m² yerine 2.500 m² ve 700m² yerine 1.000m² oldu. Arsa bölüşümü (18. madde uygulaması) etaplar halinde yapılabilecek, etaplar arasındaki kesinti oranı farkı %5'ten fazla olamayacak ve karar oybirliğiyle alındı. Beyciler'de arsası olanlar, ilçe belediyesinin istediğinden daha büyük parsellerde ve daha az inşaat alanıyla bina yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Beyciler"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

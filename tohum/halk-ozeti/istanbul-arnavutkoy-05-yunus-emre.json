@@ -1,0 +1,47 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:0a99f44bcfa3",
+   "ozet": "Arnavutköy'de Boğazköy 4661 ada 13 parsel, Arnavutköy 422 parsel, Boğazköy 559 parsel, 4676 ada 1 parsel ve yanlarındaki tescil dışı alanda yolların, park, konut ve dini tesis alanlarının yeniden düzenlendiği plan değişikliği, Planlama Müdürlüğü olumsuz değerlendirse de ilçeden geldiği şekliyle kabul edildi. Yunus Emre Mahallesi'ndeki Nebil Sokağı plandaki yolla uyumlu hale getiriliyor, tescilli çınar ağacının bulunduğu Boğazköy İstiklal Mahallesi'ndeki 4661 ada 13 parsel için imar hakkı aktarımı öngörülüyor ve karar oybirliğiyle alındı. Bu alanlarda belediyenin imar uygulaması kolaylaşacak, yol ve yeşil alanlar düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boğazköy İstiklal"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yunus Emre"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8d66211c2561",
+   "ozet": "Arnavutköy'ün Yunus Emre Mahallesi'nde, üzerinde zaten defin yapılan 1010 parselin bir kısmı ile çevresindeki tescil dışı yaklaşık 52500 m²'lik orman alanı imar planında \"Mezarlık Alanı\" olarak belirlendi; alana en fazla 250 m² taban alanlı, 4.50 metreyi geçmeyen tek katlı bir gasilhane, güvenlik, tuvalet ve depo binası yapılabilecek. Karar oybirliğiyle alındı. Mezarlık için otopark alanın içinde ayrılacak, ancak ayrıntılı zemin etüdü raporu Çevre ve Şehircilik Bakanlığı'nca onaylanmadan uygulamaya başlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yunus Emre"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7f2d05880389",
+   "ozet": "Arnavutköy'ün Yunus Emre Mahallesi'nde imar planında yol olarak gösterilmeyen ve kullanıma kapalı olan Koca Türk Sokağı iptal edildi, Kubbe Sokağı'nın güzergâhı değiştirilerek kısaltıldı; Fatih Mahallesi'nde yeni açılan sokağa Güvenç Sokağı adı verildi. Karar oybirliğiyle alındı. Bu sokaklarda oturanların adres bilgileri güncellenebilir, Fatih Mahallesi'ndeki yeni sokaktaki binalar Güvenç Sokağı adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yunus Emre"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

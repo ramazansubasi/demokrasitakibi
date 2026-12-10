@@ -1,0 +1,51 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:ad8270b68fb2",
+   "ozet": "Beykoz'un Riva Mahallesi'ndeki imar planında yol olarak görünen isimsiz yola \"Hindiba Çıkmazı Sokağı\" adı verildi. Karar, Beykoz Belediyesi'nin talebi üzerine oybirliğiyle alındı. Bu yoldaki binalar artık Hindiba Çıkmazı Sokağı adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Riva"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:65f40c35951d",
+   "ozet": "Beykoz'un Riva Mahallesi'nde Ali Sami Yen Caddesi ile Eftelya Sokağı imar planına göre uzatıldı, Değerli Sokağı'nın imar planında yol olmayan kısmı iptal edilerek kısaltıldı ve ekli paftada gösterilen 151 adet yola ad verildi. Karar oybirliğiyle alındı. Bu yollardaki binalar yeni sokak adlarıyla adres alacak, uzayan ya da kısalan sokaklarda oturanların adres bilgileri güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Riva"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1dcb3f78a120",
+   "ozet": "Beykoz'un Riva Mahallesi'nde Mareşal Mustafa Kemal Caddesi ile 3029 parsel arasındaki isimsiz yola Özhan Canaydın Sokağı, 1077 ada 1 parsel ile Mareşal Mustafa Kemal Caddesi arasındaki yola Metin Oktay Caddesi adı verildi; Mizan Sokağı da 1077 ada 1 parsele kadar uzatılıp adı Ali Sami Yen Caddesi olarak değiştirildi. Karar oybirliğiyle alındı. Bu yollardaki binalar artık bu yeni adlarla adres alacak, Mizan Sokağı'nda oturanların adresi Ali Sami Yen Caddesi olarak güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Riva"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4fefccffe963",
+   "ozet": "Turizm tesis alanlarında ortak kullanım alanlarını artırmak için hazırlanan plan notu değişikliği tekliflerinin Beykoz'daki Riva (Çayağzı) Köy Merkezi Koruma Amaçlı Nazım İmar Planı, Beykoz İlçesi I. Bölge Koruma Amaçlı Nazım İmar Planı ve Kartal Maltepe Dragos Tepesi ve Yakın Çevresi Koruma Amaçlı Nazım İmar Planı'na ait olanları, Çevre ve Şehircilik Bakanlığı imar yönetmeliğine aykırı bulduğu için iptal edildi. Karar oybirliğiyle alındı. Bu korunan alanlardaki turizm tesislerinde önerilen ek ortak kullanım alanları uygulanmayacak, mevcut plan kuralları geçerli kalacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cf6a3f231c7e",
+   "ozet": "Beykoz'un Riva (Çayağzı) Mahallesi Beylikmandıra Mevkii için 22.10.1998 tarihli 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı'ndan, Büyükşehir Belediye Meclisi'nin 15.05.2015 tarih ve 849 sayılı kararıyla eklenen plan notu çıkarıldı. Bu not turizm, özel sağlık, özel eğitim ve özel sosyal kültürel tesislerin bodrum katlarında emsale sayılmadan konferans salonu, spa, yüzme havuzu gibi bölümler yapılmasına izin veriyordu; Çevre ve Şehircilik Bakanlığı bunu imar yönetmeliğine aykırı bulmuştu. Karar oybirliğiyle alındı ve bu bölgedeki tesislerin bodrum katlarında artık yönetmeliğin genel sınırları geçerli olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

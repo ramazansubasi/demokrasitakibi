@@ -1,0 +1,504 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:3f82117c61fb",
+   "ozet": "Silivri Yeni Mahalle'de yaklaşık 692 ha'lık 1. Etap alanı için hazırlanan 1/1000 ölçekli revizyon uygulama imar planı, 133.000 kişilik plan nüfusuyla değişiklik yapılarak kabul edildi; 6244 ada 75 ve 76 parseller ile 74 ada 57, 58 ve 59 parsellerdeki park alanının, 6238 ada 1 ve 2 parseller ile 6244 ada 88 ve 89 parsellerdeki park alanının ve 6233 ada 13 parsel ile 6236 ada 27 parseldeki belediye hizmet ve sosyal tesis alanının konuta açılması, İSKİ isale hattı üzerinde oldukları için kabul edilmedi ve bu alanlar eski haliyle kalacak. Ayrıca 6112 ada 4 parseldeki belediye hizmet alanı yol kenarı koruma kuşağına kadar genişletilecek; ifraz şartlarının 1000 m2'den 500 m2'ye ve 1500 m2'den 1000 m2'ye düşürülmesi ile park ve belediye hizmet alanı eklemeleri için üst ölçekli nazım imar planında ayrıca değişiklik hazırlanıp Meclise getirilecek. Karar oybirliğiyle alındı; Yeni Mahalle'de arsası olanlar parsellerinin yeni planda konut, park ya da hizmet alanı olarak hangi kullanıma ayrıldığını kontrol etmeli.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f12acde6def9",
+   "ozet": "Silivri Yeni Mahalle'deki 1609.55 m² büyüklüğündeki 1311 ada 2 parselin, mahkeme iptal kararından sonra yeniden 5 katlı blok nizam Konut Alanı'na alınması teklifi, 1/5000 ölçekli Nazım İmar Planı'nın ana ilkelerini bozduğu gerekçesiyle reddedildi. Üst plana göre bu parsel Park ve Yeşil Alan'da kalıyor ve karar oybirliğiyle alındı. Bugün kısmen otopark, ağaçlık alan ve çocuk oyun alanı olarak kullanılan bu parselde konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:88aa35fa1833",
+   "ozet": "Silivri Yeni Mahalle'de 4631.09 m² büyüklüğündeki 1663 ada 2 parselin Belediye Hizmet Alanı'ndaki kısmının da Cami Alanı'na alınması ve parselden geçen Ø 2000 mm çaplı Fener-Kayalı Atıksu Tünel Hattı'nın plana işlenmesi teklifi, önce 1/5000 ölçekli plan değişikliği gerektiği için Silivri'ye geri gönderildi. Karar oybirliğiyle alındı. Parselde şimdilik bir değişiklik yok; boş arsanın bir kısmı belediye hizmet alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:687037e3ecee",
+   "ozet": "Silivri Yenimahalle için hazırlanan 1/5000 ölçekli Nazım İmar Planı'na 15.08.2025 – 15.09.2025 askı döneminde yapılan tüm itirazlar reddedildi; yol, donatı alanı, yapılaşma, tarım alanı ve plan sınırı dışında kalma konulu vatandaş itirazları ile İl Sağlık Müdürlüğü, Silivri Belediyesi ve Şehir Plancıları Odası itirazları planın ana kararlarını bozacağı ya da plan konusu olmadığı gerekçesiyle kabul edilmedi. Karar oybirliğiyle alındı. Plan değişmeden yürürlükte kalıyor; parseli yol ya da donatı alanında kalanların payı 1/1000 ölçekli uygulama planı aşamasında netleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4242167bf9a2",
+   "ozet": "Silivri'nin Yenimahalle sınırları içinde, 26.07.2021 tarihli Silivri Merkez ve Yakın Çevresi Taşkın Alanı Nazım İmar Planı dışında kalan bölge için 1/5000 ölçekli Yenimahalle Nazım İmar Planı kabul edildi. Plan, Boğluca Deresi ve kollarındaki ıslah çalışmalarıyla taşkın riskinin azalması üzerine hazırlandı ve karar oybirliğiyle alındı. Yeni plan, yapı yasağı yüzünden yapılamayan kentsel dönüşüm ve imar uygulamalarının önünü açmayı amaçlıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:212eebd1e923",
+   "ozet": "Silivri Yeni Mahalle'deki Boğluca Deresi çevresini kapsayan 1/5000 ölçekli Silivri Merkez Yakın Çevresi Taşkın Alanı Bölgesi Revizyon Nazım İmar Planı'nda yapılan değişikliklere gelen itirazlar reddedildi: vatandaşların 420 K/H konut yoğunluğunun 500 K/H'a çıkarılması ve eski kullanımlara dönülmesi talebi ile Milli Emlak'ın 1613 ada 1 parseli İdari Hizmet Alanı'na, 1663 ada 2 parselin tümünü Dini Tesis Alanı'na alma talebi kabul görmedi. Karar oybirliğiyle alındı. Bu parsellerde planda daha önce belirlenen belediye hizmet alanı, otopark, ibadet alanı ve 420 K/H konut alanı kullanımları aynen geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:73b7a2566d3c",
+   "ozet": "Silivri Yeni Mahalle'deki Boğluca Deresi taşkın alanı imar planına yapılan itirazlardan bazıları kabul edildi: 640 ada 1 parseldeki park alanı konut alanına alındı, 1613 ada 1 parseldeki Belediye Hizmet Alanı İdari Hizmet Alanı yapıldı, 1662 ada 2 parselde sağlık tesisi ve sosyal tesis alanlarının yerleri büyüklükleri korunarak değiştirildi, 5660 ada 1 parseldeki binaya denk gelen 15 metrelik yol güneydeki park alanına doğru kaydırıldı. Diğer itirazlar reddedildi ve karar oybirliğiyle alındı. Bu parsellerde mülkü olanlar artık yeni plana göre yapılaşabilecek, bölgede park alanı ise azalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c747a57bf440",
+   "ozet": "Silivri Belediyesi'ne ait Yeni Mahalle 1670 ada 3 parseldeki 2.571,47 m² taşınmaz ile İstanbul Büyükşehir Belediyesi'ne ait Silivri'deki 5425 ada 2 parsel (1.010,47 m²), 5425 ada 3 parsel (308,20 m²), 5407 ada 3 parsel (1.154,57 m²) ve 5407 ada 4 parsel (99,89 m²) taşınmazların karşılıklı takas edilmesi kabul edildi. Karar oybirliğiyle alındı. Bu arsaların sahibi değişiyor; Yeni Mahalle'deki arsa artık Büyükşehir Belediyesi'nin olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2f59adf6faa8",
+   "ozet": "Silivri'de Yeni Mahalle sınırları içindeki Boğluca Deresi ve yan kollarının taşkın alanı ile yakın çevresi için hazırlanan 1/1000 ölçekli yeni uygulama imar planı, bazı değişikliklerle kabul edildi. Planda 7 kat verilen adaların 1/5000 ölçekli planla uyumsuzluğu ve 500 kişi/ha yerine 420 kişi/ha yoğunluğa geçen alanlardaki emsal değerleri gibi uyumsuzluklar, Şehir Planlama Müdürlüğü tarafından düzeltilip Meclise yeniden sunulacak ve karar oybirliğiyle alındı. Dere ıslahı tamamlandığı için taşkın alanında yapı yasağı nedeniyle yapılamayan kentsel dönüşüm ve imar işlemlerinin önü açılacak; plan nüfusu yaklaşık 94.200 kişi olarak öngörülüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3d2c898fa7e1",
+   "ozet": "Silivri Yeni Mahalle'de Boğluca Deresi ve yan kollarının çevresinde, bugüne kadar taşkın riski yüzünden yapı yasaklı olan alan için hazırlanan 1/5000 ölçekli Silivri Merkez Yakın Çevresi Taşkın Alanı Bölgesi Revizyon Nazım İmar Planı kabul edildi. Dere ıslah çalışmalarının tamamlanıp taşkın riskinin azaldığı gerekçesiyle hazırlanan plan, meclisten oybirliğiyle geçti. Bu alandaki site tipi yapılar ve Silivri Devlet Hastanesi çevresinde imar uygulamaları ve kentsel dönüşüm yeniden yapılabilir hale gelebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ebfc6eb8c116",
+   "ozet": "Silivri'nin Yeni Mahallesi'nde 1610 ada 1 ve 2 parsel ile 1607 ada 3 parselin batı cephesindeki isimsiz sokağa \"Nihavent Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu sokaktaki binalar artık Nihavent Sokağı adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ac6290047e29",
+   "ozet": "Silivri Alipaşa Mahallesi'nde 337 ada 3 parselin Sağlık Tesis Alanı'ndan Eğitim Alanı'na, 328 ada 1 parselin Ortaöğretim Tesis Alanı'ndan Belediye Hizmet Alanı'na, 354 ada 2 parselin doğusundaki alanın bir kısmının da Belediye Hizmet Alanı'ndan Sağlık Tesis Alanı'na alındığı 27.01.2020 onaylı plan değişikliğine İl Sağlık Müdürlüğü itiraz etti; sağlık alanının 11.144 m²'den 9227 m²'ye düştüğünü ve yerine eşdeğer alan ayrılmadığını söyledi. Meclis, komisyon raporu doğrultusunda itirazı oybirliğiyle uygun bulmadı. Bu parsellerde 27.01.2020'de onaylanan plan değişikliği geçerliliğini koruyor.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Alipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:143b82bcb240",
+   "ozet": "Silivri'de TEM Bağlantı Yolu Doğusu ve Batısı ile Yakın Çevresi, Yeni Mahalle ve Alipaşa Mahallesi uygulama imar planlarında binaların taban alanını %40 ile sınırlayan 3.2 numaralı plan notunun kaldırılması teklifi kabul edilmedi; komisyon mevcut plan şartlarının korunmasını uygun buldu. Rapor, CHP ve İYİ Parti gruplarının muhalefetiyle oyçokluğuyla kabul edildi. Bu bölgelerde bina taban alanı sınırı %40 olarak kalıyor, %60'a çıkmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Alipaşa"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c771a01b2f51",
+   "ozet": "Silivri Merkez ve Yakın Çevresi Nazım İmar Planı'nın 22.3 maddesinde, Ticaret ve Hizmet Alanı'ndaki binalar için \"Maksimum yükseklik: 35.50 m (10 kat)\" kuralı kaldırıldı, yerine \"Hmaks: 8 kattır\" yazıldı. Bu değişiklik, Yenimahalle Uygulama İmar Planı'nda yapılan düzenlemeyle üst plan arasında uyum sağlamak için yapıldı ve İmar ve Bayındırlık Komisyonu raporu oybirliğiyle kabul edildi. Yenimahalle'de ticaret ve hizmet alanındaki parsellere artık en fazla 8 katlı bina yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7dc50e041da6",
+   "ozet": "Silivri'deki Yenimahalle uygulama imar planında, yüksek yoğunluklu konut alanlarına ilişkin 4.2.3 numaralı plan notuna, plandaki inşaat emsali ve yapı yüksekliği aşılmamak şartıyla belediyenin ada bazında düzenleme yapabileceği hükmü eklendi. Ticaret ve hizmet alanlarına ilişkin 5.1 numaralı plan notunda ise ilçenin istediği 35.50 metre ve 10 kat yerine, 30.50 metre ibaresi 8 kat olarak düzenlendi; bu değişiklik 1/5000 ölçekli planlara da işlenecek ve karar oybirliğiyle alındı. Yenimahalle'de bu alanlarda yapılacak binalar yeni kurallara göre ruhsat alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bfcb719056a3",
+   "ozet": "Büyükçekmece Kumburgaz TEM Bağlantı Yolu Doğusu ve Kartaltepe Revizyon Nazım İmar Planı Kumburgaz Etabı'na askı süresinde gelen itirazların çoğu reddedildi, bir kısmı kabul edildi: 596 ada 3 parselin tamamı yeşil alana alındı, 596 ada 2 parsel ile 537 ada 1 parseldeki yeşil alanlar kaldırılıp Konut Alanı'na (180 kişi/ha) çevrildi, Turizm Alan-1 olarak planlanan yerler konut + ticaret alanına alındı ve 1968 parsel Konut Alanı'na alındı. Karar oybirliğiyle alındı. Kumburgaz'da arsası bu parsellerde olanlar için yapılaşma hakları değişti, itirazı reddedilenler için plan aynen geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kumburgaz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:25436f04fe82",
+   "ozet": "Silivri'deki Yeni Mahalle'de 67 adadaki adı olmayan bir sokağa Naim Süleymanoğlu Sokağı adı verildi; aynı adadaki adı olmayan diğer yollar da 7147'den 7159'a kadar numaralandırılarak adlandırılacak. Karar oybirliğiyle alındı. Bu yollardaki binalar artık bu sokak adı ve numaralarla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b667badb6f7c",
+   "ozet": "Silivri'nin Yeni Mahallesi'nde Ürün Sokağı'nı Osman Nuri Bakırcı Caddesi'ne bağlayan isimsiz yola daha önce verilen Sümer adı, ilçede aynı adlı başka bir yol olduğu için Hatmi Çiçeği olarak değiştirildi; Sait Girgin Caddesi'ni Silivri Gazitepe Caddesi'ne bağlayan yola verilen Hazer adı aynen kaldı. Karar oybirliğiyle alındı. Bu yoldaki binalar artık Hatmi Çiçeği adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6e1f0330a27f",
+   "ozet": "Silivri'nin Yeni Mahallesi'nde Sait Girgin Caddesi'ni Silivri Gazitepe Caddesi'ne bağlayan isimsiz yola \"Hazer\", Ürün Sokağı'nı Osman Nuri Bakırcı Caddesi'ne bağlayan isimsiz yola \"Sümer\" adı verildi. Silivri Belediyesi bu yollar için kişi adı önermişti; Harita ve Kültür ve Sanat komisyonlarının ortak raporu doğrultusunda yollara \"Hazer\" ve \"Sümer\" adları verildi ve karar oybirliğiyle alındı. Bu 2 yol üzerindeki binalar artık bu adlarla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3b0b4b8f5107",
+   "ozet": "Silivri'nin Yeni Mahallesi'ndeki sokağın 13/04/2012 tarihli meclis kararında yanlışlıkla \"Şehit Bahattin Erişken Sokağı\" diye yazılan adı, doğru hali olan \"Şehit Bahattin Erişen Sokağı\" olarak düzeltildi. Karar oybirliğiyle alındı. Bu sokakta oturanların adresinde sokak adı artık \"Şehit Bahattin Erişen Sokağı\" olarak geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:28e238f17a59",
+   "ozet": "Silivri Yenimahalle'de 83 ada 511, 512 parseller ile 513, 514, 515, 516 parseller arasından geçen ve şu an 12.00 m genişliğinde kadastral yol olarak kullanılan Muazziz Bey Sokak, imar planına 7.00 m'lik yaya yolu olarak işlendi. Ulaşım Planlama Müdürlüğü trafik güvenliği açısından olumsuz görüş verse de komisyon uygulamayı kolaylaştırdığı için teklifi uygun buldu ve karar oybirliğiyle alındı. Yola cephesi olmayan parseller artık bu sokaktan giriş alabilecek; 511 ve 512 parsellerde yoldan alan satın alma hakkı doğabilir, 513 ve 516 parsellerde ise inşaat alanı azalabilir.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ea8bf79c3048",
+   "ozet": "Silivri'nin Yenimahalle bölgesindeki 59 ada 62 ve 64 parseller için hazırlanan, alanı \"En küçük ifraz şartı 5000 m², Ayrık Nizam, Emsal: 0.10, H.max: 6.50 m\" koşullu Konut Alanı yapan 1/1000 ölçekli uygulama imar planı teklifi onaylanmadı; bölge planları kapsamında değerlendirilmek üzere Şehir Planlama Müdürlüğü'ne geri gönderildi. Gerekçe olarak plan notlarından birinin üst plana aykırı olması, İSKİ ve İl Gıda, Tarım ve Hayvancılık Müdürlüğü'nden görüş alınmaması ve bölgenin uygulama planının bütün olarak hazırlanmamış olması gösterildi; karar oybirliğiyle alındı. Bu parsellerde şimdilik yeni bir imar planı yürürlüğe girmiyor, planın bölgenin bütün planıyla birlikte yeniden ele alınması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:67fbc6f88f42",
+   "ozet": "Silivri'de TEM Doğusu ve Batısı ile Yakın Çevresi, Alipaşa Mahallesi ve Yeni Mahalle uygulama imar planlarının 1.13 numaralı plan notuna, imar kanununun 18. maddesine göre arazi düzenlemesi yapılacak alanların sınırını yalnızca genişletme yetkisini ilçe belediyesine veren bir hüküm eklendi; bu sınırlar daraltılamayacak. Silivri Belediyesi'nin istediği sınırsız yetki yerine komisyonun değiştirdiği bu metin oybirliğiyle kabul edildi. Bu bölgelerde parselin varsa, ilçe belediyesi parselini arazi düzenlemesi alanına dahil edebilir ama mevcut alanı küçültemez.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Alipaşa"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:94c33c666892",
+   "ozet": "Silivri Yenimahalle'de Dere Sokak'tan giriş alan, 647 ve 648 adalar arasındaki ve imar planında park olarak görünen alana, yola cephesi olmayan parsellere ulaşım sağlamak için çıkmaz sokak şeklinde biten bir yol çizilmesi kararlaştırıldı; geri kalan kısım park alanı olarak korunacak. İlçe belediyesinin önerdiği 8.00 m'lik taşıt yolu ve otopark planı bu şekilde değiştirilerek kabul edildi ve karar oybirliğiyle alındı. Dere Sokak çevresinde yola cephesi olmayan parsellere yol açılacak, ancak park alanının otoparka dönüştürülmesi önerisi kabul edilmediği için park korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:36f392cf2052",
+   "ozet": "Silivri'de Alipaşa Mahallesi, Alipaşa Mahallesi Güneyi, Yeni Mahalle, Değirmenköy, Ortaköy Sanayi Alanı, Kavaklı, Çanta, Selimpaşa ve TEM Bağlantı Yolu çevresi uygulama imar planlarındaki ticaret, sanayi, konut dışı çalışma ve depolama alanları için konan \"bahçe ve çekme mesafeleri hiçbir koşulda 10 m'den az olamaz\" kuralına yapılan itiraz üzerine kural yeniden yazıldı: ön ve arka bahçe en az 10 m olacak, cephesi 40 m'den fazla parsellerde yan bahçe 10 m, cephesi 40 m ve daha az parsellerde yan bahçe parsel cephesinin 1/4'ü kadar olacak. Karar oybirliğiyle alındı. Bu alanlarda yeni bina yapacak parsel sahipleri, binayı sınırdan bu yeni mesafelere göre geri çekmek zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Alipaşa"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b82b35ea647e",
+   "ozet": "Silivri'de 14 adet uygulama imar planında ticaret, sanayi, konut dışı kentsel çalışma ve depolama alanlarında, yapıların çekme ve bahçe mesafeleri içinde taban alanı kullanımının serbest olmasını sağlayan plan notu eklendi; bu planlar arasında Alipaşa Mahallesi, Alipaşa Mahallesi Güneyi, Yeni Mahalle, Değirmenköy, Ortaköy Sanayi Alanı, Kavaklı, Çanta ve Selimpaşa planları var. Büyükşehir Belediye Meclisi teklifi, plan notlarına \"Bahçe ve çekme mesafeleri hiçbir koşulda 10 m'den az olamaz\" şartını ekleyerek oybirliğiyle kabul etti. Bu alanlarda sanayi ve ticaret yapısı yapacaklar, imar planındaki emsal değerini aşmadan binayı daha geniş bir tabana yayabilecek, ancak bina ile parsel sınırı arasında en az 10 m mesafe bırakmak zorunda olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Alipaşa"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c004e938d151",
+   "ozet": "Silivri Merkez ve Yakın Çevresi 1/5000 ölçekli Nazım İmar Planı'nda 120 K/Ha yoğunluklu Gelişme Konut Alanlarında en küçük parsel bölünme şartının 500 m2'den 1000 m2'ye çıkarılmasına yapılan ve Alipaşa Mahallesi 3928, 3847 ve 3914 parsellerin sahiplerinden gelen itirazlar, planın ana kararlarını bozacağı gerekçesiyle reddedildi. Karar oybirliğiyle alındı. Bu alanlarda arsasını bölmek isteyenler için en küçük parsel büyüklüğü 1000 m2 olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Alipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e0abd471c46c",
+   "ozet": "Silivri Yeni Mahalle imar planında Ticaret+Hizmet Alanlarında bina yüksekliği sınırı 30.50 metreden 35.50 metre ve 10 kata çıkarıldı, Alt Merkez Alanlarında ise yükseklik 4 kat ile sınırlandı. Bu iki alanda üst katlarda konut yapılabileceğine izin veren hükümler de kaldırıldı ve karar oybirliğiyle alındı. Mahallendeki ticaret ve alt merkez alanlarında artık konut yapılamayacak, yeni binalar bu yükseklik sınırlarına göre yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:35da5071f0cc",
+   "ozet": "Silivri'de Alipaşa Mahallesi'nin güneyi ile Yenimahalle'yi kapsayan 17.12.2012 onaylı nazım imar planı değişikliğine yapılan itiraz reddedildi; itirazda 1531 ada için verilecek yer ile 1532 ve 1533 adaların 420 K/Ha yoğunluklu konut alanına alınması isteniyordu. Parsellerin Boğluca Deresi kollarından birinin kenarında olması ve yoğunluk artışının bina, nüfus ve donatı ihtiyacını artıracağı gerekçesiyle karar oybirliğiyle alındı. Bu adalarda plan değişmiyor, 1532 ada 1 ve 4 parsellerdeki 340 K/Ha yoğunluklu konut alanı kararı geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Alipaşa"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fdfaed333d5f",
+   "ozet": "Silivri Merkez ve Yakın Çevresi 1/5000 ölçekli Nazım İmar Planı'nın F20-d-19-a numaralı paftasındaki plan notları düzeltildi; Gelişme Orta Yoğunluklu (250 ki/ha) Konut Alanları için önceki kararlarda yanlışlıkla 500 m² yazılan en küçük parsel bölünme şartı, planda aslında 700 olduğu için düzeltilerek en küçük parsel 1000 m² olarak belirlendi. Rapor CHP Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Silivri Yenimahalle'de bu konut alanlarında arsanı bölmek istiyorsan parselin en az 1000 m² olması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3d77f9c1b524",
+   "ozet": "Silivri Yenimahalle 1/1000 ölçekli Uygulama İmar Planı'nda 80 ada 37 parselde itfaiye için ayrılan Belediye Hizmet Alanı'nın yola çıkışı olmadığı için, bu alan ile Raylı Sistem Hattı arasındaki refüj kaldırılıp raylı sisteme eklendi ve alanın güneyindeki 20 m'lik yoldan giriş alması sağlandı. Plan notuna, raylı sistem hattına bitişik parsellerin Ulaşım Planlama Müdürlüğü'nün uygun görüşüyle bu hattan giriş alabileceği eklendi, önceki meclis kararlarındaki düzeltmelerin plan paftalarına Şehir Planlama Müdürlüğü tarafından dijital ortamda işlenmesine de oybirliğiyle karar verildi. Yenimahalle'de itfaiye binası yapılabilecek ve raylı sistem hattına komşu parsellerde oturanlar ya da arsa sahipleri izin alarak bu hattan giriş kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:229b75289f54",
+   "ozet": "Silivri Merkez ve Yakın Çevresi 1/5000 ölçekli Nazım İmar Planı'nın notları değişti: konut alanlarında en küçük parsel bölme şartı 500 m² ve 700 m²'den 1000 m²'ye çıkarıldı, en yoğun konut alanlarında 1500 m² oldu. Üst Düzey Merkez, Ticaret+Konaklama ve Ticaret+Hizmet alanlarında konut yapımı kaldırıldı ve bina yüksekliği en fazla 35.50 m (10 kat) oldu; altmerkezlerde sınır 4 kat, turizm tesislerinde 18.00 m (5 kat) olarak belirlendi. Karar CHP Grubu'nun karşı oyuyla oy çokluğuyla alındı; Silivri merkezde arsasını bölmek ya da bina yapmak isteyenler bu yeni sınırlara uymak zorunda.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cf629896a29e",
+   "ozet": "Silivri Yenimahalle 1/1000 ölçekli uygulama imar planına ilişkin 14.12.2012 tarihli 2689 sayılı meclis kararı düzeltildi: plana işlenecek konular listesinden 13. ve 17. maddeler çıkarıldı, 19. madde 20. madde olarak değiştirildi. Böylece raylı sistem hattının güneybatıya kaydırılması ve 74 ada 118, 28 parsellerde yeşil alanın bir kısmının ilköğretim alanına alınması 1/5000 ölçekli planda zaten yapıldığı için ayrıca düzeltilmeyecek, 82 ada 109 parseldeki yeşil alan düzenlemesi ise plana işlenecek. Karar oybirliğiyle alındı ve mahalledeki imar planı bu düzeltmelerle uygulanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a50f97e61041",
+   "ozet": "Silivri Merkez ve Yakın Çevresi 1/5000 ölçekli Nazım İmar Planı'nın plan notları değişti: konut alanlarında en küçük parsel bölme büyüklüğü 500 m² ve 700 m²'den 1000 m²'ye çıktı, en yoğun konut alanlarında 1500 m² oldu; Üst Düzey Merkez, Ticaret+Konaklama ve Ticaret+Hizmet alanlarında konut kullanımı kaldırılıp bina yüksekliği 35.50 m (10 kat) olarak sınırlandı, Turizm Tesis Alanları'nda yükseklik 18.00 m (5 kat) oldu. Alt merkezlerde konut kullanımı kaldırıldı ve yükseklik meclisteki düzeltmeyle en fazla 4 kat oldu; karar oybirliğiyle alındı. Silivri merkezde arsasını bölmek ya da bina yapmak isteyenler artık bu yeni ölçülere uymak zorunda.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cdced0ab8636",
+   "ozet": "Silivri Yenimahalle'de 1/5000 ölçekli nazım imar planı değiştirildi: 83 ada 184 parselin bir kısmı ile 83 ada 92 ve 440 parsellerin bir kısmı 420 ki/ha konut alanından otopark alanına, 74 ada 118 ve 28 parsellerin bir kısmı yeşil alandan ilköğretim tesisi alanına, 83 ada 243 parsel ve çevresindeki parsellerin bir kısmı 500 ki/ha konut alanından park ve otopark alanına alındı; 83 ada 130 parsel çevresindeki 20 ve 15 metrelik yollar ile raylı sistem hattı güneybatıya kaydırıldı, 83 ada 169 ve 170 parseller ile 1299 ada 1 ve 1296 ada 1 parsellerde yeşil alan, dini tesis ve konut alanlarının yerleri değiştirildi. Değişiklik, taşkın alanlarının genişlemesi ve mevcut yapılaşma nedeniyle yapıldı ve karar oybirliğiyle alındı. Yenimahalle'de bu parsellerde mülkü olanların arsalarının kullanımı değişebilir; okul, park ve otopark alanları yeni yerlerine taşınıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a9be2bb87d99",
+   "ozet": "Silivri'de Alipaşa Mahallesi güneyi ile Yenimahalle'ye ait 03.07.2012 onaylı nazım imar planı değişikliğine yapılan itiraz kısmen karşılandı: taşkın alanı nedeniyle yeşil alana alınan 1531 ada 1 parsel ile 1532 ada 1 ve 2 parsellerdeki kayba karşılık, yeşil alanda kalan 1532 ada 1 ve 4 parseller 340 kişi/hektar yoğunluklu konut alanına alınacak. Emsal 1.67 eklenmesi ve 1533 ada 1 parselin Ticaret+Hizmet Alanı yapılması talepleri ise kabul görmedi; karar oybirliğiyle alındı. Bu parsellerde konut yapılabilecek alan 22.000 m²'ye çıkacak, sahibinin daha önce kazandığı imar hakları korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Alipaşa"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ca15ea6118fb",
+   "ozet": "Silivri'de Alipaşa Mahallesi güneyi ile Yenimahalle kısmının 03.07.2012 onaylı nazım imar planı değişikliğinde, 83 ada 424 ve 425 parsellerin toplam 8510 m² alanından yüzde 61.2 kesinti yapılarak yalnızca 3300 m²'sinin Ticaret+Hizmet alanı bırakılmasına yapılan itiraz reddedildi. Ret gerekçesi, bu alanda arazi ve arsa düzenlemesinin (İmar Kanunu 18. madde uygulaması) yapılacak olması ve her parselden eşit oranda pay alınacak olması; karar oybirliğiyle alındı. Parsel sahiplerinin payına düşen alan, ilerideki 1/1000 ölçekli uygulama imar planı aşamasında netleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Alipaşa"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:efc38c71ec83",
+   "ozet": "Büyükçekmece'de Kumburgaz TEM bağlantı yolunun doğusunda kalan Güzelce, Yenimahalle, Bahçelievler mahalleleri, Kumburgaz Merkez Mahallesi'nin yarısı ve Kartaltepe'yi kapsayan yaklaşık 1900 hektarlık alan için yeni 1/5000 ölçekli nazım imar planı kabul edildi; bölgedeki birbirini tutmayan 8 adet eski plan tek planda birleşiyor. Planda kıyıların halka açılması için yapılaşmış kıyı alanlarının bir kısmı turizm, günübirlik ve dinlenme alanı olarak ayrıldı, okul ve park gibi sosyal tesis alanları artırıldı ve karar oybirliğiyle alındı. Bu mahallelerde oturanlar için yapılaşma kuralları değişebilir, sosyal tesis ve yeşil alan olarak ayrılan yerler imar hakkı aktarımı yoluyla kamuya geçirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Bahçelievler"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Güzelce"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Yenimahalle"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e5a092adcb9e",
+   "ozet": "Silivri'de Alipaşa Mahallesi'nin güneyi ile Yenimahalle'yi kapsayan 05.03.2009 onaylı 1/5000 ölçekli Silivri Merkez ve Yakın Çevresi (TEM Otoyolu Güneyi) Nazım İmar Planı değiştirildi; İSKİ'nin genişlettiği taşkın alanı sınırları plana işlendi ve bu sınır içinde kalan konut ve ticaret alanları kısmen Yeşil Alan, kısmen Spor Tesisi Alanı yapıldı. Ayrıca mevcut binalar ve mülkiyet durumuna göre plandaki kullanım alanlarının yerleri kaydırıldı ve karar oybirliğiyle alındı. Taşkın riski olan yerlerde konut ve dükkân yapılamayacak, bu bölgelerde arsası olanların yeni plana göre yapılacak uygulama imar planını takip etmesi gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Alipaşa"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e69d19b1fb6e",
+   "ozet": "Silivri Yeni Mahalle 80 ada ve çevresinin 6.10.2010 onaylı imar planına plan notu eklenmesine dair 13.01.2012 tarihli 146 sayılı meclis kararındaki çelişki düzeltildi ve not, sonradan eklenen \"bedelsiz olarak\" ifadesi olmadan, teklif edildiği haliyle uygun bulundu. Not şunu söylüyor: kamuya ayrılan alan parselin %40'ını geçerse ve bu alanların tamamı kamuya bırakılırsa emsal, parselin kadastral alanının %60'ı üzerinden hesaplanacak, ancak inşaat emsali hiçbir şekilde 2.00'ı geçemeyecek. Karar oybirliğiyle alındı ve bu bölgede arsası kamuya ayrılan mülk sahipleri, alanı kamuya bıraktıklarında daha fazla inşaat hakkı alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5ecfe69c0974",
+   "ozet": "Silivri Yeni Mahallesi 80 ada ve çevresinin uygulama imar planına yeni bir plan notu eklendi: kamuya ayrılan alan parselin %40'ını geçerse ve bu alanların tamamı kamuya bedelsiz bırakılırsa, inşaat hakkı parselin kadastral alanının %60'ı üzerinden hesaplanacak, ama hiçbir parselde inşaat emsali 2.00'ı geçemeyecek. Ulaşım Planlama Müdürlüğü ek inşaat alanı nedeniyle olumsuz görüş verse de, komisyonun \"bedelsiz olarak\" ifadesini eklediği rapor oybirliğiyle kabul edildi. Bu bölgede arsası okul, park gibi kamu alanına ayrılan mal sahipleri, o kısmı kamuya bedelsiz bırakırlarsa daha fazla inşaat hakkı alabilecek; hesaplamaya göre bölgeye yaklaşık 2069 kişilik nüfus artışı gelebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:743cbc40f3a6",
+   "ozet": "Silivri'nin Yeni Mahallesi'ndeki 1538 ada 2 parsel E=2.00 ve H=24.50m. yapılanma şartlarında Eğitim Tesisi Alanı'na, 3 parsel ise Ticaret Alt merkezi ile Taşkına maruz alandan Mahalle Merkezi Alanı'na alındı; komisyon Mahalle Merkezi alanında emsali 0.75 olarak düzenledi. Kayalı (Boğluca) Deresi taşkın riski nedeniyle su basman kotu deniz seviyesine göre 12,27 m.'nin altında olamayacak; istinat duvarı, drenaj ve sızdırmazlık projesi için İSKİ'den uygun görüş alınmadan yapı ruhsatı, İSKİ ve İl Milli Eğitim Müdürlüğü'nden uygun görüş alınmadan da kullanma izni verilmeyecek. Karar oybirliğiyle alındı; 1/1000 ölçekli plan yapılmadan bu parsellerde okul ve mahalle merkezi inşaatına başlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:22ef9733f340",
+   "ozet": "Silivri'nin Yeni Mahalle'sinde 80 ada ve çevresini kapsayan 1/1000 ölçekli uygulama imar planı ile Şehir Planlama Müdürlüğü'nün hazırladığı 1/5000 ölçekli plan paftası onaylandı; planda 20, 15, 12, 10 ve 7 metrelik yollar yer alıyor ve yeşil alanların bir kısmı spor alanına çevrildi. Karar oybirliğiyle alındı. Bu bölgede oturanlar ve arsa sahipleri için yapılaşma artık bu yeni plana göre yürüyecek; okul, ibadet, sağlık, spor ve yeşil alanların yeri bu planla belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

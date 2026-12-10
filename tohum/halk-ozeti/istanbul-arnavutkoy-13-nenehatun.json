@@ -1,0 +1,65 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:44f64e957988",
+   "ozet": "Arnavutköy'de Nenehatun Mahallesi 6951 parselin batısındaki yaklaşık 1750 m² çocuk bahçesi alanı Cami Alanı'na alındı; buna karşılık Mustafa Kemal Paşa Mahallesi'nde cami alanındaki 3999 parselin yaklaşık 250 m²'lik kısmı Park Alanı'na, parselin kuzeyindeki yaklaşık 550 m²'lik alan ise Çocuk Bahçesi Alanı'na alındı. Büyükşehir Belediye Meclisi, ilçeden gelen teklifi oybirliğiyle kabul etti. Nenehatun Mahallesi'ndeki bu boş alana cami yapılabilecek, Mustafa Kemal Paşa Mahallesi'nde ise cami yerine park ve çocuk bahçesi planlanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mustafa Kemal Paşa"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Nenehatun"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f3751173cf41",
+   "ozet": "Arnavutköy'de Hazine'ye ait 5600 m² büyüklüğündeki 611 parselin mahkeme kararıyla iptal edilen imar planı yeniden yapıldı; parselin tamamına yakını İlkokul Alanı, küçük bir kısmı 9 metre genişliğinde yol olarak planlandı. Komisyon raporu Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Plansız kalan bu parsele ilkokul yapılabilmesinin önü açılıyor; yapım için İl Milli Eğitim Müdürlüğü'nün onayı gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Nenehatun"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:463114894de9",
+   "ozet": "Arnavutköy Nenehatun Mahallesi'ndeki 1781 m² büyüklüğündeki, imar planında Dini Tesis (Cami) Alanı olan 2144 parselin bir kısmının 150 ki/ha yoğunlukta Konut Alanı'na alınması teklifi reddedildi. İmar ve Bayındırlık Komisyonu teklifi uygun bulmadı, İSKİ ve Ulaşım Planlama Müdürlüğü de olumsuz görüş verdi; karar oybirliğiyle alındı. Parsel cami alanı olarak kalıyor, bu arsaya konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Nenehatun"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0e5d8de9445b",
+   "ozet": "Arnavutköy'ün Nenehatun Mahallesi'ndeki Banuhan Sokağı'nın adı, imar planlarında yol olarak bulunmadığı ve bu sokaktan numara alan hiçbir bina olmadığı için iptal edildi. Karar oybirliğiyle alındı. Sokakta numara alan bina olmadığından kimsenin adresi değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Nenehatun"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b6e7d689d956",
+   "ozet": "İSKİ'ye ait Güngören İlçesi 350 ada 3 parseldeki 3.483,65 m²'lik hisse ile Maliye Hazinesi'ne ait Arnavutköy Nenehatun Mahallesi 592 parselden ayrılacak yeni parsel karşılıklı takas edilecek. Nenehatun'daki 41.000,00 m²'lik bu parsel zaten İSKİ'ye Su Haznesi, Terfi ve Hizmet Binası Alanı olarak ayrılmıştı ve karar oybirliğiyle alındı. Takasla bu alan İSKİ'nin mülkü olacak, böylece su haznesi ve terfi tesisi için kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Nenehatun"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

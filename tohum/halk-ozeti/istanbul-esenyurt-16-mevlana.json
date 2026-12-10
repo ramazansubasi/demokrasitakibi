@@ -1,0 +1,58 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:6983d829dac9",
+   "ozet": "Beylikdüzü'nde Barış ve Büyükşehir mahalleleri ile Esenyurt'ta Mevlana Mahallesi'nin sınırlarının kesiştiği, altından D-100 Karayolu geçen yaklaşık 7800 m²'lik isimsiz meydanın adı \"100. Yıl Meydanı\" oldu; burada metrobüs durağı girişi, çocuk oyun parkı, yaya üst geçidi, dinlenme alanı, Halk Ekmek büfesi ve spor sahası bulunuyor. Karar oybirliğiyle alındı ve Beylikdüzü metrobüs durağı üzerindeki bu meydan artık resmi olarak bu adla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Barış"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Büyükşehir"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Mevlana"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:706cd8e13298",
+   "ozet": "Esenyurt'un Mevlana Mahallesi'ndeki 4236,09 m² büyüklüğündeki boş 738 ada 2 parselin imar planında Sağlık Tesis Alanı'ndan Özel Sağlık Tesisleri Alanı'na alınması teklifi reddedildi; teklif inşaat alanını yaklaşık 6354 m²'den 8472 m²'ye çıkarıyor ve kaldırılan sağlık alanının yerine eş değer alan önermiyordu. Meclis, komisyonun ret raporunu oybirliğiyle kabul etti. Parsel kamu sağlık tesisi alanı olarak kalıyor, burada özel hastane gibi özel sağlık tesisi yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Mevlana"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a9aa93f62f88",
+   "ozet": "Esenyurt'un Mevlana Mahallesi'nde 21 ada 104 parselin güneybatısındaki yaklaşık 200 m²'lik kayıt dışı alanın kaldırım olarak ayrılmış yol alanından çıkarılıp E:1.60 T7 Ticaret+Hizmet Alanı'na alınması teklifi kabul edilmedi, mevcut plan aynen korundu. Teklif 320 m²'lik inşaat alanı artışı getirdiği, yolu daralttığı ve Bakırköy-Beylikdüzü raylı sistem hattının istasyon çıkış koluna denk geldiği için uygun bulunmadı; karar oybirliğiyle alındı. Bu alan kaldırım ve yol alanı olarak kalmaya devam ediyor, buraya yeni ticari yapı yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Mevlana"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1609a540b4e4",
+   "ozet": "Esenyurt'ta Mevlana (eski Güzelyurt) Mahallesi'ndeki 132 ada 2 ve 5 parsellerde bina yüksekliğini 4 kat ve 12.50 metreden 15.50 metreye çıkaran ilçe teklifi kabul edilmedi, mevcut imar planı korundu. Büyükşehir, bölgenin bir kısmının jeolojik açıdan yerleşime uygun olmadığını ve artışın nüfusu ve afet riskini artıracağını belirtti; karar oybirliğiyle alındı. Bu parsellerde ruhsatlı binaların mevcut hakları korunuyor, ancak bina yıkılıp yeniden yapılırsa en fazla 4 kat yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Mevlana"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

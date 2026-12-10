@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:38ae0771dd58",
+   "ozet": "Beykoz'un Polonezköy Mahallesi'ndeki Gürsu Çıkmazı Sokağı'nın adı iptal edildi, çünkü bu sokak Polonezköy Yerleşik Alanı koruma amaçlı imar planında Turizm Konaklama Alanı içinde kalıyor. Karar oybirliğiyle alındı. Bu sokak adı artık kullanılmayacak, buradaki adres kayıtları değişebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Polonezköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:64f4a1d30621",
+   "ozet": "Beykoz'un Polonezköy Mahallesi'ndeki Gürsu Çıkmazı Sokağı'nın adının kaldırılması talebi karara bağlanmadı; önce Beykoz İlçe Meclisi'nin görüşü alınması için dosya Harita Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Sokağın adı şimdilik değişmiyor; ilçe meclisinin görüşünden sonra konu yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Polonezköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1a27a2031335",
+   "ozet": "Beykoz'un Polonezköy Mahallesi'ndeki Selvi Çıkmazı Sokağı'nın adı iptal edildi; bu yer Polonezköy koruma amaçlı imar planında sokak olarak değil konut alanı olarak gösteriliyor. Karar oybirliğiyle alındı. Selvi Çıkmazı Sokağı artık resmi sokak adı olarak kullanılmayacak, bu adı kullanan adreslerin güncellenmesi gerekebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Polonezköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

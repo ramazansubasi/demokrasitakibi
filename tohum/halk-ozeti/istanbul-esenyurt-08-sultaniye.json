@@ -1,0 +1,32 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:432673ce26c9",
+   "ozet": "Esenyurt'ta Sultaniye Mahallesi ile İnönü Mahallesi sınırında, E-5 Tem Haramidere Bağlantı Yolu üzerinde Doğan Araslı Bulvarı araç köprüsünün yanında yapılmakta olan yaya üst geçidine \"Barış ve Kardeşlik Köprüsü\" adı verildi. Karar oybirliğiyle alındı. Daha önce onaylı bir adı olmayan bu üst geçit artık bu adla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Sultaniye"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4de8060a4985",
+   "ozet": "Esenyurt Sultaniye Mahallesi'nde 1440 ada 15 parselin önünden geçip Doğan Araslı Bulvarı'nı aşarak Eşkinoz Mahallesi 911. Sokağa bağlanan 7.00 m genişliğindeki imar yolunun 12.00 m'ye çıkarılması teklifi, İBB Ulaşım Planlama Müdürlüğü ile birlikte yeniden düzenlenmek üzere Planlama Müdürlüğü'ne geri gönderildi. Ulaşım Planlama Müdürlüğü, yolun Esenyurt Mezarlık Köprülü Kavşağı'na 50 m mesafede bağlanmasının trafik güvenliği açısından sakıncalı olduğunu belirtmişti ve karar oybirliğiyle alındı. Şimdilik yol 7.00 m genişliğinde kalıyor, yeni bir düzenleme ileride yeniden meclise gelecek.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Sultaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

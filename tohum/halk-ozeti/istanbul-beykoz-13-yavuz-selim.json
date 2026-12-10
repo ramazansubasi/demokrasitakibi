@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:038e80506f19",
+   "ozet": "Beykoz'un Yavuz Selim Mahallesi'nde 1718 ada 16 parsel ile Yıldıztepe Sokağı arasında kalan isimsiz yola \"Mahya Çıkmazı Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yol üzerindeki binalar artık bu sokak adıyla adres alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Yavuz Selim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0d3ed407358a",
+   "ozet": "Beykoz'da çıkmaz sokaklara ad verildi: Örnekköy'de Şirindere Caddesi üzerindeki 60 mt uzunluğundaki sokağa İhsan Çıkmazı, Elmalı Köyü'nde Keser Caddesi 56-58 kapı numaralı binaların bulunduğu 150 mt uzunluğundaki sokağa Rehber Çıkmazı, Çavuşbaşı Yavuz Selim Mahallesi'nde Gazi Bayram Çavuş Sokağı üzerindeki 100 mt uzunluğundaki sokağa Kenar Çıkmazı adı verildi. Karar oybirliğiyle alındı. Bu sokaklardaki binalar artık bu yeni adlarla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Yavuz Selim"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

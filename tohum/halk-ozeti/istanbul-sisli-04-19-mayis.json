@@ -1,0 +1,122 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:7baa1782d69b",
+   "ozet": "Şişli Merkez ve Çevresi (Fulya 2. Etap) nazım imar planına yapılan 2266 itiraz görüşüldü; Teşvikiye ve Dikilitaş mahallelerinde haritadaki kaymadan doğan hatalar düzeltildi, Merkez Caddesi ile Geçit Sokağı'na cephesi olan parsellerde en çok 6 kat, Abide-i Hürriyet Caddesi, Büyükdere Caddesi, İstiklal Sokağı ve Palazoğlu Sokağı'na cephesi olanlarda en çok 7 kat sınırı getirildi, çatı dairesi yapımına izin verildi ve 1905 ile 1906 adalarda ticaret ve turizm alanı ticaret ve konut alanına çevrildi. İmar ve Bayındırlık Komisyonu raporu oybirliğiyle kabul edildi, en çok istenen yoğunluk ve kat artışı dahil diğer itirazlar reddedildi. Plan bölgesinde mülkün varsa parselinde neyin, kaç kat yapılabileceği bu düzeltilmiş plana göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beşiktaş",
+     "mahalle": "Dikilitaş"
+    },
+    {
+     "ilce": "Şişli",
+     "mahalle": "Teşvikiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:60ab32370019",
+   "ozet": "Şişli Merkez ve Çevresi 1/1000 ölçekli Uygulama İmar Planı'nda yüksekliği \"H:serbest\" olan parsellere kat sınırı getirildi: Zincirlikuyu Mezarlığı'nın kuzeyinde Büyükdere Caddesi'ne cepheli 7500 m² üstü parsellerde en çok 25 kat, Esentepe Mahallesi'nde Talatpaşa Caddesi ile Ecza Sokak arasındaki 1948, 1957 ve 1997 adalarda ve Barbaros Bulvarı cepheli parsellerde en çok 15 kat, mezarlığın güneyinde Büyükdere Caddesi'ne cepheli 1000 m² üstü parsellerde en çok 12 kat; komisyon değişikliğiyle 2505 ada 10 parsel 10 kat, 1946 ada 128 parsel 8 kat, Gülbahar Mahallesi 2410 ada 246 parsel 3 kat, Fulya Mahallesi 9 ada 55 ve 56 parseller 12 kat oldu. 19 Mayıs Mahallesi'nde 1905 adadaki parsellere de 4 ile 12 kat arasında sınır kondu ve karar oybirliğiyle alındı. Bu bölgelerde artık bina yükseklikleri serbest değil, plan paftasındaki kat sayısına göre ruhsat verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Şişli",
+     "mahalle": "Esentepe"
+    },
+    {
+     "ilce": "Şişli",
+     "mahalle": "Fulya"
+    },
+    {
+     "ilce": "Şişli",
+     "mahalle": "Gülbahar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a725ba7793dc",
+   "ozet": "Fulya Mahallesi'ndeki Ünsal Sokağı'nın adının Ümit Kaftancıoğlu Sokağı yapılması ve Dere Sokağı'nın 19 Mayıs Mahallesi'nde kalan kısmının Kadir Savun Sokağı olarak ayrılıp Dere Sokağı'nın Meşrutiyet Mahallesi'nde kalacak şekilde kısaltılması talebi komisyonlarca uygun görülmedi. Gerekçe olarak büyükşehrin yalnızca isimsiz yollara ad verme kuralı ve değişikliğin Ünsal Sokağı'nda 223 kişinin, Dere Sokağı'nın 19 Mayıs Mahallesi'ndeki kısmında 64 kişinin adresini değiştireceği gösterildi. Bu sokaklarda oturanların sokak adları ve adresleri değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Şişli",
+     "mahalle": "Fulya"
+    },
+    {
+     "ilce": "Şişli",
+     "mahalle": "Meşrutiyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:d0912dbf3c7a",
+   "ozet": "Fulya Mahallesi'ndeki Ünsal Sokağı'nın adının Ümit Kaftancıoğlu Sokağı, Dere Sokağı'nın 19 Mayıs Mahallesi'nde kalan kısmının adının da Kadir Savun Sokağı olarak değiştirilmesi için meclis dilek kararı aldı. Bu karar adları hemen değiştirmiyor, değişiklik için yetkili makamlara iletilen bir istek niteliğinde. İsim değişikliği onaylanırsa bu sokaklarda oturanların adresleri yeni adlarla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Şişli",
+     "mahalle": "Fulya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:0bb88c647ac0",
+   "ozet": "19 Mayıs Mahallesi'ndeki 9937 ada 7 parselde bulunan 1,604.00 m² büyüklüğündeki taşınmaz, altına katlı otopark, üstüne yeşil alan ve konut yapılıp işletilmesi karşılığında 30 yıla kadar irtifak hakkıyla bir yükleniciye verilmek üzere ihaleye çıkarılacak. Meclis, ihale için Belediye Başkanı ve Encümen'e yetki verdi. İhale sonuçlanırsa bu parselde mahalleye yeraltı otoparkı, yeşil alan ve konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "19 Mayıs"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:cb7195cf4933",
+   "ozet": "19 Mayıs Mahallesi'nde Doktor Hüsnü İsmet Öztürk Sokağı üzerindeki isimsiz parka \"Ceyda Öksüzler Parkı\" adının verilmesi meclis gündemine geldi. Metinde oylama sonucu yer almıyor. Kabul edilirse mahallendeki bu park artık Ceyda Öksüzler Parkı adıyla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "19 Mayıs"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:45f580ba5b8e",
+   "ozet": "Şişli 19 Mayıs Mahallesi'nde Şişli Belediyesi'ne ait 1604 m²'lik 9937 ada 7 parsel, spor tesisi alanından çıkarılarak 500 m²'lik kısmı konut alanına, geri kalanı üstü yeşil alan, altı katlı otopark olacak şekilde düzenlendi; bina yüksekliği 15.50 metre olarak belirlendi. Büyükşehir Belediye Meclisi değişikliği, plandaki binanın iptal edilip yol ve diğer cephelerden 3 m geri çekilerek yeniden yerleştirilmesi şartıyla oybirliğiyle kabul etti. Bu parselin yakınında oturanlar için yeşil alanın altında otopark yapılabilecek, konut kısmına da tek bina yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "19 Mayıs"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:975571fd3e2c",
+   "ozet": "Şişli 19 Mayıs Mahallesi'nde Şişli Belediyesi'ne ait, spor tesisi alanındaki 1604 m² büyüklüğündeki 9937 ada 7 parselin kuzeyindeki 500 m²'lik bölümü K6 konut alanına alındı, kalan kısım yeşil alan yapıldı ve bu yeşil alanın altına, doğal zemin seviyesinin altında kalmak şartıyla katlı otopark yapılabilecek. Belediyenin önerdiği plan notları iptal edildi ve karar Büyükşehir Belediye Meclisi'nde oybirliğiyle alındı. Üzerinde gecekondular bulunan bu parselde spor tesisi yerine küçük bir konut alanı, yeşil alan ve yeraltı otoparkı yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "19 Mayıs"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:bd8518cae400",
+   "ozet": "Beykoz'un Paşamandıra Mahallesi'nde 2817 ada ile 119 ada parselleri arasındaki adsız yola \"Kızılgerdan Çıkmazı Sokağı\", 101 ada parselleri arasındaki 10 metrelik yola \"Söğütbülbülü Sokağı\"; Fatih Mahallesi'nde 2124 ada 1 parsel ile 39 ada parselleri arasındaki 7 metrelik yola \"Ebabil Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yollardaki binalar artık bu sokak adlarıyla adres alacak; Ebabil Sokağı planda yol olarak görünse de şu an fiilen kapalı.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Paşamandıra"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:581585bd5017",
+   "ozet": "Beykoz ilçesinin tamamını kapsayan yaklaşık 31.000 hektarlık alan için hazırlanan 1/25.000 ölçekli Koruma Amaçlı Nazım İmar Planı teklifi onaylanmadı; plan, Beykoz Belediyesi'nin görüşü alınarak yeniden değerlendirilmek üzere geri gönderildi. Karar oybirliğiyle alındı. Şimdilik Beykoz'da yürürlükteki planlar geçerli kalıyor, yeni plan ilçe belediyesinin görüşünden sonra meclise yeniden gelecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0028f4c2dd14",
+   "ozet": "Beykoz'da Baklacı, Çengeldere, Çiftlik, Fatih ve Yavuz Selim mahallelerini kapsayan Çavuşbaşı bölgesinin 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı dosyası, alan Çevre ve Şehircilik Bakanlığınca 6292 sayılı Kanun kapsamında Özel Proje Alanı ilan edildiği için Büyükşehir Belediyesi Şehir Planlama Müdürlüğü'ne geri gönderildi. Bu bölgenin imar planlarını artık Beykoz Belediyesi hazırlayacak ve karar CHP Grubunun karşı oyuna rağmen oyçokluğuyla alındı. Bu karar yeni bir imar planı getirmiyor; Çavuşbaşı'nda oturanlar plan çalışmalarını Beykoz Belediyesi üzerinden takip etmeli.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Baklacı"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Yavuz Selim"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Çengeldere"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5e3d6507d1c6",
+   "ozet": "Beykoz'da eski Çavuşbaşı beldesini oluşturan Fatih, Çiftlik, Baklacı, Çengeldere ve Yavuz Selim mahallelerini kapsayan 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı teklifi onaylanmadı; ilgili kurum ve kuruluşların görüşlerine göre yeniden değerlendirilmek üzere Şehir Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Bu mahallelerde şimdilik yeni bir plan yürürlüğe girmiyor, plan teklifi yeniden hazırlanıp meclise gelecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Baklacı"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Yavuz Selim"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Çengeldere"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:a6d66f63ee78",
+   "ozet": "Bostan Mahallesi'nde Hüviyet Bekir İlkokulu'nun yanındaki 802 ada 52 ve 84 parsellerin İlköğretim Tesis Alanı'ndan Ticaret Alanı'na alınması teklifi kabul edilmedi, mevcut imar planı aynen korundu. Karar oybirliğiyle alındı. Bu iki parsel okul alanı olarak kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Bostan"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

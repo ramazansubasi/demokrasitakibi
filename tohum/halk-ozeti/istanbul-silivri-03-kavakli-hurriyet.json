@@ -1,0 +1,54 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:e0837d45b42d",
+   "ozet": "Silivri'de isimsiz yollara ad verildi: Gazitepe Mahallesi'nde 4484 ada 12 parselden 4482 ada 1 parselin önüne kadar uzanan yola Akçam Sokağı, Gümüşyaka Mahallesi'nde 7259 ada 42 ve 32 parseller arasındaki yola Merasim Sokağı, 7871 ada 9 parselin batısından 7871 ada 1 parsele uzanan yola Nazenin Sokağı adı verildi. Kavaklı Hürriyet Mahallesi'nde 22 ada 6 parsel ile 175 ada 4 parsel arasındaki yola Narlıbahçe Sokağı, Çanta Balaban Mahallesi'nde 718 ada 6 parsel ile 728 ada 12 parsel arasındaki yola Baharözü Sokağı adı verildi ve karar oybirliğiyle alındı. Bu yollardaki binalar artık bu sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Gazitepe"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Gümüşyaka"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Kavaklı Hürriyet"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Çanta Balaban"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1f927f440f0d",
+   "ozet": "Silivri'de isimsiz yollara ad verildi: Çayırdere Mahallesi'nde 188 ada 16 parselin güneyindeki yol Havadar Sokağı, Kavaklı Hürriyet Mahallesi'nde 87 ada 18 parselin doğusundaki yol 8099. Sokak, Gümüşyaka Mahallesi'nde ise 923 ada 13 parselin önündeki yol Çiçekdağlı Sokağı, 923 ada 8 parselin batısındaki yol Kırçiçeği Sokağı ve 923 ada 5 parselin doğusundaki yol Begonyalı Sokağı oldu. Karar oybirliğiyle alındı. Bu yollardaki binalar artık bu adlarla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Gümüşyaka"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Kavaklı Hürriyet"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Çayırdere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:00bd5ff4b594",
+   "ozet": "Silivri Kavaklı Mahallesi'nde Hazine'ye ait 7.920,00 m²'lik 2375 parsel ile 152.500,00 m²'lik 3249 parselde, 22.09.2011 onaylı üst plana uygun olarak Eğitim Tesisi Alanı, Yönetim Merkezi (İdari Tesis Alanı), park alanı ve spor alanı ayıran uygulama imar planı değişikliği, İmar ve Bayındırlık Komisyonu'nun düzeltmeleriyle kabul edildi. Yönetim Merkezi alanının kuzey sınırı üst plana göre düzeltilecek ve eğitim tesisi alanındaki ön projeyi İstanbul Büyükşehir Belediyesi onaylayacak; karar oybirliğiyle alındı. Bu parsellerde okul, belediye hizmet binası, spor tesisi ve park yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

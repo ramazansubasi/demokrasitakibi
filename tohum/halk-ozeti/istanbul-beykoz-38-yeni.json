@@ -1,0 +1,45 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:9cc446d7fe61",
+   "ozet": "Beykoz'da Boğaziçi gerigörünüm ve etkilenme bölgesi için hazırlanan 1/1000 ölçekli koruma amaçlı imar planının 2. etabına yapılan itirazlar sonrası plan değişiklikleri kabul edildi; örneğin 178/7 ve 840/1-4-6-7 parseller %45 yol ve park payı ayrılarak konut alanına alındı, 187/40 parsel kısmen sosyal tesis, kültürel tesis ve özel yurt alanı yapıldı, Göztepe Deresi Yan Kolu plandan çıkarıldı ve Nazlı Sokak'ın genişliği 12 metreden 10 metreye düşürüldü. Komisyon 542 ada 236, 241, 248 ve 245 parsellerdeki teklifleri iptal etti, 532 ada 472, 473 ve 474 parsellerdeki ticaret alanında yapılaşmayı en çok 1 kat ile sınırladı ve rapor oybirliğiyle kabul edildi. Bu parsellerde mülkü olanlar için yapılaşma hakları ve yol güzergâhları değişiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fcf608b9081c",
+   "ozet": "Beykoz'da Yeni Mahalle, Kavacık, Göztepe, Göksu, Anadolu Hisarı, Çubuklu ve Karılıca mahallelerinin Boğaziçi gerigörünüm ve etkilenme bölgesinde kalan kısımları için hazırlanan 1/1000 ölçekli koruma amaçlı revizyon uygulama imar planının 2. etabı, koruma kurullarının istediği düzeltmelerle kabul edildi. Düzeltmelerle 53 ada 1 parsel ve 25 ada 11 parseldeki tescilli yapı korunması gereken kültür varlığı olarak plana işlendi; tescilli olmayan ama tapusunda kagir-ahşap ev yazan parsellerde inşaata başlamadan önce Kültür Varlıklarını Koruma Bölge Kurulu'ndan görüş alınması şartı getirildi. Karar oybirliğiyle alındı ve bu bölgede yapılacak inşaat ve tadilatlar artık bu plana göre yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ce1e54a68a91",
+   "ozet": "Beykoz'un Yeni Mahalle sınırlarındaki 98 ada 4, 5 ve 6 parsellerin anaokulu ve ilköğretim alanı yapılmasına karşı gelen, 4 parselin konut alanına alınması isteyen itirazlar incelendi; üç parselin tamamı \"İlköğretim Tesis Alanı\" olarak düzenlendi. Kamuya ait kısımlar, parseller birleştirilmeden İstanbul Büyükşehir Belediyesi'nin onaylayacağı ön projeye göre yapılaşabilecek ve karar oybirliğiyle alındı. Üzerinde çok sayıda yapı bulunan 4 parsel konut alanına dönmüyor, bu alan okul yeri olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:178006b83ebd",
+   "ozet": "Beykoz'da Tokatköy Mahallesi'ndeki Burcu Çıkmazı'nın önü açıldığı için adı Nurcan Sokağı, Yenimahalle Mahallesi'ndeki Demir Çıkmazı Ayvalı Sokağı'na bağlandığı için adı Gülbeyaz Sokağı olarak değiştirildi. Böylece ilçede aynı adı taşıyan sokakların karışması da önlenecek ve karar oybirliğiyle alındı. Bu iki sokakta oturanların adresleri yeni sokak adlarıyla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Tokatköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

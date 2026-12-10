@@ -1,0 +1,27 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:f1a664685f2e",
+   "ozet": "Katip Mustafa Çelebi Mahallesi'nde Galatasaray Spor Kulübü Voleybol Akademi binasının bulunduğu 469 ada 26 parselde tescilli eski eser işaretinin plandan kaldırılması ve bina yüksekliğinin en çok 15.50 m olarak belirlenmesi teklifi onaylanmadı. Teklif, Kültür Varlıklarını Koruma Bölge Kurulu'nun güncel kararı alındıktan sonra yeniden değerlendirilmek üzere Beyoğlu Belediyesi'ne geri gönderildi ve karar oybirliğiyle alındı. Şimdilik parselin plandaki durumu değişmiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f07b11b11252",
+   "ozet": "Beyoğlu Kentsel Sit Alanı imar planına yapılan itirazlarda Büyükşehir Meclisi şunları kabul etti: Katipmustafaçelebi Mahallesi 460 ada 2 parsele H:15.50m yükseklik, Hacımimi Mahallesi 136 ada 13 parsel ile Tomtom Mahallesi 317 ada 55 parselde yükseklik H:9.50 metreden H=12.50 metreye, Katipmustafaçelebi Mahallesi 462 ada parsellerindeki Taksim İlkyardım Hastanesi alanında 5 kattan 7 kata çıkarıldı. Asmalımescit Mahallesi 306 ada 33 parselde 18.50 metre isteği kabul edilmedi ve 12.50 metre korundu; Arapcamii Mahallesi 1478 ada 1 parselle ilgili talep, 1478 ve 1481 adaların tamamı Beyoğlu Belediyesince yeniden düzenlendikten sonra değerlendirilecek. Karar oyçokluğuyla alındı; bu parsellerde sahipler yeni yükseklik sınırlarına göre bina yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Hacımimi"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Tomtom"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

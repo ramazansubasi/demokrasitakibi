@@ -1,0 +1,51 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:ad1c54321d07",
+   "ozet": "Sarıyer'in Garipçe Mahallesi ile Beykoz'un Poyrazköy Mahallesi'nde, Yavuz Sultan Selim Köprüsü'nün ayaklarının bulunduğu ve kıyı kenar çizgisinin deniz tarafında kalan dolgu alanları için 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı ve 1/1000 ölçekli Koruma Amaçlı Uygulama İmar Planı değişikliği teklifi kabul edildi. Plana göre alanda kimyasal, yanıcı ve patlayıcı madde deposu yapılamayacak, deniz kirliliği önlenecek ve balıkların üreme dönemi olan 1 Nisan - 15 Mayıs tarihlerine dikkat edilecek; karar oybirliğiyle alındı. Köprü ayaklarındaki dolgu alanları artık plana işlenmiş olacak, çevrede oturanlar için yeni bir yapılaşma ya da yapılması gereken bir işlem yok.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Poyrazköy"
+    },
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Garipçe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:680230439de8",
+   "ozet": "Beykoz'da Poyrazköy ile Sarıyer'de Garipçe arasından geçecek Kuzey Marmara Otoyolu 3. Köprü İstanbul Boğazı Geçişi için hazırlanan 1/5000 ölçekli Nazım İmar Planı ve 1/1000 ölçekli Uygulama İmar Planı teklifi, kamu yararı taşıdığı gerekçesiyle uygun bulundu ve Boğaziçi İmar Yüksek Koordinasyon Kurulu'na gönderilmek üzere Çevre ve Şehircilik Bakanlığı'na iletilecek. Karar, CHP Grubunun karşı oyuna rağmen oyçokluğuyla alındı. Köprü ve otoyol iki köyde de orman alanlarından geçecek; plan Bakanlık ve Kurul onayından sonra kesinleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Poyrazköy"
+    },
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Garipçe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ddfc66e18acf",
+   "ozet": "Beykoz'daki 1/5000 ölçekli Boğaziçi Gerigörünüm ve Etkilenme Bölgeleri Revizyon Nazım İmar Planı'nda, Milli Savunma Bakanlığı'nın itirazı doğrultusunda askeri alan ve askeri yasak bölge sınırları yeniden çizilecek; Yalıköy Mahallesi'nde 442 ada 1 parsel, 441 ada 51 ve 27 parseller, 440 ada 1 parsel gibi yerler ile Poyrazköy 2 pafta 28, 29 ve 30 parseller bu itirazın konusu. Askeri kapsamdan çıkan yerlerde önce planda askeri kullanımla birlikte verilen işlev (orman, park, tarım gibi) uygulanacak, ayrı işlevi olmayan yerler ise ormana katılacak alan, ağaçlandırılacak alan, rekreasyon alanı ya da tarım alanı olacak; 19.11.2009 tarihli 2429 sayılı karar bu şekilde düzeltildi ve karar oybirliğiyle alındı. Bu bölgelerde askeri alandan çıkan yerler yapılaşmaya değil doğal kullanıma ayrılmış olarak kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Poyrazköy"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Yalıköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

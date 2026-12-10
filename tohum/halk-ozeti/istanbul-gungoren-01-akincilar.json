@@ -1,0 +1,81 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:b52bd28d1e2f",
+   "ozet": "Güngören'de 1982 öncesi ruhsatla yapılmış binaların yola ayrılan kısımları için plan değişikliği kabul edildi: Akıncılar Mahallesi'nde 1961, 1962 ve 2026 parsellerin 12 m'lik yolda kalan kısmı C/İ-5/3 şartlı konut alanına, Haznedar Mahallesi'nde Posta Caddesi ile Bağcılar Caddesi kesişimindeki 206 ada 15 parselin yolda kalan kısmı C/B-5/0 şartlı yol boyu ticaret alanına, Güven Mahallesi'nde Posta Caddesi'ndeki 6630 parselin 9 m'lik yolda kalan kısmı C/İ-4/3 şartlı konut alanına alındı; 6630 parselin güneyindeki park alanının bir kısmı 8.00 m'lik yola ve konut alanına çevrildi. Büyükşehir planlama birimi park alanı karşılığında eş değer alan önerilmediği ve yaklaşık 600 m² inşaat alanı artışı getirildiği gibi eksikler belirtse de meclis teklifi ilçeden geldiği şekliyle oybirliğiyle kabul etti. Bu parsellerdeki bina sahipleri, kentsel dönüşümde yola terk etmeden mevcut alanlarını koruyarak yeniden yapı yapabilecek; Güven Mahallesi'ndeki park alanı ise küçülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Akıncılar"
+    },
+    {
+     "ilce": "Güngören",
+     "mahalle": "Güven"
+    },
+    {
+     "ilce": "Güngören",
+     "mahalle": "Haznedar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9c07f565d655",
+   "ozet": "Güngören Akıncılar Mahallesi'nde Akıncılar Camii'nin bulunduğu 11751 ve 11753 parsellerin cami alanı planına, komşu parsellerde yan bahçe mesafesinin ruhsat ve iskân belgesindeki haklar ile 18.02.2005 tarihli plandaki yapılaşma koşullarına göre uygulanacağını söyleyen 6 numaralı plan notu eklendi. Sanayi Mahallesi'nde 7453 parselin doğusundaki 80 m² büyüklüğündeki tapusuz alanın parktan yol boyu ticaret alanına alınması istenmişti; bu kısım kabul edilmedi ve alan park olarak kalıyor. Karar oybirliğiyle alındı; caminin komşusu parsellerde oturanlar yeni yapılaşmada eski bahçe mesafesi haklarını koruyacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Akıncılar"
+    },
+    {
+     "ilce": "Güngören",
+     "mahalle": "Sanayi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:99316daea530",
+   "ozet": "Akıncılar Mahallesi'nde Akıncılar Camii'nin yanındaki 11751 parsel ile 11753 parselin bir kısmı, konut ve yol boyu ticaret alanından \"İbadet Alanı\"na alındı. Bu parsellerdeki camiye ait eski binalar riskli yapı oldukları için 14.07.2020 tarihinde yıkılmıştı ve karar oybirliğiyle alındı. Bu alana şadırvan, çay ocağı ve gasilhane gibi bölümleri olan daha büyük kapasiteli yeni bir cami yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Akıncılar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dad39ce1a0f5",
+   "ozet": "Güngören'in Akıncılar Mahallesi'nde Akıncılar Camii'nin bulunduğu 11753 parsel ile yanındaki 11751 parselin teklife konu kısımları konut ve yol boyu ticaret alanından Camii Alanı'na alındı; Sanayi Mahallesi'nde 7453 parselin doğusundaki 80 m²'lik park alanının yol boyu ticaret alanına çevrilmesi ise kabul edilmedi ve burası park alanı olarak kaldı. Karar oybirliğiyle alındı. Depremden sonra riskli bulunup 14.07.2020 tarihinde yıkılan binaların yerinde şadırvan, gasilhane ve çay ocağı gibi bölümlerle genişletilmiş bir cami yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Akıncılar"
+    },
+    {
+     "ilce": "Güngören",
+     "mahalle": "Sanayi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ca6f77a78969",
+   "ozet": "Güngören'de Akıncılar Mahallesi'ndeki Horhor Sokağı'nın otopark ve parkta kalan 18 metrelik kısmı 12 metrelik yola indirildi, kalan alan konut alanına alındı; Sanayi Mahallesi'ndeki Balkan Sokağı'nın 15 metrelik kısmı 10 metreye daraltıldı ve sokağa cephesi olan parsellerde açılan yer konut ile Ticaret + Hizmet Alanı'na katıldı. Ulaşım Planlama Müdürlüğü yolların daralması ve otoparkın azalması nedeniyle olumsuz görüş verse de komisyon raporu Büyükşehir Meclisi'nde oybirliğiyle kabul edildi. Bu iki sokakta yol daralacak, otopark ve park alanı kalkacak, sokağa bakan parsellerde daha fazla yapılaşma olabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Akıncılar"
+    },
+    {
+     "ilce": "Güngören",
+     "mahalle": "Sanayi"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

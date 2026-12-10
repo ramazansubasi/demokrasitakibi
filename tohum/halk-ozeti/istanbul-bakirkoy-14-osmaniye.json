@@ -1,0 +1,833 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-bakirkoy:69c313ecb829",
+   "ozet": "Bakırköy Belediyesi'ne ait, ilçe sınırları dışında kalan 5 taşınmaz, belediyenin ve sermayesinin yüzde yüzü belediyeye ait şirketlerin vergi borçlarına karşılık Maliye Hazinesi'ne ya da diğer kamu kurumlarına devredilecek: Güngören Osmaniye'de 430,40 m², Esenler'de 155,66 m², Bahçelievler Kocasinan'da 256,00 m², Bahçelievler Kartaltepe'de 793,00 m² ve Bahçelievler Osmaniye'de 7003,00 m² arsa. Karar meclisde oybirliğiyle alındı. Bu arsalar Bakırköy'de olmadığı için Bakırköy mahallelerini doğrudan etkilemiyor, belediyenin vergi borcu azalacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:b0c403686351",
+   "ozet": "Osmaniye Mahallesi'nde 1225 ada park alanındaki 250.00 metrekarelik kısmın, 1009 numaralı eski elektrik dağıtım merkezinin taşınması için 1,00 TL iz bedelle 25 yıl süreyle TEDAŞ Genel Müdürlüğü'ne verilmesi teklifi bu toplantıda onaylanmadı, dosya Emlak ve İstimlak Müdürlüğü'ne geri gönderildi. Komisyon raporu meclisten oy birliğiyle geçti. Şimdilik parkta bir değişiklik yok, konu müdürlükte yeniden ele alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:cc3a6e4c66b5",
+   "ozet": "Osmaniye Mahallesi'nde 1225 ada park alanının 250.00 m²'lik kısmı (8.00m x 31.25m), 1,00 TL sembolik bedelle 25 yıl süreyle TEDAŞ Genel Müdürlüğü'ne verildi; buraya 1225 ada 2 parseldeki eskiyen ve can ile mal güvenliği için tehlikeli bulunan 1009 numaralı elektrik dağıtım merkezi taşınacak. Karar meclisde oybirliğiyle alındı. Parkın bu bölümü elektrik dağıtım merkezine ayrılacak; bölgede yaklaşık 50 bin aboneye hizmet veren merkezin yenilenmesiyle elektriğin daha güvenli ve kesintisiz gelmesi amaçlanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dbb3f622da1e",
+   "ozet": "Bakırköy'de Osmaniye Mahallesi'ndeki 1225 ada 2 parselin güneyinde kalan yaklaşık 2.900,00 m²'lik alanın imar planında yeniden Sağlık Tesis Alanı olması için İl Sağlık Müdürlüğü'nün yaptığı itiraz, alanın park olarak ayrılmış olduğu gerekçesiyle reddedildi. Karar oybirliğiyle alındı. Bu alan planda Park Alanı olarak kalıyor, buraya aile sağlığı merkezi yapılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0fe9e0434ffc",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 158 ada 1 parselde, 2.339,75 m² taşınmazın kentsel hizmet alanında kalan 651,56 m²'lik kısmındaki Bakırköy Belediyesi Misafirhanesi, Bakırköy Belediyesi'ne 10 yıl süreyle bedelsiz verildi; daha önceki 5 yıllık tahsis kararı kaldırıldı. Misafirhane binasının basit onarımla kullanılamayacağı tespit edildiği için bina yıkılıp yeniden yapılacak ve karar oybirliğiyle alındı. Mahallendeki misafirhane yeniden yapılıp belediye hizmetinde kullanılmaya devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cf664a342c81",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 267 ada 149 parselde bulunan, İstanbul Büyükşehir Belediyesi'ne ait arazinin 2.413,00 m²'lik kısmı, Perşembe, Cumartesi ve Pazar günleri halk pazarı olarak kullanılmak üzere 5 yıl süreyle ücretsiz olarak Bakırköy Belediyesi'ne verildi. Bu alanda daha önce Bakırköy Belediyesi ile İstanbul Umum Pazarcılar Esnaf Odası arasında yapılan iş birliği anlaşması iptal edilmişti ve karar oybirliğiyle alındı. Osmaniye'de oturanlar bu alanda haftada üç gün kurulacak halk pazarından alışveriş yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:43a861db5592",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde Büyükşehir Belediyesine ait 192 ada 20 parselin 26,75 m²'lik bölümü, trafo merkezi kurulması için TEDAŞ Genel Müdürlüğü'ne 1 TL bedelle 25 yıllığına kullanım hakkı olarak verildi. Bu trafo, aynı parselde yapımı süren Zeytinburnu Çırpıcı Endüstri Parkı hizmet binalarının yenilenmesi ve çevre düzenlemesi işinin elektrik ihtiyacını karşılayacak; karar oybirliğiyle alındı. Parselde 5.00X5.35 metre ebatlarında bir trafo köşkü kurulacak, mahalleliden yapılması gereken bir şey yok.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e2d92f440c5b",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki Veliefendi Hipodromu kentsel sit alanı ile çevresindeki etkileşim geçiş bölgesi için hazırlanan 1/5000 ölçekli koruma amaçlı nazım imar planı, Koruma Bölge Kurulu'nun 27.02.2025 tarihli ve 10089 sayılı kararı doğrultusunda kabul edildi. Bu düzeltmeyle plandaki tribün binaları için en fazla 22,50 m, at hastanesi için en fazla 9,50 m, ahırlar dahil diğer binalar için en fazla 7,50 m yükseklik sınırı plandan çıkarıldı ve karar oybirliğiyle alındı. Hipodrom ve çevresindeki yapılaşma artık bu koruma planına göre yürütülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f47dbcb1c351",
+   "ozet": "Bakırköy Merkez'de demiryolunun kuzeyi ve güneyini kapsayan 1/1000 ölçekli yeni uygulama imar planı, komisyonun yaptığı değişikliklerle kabul edildi; ayrık nizam parsellerde taban alanı oranı 0.25'ten 0.40'a çıkarıldı, yan bahçe 3 metre, arka bahçe 5 metre oldu ve 5 katın üzerindeki katlar için bahçe mesafesi artırılmayacak. Kartaltepe Mahallesi 936 ada 482, 483, 484 ve 485 parsellerde okul alanı için yer bırakıldıktan sonra 1 kat ilave edilebilecek, 869 ada 27 parsel ticaret-konut alanına, 869 ada 28 parsel akaryakıt ve servis istasyonuna, 251 ada 28 parsel belediye hizmet alanına alındı ve plana çatı dairesi ile yangın merdiveni kuralları eklendi. Karar oybirliğiyle alındı; bu bölgede bina yapacak ya da yenileyecekler artık bu yeni kurallara göre ruhsat alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Kartaltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:28d88fcab8c4",
+   "ozet": "Bakırköy'de Osmaniye Mahallesi 158 ada 1 parseldeki 2.339,75 m²'lik büyükşehir taşınmazı üzerinde bulunan Bakırköy Belediyesi Misafirhanesi, 5 yıl süreyle ücretsiz olarak Bakırköy Belediyesi'ne verildi. Bakırköy Belediyesi misafirhanenin kentsel hizmet alanında kalan 651,56 m²'lik bölümünde onarım ve restorasyon çalışmalarına başladığını bildirmişti; karar oybirliğiyle alındı. Misafirhane onarılarak Bakırköy Belediyesi hizmetinde kullanılmaya devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:06818bd53894",
+   "ozet": "Bakırköy'ün Osmaniye Mahallesi'nde, Bakırköy Belediye Binası'nın yanında yeni açılan ve İsmail Erez Bulvarı ile Çolak İbrahim Sokağı arasında kalan isimsiz yola \"İbrahim Oktugan Sokağı\" adı verildi. Yol 267 ada 134 parsel ile 267 ada 170 parsel arasında kalıyor ve karar oybirliğiyle alındı. Bu sokaktaki binalar artık bu adla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f4d8234c7742",
+   "ozet": "Osmaniye Mahallesi'nde Bakırköy 80. Yıl Engelliler Bakım Rehabilitasyon ve Aile Danışma Merkezi'nin bulunduğu 1043 ada 3 parselin 2.341 m², 267 ada 187 parselin 2.472 m², 267 ada 126 parselin 370 m²'lik kısmı ile bitişiğindeki 2.882 m²'lik tescil dışı alan, toplam 8.065 m², park ve rekreasyon alanından Sosyal Tesis Alanı'na alındı. Plan değişikliği eski binanın yıkılıp yerine engelliler için depreme dayanıklı villa tipi Yaşam Merkezleri yapılmasına imkân vermek için hazırlandı ve oybirliğiyle kabul edildi. Bu alandaki yatılı engelli bakım hizmeti yeni binalarda sürecek; bu alan park olarak kullanılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:42bbce9e975a",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde konut alanında kalan, belediyeye ait 162 ada 15 parseldeki 752,00 m²'lik hissenin yapı kayıt belgesine dayanarak satışı teklifi karara bağlanmadı; teklif yeniden incelenmesi için Emlak Şube Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Satış şimdilik yapılmıyor, mahalleye doğrudan bir etkisi yok.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b7f6e15c5aae",
+   "ozet": "Bakırköy'deki Veliefendi Hipodromu Kentsel Sit Alanı ve Etkileşim Geçiş Bölgesi için 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı, Koruma Bölge Kurulu'nun istekleri doğrultusunda yeniden düzenlenip onaylandı; buna göre Etkileşim Geçiş Alanı'ndaki konut ve diğer kullanımlar kaldırılarak alan park yapılıyor ve hipodrom için verilen E:0,15 yapılaşma hakkı yalnızca hipodromun ihtiyacı olan alanlarda kullanılabilecek. Karar oyçokluğuyla alındı, AK Parti, MHP ve BBP grupları karşı oy verdi. Osmaniye Mahallesi'ndeki hipodromun güney komşuluğundaki alanda konut yerine park yapılabilecek ve hipodrom alanında yapılaşma sınırlı kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:687f8d567242",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 9985 m² büyüklüğündeki 1066 ada 1 parsele ilişkin 1/1000 ölçekli uygulama imar planı değişikliği teklifi, Karayolları 1. Bölge Müdürlüğü parselin kamulaştırma sınırı dışında kaldığını bildirdikten sonra yeniden görüşüldü ve bölgede bölge planı çalışması yapıldığı için o kapsamda değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik parselin imar durumunda bir değişiklik yok; nasıl kullanılacağı hazırlanan bölge planıyla belli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:43d6eec51640",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 671 ada 1 parselde bulunan 376 m²'lik, Maliye Hazinesi'ne ait polis merkezi arsası, planda \"Emniyet Hizmet Alanı\"ndan en çok 4 katlı \"Resmi Kurum Alanı (Karakol Alanı)\"na alındı. Teklif Bakırköy Belediye Meclisi'nden geldiği şekliyle oybirliğiyle kabul edildi. Bu değişiklikle 4 katlı Osmaniye Polis Merkezi Amirliği binası aynı yerde yeniden yapılabilecek; yapımdan önce ayrıntılı zemin etüdü hazırlanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:870f1bf229da",
+   "ozet": "Bakırköy'ün Osmaniye Mahallesi'nde 158 ada 1 parseldeki 2 katlı, 250,00 m²'lik Bakırköy 1 No.lu Aile Sağlığı Merkezi binası, aile sağlığı merkezi olarak kullanılmak üzere İstanbul Valiliği adına İl Sağlık Müdürlüğü'ne 25 yıl süreyle bedelsiz verildi. Önceki 5 yıllık tahsis süresi dolduğu için yapılan bu karar oybirliğiyle alındı. Mahalledeki aile sağlığı merkezi aynı binada hizmet vermeye devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:896c6bf78329",
+   "ozet": "Bakırköy'de Osmaniye Mahallesi 267 ada 131 parselin kısmen 5 katlı Ticaret Alanı'na (T1), kısmen Yol Alanı'na alınmasını öneren plan teklifi, mahkeme kararı üzerine yeniden görüşüldü ve Bakırköy Belediyesi'ne geri gönderildi. Gerekçe, bölgenin planına 24.11.2022 tarih ve 1517 sayılı meclis kararıyla zaten karar verilmiş olması; karar oybirliğiyle alındı. Şu an çoğunlukla açık otopark olarak kullanılan 5987 m²'lik bu parselde şimdilik bir plan değişikliği yapılmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d672cba68731",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 9985 m² büyüklüğündeki 1066 ada 1 parselle ilgili Büyükşehir Meclisi'nin 16.09.2020 tarihli 715 sayılı kararını İstanbul 5. İdare Mahkemesi durdurmuştu; meclis bu mahkeme kararını görüştü ancak parsel Karayolları'nın kamulaştırma alanında kaldığı için konuyu Karayolları'nın güncel görüşü alınana kadar dosyayı Planlama Müdürlüğü'ne geri gönderdi. Karar oybirliğiyle alındı ve şimdilik parselin imar durumunda bir değişiklik yok, konu Karayolları'nın görüşünden sonra yeniden görüşülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4d2b62d9c641",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde 267 ada 134, 149 ve 165 parseller ile çevresi için 24.03.2022'de onaylanan imar planlarına askı süresinde yapılan itirazlar reddedildi. Planda bu alan; kaymakamlık ve emniyet hizmet alanı, cami, kreş, sosyal kültürel tesis, ticaret alanı, spor birimleri olabilecek meydan, metro istasyonu ve toplu taşıma aktarma merkezi olarak ayrılmıştı; karar oybirliğiyle alındı. Şu an açık otopark ve toplu taşıma araçlarının park yeri olarak kullanılan alan için plan aynen yürürlükte kalıyor ve burada yer altı katlı otoparklarla aktarma merkezi kurulabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0ebcdc7babc0",
+   "ozet": "Bakırköy'ün Osmaniye Mahallesi'ndeki Lalecik Sokağı ve Cici Sokağı, 208 ada 4 parselin içinde kaldıkları ve 1/1000 ölçekli imar planlarında yol olarak görünmedikleri için iptal edildi. Karar oybirliğiyle alındı. Bu iki sokak adı artık kullanılmayacak, bu adlarla kayıtlı adresi olanların adres bilgileri değişebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5f53beb5579d",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde 4 katlı Osmaniye Polis Merkezi Amirliği binasının bulunduğu 376 m² büyüklüğündeki 671 ada 1 parsel, nazım imar planında Yönetim Merkezleri Alanı'ndan Kamu Hizmet Alanı (Karakol Alanı)'na alındı ve burada en fazla 4 kat yapılabilecek. İl Emniyet Müdürlüğü'nün yeni karakol binası yapma talebi üzerine hazırlanan teklif oybirliğiyle kabul edildi. Mevcut karakol yıkılıp yerine yeni polis merkezi binası yapılabilecek; inşaattan önce ayrıntılı zemin etüdü yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:be2c0b697ab5",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde 267 ada 134, 149 ve 165 parseller ile yakın çevresi için mahkemenin önceki planı durdurması üzerine yeni 1/5000 ve 1/1000 ölçekli imar planı kabul edildi; bugün açık otopark ve toplu taşıma araçlarının park yeri olarak kullanılan alan için hazırlanan planda meydan ve ibadet alanı (cami) yer alıyor. Meydanın ve meydandan etkilenen yolun altına zemin altı katlı otopark yapılacak, birinci bodrum kat pazar alanı olarak kullanılabilecek; plan notundaki ticaret birimleri ifadesi çıkarıldı ve karar oybirliğiyle alındı. Plan yürürlüğe girince bu alanda yeni meydan, yer altı otoparkı, pazar yeri ve cami yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5fecf808486b",
+   "ozet": "Osmaniye Mahallesi'ndeki belediyeye ait 12.304,14 m² büyüklüğündeki 267 ada 134 parsel ile Kartaltepe Mahallesi'ndeki Hazine'ye ait 5.581,6 m² büyüklüğündeki 132 ada 4 parselin takasında, her biri için belirlenen 135.345.540,00 TL'lik başa baş değer kaldırıldı; takas artık kurumların birlikte yürüteceği çalışmada anlaşacakları bedeller üzerinden yapılacak. Düzeltme kararı oybirliğiyle alındı. Takas sürüyor: Osmaniye'deki parsele Kaymakamlık ve İlçe Emniyet Müdürlüğü binaları, Kartaltepe'deki parsele meydan yapılması planlanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Kartaltepe"
+    },
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d14e4ea96f0d",
+   "ozet": "Bakırköy'ün Osmaniye Mahallesi'ndeki \"Fildamı Çıkmazı Sokağı\"nın adı \"Ahmet Süleymanoğlu Sokağı\" olarak değiştirildi. Sokak aslında çıkmaz olmadığı ve adından \"Çıkmazı\" kaldırılırsa mahalledeki Fildamı Sokağı ile karışacağı için yeni ad uygun bulundu; karar oybirliğiyle alındı. Bu sokakta oturuyorsan adresin artık Ahmet Süleymanoğlu Sokağı olarak geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:68286cedf153",
+   "ozet": "Bakırköy'de Hazine'ye ait Kartaltepe Mahallesi 132 ada 4 parseldeki 5.581,6 m² taşınmaz ile Büyükşehir Belediyesi'ne ait Osmaniye Mahallesi 267 ada 134 parseldeki 12.304,14 m² taşınmaz, her biri 135.345.540,00 TL değer biçilerek birbiriyle takas edilecek. Takas, Osmaniye'deki parsele Kaymakamlık ve İlçe Emniyet Müdürlüğü binaları yapılması, Kartaltepe'deki parselin ise meydan alanı olması için yapılıyor; imar planına göre kamuya bırakılması gereken alanlar bırakılmadan uygulama yapılmayacak. Karar oybirliğiyle alındı ve Kartaltepe'de meydan, Osmaniye'de kaymakamlık ve emniyet binaları için yol açıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Kartaltepe"
+    },
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:00bebc9eea9c",
+   "ozet": "Bakırköy İDO ile Kirazlı arasındaki metro hattının revize projesine ait 1/5000 ölçekli Nazım ve 1/1000 ölçekli Uygulama İmar Planı değişikliği kabul edildi; hattın güzergâhında kısmi düzenlemeler yapıldı ve Bakırköy-Beylikdüzü metro planındaki Osmaniye İstasyonu alanı da yeniden düzenlendi. Hat Bağcılar, Güngören, Bahçelievler ve Bakırköy ilçelerinden geçiyor; Ataköy Turizm Merkezi içindeki kısımların onayı Kültür ve Turizm Bakanlığı'nda, Veliefendi Hipodromu Kentsel Sit Alanı'na giren Osmaniye İstasyonu için ise Koruma Bölge Kurulu'nun uygun görüşü gerekiyor. Karar oybirliğiyle alındı; metro hattının geçtiği yerlerdeki binalar ve parseller kamulaştırma ya da plan değişikliğinden etkilenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5ea4cdaef6d8",
+   "ozet": "Bakırköy'deki Veliefendi Hipodromu ve çevresi için 1/5000 ölçekli koruma amaçlı nazım imar planı, komisyonun değişiklikleriyle kabul edildi; plan Osmaniye Mahallesi 261 ada 1-2-3 ve 629 ada 1-2-3 parsellerdeki kentsel sit alanını, 261 ada 1 parseldeki 8 adet İtalyan Tipi Ahır ile lokal binasını ve arkeolojik kalıntı ihtimali olan güney komşu parselleri kapsıyor. Komisyon değişikliğiyle planda bir konut alanı eklendi ve bu alanda emsal 1 oldu. Karar CHP ve İYİ Parti grubunun muhalefetine karşı oyçokluğuyla alındı; hipodrom çevresinde bundan sonraki yapılaşma bu koruma planına göre yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3b92a281bba1",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 9985 m² büyüklüğündeki 1066 ada 1 parselin Ticaret ve Turistik Hizmet Alanı'na alınması teklifi, mahkemenin eski meclis kararını iptal etmesi üzerine yeniden görüşüldü ve parselin bugünkü imar planındaki Parklar ve Dinlenme Alanı durumu korundu. Ayrıca parselin 1/5000 ölçekli Nazım İmar Planı'nda da park alanına alınması için Büyükşehir Planlama Müdürlüğü'nün yeni bir plan değişikliği hazırlayıp meclise sunması kararlaştırıldı; karar oybirliğiyle alındı. Bu parsel şimdilik park alanı olarak kalıyor ve kesinleşmesi için park alanı planının ayrıca meclise gelmesi gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c93042253c40",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 267 ada 131 parselin, mahkeme kararıyla planı iptal edildikten sonra Blok Nizam 5 kat Ticaret Alanı ve Yol Alanı yapılması teklifi Büyükşehir Meclisi'nce onaylanmadı, Planlama Müdürlüğü'ne geri gönderildi. Meclis, önce parselin eski plandaki park ve yol alanı durumuna göre 1/5000 ölçekli Nazım İmar Planı değişikliğinin hazırlanmasını istedi ve karar oybirliğiyle alındı. Şu an çoğunlukla açık otopark olarak kullanılan bu parselde ticaret binası yapılması şimdilik mümkün değil.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2e23f0c00fde",
+   "ozet": "Bakırköy'de Osmaniye Mahallesi 267 ada 134-149 parseller ile 165 parselin bir kısmında Kaymakamlık ve Emniyet hizmet alanı, cami, kreş, sosyal kültürel tesis, ticaret alanı, meydan ve aktarma merkezi öngören, Kartaltepe Mahallesi 132 ada 4 parseli de Özel Proje Alanı yapan imar planı değişikliklerine 04.05.2020-04.06.2020 askı süresinde yapılan itirazlar reddedildi. Meclis, itiraz edenin kiracı olduğu ve plana itiraz hakkı bulunmadığı ibaresini ekleyerek kararı oybirliğiyle aldı. Plan aynen yürürlükte kalıyor; bugün otopark ve cumartesi pazarı olarak kullanılan alanda zemin altı otopark, kalıcı pazar alanı ve kamu binaları yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Kartaltepe"
+    },
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1eb19323beba",
+   "ozet": "Bakırköy'de Osmaniye Mahallesi 267 ada 134, 149 ve 165 parseller ile yakın çevresi ve Kartaltepe Mahallesi 132 ada 4 parsel için 1/5000 ve 1/1000 ölçekli imar planı değişikliğine ilişkin 13.02.2020 tarihli 183 sayılı meclis kararında düzeltme yapıldı: cami alanına ek alan katılarak cami alanı yeniden düzenlenecek, sosyal kültürel tesis alanına kreş eklenecek. Düzeltmeyle birlikte karar oybirliğiyle kabul edildi. Bakırköy Belediyesi hizmet binası yanındaki, bugün otopark ve toplu taşıma araçlarının park yeri olarak kullanılan alanda kaymakamlık ve ilçe emniyet binaları yapılabilecek; Özgürlük Meydanı metro istasyonunun bulunduğu eski binaların arsası meydan ve yeşil alan olarak düşünülüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Kartaltepe"
+    },
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:760db89287ec",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 267 ada 134, 149, 165 parseller ve çevresi ile Kartaltepe Mahallesi'ndeki 132 ada 4 parsel için 1/5000 ve 1/1000 ölçekli imar planı değişikliği kabul edildi; amaç, Osmaniye'de Bakırköy Belediyesi Hizmet Binası yanındaki otopark arsasına riskli yapı olduğu için boşaltılan Kaymakamlık ve İlçe Emniyet Müdürlüğü binalarının yapılabilmesi ve Kartaltepe'deki eski binaların yerinin Özgürlük Meydanı metro istasyonuyla birlikte meydan ve yeşil alan olarak düzenlenmesi. Karar oybirliğiyle alındı. Şu an açık otopark ve toplu taşıma araçları park alanı olarak kullanılan Osmaniye'deki alanın kullanımı değişebilecek, Kartaltepe'de ise yeni bir meydan ve yeşil alan açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Kartaltepe"
+    },
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cb7539ae9948",
+   "ozet": "Bakırköy İDO-Kirazlı metro hattı için 18.10.2016 tarihinde onaylanan 1/5000 ve 1/1000 ölçekli imar planı değişikliğine Bakırköy Belediyesi ve Kartaltepe Mahallesi'ndeki Aykent Sitesi'nden bir mülk sahibi itiraz etmişti; meclis bu itirazlar hakkında karar vermedi, hat yeniden düzenlendiği için itirazları Şehir Planlama Müdürlüğü'ne iletilmek üzere geri gönderdi. Karar oybirliğiyle alındı. Şimdilik planda bir değişiklik yok, itirazlar metro hattının yeni revize projesiyle birlikte ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Kartaltepe"
+    },
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a9b77cfcb76f",
+   "ozet": "Bakırköy'de adı olan ama hiçbir meclis kararında bulunamayan 380 yol adı resmi olarak kayda geçirildi; Bakırköy Belediyesi'nin önerdiği Hatmi Çiçeği ve Lilyum adları yerine, ilçede tekrar eden sokak adları Büyükşehir Harita Müdürlüğü'nün önerisiyle Osmaniye Mahallesi'nde \"Fabrikalar 1 Sokağı\", Kartaltepe Mahallesi'nde \"Yeni Yol 1 Sokağı\" ve ayrıca \"Yeşilyurt 1 Sokağı\" olarak düzenlendi. Karar oybirliğiyle alındı. Bu sokaklarda oturanların adresleri yeni adlarla güncellenebilir, ilçedeki diğer yolların adları ise aynen korunuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Kartaltepe"
+    },
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2425f4baefcd",
+   "ozet": "Bakırköy'ün Osmaniye Mahallesi'nde Aydın Yuva Sokağı'nın 100 metrelik kısmı, Baharlı Bahçe Sokağı'nın 70 metrelik kısmı ve devamındaki isimsiz 80 metrelik kısmı kapsayan yaklaşık 250 metre uzunluğunda, 15 metre genişliğindeki yola \"Leyla Gencer Sokağı\" adı verilmesi talebi, adres kayıt sistemini bozacağı gerekçesiyle reddedildi. Karar oyçokluğuyla alındı. Bu sokakların adları değişmiyor, oturanların adresleri aynı kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3de0a865d507",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde Büyükşehir Belediyesi'ne ait 12304,14 m² büyüklüğündeki 267 ada 134 parselin 9208 m²'lik kısmının Ticaret-Konut Alanı'na (Emsal:2.00, en çok 10 kat), 3136 m²'lik kısmının katlı otopark yapılacak Belediye Hizmet Alanı'na alınması teklifi onaylanmadı; teklif bölge planları kapsamında değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik parselde bir değişiklik yok; yer yürürlükteki planda açık otopark ve yol alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e779c47cdd78",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde 158 ada 4, 7, 8, 9, 10, 11, 12, 16, 18, 19, 20 parsellerde TAKS: 0.25 şartını kaldırıp 1977 planlarındaki gibi bitişik nizam 5 kat blok düzeni getiren, 14 parselde ise ayrık nizam öngören plan değişikliği teklifi onaylanmadı; teklif bölge planları kapsamında değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi. Planlama Müdürlüğü teklifin yaklaşık 8050 m² inşaat alanı ve yaklaşık 322 kişi nüfus artışı getireceğini belirtmişti; karar oybirliğiyle alındı. Bu parsellerde şimdilik yürürlükteki imar şartları geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3c013c8c6d04",
+   "ozet": "Bakırköy'de Osmaniye Mahallesi 1223 ada 6 parsel ve çevresine ait, 18.10.2016'da onaylanan imar planı değişikliğine meclis üyeleri ve Bakırköy Belediyesi'nin yaptığı itiraz reddedildi; 104.417,21 m² büyüklüğündeki parsel kısmen Ticaret Alanı (T6), kısmen Belediye Hizmet Alanı, kısmen de otopark ve sığınak olarak kullanılacak ortak alan olarak kalıyor. Komisyon itirazı plan ilke ve kararlarına aykırı buldu ve karar CHP Grubunun muhalefetiyle oy çokluğuyla alındı. Bu parselde 18.10.2016 tarihli plan değişikliği geçerliliğini koruyor ve ticaret ile belediye hizmet binaları bu plana göre yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:64d41853bbe4",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde 267 ada 157 parselin bugün pazar yeri olarak kullanılan yaklaşık 33.000 m²'lik kısmının Spor Tesisleri Alanı ve Otopark Alanı'ndan çıkarılıp Belediye Hizmet Alanı (katlı otopark, pazar yeri, cemevi hizmet yapıları) ile İdari Hizmet Alanı'na alınması teklifi bu toplantıda onaylanmadı. Meclis, ilgili kurumların görüşleri alınarak alan için önce 1/5000 ölçekli Nazım İmar Planı hazırlanması amacıyla teklifi Planlama Müdürlüğü'ne geri gönderdi; karar oybirliğiyle alındı. Şimdilik alanın plandaki durumu değişmiyor ve pazar yeri arazisi için yeni bir plan hazırlanması bekleniyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0f2ef7b7f27d",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 104.417,21 m²'lik 1223 ada 6 parselin bir kısmı ticaret alanı olarak kalırken bir kısmı İstanbul Büyükşehir Belediyesi hizmet alanına, bir kısmı da otopark ve sığınak için ortak alana alındı; parselin çevresindeki alan yol olarak ayrıldı. Toplam inşaat alanı 362.700,00 m²'yi geçmeyecek, bina yüksekliği en fazla 30,50 m olacak ve belediye hizmet alanında belediye birimleriyle birlikte dükkân gibi ticari birimler de yer alabilecek. Karar CHP Grubu'nun karşı oyuna rağmen oyçokluğuyla alındı; zemin riskleri nedeniyle yapılaşma ayrıntılı zemin etüdüne göre yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7dd0fdfb46ec",
+   "ozet": "Bakırköy'de 1223 ada 6 parselin (104.417,21 m²) bir kısmını Ticaret Alanı olarak koruyup bir kısmını Belediye Hizmet Alanı'na alan, 13.05.2016 onaylı 1/5000 ölçekli Nazım İmar Planı değişikliğine yapılan itiraz reddedildi. İtiraz edenler, planın Marmara Forum alışveriş merkezindeki kaçak yapıyı yasallaştırdığını ve kamu yararına aykırı olduğunu savunmuştu; karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Plan değişikliği olduğu gibi yürürlükte kalıyor ve parselin bir kısmı Büyükşehir Belediyesi hizmet alanı olarak kullanılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0ba2f0531189",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 1223 ada 6 parselin bir kısmı ticaret alanı olarak kalırken bir kısmı İstanbul Büyükşehir Belediyesi Hizmet Alanı'na alındı; ticaret alanı, belediye hizmet alanı ve otopark ile sığınak için ayrılan ortak alanın toplam inşaat alanı 362.700,00 m²'yi geçmeyecek, yükseklik en fazla 30,50 m olacak. Karar, CHP Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Bu parselde belediye hizmet birimleri ve ticari birimler yer alabilecek, ancak 1/1000 ölçekli uygulama imar planı yapılmadan inşaata başlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3659f95f9087",
+   "ozet": "Bakırköy'ün Osmaniye Mahallesi'ndeki 73/3 pafta, 1223 ada 6 parselin şartlı bağışıyla ilgili olarak belediye ile protokol imzalanması kabul edildi. Karar oyçokluğuyla alındı, CHP Grubu karşı oy verdi. Protokolün uygulanmasıyla bu parsel imar planındaki şartlara bağlı olarak bağış yoluyla belediyeye geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:52805e389b13",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde 1041 ada 19 ve 20 parsellerin güneyindeki imar sınırı (korunacak cephe), parsellerin güncel tapu sınırlarına uymadığı için bu sınırlara çekildi. Konut alanı ve 5 kata kadar ayrık bina yapılabilme şartları aynen korunuyor ve karar oybirliğiyle alındı. Bu iki parselin sahipleri artık güncel sınırlara göre imar işlemi yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a087f7449958",
+   "ozet": "Bakırköy Belediyesi, Osmaniye Mahallesi'ndeki 192 ada 3 ve 29 parsellerde bulunan bölge parkına çay bahçesi, büfe, lokanta, kafeterya, açık ve kapalı spor tesisleri, havuz, oyun alanları ve mescit yapılabilmesini, yapıların en fazla 2 kat olmasını öngören 15.05.2015 onaylı imar planı değişikliğine itiraz etti. Meclis, plan değişikliğinin kamu yararı taşıdığı gerekçesiyle itirazı reddetti ve karar oyçokluğuyla alındı. Bu parsellerde bölge parkı korunuyor; parktaki tesislerin ön projesini İstanbul Büyükşehir Belediyesi onaylayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1c756a1c0b2e",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 1223 ada 6 parselin bir kısmının ticaret alanı olarak korunup bir kısmının Belediye Hizmet Alanı'na alınmasını öngören 1/5000 ölçekli plan değişikliği teklifi onaylanmadı, yeniden değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik parselin imar durumunda bir değişiklik yok; 104.417,21 m² büyüklüğündeki bu alan ticaret ve açık otopark alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b41b459b60dc",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki Marmara Forum Alışveriş Merkezi'nin bulunduğu 1223 ada 6 parseldeki yapıları imar planına uydurmak için şirketlerle protokol yapılması teklifi, yeniden değerlendirilmek üzere Emlak Müdürlüğü'ne geri gönderildi. Teklife göre şirketler karşılığında B Blok'un 33.136,00 m² alanına denk gelen hisse ile 267 ada 149 parseldeki 16.073,89 m² taşınmazı İstanbul Büyükşehir Belediyesi'ne devretmeyi öneriyordu. Karar oybirliğiyle alındı; protokol şimdilik onaylanmadığı için alışveriş merkezinin durumunda bir değişiklik olmuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:735232f86bd1",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 9.985 m² büyüklüğündeki 1066 ada 1 parselin park alanından çıkarılıp Ticaret ve Hizmet Alanı'na alınması teklifi kabul edilmedi; yürürlükteki planın hükümleri korunacak. Karar oybirliğiyle alındı. Bugün araç galerisi olarak kullanılan bu parsel, imar planında Parklar ve Dinlenme Alanı olarak kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e45a503f1867",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 192 ada 3 ve 29 parsellerde bulunan Çırpıcı Bölge Parkı'nın imar planına yapılan itirazlarla ilgili 10.03.2015 tarihli 381 sayılı meclis kararında planın onay tarihi yanlışlıkla \"20.11.2014\" yazıldığı için \"21.11.2014\" olarak düzeltildi. Böylece parka mescit yapılabilmesi ve yapılaşma koşulunun TAKS 0.03, 2 kat olarak belirlenmesini içeren önceki karar bu düzeltmeyle uygulanacak; karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Bu karar parkta yeni bir değişiklik getirmiyor, yalnızca önceki kararın tarihindeki yazım hatasını düzeltiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:eeb7c2ae72b8",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 192 ada 3 ve 29 parsellerde bulunan Çırpıcı Bölge Parkı'nın imar planına yapılan itiraz kısmen kabul edildi: parkın içine park alanına ve çevresine hizmet edecek mescit yapılabilecek, yapılaşma koşulu da en fazla TAKS 0,03 ve 2 kat olarak yeniden düzenlendi. Karar CHP Grubunun muhalefetiyle oyçokluğu ile alındı. Parkın geri kalan plan hükümleri aynen korunuyor; parkta çay bahçesi, spor tesisleri ve oyun alanlarının yanında artık mescit de yer alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7ce18903daf7",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde Büyükşehir Belediyesi'ne ait 69.275,00 m² büyüklüğündeki 192 ada 3 parsel ile 48.991,33 m² büyüklüğündeki 29 parselde yer alan Bölge Parkı'na yapılaşma kuralları getirildi: parkta çay bahçesi, büfe, lokanta, kafeterya, kameriye, açık ve kapalı spor tesisleri, havuz, oyun alanları ve parka hizmet verecek idari binalar yapılabilecek. Komisyonun değişikliğiyle binalar en fazla TAKS 0.03 oranında ve 1 kat (6m) yükseklikte olabilecek; karar oybirliğiyle alındı. Böylece uzun süredir kuralları belirsiz kalan bu bölge parkının projesi onaylanıp yapımına geçilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2be8c0c072e8",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde araç galerisi olarak kullanılan 9.985 m² büyüklüğündeki 1066 ada 1 parselin Park Alanı'ndan Ticaret ve Hizmet Alanı'na alınması teklifi kabul edilmedi; parselde yürürlükteki planın park ve dinlenme alanı hükümleri korunacak. Ayrıca Emlak Yönetimi Daire Başkanlığı'nın bu alanın kamulaştırılması için çalışma başlatması kararlaştırıldı ve karar oybirliğiyle alındı. Bu parsel park alanı olarak kalıyor ve belediye tarafından kamulaştırılarak mahalleye park yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:aec472a29f61",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde araç galerisi olarak kullanılan 9.985 m² büyüklüğündeki 1066 ada 1 parselin Park Alanı'ndan Ticaret+Turistik Hizmet Alanı'na alınması teklifi hakkında karar verilmedi; teklif, Emlak Daire Başkanlığı'ndan yeniden görüş alınması için Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Parselin imar durumunda şimdilik bir değişiklik yok, teklif görüş alındıktan sonra yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8bc072419bdc",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde Büyükşehir Belediyesi'ne ait 17.246,06 m² büyüklüğündeki 192 ada 30 parselin Bölge Parkı Alanı'na alındığı 12.07.2013 onaylı imar planına Bakırköy Belediyesi'nin yaptığı itiraz reddedildi. Meclis, parselin Büyükşehir Belediyesi'ne ait olduğunu ve park yapılmasının kamu yararı taşıdığını belirterek kararı oybirliğiyle aldı. Bu arazi bölge parkı olarak kalıyor, üzerine bina yapılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:282f0b00419a",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde 1066 ada 1 parselin, şu an araç galerisi olarak kullanılan 9.985 m²'lik arazinin, planda Park Alanı'ndan Ticaret ve Turistik Hizmet Alanı'na alınması teklifi bu toplantıda karara bağlanmadı. Teklif, Yeşil Alan ve Tesisler Yapım Müdürlüğü'nce çevresiyle birlikte yeniden değerlendirilmesi ve parselin geçmişi hakkında Bakırköy Belediyesi'nden bilgi alınması için Planlama Müdürlüğü'ne geri gönderildi; karar oybirliğiyle alındı. Şimdilik parselin planındaki durumu değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c517865528db",
+   "ozet": "Bakırköy'de Maliye Hazinesi'ne ait 376 m²'lik 62 pafta, 671 ada, 1 parsel, İstanbul Valiliği İl Emniyet Müdürlüğü'nün isteğiyle imar planında Karakol Alanı'ndan Emniyet Hizmet Alanı'na alındı; yapılaşma şartları değişmiyor. Karar oybirliğiyle alındı. Bu parselde karakol yerine genel olarak emniyet hizmeti binası yapılabilecek, mahalleliden yapılması gereken bir şey yok.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Kartaltepe"
+    },
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e1dd05322e09",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde Botanik parkı olarak açılan 1043 ada 3 parsel ile 267 ada eski 143 yeni 157 parselin bir kısmı ve kadastral yolun bir kısmının Parklar ve Dinlenme Alanı'ndan Park Alanı ve Rekreasyon Tesisleri Alanı'na alınması teklifi, plan bütünlüğünü bozduğu ve plan ilkelerine aykırı olduğu gerekçesiyle reddedildi. Karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Alan park ve dinlenme alanı olarak kalıyor; lokanta, çay bahçesi gibi rekreasyon yapılarına plan değişikliğiyle izin verilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:751a08ab6bb2",
+   "ozet": "Bakırköy'ün Osmaniye Mahallesi'ndeki 192 ada 30 parsel (eski 26 parselin bir kısmı), mahkeme önceki turizm ve ticaret planını iptal ettiği için plansız kalmıştı; Büyükşehir Belediyesi'ne ait bu 17.246,06 m²'lik arazi 1/5000 ve 1/1000 ölçekli planlarda Bölge Parkı Alanı'na alındı. Karar oybirliğiyle kabul edildi. Bu arazide otel ya da dükkân yerine mahalleye büyük bir park yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:962a427b5d5a",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 1066 ada 1 parselin (9985 m², bugün araç galerisi olarak kullanılan bina) Ticaret+Turistik Hizmet Alanı olarak düzenlenmesini öngören uygulama imar planı değişikliği teklifi karara bağlanmadı; Ulaşım Planlama Müdürlüğü ve Emlak Yönetimi Daire Başkanlığı'nın görüşü alınmak üzere Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Bu parselin imar durumunda şimdilik bir değişiklik yok, teklif kurum görüşleri geldikten sonra yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6ce81859ea7b",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde 267 ada 157 (eski 143) parselin, yaklaşık 16 yıldır cumartesi günleri pazar yeri olarak kullanılan kısmının Kapalı ve Açık Semt Spor Alanı'ndan Belediye Hizmet Alanı'na (Pazar Yeri) alınması teklifi kabul edilmedi; mevcut 1/5000 ölçekli plan aynen korundu. Karar oybirliğiyle alındı. Bu alan planda spor alanı olarak kalmaya devam ediyor, pazar yeri için plan değişikliği yapılmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7d078ce8f7a5",
+   "ozet": "Bakırköy Osmaniye Mahallesi 267 ada 134 parselin Açık Otopark Alanı'ndan T6 simgeli E:2.00 Hmax:30,50 m yapılanma şartlarında Ticaret Alanı'na alınması teklifi, Hukuk Müşavirliği görüşüne ve Planlama Müdürlüğü değerlendirmesine aykırı bulunduğu için reddedildi. Karar oybirliğiyle alındı. Parsel açık otopark alanı olarak kalıyor, buraya ticaret binası yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b167e08cb451",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde 13.900 m² büyüklüğündeki 267 ada 134 parselin Açık Otopark Alanı'ndan E:2.00 Hmax:30,50 m yapılanma şartlarında T6 Ticaret Alanı'na alınması teklifi reddedildi. Meclis, otopark alanının kaldırılmasının Adliye Binası dahil bölgenin otopark ihtiyacını artıracağı, yapı yoğunluğunu artırıp plan bütünlüğünü bozacağı gerekçesiyle kararı oybirliğiyle verdi. Parsel açık otopark alanı olarak kalıyor ve bölgede otopark olarak kullanılmaya devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:43e91134540e",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde 1043 ada 3 parsel, 267 ada eski 143 yeni 157 parselin bir kısmı ve aradaki kadastral yolun Parklar ve Dinlenme Alanı'ndan \"Park Alanı ve Rekreasyon Tesisleri Alanı\"na alınması teklifi kabul edilmedi; önce 1/5000 ölçekli planda değerlendirilmesi gerektiği için mevcut 1/1000 ölçekli plan korunuyor. Karar oybirliğiyle alındı. Bu alan park olarak kalıyor, şimdilik lokanta, çay bahçesi gibi ek rekreasyon yapıları yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:61ef48050bbc",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde Bakırköy Metro İstasyonu'nun bulunduğu 267 ada 142, 149, 150 parseller ile 143 (yeni 157) parselin bir kısmına ait 29.11.2010 onaylı imar planı değişikliğine Bakırköy Belediyesi ve bir mülk sahibinin yaptığı itirazlar, bu planlar İstanbul 10. İdare Mahkemesi kararıyla zaten iptal edildiği için incelenmeden Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı ve bugün için mahallede bir değişiklik getirmiyor; büyükşehir belediyesi bu alan için yeni bir plan hazırlamaya başladı.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0b6d3498c1bf",
+   "ozet": "Bakırköy'ün Osmaniye Mahallesi'ndeki 267 ada E:143, Y:157 parselde Cumartesi Halk Pazarı'nın kurulduğu kısmın Spor Tesisleri Alanı'ndan Belediye Hizmet Alanı'na alınması teklifi kabul edilmedi; önce 1/5000 ölçekli planda güncel kurum görüşleriyle ele alınması gerektiği için yürürlükteki 1/1000 ölçekli plan korundu. Karar oybirliğiyle alındı. Pazar yerinin bulunduğu alan şimdilik planda spor tesisi alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ca53077cb55e",
+   "ozet": "Bakırköy Osmaniye Mahallesi 71 pafta 192 ada 4 parselin 323 m²'lik kısmı, Bölge Parkı'ndan çıkarılarak 7.30 x 6.50 m ebatlarında trafo alanına alındı ve trafoya Çırpıcı Yolu'ndan bağlantı için geçiş hakkı ayrıldı. Plan değişikliği oybirliğiyle kabul edildi. Bu parsele Boğaziçi Elektrik Dağıtım A.Ş. tarafından Osmaniye ve çevresinin artan elektrik ihtiyacı için bir trafo merkezi kurulabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:68679b4b6ade",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde 183 ada 1 parsel ile 11 parselin bir kısmının Park ve Dinlenme Alanı'ndan Katlı Otopark Alanı'na alınması teklifi, plan bütünlüğünü bozduğu gerekçesiyle reddedildi. Komisyon raporu meclisçe oybirliğiyle kabul edildi. Bu alan park ve dinlenme alanı olarak kalıyor, buraya katlı otopark yapılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:27743555c32f",
+   "ozet": "Bakırköy'ün Kartaltepe Mahallesi'nde 842 adanın kuzeyindeki tescil dışı alanın üstünde oyun alanı korunarak altına katlı otopark yapılması için hazırlanan nazım ve uygulama imar planı değişikliği teklifi, İmar ve Bayındırlık Komisyonu uygun görmediği için kabul edilmedi. Komisyon raporu meclisçe oybirliğiyle kabul edildi. Bu alan şimdilik planda oyun alanı olarak kalıyor ve altına otopark yapılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Kartaltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:31c29c9df43a",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde Bakırköy Metro İstasyonu'nun bulunduğu 267 ada 142, 149, 150 parseller ile 143 parselin bir kısmına ilişkin 29.11.2010 onaylı imar planı değişikliğine Bakırköy Belediyesi ve 149 parselin sahibi itiraz etti; Bakırköy Belediyesi 142 parsele belediye hizmet binası yapılmasını, 149 parsel sahibi ise parselin 2,50 emsalle ticaret alanına alınmasını istedi. Meclis itirazlar hakkında karar vermedi, dosyayı Emlak Yönetimi Daire Başkanlığı'nın görüşü alındıktan sonra yeniden değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderdi ve bu karar oybirliğiyle alındı. Şimdilik bu parsellerde planda bir değişiklik yok.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:deb661441eca",
+   "ozet": "Bakırköy Osmaniye Mahallesi'ndeki 13.900 m²'lik 267 ada 134 parselin Açık Otopark Alanı'ndan E:2.00, Hmax=30.50 m yapılaşma şartlı T6 Ticaret Alanı'na alınması teklifi karara bağlanmadı; teklif Emlak Daire Başkanlığı'nca yeniden değerlendirilmek üzere müdürlüğüne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik parselin plandaki durumu değişmiyor ve yer açık otopark alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:98bc2aa3d0a1",
+   "ozet": "Belediyeye ait ekli listedeki taşınmazların satışı, takası, tahsisi, tahsis şeklinin değiştirilmesi veya kaldırılması onaylandı; listede 4. sırada bulunan Bağcılar Barbaros Mahallesi'ndeki taşınmazın satışı oyçokluğuyla, diğer maddeler oybirliğiyle kabul edildi. Bakırköy Osmaniye Mahallesi 71 pafta 192 ada 29-30 parseldeki 48.991,33 m2-17.246,06 m2 alanlı taşınmaz, Üsküdar Çengelköy Mahallesi 195 pafta 918 ada 2 parseldeki 7.349,00 m2 alanlı taşınmaz ve 11. sıradaki taşınmaz hakkında karar verilmedi, dosyaları yeniden incelenmek üzere Emlak Müdürlüğü'ne geri gönderildi. Barbaros Mahallesi'ndeki belediye taşınmazı satılabilecek, Osmaniye ve Çengelköy'deki taşınmazlar ise şimdilik belediyede kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:376a3790525f",
+   "ozet": "Bahçelievler Osmaniye Mahallesi'nde 72/21 pafta, 1062 ada, 8 parseldeki 3846 m² büyüklüğündeki boş arsa için mahkeme eski planı iptal ettiğinden yeni 1/5000 ölçekli Nazım İmar Planı yapıldı ve parsel, 24.05.1978 onaylı eski mevzi imar planı kurallarının geçerli olduğu Mevzii İmar Planı Korunacak Alan'a alındı. Karar, İstanbul 6. İdare Mahkemesi kararı doğrultusunda oybirliğiyle alındı ve parselin bir kısmını park alanı yapan önceki plan bu parselde artık geçerli olmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f92e3842e80d",
+   "ozet": "Bakırköy Osmaniye Mahallesi'nde 267 ada 142, 149 ve 150 parsellerin tamamı ile 143 parselin bir kısmındaki İncirli Transfer Merkezi alanı, 2023 yılını esas alan transfer merkezleri çalışmalarında yer almadığı için plandan kaldırıldı. Alan eski planlardaki gibi Aktarma Merkezi, Park Alanı ve raylı sistem güzergâhı düzenine döndürüldü ve karar oybirliğiyle alındı. Üzerinde Bakırköy Metro İstasyonu bulunan bu boş alanda transfer merkezi yapılmayacak, parkta zemin altı otopark yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bakırköy",
+     "mahalle": "Osmaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:428b66af8eab",
+   "ozet": "Bahçelievler İlçesi Osmaniye Mahallesi'ndeki 70 pafta, 222 ada, 28 parsel, mahkeme önceki planı iptal ettiği için plansız kalmıştı; meclis bu 5411 m² büyüklüğündeki boş vakıf arazisini, teklifteki kısmen ticaret ve hizmet alanı yerine tamamen yeşil alan olarak planladı. Komisyon raporu oybirliğiyle kabul edildi. Bu parsele ticaret binası yerine park, çocuk bahçesi ve oyun alanı gibi yeşil alan düzenlemesi yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

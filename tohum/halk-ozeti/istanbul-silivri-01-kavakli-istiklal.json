@@ -1,0 +1,25 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:66874c7e60b9",
+   "ozet": "Silivri'de imar planında yol olarak görünen isimsiz yollara ad verildi: Büyük Kılıçlı Mahallesi'nde 6286 ada 5 parselden 6286 ada 2 parselin önüne uzanan yol Meteler Sokağı, 6287 ada 9 parsel ile 6286 ada 1 parsel arasındaki yol Binbirçiçek Sokağı; Kavaklı İstiklal Mahallesi'nde 71 ada 2 parselden 71 ada 10 parselin önüne uzanan yol Loşbahçe Sokağı; Gümüşyaka Mahallesi'nde 7836 ada 12 parselden 7836 ada 7 parselin önüne uzanan yol Kızılağaç Sokağı oldu. Karar oybirliğiyle alındı. Bu yollardaki binalar artık bu sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Büyük Kılıçlı"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Gümüşyaka"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Kavaklı İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

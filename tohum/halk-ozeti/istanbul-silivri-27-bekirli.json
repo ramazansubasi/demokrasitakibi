@@ -1,0 +1,43 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:a6e082988a5a",
+   "ozet": "Silivri'de Bekirli Mahallesi 109 ada 1 parselin önünden geçen isimsiz sokağa \"Çamözü Sokağı\" adı verildi, Alipaşa Mahallesi'ndeki \"TPAO Tesisleri Sokağı\"nın adı \"BOTAŞ Sokağı\" olarak değiştirildi; Balaban Mahallesi 320 parselin önündeki yol zaten \"341. Sokak\" adını taşıdığı için \"Buseli Sokağı\" önerisi uygun görülmedi. Bu sokaklardaki binalar yeni adlarla adres alacak ve karar oybirliğiyle kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Alipaşa"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Bekirli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:15266f95a279",
+   "ozet": "Silivri'de Bekirli Mahallesi'nde 31 parseli Çatalca Caddesi'ne bağlayan isimsiz çıkmaz yola \"Meşe Palamudu Çıkmazı Sokağı\", Kavaklı Mahallesi'nde 274 ada ile 2831 parsel arasındaki isimsiz yola \"Kurbancılar Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yollardaki binalar artık bu adlarla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Bekirli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:34de8c15f09a",
+   "ozet": "Silivri'deki Bekirli Mahallesi'nin yerleşik alanı için hazırlanan 1/1000 ölçekli Uygulama İmar Planı, düzeltmeler yapılması şartıyla onaylandı: dere kenarındaki yapı yaklaşma sınırları İSKİ görüşüne göre plana işlenecek, 485 parselin yapılaşma koşulları üst plana göre düzeltilecek ve E:0.05 değerli konut alanlarında en küçük parsel bölme büyüklüğü 3000 m², E:0.10 değerli konut alanlarında 2.000 m² olacak. Pazar alanlarının satılamayacağı ve Günübirlik Turizm ve Rekreasyon Alanı'nda toplam inşaat alanının 250 m² ile sınırlı olduğu plan notlarına eklenecek; karar oybirliğiyle alındı. Bekirli'de arsası olanlar parsellerini bölerken ve bina yaparken bu yeni kurallara uymak zorunda olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Bekirli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:3015482699b1",
+   "ozet": "Beyoğlu Kentsel Sit Alanı imar planına yapılan itirazlardan meclisin 24.10.2013 tarih ve 1995 sayılı kararıyla kabul edilenler, Danıştay 6. Dairesi'nin kararıyla plan yeniden yürürlüğe girdiği için uygulamaya konacak: Kılıçalipaşa Mahallesi'nde 51 ada 86 parsel ile 52 ada 8 ve 10 parsellerdeki park alanları kaldırılıp yeniden düzenleniyor, Müeyyetzade Mahallesi'nde 148 ada 58 ve 63 parseller yeniden düzenleniyor. Ömer Avni Mahallesi'nde Hacı İzzet Paşa Yokuşu, Molla Bayırı, Muhtar Leyla Ildır, Rıza Bey ve Sulak Çeşme sokakları, Tomtom Mahallesi'nde Nur-ı Ziya Sokağı, Firuzağa Mahallesi'nde Çukurcuma Caddesi, Kılıçalipaşa Mahallesi'nde Batarya Sokak ile Tüfekçi Salih Sokağı servis yolu oluyor, Cihangir Caddesi'nin plandaki çizimi düzeltiliyor. Karar CHP Grubu'nun karşı oyuyla oyçokluğuyla alındı ve bu sokaklarda, parsellerde oturanlar için yeni düzenleme plan dağıtıldıktan sonra geçerli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Firuzağa"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Kılıçali Paşa"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Müeyyetzade"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Tomtom"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Ömer Avni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b0dda2cf4ab6",
+   "ozet": "21.12.2010 onaylı Beyoğlu Kentsel Sit Alanı Koruma Amaçlı Uygulama İmar Planı'na yapılan itirazlar doğrultusunda hazırlanan değişiklikler onaylandı; değişiklikler Kılıçalipaşa Mahallesi 51 ada ve 52 ada, Müeyyetzade Mahallesi 148 ada 58 ve 63 parseller ile Hacı İzzetpaşa Yokuşu, Çukurcuma Caddesi, Cihangir Caddesi, Mumhane Caddesi, Kemankeş Caddesi, Türkgücü Caddesi ve Perşembe Pazarı Caddesi gibi sokak ve caddeleri kapsıyor. Değişiklikleri İstanbul II Numaralı Kültür Varlıklarını Koruma Bölge Kurulu uygun bulmuştu ve meclis kararı CHP Grubunun muhalefetiyle oyçokluğuyla aldı. Bu parsellerde ve sokaklarda koruma planındaki düzenlemeler itirazlara göre güncellenmiş haliyle uygulanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Müeyyetzade"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

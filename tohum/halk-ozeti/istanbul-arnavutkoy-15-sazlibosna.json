@@ -1,0 +1,21 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:7c4060085e93",
+   "ozet": "Arnavutköy'de Hadımköy Merkez Bölgesi için 1/5000 ölçekli Nazım İmar Planı kabul edildi; Sazlıbosna Mahallesi 1 pafta 2, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18 ve 19 numaralı parsellerde 43,05 ha'lık alanda istenen Hadımköy Lojistik Merkezi ise onaylanmadı ve bu alan Tarımsal Niteliği Korunacak Alan olarak kaldı. Planda 500 kişi/ha yoğunluk verilen konut alanları 600 kişi/ha'ya çıkarıldı ve bu alanlarda en fazla 5 kat yapı yapılabilecek; karar oybirliğiyle alındı. Hadımköy'de konut alanlarında daha yoğun yapılaşma mümkün olurken Sazlıbosna'daki bu parsellere lojistik depo yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Sazlıbosna"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

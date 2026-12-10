@@ -1,0 +1,698 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:263540a5ad6e",
+   "ozet": "Avcılar'da D-100 Karayolu üzerindeki İGS Durağı yaya üst geçidinin engelli erişimine uygun hale getirilmesi için imar planı değiştirildi; Üniversite Mahallesi'ndeki 18982 ve 18983 parseller ile Cihangir Mahallesi'ndeki 19043 ve 19044 parsellerin üst geçide denk gelen kısımları kaldırıma katıldı ve asansör yapılacak alan plana işlendi. Karar oybirliğiyle alındı. Üst geçit engelliler için kullanılabilir hale gelecek; 19043 ve 19044 parsellerin sahiplerinden asansör ve mevcut üst geçidin kapladığı alanlar için kamulaştırma yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Üniversite"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-avcilar:f6909cee995a",
+   "ozet": "Ambarlı, Denizköşkler, Merkez ve Cihangir mahallelerindeki birden fazla parsele ilişkin 1/1000 ölçekli uygulama imar planı değişikliği, Hukuk ve İmar komisyonlarının ortak raporu doğrultusunda kabul edildi. Karar metninde hangi parsellerde neyin değiştiği yazmıyor; oylama sonucu da metinde okunaksız olduğundan oybirliği mi oy çokluğu mu olduğu net değil. Bu mahallelerde mülkün varsa, parselinde neyin değiştiğini belediyenin Plan ve Proje Müdürlüğü'nden öğrenebilirsin.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Ambarlı"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-avcilar:d64042b40527",
+   "ozet": "Ambarlı, Denizköşkler, Merkez ve Cihangir mahallelerindeki parsellere ilişkin 1/1000 ölçekli uygulama imar planı değişikliği teklifi bu toplantıda karara bağlanmadı; Hukuk ve İmar komisyonlarında görüşülmeye devam edilmesi oybirliğiyle kabul edildi. Bu karar mahalleyi şimdilik doğrudan etkilemiyor, plan değişikliği komisyon çalışması bitince yeniden meclise gelecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-avcilar:16268e8e66fc",
+   "ozet": "Ambarlı, Denizköşkler, Merkez ve Cihangir mahallelerindeki parsellere ilişkin 1/1000 ölçekli uygulama imar planı değişikliği teklifi hakkında karar verilmedi; Hukuk ve İmar komisyonlarının teklifi incelemeye devam etmesi oybirliğiyle kabul edildi. Bu karar mahallede şimdilik bir değişiklik yaratmıyor, imar planında değişiklik olup olmayacağı ilerideki meclis toplantılarında belli olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-avcilar:1ced6eb37cd2",
+   "ozet": "Ambarlı, Denizköşkler, Merkez ve Cihangir mahallelerindeki parsellere ilişkin uygulama imar planı değişikliği teklifi bu toplantıda karara bağlanmadı; Hukuk ve İmar komisyonlarının önerisiyle teklifin görüşülmeye devam edilmesi oybirliğiyle kabul edildi. Bu karar şimdilik plan üzerinde hiçbir şeyi değiştirmiyor ve mahalleyi doğrudan etkilemiyor; değişiklik ileriki bir toplantıda yeniden ele alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-avcilar:2cadeba179de",
+   "ozet": "Merkez, Ambarlı, Denizköşkler ve Cihangir mahallelerinde imarlı alanda kalan konut, konut+ticaret ve ticaret+hizmet alanlarına ait UİP-341088595 numaralı imar planı notu değişikliğine 28/07/2025 ile 30/07/2025 tarihli dilekçelerle yapılan itirazlar reddedildi. Karar oybirliğiyle alındı. Bu mahallelerde plan notu değişikliği itiraz edilen haliyle geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Ambarlı"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a1f73cecf833",
+   "ozet": "Avcılar'da Ambarlı, Denizköşkler, Merkez, Cihangir, Gümüşpala, Üniversite, Mustafa Kemal Paşa, Firuzköy ve Yeşilkent mahallelerinin uygulama imar planlarına, çatı katlarının yapımı ve kullanımına ilişkin yeni plan notları eklenmesi teklifi, ilçeden geldiği şekliyle kabul edildi. Büyükşehir Belediye Meclisi kararı oybirliğiyle verdi. Bu mahallelerde yeni yapılacak ya da yenilenecek binaların çatı katları artık bu yeni kurallara göre yapılacak; Avrupa Yakası Rezerv Yapı Alanı'nda kalan yerlerde ise yetki Çevre, Şehircilik ve İklim Değişikliği Bakanlığı'nda.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Ambarlı"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Firuzköy"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Gümüşpala"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Yeşilkent"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Üniversite"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:db2939868acb",
+   "ozet": "Avcılar'ın Ambarlı Mahallesi'ndeki 448,49 m²'lik 6513 parselde bina yüksekliği 4 kattan 5 kata çıkarıldı ve parselin kuzeyindeki 6.00 m genişliğindeki yolun bir kısmı parsele katılarak konut alanına alındı. Planlama birimi değişikliğin nüfus ve inşaat alanını artıracağı uyarısında bulunsa da Büyükşehir Belediye Meclisi, komisyonun kazanılmış hakları koruma gerekçesiyle verdiği olumlu raporu oybirliğiyle kabul etti. Riskli yapı kaydı olan ve boş durumdaki bu parsele 5 katlı konut yapılabilecek; komşu yolun bir kısmı daralacak.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Ambarlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:21f401071781",
+   "ozet": "Avcılar'ın Merkez, Ambarlı, Denizköşkler ve Cihangir mahallelerinde depreme dayanıksız binaların yenilenmesini hızlandırmak için 1/1000 ölçekli uygulama imar planının notları, komisyonun yaptığı düzeltmelerle onaylandı. Parselleri birleştirenlere birleşen alanın büyüklüğüne göre %10 ile %35 arasında ek inşaat alanı ve en fazla 2 kat ilave hakkı veriliyor; kooperatif parsellerinde ve birden fazla bina bulunan parsellerde binaların bir kısmı yıkılıp yeniden yapılırsa %10 artış uygulanacak. Karar oybirliğiyle alındı; bu mahallelerde komşularla parsel birleştirerek kentsel dönüşüme girenler daha fazla inşaat hakkı alabilecek, ancak birleşmede otopark ihtiyacını parselde karşılamak zorunlu olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Ambarlı"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:35a81c8c9a97",
+   "ozet": "Avcılar'ın Üniversite, Gümüşpala ve Mustafa Kemal Paşa mahallelerinde konut, konut+ticaret ve ticaret+hizmet alanlarında, 6306 sayılı kentsel dönüşüm yasası kapsamında komşu parsellerin birleştirilmesi halinde inşaat alanını kademeli artıran plan notu değişikliği, Büyükşehir İmar ve Bayındırlık Komisyonu'nun düzeltmeleriyle kabul edildi. Düzeltmelerle çatı arası piyesi alanı normal kat alanının %30'u olarak sınırlandı, birleştirmede en az 3 parsel şartı getirildi ve kooperatif parsellerinde binaların bir kısmı yıkılıp yeniden yapılırsa inşaat alanı %10 artırılabilecek; karar oybirliğiyle alındı. Bu mahallelerde eski ve depreme dayanıksız binada oturuyorsan, komşu parsellerle birlikte dönüşüme girerek daha fazla inşaat hakkı kazanabilirsin; birleşen parsellerde uygulama avan projeye göre yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Gümüşpala"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Üniversite"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7b8e1e305a34",
+   "ozet": "Avcılar'ın Merkez, Ambarlı, Denizköşkler ve Cihangir mahallelerinde parsellerin birleştirilerek depreme dayanıklı yeniden yapılmasını teşvik eden 21.10.2024 onaylı plan notlarına gelen itirazlardan bir kısmı kabul edildi: 1999 depremi nedeniyle binası yıkılmış parseller de boş arsa sınırlamasından muaf tutulacak, kooperatif parsellerinde %10 artış ve en fazla 2 kat ilavesi kazanılmış haklara göre yapılan uygulamalara da tanınacak. İnşaat alanını artırma, en küçük parsel büyüklüğünü düşürme gibi diğer tüm itirazlar reddedildi ve karar oybirliğiyle alındı. Bu mahallelerde parselini komşu parsellerle birleştirip binasını yenilemek isteyenler değişen kurallara göre artıştan yararlanabilecek, ancak 500 m² altındaki tek parsellere artış verilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Ambarlı"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-avcilar:cb1711fe554f",
+   "ozet": "Denizköşkler Mahallesi'nde Ahmet Kaya Caddesi ile Fikret Sokak üzerinde Pazar günleri kurulan semt pazarı, Denizköşkler Caddesi üzerindeki 0 ada 4066 parseldeki 4868 m²'lik alana taşınıyor. Karar, mahkeme ve Danıştay kararlarına dayanarak oybirliğiyle alındı. Pazar yine Pazar günleri kurulacak; alışverişini bu pazardan yapıyorsan artık Denizköşkler Caddesi'ndeki yeni alana gitmelisin.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-avcilar:44fc4e8fc971",
+   "ozet": "Avcılar'da E-5'in güneyinde kalan Merkez, Ambarlı, Denizköşkler ve Cihangir mahallelerini kapsayan 1/1000 ölçekli uygulama imar planının plan notlarında değişiklik yapıldı. Değişiklik, Hukuk ve İmar komisyonlarının ortak raporuyla bazı düzeltmeler yapılarak oybirliğiyle kabul edildi. Bu dört mahallede yeni yapılacak binalar ve inşaat izinleri değişen plan notlarına göre verilecek; değişikliğin içeriği karar metninde yer almıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Ambarlı"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:28e9ee0f445f",
+   "ozet": "Avcılar'ın Denizköşkler Mahallesi'ndeki G21A05B pafta 21782 parsel, 6 kat yapılaşma şartındaki Ticaret Alanı'ndan Özel Sağlık Alanı'na alındı; burada en çok 6 katlı özel sağlık tesisi yapılabilecek. 729.85 m2 büyüklüğündeki parselde bugün özel eğitim kurumuna ait bir bina bulunuyor ve karar Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu parselde ticaret ve konut yerine bölgeye hizmet verecek özel bir sağlık tesisi kurulabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:20d518f76a43",
+   "ozet": "Avcılar'da Merkez ve Ambarlı mahallelerinde, Marmara Caddesi'nin devamındaki meydan ile çevresindeki dağınık parçalar halindeki park ve belediye hizmet alanlarını birleştiren nazım ve uygulama imar planı değişikliği kabul edildi; alan meydan, park, yol ve belediye hizmet alanı olarak düzenlendi. Değişiklik eski belediye binasının bulunduğu alanı, Barış Manço Kültür Merkezi'ni, İSKİ tahsilat binasını ve Avcılar Merkez, Atatürk ve Halide Edip Adıvar parklarının bulunduğu bölgeyi kapsıyor; karar oybirliğiyle alındı. Bu alan halkın toplanma, dinlenme ve alışveriş için kullanabileceği bütünlüklü bir meydan olarak yeniden düzenlenebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Ambarlı"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5ac2734b2881",
+   "ozet": "Avcılar'da Merkez, Ambarlı, Denizköşkler ve Cihangir mahallelerinde, D-100 Karayolu'nun güneyinde kalan konut ve Tali İş Merkezi Alanları için 1/5000 ölçekli nazım imar planına deprem riskine karşı kentsel dönüşümü kolaylaştıracak yeni plan notları eklendi. Çalışma başta Ambarlı Mahallesi'ndeki 19 hektarlık alan için başlatılmış, Avcılar Belediyesi'nin isteğiyle sınır genişletilmişti ve karar oybirliğiyle alındı. Bu mahallelerde binasını yenilemek isteyenler için dönüşüm kuralları değişecek.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Ambarlı"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-avcilar:81025e17a05e",
+   "ozet": "Denizköşkler Mahallesi'nde, tapuda Ambarlı-Çekmece Yolu mevkiinde görünen 15937 parselin yola bırakılan 17.76 m² büyüklüğündeki kısmında İSKİ lehine olan kalıcı kullanım hakkının sürmesine karar verildi. Bu alan yol olarak tescil edilip belediyenin mülkiyetine geçecek ve karar oybirliğiyle alındı. Yolun bu kısmında İSKİ'nin altyapı hakları korunacak; mahalleliden bir işlem beklenmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-avcilar:356f7ba2c8ff",
+   "ozet": "Denizköşkler Mahallesi 13-22 pafta 21782 parsel için Plan ve Proje Müdürlüğü'nün hazırladığı 1/1000 ölçekli uygulama imar planı değişikliği, İmar Komisyonu raporu doğrultusunda kabul edildi. Karar oybirliğiyle alındı. Metinde değişikliğin içeriği yazmadığı için bu parselde neyin değiştiğini öğrenmek istiyorsan belediyenin Plan ve Proje Müdürlüğü'ne başvurabilirsin.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:47a766b03d63",
+   "ozet": "Avcılar'ın Denizköşkler Mahallesi'nde, üzerinde Fen Bilimleri Kolejine ait bina bulunan 729.85 m² büyüklüğündeki 21782 parselin ticaret ve konut alanındaki kısmı, en çok 6 kat yapılaşma koşuluyla Özel Sağlık Alanı'na alındı; yol alanında kalan kısmı korundu. Meclis, zeminde bütün cephelerden 3 metre yaklaşma mesafesini öngören maddeyi çıkararak ve mevcut toplam inşaat alanının aşılamayacağı kuralını ekleyerek teklifi değiştirilmiş haliyle oybirliğiyle kabul etti. Bu parsele özel sağlık tesisi yapılabilecek, ancak uygulama için 1/1000 ölçekli uygulama imar planının onaylanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-avcilar:4b39942fdf2e",
+   "ozet": "Denizköşkler Mahallesi 22-24 pafta 12804 parselin yanındaki 16.00 m² boşluk, trafo kurulması için Türkiye Elektrik Dağıtım A.Ş. (TEDAŞ) adına 25 yıllığına, toplam 1.024.520,00 TL bedelle ayrıldı. Yıllık bedel 40.980,80 TL olarak belirlendi ve karar oy birliğiyle alındı. Bu alana gerekli güvenlik önlemleri alınması şartıyla trafo kurulacak; bu da çevredeki elektrik dağıtımına hizmet edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4345db81ddfe",
+   "ozet": "Avcılar Ambarlı Mahallesi'ndeki 314 m²'lik 11561 parselde, kısmen 6 m genişliğinde yol alanında kalan 5 katlı binanın bulunduğu alan için 13x10 m ebatlarında blok işlenerek ön bahçe mesafesi 4 m, arka bahçe mesafesi 3 m olacak şekilde konut alanı düzenlendi, 6 m'lik yol alanı ise korundu. Ulaşım Planlama Müdürlüğü olumsuz görüş verse de İmar ve Bayındırlık ile Kentsel Yenileme komisyonlarının olumlu raporu oybirliğiyle kabul edildi. Parselde yapılabilecek taban alanı yaklaşık 48 m²'den yaklaşık 130 m²'ye çıkıyor ve bu artış için değer artış payı yönetmeliğine göre değerlendirme yapılması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Ambarlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-avcilar:29c0a0a23e1a",
+   "ozet": "Denizköşkler Mahallesi'nde Pazar günleri Ahmet Kaya Caddesi ve Fikret Sokak üzerinde kurulan pazar, caddeyi trafiğe kapattığı ve ambulans ile itfaiyenin girişini engellediği için mahkeme kararıyla başka bir yere taşınacak. Pazarın yeni yerini belirlemek için bir Pazar Yeri Kuruluş Komisyonu kurulmasına oybirliğiyle karar verildi. Pazar şimdilik taşınmadı; yeni yer bu komisyonun incelemesinden sonra belli olacak, Ahmet Kaya Caddesi ve Fikret Sokak'ta oturanlar ile pazara gidenler bu kararı takip etmeli.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b2a10a6c3dca",
+   "ozet": "Avcılar'da Merkez, Ambarlı, Cihangir ve Denizköşkler mahallelerini kapsayan UİP-4637,6 numaralı plan değişikliğinde, daha önce iptal edilen bina yüksekliği notu yeniden düzenlendi: planda Yençok 15.50 yazan yerlerde binalar en çok 5 kat ve 16.75 m, Yençok 18.50 yazan yerlerde en çok 6 kat ve 20 m olabilecek. Avcılar Belediyesi'nin itirazı üzerine alınan karar oybirliğiyle kabul edildi. Bu mahallelerde binasını yıkıp yeniden yapacak olanlar artık bu kat ve metre sınırlarına göre ruhsat alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Ambarlı"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:db24c5b8bc49",
+   "ozet": "Avcılar'ın Denizköşkler Mahallesi'nde Kazak Sokağı'nın 10057 parselden Hürriyet Sokağı'na kadar olan kısmı Kazak Sokağı'ndan çıkarıldı ve bu kısım Murat Sokağı'na katıldı. Böylece Ataman Sokağı'ndan başlayan Murat Sokağı artık Hürriyet Sokağı'na kadar uzanıyor; karar oybirliğiyle alındı. Bu yol parçasında oturanların adresi Kazak Sokağı yerine Murat Sokağı olarak güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:39351e29c2e1",
+   "ozet": "Avcılar Denizköşkler Mahallesi'nde 200 m²'lik 3227 parsel ile 200 m²'lik 3228 parselin çocuk bahçesi alanında kalan kısmının 700 kişi/ha yoğunluklu konut alanına alınması teklifi reddedildi; gerekçe olarak yeşil alanın azalacağı, nüfus ve yapı yoğunluğunun artacağı ve kaldırılan çocuk bahçesine eşdeğer alan önerilmediği gösterildi. Karar oybirliğiyle alındı. Bu parseller çocuk bahçesi ve yol alanı olarak kalıyor, buraya konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6db5ba516c24",
+   "ozet": "Avcılar'ın Cihangir Mahallesi'nde, 1996'dan beri ruhsatlı ticari bir yapının bulunduğu 3174 m²'lik 103 ada 3 parsel, imar planında Park Alanı'ndan E:1,20 yapılaşma şartlarında Ticaret+Hizmet Alanı'na alındı. Komisyon, \"ruhsat tarihindeki emsal ve yapılaşma miktarı aşılamaz\" notunu ekleyerek teklifi değiştirip uygun buldu ve Meclis raporu oybirliğiyle kabul etti. Bu parsel artık park yapılacak yer sayılmayacak; mevcut ticari yapı yenilense bile ruhsattaki inşaat miktarından fazla yapı yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:82d432982499",
+   "ozet": "Avcılar'ın Merkez, Ambarlı, Cihangir ve Denizköşkler mahallelerinde binaların kat sayılarını eski ruhsat dönemindeki yüksekliklere döndüren 12.05.2017 onaylı imar planı değişikliğine yapılan itirazlar karara bağlandı; planın mevcut görünümü olumsuz etkileyeceği gerekçesiyle 5 numaralı plan notu ile Avcılar Belediye Meclisi'nin 09.09.2016 tarihli 85 sayılı kararıyla önerilen kat yükseklikleri iptal edildi, diğer konular ilçeden geldiği gibi kabul edildi. Karar oybirliğiyle alındı. Bu mahallelerde binasını yıkıp yeniden yapmayı düşünenler için ilçenin önerdiği ek kat yükseklikleri geçerli olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Ambarlı"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a8cf3ffcf822",
+   "ozet": "Ambarlı Mahallesi'ndeki 256,53 m²'lik 16341 parselde, riskli yapı yıkıldıktan sonra toplam inşaat alanı aynı kalmak şartıyla zemin + 4 normal kat yapılmasına izin veren imar planı değişikliği teklifi Büyükşehir Meclisi'nde karara bağlanmadı. Teklif, uygulama imar planı konusu olduğu için Avcılar ilçe meclisinde değerlendirilmek üzere müdürlüğüne geri gönderildi ve karar oybirliğiyle alındı. Parseldeki kat izni şimdilik değişmiyor, konu Avcılar Belediye Meclisi'nde ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Ambarlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9d35da4d855a",
+   "ozet": "Avcılar'da Mustafa Kemal Paşa, Gümüşpala ve Üniversite mahallelerinde 12.05.2017 tarihli imar planı değişikliğine yapılan itiraz, Avcılar Belediye Meclisi'nin kararı doğrultusunda kabul edildi; plana, yüksekliği en çok 12.50 olan yerlerde binaların en çok 4 kat, en çok 18.50 olan yerlerde en çok 6 kat olacağı notu eklendi. Gümüşpala Mahallesi'ndeki 12184, 12185, 12186, 12187, 12188, 19493, 12194 ve 12195 parseller ile Üniversite Mahallesi'ndeki 17278 ve 17281 parsellerde kat artışı istekleri reddedildi ve bu parsellerde eski yapılaşma koşulları geçerli kaldı. Karar oybirliğiyle alındı; bu mahallelerde yeniden yapılacak binalarda kat sayısı bu kurallara göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Gümüşpala"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Üniversite"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:46d82d4ff9a1",
+   "ozet": "Avcılar Cihangir Mahallesi'nde belediyeye ait 1564,07 m²'lik 22413 parsel Sağlık Tesis Alanı'ndan Dini Tesis Alanı'na (cami), 17348 parselin yaklaşık 2900 m²'lik kısmı ise Dini Tesis Alanı'ndan Sağlık Tesis Alanı'na alındı. İl Sağlık Müdürlüğü olumsuz görüş verse de meclis, cami ve sağlık alanlarının yer değiştirdiği bu planı oybirliğiyle onayladı. Mahallende cami 22413 parsele, sağlık tesisi 17348 parsele yapılabilecek; bu alanlarda yapılaşmadan önce ayrıntılı zemin etüdü yapılması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d1ac97eaccbb",
+   "ozet": "Avcılar'da 22398 ve 22399 parseller arasındaki 3396 m²'lik park alanının altına Reşitpaşa Caddesi Zeminaltı Otoparkı yapılabilmesi için plan notunda ilçe belediyesinin onay şartını kaldıran değişikliğe Avcılar Belediyesi'nin yaptığı itiraz reddedildi. Avcılar Belediyesi, alanda bulunan Şehit Er Eyüp Çolakoğlu Parkı'nın yoğun kullanıldığını ve sökülmesinin kamu zararı doğuracağını savunmuştu; karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Parkın altına Büyükşehir Belediyesi otopark yapabilecek, inşaat bittikten sonra üstü yeniden park olarak düzenlenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d3ea5d6d65a8",
+   "ozet": "Avcılar'ın Merkez, Ambarlı, Cihangir ve Denizköşkler mahallelerinde \"UİP-4637,6\" numaralı 1/1000 ölçekli plan değişikliği, komisyonun düzeltmeleriyle onaylandı: planda en çok 15.50 metre yazan yerlerde bina yüksekliği en çok 5 kat, 18.50 metre yazan yerlerde en çok 6 kat olarak uygulanacak. Otopark alanlarının üstü park, yeşil alan ve çocuk oyun alanı, altı yer altı otoparkı olarak düzenlenip kamuya bırakılmadan inşaat yapılamayacak ve karar oyçokluğuyla alındı. Yeni kat hakları yalnızca binalar yıkılıp yeniden yapıldığında geçerli olacak; plan onayından önce deprem riski gibi bir nedenle yıkılmış ruhsatlı binalar da bu haklardan yararlanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Ambarlı"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8a5c95bca372",
+   "ozet": "Avcılar'da 22398 ve 22399 parseller arasındaki 3396 m² büyüklüğündeki boş park alanının altına, İstanbul Büyükşehir Belediyesi'nin Avcılar Reşitpaşa Caddesi Zeminaltı Otopark Projesi kapsamında kamuya ait zemin altı katlı otopark yapılabilmesi için imar planı notu değiştirildi; artık ilçe belediyesinin onayı gerekmeyecek. Karar CHP Grubu'nun karşı oyuyla oyçokluğuyla kabul edildi. Parkın üstü yeşil alan olarak kalacak, altında olağanüstü durumlarda sığınak, diğer zamanlarda halka açık otopark olarak kullanılacak bir yapı inşa edilebilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0aa261a4b60f",
+   "ozet": "Avcılar'ın Cihangir Mahallesi'ndeki EÜAŞ alanına ait 17.06.2016 onaylı 1/5000 ve 1/1000 ölçekli imar planlarına Avcılar Belediyesi ve OMV Petrol Ofisi A.Ş. itiraz etti; meclis, 7 metrelik yaya yolu olarak planlanan imar yolunun araç trafiğinin kesintisiz sürmesi için 15 metre genişliğe çıkarılmasını kabul etti, diğer itirazlarda mevcut plan aynen korundu. Karar CHP Grubu'nun karşı oyuna rağmen oyçokluğuyla alındı. Bu alandaki yol artık araçların da geçebileceği genişlikte planlanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:815bdf939029",
+   "ozet": "Avcılar'ın Denizköşkler Mahallesi'ndeki 544,00 m² büyüklüğündeki 22096 parselde, kuzeydeki otobüs durağına bakan imar hattı kuzey yönünde 1 metre kaydırıldı. Değişiklik, parseldeki ruhsatlı ve oturma izni almış bodrum ve 4 normal katlı mevcut binanın korunması için komisyonca düzeltilerek uygun bulundu ve meclis kararı oybirliğiyle aldı. Böylece mevcut bina imar hattı dışında kalmayacak; parselin kullanımı ve kat şartları (Ticaret+Hizmet Alanı, blok nizam 4 kat) değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fee51b9976ee",
+   "ozet": "Avcılar Denizköşkler Mahallesi'ndeki 22096 parselin kuzeyindeki otobüs durağına bakan imar hattının kuzeye doğru 1 metre kaydırılması teklifi onaylanmadı; mevcut binanın ruhsat süreci hakkında bilgi alındıktan sonra yeniden değerlendirilmek üzere Avcılar Belediyesi'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik parselde ve otobüs durağı önünde bir değişiklik olmuyor, mevcut imar planı geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e881b0ec41bc",
+   "ozet": "Avcılar'da Denizköşkler Mahallesi 14 pafta 22621 parselde park alanında kalan ve cami avlusu ile şadırvan olarak kullanılan yaklaşık 652 m2'lik kısmın Dini Tesis Alanı'na alınması teklifi kabul edilmedi, mevcut plan aynen korundu. İmar ve Bayındırlık Komisyonu raporu oybirliğiyle kabul edildi. Bu bölüm planda park alanı olarak kalmaya devam ediyor, mahallelinin yapması gereken bir şey yok.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0187f0c0344f",
+   "ozet": "Avcılar Belediyesi, Cihangir Mahallesi'ndeki EÜAŞ elektrik üretim alanı planında Belediye Hizmet Alanı'nın 3.704,775 m²'den 564,114 m²'ye küçültülmesine itiraz etti; Büyükşehir Meclisi itirazı kamu yararına bularak yürürlükteki imar planlarının korunmasına karar verdi. Karar oybirliğiyle alındı. Avcılar Belediyesi'ne ait boş durumdaki 5984 ve 5985 parseller Belediye Hizmet Alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:651d9a556e9b",
+   "ozet": "Avcılar'ın Denizköşkler Mahallesi'ndeki 3.484,00 m² büyüklüğündeki 4012 parselde katlı otopark, raylı sistem istasyonu ve ulaşım aktarma merkezi alanlarının kaldırılıp E:2.50 serbest yükseklikte Turizm Tesis Alanı ve yol yapılması teklifi reddedildi. Teklifin yaklaşık 4092.04 m² inşaat alanı artırdığı, yerine yeni katlı otopark önermediği ve plan bütünlüğünü bozduğu belirtildi; karar oybirliğiyle alındı. Parsel, Bakırköy-Beylikdüzü metro hattının Reşitpaşa İstasyonu ile otopark ve aktarma alanı olarak planda kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e6df2ba7ea11",
+   "ozet": "Avcılar'da Ambarlı Mahallesi'ndeki isimsiz bir yola Selanik Sokağı, Cihangir Mahallesi'ndeki yollara Bade, Sabit ve Sunay sokakları, Denizköşkler Mahallesi'ndeki bir yola Murat Sokağı adı verildi; Gülten ve Bolat olarak önerilen adlar komisyonda Göçmenler ve Burgaz sokakları olarak değiştirildi. İmar planı olmayan ya da fiilen yol bulunmayan yerlerdeki Zeynep, Mavi, Yeditepe ve Şükrü sokakları gibi diğer ad önerileri uygun bulunmadı; karar oybirliğiyle alındı. Adı verilen yollardaki binalar artık bu sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Ambarlı"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c73dc94734b8",
+   "ozet": "Beylikdüzü ve Avcılar'daki Elektrik Üretim AŞ (EÜAŞ) alanı ile Yakuplu Mahallesi'nde 779 ada 1 parselin Ro-Ro limanı olarak planlanmasına yapılan itirazlar görüşüldü; 5984 ve 5985 numaralı parseller BHA alanı yapıldı, EÜAŞ alanının güneyindeki yeşil alanlar rekreasyon alanına çevrildi ve fiilen açık otopark olarak kullanılan 16918 parsel ile çevresine açık otopark alanı ayrıldı. Plan açıklamalarında Planlama Müdürlüğü'nün önerdiği düzeltmeler de yapılacak, diğer konularda yürürlükteki plan korunuyor ve karar oybirliğiyle alındı. Akaryakıt depolama şirketlerinin liman alanına yaptığı itirazlar dışında kalan konularda Yakuplu'daki mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Yakuplu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:772c6754e0b5",
+   "ozet": "Avcılar'ın Denizköşkler Mahallesi'nde 24 pafta 4187 parseldeki 4088.00 m² büyüklüğündeki park alanının Belediye Hizmet Alanı'na alınması teklifi, plan kararlarına aykırı olduğu, yeşil alanı azaltıp yapılaşmayı artıracağı gerekçesiyle reddedildi. Komisyon raporu, CHP Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Büyük kısmı ağaçlık olan bu alan park olarak kalıyor; içinde en fazla 3 katlı belediye hizmet binası yapılabilmesine izin veren mevcut plan geçerliliğini koruyor.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b186da1c5fe6",
+   "ozet": "Avcılar'ın Tahtakale Mahallesi Ispartakule Mevkii'nde geçici olarak T1-T56 diye anılan isimsiz 56 adet bulvar, cadde ve sokağa ekli listedeki adlar verildi; Denizköşkler Mahallesi'ndeki Gümüşpala Caddesi'nin adı da Gümüşpala Mahallesi'ndeki aynı adlı caddeyle karışmaması için Ahmet Kaya Caddesi olarak değiştirildi. Karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Bu yollarda oturanların adresleri yeni adlarla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Tahtakale"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5ab6c9b56e08",
+   "ozet": "Avcılar Denizköşkler Mahallesi'nde belediyeye ait 8555 m² büyüklüğündeki 4466 parselin park ve günübirlik dinlenme alanından çıkarılıp İSKİ Avcılar Şube Binası için İSKİ Hizmet Alanı'na alınması teklifi bu toplantıda karara bağlanmadı. Meclis, ilgili kurumlardan yeniden görüş alınması için dosyanın Planlama Müdürlüğü'ne geri gönderilmesine oybirliğiyle karar verdi. Şimdilik parselin imar durumu değişmiyor; arazi heyelan riski taşıyan bir alanda olduğu için konu yeniden incelenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:35b9b1d79965",
+   "ozet": "Avcılar'da Tahtakale Mahallesi Ispartakule Mevkii'ndeki isimsiz 56 bulvar, cadde ve sokağa ad verilmesi ve Denizköşkler Mahallesi'ndeki Gümüşpala Caddesi'nin adının değiştirilmesi teklifleri karara bağlanmadı; teklifler yeniden değerlendirilip düzenlenmesi için Harita Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik bu yollarda ad değişikliği yok, mevcut adresler aynen geçerli.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2ada7d0c69f5",
+   "ozet": "Avcılar'daki Denizköşkler Mahallesi'nde bulunan Derya Sokağı'nın adı \"Derya Caddesi\" olarak değiştirildi. Karar, Avcılar Belediyesi'nin talebi üzerine Büyükşehir Belediye Meclisi'nde oybirliğiyle alındı. Bu yolda oturanların adresleri artık Derya Caddesi olarak yazılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:73defb6d7d87",
+   "ozet": "Avcılar Denizköşkler Mahallesi 24 pafta 4187 parseldeki çocuk bahçesi, açık otopark ve yol alanının Belediye Hizmet Alanı'na alınması teklifi kabul edilmedi; bunun yerine alanın tamamı park alanı olarak düzenlendi. Parkta, TAKS 0.10 ve 3 katı geçmeyecek şekilde yalnızca belediyeye ait hizmet birimleri yapılabilecek, alan kamu kullanımı dışında kullanılamayacak ve karar oybirliğiyle alındı. Mahallendeki mevcut park korunuyor; 1/1000 ölçekli plan yapılmadan burada inşaat başlamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8d84c40bbfad",
+   "ozet": "Avcılar'ın Cihangir Mahallesi'nde 4-27 pafta 4863 ve 21677 parsellere yapılan plan itirazında Avcılar Belediyesi'nin önerdiği Ticaret+Konut planı kabul edilmedi; alan kısmen konut alanı, kısmen 5.000 m² ilköğretim tesis alanı, kısmen yol olarak düzenlendi. Konut alanında E:2.25 ve en fazla 45.50 m yükseklik, 10 m ön bahçe ve 5 m yan ve arka bahçe mesafesi şartı getirildi; karar oybirliğiyle alındı. 24 derslikli okul binası, bahçe duvarlarıyla birlikte kullanıma hazır şekilde Milli Eğitim Bakanlığı'na verilmeden bu parsellerdeki konutlara oturma izni verilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:76b062b5cd4c",
+   "ozet": "Avcılar'da adı olmayan sokaklara ad verildi: Denizköşkler Mahallesi'nde İrem Sokağı ve Zümrüt Sokağı, Cihangir Mahallesi'nde Seren Sokağı, Tahtakale Mahallesi'nde Yaren Sokağı. Karar oybirliğiyle alındı. Bu sokaklardaki binalar artık bu adlarla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Denizköşkler"
+    },
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Tahtakale"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ab23b97d3aeb",
+   "ozet": "Avcılar Cihangir Mahallesi'nde 4-27 pafta 4863 ve 21677 parsellerin Ticaret+Konut alanına alınması ve 5000 m2'lik kısmına 24 derslikli ilköğretim okulu yapılıp Milli Eğitim Bakanlığı'na bağışlanması için yapılan itiraz ve Avcılar Belediye Meclisi'nin plan teklifi karara bağlanmadı. Bölgedeki 1/5000 ölçekli nazım plan mahkemece iptal edildiği için dosya, yeni bölge planları onaylandıktan sonra değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi; karar oybirliğiyle alındı. Bu parsellerde şimdilik bir değişiklik olmuyor, yeni planlar onaylanınca konu yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Cihangir"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
