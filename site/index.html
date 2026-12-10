@@ -109,7 +109,7 @@ summary{cursor:pointer;color:var(--lnk);font-weight:600}
   <div id="seritkutu" hidden>
     <div class="strip" id="strip" aria-label="Yıllara göre bu mahalleyi anan kararlar"></div>
     <div class="mlab" id="mlab"></div>
-    <p class="kh" id="kh">Karar konuları</p>
+    <p class="kh" id="kh">Karar konuları<span id="khy"></span></p>
     <div class="keys" id="keys" role="group" aria-labelledby="kh"></div>
     <p class="ipucu">Bir yıla ya da konuya dokun, o kararlar listelensin. Tekrar dokununca seçim kalkar.</p>
   </div>
@@ -242,9 +242,11 @@ async function render(){
       return `<button class="mo${st.year===y?' on':''}${st.year&&st.year!==y?' dim':''}" data-y="${y}" title="${y}: ${n} karar" aria-label="${y}, ${n} karar">${Object.entries(h).map(([k,v])=>`<span class="seg" style="background:${CAT[k]||CAT['Diğer']};height:${v/mx*100}%${st.kat&&st.kat!==k?';opacity:.2':''}"></span>`).join('')}</button>`}).join('');
     const step=YRS.length>12?Math.ceil(YRS.length/12):1;
     $('mlab').innerHTML=YRS.map((y,n)=>`<span>${n%step&&n!==YRS.length-1?'':`<span class="yl">${y}</span><span class="ys">’${String(y).slice(2)}</span>`}</span>`).join('');
-    // Konu sayıları grafikteki bütün yılların toplamı (seçili ilçe/mahalleye göre), çoktan aza
-    const say={};Object.values(Y).forEach(h=>Object.entries(h).forEach(([k,v])=>say[k]=(say[k]||0)+v));
+    // Konu sayıları: yıl seçiliyse o yılın, değilse grafikteki bütün yılların toplamı (seçili ilçe/mahalleye göre), çoktan aza
+    const say={};(st.year?[Y[st.year]||{}]:Object.values(Y)).forEach(h=>Object.entries(h).forEach(([k,v])=>say[k]=(say[k]||0)+v));
+    if(st.kat&&!(st.kat in say))say[st.kat]=0;
     const used=Object.keys(say).sort((a,b)=>say[b]-say[a]||a.localeCompare(b,'tr'));
+    $('khy').textContent=st.year?` · ${st.year}`:'';
     $('keys').innerHTML=used.map(k=>`<button type="button" data-k="${esc(k)}" class="${st.kat===k?'on':st.kat?'dim':''}" aria-pressed="${st.kat===k}" title="${esc(k)} konusundaki kararları listele"><i style="background:${CAT[k]||CAT['Diğer']}"></i>${esc(k)}<small>(${say[k].toLocaleString('tr-TR')})</small></button>`).join('');
   }
   const kim=c.kind==='mahalle'?`${ilce} Belediyesi ve İBB meclislerinin ${name} Mahallesi'ni adıyla anan`:c.kind==='ilce'?`${c.i.belediye_ad} meclisinin ve İBB meclisinin ${ilce} mahallelerini anan`:`İstanbul'daki ilçe belediyeleri ve İBB meclislerinin`;
