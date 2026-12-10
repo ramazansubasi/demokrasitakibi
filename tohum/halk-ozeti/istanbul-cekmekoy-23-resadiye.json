@@ -1,0 +1,25 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-cekmekoy:25119fa7a6b3",
+   "ozet": "Numaralı sokaklara ad verildi: Ömerli Mahallesi'nde 311 numaralı sokak Bülent Aydoğdu Sokağı; Reşadiye Mahallesi'nde 312 numaralı sokak Coşkuner, 315 numaralı sokak Kibar, 316 numaralı sokak İleti, 317 numaralı sokak Hür, 318 numaralı sokak Gönenç Sokağı; Ekşioğlu Mahallesi'nde 313 numaralı sokak Eskipazar, 314 numaralı sokak Sağlık Sokağı oldu. Karar oybirliğiyle alındı. Bu sokaklarda oturuyorsan adresin artık sokağın yeni adıyla yazılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ekşioğlu"
+    },
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Reşadiye"
+    },
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

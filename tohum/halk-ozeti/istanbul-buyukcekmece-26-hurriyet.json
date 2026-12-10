@@ -1,0 +1,21 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-buyukcekmece:cdd3f4872d01",
+   "ozet": "Ulus ve Hürriyet mahallelerinde Tepecik Alt Havzası'ndan geçen 40 metre genişliğindeki 1. Derece Taşıt Yolu üzerinde, Karayolları'nın gönderdiği güncel kamulaştırma sınırı plana işlendi; 448 ada 1, 2, 3 ve 10 parseller, 246 ada 7, 17 ve 18 parseller, 597 ada 7, 8 ve 9 parseller ile 814 parselde yol, cephe ve imar hatları yeniden çizildi. Yoldan imar adalarına katılan kısımlar, bulundukları adayla aynı yapılaşma koşullarını alacak ve karar mevcudun oy birliğiyle verildi. Karayoluna cephesi olan parsellerde inşaata başlamadan önce Karayolları'ndan ayrıca görüş alınması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Hürriyet"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Ulus"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

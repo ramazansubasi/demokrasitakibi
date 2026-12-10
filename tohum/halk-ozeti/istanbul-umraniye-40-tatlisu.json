@@ -1,0 +1,33 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-umraniye:0ef9d9f8ef58",
+   "ozet": "Ümraniye Belediye Meclisi 06/05/2013 toplantısında birden fazla karar aldı: Tatlısu ve Şerifali mahallelerinde kapasitesi dolan aile sağlığı merkezleri için yeni Aile Sağlığı Merkezi yapılması, Atatürk Mahallesi'ne hizmet veren Merkez Aile Sağlığı Merkezi yıkılıp yeniden yapılırken prefabrik Aile Sağlık Merkezi kurulması ve Elmalıkent Mahallesi'nde Atatürk Caddesi ile Mandıra Caddesi kesişimindeki 43 pafta, 15 ada, 48 parseldeki belediye garajı ile Yamanevler Mahallesi Haldun Alagaş Caddesi No.4'teki belediye deposuna silahlı ve silahsız güvenlik görevlisi konması oybirliğiyle kabul edildi. Ayrıca Ağustos ayında meclisin tatil edilmesi, Gaziantep Şahinbey Belediyesi ile kardeş belediye anlaşması, Yeni Müftülük Hizmet Binası ve Eğitim Binası'nın eksiklerinin tamamlanması ve Marmara Üniversitesi Siyasal Bilgiler Fakültesi'nde üç sınıfın amfiye dönüştürülmesi oybirliğiyle; 2012 Mali Yılı Kesin Hesap Cetvelleri ve \"Arapça Dili'ni Seviyorum\" projesine destek oy çokluğuyla kabul edildi. Tatlısu, Şerifali ve Atatürk mahallelerinde oturanlar yeni sağlık merkezlerinden yararlanabilecek; senin bir şey yapman gerekmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Elmalıkent"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Tatlısu"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Yamanevler"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Şerifali"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

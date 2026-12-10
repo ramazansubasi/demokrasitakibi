@@ -1,0 +1,21 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-umraniye:a9010dafaed0",
+   "ozet": "İnkılap Mahallesi 46 pafta 890 ada 12 parseldeki 1962.57 m² belediye hizmet alanının Kızılay'a tahsisi iptal edildi; İstiklal Mahallesi 17 pafta 438 ada 33 parseldeki 5591.68 m² taşınmaz İlçe Milli Eğitim Müdürlüğü'nün yazısı üzerine Maliye Hazinesi'ne bedelsiz devredilecek. Aynı toplantıda yeni Nikah Sarayı'nın 2007 ücret tarifesi, kültür merkezleri ve bilgi evleri için hizmet alımı ihalesi, Azerbaycan'daki \"Kardeş Ülke Geceleri\" etkinliklerine yaklaşık 20 kişinin katılması ve oradaki yardıma muhtaç kişilere erzak ile tekerlekli sandalye dağıtılması kabul edildi; tahsis iptali ve Azerbaycan kararları oybirliğiyle, devir, tarife ve ihale oyçokluğuyla alındı. İnkılap'taki arsa yeniden belediyenin kullanımına dönüyor, İstiklal'deki arsa Hazine'ye geçiyor; nikah kıyacaklar yeni tarifeye göre ücret ödeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
