@@ -1,0 +1,638 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:4f30c6a2f328",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'nde Başkumandan Caddesi'ne cephesi olan 2370 ada 788 parsel ile yanındaki yaklaşık 65 m² tescil dışı alan, mahkeme kararıyla eski park ve yol planı iptal edildikten sonra en çok 15 kat (52.50 m) yüksekliğe izin veren, KAKS:1.75 yapılaşma koşullu Konut Alanı olarak planlandı. Büyükşehir Belediye Meclisi kararı, AK Parti, MHP ve BBP grubunun karşı oyuna rağmen oyçokluğuyla aldı. Şu an yapılaşmamış ve kısmen ağaçlık olan bu alana konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:ad66a4d502b7",
+   "ozet": "Çavuşoğlu Mahallesi'nde belediyeye ait 24,49 m²'lik 12725 ada 128 parsel, imar durumundaki zorunlu birleştirme şartı nedeniyle bitişiğindeki 266,00 m²'lik 12725 ada 110 parselin sahiplerine payları oranında satılacak. Karar oy birliğiyle alındı. Her iki parsel de en çok 15 kat (52,50m) yapılaşmaya izin veren konut alanında olduğundan, parseller birleştirildikten sonra bu arsaya bina yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:d965e8517403",
+   "ozet": "Çavuşoğlu Mahallesi'nde Başkumandan Caddesi'ne cepheli 875.25 m²'lik 2370 ada 788 parsel ile yanındaki tescil dışı alan için 1/1000 ölçekli uygulama imar planı yapıldı; alan Konut Alanı oldu ve en fazla 15 kat (52.50 m) bina yapılabilecek. 2018'de mahkemenin eski planı iptal etmesiyle plansız kalan alan, büyükşehrin 20.05.2024 onaylı planına uyduruldu ve karar oy çokluğuyla alındı. Yapılacak binalar otoparkını kendi parselinde karşılayacak, inşaat öncesi zemin etüdü yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:62ed6a149027",
+   "ozet": "Belediyeye ait Çavuşoğlu Mahallesi'ndeki 2716 ada 134 parsel, tek başına bina yapılamadığı için yanındaki 7340 ada 1 parselle birleştirilmek üzere satılacak. Parsel imar planında 1,50 yapılanma hakkıyla konut alanında kalıyor ve karar oybirliğiyle alındı. Satışla bu parsel komşu parselle birleşecek ve birlikte konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:066bbc62c6b4",
+   "ozet": "Çavuşoğlu Mahallesi'nde belediyeye ait 2716 ada 135 parsel, tek başına bina yapılamadığı için, imar planında konut alanında kalan kısmıyla yanındaki 7340 ada 2 parselle birleştirilmek üzere satılacak. Karar oybirliğiyle alındı. Bu parsel komşu parselle birleşince bu alanda konut yapımının önü açılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:966193cb7ae3",
+   "ozet": "Çavuşoğlu Mahallesi'nde belediyeye ait 2809 ada 7 parseldeki 1342,17 m²'lik arsaya Acıbadem Sağlık Hizmetleri ve Ticaret A.Ş. tarafından 7 derslik ve 1 özel öğrenci dersliği olan bir Çocuk Gelişim Merkezi yapılıp belediyeye bedelsiz bağışlanması, şirket çalışanlarının çocuklarına belediyenin vatandaş tarifesiyle 10 yıl süreyle ayrılacak kontenjanın 50'den 45'e düşürülmesiyle oybirliğiyle kabul edildi. Merkez okul öncesi yaştaki çocuklara bakım hizmeti verecek; kalan yerlere Kartal'da oturan aileler belediyeye başvurarak çocuklarını kaydettirebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:31dcda3940c6",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'nde Namık Kemal Caddesi üzerindeki 1810 ada 8, 9 ve 10 parsellerin güneyindeki, bugün kaldırım olarak kullanılan 210 m2'lik alan \"Konut Alanı\" olmaktan çıkarılıp \"Pasif Yeşil Alan\"a alındı ve yapı sınırı parsel sınırına çekildi. İstanbul Büyükşehir Belediye Meclisi, Kartal Belediye Meclisi'nden geldiği şekliyle bu değişikliği oybirliğiyle kabul etti. Bu parsellerin önündeki şeride konut yapılamayacak, bina ve nüfus yoğunluğu artmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:72e09e7422d9",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'ndeki 2370 ada 788 parsel ile yanındaki yaklaşık 115 m² tescil dışı alanın park yerine \"Konut Alanı\" yapıldığı 1/5000 ölçekli plana mahalle muhtarı ile 90 imzalı sakin dilekçesiyle yapılan itirazlar reddedildi. Meclis, planın mahkeme iptal kararı doğrultusunda hazırlandığını gerekçe gösterdi; karar AK Parti, MHP ve BBP grubunun muhalefetiyle oyçokluğuyla alındı. Sakinlerin park ya da sağlık ocağı istediği, şu an boş ve kısmen ağaçlık olan 875,25 m²'lik parsel konut alanı olarak kalıyor, burada konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9056e90c1738",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'ndeki 1555,3 m² büyüklüğündeki 655 ada 9 parsel, bugüne kadar kısmen konut, kısmen park alanı ve kısmen 7 metrelik yaya yolunda kalırken tamamen \"Konut Alanı\" yapıldı; burada en çok 5 katlı, ayrık nizam binalar yapılabilecek ve yolda kalan kısımlar yol olarak korunacak. Kartal Belediyesi'nin teklifi, İmar ve Bayındırlık Komisyonu raporu doğrultusunda Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Parselde şu an üç katlı bir yapı bulunuyor; yeni yapılaşmada otopark ihtiyacı parsel içinde karşılanacak ve zemin etüdü raporu hazırlanmadan inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:873f75be11e5",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'nde 875,25 m² büyüklüğündeki 2370 ada 788 parsel ile yanındaki yaklaşık 115 m²'lik tescil dışı alan, 1/5000 ölçekli Nazım İmar Planı'nda K3 rumuzlu Konut Alanı olarak planlandı. Bu alanı Park Alanı ve Yol Alanı yapan önceki plan mahkeme kararıyla iptal edilip Danıştay'da kesinleştiği için alan plansız kalmıştı; meclis teklifi AK Parti, MHP ve BBP Grubunun muhalefetiyle oyçokluğuyla kabul etti. Şu an yapılaşmamış ve kısmen ağaçlık olan bu alan park olarak değil, konut alanı olarak kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:c6b4148b8549",
+   "ozet": "Çavuşoğlu Mahallesi'ndeki 655 ada 9 parsel için, mahkeme kararıyla planı iptal edilip plansız kalan bu alana yeni uygulama imar planı yapıldı ve parsel ayrık nizamda, en çok 5 kat yüksekliğe izin veren Konut Alanı oldu. Karar oybirliğiyle alındı. Parselde ayrıntılı zemin etüdü raporları hazırlanmadan inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:b4d043ce5719",
+   "ozet": "Çavuşoğlu Mahallesi'nde \"Su Deposu ve Tevzii Mahalli\" niteliğindeki 1776 ada 15 parsel ile 1776 ada 29 parselin bir kısmı, 15 katlı konut alanından çıkarılıp \"Pasif Yeşil Alan\" yapıldı; amaç 1776 adadaki kentsel dönüşüm işlerinin aksamaması. İmar Komisyonu teklifin müdürlüğe geri gönderilmesini önermişti, ancak meclis teklifi müdürlükten geldiği şekliyle oybirliğiyle kabul etti. Bu adadaki kentsel dönüşüm işlemleri hızlanabilecek; alan taşkın önlemli yapılaşma alanında olduğu için çevrede yapılacak binalarda sel ve su baskınına karşı sızdırmazlık önlemleri alınması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d8e4bbea3af2",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'ndeki 2731 m² büyüklüğündeki 5762 ada 407 parsel, imar planında Belediye Hizmet Alanı'ndan İdari Tesis Alanı'na alındı. Hazineye ait olan ve Kartal Orman İşletme Şefliği'nin dört katlı binasının bulunduğu bu alanda Kanlıca Orman İşletme Müdürlüğü'nün hizmet birimleri yer alabilecek, otopark ihtiyacı da parselin içinde karşılanacak. Karar oybirliğiyle alındı; orman işletmesinin bu parseldeki binası için yapı işlerinin önü açılmış oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:733314410004",
+   "ozet": "Çavuşoğlu Mahallesi'nde belediyeye ait 1656 ada 19 parsel (206 m²), aynı yerin 1656 ada 25 parsel olarak ikinci kez kayda geçtiği anlaşıldığı için tapudan silinecek. Kartal Tapu Müdürlüğü de bu alanın zaten çevredeki parsellerle birlikte kullanıldığını belirtti ve karar oybirliğiyle alındı. Bu yalnızca tapudaki çift kaydı düzelten bir işlem; arazinin bugünkü kullanımı değişmiyor ve mahalleliden bir şey yapması beklenmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:483ff3a45411",
+   "ozet": "Çavuşoğlu Mahallesi'nde Maliye Hazinesi'ne ait 5762 ada 407 parseldeki 2731 m² büyüklüğündeki arazi, imar planında \"Belediye Hizmet Alanı\" olmaktan çıkarılıp \"İdari Tesis Alanı\" yapıldı ve burada Kanlıca Orman İşletme Müdürlüğü'nün hizmet birimleri yer alabilecek. Karar oybirliğiyle alındı. Bu arazide belediye hizmet binası yerine orman işletmesinin hizmet binası yapılabilecek, otopark ihtiyacı da arazinin kendi içinde karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:69a851d84f18",
+   "ozet": "Çavuşoğlu Mahallesi'nde belediyeye ait, 1656 ada 25 parselle aynı yeri gösterecek şekilde tapuya iki kez kaydedilmiş 1656 ada 19 parselin (206 m²) tapudan silinmesi teklifi meclise geldi. Meclis karar vermedi, konuyu ilgili kurumların görüşü alınsın diye Emlak ve İstimlak Müdürlüğü'ne geri gönderdi; karar oybirliğiyle alındı. Şimdilik tapuda bir değişiklik olmuyor, mahalleliyi doğrudan etkileyen bir durum yok.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:370096a78ad1",
+   "ozet": "Kartal Merkez S-6 Alt Bölgesi Uygulama İmar Planı askıdayken gelen itirazlar reddedildi; bunlar arasında 2215 ada 119 parselin plan dışına çıkarılması, 742 ada 76 parseldeki konutun TİCTK-2 alanına alınması ve Çavuşoğlu Mahallesi'ndeki 741 ada 4 parselle ilgili talepler var. İtirazlar üst ölçekli Nazım İmar Planı'na aykırı bulundu, TİCTK-1 alanlarında emsal 1.80 (yalnız ticaret ya da turizm yapılırsa 2.00) olarak kaldı ve karar oy çokluğuyla, çekimser oylara karşılık alındı. Plan itiraz edilen haliyle geçerli kalıyor; bu bölgede arsası olanların payından yapılacak kesinti oranı bundan sonraki imar uygulamasında belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:4a060b5cd3f7",
+   "ozet": "Kartal Merkez S-10 Alt Bölgesi Uygulama İmar Planı'na yapılan itirazlar İmar Komisyonu raporu doğrultusunda reddedildi; bunlar arasında İSKİ'nin su ve atık su hatlarıyla ilgili itirazı, Sanayi Caddesi'ndeki 3299 ada 16 parselde planlanan yeni akaryakıt istasyonu alanına yapılan itirazlar, Çavuşoğlu Mahallesi 5773 ada 21 parsel ile 3299 ada 10 parselin park alanına alınmasına yapılan itirazlar var. Karar, bazı meclis üyelerinin çekimser oyuna karşılık alındı. Plan 24.03.2022'de onaylandığı haliyle kalıyor; altyapı hatlarının taşınma masrafları parsel sahiplerine ait olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:9a0e90dd41d0",
+   "ozet": "Kartal Merkez S-4 Alt Bölgesi Uygulama İmar Planı'na askı sürecinde yapılan itirazlar reddedildi; bunlar arasında Çavuşoğlu Mahallesi'nde 1224 ada 4 parselin büyük kısmının yolda kalmasına, 2231 ada 9 parseldeki %45'lik kesintiye ve 1226 ada 1 ve 34 parseldeki 6034 metrekarelik sanayi tesisinin Kapalı Spor Alanı yapılmasına yönelik itirazlar da var. İtirazlar üst ölçekli Nazım İmar Planı'na aykırı bulundu ve karar çekimser oylara karşılık kabul edildi. Plan bu haliyle geçerli kalıyor; bölgedeki sanayi tesisleri taşınmak zorunda ve parsellerde yeniden düzenleme yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:31252fd29100",
+   "ozet": "Çavuşoğlu Mahallesi'ndeki 5762 ada 407 parsel (2731 m²), 1/5000 ölçekli planda Belediye Hizmet Alanı'ndan çıkarılarak İdari Tesis Alanı'na alındı; burada Kartal Orman İşletme Şefliği'nin 35 yıllık idare binası ve lojmanları bulunuyor. Karar oybirliğiyle alındı. Bu değişiklikle binanın güçlendirme inşaatının önü açılacak, ancak çalışmalar için önce 1/1000 ölçekli uygulama planının onaylanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:4ec0e013f3af",
+   "ozet": "Çavuşoğlu Mahallesi 741 ada 187 parseldeki binada, projede ayrılan 2 kapalı ve 11 açık otoparkın kat irtifakı listesinde dükkan ve konutlara eklenti olarak bağlanması talebi görüşüldü. Meclis, Hukuk Komisyonu ve İmar Komisyonu raporları doğrultusunda oybirliğiyle karar verdi: İmar Komisyonu bu konunun binanın yönetim planı içinde çözülmesi gerektiğini belirterek talebi uygun bulmadı. Bu binada oturanlar otopark yerlerinin paylaşımını kendi yönetim planlarıyla düzenlemeli.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:49db88376b05",
+   "ozet": "Çavuşoğlu Mahallesi'nde Namık Kemal Caddesi'ne bakan 1810 ada 8, 9 ve 10 parsellerin güney cephesindeki yol sınırı parsel sınırına çekildi ve yaklaşık 210 m²'lik konut alanı yola alındı. İmar Komisyonu raporu doğrultusundaki teklif oybirliğiyle kabul edildi. Kartal ile Pendik arasındaki önemli bir yol olan Namık Kemal Caddesi'nin bu bölümü yeniden düzenlenecek; bu parsellerin sahiplerini etkiliyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:aa1b96d9fdd1",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'ndeki 655 ada 9 parsel, mahkemenin eski planı iptal etmesiyle plansız kalmıştı; bu 155.53 m²'lik parsel 1/5000 ölçekli nazım imar planında 250 ki/ha yoğunluklu Konut Alanı olarak planlandı. Karar İmar ve Bayındırlık Komisyonu raporu doğrultusunda oybirliğiyle alındı. Parselde, aynı yapı adasındaki komşu parsellerle aynı yoğunlukta konut yapılabilecek; ancak 1/1000 ölçekli uygulama imar planı onaylanmadan inşaat başlayamaz ve otopark parsel içinde karşılanmak zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:619de64d2313",
+   "ozet": "Çavuşoğlu Mahallesi 10076 adada belediyeye ait, tek başına bina yapılamayan küçük parçalar komşu parsellerle birleştirilmek üzere komşu parsel sahiplerine satılacak: 124 parsel 106 parsele, 125 parsel 107 parsele, 126 parsel 108 parsele, 127 parsel 109 parsele, 128 parsel 110 parsele, 129 parsel 111 parsele ve 130 parsel 112 parsele katılacak. Bu parçalar belediyeye bağışla gelen 123 parselin bölünmesiyle oluştu ve karar oybirliğiyle alındı. Komşu parsel sahipleri bu parçaları satın alıp kendi arsalarına katarak konut alanında bina yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:4cee884b3acd",
+   "ozet": "Çavuşoğlu Mahallesi'ndeki 12086 ada 2 ve 3 parsellerde, sahipler parselleri birleştirmede anlaşamadığı için imar planı değiştirildi: 2 parselin güneyindeki yapı sınırı parsel sınırına çekildi, 3 parselin yaklaşık 35 m²'lik konut alanı yola alındı. Karar oybirliğiyle alındı. Bu iki parsel artık birleştirilmeden ayrı ayrı yapılaşabilecek; alan Çavuşoğlu Deresi'nin taşkın riski olan bölgesinde olduğu için yeni binalarda taşkına karşı önlem alınması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0efbac5d2858",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'nde 2370 ada 788 parsel ile yanındaki tescil dışı alanın, mahkemenin eski planı iptal etmesinden sonra K3 \"Konut Alanı\" (hektar başına 600 kişi) olarak planlanmasını öneren teklif karara bağlanmadı; mahkeme süreci bitince yeniden ele alınmak üzere Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik bu boş alanda bir değişiklik yok, alan plansız durumda kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6048a71fb892",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'nde Ermeni Mezarlığı Sokak'taki 2248 ada 60 parselin park alanına alınmasına dair 14.07.2017 tarihli 1230 sayılı meclis kararını iptal eden mahkeme kararı görüşüldü, ancak Danıştay'daki temyiz süreci sürdüğü için konu dava bitene kadar Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik parselde bir değişiklik yok, parsel planda park alanı olarak kalıyor ve konu dava sonuçlanınca yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9504b18f64b3",
+   "ozet": "Kartal Çavuşoğlu Mahallesi'ndeki 1776 ada 27 parselde, kimsesiz çocukların yatılı okuduğu Şehit Polis Kemal Tosun İmam Hatip Ortaokulu'nun bulunduğu 2784,76 m²'lik alan \"Temel Eğitim Tesisleri Alanı\" olmaktan çıkarılıp kısmen \"Ortaokul Alanı\", kısmen \"Sosyal Tesis Alanı\" yapıldı. Plan değişikliği İmar ve Bayındırlık Komisyonu raporu doğrultusunda oy çokluğuyla kabul edildi. Bu değişiklikle okulun bahçesine kimsesiz çocuklar için Sevgi Evi Kompleksi (yurt) yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:e784f05a5d8b",
+   "ozet": "Çavuşoğlu Mahallesi 57-3 pafta 7305 ada 9 parselin imar planında Orta Öğretim Tesisleri Alanı'ndan çıkarılıp yapılaşmaya açılması ya da sahibine bedelinin ödenmesi talebi, başvuruda gerekli belgeler eksik olduğu için İmar Komisyonu raporu doğrultusunda reddedildi. Karar oybirliğiyle alındı. Parsel ortaöğretim okulu alanı olarak kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8bab0f26d576",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'nde 2248 ada 23 ve 112 parsellerin bulunduğu imar adasında, binaların zemine oturabileceği alan oranı (TAKS) 0.20-0.25'ten çevredeki adalarla aynı olacak şekilde 0.20-0.40'a çıkarıldı; toplam inşaat hakkı (emsal 1.75) ve 5 kat sınırı değişmedi. Karar oybirliğiyle alındı. Bu adadaki parsel sahipleri binalarını daha geniş tabanlı ve daha az katlı yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ba4cf90eef9e",
+   "ozet": "Kartal'daki Çavuşoğlu Mahallesi'nde 741 ada 8 parselin güneyinde, 95, 96 ve 97 parsellerin doğusunda kalan yaklaşık 300 m² konut alanı, 8 parselin güneyinden geçen 12 m'lik yola çoğunlukla kaldırım olarak katıldı; yola giden alanın 250 m²'si 8 parselin yapılaşma hakkına eklenecek. Karar oybirliğiyle alındı. Böylece yola çıkışı olmayan 741 ada 95 ve 96 parsellere yeniden yol bağlantısı sağlanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0f065dfe5dbe",
+   "ozet": "Kartal'da eğitim alanında kalan Yukarı Mahallesi 10049 ada 36 parseldeki 3500,00 m² özel arsanın, belediyeye ait Çavuşoğlu Mahallesi 2215 ada 128 parsel (1025,10 m²), Yukarı Mahallesi 11181 ada 194 parsel (603,54 m²) ve 11124 ada 227 parseldeki 1377,61 m² hisse ile takas edilmesi teklifi karara bağlanmadı, yeniden değerlendirilmek üzere Emlak Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik bu parsellerde bir değişiklik yok, takas yapılmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    },
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:14b49768962f",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'nde 2248 ada 59, 60, 61 ve 62 parseller ile çevresindeki tescil dışı alan, 1/5000 ölçekli Kartal E-5 Güneyi Nazım İmar Planı'nda K3 Konut Alanı'ndan çıkarılıp Park Alanı'na alındı. Değişiklik, bu yerlerin zaten park ve yol göründüğü 1/1000 ölçekli uygulama planıyla uyum sağlamak için yapıldı ve karar oyçokluğuyla alındı. Toplam 542 m², 583 m², 959 m² ve 968 m² büyüklüğündeki bu parsellere konut yapılamayacak, alan park olarak ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:3850cc2e2cbf",
+   "ozet": "Çavuşoğlu Mahallesi 175 pafta 2248 ada 23 ve 112 parsellerin bulunduğu adada, binanın arsaya oturabileceği alan oranı (TAKS) 0,20-0,25'ten çevre adalardaki gibi 0,20-0,40'a çıkarıldı. Karar İmar Komisyonu raporu doğrultusunda oybirliğiyle alındı. Bu adadaki parsel sahipleri binalarını arsaya daha geniş oturtarak farklı yapı biçimleri seçebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:999ef720bf73",
+   "ozet": "Çavuşoğlu Mahallesi'nde 741 ada 8 parselin güneyindeki konut alanının bir kısmı imar yoluna alındı; böylece yola çıkışı olmayan 95 ve 96 parseller ile 97 parselin doğu cepheleri yeniden düzenlenerek Çiçek Pınar Sokak tarafından yola bağlantı sağlandı. Karar oybirliğiyle alındı. 95 ve 96 parsellerin sahipleri artık 97 parselle birleşme şartı olmadan yeniden bina yapabilecek, bölgede konut alanı azalıp yol alanı artacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6d5d0e0ad413",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'nde Seddülbahir Caddesi'ne cephesi olan 2366 ada 330, 331 ve 332 parseller ile yanındaki sahipsiz alanda yaklaşık 180 m² yol alanının konut ve ticaret alanına alınması teklifi kabul edilmedi, mevcut imar planı korundu. Teklif yol alanını azalttığı, bölgeye yaklaşık 315 m² inşaat alanı getirerek yapı, nüfus ve trafik yoğunluğunu artıracağı ve Ulaşım Planlama Müdürlüğü uygun bulmadığı için reddedildi; karar oybirliğiyle alındı. Seddülbahir Caddesi'ndeki yol genişliği ve bu parsellerin imar durumu olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8200fc3ef962",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'ndeki 2370 ada 788 parsel ile yanındaki tescil dışı alan, 1/5000 ölçekli Kartal E-5 Güneyi Nazım İmar Planı'nda \"K3\" Konut Alanı'ndan çıkarılıp Park Alanı olarak düzenlendi. Böylece daha önce park ve yol alanı olarak kabul edilen 1/1000 ölçekli planla üst plan uyumlu hale getirildi ve karar oybirliğiyle alındı. Bu parsele konut yapılamayacak, mahallede park alanı artacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:2b3e892108cb",
+   "ozet": "Çavuşoğlu Mahallesi'nde 2366 ada 330, 331 ve 332 parsellerin güney ve doğu cephesindeki yol sınırı kadastro sınırına çekildi; böylece yola bırakılacak alan yaklaşık 36 m² azalıyor ve yaklaşık 156 m² ek inşaat alanı kazanılıyor. İstanbul Büyükşehir Belediyesi Ulaşım Planlama Müdürlüğü trafiğe ek yük getireceği için olumsuz görüş verse de teklif, İmar Komisyonu raporunda yapılan düzeltmeyle oybirliğiyle kabul edildi. Bu parsellerde daha geniş bina yapılabilecek; yapım sırasında içme suyu ve atık su hatlarının geçtiği güzergâh yol olarak korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:ed930867235e",
+   "ozet": "Çavuşoğlu Mahallesi 175 pafta 2248 ada 23 ve 112 parsellerin bulunduğu adada 0,20-0,25 olan taban oturumunun çevredeki adalar gibi 0,20-0,40'a çıkarılması talebi reddedildi. Başvuru sahipleri plan değişikliği için gereken belgeleri eksiksiz vermediği için İmar Komisyonu raporu doğrultusunda karar oyçokluğuyla alındı. Bu adada bina yapma şartları şimdilik aynı kalıyor; talep sahipleri belgelerini tamamlayarak yeniden başvurabilir.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:42d908c1963f",
+   "ozet": "Kartal Çavuşoğlu Mahallesi'nde imar planında çoğunlukla park alanında kalan 2370 ada 788 parsel ile yanındaki yaklaşık 100 m²'lik tapusuz alanın konut alanına alınması teklifi kabul edilmedi; komisyonun değiştirdiği şekliyle alan park alanı ve yol alanı olarak düzenlendi. Karar oybirliğiyle alındı. Mahallendeki yaklaşık 1000 m²'lik park alanı korunuyor ve buraya konut yapılmayacak; değişikliğin 1/5000 ölçekli plana işlenmesi için İstanbul Büyükşehir Belediyesi yeni bir plan hazırlayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:43fdd004a3b2",
+   "ozet": "Çavuşoğlu Mahallesi 57 pafta 741 ada 95 ve 96 parsellere yeniden imar yolu açılması için yapılan plan değişikliği talebi reddedildi; İmar Komisyonu talebi uygun bulmuştu ama Meclis raporu ret yönünde değiştirerek kabul etti. Karar oy çokluğuyla alındı. Bu parsellerdeki evlerin sahipleri, binalarını yıkıp yeniden yapmak için yola cephe alabilmek adına 97 parselle birleşmek zorunda kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f25cabfa6675",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'ndeki 658 m² büyüklüğündeki 2370 ada 559 parsel, uygulama imar planında Sosyal ve Kültürel Tesis Alanı'ndan çıkarılıp ayrık nizam 2 katlı, TAKS:0.25, KAKS:0.50 koşullarıyla Konut Alanı'na alındı. Parselde 1964'ten beri yapı kullanma izin belgesi olan bir müstakil bina bulunuyor ve karar oybirliğiyle alındı. Bu parselin sahipleri artık burada 2 kata kadar konut yapabilecek; yeni yapılarda önce zemin etüdü yapılması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:96dbad21fdac",
+   "ozet": "Kartal Çavuşoğlu Mahallesi'nde 7344 ada 3 parselin bir kısmı ile 7344 ada 3 parsel ve 7339 ada 1 parsel arasındaki, fiilen yol olarak kullanılan tapusuz alan konut ve ticaret alanından çıkarılıp kısmen yaya yoluna, kısmen park alanına alındı; 7344 ada 3 parselin Sırça Sokak ve Demokrasi Caddesi köşelerinde köşe kırıkları düzenlendi. Park ve yol alanı yaklaşık 170 m2 artacağı için plan değişikliği Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Kemal Paşa Caddesi ile Yeşil Sokak'ı bağlayan bu yol, mahallelinin kullanımı için yol ve park olarak kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8e8afbadc47a",
+   "ozet": "Kartal Çavuşoğlu Mahallesi 58 pafta 726 ada 45 ve 46 parsellerin güneydoğusunda, kaldırım olarak kullanılan yaklaşık 125 m²'lik tapusuz alan Konut+Ticaret Alanı'ndan Yol Alanı'na alındı ve yol sınırı bu iki parselin sınırına çekildi. Meclis, yolu düzenlediği ve yol alanını artırdığı için değişikliği oybirliğiyle kabul etti. Spor Caddesi daraltılmayacak, bu parsellerin sahiplerine yoldan ek arazi verilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5118719698fa",
+   "ozet": "Kartal Çavuşoğlu Mahallesi'nde 2400 ada 198 parsel için mahkeme iptali sonrası plansız kalan alana yeni uygulama imar planı onaylandı; parselin batısındaki Müge Sokak tarafında yola bırakılacak pay azaltıldı ve yolun 21 m genişliğindeki Spor Caddesi'ne bağlandığı yerde dönüş yumuşatıldı. Plana \"2400 ada 198 parselde 19.04.2013 t.t.li Uygulama İmar Planındaki yapılaşma hakları aşılamaz\" notu eklendi ve karar oybirliğiyle alındı. Bu 725 m²'lik parselde eski plandakinden fazla yapı yapılamayacak, Müge Sokak'ın güzergâhı yeniden çizilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:1547a6dfc9ab",
+   "ozet": "Çavuşoğlu Mahallesi 58 pafta 726 ada 45 parselde, bugün yol ve kaldırım olarak kullanılan \"C\" ve \"D\" işaretli kısımlar yapı adasının dışında bırakıldı ve imar sınırı parsel sınırına denk getirildi; parselin \"A\" ve \"B\" işaretli kısımları ise bedelsiz olarak belediyeye yol için bırakılıyor. Karar oybirliğiyle alındı. Böylece Spor Caddesi tarafındaki mevcut yol daralmayacak, parsel ticaret ve konut alanı olarak kalmaya devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a00a0727ebed",
+   "ozet": "Kartal Çavuşoğlu Mahallesi'ndeki 658 m² büyüklüğündeki 2370 ada 559 parsel, Sosyal ve Kültürel Tesis Alanı'ndan çıkarılıp 150 ki/ha E:0.50 yapılaşma şartlarıyla K1 Konut Alanı'na alındı. Planlama birimi eşdeğer yeni bir alan önerilmediği için teklifi yönetmeliğe aykırı bulsa da, komisyon parselde 25.06.1964 tarihinde yapı kullanma izni almış bir bina olduğu için teklifi uygun gördü ve meclis kararı oybirliğiyle verdi. Bu parselde artık müze, kütüphane gibi bir kamu tesisi yerine çevresindeki parseller gibi 2 katlı konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f4bda36d851f",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'nde 2400 ada 133 ve 137 parsellerin kuzeyinden geçen imar yolu iptal edildi; açılan alan Konut+Ticaret Alanı, Konut Alanı ve Yeşil Alan olarak düzenlendi. Şehir Planlama Müdürlüğü bu değişikliğin nüfus artışı getirdiğini, kişi başına düşen kamu alanını azalttığını ve 2400 ada 156 ve 158 parselleri yolsuz bıraktığını belirtmesine rağmen İmar ve Bayındırlık Komisyonu raporu CHP Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Bu parsellerin sahipleri artık yolun kapanmasıyla arsalarını kullanabilecek, komşu 156 ve 158 parsellerin yol bağlantısı ise sorun olabilir.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:861af738ef0c",
+   "ozet": "Kartal'da Çavuşoğlu Mahallesi'ndeki 2400 ada 192 parselde, Kartal Çimento İşçileri Yapı Kooperatifi'nin 4 binasının bulunduğu 5967 m² arazideki park alanının tamamen kaldırılıp konuta çevrilmesi itirazı aynen kabul edilmedi; park alanı 12.12.2014 onaylı 1/5000 ölçekli plana uygun şekilde yeniden düzenlenerek itiraz değiştirilerek uygun bulundu. Karar oybirliğiyle alındı. Parseldeki park alanı tamamen kaldırılmıyor, üst plana göre küçültülüp yeri değiştirilerek korunuyor; bu düzenlemeyle sitedeki binaların deprem için yenilenmesinin önü açılıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:19de740244ca",
+   "ozet": "Çavuşoğlu Mahallesi'nde 2400 ada 133 ve 137 parsel sahiplerinin, parsellerin kuzeyinden geçen ve sahada fiilen bulunmayan Dizdar Sokak imar yolunun kaldırılması için 19.04.2013 onaylı 1/1000 ölçekli Kartal Güneyi Revizyon Uygulama İmar Planı'na yaptığı itiraz, İmar Komisyonu raporundaki bilgi paftası şekliyle uygun bulundu. Belediye birimi, yol kaldırılırsa 2400 ada 155, 156 ve 158 parsellerin yola çıkışsız kalacağını ve talebin planlama yönetmeliğine aykırı olduğunu belirtmişti, ancak meclis itirazı oyçokluğuyla kabul etti. Dizdar Sokak çevresinde arsası olanlar için plan değişebilir; konu son kararı vermesi için büyükşehir belediyesine gidecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b9d41bb23cae",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'ndeki 58/1 pafta 2400 ada 192 parselin, kısmen konut alanından çıkarılarak 700 ki/ha yoğunluklu Ticaret+Konut Alanı ve Park Alanı'na alınmasını öngören 1/5000 ölçekli nazım imar planı değişikliği, \"1/1000 ölçekli plan yapılmadan uygulama yapılamaz\" notu eklenerek kabul edildi. Komisyon, parseldeki binaların 12.03.2001 tarihinde ruhsat aldığını ve bugünkü plandaki yeşil alanın ruhsat tarihindeki planda bulunmadığını gerekçe gösterdi; karar oybirliğiyle alındı. Bu parselde yeni bir yapılaşma için önce 1/1000 ölçekli uygulama planının yapılması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9b49484edcc0",
+   "ozet": "Çavuşoğlu Mahallesi'nde 58/1 pafta, 2400 ada, 192 parselin bir kısmının Konut Alanı'ndan Ticaret+Konut Alanı'na alınması ve Park Alanı'nın yerinin değiştirilmesi teklifi karara bağlanmadı; parseldeki mevcut binalar ve ruhsat durumu hakkında Kartal Belediyesi'nden bilgi alınması için dosya Planlama Müdürlüğü'ne geri gönderildi. Komisyon raporu oybirliğiyle kabul edildi. Şimdilik parselde imar planı değişmiyor, teklif bilgi geldikten sonra yeniden görüşülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6e0b0b8b2dfa",
+   "ozet": "Kartal'ın Çavuşoğlu Mahallesi'ndeki Orgeneral Tekin Arıburun Sokağı'nın adı Orgeneral Tekin Arıburun Caddesi olarak değiştirildi. Bu adla karışmaması için aynı mahalledeki Arıburnu Caddesi'nin adı da Çanakkale cephelerinden birinin adını taşıyan Seddülbahir Caddesi oldu ve karar oybirliğiyle alındı. Bu iki yolda oturuyorsan adresin yeni adlarla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:09e94b3829d9",
+   "ozet": "Büyükşehir Belediyesi, Emlak Müdürlüğü'nün ekli listesinde pafta, ada ve parsel numaraları yazılı taşınmazları satın alma teklifini kabul etti; listede 7. sırada yer alan Kartal İlçesi Çavuşoğlu Mahallesi 175 pafta, 655 ada, 1 parsel ise karara alınmadı ve yeniden değerlendirilmek üzere müdürlüğe geri gönderildi. Karar oybirliğiyle alındı. Satın alınacak taşınmazların hangi mahallelerde olduğu karar metninde yazmıyor; Çavuşoğlu'ndaki parsel için şimdilik bir değişiklik yok.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:ff780d02ca2f",
+   "ozet": "Kartal Çavuşoğlu Mahallesi'nde 58 pafta 726 ada 20 parsel, ticaret+konut alanından çıkarılarak yol alanına alındı; burası şu an fiilen 7 metrelik yaya yolu olarak kullanılan ortak giriş yolu. Komşu 18, 21 ve 22 parsellerin sahipleri itiraz etmişti, ancak Büyükşehir Belediye Meclisi kararı oybirliğiyle verdi. Altından su ve atık su hatları geçen bu yol artık imar planında da yol olarak görünecek ve kamunun kullanımına açık kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8e11533295b4",
+   "ozet": "Kartal'da Çavuşoğlu Mahallesi'ndeki 1776 ada 2 parselin Sosyal ve Kültürel Tesis Alanı'nda kalan bölümü Konut Alanı'na alındı, buna karşılık Yakacık Mahallesi 114 pafta 2188 ada 96-100-101-102 parseller Konut Alanı'ndan Sosyal ve Kültürel Tesis Alanı'na alındı; 1776 ada 2 parselin batı cephesindeki mevcut yol güzergâhı korunarak plan değişikliği oybirliğiyle kabul edildi. Takasta fark olan 100 m² yerin rayiç bedeli belediyeye ödenecek, Çavuşoğlu Deresi'nin iki yanında toplam 20 m'lik koruma bandına yapı yapılmayacak ve Afet İşleri Genel Müdürlüğü'nün uygun görüşü olmadan 4 kattan fazla bina yapılamayacak. Yakacık'taki bu parsellerde konut yerine müze, kütüphane, tiyatro gibi sosyal ve kültürel tesisler yapılabilecek, Çavuşoğlu'ndaki parselde ise konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4bff14bd97b9",
+   "ozet": "Kartal Çavuşoğlu Mahallesi'nde 270 pafta, 2400 ada, 216 parselin Ticaret/Konut Alanı'ndan E:3.00 yapılanma şartlarında otel yapılabilecek Turizm Tesis Alanı'na alınması teklifi, başvuru sahibi talebinden vazgeçtiği için işlem yapılmadan Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Parselin imar durumu değişmiyor, Ticaret/Konut Alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9771f454d135",
+   "ozet": "Kartal'da Çavuşoğlu Mahallesi'ndeki 270 pafta, 2400 ada, 216 parselin ticaret ve konut alanından otel yapılabilecek Turizm Tesisleri Alanı'na alınmasını öneren plan değişikliği teklifi karara bağlanmadı; rapor yeniden incelenmek üzere Planlama Müdürlüğü'ne geri gönderildi. Geri gönderme kararı oybirliğiyle alındı. Şimdilik parselde hiçbir değişiklik yok, parsel ticaret ve konut alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

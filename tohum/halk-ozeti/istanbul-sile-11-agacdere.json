@@ -1,0 +1,79 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sile:09f8f9fb1d5a",
+   "ozet": "Belediyenin hissedar olduğu ve bina yapmaya uygun parsellerdeki belediye hisseleri, bedeli belirlenerek parselin diğer ortaklarına satılacak: Üvezli 2340 ada 82 parsel, Yazımanayır 1277 ada 43 ve 44 parseller, Kabakoz 3516 ada 75 parsel, Hasanlı 2023 ada 50 parsel, İmrendere 4138 ada 7 parsel, Ağaçdere 1403 ada 99 parsel, Meşrutiyet 5 ada 11 parsel ile 15 ada 5 parsel (2 katlı betonarme ev ve arsası), Satmazlı 4062 ada 20 parsel, Yeşilvadi 2209 ada 31 parsel ile 2182 ada 43, 44 ve 45 parseller, İmrenli 2259 ada 3 parsel ve Çavuş 105 ada 18 parsel. Plan Bütçe Komisyonu'nun uygun bulduğu rapor oybirliğiyle kabul edildi. Bu parsellerde belediyeyle ortak olan hissedarlar belediyenin payını satın alabilecek; satın almazlarsa ortaklık satış yoluyla giderilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Ağaçdere"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Hasanlı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kabakoz"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Meşrutiyet"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Satmazlı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yazımanayır"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yeşilvadi"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çavuş"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Üvezli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "İmrendere"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "İmrenli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1c557b8d1e8c",
+   "ozet": "Şile'nin Ağaçdere Mahallesi'nde 1401 ada 13 ve 14 parsellerden geçen ama arazide hiç açılmamış 7m genişliğindeki imar yolu plandan kaldırıldı; 13 parselin ortasından geçen ve fiilen kullanılan Meriç Sokak plana 10m genişliğinde yol olarak işlendi. Büyükşehir Belediye Meclisi kararı oybirliğiyle aldı. Böylece imar planı, mahallelinin zaten kullandığı asfalt yolla uyumlu hale geliyor; parsellerdeki yapılaşma hakları değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Ağaçdere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4dcdd93534be",
+   "ozet": "Şile'nin Ağaçdere Mahallesi'nde 1 yolun güzergâhı değiştirildi ve adı olmayan 22 yola ad verildi; ilçede aynı adlı başka bir sokak bulunduğu için \"Dere Çıkmazı Sokağı\" olarak önerilen yolun adı \"Emiroğlu Sokağı\" yapıldı. Karar oybirliğiyle alındı. Bu yollardaki binalar yeni sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Ağaçdere"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

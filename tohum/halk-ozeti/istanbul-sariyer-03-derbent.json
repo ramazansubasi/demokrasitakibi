@@ -1,0 +1,32 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:a8625abaeeb9",
+   "ozet": "Sarıyer'de Kocataş, Poligon, Çayırbaşı, Rumelihisarüstü, Sarıdağ (Merkez), Kazımkarabekirpaşa, Reşitpaşa, Cumhuriyet, Emirgan ve Çamlıtepe (Derbent) mahallelerinde İstanbul Büyükşehir Belediyesi'ne ait arsaların, yalnızca üzerinde binası olan ya da binası daha önce yıkılan hak sahiplerine satılmasına yetki verildi. Bedelin tamamını peşin ödeyemeyenlere tapuya ipotek konularak tapu verilebilecek, tapu alanlar ise tapularını 5 yıl boyunca başkasına devredemeyecek; karar oybirliğiyle alındı. Bu mahallelerde belediye arsası üzerinde binan varsa, dilekçe ve yapı kayıt belgesi, emlak vergisi beyanı gibi belgelerle başvurman gerekecek; yerinde inceleme yapıldıktan sonra satış fiyatını kıymet takdir komisyonu belirleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Çamlıtepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2e16ae4d5228",
+   "ozet": "Sarıyer'in Çamlıtepe (Derbent) Mahallesi'nde 386 ve 387 adalardaki yıllardır süren tapu sorununu çözmek için, arsa sahibi S.S. Oto Sanatkarları Konut Yapı Kooperatifi ile yüklenicisi Cemre İnşaat'ın şartlı bağışı kabul edildi ve protokolü imzalama yetkisi Büyükşehir Belediye Başkanı'na verildi. Kooperatif 32.500 m2 araziyi belediyeye bedelsiz devredecek, 2 etapta 1650 konut hedefleniyor; yüklenici 50.000.000 TL teminat verecek ve karar oybirliğiyle alındı. Belediye arazisindeki 800 evde oturanlar için yakına 600 prefabrik geçici ev kurulacak, kiracılara 1 yıllık kira ödenecek ve boşalan alanda yapılacak yaklaşık 1000 daire mahallede oturanlara verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Derbent"
+    },
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Çamlıtepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

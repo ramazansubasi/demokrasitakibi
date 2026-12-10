@@ -1,0 +1,97 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:e1b89079cc8e",
+   "ozet": "Ataşehir'de Yeni Çamlıca, Mevlana ve Mimar Sinan mahalleleri ile Yenişehir Mahallesi'nin bir kısmını kapsayan 1/5000 ölçekli Nazım İmar Planı kabul edildi. Uzun süredir süren mülkiyet sorunu ve parselasyon planına açılan davalar sonuçlandıktan sonra kurum görüşleri yenilenerek hazırlanan plan, Büyükşehir Belediye Meclisi'nde oybirliğiyle onaylandı. Bu mahallelerde oturanlar için yapılaşma ve arazi kullanımı artık bu yeni üst ölçekli plana göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Mevlana"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Mimar Sinan"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Yeni Çamlıca"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Yenişehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c453ddcb0325",
+   "ozet": "Ataşehir'de Kayışdağı ve Mimar Sinan mahallelerinden başlayıp Maltepe'de Büyükbakkalköy Yolu'na bağlanan Ferhatpaşa Yolu Caddesi, 25 metre genişliğinde yol olarak düzenlenecek; caddeye refüj ve üç noktada kavşak yapılması imar planlarına işlendi. Karar oybirliğiyle alındı. Cadde boyunca bazı parsellerin bir kısmı yola gidebilir, ancak Ferhatpaşa Mahallesi'ndeki ruhsatlı parseller ile Büyükbakkalköy'de 16897, 16899, 16904 ve 16905 adalarda süren imar uygulaması etkilenmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Ferhatpaşa"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Kayışdağı"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Mimar Sinan"
+    },
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Büyükbakkalköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:416a343fc51e",
+   "ozet": "Mevlana Mahallesi'ndeki 9496 m² büyüklüğündeki 7295 parselde, deprem riski nedeniyle yıkılan Akşemsettin Anaokulu'nun yeniden yapılabilmesi için ilkokul alanının bir kısmı Anaokulu Alanı'na çevrildi ve bahçe çekme mesafesinin 10 m'den 5 m'ye düşürülmesi için yapı yaklaşma sınırları yeniden düzenlendi. Karar oybirliğiyle alındı. Parselde Akşemsettin İlkokulu yerinde kalırken anaokulu binası yeniden yapılabilecek ve mahalledeki çocuklar için eğitim hizmeti sürecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Mevlana"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:77ba9cd915c8",
+   "ozet": "Riskli yapıların yıkılıp yeniden yapılmasına yönelik plan notunun eklendiği 1/5000 ölçekli Ümraniye Aşağı, Yukarı Dudullu, Esensehir, Ihlamurkuyu ve Yeni Çamlıca Mahalleleri Nazım İmar Planı değişikliğine, Ataşehir'de Yeni Çamlıca Mahallesi 1048 ada 9 parsel ile Mevlana Mahallesi 944 ada 14 parsel sahiplerinin yaptığı itirazlar reddedildi. İtirazlar, daha önce yapılan arazi kesintilerine yeni kesinti eklenebileceği endişesine dayanıyordu; ancak plan notunun yalnızca ruhsatlı riskli binaların yenilenmesini düzenlediği, bu nedenle itirazların konu dışında kaldığı belirtildi ve karar oybirliğiyle alındı. Riskli binaların eski ruhsatındaki inşaat alanı ve kat sayısıyla yeniden yapılmasına imkân veren plan notu olduğu gibi yürürlükte kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Mevlana"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Yeni Çamlıca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9054ff34592b",
+   "ozet": "Ataşehir'de Mevlana, Yeni Çamlıca ve Mimar Sinan mahallelerini kapsayan 1/5000 ölçekli yeni nazım imar planı teklifi onaylanmadı; TOKİ, Milli Emlak ve Çevre Şehircilik Bakanlığı'ndan mülkiyet sorununun çözümü için görüş alınıp yeniden değerlendirilmek üzere Şehir Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Bu mahallelerde şimdilik yeni bir imar planı yürürlüğe girmiyor, plan çalışması sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Mevlana"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Mimar Sinan"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Yeni Çamlıca"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

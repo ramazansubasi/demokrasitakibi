@@ -1,0 +1,32 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:d524255942b7",
+   "ozet": "Sarıyer'in İstinye Mahallesi'nde belediyeye ait 386 ada 19 parseldeki arazinin 335,87 m²'lik kısmı, trafo merkezi yapılması için TEDAŞ Genel Müdürlüğü'ne 1 TL bedelle 25 yıl süreyle kullanma hakkı verilerek tahsis edildi. Trafo, Çamlıtepe Mahallesi Büyükdere Caddesi No:200'de yapımı süren yeni hizmet binasının elektrik ihtiyacını karşılayacak ve karar oybirliğiyle alındı. Bu parselde yeni bir trafo merkezi kurulacak, bölgenin elektrik dağıtımı güçlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "İstinye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:57d7de816a54",
+   "ozet": "Sarıyer'de İstinye Mahallesi tapusuna kayıtlı 386 ada 19 parsel (527.973,65 m²) ile 388 ada 3 parsel (538.274,96 m²) üzerindeki Hacıosman Korusu'nun adı \"Hacıosman Atatürk Kent Ormanı\" oldu; talep edilen \"Atatürk Kent Ormanı\" adı, eski mevki adının kaybolmaması ve aynı adın tekrar kullanılmaması için bu şekilde değiştirildi. Bir kulübe tahsisli, hazineye, özel mülkiyete ya da Boğaziçi İmar Müdürlüğü binasına ait parseller kent ormanına dahil edilmedi. Komisyon raporu, CHP ve İYİ Parti grubunun karşı oyuna rağmen oyçokluğuyla kabul edildi; koru artık bu yeni adla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Çamlıtepe"
+    },
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "İstinye"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

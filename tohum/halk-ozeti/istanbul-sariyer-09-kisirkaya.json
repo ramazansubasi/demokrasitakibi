@@ -1,0 +1,98 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:ab463e3b2f14",
+   "ozet": "Sarıyer'de Kısırkaya Mahallesi ile Gümüşdere Mahallesi'nden geçen Kemerburgaz Gümüşdere Yolu Sokağı'nın bir kısmının güzergâhı, Kuzey Marmara Otoyolu inşaatı nedeniyle yolun fiilen 1827 ada 1 parsel üzerinden geçmesi sebebiyle bu yeni duruma göre değiştirildi. Karar oybirliğiyle alındı. Bu yoldan adres alan bina olmadığı için kimsenin adresi değişmiyor; yolun adres kayıtlarında doğru yerde görünmesi ambulans, itfaiye ve polisin bölgeye daha hızlı ulaşmasına yardımcı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Gümüşdere"
+    },
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Kısırkaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sariyer:3da7e2c21445",
+   "ozet": "Kısırkaya Mahallesi'nde 1827 ada 1 parsel üzerinden geçen Kemerburgaz Gümüşdere Yolu Sokağı'nın yol aksı, Kuzey Marmara Otoyolu nedeniyle değiştiği için hazırlanan krokiye göre yeniden düzenlenecek. Karar oybirliğiyle alındı. Bu sokakta oturanların adres kayıtları yeni yol hattına göre güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Kısırkaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0abf1ea4831c",
+   "ozet": "Sarıyer'in Kısırkaya Mahallesi'nde 93 ve 195 parseller arasında kalan, kimseye ait olmayan yaklaşık 750 m²'lik alana İSKİ'nin talebiyle Atıksu Arıtma/Fosseptik Tesisi yapılabilmesi için koruma amaçlı imar planı değişikliği kabul edildi. Şu an çoğunlukla boş olan ve bir kısmında tekne tamir barınağı bulunan alan, Devlet Su İşleri'nin taşkın riski nedeniyle verdiği olumsuz görüşe rağmen planlandı ve karar oybirliğiyle alındı. Plan, Çevre, Şehircilik ve İklim Değişikliği Bakanlığı'nın onayına gidecek; onaylanırsa mahalleden gelen atık sular derelere akmak yerine bu tesiste arıtılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Kısırkaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sariyer:c415505dca69",
+   "ozet": "Gümüşdere, Kısırkaya, Rumelifeneri ve Garipçe mahalleleri ile Uskumruköy'ün köy yerleşik alanının kırsal mahalle sayılması için hazırlanan kırsal yerleşik alan çalışması bu toplantıda onaylanmadı; kurum görüşlerinin büyük kısmı bu mahallelerin kırsal nitelik taşımadığını ve belediye hizmetlerinden yararlandığını belirttiği için dosya, hukuk görüşü alınmak üzere Emlak ve İstimlak Müdürlüğü'ne geri gönderildi. Komisyon raporu meclisten oyçokluğuyla geçti. Bu mahallelerde şimdilik bir değişiklik yok; kırsal mahalle talebi hukuki inceleme bittikten sonra yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Garipçe"
+    },
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Gümüşdere"
+    },
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Kısırkaya"
+    },
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Rumelifeneri"
+    },
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Uskumruköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sariyer:4396c2d023b9",
+   "ozet": "Gümüşdere ve Kısırkaya mahallelerinin kırsal yerleşik alan olarak belirlenmesi teklifleri birleştirildi, ancak henüz karara bağlanmadı; İmar, Bütçe ve Hukuk komisyonlarının çalışmaya devam etmesine karar verildi. Tarım İlçe Müdürlüğü başta olmak üzere ilgili kurumların görüşü alınacak, İstanbul Büyükşehir Belediyesi'nden geçen diğer ilçelerdeki örnekler incelenecek ve eksik belgeler tamamlanacak; karar oybirliğiyle alındı. Bu iki mahallede şimdilik bir değişiklik yok, kırsal yerleşik alan tespiti komisyon çalışmaları bitince yeniden meclise gelecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sariyer:06cb3f00aa09",
+   "ozet": "Kısırkaya Mahallesi'ndeki 54, 55, 57 ve 58 parsel numaralı taşınmazlar ile mahkeme kararıyla iptal olan P.V ve P.IX numaralı poligonların bulunduğu alanlarda yapılacak orman kadastrosu ve 2/B çalışmaları için meclis bir asil ve bir yedek bilirkişi seçti. Karar oybirliğiyle alındı. Bu bir görevlendirme kararı olsa da bu alanlarda taşınmazı olanlar, 2/B çalışmalarının 09.05.2022 tarihinden sonra başlayacağını bilmeli.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Kısırkaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:53178a1e6908",
+   "ozet": "Sarıyer'in Kısırkaya Mahallesi'nde Deniz Alası Sokağı'nın güzergâhı 3 pafta 53 numaralı parselin kuzeyinden itibaren değiştirilerek kadastral boşluktan geçecek şekilde güncellendi; İncekum Sokağı ise 188 sayılı parselin önünden başlayıp orman yolunu izleyerek Sarıyer-Eyüpsultan ilçe sınırına kadar uzatıldı. Karar oybirliğiyle alındı. Bu iki sokakta oturanların adres ve kapı numarası bilgileri yeni güzergâha göre güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Kısırkaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

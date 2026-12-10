@@ -1,0 +1,866 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:66f64193bf84",
+   "ozet": "Burhaniye Mahallesi'nde Sağlık ve Eğitim Vakfı'na ait 447,80 m² büyüklüğündeki 731 ada 36 parsel ile 790,00 m² büyüklüğündeki 37 parsel, Orta Yoğunluklu Konut Alanı'ndan çıkarılıp Özel Eğitim Alanı'na alındı ve yanlarındaki özel kolejin bulunduğu 96 parselle birleşti. Planda Tunuslu Mahmutpaşa Caddesi 15 metrelik yol olarak korunuyor, toplam yapılaşma hakkı eski plandaki sınırı aşamayacak ve karar oybirliğiyle alındı. Bu parsellerde konut yerine anaokulundan liseye kadar özel okul binaları yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4bc41917c239",
+   "ozet": "Üsküdar'da Burhaniye Mahallesi 789 ada 4, 21, 23, 24, 25, 26, 28, 29, 31, 33, 34, 35, 41 parseller ile Kısıklı Mahallesi 798 ada 32, 35, 38, 63 parsellerin de bulunduğu alanın 1/1000 ölçekli koruma amaçlı uygulama imar planı değişikliği onaylandı; alan konut alanı (TAKS:0.15, en çok 6,50 m), günübirlik tesis alanı (E:0.05, en çok 4.50 m), İSKİ hizmet alanı, park ve genel otopark alanı olarak düzenlendi. Karar oybirliğiyle alındı. Boğaziçi geri görünüm bölgesindeki bu alanda 789 ada 24 parselin tamamı kamuya bırakılacak, fay hattı koruma bandında yapılaşmaya izin verilmeyecek ve yapılarda parsel bazında zemin raporu şartı aranacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:3e2b96c1b3f0",
+   "ozet": "Burhaniye Mahallesi'ndeki 716 ada 42 parselde bulunan 548,81 m²'lik taşınmazın Maliye Hazinesi'ne ait 13,73 m²'lik payının belediyeye satın alınması için Belediye Encümenine yetki verildi. Karar oy birliğiyle alındı. Bu alım tamamlanınca taşınmazın tamamı belediyenin olacak ve belediye bu yeri tek başına kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:9a227773b033",
+   "ozet": "Burhaniye Mahallesi'nde 789 ada parselleri ile 725 ada 101 parselin bir kısmı ve Kısıklı Mahallesi'nde 798 ada parsellerinin bir bölümü, Büyük ve Küçük Çamlıca sit alanındaki 1/1000 ölçekli koruma amaçlı imar planında \"İSKİ Kaptaj Alanı\" olmaktan çıkarılıp çevredeki kullanım ve yapılaşma şartlarına göre yeniden planlandı. Büyükşehir Belediye Meclisi'nin park alanının azaltıldığı gerekçesiyle geri gönderdiği plan düzeltilerek yeniden hazırlandı ve meclis oy birliğiyle kabul etti. Plan Büyükşehir Belediyesi'nin onayına gidecek; onaylanırsa bu parsellerin sahipleri plana göre yapı yapabilecek, ancak fay hattı koruma bandında yapılaşmaya izin verilmeyecek ve park, yol gibi kamu alanları kamuya geçmeden uygulama yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:e86afc202a55",
+   "ozet": "Burhaniye Mahallesi'nde Sağlık ve Eğitim Vakfı'na ait 447.80 m²'lik 731 ada 36 parsel ile 790 m²'lik 37 parsel, uygulama imar planında Konut Alanı'ndan Özel Eğitim Alanı'na alındı; böylece bitişikteki 96 parseldeki yetersiz kalan özel eğitim alanı genişletilecek. Karar Belediye Meclisinde oy çokluğuyla kabul edildi. Bu parsellerde konut yerine özel eğitim tesisi yapılabilecek, ancak toplam yapılaşma hakkı artmayacak ve otopark ihtiyacı parselin kendi içinde karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:39abffcc8414",
+   "ozet": "Üsküdar Belediyesi'nin Hayrettin Çavuş Mahallesi'ndeki 256 ada 73 parsele yaptığı Milli Emlak hizmet binasının kalan 85.435.164,69 TL'lik alacağına karşılık Hazine'den Arnavutköy Haraççı Mahallesi 5956 ada 1 parselin (70.000.000,00 TL), Büyükçekmece Fatih Mahallesi 2851 ada 11 parselin (9.000.000,00 TL) tamamı ile Burhaniye Mahallesi 716 ada 42 parselin 117,00 m²'lik kısmı (6.435.164,69 TL) belediyeye geçecek; mahkeme tedbiri bulunan Maltepe Altayçeşme Mahallesi 15080 ada 10 parsel ise Hazine'ye geri verilecek. Karar oy birliğiyle alındı. Belediye Encümeni bu yerleri ihaleyle satabilecek, belediye ve şirketlerinin prim borcu için Sosyal Güvenlik Kurumu'na devredebilecek ya da kamulaştırma ve takasta kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d96c356c9bda",
+   "ozet": "Burhaniye Mahallesi 789 ada parseller ve 725 ada 101 parselin bir kısmı ile Kısıklı Mahallesi 798 ada parsellerinde, park alanını azaltıp konut alanını artıran 1/1000 ölçekli koruma amaçlı uygulama imar planı değişikliği teklifi, üst ölçekli planla farklılıklar ve uygulamada belirsizlikler bulunduğu gerekçesiyle yeniden değerlendirilmek üzere Üsküdar Belediyesi'ne geri gönderildi. Karar oybirliğiyle alındı. Bu alanlarda şimdilik plan değişmiyor, yürürlükteki plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:aa5fa14e7055",
+   "ozet": "Üsküdar'ın Burhaniye Mahallesi'nde Tunuslu Mahmutpaşa Caddesi ile Hacı Reşit Paşa Sokağı arasında kalan, 1326 ada 60 parsel ile 732 ada 40 parselin arasından geçen isimsiz yola \"Nazar Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yol üzerindeki binalar artık Nazar Sokağı adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:745176228fa9",
+   "ozet": "Burhaniye Mahallesi'nde Tunuslu Mahmutpaşa Caddesi ile Hacı Reşitpaşa Sokağı arasında kalan isimsiz sokağa \"Nazar Sokak\" adı verildi. Karar oybirliğiyle alındı. Bu sokaktaki binalar artık Nazar Sokak adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:32c37d102152",
+   "ozet": "Burhaniye Mahallesi'nde 789 ada 4, 21, 23, 24, 25, 26, 28, 29, 31, 33, 34, 35, 41 parseller ile Kısıklı Mahallesi'nde 798 ada 32, 35, 38, 63 parseller ve 725 ada 101 parselin bir kısmının da içinde olduğu alan, Büyük ve Küçük Çamlıca sit alanını koruyan 1/1000 ölçekli imar planında İSKİ Kaptaj Alanı'ndan çıkarılarak orta yoğunluklu konut, günübirlik tesis, İSKİ hizmet alanı, park, genel otopark ve yol alanına ayrıldı. Konut alanlarında bina yüksekliği en çok 6.50 m, günübirlik tesis alanlarında en çok 4.50m olacak; fay hattı koruma bandında yapı yapılamayacak ve karar oy birliği ile alındı. Bu parsellerin sahipleri yıllardır yapılaşmaya kapalı olan arsalarında, onaylı projeyle ve parsel bazında jeolojik rapor alarak yapı yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:da466d44398d",
+   "ozet": "Üsküdar'da Kısıklı Mahallesi 798 ada ile Burhaniye Mahallesi 789 ada parsellerini kapsayan 15.07.2023 onaylı 1/5000 ölçekli koruma amaçlı nazım imar planı değişikliğine askı süresinde yapılan iki itiraz reddedildi. İtirazlardan biri 789 ada 25 ve 29 parsellerin günübirlik tesis alanından konut alanına alınmasını ve 23 ile 24 parsellerdeki genel otoparkın kaldırılmasını, diğeri ise 789 ada 21 parselde yeni bir düzenleme yapılmamasını istiyordu; karar oybirliğiyle alındı. Plan değiştirilmeden yürürlükte kalıyor, bu parsellerde günübirlik tesis, otopark, park ve konut alanı kullanımları aynen geçerli.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dcdee608f073",
+   "ozet": "Üsküdar'da Kısıklı Mahallesi'ndeki 789 ada 4, 21, 25, 29, 31, 33, 34, 41 parseller ile 798 ada 32, 35, 63 parseller ve 12, 13 parsellerin bir kısmı, Burhaniye Mahallesi'ndeki 725 ada 101 parselin bir kısmıyla birlikte, Vakıf İhsaniye Suyu'na ait olmadığı halde yanlışlıkla İSKİ Kaptaj Alanı (su kaynağı koruma alanı) olarak çizilen yerlerden çıkarıldı ve çevredeki imar kullanımına göre yeniden düzenlendi. Plan değişikliği koruma kurulu ve tabiat varlıkları komisyonu onayından sonra meclise geldi ve oyçokluğuyla kabul edildi. Bu parsellerin sahipleri artık arsalarını çevredeki parsellerle aynı yapılaşma kurallarıyla kullanabilecek; Vakıf İhsaniye Suyu'nun kaynak ve boru parselleri ise koruma alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:5aaa20b8324f",
+   "ozet": "Burhaniye Mahallesi'nde 212 pafta, 725 ada, 135 parselin doğusundaki yol alanında trafo kurulması için TEDAŞ Genel Müdürlüğü'ne 30 yıllığına, 1 TL bedelle kullanım hakkı (irtifak hakkı) verildi. Karar oybirliğiyle alındı. Bu yol alanına mahallenin elektrik altyapısı için bir trafo yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:b90468753b1e",
+   "ozet": "Burhaniye Mahallesi'nde 212 pafta, 725 ada, 169 parsel numaralı belediye arsasının kuzey tarafına trafo kurulması için TEDAŞ Genel Müdürlüğü'ne 30 yıllığına, 1 TL bedelle kullanım hakkı verildi. Karar oybirliğiyle alındı. Bu yere kurulacak trafo, çevredeki elektrik dağıtımına hizmet edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5b17adc96901",
+   "ozet": "Üsküdar'ın Burhaniye Mahallesi'ndeki 716 ada 31 parselde, 2 katlı bir evin üstüne denk gelen 388 m² park alanı konut alanına, parselin otopark olarak kullanılan 388 m²'lik konut kısmı ise park alanına alındı; park aynı parsel içinde yaklaşık 10 m batıya kaydırılmış oldu. Yeşil Alan ve Tesisler Yapım Şube Müdürlüğü park bütünlüğünün bozulduğu gerekçesiyle olumsuz görüş verse de karar CHP ve İYİ Parti grubunun muhalefetine karşın oyçokluğuyla kabul edildi. Mahalledeki toplam park büyüklüğü değişmiyor, ancak parkın yeri değişiyor ve mevcut ev konut alanında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bcf06593eb08",
+   "ozet": "Burhaniye Mahallesi'nde Sağlık ve Eğitim Vakfı'na ait 731 ada 36 ve 37 parsellerin konut alanından Özel Eğitim Alanı'na alındığı 26.07.2021 onaylı plan değişikliğine yapılan itiraz reddedildi. İtirazda trafik yoğunluğu, öğrenci servislerinin güvenliği ve Tunuslu Mahmutpaşa Caddesi'nde sokak güvenliği gerekçe gösterilmişti; karar CHP ve İYİ Parti grubunun karşı oyuna rağmen oyçokluğuyla alındı. Bu iki parsel özel eğitim alanı olarak kalıyor, yanındaki 96 parseldeki okul alanı genişleyebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:bf6e2a89da78",
+   "ozet": "Burhaniye Mahallesi 716 ada 31 parselin doğusunda, mevcut 2 katlı bir binanın üzerine denk gelen park alanı TAKS:0.15, en çok 12.50 m yükseklikte konut alanına alındı; aynı büyüklükteki park alanı ise parselin kuzeybatısına, sahiplerin otopark olarak kullandığı yere yaklaşık 20 m kaydırıldı. Değişiklik oyçokluğuyla kabul edildi; Büyükşehir Belediyesi'nin yeşil alanlar biriminin olumsuz görüşüne rağmen park büyüklüğünün korunduğu ve yapı ile nüfus yoğunluğunun artmadığı belirtildi. Mahalledeki park alanının yeri değişiyor; parsel İstavroz Deresi'nin taşkın önlemli yapılaşma alanında kaldığı için, park alanı belediyeye geçmeden bu parselde yapı izni verilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:02862ae8429a",
+   "ozet": "Burhaniye Mahallesi'nde 212 pafta, 725 ada, 169 parselin kuzeyindeki meydan (açık yeşil alan) parçası belediye adına tapuya kaydedilecek ve buraya trafo kurulması için TEDAŞ Genel Müdürlüğü'ne 30 yıllığına, 1 TL bedelle kullanım hakkı verilecek. Karar oyçokluğuyla alındı. Bu meydanın bir bölümüne elektrik trafosu yapılacak ve o kısım 30 yıl boyunca trafo için kullanılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:147c5366bcd7",
+   "ozet": "Burhaniye Mahallesi'nde 212 pafta, 725 ada, 168 parseldeki belediye taşınmazının 53,92 m²'lik bölümü, trafo kurulması için 30 yıllığına 1 TL bedelle TEDAŞ Genel Müdürlüğü'ne kullanım hakkı olarak verildi. Karar oybirliğiyle alındı. Bu parselin bir köşesine elektrik trafosu kurulacak ve bölgenin elektrik altyapısı güçlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:579886ea9411",
+   "ozet": "Kısıklı Mahallesi'nde İSKİ'ye ait Vakıf İhsaniye Suyu parselleri dışında kalıp yanlışlıkla İSKİ Kaptaj Alanı gösterilen 789 ada 4, 21, 25, 29, 31, 33, 34, 41 parseller ile 798 ada 32, 35, 63, 13 parseller için plan değişikliği kabul edildi: 789 ada 25 parsel ile 23, 24 ve 29 parsellerin bir kısmı Günübirlik Tesis Alanı'na alındı, 789 ada 4, 21, 31, 33, 41 ve 29 parsellerde park ve konut alanları yeniden düzenlendi, 726 ada 1 parsel ve 789 ada 23 parselin bir kısmı Genel Otopark Alanı oldu, 789 ada 26, 28, 34, 35 parseller ile Burhaniye Mahallesi 725 ada 101 parselin bir kısmı İSKİ için Belediye Hizmet Alanı olarak ayrıldı. Komisyon raporu, CHP ve İYİ Parti grubunun karşı oyuna rağmen oy çokluğuyla kabul edildi. Bu parsellerin sahipleri artık kaptaj alanı kısıtından kurtuluyor ve yerlerini yeni plandaki kullanıma göre değerlendirebilecek; mahalleye otopark ve günübirlik tesis alanı da kazandırılıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:05578d341028",
+   "ozet": "Burhaniye Mahallesi'nde 720 ada 1 parseldeki 280,00 m² büyüklüğündeki taşınmaz, önce Maliye Hazinesi adına kayıtlıyken belediye adına tescil edilmişti; meclis bu yerin kanun gereği ilgilisine satılmasına izin verdi. Karar oybirliğiyle alındı. Bu parselin hak sahibi kişi, yeri belediyeden satın alabilecek; mahallenin geri kalanı için bir değişiklik yok.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:3d7119795bad",
+   "ozet": "Burhaniye Mahallesi'nde 209 pafta 733 ada 4 parselin kuzeyindeki park alanından ayrılan (A) ile gösterilen bölüm Üsküdar Belediyesi adına tapuya kaydedilecek ve buraya trafo kurulması için TEDAŞ Genel Müdürlüğü'ne 30 yıllığına 1 TL bedelle kullanım hakkı verilecek. Karar oybirliğiyle alındı. Bu parselin yanındaki parkın bir bölümüne elektrik trafosu yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6034647ba1ac",
+   "ozet": "Üsküdar Burhaniye Mahallesi'nde Sağlık ve Eğitim Vakfı'na ait 447,80 m² büyüklüğündeki 731 ada 36 parsel ile 6496,44 m² büyüklüğündeki 37 parsel, Orta Yoğunluklu Konut Alanı'ndan Özel Eğitim Alanı'na alındı; 26.09.2016-14.09.2018 tasdik tarihli plandaki toplam yapılaşma hakkı aşılamayacak. Karar, İstanbul 1 Numaralı Tabiat Varlıklarını Koruma Bölge Komisyonu görüşü doğrultusunda oyçokluğuyla alındı. Bu parsellerde konut yerine okul gibi özel eğitim binaları yapılabilecek, uygulama ise ilçe belediyesinin onaylayacağı projeye ve komisyonun görüşüne göre yürüyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:3f075ee91246",
+   "ozet": "Burhaniye Mahallesi 214 pafta 716 ada 15 parseldeki 725,00 m² büyüklüğündeki taşınmaz, Hazine'den belediye adına tapuya geçirildikten sonra yasa gereği ilgilisine satılacak. Karar oyçokluğuyla alındı. Bu arsa üzerinde hak sahibi olan kişi, yeri belediyeden satın alarak tapusunu kendi adına alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:e5ae55f82325",
+   "ozet": "Belediyeye ait Burhaniye Mahallesi 719 ada 45 parseldeki taşınmaz, Rize Dernekler ve Vakıflar Birliği Vakfı'na 25 yıl süreyle bedelsiz olarak verilecek; yer aşevi, öğrenciler için misafirhane, kütüphane, eğitim ve toplantı salonları, kültür ve tarih müzeleri ile sosyal ve kültürel etkinlik alanı olarak kullanılacak. Belediye Başkanı'na protokolü imzalama yetkisi verildi ve karar oyçokluğuyla alındı. Bu tahsis için Çevre ve Şehircilik Bakanlığı'nın onayı gerekiyor; onay çıkarsa mahallede bu hizmetlerin verileceği bir yer açılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:73d56a62894e",
+   "ozet": "Burhaniye Mahallesi'nde 725 ada 18 parselden ayrılarak oluşan, imar planında Orta Öğretim Tesis Alanı'nda kalan 5.714,89 m² büyüklüğündeki 725 ada 168 parsel, sahibi iki şirket tarafından belediyeye bedelsiz bağışlandı. Bağış, arsanın Milli Eğitim Bakanlığı'na bağlı devlet okulu olarak kullanılması şartının tapuya işlenmesi koşuluyla oybirliğiyle kabul edildi. Bu arsaya mahalle için yalnızca devlet okulu yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:6a7a4b510bc5",
+   "ozet": "Burhaniye Mahallesi'nde her Cuma kurulan semt pazarının Kanuni Sultan Süleyman Sokağı'ndan başka bir sokağa taşınması talebi reddedildi. Pazar, 10/09/2020 tarihli 76 sayılı meclis kararıyla dik ve dar olan Osman Gazi Sokağı'ndan buraya taşınmıştı; mahkeme talebin meclisçe değerlendirilmesini istediği için konu meclise geldi ve karar oybirliğiyle alındı. Cuma pazarı Kanuni Sultan Süleyman Sokağı'nda kurulmaya devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:e14d5de924f6",
+   "ozet": "Belediyeye ait Burhaniye Mahallesi 134 pafta 742 ada 14 parseldeki 11.259,59 m²'lik taşınmazın 8,29 m²'lik hissesi ile Çengelköy Mahallesi 1336 ada 34 parseldeki 3.145,10 m²'lik taşınmazın gelir elde etmek için ihaleyle satılmasına karar verildi ve satış yetkisi Belediye Encümeni'ne verildi. Karar oyçokluğuyla alındı. Bu iki yer ihaleye çıkacak ve satışı yapıldığında yeni sahibine geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Çengelköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4571277fd84f",
+   "ozet": "Üsküdar'da Kısıklı Mahallesi 789 ada 4, 21, 25, 29, 31, 33, 34, 41 parseller ile 798 ada 32, 35, 63 parseller \"İSKİ Kaptaj Alanı\" yani su kaynağı koruma alanından çıkarılıp çevredeki plan kullanımlarına göre yeniden düzenlenirken, Vakıf İhsaniye Suyu'na ait Kısıklı Mahallesi 798, 789 ve 785 ada parselleri ile Burhaniye Mahallesi 725 ada parselleri su kaynağı alanı olarak korunacak. Komisyon teklifi ret ve bilgi paftalarındaki haliyle kabul olarak değiştirerek uygun buldu, meclis bu raporu oybirliğiyle kabul etti. Yanlışlıkla su kaynağı alanına alınmış parsellerin sahipleri, kentsel ve doğal sit kurallarına bağlı kalarak parsellerini çevredeki yapılaşma koşullarıyla kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9920a578e5ea",
+   "ozet": "Üsküdar Burhaniye Mahallesi'nde 849,3 m² büyüklüğündeki 743 ada 16 parselin park ve yol alanından çıkarılıp konut alanına alınması talebi, mahkemenin belediyenin ilk ret işlemini iptal etmesinin ardından yeniden görüşüldü ve uygun bulunmadı. Karar oybirliğiyle alındı. Fiilen Çamlıca Caddesi olarak kullanılan bu parsel imar planında park ve yol alanı olarak kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:5636fe60b685",
+   "ozet": "Burhaniye Mahallesi'nde her Cuma kurulan semt pazarı, Osman Gazi Sokak dar olduğu ve sokağın boydan boya özel bir mülkün parsel sınırları içinde kaldığı için Kanuni Sultan Süleyman Sokak'a taşındı. Karar oybirliğiyle alındı. Cuma pazarı artık Kanuni Sultan Süleyman Sokak'ta kurulacak; itfaiye ve ambulans geçişi ile evlere giriş için yol bırakılacak, pazar kapandıktan sonra sokak temizlenip dezenfektanlı suyla yıkanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:408805b4e4a2",
+   "ozet": "Üsküdar'ın Burhaniye Mahallesi'nde Sağlık ve Eğitim Vakfı'na ait 731 ada 36 ve 37 parseller, Orta Yoğunluklu Konut Alanı'ndan Özel Eğitim Alanı'na alındı; komisyonun eklediği \"Meri plandaki toplam yapılaşma hakkı aşılamayacaktır\" notuyla birlikte kabul edildi. Karar CHP ve İYİ Parti Grubu'nun muhalefetiyle oyçokluğuyla alındı. Bu iki parselde konut yerine yandaki 96 parseldeki okulu büyütecek özel eğitim binaları yapılabilecek, ama bugünkü planın izin verdiğinden fazla inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:97e442522cbc",
+   "ozet": "Burhaniye Mahallesi'nde 210 pafta 712 ada 8 parselin güneybatısındaki belediye alanında trafo kurulması için TEDAŞ Genel Müdürlüğü'ne 30 yıllığına, 1 TL bedelle kullanım hakkı (irtifak hakkı) verildi. Karar oyçokluğuyla alındı. Bu alana TEDAŞ trafo yapabilecek, bu da mahallenin elektrik altyapısını etkileyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c7b6db03c912",
+   "ozet": "Üsküdar Burhaniye Mahallesi'nde 32081.00 m² büyüklüğündeki 725 ada 18 parselin bir kısmı, belediye ile parsel sahibi şirket arasındaki protokol gereği Dini Tesis Alanı, Açık ve Yeşil Alan (Meydan), Ortaöğretim Alanı ve Yol Alanı olarak planlandı; meydanın altına katlı otopark ve otobüs peronları yapılabilecek. Komisyonun eklediği plan notuna göre bu kamu alanları belediyeye bedelsiz devredilmeden parselin konut alanında kalan kısmına inşaat ruhsatı ve yapı kullanma izni verilmeyecek; karar oybirliğiyle alındı. Şu an açık otopark ve otobüs durağı olarak kullanılan bu alanda mahalleye cami, lise, meydan ve yeraltı otoparkı yapılabilecek, parseldeki tarihi hamam kalıntısıyla ilgili çalışmalar müze denetiminde yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e36a93da6650",
+   "ozet": "Burhaniye Mahallesi'nde Mehmetçik Sokağı ile Eski Orta Sokağı arasındaki isimsiz yola \"Şehit Abdullah Bozkurt Sokağı\", Çengelköy Mahallesi'nde Engin Caddesi ile Merve Sokağı arasındaki isimsiz yola \"Şehit Okan Altıparmak Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yollardaki binalar artık bu yeni sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Çengelköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:df28b4744084",
+   "ozet": "Burhaniye Mahallesi'nde belediyeye ait, 211 pafta 725 ada 36 parseldeki 1.276,00 m²'lik konut alanı arsanın ihaleyle satılması için Belediye Encümeni'ne yetki verildi. Karar oyçokluğuyla alındı. Satıştan gelecek para belediye bütçesine aktarılacak, arsa ihaleyle yeni sahibine geçebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:da45829044ab",
+   "ozet": "Belediyeye ait Abdullahağa Mahallesi 1334 ada 34 parseldeki 900,00 m²'lik ilköğretim tesis alanı (6.030.000,00 TL), Maliye Hazinesi'ne ait Burhaniye Mahallesi 725 ada 36 parseldeki 1.276,00 m²'lik konut ve yol alanı (3.172.600,00 TL) ile Pazarbaşı Mahallesi 195 ada 49 parseldeki 914,00 m²'lik kültürel tesis alanıyla (3.122.000,00 TL) takas edilecek. Belediye aradaki 264.600,00 TL farkı Hazine'ye ödeyecek ve karar oyçokluğuyla alındı. Bu takasla Burhaniye ve Pazarbaşı'ndaki parseller belediyeye, Abdullahağa'daki okul alanı Hazine'ye geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:56c755be8a84",
+   "ozet": "Üsküdar'ın tarihi görünümünü korumaya yönelik 1/5000 ölçekli nazım imar planının 3. etabına 27/10/2016-25/11/2016 askı döneminde yapılan itirazlar görüşüldü; 725 ada 105 parsel ile 731 ada 70 parseldeki itirazlar düzenlenmiş haliyle kabul edildi, diğer konularda mevcut plan korundu. Burhaniye Mahallesi 740 ada 5-6-7-8-9-10-17-18-19-20 parsellere özel eğitim alanı verilmesi talebi kabul edilmedi, bu vakıf taşınmazlarının Vakıflar Kanunu kapsamında ele alınması uygun bulundu ve karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. İtirazı kabul edilen iki parsel dışında itiraz edenlerin parselleri için 26/09/2016 tarihli plan aynen geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8dc64d3d58f9",
+   "ozet": "Üsküdar Burhaniye Mahallesi'nde 32081.00 m²'lik 725 ada 18 parselin bir kısmı, park ve yönetici merkez alanından çıkarılarak Dini Tesis Alanı, meydan, 6.136 m2'lik İlköğretim Alanı ve Yol Alanı olarak yeniden planlandı. Değişiklik, belediye ile parsel sahipleri arasında imzalanan protokol gereği kamuya yer kazandırmak için yapıldı ve karar oyçokluğuyla kabul edildi. Okul, cami, meydan ve yol alanları kamuya geçmeden parselin konut alanında kalan kısmında inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:4b365f67a87f",
+   "ozet": "Burhaniye Mahallesi'nde Mehmetçik Sokak ile Eski Orta Sokak arasındaki isimsiz sokağa, 27/07/2016 tarihinde Hakkari'de şehit olan Abdullah Bozkurt'un adı verildi ve sokağın adı \"Abdullah Bozkurt Sokak\" oldu. Karar oybirliğiyle alındı. Bu sokaktaki binalar artık bu yeni adla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:fa28ba4b108b",
+   "ozet": "Burhaniye Mahallesi'nde 129 pafta, 736 ada, 120 parselin bitişiğindeki belediye yerinde trafo kurulması için TEDAŞ Genel Müdürlüğü'ne 30 yıllığına, 1 Kuruş bedelle kullanım hakkı (irtifak hakkı) verildi. Karar oyçokluğuyla alındı. Bu parselin yanına mahallenin elektrik dağıtımı için TEDAŞ trafo yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:2a32af30777a",
+   "ozet": "Burhaniye Mahallesi Eski Orta Sokak'taki, Vakıflar 2. Bölge Müdürlüğü'ne ait olup belediyenin kiraladığı 215 pafta, 740 ada, 3, 4 ve 5 parseldeki 971 m²'lik arsaya yurt binası yapılıp işletilmesi için belediye ile İnsan Eğitimi Kültür ve Yardımlaşma Vakfı arasında işbirliği protokolü imzalanmasına Belediye Başkanı yetkili kılındı. Karar oyçokluğuyla alındı. Protokol imzalanınca bu arsaya vakıf tarafından işletilecek bir yurt binası yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:7e1297277a72",
+   "ozet": "Burhaniye Mahallesi'ndeki Osmangazi Sokak'ta yeniden semt pazarı kurulmasına karar verildi; buradaki eski Cuma pazarı kararı mahkemece iptal edilmişti, mahalle sakinleri pazarın yeniden kurulmasını istedi. Pazara seyyar tuvalet konuldu, itfaiye ve ambulansın geçebileceği şekilde düzenlendi, Yunus Emre Sokak'a bağlanan kısımdaki tezgâhların ortalama 45'er metrelik bölümleri ve şikâyet edilen binaların önündeki tezgâhlar kaldırıldı. Karar oyçokluğuyla alındı; pazar artık Yunus Emre Sokak'taki hastaneden ve Akşemsettin Sokak'taki Nurşen Fuat Özdayı Okulu'ndan uzakta kurulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e3471f11b27d",
+   "ozet": "Üsküdar'ın Burhaniye Mahallesi'nde 219 pafta, 736 ada 93 ve 94 parsellere yapılan itiraz üzerine hazırlanan UİP-401,7 numaralı imar planı değişikliği, Kültür Varlıklarını Koruma Bölge Kurulu ve Tabiat Varlıklarını Koruma Bölge Komisyonu'nun uygun görüşüyle kabul edildi. Karar oyçokluğuyla alındı. Bu parsellerde Boğaz'ın geri görünüm bölgesindeki koruma amaçlı plan bu değişikliğe göre uygulanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:6ef8613ffdb9",
+   "ozet": "Burhaniye Mahallesi'nde belediyeye ait 737 ada 35 parseldeki 674,10 m² arsanın tamamı üzerinde, komşu 737 ada 5 parseldeki binanın A-1, A-2, B-1, B-2, C-1 ve C-2 numaralı daire sahipleri lehine 30 yıl süreli kullanım hakkı (irtifak hakkı) kuruldu. Bu alanın 140,76 m²'si yeşil alan, 311,44 m²'si yol, 221,90 m²'si otopark ve altyapı için kullanılacak; daire sahipleri belediyeye yıllık 39.305,95 TL ödeyecek. Karar oyçokluğuyla alındı ve arsa belediyenin malı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:f0180e2b71ed",
+   "ozet": "Burhaniye Mahallesi'nde belediyeye ait 737 ada 34 parsel ikiye bölünüp 35 ve 36 parseller oluştuğu için, bu parselin satışı için alınan 08/04/2015 tarihli 53 sayılı meclis kararı iptal edildi. Bölünmeden çıkan, imar planında Düşük Yoğunluklu Konut Alanı'nda kalan 1.466,16 m²'lik 737 ada 36 parselin ihaleyle satılması için Belediye Encümeni'ne yetki verildi ve karar oyçokluğuyla alındı. Bu arsa açık ihaleyle satışa çıkarılacak; ilgilenenler belediyenin ihale duyurusunu takip edebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:34e518b144d7",
+   "ozet": "Burhaniye Mahallesi'nde 219 pafta, 728 ada, 12 parselin kuzeybatısından geçen 7.00 metrelik yolun parsel sınırına kaydırılması ve parselin tamamen konut alanı yapılması itirazı kabul edilmedi; bölge için yeni nazım imar planı çalışması sürdüğü için mevcut plan aynen korundu. Karar oybirliğiyle alındı. Bu parselin bir kısmı şimdilik 7.00 metrelik yol alanında kalmaya devam ediyor, son durum yeni bölge planıyla belli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:72d679769be4",
+   "ozet": "Burhaniye Mahallesi'nde köy içi tarihi sit alanındaki 219 pafta, 736 ada, 93 ve 94 parsellerdeki tescilli eski eser yapının koruma kaydı kaldırıldı; 93 parseldeki 3 katlı konut önerisi korunurken 94 parselde 3 katlı, 85 m² taban alanlı konut yapılmasına izin verildi. Bu düzenleme, Üsküdar Boğaziçi Geri Görünüm ve Etkilenme Bölgesi planına yapılan itiraz üzerine koruma kurulunun kararı doğrultusunda hazırlandı ve oybirliğiyle kabul edildi. Bu iki parselin sahipleri artık tescilli yapı sınırlaması olmadan plandaki ölçülerde konut yapabilecek, plan bütününde yoğunluk artışı olmuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d9a6c08362fe",
+   "ozet": "Üsküdar'ın Burhaniye Mahallesi'nde, Burhaniye Abdullahağa Caddesi'nden girilen ve 730 ada 40 parsel ile 730 ada 27 parsel arasında kalan merdivenli isimsiz çıkmaz yaya yoluna Merdiven Çıkmazı Sokağı adı verildi. Karar oybirliğiyle alındı. Bu sokaktaki binalar artık Merdiven Çıkmazı Sokağı adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bd525b0924e9",
+   "ozet": "Burhaniye Mahallesi 216 pafta 719 ada 15 parselin bir kısmında, parselin güneyinden geçen 7 m'lik yaya yolunu kaldırıp batısına 8 m'lik yol açan ve konut alanını 1600 m2'den 1830 m2'ye çıkaran plan değişikliği teklifi kabul edilmedi; mevcut 1/1000 ölçekli planın korunmasına karar verildi. Karar oybirliğiyle alındı. Parselin güneyindeki 7 m'lik yaya yolu yerinde kalıyor ve parselde bugünkü imar kuralları geçerli olmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:48266afabe80",
+   "ozet": "Burhaniye Mahallesi 219 pafta, 728 ada, 12 parselin sahibinin imar planına itirazı kabul edildi: planda bir kısmı yola ayrılan parselde ruhsatlı bina bulunduğu için yol kaldırılıyor, parsel mevcut sınırlarıyla korunarak TAKS:0,15 KAKS:0,30 ve en fazla 6,50 m yükseklikle konut alanı olarak planlanıyor. Karar oyçokluğuyla alındı. Bu parseldeki mevcut bina yol nedeniyle yıkım ya da arsa kaybı riskiyle karşılaşmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:b3a88072d56b",
+   "ozet": "Burhaniye Mahallesi 219 pafta 736 ada 93 ve 94 parsellerin sahiplerinin imar planına itirazı kabul edildi: Koruma kurulu kararıyla tescil kaydı kaldırılan eski eser yapı plandan çıkarıldı ve yerine 94 parselde 85 m² taban oturumlu, 3 kat yüksekliğinde bina yapılabilecek alan tanımlandı. 93 parseldeki 110 m² taban oturumlu, 3 katlı yapı hakkı sürüyor ve değişiklik plandaki toplam yapılaşmayı artırmıyor. Karar oybirliğiyle alındı; bu parsellerin sahipleri artık tarihi yapı kısıtı olmadan yeni bina yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:b44387d99fae",
+   "ozet": "Burhaniye Mahallesi'nde 730 adada, Burhaniye Abdullahağa Caddesi'nden girilen ve merdivenlerden oluşan isimsiz çıkmaz sokağa \"Merdiven Çıkmazı Sokak\" adı verildi. Sokağın adı olmadığı için resmi yazışmalarda sorun yaşayan bu adadaki bir sakinin talebiyle gelen teklif oybirliğiyle kabul edildi. Bu sokakta oturanlar artık resmi işlerde bu sokak adıyla adres kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:0a154be91593",
+   "ozet": "Burhaniye Mahallesi 216 pafta 719 ada 15 parselin güneyinden geçen 7 m'lik yaya yolu kaldırılıp konut alanına katıldı, yol parselin batısına 8 m genişliğinde kaydırıldı. Kazanılan alana eşit büyüklükte bir alan parselin kuzeyinden kamuya bedelsiz bırakılacak, inşaat alanında artış olmayacak ve karar oyçokluğuyla alındı. Bu parselin çevresinde oturanlar için yaya yolunun yeri değişecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:05ebc9b3a2b6",
+   "ozet": "Burhaniye Mahallesi'nde 213 pafta, 737 ada, 34 parseldeki, belediyeye ait ve konut alanında kalan 2.140,26 m² büyüklüğündeki arsanın ihaleyle satılması için Belediye Encümeni'ne yetki verildi. Satış, belediye bütçesine gelir sağlamak amacıyla yapılacak ve karar oyçokluğuyla alındı. Bu arsa ihaleyle satılacak, sonrasında konut alanı olarak yeni sahibince kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:4af5f6c66b71",
+   "ozet": "Burhaniye Mahallesi'nde 735 ada ile 738 ada arasındaki kadastral yola, bu mahallede Raşitbey Sokak No:2'de oturan ve 03/08/1993 tarihinde Hakkari'de şehit düşen Jandarma Er İsmail Avcılar'ın adı verildi; sokağın adı \"Şehit İsmail Avcılar\" oldu. Karar, Altuntaş Apartmanı Yönetimi'nin isteği üzerine oybirliğiyle alındı. Bu sokaktaki binalar artık \"Şehit İsmail Avcılar Sokak\" adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:4f24c4e5ac70",
+   "ozet": "Burhaniye Mahallesi'nde Hacı Reşit Paşa Sokağı'nı Altunizade'ye bağlamak için imar planı gereği açılan yeni sokağa Cami Yolu Sokak adı verildi. Karar oybirliğiyle alındı. Bu yeni sokaktaki binalar artık Cami Yolu Sokak adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:bb02eaa5df82",
+   "ozet": "Belediyenin kiraladığı Burhaniye Mahallesi Çamlıca Caddesi No:73'teki zemin, 1. kat, 2. kat ve çatı arası odasından oluşan bina, İlim Yayma Cemiyeti ile ortak hizmet projesi kapsamında Öğrenci Konuk Evi olarak kullanılacak; bunun için yapılacak protokolü hazırlayıp imzalamak üzere Belediye Başkanına yetki verildi. Karar oyçokluğuyla alındı. Protokol imzalandığında bu bina öğrencilerin kalacağı bir konuk evi olarak hizmet verecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:0572433ceb99",
+   "ozet": "Burhaniye Mahallesi 218 pafta 1326 ada 60 parselin yanındaki park alanına, çevre düzenlemesiyle birlikte bir büfe yapılması için Yap-İşlet-Devret modeliyle 10 yıl süreyle kiraya verilmek üzere ihaleye çıkma yetkisi Belediye Encümeni'ne verildi. Karar, parkın güvenliğini sağlamak ve kamu ihtiyaçlarını karşılamak gerekçesiyle oyçokluğuyla alındı. İhaleyi kazanan firma büfeyi yapıp 10 yıl işletecek, parka gelenler bu büfeden yararlanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:79272a73df5a",
+   "ozet": "Üsküdar Burhaniye Mahallesi'ndeki 1326 ada 56, 60 ve 61 parsellere ilişkin 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı'na Mimarlar Odası'nın yaptığı itiraz reddedildi; planda 56 parsel Yönetici Merkez Alanı, 60 parsel Konut Alanı, 61 parsel Dini Tesis Alanı olarak kalıyor ve bina yüksekliği en çok 9,50 metre. Karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Plan olduğu gibi yürürlükte kalıyor, ancak bu parsellerde 1/1000 ölçekli plan yapılmadan inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:233478ea93eb",
+   "ozet": "Üsküdar Burhaniye Mahallesi 215 pafta 719 ada 28 ve 29 parsellerde konut alanı ile Belediye Hizmet Alanı'nın yerini değiştiren 1/5000 ölçekli koruma amaçlı plan değişikliği, Belediye Hizmet Alanı'nın 09.10.2009 tarihli plandaki büyüklüğü korunacak şekilde yeniden düzenlenmesi şartıyla değiştirilerek kabul edildi. Konut alanında TAKS 0.15, KAKS 0.30 ve en fazla 6.50 metre yükseklik geçerli olacak, 29 parseldeki ağaçlar korunacak ve kamuya geçmesi gereken alanlar kamuya geçmeden inşaat yapılamayacak. Karar oybirliğiyle alındı; bu parsellerde 1/1000 ölçekli uygulama planı yapılmadan inşaata başlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5e8faf463f3f",
+   "ozet": "Üsküdar Burhaniye Mahallesi'ndeki 3948 m²'lik 719 ada 20 parselin bir kısmının yol, kalanının TAKS:0,15 KAKS:0,30 ile ayrık nizam 2 katlı konut alanı yapılmasını öngören plan teklifi onaylanmadı, Üsküdar Belediyesi'ne geri gönderildi. Gerekçe, teklifin üst plandaki 6,50 metre en fazla yükseklik sınırı yerine 2 kat önermesi ve parselin çevresiyle birlikte Üsküdar Belediyesi'nin hazırladığı bölge planlarında ele alınması gerekmesi; karar oybirliğiyle alındı. Bu parselde şimdilik yeni bir imar düzenlemesi yürürlüğe girmiyor, konu bölge planları hazırlanınca yeniden görüşülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:678588b34641",
+   "ozet": "Üsküdar Burhaniye Mahallesi'ndeki 32081 m² büyüklüğündeki 725 ada 18 parselin Küçük Büyük Çamlıca sit alanında kalan kısmı dini tesis alanı, meydan alanı (altında otopark ve peron tüneli), ilköğretim alanı ve yol olarak, Boğaziçi gerigörünüm bölgesinde kalan kısmı ise konut alanı ve yol olarak yeniden düzenlendi; parseldeki toplam yapılaşma hakkı artırılmadı ve ilköğretim alanı küçültülmedi. Meydanın altına arsa sahipleri iki kat otopark ve bir katta peron tüneli yapıp kullanıma hazır halde Büyükşehir Belediyesi'ne verecek ve karar oyçokluğuyla alındı. Otopark ve peron tüneli teslim edilmeden ve okul, cami, yol ve meydan alanları kamuya geçmeden konutlara iskan verilmeyecek; 1/1000 ölçekli plan yapılmadan da inşaata başlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b7006f7c7308",
+   "ozet": "Üsküdar Burhaniye Mahallesi'nde 209 pafta 731 ada 32, 33, 34, 35, 38 ve 39 parsellerde, toplam 6800m2 alandaki Özel Üsküdar SEV İlköğretim Okulu'nun bulunduğu yer için 1/1000 ölçekli koruma amaçlı uygulama imar planı onaylandı; alan TAKS:0.20, KAKS:0.60 ve en fazla 3 kat yapılaşmayla Özel Eğitim Tesis Alanı ve yol alanı oldu. Komisyon, planlama dairesinin bölge planıyla birlikte ele alınması önerisine rağmen plana \"Doğal zemin kotu üzerine çıkan kısımlarda TAKS değeri aşılamaz\" notunu ekleyerek uygun buldu, Meclis de raporu oyçokluğuyla kabul etti. Bu parsellerde yalnızca özel eğitim tesisi yapılabilecek, otopark parsel içinde karşılanacak ve İSKİ hattının iki yanındaki 5'er metrelik şeride bina yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6f30537dd5fc",
+   "ozet": "Üsküdar Burhaniye Mahallesi'nde 218 pafta 1326 ada 56, 60 ve 61 parseller için 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı, komisyonun değiştirdiği plan notlarıyla oyçokluğuyla kabul edildi. Buna göre alan yönetici merkezi alanı (TAKS:0.15, yükseklik 9.50 m), konut alanı (TAKS:0.13, yükseklik 9.50 m), dini tesis alanı ve yol olarak ayrıldı; uygulama ilçe belediyesi ve İstanbul Tabiat Varlıklarını Koruma Bölge Komisyonu'nca onaylanacak avan projeye göre yapılacak. Blok boyutları, kotlar ve çekme mesafeleri 1/1000 ölçekli planda belirlenecek ve bu plan yapılmadan bu parsellerde inşaat uygulaması yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8da02a4b59c3",
+   "ozet": "Üsküdar Abdullahağa Mahallesi'nde 1332 ada 17 ve 40 parseller için hazırlanan koruma amaçlı uygulama imar planı, parsellerin büyük kısmında TAKS:0.15, KAKS:0.30 ve en fazla 6.50 m yükseklikle konut alanı, kalan kısmında 10 m ve 7 m'lik yol alanı ayrılacak şekilde onaylandı. Komisyonun değişiklikleriyle kot ile ilgili 7 numaralı plan notu kaldırıldı ve çatı katı inşaat alanı emsale dahil edildi; karar oyçokluğuyla alındı. Bu parsellerde tescilli yapı için onaylı restorasyon projesine, yeni yapılar için ilçe belediyesi ve koruma kurulunca onaylanacak projeye göre inşaat yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:15f50162021a",
+   "ozet": "Üsküdar Burhaniye Mahallesi'ndeki 719 ada 28 ve 29 parseller için hazırlanan koruma amaçlı imar planı teklifi, Büyükşehir tarafından onaylanmayıp bölge planıyla birlikte bütün olarak ele alınması gerektiği gerekçesiyle Üsküdar Belediyesi'ne geri gönderildi. Teklifte belediye hizmet alanı %7.6 azaltılıyor, 12 metrelik imar yolu güneye kaydırılıyordu ve karar oybirliğiyle alındı. Bu parsellerde şimdilik bir değişiklik olmuyor; konu bölge planı hazırlanırken yeniden değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e016f3cb9535",
+   "ozet": "Üsküdar Burhaniye Mahallesi'nde 730 ada 9, 10, 25 ve 26 parsellerin üzerinden geçen 7 mt.'lik imar yolu iptal edildi, yerine Bayır Sokak'a bağlanan çıkmaz sokak açıldı ve iptal edilen yol konut alanına alındı. Üzerinde tescilli tarihi bina bulunan 240 m²'lik 25 parsel konut alanı olarak kalıyor ve burada koruma kurulunun onayladığı projeye göre yapılaşma olacak; plan değişikliği oybirliğiyle kabul edildi. Bu parsellerin sahipleri artık yol yerine konut alanı olarak plana işlenen arazilerini bu yeni plana göre kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2c35a264b9fa",
+   "ozet": "Üsküdar Burhaniye Mahallesi'ndeki 789 ada 10 parsel, konut alanından Özel Sosyal Kültürel Tesis Alanı'na alındı; burada kütüphane, konferans salonu gibi kültürel yapılar ile öğrenci yurdu gibi sosyal amaçlı yapılar en fazla 2 kat ve TAKS 0,15 ile yapılabilecek. Meclis, istenen 3 bodrum katın iskânını 1 bodrum kata indirerek, bina temelinin radye olması, raylı sistem hattı için Ulaşım Daire Başkanlığı'ndan uygun görüş alınmadan yapı ruhsatı verilmemesi, konut ve ticaret birimi yapılamaması şartlarını ekleyerek değişikliği oyçokluğuyla kabul etti. Bu parselde artık konut yapılamayacak, yalnızca tek bağımsız bölümlü sosyal ve kültürel tesis yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8306cbfd2c6c",
+   "ozet": "Üsküdar Burhaniye Mahallesi 209 pafta 731 ada 32, 33, 34, 35, 38 ve 39 parselleri Konut Alanı'ndan TAKS:0.20, KAKS:0.60 ve 3 katlık Özel Eğitim Tesis Alanı'na alan 21.12.2010 onaylı 1/5000 ölçekli plan değişikliğine yapılan itiraz reddedildi. İtiraz, yapılaşma haklarının artırıldığını ve bir bodrum katın inşaat hesabı dışında bırakıldığını söyleyerek eski plana dönülmesini istiyordu; meclis, vakıf mülkiyetindeki parsellerde özel eğitim tesisi yapılmasına yönelik bu değişikliği koruyarak itirazı oyçokluğuyla uygun görmedi. Toplam 6800m² büyüklüğündeki ve üzerinde Özel Üsküdar İlköğretim Okulu bulunan bu alan özel eğitim tesisi alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a6b53a30a5c4",
+   "ozet": "Üsküdar Burhaniye Mahallesi 202 pafta 1324 ada 4 ve 5 parsellerin yeşil alan ve yoldan çıkarılıp Günübirlik Tesis Alanı ve Otopark Alanı yapılması teklifi, kurum görüşlerine aykırı olduğu gerekçesiyle reddedildi. Park ve Bahçeler Müdürlüğü yeşil alanın azalacağı, Ulaşım Planlama Müdürlüğü de trafiğin artacağı gerekçesiyle olumsuz görüş vermişti; karar oybirliğiyle alındı. Parseller mevcut plandaki gibi yeşil alan ve yol olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b7a06217ddd9",
+   "ozet": "Üsküdar Burhaniye Mahallesi'nde 218 pafta 1326 ada 56, 60 ve 61 parseller ile yakın çevresi için hazırlanan 1/1000 ölçekli koruma amaçlı uygulama imar planı değişikliği onaylandı; buna göre 60 parsel konut alanı (TAKS:0.13, en çok 9,50 m yükseklik), 61 parsel dini tesis alanı, 56 parsel yönetici merkez alanı (TAKS=0.15, en çok 9.50m yükseklik) oldu. Plan Emlak Konut GYO'nun teklifiyle, Küçük ve Büyük Çamlıca doğal ve kentsel sit alanı içinde hazırlandı ve meclis kararı oyçokluğuyla alındı. Bu alanda konut, ibadet yeri ve ticari-idari binalar yapılabilecek; üst plana karşı açılan dava ve itirazlar ise sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8b5b23ad9126",
+   "ozet": "Üsküdar Burhaniye Mahallesi'nde 1326 ada 22, 23, 31, 33, 35 ve 38 parsellere ilişkin 14.06.2010'da onanan 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı'na Şehir Plancıları Odası'nın yaptığı itiraz reddedildi. Oda, planla yeşil alanın kaldırıldığını, dini tesis alanının küçüldüğünü ve yapı yoğunluğunun arttığını öne sürmüştü; meclis komisyon raporunu oyçokluğuyla kabul etti. Bu parsellerde Emlak Konut'un istediği plan yürürlükte kalıyor; yani konut, yönetici merkez alanı ve dini tesis alanı düzenlemesi geçerli.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d0d4959510ac",
+   "ozet": "Üsküdar Burhaniye Mahallesi'nde 218 pafta 1326 ada 22, 31, 33, 35, 38 parseller ile 318 pafta 1326 ada 23 parseli kapsayan ve 14.06.2010'da onaylanan 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı'na yapılan itirazlar reddedildi. Çamlıca sit alanındaki bu parselleri park, yol, yönetici merkez alanı, konut alanı ve dini tesis alanına ayıran plan, Şehir Plancıları Odası'nın açtığı davada önceki planın durdurulmasından sonra hazırlanmıştı; 1324 ada 4 ve 5 parsellerin günübirlik tesis alanı yapılması isteği de kabul görmedi. Karar oyçokluğuyla alındı ve plan olduğu gibi yürürlükte kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fbea31c7083e",
+   "ozet": "Üsküdar Gerigörünüm ve Etkilenme Bölgeleri Revizyon Nazım İmar Planı'na yapılan itirazlar reddedildi: 881 ada 15 parselde dere koruma kuşağının daraltılması ve yapı oturma oranının 0.25'e çıkarılması talebi ile Burhaniye Mahallesi'ndeki köyiçi tarihi sit alanında kalan 736 ada 23 parselden geçen dere koruma bandının yeniden düzenlenmesi talebi kabul edilmedi. Karar oybirliğiyle alındı. Bu parsellerde plan aynen kalıyor; dere koruma kuşağında yapı yapılamayacak ve dere boyu park alanı olarak korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

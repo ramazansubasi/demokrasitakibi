@@ -1,0 +1,390 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:609fd6cba3cd",
+   "ozet": "Büyükşehir Belediyesi'ne ait, imar planında Belediye Hizmet Alanı (İETT) olarak görünen Kandilli Mahallesi 936 ada 35 parsel taşınmazın tamamı, sosyal hizmetlerde kullanılmak üzere 5 yıl süreyle Üsküdar Belediyesi'ne bedelsiz verildi. İETT Genel Müdürlüğü de bu devri uygun buldu ve karar oybirliğiyle alındı. Üsküdar Belediyesi bu yeri 5 yıl boyunca mahalleliye sosyal hizmet sunmak için kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:01975538ab81",
+   "ozet": "Üsküdar'ın Kandilli Mahallesi'nde Vaniköy Caddesi'nden başlayıp 927 ada 27 parselin kuzeydoğusundan 927 ada 28 parselin kuzey köşesine kadar uzanan isimsiz çıkmaz sokağa \"Vaniköy Cami Çıkmazı Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu sokaktaki binalar artık bu adla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1fdc0e013d0f",
+   "ozet": "Üsküdar'ın Kandilli Mahallesi'nde 957 ada 3 parseldeki, büyükşehir belediyesine ait ve imar planında konut alanında kalan 295,00 m²'lik arsanın, gelen başvuru üzerine kullanım durumu da gözetilerek satılmasına karar verildi. Karar AK Parti, MHP ve BBP grubunun karşı oyuna rağmen oy çokluğuyla alındı. Bu arsa belediye mülkü olmaktan çıkıp başvuru sahibine satılabilecek; komşu mahalleliyi doğrudan etkileyen bir değişiklik yok.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:f5f3383a2c3a",
+   "ozet": "Kandilli Mahallesi'nde Vaniköy Caddesi'nden başlayıp 927 ada 27 parsel ile 927 ada 28 parsel arasında biten, girişinde \"Vaniköy Cami Sokak\" levhası bulunan isimsiz çıkmaz sokağa \"Vaniköy Cami Çıkmazı Sokak\" adı verildi. Karar oy birliği ile alındı. Bu sokaktaki binalar artık resmi olarak bu adla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:642d14419390",
+   "ozet": "Üsküdar'ın Kandilli Mahallesi'nde, şirkete ait 3232,13 m² büyüklüğündeki boş 946 ada 33 parselin bir kısmı konut alanından Park Alanı'na alındı; 946 ada 23 parselin doğusunda, şu an havuz bulunan park alanının bir kısmı ise TAKS:0.15, en çok 15.50 m yükseklikle Yüksek Yoğunluklu Konut Alanı'na çevrildi. Değişiklik, koruma kurulunun parselde ilave yapılaşma olmaması koşuluyla verdiği onay ve Tabiat Varlıklarını Koruma Bölge Komisyonu görüşü sonrası yeniden görüşüldü ve CHP ile İYİ Parti grubunun muhalefetiyle oyçokluğuyla kabul edildi. Mahallede park ile konut alanının yeri değişiyor, ancak bölgede yeni bir yapılaşma artışı olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9dcca2d2b435",
+   "ozet": "Kandilli Mahallesi'nde 946 ada 33 parselin konut alanındaki bir kısmı Park Alanı'na, 946 ada 23 parselin doğusunda üzerinde havuz bulunan park alanının bir kısmı ise TAKS:0.15 Yençok:15.50 m. şartlarıyla Konut Alanı'na alındı. Koruma Kurulu bu değişikliği parselde ek bina yapılmaması koşuluyla uygun bulmuştu ve meclis raporu CHP ve İYİ Parti grubunun karşı oyuna rağmen oyçokluğuyla kabul etti. Park ile konut alanının yeri değişiyor, ancak parselde ek yapılaşmaya izin verilmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:ab4f5a245c0e",
+   "ozet": "Belediyeye ait Kandilli Mahallesi 935 ada 33 parseldeki 3.661,50 m² büyüklüğündeki arsanın, Maliye Hazinesi'ne ait taşınmazlarla takas edilebilmesi için Belediye Encümeni'ne yetki verildi. Karar oyçokluğuyla alındı. Takas gerçekleşirse bu arsa Hazine'ye geçecek, belediye karşılığında Hazine'ye ait yerleri alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:eb9c47e9bbcb",
+   "ozet": "Belediye Başkanı'na, Kültür ve Turizm Bakanlığı ile kitap desteği için işbirliği protokolü hazırlama ve imzalama yetkisi verildi; kitaplar Raşit Küçük Gençlik ve Spor Merkezi Kütüphanesi, Mehmet Genç Kütüphanesi, Haluk Dursun Kütüphanesi, Mihrimah Sultan, Çinili ve Selimiye çocuk kütüphaneleri, Nevmekan Sahil, Selimiye ve Bağlarbaşı kütüphaneleri ile yeni açılacak Libadiye İsmet Uçma Kütüphanesi, Ünalan Bilim Merkezi Kütüphanesi, Nevmekan Kuzguncuk ve Nevmekan Kandilli kütüphanelerinde kullanılacak. Karar oybirliğiyle alındı. Protokol imzalanınca bu kütüphanelere Bakanlıktan yeni kitaplar gelecek ve okuyucular daha fazla kitaba ulaşabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:3e77dc4ef25c",
+   "ozet": "Kandilli Mahallesi'nde 946 ada 33 parselin bir kısmı konut alanından park alanına alındı; karşılığında 946 ada 23 parselin doğusunda, şu an parsel sahiplerinin bedel ödeyerek havuz olarak kullandığı park alanının bir kısmı TAKS:0.15, en çok 15.50 m yükseklikle konut alanı yapıldı. Park aynı ada içinde yaklaşık 50 m güneybatıya kaydırılıyor, yapı ve nüfus yoğunluğu artmıyor; karar oyçokluğuyla alındı. Yeni park alanı belediyeye geçmeden 33 parselde inşaat yapılamayacak, plan değişikliğinin 1/5000 ölçekli bölümü ise Büyükşehir Belediye Meclisi'nin onayını bekliyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:c96aaf6c8535",
+   "ozet": "Kandilli Mahallesi'nde 2636 ada 4 parseldeki 1.887,17 m² büyüklüğündeki arsayı 2017'de belediyeden ihaleyle satın alan Yeşil Adamlar Atık Yönetimi ve Taşımacılık A.Ş., arsanın imar planı mahkemece iptal edilip 2019'da park, yeşil alan ve yol alanına alındığı için ödediği bedelin, harç ve vergilerin geri verilmesi amacıyla belediyeye dava açmıştı. Meclis, bu davanın uzlaşmayla bitirilmesi için protokol hazırlayıp imzalama yetkisini Belediye Başkanı'na oyçokluğuyla verdi. Uzlaşma sağlanırsa dava sona erecek ve arsa planda park, yeşil alan ve yol olarak kalmaya devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b450456c6f1c",
+   "ozet": "Kandilli Mahallesi'ndeki 1187 ada 1 parselin bir kısmı ile tescil dışı alan, 1/5000 ve 1/1000 ölçekli imar planlarında İskele Alanı'na alındı ve Kandilli İskelesi plana Tescilli II. Grup Korunması Gerekli Kültür Varlığı olarak işlendi. Plan notlarına göre iskele alanı yalnızca gemi yanaşma ile yolcu indirme ve bindirme için kullanılacak, ek yapı yapılamayacak ve onaylı zemin raporu olmadan hiçbir uygulama başlamayacak; karar oybirliğiyle alındı. Kandilli İskelesi tarihi yapısı korunarak yalnızca iskele olarak kalacak, çevresine farklı amaçlı yeni bina yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:a9b1e57a25c0",
+   "ozet": "Kandilli Mahallesi'ndeki 163 pafta, 946 ada, 34 parselde bulunan 1.347,57 m² büyüklüğündeki belediye arsasının belediye şirketi Üsküdar Kent Hizmetleri A.Ş.'ye borca karşılık devredilmesini öngören 10/09/2020 tarihli ve 82 sayılı meclis kararı iptal edildi. Bunun yerine arsanın gelir elde etmek için satılabilmesi amacıyla Belediye Encümeni'ne yetki verildi ve karar oyçokluğuyla alındı. Kandilli'deki bu arsa belediye şirketine geçmeyecek, satışa çıkarılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f491d5df5292",
+   "ozet": "Üsküdar'ın Kandilli Mahallesi'nde Şehit Mustafa Cambaz İlkokulu'nun bulunduğu, belediyeye ait 936 ada 32 parseldeki 5.720,18 m²'lik arsa, İstanbul Büyükşehir Belediyesi'nin vergi borcuna karşılık Hazine'ye devredilecek. Devir tamamlanana kadar İlçe Milli Eğitim Müdürlüğü'nün okulu bitirmek için yapacağı tüm işlere belediye izin verecek ve karar oybirliğiyle alındı. Depreme karşı yıkılan okulun yeniden yapımı için arsa sorunu çözülüyor, böylece ruhsat alınıp inşaat tamamlanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:f642eeec794d",
+   "ozet": "Belediyeye ait Kandilli Mahallesi 946 ada 34 parseldeki 1.347,57 m² büyüklüğündeki taşınmaz, belediyenin kendi şirketi Üsküdar Kent Hizmetleri Ticaret ve Sanayi Anonim Şirketi'ne olan sermaye ve diğer borçlarına karşılık bu şirkete devredilebilecek; devri yapma yetkisi Belediye Encümeni'ne verildi. Önce Çengelköy Mahallesi 1159 ada 54 parseldeki 422,86 m²'lik taşınmaz düşünülmüştü, ancak üzerinden fiilen yol geçtiği için satışa uygun bulunmadı ve karar oyçokluğuyla alındı. Kandilli'deki bu arsa belediyeden şirkete geçecek, belediyenin şirkete olan borcu azalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a29dad335dcd",
+   "ozet": "Ümraniye İnkılap Mahallesi'nde 41 ada 56 parseldeki belediyeye ait 866/21587 hissenin satışı kabul edildi. Üsküdar Kandilli Mahallesi'ndeki 957 ada 3 ve 4 parsellerin satış talebi ise bu parseller sit koruma alanında kaldığı ve satış için koruma kurulu kararı gerektiği için reddedildi. Karar CHP Grubu'nun karşı oyuyla oyçokluğuyla alındı; Kandilli'deki parseller belediyede kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:95c2985eecb9",
+   "ozet": "Kandilli Mahallesi'ndeki Işık Sokak'ın adı, İstanbul Büyükşehir Belediyesi'nin isteği üzerine \"Münir Özkul Sokak\" olarak değiştirildi. Karar oybirliğiyle alındı. Bu sokakta oturanların adresi artık Münir Özkul Sokak olarak geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:80e5f79fcedd",
+   "ozet": "Kandilli Mahallesi'nde belediyeye ait, imar planında konut alanında kalan 163 pafta 936 ada 29 parseldeki 1.388,73 m²'lik arsanın tamamının belediye bütçesine gelir sağlamak için ihaleyle satılmasına karar verildi ve satış yetkisi Belediye Encümeni'ne verildi. Karar oyçokluğuyla alındı. Arsa ihaleyle satışa çıkacak ve alıcısı bu parselde konut yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1c67a34df88b",
+   "ozet": "Üsküdar'da Kandilli Mahallesi 937 ada 5 parsel ile Burhaniye Mahallesi 719 ada 28-29 parsellere ilişkin 1/5000 ölçekli imar planı değişikliği teklifi karara bağlanmadı, Şehir Planlama Müdürlüğü'ne geri gönderildi. Gerekçe, bu bölgenin planlarının Meclis'in 21.09.2016 tarihli 1422-1424-1425-1427 sayılı kararlarıyla zaten yeniden düzenlenmiş olması; karar oybirliğiyle alındı. Bu parsellerde şimdilik yeni bir değişiklik yok, 26/09/2016 tarihli planlardaki konut, spor tesisi, park ve belediye hizmet alanı kullanımları geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:677c491a677b",
+   "ozet": "Kandilli Mahallesi'ndeki 937 ada 5 parsel ile Burhaniye Mahallesi'ndeki 719 ada 28-29 parseller için hazırlanan Üsküdar Gerigörünüm ve Etkilenme Bölgeleri Nazım İmar Planı değişikliği karara bağlanmadı; plan, 21.09.2016 tarihli meclis kararlarıyla onaylanan planlardaki bu parsellere ilişkin bilgi alındıktan sonra yeniden incelenmek üzere Şehir Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Bu parsellerde şimdilik bir değişiklik yok, imar durumu yeniden incelemenin sonucuna göre belli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Burhaniye"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cf0389dd7b4c",
+   "ozet": "Üsküdar'da Boğaziçi arka bölgesini kapsayan UİP-18906 numaralı 1/1000 ölçekli koruma amaçlı uygulama imar planının 2. etabı, koruma kurullarının istediği düzeltmelerle onaylandı: Çengelköy Mahallesi 879 ada 48 parsel ve 881 ada 15 parsel ile Kandilli 952 ada 6 parsel ve 955 ada 2 parseldeki tescilli yapılar plana işlenecek, Kandilli 951 ada 2 ve 6 parseller ile 957 ada 16 parsel tescilli parsel olarak gösterilecek, tescili olmayan 935 ada 11, 12 ve 14 parsellerdeki yapının tescil işareti kaldırılacak. Plan notlarına göre 1000 m² ve üzeri parsellerde yer altı otoparkı ve konut dışı kullanımlarda her katta yapı alanı parselin % 60'ını geçemeyecek, tescilli ağaçlara yaklaşma mesafesini koruma komisyonu belirleyecek ve karar oyçokluğuyla alındı. Çengelköy ve Kandilli'de bina yapacaksan projen belediyeden sonra koruma kurulu ve komisyonunun onayından da geçmek zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Çengelköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:f5737631104d",
+   "ozet": "Kandilli Mahallesi'nin tarihi ve kültürel değerlerini yeniden canlandırıp tanıtmak için \"Kandilli Yazmaları\" projesi kapsamında belediye, Fatih Sultan Mehmet Vakıf Üniversitesi Güzel Sanatlar Fakültesi ve Kandilli Derneği ile eğitim ve kültür alanında iş birliği yapacak. Bu iş birliği protokolünü hazırlayıp imzalaması için Belediye Başkanı'na yetki verildi ve karar oybirliğiyle alındı. Protokol imzalandıktan sonra Kandilli'de bu proje kapsamında eğitim ve kültür çalışmaları yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:70822625c1b6",
+   "ozet": "Üsküdar'daki Boğaziçi Gerigörünüm ve Etkilenme Bölgesi Koruma Amaçlı Uygulama İmar Planı'na, 6306 sayılı kanun kapsamındaki deprem riskli alanlarda isteyen konut sahiplerine 2960 sayılı Boğaziçi Kanunu'na göre yapılaşma hakkı tanıyan plan notu eklendi; ancak donatı alanlarının yerini ve büyüklüğünü ilçe belediyesinin yeniden belirlemesine izin veren 2 nolu not iptal edildi. Ayrıca bölgenin 1/5000 ölçekli nazım imar planının Şehir Planlama Müdürlüğü tarafından yeniden düzenlenmesi istendi; karar CHP Grubu'nun karşı oyuyla oyçokluğuyla alındı. Bu bölgede riskli binada oturuyorsan, kentsel dönüşümde binanı Boğaziçi Kanunu'nun yapılaşma kurallarına göre yenileme talebinde bulunabilirsin.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6307d6fcbf81",
+   "ozet": "Üsküdar'ın Kandilli Mahallesi'nde 928 ada 6 ve 7 parseller arasındaki isimsiz yola Feza Çıkmazı Sokağı adı verildi. Harita Müdürlüğü, Feza Sokağı adı ilçede başka bir sokakta da bulunduğu ve yol imar planında görünmediği için olumsuz görüş vermişti, ancak komisyonlar adı uygun buldu ve karar oybirliğiyle alındı. Bu yoldaki binalar artık Feza Çıkmazı Sokağı adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:e2fdfc27acf9",
+   "ozet": "Kandilli Mahallesi'nde 928 ada 6 ve 7 parseller arasındaki adı olmayan çıkmaz sokağa \"Feza Çıkmazı Sokak\" adı verildi. Karar, sokakta oturanların resmi yazışmalarda yaşadığı sorun üzerine oybirliğiyle alındı. Bu sokaktaki evler artık bu adla adres alacak ve resmi işlemlerde sokak adı yazılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:447742e3ce54",
+   "ozet": "Kandilli Mahallesi'nde belediyeye ait, imar planında konut alanında kalan 163 pafta 946 ada 29 parsel (353,26 m²) ile 30 parseldeki (996,48 m²) arsaların ihaleyle satılması için Belediye Encümeni'ne yetki verildi. Satışın amacı belediye bütçesine gelir sağlamak ve karar oyçokluğuyla alındı. Bu iki arsa ihaleyle özel alıcılara satılabilecek ve konut yapımına açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:1d11698b22c1",
+   "ozet": "Belediyeye ait Çengelköy Mahallesi 879 ada 94 parseldeki 1.253,43 m²'lik konut alanı arsası ile Kandilli Mahallesi 936 ada 23 parseldeki 1.030,32 m²'lik orta yoğunluklu konut alanı arsasının ihaleyle satılması için Belediye Encümeni'ne yetki verildi. Karar oyçokluğuyla alındı. Bu iki arsa belediye bütçesine gelir sağlamak için ihaleyle satışa çıkarılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Çengelköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3523dff89467",
+   "ozet": "Kandilli Mahallesi'nde Sevda Tepesi olarak bilinen, 57.470 m² büyüklüğündeki 945 ada 12 parsel, inşaat yapılamayan Koruya Katılacak Alan'dan çıkarılmadan, burada konaklamaya yönelik turizm tesisi yapılabilecek şekilde plan değişikliğine gidildi; yapı en fazla 7.50 metre yükseklikte olacak, parselin bir kısmı park alanına ayrıldı. Komisyon raporu, Çevre ve Şehircilik Bakanlığı ile Boğaziçi Yüksek Koordinasyon Kurulu onayı olmadan uygulama yapılamayacağı notu eklenerek oyçokluğuyla kabul edildi. Şu an boş olan bu Boğaz yamacında, onaylar alınırsa ağaçlar korunarak bir otel türü tesis yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4ebaf0f553c3",
+   "ozet": "Kandilli Mahallesi'nde Sultan Mahmut Evvel Vakfı adına kayıtlı 3192,06 m² büyüklüğündeki 174 pafta 951 ada 11 parsele 6 adet 86 m² oturumlu blokla en fazla 3 katlı konut yapılmasını öngören koruma amaçlı uygulama imar planı teklifi onaylanmadı ve Üsküdar Belediyesi'ne geri gönderildi. Gerekçe, tarihi sit ve Boğaz siluet alanındaki bu parselin tek başına değil, bölgenin tamamı için hazırlanacak planla birlikte değerlendirilmesi gerektiği; karar oybirliğiyle alındı. Şimdilik bu parselde planla belirlenmiş yeni bir yapılaşma hakkı doğmuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:db9f4032171d",
+   "ozet": "Üsküdar Kandilli Mahallesi'ndeki 22087,82 m² büyüklüğündeki 934 ada 23 parsel için 1/1000 ölçekli koruma amaçlı imar planı, parselin bir kısmı konut (TAKS:0.15, KAKS:0.30, en fazla 6.50 m yükseklik), bir kısmı park, bir kısmı yol olacak şekilde değiştirilerek kabul edildi. Teklifte park alanını küçülterek kamuya bırakılacak payı %47'den %42,5'e düşüren 8 nolu plan notu iptal edildi ve alan sınırları 1/5000 ölçekli plana uygun hale getirildi; karar oyçokluğuyla alındı. Böylece parseldeki park alanı küçülmeyecek, kamuya bırakılacak park ve yol alanları belediyeye geçmeden inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0179dd455120",
+   "ozet": "Üsküdar Kandilli Mahallesi'ndeki 175 pafta 934 ada 15 parselde bulunan ve koruma altındaki müştemilat binası, av köşkü ve toprak altındaki sarnıç imar planına işlendi; parsele \"Boğaziçi Peyzajı Yönünden Yeşil Olması Gereken alanda kalan kısımlar kamu eline geçmeden konut alanında kalan kısımda uygulama yapılamaz\" notu eklendi. Komisyon raporu oybirliğiyle kabul edildi. Bu 2066.00 m² büyüklüğündeki parselin konut kısmında, yeşil alan kısmı kamuya geçmeden yapılaşma yapılamayacak ve tarihi yapılar planda korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:623ca86b885d",
+   "ozet": "Kandilli Mahallesi'nde 173 pafta 930 ada 5 parseldeki tescilli tarihi yapı, II. Grup korunması gerekli kültür varlığı olarak imar planına işlendi; 4 ve 5 parseller arasındaki birleştirme kaldırıldı, 4 parsel için önerilen 5x7 m boyutlarındaki (H:6.50) yapı bloğu iptal edildi ve 5 parsele kamuya açık kullanım verildi. Karar, İmar ve Bayındırlık Komisyonu'nun şartlarıyla oybirliğiyle kabul edildi. Kandilli sahilindeki bu tarihi bina restore edilip lokanta, kahvehane gibi herkesin kullanabileceği bir yer olarak açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9f1efc3c0347",
+   "ozet": "Üsküdar'da 172 pafta, 945 ada, 66 parseldeki 186 m² büyüklüğündeki arsada bulunan iki katlı yapı, Koruma Kurulu'nun 23.02.2000 tarihli kararı doğrultusunda II. grup tescilli kültür varlığı olarak imar planına işlendi ve parseldeki öneri bina bloğu iptal edildi. İmar ve Bayındırlık Komisyonu raporu meclis tarafından oybirliğiyle kabul edildi. Bu parseldeki tarihi yapı artık planda da korunacak; yerine yeni bina önerisi yer almayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:09d7307f5cbe",
+   "ozet": "Üsküdar Gerigörünüm ve Etkilenme Bölgeleri Revizyon Nazım İmar Planı'na yapılan itiraz reddedildi: Kandilli Mahallesi'ndeki 951 ada 11 parselin yapılaşma koşulları değişmeyecek, 934 ada 54 parsel konut alanı, 52 ve 53 parseller ise park ve dinlenme alanı olarak kalacak. Belediye, tarihi sit alanında bina yüksekliğinin en fazla 3 kat olduğunu ve 1997'deki plan değişikliğinden sonra ruhsatla yapılan binaların haklarının korunduğunu belirtti; karar oybirliğiyle alındı. Kandilli'deki bu parsellerde planda bir değişiklik olmayacak, 54 parseldeki yeşil alan konut alanı olarak kalmaya devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0ca9277f91e4",
+   "ozet": "Kandilli Mahallesi 172 pafta, 945 ada, 66 parseldeki II. grup tescilli kültür varlığı binanın 1/1000 ölçekli uygulama imar planına işlenmesi teklifi onaylanmadı; binanın korunması gereken tarihi eser olup olmadığının Koruma Bölge Kurulu tarafından yeniden değerlendirilmesi için dosya Boğaziçi İmar Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Bu parseldeki binanın planda nasıl yer alacağı, kurulun yeni değerlendirmesinden sonra belli olacak; şimdilik bir değişiklik yok.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kandilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

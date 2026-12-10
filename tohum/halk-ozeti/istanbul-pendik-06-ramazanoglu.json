@@ -1,0 +1,370 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:48a766ec5bb2",
+   "ozet": "Pendik'te yeni sokak adları verildi: Velibaba Mahallesi'nde Yurtbaşı Sokağı, Şeyhli Mahallesi'nde Uludere Sokağı, Kurtköy Mahallesi'nde Akyaka Sokağı, Doğu Mahallesi'nde Göleber, Daimi ve Sulari sokakları; ayrıca Fen ve Akit sokakları uzatıldı, Bahtiyar, Keskin, Mina, Nizam ve Şekerci sokakları kısaltıldı, Sıhhiye Sokağı'nın güzergâhı değişti, Masum, Tacir ve Bakırçay sokaklarının aksı iptal edildi. Dağçileği Sokağı'nın Recai Kutan Caddesi olması talebi, sokak Kartal sınırında da yer aldığı için şimdilik ele alınmadı ve karar oybirliğiyle alındı. Bu sokaklarda oturanların adres bilgileri yeni adlara ve güzergâhlara göre güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Doğu"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurtköy"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ramazanoğlu"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Velibaba"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Şeyhli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:96b18d065321",
+   "ozet": "Pendik'te Güllübağlar Mahallesi ve Çevresi ile Kavakpınar Mahallesi ve Çevresi uygulama imar planlarındaki konut alanlarında, 1000 m²'den küçük parselleri birleştirerek oluşan parseller de, üzerindeki yapılaşmaya bakılmadan 2,00, 2,25 ve 2,50 kademeli emsal hakkından yararlanabilecek. Meclis teklifi, bu plan notu değişikliğinin onayından sonra bölünerek oluşan parsellerin birleştirilmesinde bu hakkın uygulanmayacağı hükmünü ekleyerek oybirliğiyle kabul etti. Bu bölgelerde küçük arsası olanlar komşu parsellerle birleşerek daha büyük bina yapabilecek, bu da kentsel dönüşümü kolaylaştırabilir.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Dumlupınar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Esenler"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Fevzi Çakmak"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Güllü Bağlar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kavakpınar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ramazanoğlu"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Velibaba"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Çamçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b0958bdc95c7",
+   "ozet": "Pendik'te Ankara Caddesi ile TEM Bağlantı Yolu Arası Nazım İmar Planı'ndaki konut alanlarında, 1000 m²'den küçük parsellerin birleştirilmesiyle oluşan parseller de, üzerinde mevcut yapılaşma olmasa bile, 1000 ile 2000 m² arası parsellerde 800 kişi/ha, 2000 ile 3000 m² arası parsellerde 900 kişi/ha, 3000 m² ve üstü parsellerde 1000 kişi/ha yoğunluktan yararlanabilecek. Meclis, plan notu değişikliğinin onayından sonra bölünerek oluşan parseller birleştirilirse bu hükmün uygulanmayacağı eklemesiyle teklifi oybirliğiyle kabul etti. Kavakpınar, Çamçeşme, Fevzi Çakmak, Esenler, Güllübağlar ile Dumlupınar, Velibaba ve Ramazanoğlu mahallelerinin bir kısmında küçük parseli olanlar, parsellerini birleştirerek kentsel dönüşümde daha fazla inşaat hakkı alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Dumlupınar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Esenler"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Fevzi Çakmak"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Güllü Bağlar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kavakpınar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ramazanoğlu"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Velibaba"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Çamçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e5dc04a9d691",
+   "ozet": "Pendik'te Velibaba Mahallesi'nde isimsiz imar yollarına Keten, Sezer ve Mavigöl sokak adları verildi; Cezmi ve Başlık sokakları imar planında yol olarak görünmediği için iptal edildi, İspir Sokağı Rıza Kayaalp Caddesi'ne kadar uzatıldı, Gül Bahçesi Sokağı Rıza Kayaalp Caddesi'nde bitecek şekilde değiştirildi. Esenler Mahallesi'nde Yardımcı Sokağı iptal edildi, Kerkük Caddesi Taha Akgül Caddesi'ne kadar uzatıldı, Turna Sokağı Kerkük Caddesi'ne kadar kısaltıldı, Hattat Rakım Sokağı Kerkük Caddesi'nde bitecek şekilde değiştirildi; Ramazanoğlu Mahallesi'nde Sultan Vahdettin Caddesi Kaynarca Caddesi'ne, Yayalar Mahallesi'nde Ilgıt Sokağı Akın Sokağı'na kadar uzatıldı. Karar oybirliğiyle alındı ve bu yollardaki binaların adres bilgileri yeni düzene göre güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Esenler"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ramazanoğlu"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Velibaba"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yayalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:926babb0604d",
+   "ozet": "Pendik'te yeni yollara ad verildi: Kavakpınar'da Uluhan Caddesi, Kurtköy'de Güçlü Sokağı, Ramazanoğlu'nda Kozan, Alaçam ve Yalıboyu sokakları, Ramazanoğlu ile Sanayi sınırında Gökdemir Sokağı, Velibaba'da Başarı Sokağı, Yayalar'da Turkuaz Caddesi ile Gürçınar Sokağı; Çamçeşme'deki Malum Sokağı'nın adı Şehit Mehmet Coşkun Sokağı, Kaynarca'daki Çarşıbaşı Sokağı'nın adı Nihan Sokağı oldu. Ahmet Yesevi'de Zuhur Sokağı, Fatih'te Aşkın ve Eylem sokakları, Velibaba'da Sabır ve Seviyeli sokakları imar planında yol olarak görünmediği için iptal edildi; Albayrak, Mahmut Bayram ve Orhanlı caddeleri ile Rezene, Koru ve Zülfikar sokaklarının güzergâhı plana göre değişti, Beydeğirmeni Sokağı kısaldı, Karakaya ve Saksı sokakları uzadı. Karar oybirliğiyle alındı; bu yollarda oturanların adres bilgileri yeni adlara ve güzergâhlara göre güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ahmet Yesevi"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kavakpınar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kaynarca"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurtköy"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ramazanoğlu"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Sanayi"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Velibaba"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yayalar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Çamçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7fcdb7ba6de7",
+   "ozet": "Pendik'te yeni yollara ad verildi: Ertuğrul Gazi, Velibaba ve Yayalar mahallelerinden geçen yola Sultan Abdülhamid Han Caddesi, Güllübağlar, Ramazanoğlu ve Yayalar mahallelerinden geçen yola Sultan Vahdettin Caddesi, Çamlık'ta Evran Sokağı, Kurtköy'de Cezve Sokağı, Sülüntepe'de Döner Sokağı, Velibaba'da Cezaevi Caddesi, Yayalar'da Amel Sokağı, Yenişehir'de Eymen Sokağı adı verildi. Çamlık'taki Galebe ve Yıldızlar sokakları imar planında yol olmadığı için iptal edildi; Ahi, Feda, Zeynep, Ziynet sokakları ile Pınar Caddesi kısaltıldı, Vasfiye, İnci Çiçeği, Nezaket sokakları ile Hacı Bektaş Veli Caddesi uzatıldı, Sülüntepe'deki Uhut Sokağı'nın güzergâhı değiştirildi ve karar oyçokluğuyla alındı. Bu yollarda oturanların adresleri yeni adlara ve güzergâhlara göre güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Dumlupınar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ertuğrul Gazi"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Güllü Bağlar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurtköy"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ramazanoğlu"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Sülüntepe"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Velibaba"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yayalar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yenişehir"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Çamlık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d3be721e4547",
+   "ozet": "Pendik Yayalar Mahallesi'nde (Eski 0/92) Yeni 0/1370 parsel ve çevresindeki imar planının Şeyhli Metro İstasyonu kısmına yapılan itirazlar, İSKİ ile Marmaray İstanbul Bölge Müdürlüğü görüşleri ve Pendik Belediyesi'nin itirazları doğrultusunda değiştirilerek kabul edildi; Şeyhli Metro İstasyonu'nun bulunduğu alan otopark alanından raylı toplu taşıma istasyon alanına alındı, dere ıslah bandı ve taşkın önlemli yapılaşma notu eklendi, Yayalar 0 ada 39 parselin %60'ı üzerinden hesaplanan imar hakkının T1 ticaret alanında kullanılabileceği plan notu da eklendi. Karar oybirliğiyle alındı. Metro istasyonu çevresinde yapılaşma taşkın önlemiyle yapılacak ve plan için 1/5000 ölçekli düzenleme yapılıp meclise getirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yayalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7e7fdfb3e3a8",
+   "ozet": "Pendik Kavakpınar Mahallesi ve çevresinin imar planına yapılan itirazlarda Kemiklidere 10. Yankol Deresi'nin güncellenen dere bandının plana işlenmesi ve büyük, çok hisseli parsellerde yapısı olmayan hissedarlara imar hakkı transferi kabul edildi; 0/1255 parselde yaklaşık 550 m² parkın konut alanına çevrilmesi ise reddedildi. Yayalar Mahallesi'ndeki 920 parselde, sanayi sitesi içinden 7m'lik yol geçirilmesi şartıyla itiraz değiştirilerek kabul edildi ve karar oybirliğiyle alındı. Ramazanoğlu ve Sanayi mahallelerinde dere bandında kalan parsel sahipleri ile 0/1255 ve 920 parsel çevresinde oturanlar bu değişikliklerden doğrudan etkilenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kavakpınar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ramazanoğlu"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Sanayi"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yayalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a334a5db13ac",
+   "ozet": "Pendik'te Ramazanoğlu Mahallesi'ndeki Yelda Sokağı planda yol olmadığı için iptal edildi; Kurtköy Mahallesi'nde Hisarcık Sokağı ile Esenler Mahallesi'nde Efkar Sokağı kısaltıldı, Kurtköy'de Başkale Sokağı Kanarya Caddesi ile Meşrevet Sokağı arasına uzatıldı ve Vahdet Sokağı'nın güzergâhı Lise Caddesi ile Yenikent Sokağı arasında düzeltildi. Adı olmayan yollara Kurtköy'de Yeşilada ve Temmuz sokakları, Çamçeşme'de Ravza Sokağı, Esenler'de Kekik Sokağı adları verildi ve karar oybirliğiyle alındı. Bu sokaklarda oturanların adres bilgileri yeni adlara ve güzergâhlara göre güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Esenler"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kurtköy"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ramazanoğlu"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Çamçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:717402860968",
+   "ozet": "Pendik'te Ankara Caddesi ile TEM Bağlantı Yolu arasındaki toplam 952,1 ha'lık alan için, mahkemenin 25/01/2011 onaylı eski planın bir kısmını iptal etmesi üzerine yeni 1/5000 ölçekli Nazım İmar Planı hazırlandı ve kabul edildi. Plan Güllübağlar, Esenler, Kavakpınar ve Çamçeşme mahallelerinin tamamını, Fevziçakmak, Dumlupınar, Sanayi, Velibaba, Ramazanoğlu ve Güzelyalı mahallelerinin bir kısmını kapsıyor; 57 adet kurumun görüşü alınarak yeni sosyal donatı alanları ve yol düzenlemeleri öneriliyor. Karar oybirliğiyle alındı; bu mahallelerde mahkeme süreci yüzünden duran imar işlemleri yeni planla yeniden yürüyebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Dumlupınar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Esenler"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Fevzi Çakmak"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Güllü Bağlar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Güzelyalı"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Kavakpınar"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ramazanoğlu"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Sanayi"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Velibaba"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Çamçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ca08601739d4",
+   "ozet": "Pendik'te Ramazanoğlu ve Sanayi mahallelerinden geçen Havaalanı İç Yolu Caddesi'nin, Yenişehir Mahallesi'ndeki Osmanlı Bulvarı kavşağından havaalanı girişine kadar olan kısmının adı Teknopark Bulvarı oldu; havaalanının içinde kalan kısım Havaalanı İç Yolu Caddesi adını korudu. Karar oybirliğiyle alındı. Bu yolun havaalanı dışındaki kısmında bulunan yerlerin adresleri artık Teknopark Bulvarı olarak geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ramazanoğlu"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Sanayi"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Yenişehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f63ebebac311",
+   "ozet": "Pendik'te Ramazanoğlu, Sanayi ve Şeyhli mahallelerinin bir kısmını kapsayan 1/1000 ölçekli Pendik Şeyhli-Kurtköy Sanayi Bölgesi Uygulama İmar Planı onaylandı; planda 1/5000 ölçekli nazım planda park ve idari tesis alanı olan yerlerin bir kısmı (örneğin 7453 ada 1 ve 5 parsellerde parktan 3675 m²) ile Ankara Caddesi üzerindeki ticaret alanlarının bir kısmı Büyük Sanayi Alanı olarak gösteriliyor. Şehir Planlama Müdürlüğü bu değişikliklerin nazım plana aykırı olduğunu bildirse de İmar ve Bayındırlık Komisyonu raporu oybirliğiyle kabul edildi. Bölgedeki parsellerde yapılaşma bu plana göre yapılacak ve park alanı olarak ayrılan yerlerin bir kısmı sanayiye açılmış oluyor.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ramazanoğlu"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Sanayi"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Şeyhli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

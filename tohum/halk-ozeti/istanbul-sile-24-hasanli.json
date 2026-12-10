@@ -1,0 +1,40 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sile:d2bd58bffb2a",
+   "ozet": "Belediyenin hissedar olduğu arsalardaki payları, parselin diğer hissedarlarına değer biçilerek satılacak: Değirmençayırı'nda 1703 ada 200, 201, 202 ve 203 parsellerdeki 19,94, 19,97, 20,00 ve 19,94 m²'lik paylar, Kervansaray'da 1595 ada 49 parseldeki 129,97 m², Hasanlı'da 2039 ada 74 parseldeki 135,35 m² ve Çayırbaşı'nda 660 ada 7 parseldeki 8,21 m²'lik pay. Plan Bütçe Komisyonu'nun uygun bulduğu rapor oy çokluğuyla kabul edildi. Bu parsellerin diğer hissedarları belediyenin payını satın alarak parselin tamamına sahip olabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Değirmençayırı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Hasanlı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kervansaray"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:95ba225d2fec",
+   "ozet": "Şile'nin Hasanlı Mahallesi'nde 2020 ada 16 parselin ortasından geçen 10 metrelik yol doğuya kaydırıldı; eski yol kısmı Tarımsal Nitelikli Turizm Alanı'na alındı, bu alanın bir kısmı da yeni yol yapıldı. Planlama Müdürlüğü teklifin orman sınırına taştığı ve Milli Emlak onayı bulunmadığı için iade edilmesi gerektiğini belirtse de komisyon ilçeden geldiği gibi uygun buldu ve meclis kararı oy çokluğuyla aldı. Bu değişiklikle parsel bölünmeden kullanılabilecek, komşu 2020/20-21 parseller yola cephe alacak ve yol daha az eğimli bir güzergâhtan geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Hasanlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

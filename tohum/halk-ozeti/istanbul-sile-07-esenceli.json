@@ -1,0 +1,51 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:90bf6a043087",
+   "ozet": "Şile'de Darlık ve Esenceli mahalleleri için 16.09.2025'te onaylanan 1/5000 ölçekli nazım imar planına askı süresinde yapılan iki itiraz reddedildi: Milli Emlak'ın Darlık Mahallesi 2614 ada 2 parseldeki 2262,305 m² Belediye Hizmet Alanı'nın Ticaret Alanı yapılması talebi ile Şehir Plancıları Odası İstanbul Şubesi'nin planın tamamen yeniden düzenlenmesi ya da iptali talebi kabul edilmedi. Karar oyçokluğuyla alındı. Plan olduğu gibi yürürlükte kalıyor; bu alandaki muhtarlık ve günlük ihtiyaç kullanımları korunuyor, Darlık ve Ömerli baraj havzasındaki köylerin buraya taşınmasına yönelik plan sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Darlık"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Esenceli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7c7b65574917",
+   "ozet": "Şile'de Darlık ve Ömerli barajlarının yapımından etkilenen Darlık ve Esenceli mahallelerinde hâlâ yaşayan ailelerin yerleştirilmesi için 1/5000 ölçekli Darlık ve Esenceli Mahalleleri Nazım İmar Planı kabul edildi; plan, Esenceli'de 6,9 ha ve Darlık'ta 21,5 ha'lık, orman sınırları dışına çıkarılan alanı kapsıyor. Plan, İSKİ'nin içme suyu havzası görüşüne göre düzeltildi ve karar oybirliğiyle alındı. Baraj nedeniyle mağdur olan hak sahibi aileler için bu alanlarda yerleşime yönelik plan zemini oluşmuş oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Darlık"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Esenceli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:aee655773d85",
+   "ozet": "Şile'de 380 kV Akçakoca-Karasu-Çekmeköy Enerji İletim Hattı'nın direk yerleri ve hattın altındaki koruma kuşağı, Şile Belediyesi'nin gönderdiği şekliyle 1/1000 ölçekli uygulama imar planlarına işlendi. Hat çoğunlukla orman alanından, kısmen de Kervansaray, Oruçoğlu, Teke, Yaka, Cengilli ve Değirmençayırı planlarının kapsadığı arazilerden geçiyor ve karar oybirliğiyle alındı. Hattın geçtiği koruma kuşağında insan sağlığı açısından yapı yapılamayacak; direk yerleri ve hat altındaki şahıs arazileri için TEİAŞ kamulaştırma ve irtifak hakkı işlemi yapacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Kervansaray"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Oruçoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:6e7a88c2828d",
+   "ozet": "Pendik'in Ballıca Mahallesi'nde 129 ada 14 parselin kuzeydoğusundan başlayıp Yenice Sokağı'nda biten isimsiz imar yoluna \"Şehit Er Nazım Kazar Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yol üzerindeki binalar artık bu sokak adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Pendik",
+     "mahalle": "Ballıca"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

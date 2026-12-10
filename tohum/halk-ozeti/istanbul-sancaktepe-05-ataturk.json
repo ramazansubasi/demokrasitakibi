@@ -1,0 +1,187 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:261e897f1879",
+   "ozet": "Osmangazi Mahallesi'nde 7446 ada 2, 3, 4, 5 parseller ile 6 parselin bir kısmı ve yaklaşık 420 m²'lik tescil dışı alanda, enerji nakil hattının bir kısmı, bir kısım park alanı ve 10 metrelik taşıt yolu iptal edilerek TAKS:0.40, KAKS:0.70 yapılaşma koşullarında Konut Alanı ile Yaya ve Servis Yolu yapıldı; dere işletme bandı sınırı güneye kaydırıldı ve dere işletme bandı 10 metre genişliğinde yola çevrildi. Belediye planlama birimi trafik yükü, kavşak güvenliği ve eksik kurum görüşleri yüzünden olumsuz görüş verse de İmar ve Bayındırlık Komisyonu mülkiyet sorununu çözdüğü ve mevcut duruma uyduğu gerekçesiyle teklifi kabul etti; Meclis de oybirliğiyle onayladı. Bu alandaki 2, 3, 4 ve 5 parsellerde bugün konut binaları bulunuyor ve bu yerler artık plan üzerinde de konut alanı sayılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dca899200e63",
+   "ozet": "Sancaktepe Osmangazi Mahallesi'nde 7446 ada 2, 3, 4, 5 parseller, 6 parselin bir kısmı ve yaklaşık 300 m²'lik tescil dışı alanda park alanı iptal edildi; enerji nakil hattı altındaki alan kısmen park, kısmen KAKS:0.70 konut alanı yapıldı, park alanı da KAKS:0.70 konut alanına alındı. Büyükşehir planlama birimi ve ulaşım birimi trafik yükü ve eksik kurum görüşleri gerekçesiyle olumsuz görüş verse de komisyon mülkiyet sorunlarının çözümü ve fiili duruma uygunluk gerekçesiyle teklifi uygun buldu, Meclis raporu oybirliğiyle kabul etti. Bu parsellerde zaten bulunan 1 ile 4 katlı evler artık konut alanında kalacak, Maliye Hazinesi'ne ait bu yerler sahiplerine satılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a74a09aa3295",
+   "ozet": "Yenidoğan Mahallesi 5 ada 9 parsel ve çevresindeki, imar uygulaması yapılamayan alanda ilköğretim, dini tesis ve açık spor alanı olan kısımlar ile konut alanları TAKS:0.40, KAKS:0.70 ve H:4 kat koşullarında Ticaret+Konut Alanı'na çevrildi; belediye hizmet alanı itfaiye için genişletildi, park alanları, dere işletme bandı ve 7, 13 ve 15 m genişliğindeki yollar yeniden düzenlendi. Plan, İSKİ'nin görüşü doğrultusunda Konut+Ticaret alanlarında konut kullanımının %50'yi geçemeyeceği ve tamamen ticaret olursa KAKS:0.25'i geçemeyeceği hükümleri eklenerek oybirliğiyle kabul edildi. Bu alanda okul, cami ve spor alanı yerine ticaret ve konut binaları yapılabilecek, bekleyen mülkiyet ve imar sorunlarının çözülmesi amaçlanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Sarıgazi"
+    },
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a800256f734c",
+   "ozet": "Sancaktepe Atatürk Mahallesi'nde 703, 704 ve 705 adaların tamamı ile 730, 731 ve 477 adaların bir kısmını kapsayan alan için 1/1000 ölçekli imar planı değişikliği kabul edildi; Eflak Sokak ve Süvari Sokak çevresindeki bu alan, TAKS:0.40 KAKS:0.70 yapılaşma koşuluyla Konut Alanı, Ticaret+Konut Alanı, Park Alanı ile 8 mt, 9 mt ve 15 mt genişliğinde yollar olarak yeniden planlandı. Önceki plan mahkemece iptal edilmiş, ardından Bölge İdare Mahkemesi bu iptal kararını kaldırmıştı; teklif mülkiyet ve eski imar uygulamalarından kalan sorunları çözmek için hazırlandı ve oybirliğiyle kabul edildi. Bu adalarda mülkü olanlar için alan yeniden planlı hale geliyor ve yapılaşma bu yeni plana göre yürüyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:eabe4e92596f",
+   "ozet": "Sancaktepe'de Yenidoğan Mahallesi 5 ada 5-6-7-9 parseller ile Sarıgazi (Atatürk) Mahallesi 347 ada 3 parselin bir kısmında konut, okul, cami, semt spor ve dere işletme bandı alanları kaldırılarak çoğunlukla Konut+Ticaret Alanı (150k/ha ve 300k/ha), kısmen Belediye Hizmet Alanı ve İkinci Derece Yol olarak düzenlendi. Komisyon, plan notlarına \"Konut+Ticaret alanlarında Konut kullanım %50'yi geçemez\" ve tamamen ticaret olursa KAKS:0.25'i geçemez hükümlerini ekleyerek teklifi değiştirerek kabul etti, meclis de raporu oybirliğiyle onayladı. Bu alanda, özellikle 1-2 katlı bahçeli evlerin bulunduğu 5 ada 9 parselde yaşanan hak sahipliği ve mülkiyet sorunlarının çözülmesi amaçlanıyor; buradaki okul, cami ve spor alanları ise plandan çıkıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Sarıgazi"
+    },
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fd1f432dc313",
+   "ozet": "16.03.2024'te açılan Ataköy-İkitelli (M9) metro hattının Atatürk Mahallesi, Halkalı Caddesi, 15 Temmuz, Doğu Sanayi, 29 Ekim-Cumhuriyet, Çobançeşme, Yenibosna ve Ataköy istasyonlarında 16.03.2024 - 31.03.2024 arasında, Üsküdar-Çekmeköy (M5) hattının Meclis, Sarıgazi, Sancaktepe ve Şamandıra Merkez istasyonlarında 18.03.2024 - 31.03.2024 arasında yapılan ücretsiz yolculuk onaylandı. Ücretsiz taşımanın bedeli İstanbul Büyükşehir Belediyesi bütçesinden Metro İstanbul AŞ'ye ödenecek ve karar oybirliğiyle alındı. Ücretsiz dönem sona erdiği için yolcuların yapması gereken bir şey yok; karar yalnızca bu dönemin masrafının ödenmesini sağlıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1cdbe2cccdbd",
+   "ozet": "Sancaktepe Atatürk Mahallesi'nde 15 metre genişliğindeki Eflak Sokağı doğuya kaydırıldı, Süvari Sokağı imar planına yol olarak işlendi ve 477, 703, 704, 705, 730, 731 adaların sınırları ile yol yönleri yeniden düzenlendi. Plan değişikliğiyle yaklaşık 1200 m² konut alanı ekleniyor, 477 ada 4 parselde yaklaşık 53 m²'lik yol kaldırılıp 4 katlı ticaret ve konut alanı yapılıyor; İSKİ ile Ulaşım Planlama Şube Müdürlüğü olumsuz görüş verse de karar oybirliğiyle kabul edildi. Bu adalarda oturanların parsel sınırları ve sokak düzeni değişecek, bölgede yaklaşık 25 kişilik nüfus artışı bekleniyor.",
+   "mahalleler": [
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:68cf3877bb4c",
+   "ozet": "Sancaktepe'nin Fatih Mahallesi'nde 1608 parsel, 105 ada 1 parsel ve tescil dışı bir alanda, yollar plana işlenince oluşan ve 25.09.2020 tarihli planda yapılaşma değerleri unutulmuş konut adalarına TAKS:0.40 KAKS:0.70 yapılaşma koşulları eklendi; plan adına da 105 ada 1 parsel ve tescil dışı alan ifadesi eklendi. Karar oybirliğiyle alındı. Bu alanlardaki konut arsalarında artık hangi yoğunlukta bina yapılabileceği planda açıkça yazılı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ac826cb617b4",
+   "ozet": "Sancaktepe'de 17.12.2018 tarihli imar planı değişikliğine Sancaktepe Belediyesi'nin yaptığı itirazlar kabul edildi; bu itirazlar Fatih Mahallesi 105 ada 1 parsel ve 1608 parsel (Tadilat 4), Atatürk Mahallesi 477 ada ve çevresi ile Yenidoğan Mahallesi 5 ada 9 parselin bir kısmı ve kuzeyi (Tadilat 5) ve Akpınar Mahallesi 1880 parselin bir kısmını (Tadilat 6) kapsıyor. Bu yerlerde fiilen yol olarak kullanılan alanlar plana 7 m genişliğinde yaya ve servis yolu olarak işleniyor, bazı park alanları konut alanına alınıyor; Akpınar'da 1880 parselin bir kısmı yola dönüştürülüp yapı adası 2'ye bölünüyor. Karar İmar ve Bayındırlık Komisyonu raporu doğrultusunda oybirliğiyle alındı ve bu bölgelerde oturanlar için yolların ve park alanlarının plandaki yeri değişiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Akpınar"
+    },
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b82d7c235564",
+   "ozet": "Sancaktepe Atatürk Mahallesi'nde 4 katlı Konut Alanı olan ve belediyeye ait 196,36 m²'lik 474 ada 25 parsel, yanındaki 474 ada 2 parseldeki cami alanı yetersiz kaldığı için Dini Tesis Alanı'na alındı. Böylece dini tesis alanı yaklaşık 1390 m²'ye çıkıyor ve karar oyçokluğuyla alındı. Bu parselde konut yapılamayacak, mevcut dini tesis alanı genişletilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1b597389ddad",
+   "ozet": "Sancaktepe Atatürk Mahallesi'nde 715 ada 5 ve 6 parseller arasında kalan, bugün yol olarak kullanılan yaklaşık 165.00 m²'lik alan konut alanından çıkarılıp yeşil alana alındı. İmar ve Bayındırlık Komisyonu bu değişikliğin uygulamayı kolaylaştırdığını belirtti, Büyükşehir Meclisi kararı oybirliğiyle verdi. Bu iki parsel ileride bölünürse yeni oluşacak parseller bu yeşil alan üzerinden giriş çıkış yapabilecek, alanın altından geçen atık su hattı da korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:24b5e6cdfdca",
+   "ozet": "Sancaktepe'de Sarıgazi 474 ada 2 parselde park alanı ve 4 katlı konut alanında kalan kısım Dini Tesis Alanı'na alındı; 1195,94 m² büyüklüğündeki bu parsel şu an boş. Değişiklik, 14.10.2011 onaylı nazım imar planına uygun bulunarak oybirliğiyle kabul edildi. Bu boş arsaya park ve konut yerine cami gibi bir dini tesis yapılabilecek; otopark ihtiyacı parsel içinde karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:49bec4d8c5e5",
+   "ozet": "Sancaktepe Samandıra'da yıllardır yol olarak kullanılan ama imar planında yol görünmeyen yerler plana işlendi: 544 parselde asfalt yol olarak kullanılan kısımlar yeşil alana alındı, 767 parselde Hanedan Sokak 10 metrelik imar yolu olarak yeniden düzenlendi, Eda Sokak ve İkbal Sokak 7 metrelik yaya ve servis yolu yapıldı, Ordu Sokak ile Yılmaz Sokak birleştirildi; Akpınar Mahallesi'ndeki Pehlivanlı Sokak da 1835 ve 1836 parsellerde 7 metrelik yaya ve servis yolu olarak düzenlendi. Atatürk Mahallesi'ndeki 682 ada 13 ve 14 parseller kişilere ait olduğu için bu değişikliğin dışında bırakıldı, karar oybirliğiyle alındı. Bu sokaklarda oturanların binalarına plandaki yoldan giriş sağlanacak ve kullanılan yollar resmen imar yolu sayılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Akpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c9e9a0b1d68b",
+   "ozet": "Arnavutköy Merkez ve Çevresi 1/5000 ölçekli Revizyon Nazım İmar Planı'na yapılan 26 adet itiraz görüşüldü: 5927 nolu parselin dere koruma bandı dışındaki kısmı 150 kişi/ha yoğunlukta konut alanına, ruhsatı olan kooperatife ait 4325 ada 2 nolu parsel 15 kişi/ha yoğunlukta konut alanına, 4320 ada 5 parsel ise ilköğretim tesisi alanına alındı. Plan notlarına göre en az 4 parselin birleşmesi ve parsel büyüklüğüne bağlı olarak kişi başına düşen konut inşaat alanı 40 m², 45 m², 50 m², 55 m² ya da 60 m² olabilecek, ancak bu durum bağımsız bölüm sayısını artırmayacak. Diğer itirazlar kabul edilmedi, eski planlara dönülmeyecek ve dere koruma alanlarına yapı izni verilmeyecek; karar oy çokluğuyla alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d756e754c632",
+   "ozet": "Sancaktepe'de Sarıgazi 474 ada 2 parselin park alanında ve K2 konut alanında kalan kısmı Dini Tesis Alanı'na alındı. 1195,94 m² olan parselin 995,95 m²'lik kısmı bağışla Sancaktepe Belediyesi adına tescil edilmiş durumda ve karar oybirliğiyle alındı. Şu an boş olan bu parselde park yerine ibadet yeri yapılabilecek, ancak önce 1/1000 ölçekli uygulama imar planının hazırlanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Sancaktepe",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:abad8bb610d1",
+   "ozet": "Arnavutköy Merkez ve Çevresi 1/5000 ölçekli Revizyon Nazım İmar Planı'na askı süresinde verilen 691 itiraz dilekçesi reddedildi; dilekçelerde parsellerin yoğunluğunun artırılması ve eski imar haklarının geri verilmesi isteniyordu. Belediye, alanın Alibey ve Sazlıdere içme suyu havzalarında kaldığını, isteklerin nüfus ve yapı yoğunluğunu artırıp doğal dengeyi bozacağını belirtti; karar oybirliğiyle alındı. Arnavutköy merkez ve çevresinde arsası olanlar için 21.04.2010 tarihli plandaki yapılaşma hakları değişmeden geçerli kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

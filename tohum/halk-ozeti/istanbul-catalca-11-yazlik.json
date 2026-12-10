@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-catalca:5c2f06aa6fd4",
+   "ozet": "Yazlık Mahallesi'nde belediyenin temelini attığı sağlık istasyonuna \"Yazlık Mahallesi Muhtar Hüseyin Yılmaz Sağlık İstasyonu\" adı verildi. Karar oybirliğiyle alındı. Yapımı süren sağlık istasyonu açıldığında bu adla hizmet verecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Yazlık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-catalca:c4291987de95",
+   "ozet": "Yazlık Mahallesi'ndeki doğalgaz hattı olmayan Boz Sokak'ta İGDAŞ'a kazı yapma ve doğalgaz şebekesi döşeme izni verildi; boru hattının her iki yanında 1,25 metre genişliğinde kalıcı kullanım hakkı tanınacak ve hattın ileride yerinin değişmesi gerekirse masrafları 10 yıl boyunca belediye karşılayacak. Karar oybirliğiyle alındı. Boz Sokak'ta kazı çalışmaları yapılacak, ardından sokaktaki evler doğalgaza bağlanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Yazlık"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
