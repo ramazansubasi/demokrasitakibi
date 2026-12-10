@@ -69,6 +69,8 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--sinir", type=int, help="ilçe başına en fazla bu kadar karar (deneme için)")
     ap.add_argument("--model", default=None, help="varsayılan claude-opus-5-5; ortam: DT_API_MODEL")
     ap.add_argument("--efor", default="low", choices=["low", "medium", "high"], help="düşünme eforu")
+    ap.add_argument("--kapsam", default="hepsi", choices=["hepsi", "mahalle", "genel"],
+                    help="mahalle: yalnız mahalleye bağlı kararlar; genel: yalnız ilçe geneli ve ilçesiz İBB")
     ap.add_argument("--tahmin", action="store_true", help="API'ye gitmeden maliyet tahmini yazdır")
     ap.add_argument("--sure", type=float, metavar="DAKIKA", help="toplu isteklerin bitmesini en fazla bu kadar bekle")
     ap.add_argument("--devam", action="append", metavar="MSGBATCH",
@@ -197,14 +199,15 @@ def api_ozet(depo: Depo, a) -> int:
     if a.ilce:
         kodlar = list(a.ilce)
     else:
-        sira = api.ilce_sirasi(depo, set(atla))
+        # "genel" kapsamında mahalleleri yazılmış (dosyası olan) ilçeler de sıraya girer
+        sira = api.ilce_sirasi(depo, set(atla), baslanmamis=a.kapsam != "genel", kapsam=a.kapsam)
         for kod, n in sira:
             logging.info("sıra: %-28s %6d karar", kod, n)
         kodlar = [k for k, _ in sira]
         if a.sirayla:
             kodlar = kodlar[:a.sirayla]
     if a.tahmin:
-        satirlar = api.tahmin(depo, [(k, 0) for k in kodlar], set(atla))
+        satirlar = api.tahmin(depo, [(k, 0) for k in kodlar], set(atla), a.kapsam)
         modeller = list(api.FIYAT)
         print("| İlçe | Karar | Girdi token | " + " | ".join(f"{m} ($)" for m in modeller) + " |")
         print("|---|---:|---:|" + "---:|" * len(modeller))
@@ -214,7 +217,7 @@ def api_ozet(depo: Depo, a) -> int:
         return 0
     isler = []
     for kod in kodlar:
-        is_ = api.ilce_isi(depo, kod, atla, a.sinir)
+        is_ = api.ilce_isi(depo, kod, atla, a.sinir, a.kapsam)
         atla |= set(is_.kimlikler)
         logging.info("%s: %d karar, %d grup", kod, len(is_.kimlikler), len(is_.gruplar))
         if is_.kimlikler:
