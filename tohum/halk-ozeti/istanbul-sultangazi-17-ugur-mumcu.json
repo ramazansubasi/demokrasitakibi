@@ -1,0 +1,25 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sultangazi:8b154028d65c",
+   "ozet": "Uğur Mumcu Mahallesi'nde 2512 ada 4 ve 6 parselin doğusundaki tapusuz alanın bir kısmı, mahkeme kararı gereği hak sahiplerine tapu verilebilmesi için parktan çıkarılıp Konut ve Ticaret (T5) Alanı'na alındı. Bunun karşılığında 50.Yıl Mahallesi'ndeki 2071 ada 34 parsel Kültürel Tesisler Alanı'ndan park alanına, Sultançiftliği Mahallesi'ndeki 256 ada 12 parselin tamamı ile 256 ada 11 parselin bir kısmı Belediye Hizmet Alanı'ndan Kültürel Tesisler Alanı'na alındı ve karar oybirliğiyle kabul edildi. Uğur Mumcu'daki alan ile Sultançiftliği'ndeki parseller sel riski taşıdığı için buralarda yapılacak binalarda giriş katı taşkın seviyesinin üzerinde tutulmak zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "50. Yıl"
+    },
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "Sultançiftliği"
+    },
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "Uğur Mumcu"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

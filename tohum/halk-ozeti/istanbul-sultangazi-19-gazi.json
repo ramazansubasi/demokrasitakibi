@@ -1,0 +1,43 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:dc7591928a0d",
+   "ozet": "Gazi Mahallesi'nde 1382 Sokak ile Kıbrıs Caddesi arasındaki 7 metrelik imar yolunun adı, ilçede başka bir sokakla aynı olduğu için \"1382/1 Sokak\" yerine \"1382/2 Sokak\" olarak değiştirildi. Karar oybirliğiyle alındı. Bu yoldaki binaların adresleri yeni sokak adıyla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "Gazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5f5fd30b774b",
+   "ozet": "Gazi Mahallesi'nde 884 ada 5, 6 parseller ile 885 ada 1, 6 parseller arasında kalan, 1368 Sokak ile 1367 Sokak arasındaki 7 metrelik isimsiz imar yoluna \"1367/1 Sokak\" adı verildi. Karar oybirliğiyle alındı. Bu yol üzerindeki binalar artık bu sokak adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "Gazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7240703f3c24",
+   "ozet": "Sultangazi'de 50.Yıl Mahallesi'ndeki 2510 adanın kuzeyindeki tescil dışı alanın yaklaşık 1500 m²'lik kısmı parktan T4 Ticaret Alanı'na alındı; buna karşılık Gazi Mahallesi'ndeki 847 m²'lik 4564 ada 1 parsel ile Habipler Mahallesi'ndeki 651 m²'lik 2883 ada 7 parsel konut ve ticaret alanından park alanına çevrildi. Ulaşım Planlama Müdürlüğü, Hoca Ahmet Yesevi Caddesi'ne ek trafik yükü getireceği için olumsuz görüş verse de plan değişikliği CHP Grubu'nun muhalefetiyle oyçokluğuyla kabul edildi. 50.Yıl Mahallesi'ndeki park alanında ayrık nizam 6 katlı yapılaşma yapılabilecek, Gazi ve Habipler mahallelerindeki bu iki parsele ise park yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "50. Yıl"
+    },
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "Gazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

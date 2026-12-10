@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:a5c4d5c140a7",
+   "ozet": "Silivri'nin Selimpaşa Mahallesi'ndeki 1052 Sokak'ın adının İbrahim Gökhan Gürkan Sokağı olarak değiştirilmesi talebi, ulusal adres sistemini bozacağı gerekçesiyle reddedildi ve karar oybirliğiyle alındı. Sokağın adı 1052 Sokak olarak kalıyor, bu sokakta oturanların adresinde bir değişiklik olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Selimpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

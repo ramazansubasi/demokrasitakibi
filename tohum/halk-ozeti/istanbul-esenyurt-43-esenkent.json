@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:496cba1eb8c0",
+   "ozet": "Esenkent Mahallesi'ndeki 201 ada 2 parselde park alanı olan kısmın Özel Sağlık Tesisi Alanı'na alınması teklifi karara bağlanmadan Esenyurt Belediyesi'ne geri gönderildi, çünkü bölgenin Esenyurt 1. Etap Nazım İmar Planı İstanbul 3. İdare Mahkemesi'nin 27.06.2012 tarihli kararıyla durdurulmuştu. Karar oybirliğiyle alındı ve teklif mahkeme süreci bitince yeniden ele alınacak, o zamana kadar parselin park alanı olan kısmında bir değişiklik olmuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Esenkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

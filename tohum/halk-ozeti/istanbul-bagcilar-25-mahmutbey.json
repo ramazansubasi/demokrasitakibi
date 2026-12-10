@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:3bea5605bb2b",
+   "ozet": "Bağcılar'ın Mahmutbey Mahallesi'ndeki 2461 Sokak'ın imar planında yol olmayan, 2458 ve 2459 sokaklar arasında 2073 ada 26 parselde kalan kısmı iptal edilerek sokak kısaltıldı. Karar oybirliğiyle alındı. Sokağın kısaltılan bölümünde kalan binaların adres bilgileri güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Mahmutbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4ee91a802540",
+   "ozet": "Bağcılar'daki Mahmutbey Mahallesi'nde yer alan 2502. Sokak ve 2513. Sokak, uygulama imar planında yol olarak görünmediği için sokak adları iptal edildi. Karar oybirliğiyle alındı ve bu iki ad artık resmi sokak listesinde yer almayacak, bu sokaklara bağlı adres kayıtları güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Mahmutbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bagcilar:6773491dbca6",
+   "ozet": "Mahmutbey Mahallesi F21c17c4a pafta 2073 ada 15 parselde inşaatı süren Bölge İdare Mahkemesi binasına ulaşım için, 22. Sokak ile Peyami Safa Caddesi arasında 10 m genişliğinde yeni bir imar yolu açılmasını öngören plan değişikliği, Ulaşım Planlama Müdürlüğü'nün görüşüne göre düzeltilerek oybirliğiyle kabul edildi. Bu yol açıldığında mahkeme binasına 22. Sokak ve Peyami Safa Caddesi üzerinden doğrudan ulaşılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Mahmutbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

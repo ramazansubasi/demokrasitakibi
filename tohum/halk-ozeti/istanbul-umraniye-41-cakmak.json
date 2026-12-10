@@ -1,0 +1,21 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-umraniye:3bd6ed26634e",
+   "ozet": "Ümraniye Belediye Meclisi bu toplantıda birden çok karar aldı: Yukarı Dudullu Mahallesi 27 pafta 5923 ve 5993 parsellerde parsellerin birleştirilme şartı kaldırılıp yerine \"3 mt.lik yeşil bant korunarak emsali kullanılacaktır\" notu eklendi (oy çokluğu); Aşağı Dudullu'da 273 ada 9 parsel ile 275 ada 1 parsel arasındaki fiilen kullanılan kadastral yol, park alanından imar yoluna alındı (oybirliği). İnkılap Mahallesi 46 pafta 890 ada 12 parseldeki belediye hizmet alanı, Ayrık Nizam 5 kat ve en fazla 45.50 m yükseklikle Ticaret Alanı'na alındı (oy çokluğu); Çakmak Mahallesi 33 pafta 124 ada 14 parsel, 10.05.1993 tarihli yapı ruhsatındaki inşaat alanını aşmamak şartıyla Park Alanı'ndan Konut Alanı'na alındı; ETİBANK lehine 1 KRŞ bedelle 30 yıllığına irtifak hakkı kuruldu (oybirliği). Aşağı Dudullu Mahallesi 1/2 pafta 4979 parsel bütçe kısıtlı olduğu için kamulaştırma programından çıkarıldı (oy çokluğu), meclis üyelerinin 08/08/2012 tarihli bir günlük huzur hakları Arakan Müslümanlarına gönderilecek (oybirliği); bu parsellerin sahipleri ve komşuları yeni imar koşullarına göre yapı yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Çakmak"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

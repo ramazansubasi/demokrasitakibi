@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:e587ee379a2c",
+   "ozet": "Beyoğlu Sütlüce Mahallesi'nde 3. Hamam Sokak ile 2. Hamam Sokak arasındaki yaklaşık 2858 m²'lik 3278 ve 3280 adalar, Belediye Hizmet Alanı'ndan en fazla 12.50 metre yükseklikte yapılaşmaya izin veren T1 Ticaret Alanı'na alındı ve Büyükşehir Belediye Meclisi kararı oyçokluğuyla verdi. Bu adalarda yapılacak binalarda parsel bazında zemin etüdü ve deprem yönetmeliğine uyma şartı aranacak, doğalgaz hatlarına 1 metreden fazla yaklaşılamayacak; şahıs mülkiyetindeki bu yerlerde artık belediye hizmet binası yerine ticari yapılar kurulabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Sütlüce"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

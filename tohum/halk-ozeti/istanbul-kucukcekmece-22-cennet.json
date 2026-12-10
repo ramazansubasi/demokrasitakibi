@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-kucukcekmece:467b38d9246b",
+   "ozet": "Halkalı'da 215 ada 14 ve 33 parsellerde imar planı değişikliği ile Cennet Mahallesi'nde Hatboyu Caddesi ile 610. Sokak arasındaki 7.00 metre genişliğindeki imar yollarının plandan kaldırılması, İmar Komisyonu raporuyla oybirliğiyle kabul edildi. Hatboyu Caddesi ile 610. Sokak arasında planlanan bu yollar artık açılmayacak, bu bölgedeki ve Halkalı'daki adı geçen parsellerin sahipleri yeni plana göre işlem yapacak.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Cennet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c87faead7af0",
+   "ozet": "Küçükçekmece'nin Cennet Mahallesi'nde 1. Osman Gazi Sokağı ile Tevfık Fikret Sokağı arasındaki isimsiz yola \"616. Sokak\" adı verildi ve karar oybirliğiyle alındı. Bu yol üzerindeki binalar artık bu sokak adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Cennet"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

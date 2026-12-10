@@ -1,0 +1,53 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sultangazi:57242e8e4a3c",
+   "ozet": "Tahsis süresi bittiği hâlde belediye binalarında hizmet vermeyi sürdüren 11 mahalle muhtarlığının bu yerleri 5 yıl daha bedelsiz kullanabilmesi için Belediye Başkanı'na Taşınmaz Kullanım Protokolü yapma yetkisi verildi; bunlar arasında Gazi Mahallesi 1365 Sokak, Yayla Mahallesi Yayla Bulvarı, Cumhuriyet Mahallesi Emir Sultan Sokak ve 75. Yıl Mahallesi Cumhuriyet Caddesi'ndeki muhtarlık binaları da var. Karar oybirliğiyle alındı. Mahallendeki muhtarlık, mahalle halkına hizmet vermesi şartıyla aynı binada hizmet vermeye devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "50. Yıl"
+    },
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "75. Yıl"
+    },
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "Esentepe"
+    },
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "Gazi"
+    },
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "Malkoçoğlu"
+    },
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "Sultançiftliği"
+    },
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "Yayla"
+    },
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "Zübeyde Hanım"
+    },
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "İsmetpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

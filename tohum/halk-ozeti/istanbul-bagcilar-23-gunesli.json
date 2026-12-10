@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:32a4393e2bff",
+   "ozet": "Bağcılar'ın Güneşli Mahallesi'ndeki 1254. Sokak, imar planına uygun olarak 3164 ada 27 parsel ile 0 ada 669 parsel arasından geçecek şekilde Üsküp Caddesi'ne kadar uzatıldı. Karar oybirliğiyle alındı. Sokağın uzayan kısmı adres sistemine işlenecek, burada oturanlar ve yeni yapılacak binalar bu sokak adıyla adres alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Güneşli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d9c850842221",
+   "ozet": "Bağcılar'ın Güneşli Mahallesi'ndeki 1239. Sokak ile 1248. Sokak, 1/1000 ölçekli uygulama imar planlarında yol olarak görünmediği için bu sokak adları iptal edildi ve karar oybirliğiyle alındı. Bu iki adı adresinde kullananların adres bilgileri değişebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Güneşli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

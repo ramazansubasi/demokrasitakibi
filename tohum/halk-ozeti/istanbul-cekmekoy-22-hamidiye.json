@@ -1,0 +1,29 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-cekmekoy:6a331ae0c7b8",
+   "ozet": "Meclis, 7 Mayıs 2026 tarihli 52 sayılı kararı değiştirerek belediyeye ait tesislerin işletme hakkını sermaye artırımı karşılığında Yeditepe Yapı A.Ş.'ye verdi: Hamidiye Mahallesi 182 ada 3 parseldeki Hamidiye Kültür Merkezi Otoparkı (aylık 70.000,00 TL artı KDV), Sultançiftliği Mahallesi 883 parseldeki otopark (aylık 150.000,00 TL artı KDV), Taşdelen Mahallesi 559 ada 2 parseldeki sosyal tesisin restoranı (aylık 295.000,00 TL artı KDV), Mimar Sinan Mahallesi 4246 parseldeki Yaşar Doğu Parkı Sosyal Tesisi (aylık 150.000,00 TL artı KDV), 8 taksi durağı platformu, Taşdelen C Tipi Mesire Yeri'ndeki Çamlık Kafe, Çamlık Orman Parkı'ndaki Millet Bahçesi ile sosyal ve spor tesisi 5 yıllığına, Reşadiye C Tipi Mesire Yeri ise 3 yıllığına bu şirkete geçiyor. Karar oyçokluğuyla alındı. Bu otopark, kafe, restoran, mesire yeri ve taksi duraklarını artık belediye yerine Yeditepe Yapı A.Ş. işletecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Hamidiye"
+    },
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Mimar Sinan"
+    },
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Sultançiftliği"
+    },
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Taşdelen"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

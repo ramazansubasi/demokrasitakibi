@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:3a93c2a43368",
+   "ozet": "Çatalca'nın Çakıl Mahallesi'nde 15.06.2012 tarihli 1/5000 ölçekli imar planındaki 18. Madde imar uygulama sınırı kaldırıldı ve plan notu \"Uygulama İmar Planında İlçe Belediyesince belirlenecek sınırlar içerisinde etaplar halinde 18. Madde imar uygulaması yapılacaktır\" şeklinde değiştirildi; karar oybirliğiyle alındı. Böylece arsaların yeniden düzenlenip yol, park ve okul gibi kamu alanlarının ayrıldığı 18. madde uygulamasının sınırlarını ve aşamalarını artık 1/1000 ölçekli planda Çatalca Belediyesi belirleyecek, Çakıl'da arsası olanlar için bu uygulama bölüm bölüm yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Çakıl"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

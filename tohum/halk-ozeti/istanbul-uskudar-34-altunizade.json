@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:94940e534aed",
+   "ozet": "Altunizade Mahallesi 197-208 pafta 11 ada 122 ve 123 parseller ile aradaki kadastral yolun TAKS:0.20, KAKS:0.60, hmax.:9.50m Konut Alanı'ndan TAKS:0.50, E:2.00, hmax.:15.50m Ticaret+Turizm Alanı'na alınması teklifi reddedildi; teklif inşaat hakkını 3886m²'den ~14186m²'ye çıkarıyor, yapı ve trafik yoğunluğunu artırıyor ve plan bütünlüğünü bozuyordu. Karar oybirliğiyle alındı. Bugün otopark olarak kullanılan bu parseller konut alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Altunizade"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
