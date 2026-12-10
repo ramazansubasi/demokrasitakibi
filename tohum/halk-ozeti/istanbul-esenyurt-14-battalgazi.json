@@ -1,0 +1,54 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:cdc5b9a833f3",
+   "ozet": "Osmangazi Mahallesi'nde 589 adadaki parkın yaklaşık 6700 m²'lik kısmı İlköğretim Tesis Alanı'na alındı; buna karşılık Battalgazi Mahallesi'nde 195 adanın kuzeyindeki ilköğretim alanının bir kısmı Park Alanı'na çevrildi. Okul alanında cephe alınan yoldan en az 10 metre çekme mesafesi bırakılması şartı eklendi ve karar oybirliğiyle alındı. Osmangazi'de park yerine okul yapılabilecek, Battalgazi'de ise okul alanının bir bölümü park olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Battalgazi"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5e173091bfca",
+   "ozet": "Esenyurt Battalgazi Mahallesi'nde 1066 ada ile 1067 ada arasındaki tapuya kayıtlı olmayan boş alanda yaklaşık 165 m² konut alanı kaldırılıp 4 metrelik imar yoluna alındı. Komisyon raporu oybirliğiyle kabul edildi. Bu yol, yola çıkışı olmayan 1067 ada 2 parselin yola bağlanmasını sağlayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Battalgazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:33fca825a159",
+   "ozet": "Esenyurt Battalgazi Mahallesi'nde 191 ve 195 adalar arasındaki 10.00 m genişliğindeki imar yolunun iptal edilip 7.00 m'ye düşürülmesi, kalan alanın konut, ilköğretim, park ve çocuk oyun alanına katılması teklifi kabul edilmedi; mevcut planın korunmasına karar verildi. Teklif yaklaşık 1.245,00 m² konut alanı ekleyip nüfusu artıracağı ve yolu daraltacağı için uygun bulunmadı, karar oybirliğiyle alındı. 195 ada 1 parsel ile 191 ada 7 parselin cephe aldığı 10 metrelik yol olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Battalgazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1fa4775fbd78",
+   "ozet": "Esenyurt Battalgazi Mahallesi'nde 1066 ve 1067 adalar arasındaki kadastral boşluğun 4 m genişliğinde imar yoluna açılması teklifi, Ulaşım Planlama Müdürlüğü'nün olumsuz görüşüne aykırı olduğu ve parsellerin 7.00 metreden dar yollardan giriş alamayacağı kuralına uymadığı için kabul edilmedi. Karar oybirliğiyle alındı. Bu alan bitişik nizam 4 kat konut alanı olarak kalıyor ve 1067 ada 2 parselin yola bağlantı sorunu bu kararla çözülmüş olmuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Battalgazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

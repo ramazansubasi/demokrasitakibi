@@ -1,0 +1,36 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:28311f41b614",
+   "ozet": "Beykoz'un Görele Mahallesi'nde 2125 ada 1 parsel ile Bahri Yaşar Yılmaz Caddesi arasında kalan isimsiz yola \"Güngördü Çıkmazı Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yoldaki binalar artık bu sokak adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Görele"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1d103e7ba4db",
+   "ozet": "Beykoz'un Görele Mahallesi'ndeki Teselli Sokağı'nın adı Şenerler Çıkmazı Sokağı olarak değiştirildi; Görele'deki Simya Çıkmazı ile Çubuklu Mahallesi'ndeki Babil Çıkmazı ve Nazarlık Çıkmazı için istenen ad değişiklikleri kabul edilmedi. Anadolufeneri Mahallesi'nde 117 ve 118 adalar arasındaki yola Bağdaş Çıkmazı Sokağı adı verilmesi talebi için kararda ayrıca onay yer almıyor. Karar oybirliğiyle alındı; Teselli Sokağı'nda oturanların adresi artık Şenerler Çıkmazı Sokağı olacak, diğer sokakların adları aynı kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Anadolufeneri"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Görele"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Çubuklu"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

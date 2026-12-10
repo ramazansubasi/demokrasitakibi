@@ -1,0 +1,116 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:fdd2906a0065",
+   "ozet": "Arnavutköy'de Baklalı, Balaban, Boyalık, Çilingir, Dursunköy, Hacımaşlı, Karaburun, Sazlıbosna, Tayakadın, Yassıören, Yeniköy ve Yeşilbayır mahallelerinin kırsal yerleşik alan sınırları, itirazlar sonrası Arnavutköy Belediye Meclisi'nin krokilerde işaretlediği şekliyle yeniden belirlendi; örneğin Baklalı'da yaklaşık 131bin m²'lik 11 adet, Çilingir'de yaklaşık 78bin m²'lik 13 adet, Hacımaşlı'da yaklaşık 126bin m²'lik 5 adet yeni alan eklendi. Komisyon raporu oybirliğiyle kabul edildi. Bu mahallelerde yeni sınırların içinde kalan yerler artık kırsal yerleşik alan sayılacak ve yapılaşma bu kurallara göre yürüyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Baklalı"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Balaban"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boyalık"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Dursunköy"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hacımaşlı"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Karaburun"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Sazlıbosna"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Tayakadın"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yassıören"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yeniköy"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yeşilbayır"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Çilingir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a0e3eab3c801",
+   "ozet": "Arnavutköy İlçesi'nde Baklalı, Balaban, Boyalık, Çilingir, Dursunköy, Hacımaşlı, Karaburun, Sazlıbosna, Tayakadın, Yassıören, Yeniköy ve Yeşilbayır mahallelerinde Arnavutköy Belediye Meclisi'nin krokilerde köşe koordinatlarıyla işaretlediği alanlar \"Kırsal Yerleşik Alan\" olarak belirlendi. Karar oybirliğiyle alındı. Bu mahallelerde kırsal yerleşik alan sınırı içinde kalanlar kırsal yerleşim kurallarına tabi olacak; ancak sınır içindeki \"Tarımsal Niteliği Korunacak Alan\" bölümleri tarım ve hayvancılık dışında yapılaşmaya kapalı kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Baklalı"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Balaban"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boyalık"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Dursunköy"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hacımaşlı"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Karaburun"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Sazlıbosna"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Tayakadın"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yassıören"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yeniköy"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yeşilbayır"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Çilingir"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

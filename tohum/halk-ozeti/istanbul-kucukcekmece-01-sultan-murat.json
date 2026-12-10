@@ -1,0 +1,51 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:05fa2de99c48",
+   "ozet": "Küçükçekmece'nin Sultan Murat Mahallesi'nde, belediyeye ait 138,00 m² büyüklüğündeki 252 ada 5 parsel, yol yapılmasına dair eski plan mahkeme kararıyla iptal edilip plansız kaldığı için kısmen Park Alanı'na alındı. Büyükşehir Belediye Meclisi kararı oybirliğiyle verdi. Üzerinde 1 katlı terk edilmiş bir yapı bulunan bu parselin bir kısmı artık mahalleye park olarak ayrılmış oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Sultan Murat"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a495589dd6d8",
+   "ozet": "Küçükçekmece Sultan Murat Mahallesi'nde (Sefaköy, 23 pafta) cami bulunan Dini Tesis Alanı'na 4504 parselin mevcut Kur'an Kursu binasını içine alan bir kısmı eklendi, 6456 parselin bu alandaki kısmı Konut Alanı'na alındı. Dini tesis alanında ön bahçe mesafesi 2 m oldu, güneydeki imar sınırı 7535 parsel sınırına göre yeniden çizildi; plan değişikliği oybirliğiyle kabul edildi. Cami ve Kur'an Kursu çevresindeki parsellerin sahipleri yeni yapılaşma koşullarına göre işlem yapacak.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Sultan Murat"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:29a8909732ab",
+   "ozet": "Küçükçekmece Sefaköy'deki 252 ada 5 parselin konut alanında kalan yaklaşık 62 m²'lik kısmı imar yoluna alındı. Bu değişiklik, yanındaki 252 ada 6-7-8 parsellerin 5 parselle birleşme şartı olmadan bina yapabilmesi için istendi; parsel sahibinin onayı olmamasına rağmen komisyon yol alanını artırdığı için uygun buldu ve meclis kararı oyçokluğuyla kabul etti. Bu kısım artık konut yapılamayacak, yol olarak kullanılacak bir alan.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a29a9c9b5d57",
+   "ozet": "Küçükçekmece Sultanmurat Mahallesi'ndeki 276 ada 1 parselde bulunan 370 m²'lik Sefaköy Sultanmurat Eski Camii'nin yıkılıp yeniden yapılabilmesi için bahçe mesafeleri değiştirildi: kuzey ve batıdaki yollardan 1,50 m, doğudaki yoldan 1.00 m, güneydeki komşu parselden 2.00 m çekilecek. Parsel Dini Tesis Alanı olarak kalıyor ve karar oybirliğiyle alındı. Mahalledeki eski caminin yerine çevrenin ihtiyacına cevap verecek büyüklükte yeni bir cami yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6356f13aa40a",
+   "ozet": "Küçükçekmece Sultan Murat Mahallesi'nde 772 ada 1, 2 ve 3 parsellerin bir kısmı, tescil dışı alan ve kadastral yolun Genel Otopark Alanı'na alınması ve altına zemin altı katlı otopark yapılması teklifi, alan otopark için uygun bulunmadığından kabul edilmedi. Teklif, aynı bölgedeki 3303 numaralı parselde çalışma yapılması için ilgili müdürlüğe geri gönderildi ve karar oybirliğiyle alındı. Bu parsellerde şimdilik plan değişmiyor, otopark için 3303 numaralı parsel incelenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Sultan Murat"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

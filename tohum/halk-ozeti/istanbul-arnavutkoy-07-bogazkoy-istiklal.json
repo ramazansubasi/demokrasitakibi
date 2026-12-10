@@ -1,0 +1,56 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:f12b3b6d9cf3",
+   "ozet": "Arnavutköy'de yol adları ve aksları düzenlendi: Arnavutköy Mahallesi'nde Tahtakale Sokağı, Boğazköy İstiklal'de Yolcu Sokağı, Nenehatun'da Pelitözü Sokağı, Mustafa Kemal Paşa'da Talih Sokağı ve Ömerli'de Efekan Caddesi kısaltıldı; Mavigöl'de yeni yollara Işıklı ve Dümen sokakları adı verildi, Şölen, Hakkı, Hicazkar ve Hükümdar sokaklarından ayrılan kısımlar Elvida, Hazinedar, Nişancı ve Boztaş sokakları oldu; Mehmet Akif Ersoy'da Ensar Sokağı'ndan ayrılan yollar Mola ve Uluova sokakları oldu, Haraççı'da kullanıma kapalı Çamsakızı Sokağı iptal edildi, Yassıören'de 8 adet isimsiz yola Lokman Hekim, Garp, Teknoloji, Güney Yolu, Bilişim, Yönetim ve Kuzey Kıbrıs caddeleri ile Merkez Efendi Sokağı adları verildi. Karar oybirliğiyle alındı. Bu yollardaki binaların adresleri yeni adlara göre güncellenecek; Çamsakızı Sokağı'nın iptaliyle 2 adet yapıdaki 5 adet bağımsız bölümün adresi değişecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boğazköy İstiklal"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mavigöl"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mehmet Akif Ersoy"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mustafa Kemal Paşa"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Nenehatun"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yassıören"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8124c285dcc9",
+   "ozet": "Arnavutköy'de Boğazköy İstiklal Mahallesi Derbent Mevkii için hazırlanan 1/1000 ölçekli Uygulama İmar Planı teklifi onaylanmadı; plan, 1/5000 ölçekli planda yapılacak revizyondan sonra yeniden ele alınmak üzere Şehir Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Derbent Mevkii'nde uygulama imar planı şimdilik yürürlüğe girmiyor; mahallelinin şu an yapması gereken bir şey yok.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boğazköy İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

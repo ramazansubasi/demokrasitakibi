@@ -1,0 +1,72 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:650f0d862c36",
+   "ozet": "Beykoz'un Çamlıbahçe Mahallesi'nde, Beykoz Belediyesi'ne ait 881,03 m²'lik 2549 ada 5 parsel, Ticaret-Konut Alanı'ndan çıkarılıp en fazla 5 katlı yapılaşma koşuluyla Belediye Hizmet Alanı'na alındı. Bugün çocuk oyun alanı ve tek katlı muhtarlık binasının bulunduğu bu parsel taşkına maruz alanda kalıyor ve karar oybirliğiyle alındı. Bu arsaya artık konut ya da dükkân değil, mahalleye hizmet verecek bir belediye tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Çamlıbahçe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:898453295377",
+   "ozet": "Beykoz'un Boğaz gerigörünüm ve etkilenme bölgelerini kapsayan 1/5000 ölçekli koruma amaçlı nazım imar planına (3. Etap) 307 kişi ve 6 kurumun yaptığı itirazlar karara bağlandı: 3 katın 5 kata çıkarılması ve TAKS artışı istekleri reddedildi, Türk-Alman Üniversitesi'nin istediği yol üniversite alanına katıldı, Anadolufeneri Mahallesi 0 ada 423 parsel Belediye Hizmet Alanı yapıldı ve konut alanlarında yüksekliğin bodrum katlar dahil 15.50 m'yi geçemeyeceği kuralı getirildi. Ayrıca kurum itirazlarıyla tarım ve orman alanları düzenlendi, Beykoz Deresi Subaşı Kolu yapı yasaklı alan oldu ve Abraham Paşa Köşkü Koruma Alanı Sınırı plana eklendi; karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Bu bölgede arsası olanlar kat artışı alamayacak, binalarını bu yeni yükseklik ve bodrum kuralına göre yapmak zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Anadolufeneri"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Ortaçeşme"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Tokatköy"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Çamlıbahçe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:88d2b502ea36",
+   "ozet": "Beykoz'daki Bozhane, Göllü, Kılıçlı ve İshaklı köylerinin 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı'na yapılan itirazlar yeniden karara bağlandı: iptal edilen Kuzey Marmara Otoyolu Riva-İshaklı Geçişi planları dışındaki parsellerde 14.09.2012 tarihli 1923 sayılı meclis kararı uygulanacak, otoyol geçişi planı içindeki parseller ise Şehir Planlama Müdürlüğü'nün hazırladığı bilgi paftasına göre düzenlenecek. Bu düzenlemeyle 766 parsel ile 57, 59, 60, 61, 62, 63, 64, 65, 67, 68 parseller Tarımsal Niteliği Korunacak Alan'a, 81 parsel ve 235 parselin önündeki boşluk Ortaöğretim Tesis Alanı ile Orta Yoğunluklu Konut Alanı'na, 835 parsel Ağaçlandırılarak Korunacak Alan'a alındı. Karar CHP Grubunun karşı oyuyla oyçokluğuyla alındı; bu köylerde arazisi olanlar parsellerinin yeni kullanım durumunu kontrol etmeli.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0d214e6c197c",
+   "ozet": "Beykoz'da hem Çamlıbahçe hem Tokatköy mahallelerinde Sudeposu Sokağı adında birer sokak bulunduğu için, Çamlıbahçe Mahallesi'ndeki Sudeposu Sokağı'nın adı Hizmet Sokağı olarak değiştirildi. Karar oybirliğiyle alındı. Çamlıbahçe'deki bu sokakta oturanların adresi artık Hizmet Sokağı olacak; Tokatköy'deki Sudeposu Sokağı'nın adı değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Çamlıbahçe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e6f6bc24b4ae",
+   "ozet": "Beykoz'un Çamlıbahçe Mahallesi'nde açılarak Nedim Denizci Sokağı'na bağlanan Torunoğlu Çıkmazı'nın adı Torunoğlu Sokağı, cadde özelliği kazanan Aydın Reis Sokağı'nın adı ise Aydın Reis Caddesi olarak değiştirildi. Karar oybirliğiyle alındı. Bu iki yolda oturanların adresleri yeni adlarla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Çamlıbahçe"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

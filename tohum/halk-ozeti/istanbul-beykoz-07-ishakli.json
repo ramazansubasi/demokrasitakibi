@@ -1,0 +1,55 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:a85810063ec8",
+   "ozet": "Beykoz'da İshaklı Mahallesi'ndeki Rüzgarlıbahçe Sokağı'nın adı Beypınarı Sokağı, Göksu Mahallesi'ndeki Barınak Çıkmazı Sokağı'nın adı Çam Ağacı Çıkmazı Sokağı oldu; Riva Mahallesi'ndeki Maraşal Mustafa Kemal Caddesi'nin adı yazım hatası düzeltilerek Mareşal Mustafa Kemal Caddesi yapıldı ve cadde uzatılarak Alibahadır Mahallesi'ndeki Mucize Caddesi'ne bağlandı. Paşamandıra Mahallesi'nde 2817 ada parselleri arasındaki fiilen açık isimsiz yola Sarı Asma Çıkmazı Sokağı adı verildi ve karar oybirliğiyle alındı. Ad değişikliği İshaklı'da 105 kişinin, Göksu'da 109 kişinin adresini etkiliyor; bu sokaklarda oturuyorsan adres bilgilerin yeni adlarla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Alibahadır"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Göksu"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Paşamandıra"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Riva"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "İshaklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:010d01849df2",
+   "ozet": "Beykoz'daki Bozhane, Göllü, Kılıçlı ve İshaklı köylerinin 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı'na yapılan itiraz reddedildi: İshaklı'daki 4813 m²'lik 343 parsel ile 2563 m²'lik 344 parselin \"Kurum Görüşü İstenecek Dere Alanları\" dışına çıkarılıp konut alanına alınması talebi, dere koruma kurallarına ve plan bütünlüğüne aykırı bulundu. Karar oybirliğiyle alındı. Bu parsellerin dere koruma bandında kalan kısımlarında İSKİ'nin uygun görüşü olmadan yapı yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "İshaklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b421b8dc636d",
+   "ozet": "Beykoz'daki İshaklı Köyü 1 pafta 743, 744 ve 745 parsellerin sahipleri, 1/5000 ölçekli Bozhane, Göllü, Kılıçlı ve İshaklı Köyleri Koruma Amaçlı Nazım İmar Planı'nda bu parsellerin tarım alanından çıkarılmasını ve Riva Deresi'nin 100 m'lik mutlak koruma bandının yeniden çizilmesini istedi; itirazlar plan bütünlüğüne aykırı bulunarak reddedildi. Karar oybirliğiyle alındı. Bu parseller \"Tarımsal Niteliği Korunacak Alanlar\" ve \"Riva Deresi Mutlak Koruma Kuşağı\" içinde kalmaya devam ediyor, yani dere boyunca yeni yapılaşmaya izin verilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "İshaklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

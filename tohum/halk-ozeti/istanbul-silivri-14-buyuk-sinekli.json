@@ -1,0 +1,188 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:260a8d37959e",
+   "ozet": "Silivri'nin Yolçatı Mahallesi'ndeki 4390 ada 1 parsel, Yolçatı Devlet Ormanı sınırları içinde tescilli olduğu için 1/5000 ölçekli Yolçatı Revizyon Nazım İmar Planı'nda \"Tarımsal Niteliği Korunacak Alan\" olmaktan çıkarılıp \"Orman Alanı\" yapıldı. İl Tarım ve Orman Müdürlüğü'nün itirazı Çatalca Orman İşletme Müdürlüğü'nün görüşü doğrultusunda kabul edildi ve karar oybirliğiyle alındı. Bu parsel artık orman olarak korunacak, tarım alanı olarak kullanılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yolçatı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5b4d5ca565ca",
+   "ozet": "Küçükkılıçlı Mahallesi 1/5000 ölçekli nazım imar planındaki değişikliğe yapılan itirazlarda, Silivri Belediyesi'nin talepleri kabul edildi: rekreasyon alanlarında yapılaşma sınırı Emsal 0.05 ve 1 kattan Emsal 0.10 ve en çok 2 kata çıkarıldı, bu yapılarda bağımsız bölüm oluşturulamayacak ve satılamayacak; 8287 ada 5 parseldeki Belediye Hizmet Alanı kaldırılıp S2 Sanayi Alanı yapıldı, parselin batısındaki tescil dışı alan Park Alanı oldu ve S2 Sanayi Alanları için yanlışlıkla E:1.00 yazılan emsal E:0.50'ye düzeltildi. 3093 ada 35 parselde ayrılan donatı alanlarına yapılan vatandaş itirazı ise kesintinin uygulamaya giren tüm parsellerden eşit oranda yapılacağı gerekçesiyle reddedildi. Karar oybirliğiyle alındı; 8287 ada 5 parsel sahibi sanayi yapısı yapabilecek, 3093 ada 35 parselin donatı alanları ise olduğu gibi kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d41b1390c83c",
+   "ozet": "Büyükkılıçlı Mahallesi'nde Büyükkılıçlı Sağlık Evi'nin bulunduğu 4536 ada 3 parselin tamamının imar planında Sağlık Tesis Alanı yapılması için İl Sağlık Müdürlüğü'nün yaptığı itiraz reddedildi. Parselde zaten Aile Sağlık Merkezi bulunduğu ve konunun 1/1000 ölçekli uygulama planında ele alınması gerektiği belirtildi; karar oybirliğiyle alındı. Mahallenin yeni sağlık tesisi alanı, daha önce ayrılan 4531 ada 8 parselin güneyindeki 2500 metrekarelik kısım olarak kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:27c7d9b67922",
+   "ozet": "Silivri Çeltik Mahallesi Revizyon Nazım İmar Planı'na yapılan itirazların bir kısmı kabul edildi: 152, 153 ve 159 adalarda konut yoğunluğu 50 K/H'dan 70 K/H'a çıkarıldı (en çok 2 kat, en az 700 m² parsel), 159 ile 152 adaların ortasından 20 metre genişliğinde bir bant park yapıldı, 197 ada 1 ve 2 parseller orman alanına, 186 ada 76 parsel belediye hizmet alanına, 186 ada 77 parsel rekreasyon alanına alındı; içme suyu kuyularına yapı yasağı mesafesi 20 metreden 50 metreye çıkarıldı ve ayrılabilecek en küçük parsel 2500 m²'den 1500 m²'ye, 1000 m²'den 750 m²'ye indirildi. Bazı parseller mera alanına ya da tarım alanına alındı, diğer tüm itirazlar reddedildi ve karar oybirliğiyle alındı. Çeltik'te arsası olanlar artık daha küçük parsellere bölüp yapı yapabilecek, parsel alanının %25'ini ve 250 m²'yi geçmeyen ahır, kümes, depo gibi yapılar emsale sayılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Çeltik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3fdb7e608e21",
+   "ozet": "Silivri Büyüksinekli Mahallesi'nde 4336 ada 3 parselin imar planındaki Mera Alanı kullanımı kaldırılarak Tarımsal Niteliği Korunacak Alan olarak yeniden düzenlenmesi istenen İl Tarım ve Orman Müdürlüğü itirazı kabul edildi. Karar oybirliğiyle alındı. Bu parsel artık tarım arazisi olarak korunacak, tarım dışı amaçla kullanılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Büyük Sinekli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c7d7dffa05c5",
+   "ozet": "Silivri Fener Mahallesi nazım imar planında rüzgar türbini alanı olarak ayrılan yerler için İl Tarım ve Orman Müdürlüğü'nün itirazı kabul edildi ve planın 2.5.1 Türbin Alanları notuna şu hüküm eklendi: 5403 sayılı Toprak Koruma ve Arazi Kullanımı Kanunu'na göre arazinin tarım vasfı değiştirilmeden inşaata başlanamaz, çevredeki tarım faaliyetlerine zarar vermemek için önlem alınacak. Karar oybirliğiyle alındı. Fener'deki türbin alanlarında arazinin tarım dışı kullanım izni alınmadan inşaat yapılamayacak ve çevredeki tarlalar korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Fener"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0bbb35d1e712",
+   "ozet": "Silivri'de Yolçatı Mahallesi'nin 1/5000 ölçekli revizyon nazım imar planına yapılan itirazlar karara bağlandı: 4390 ada 11 parsel ile 4391 ada 63 parselin konut alanına alınması talebi ve İSKİ'nin atık su arıtma tesisi itirazı reddedildi; arsa bölme şartı 20 kişi/ha konut alanlarında 2500 m²'den 1500 m²'ye, 50 kişi/ha konut alanlarında 1000 m²'den 750 m²'ye indirildi, 4429 ada 3 ve 11 parsellerin tümü ile 6 parselin bir kısmı 50 K/H yoğunluğa alındı. Ayrıca toplam alanı parselin %25'ini ve 250 m²'yi aşmayan kümes, ahır, samanlık gibi yardımcı yapıların emsale sayılmayacağı plan notu eklendi; 4390 ada 2, 4439 ada 60 ve 4405 ada 5 parseller Mera Alanı yapıldı. Karar oybirliğiyle alındı ve Yolçatı'da arsasını bölmek ya da bahçesine yardımcı yapı yapmak isteyenler bu yeni kurallara göre işlem yapacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yolçatı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e98234eaa7d7",
+   "ozet": "Silivri Seymen Mahallesi'nin 1/5000 ölçekli revizyon nazım imar planına yapılan itirazlardan İSKİ, Milli Emlak, İstanbul Enerji AŞ ve vatandaşların itirazları reddedildi; Silivri Belediyesi'nin itirazları ise kabul edilerek 167 ada 19 parsel ile 151 ada 8, 26, 27, 28, 80, 81, 82, 83, 84, 85, 89, 90 parseller yeniden 70 K/H yoğunluklu konut alanına alındı, ifraz şartı 50 kişi/ha konut alanlarında 750 m2, 20 kişi/ha alanlarda 1500 m2 oldu ve müştemilat yapılarına izin veren plan notu eklendi. Ayrıca 169 ada 17 ve 18 parseller ile 101, 107 ve 109 adalardaki parseller tarım alanı olarak korunacak, 174 ada 45, 36 ve 24 parseller, 144 ada 34 parsel ve 130 ada 14 parsel mera alanı yapıldı; karar oybirliğiyle alındı. Seymen'de arsan varsa kat yoğunluğu, bölme şartı ve ahır, kümes gibi ek yapı hakların bu kararla değişmiş olabilir.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Seymen"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:29644a8c5484",
+   "ozet": "Silivri'deki Büyükkılıçlı Mahallesi'nin 1/5000 ölçekli yenilenen imar planına yapılan itirazlar karara bağlandı: arsa bölme (ifraz) şartı 20 kişi/hektar yoğunluklu konut alanlarında 2500 m²'den 1500 m²'ye, 50 kişi/hektar yoğunluklu konut alanlarında 1000 m²'den 750 m²'ye indirildi. 4536 ada 1, 2 ve 3 parseller Belediye Hizmet Alanı yapıldı, sağlık tesisi 4531 ada 8 parselin güneyindeki 2500 m²'lik kısma taşındı, 4541 ada 2, 3 ve 4 parsellerin yoğunluğu 100 kişi/hektar oldu ve parsel alanının %25'ini ve 250 m²'yi aşmayan kömürlük, samanlık, ahır, kümes gibi ek yapılar yapılabilir hale geldi. Diğer itirazlar reddedildi, karar oybirliğiyle alındı; Büyükkılıçlı'da arsasını bölmek ya da ek yapı yapmak isteyenler artık bu yeni kurallara göre işlem yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Büyük Kılıçlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:200d6bb34171",
+   "ozet": "Silivri'deki Küçükkılıçlı Revizyon Nazım İmar Planı'na yapılan itirazlar karara bağlandı: Küçükkılıçlı Mahallesi'nde yoğunluk artışı, 3105 ada 6 parselin yeşil alandan konuta alınması, tarım alanındaki parsellerin imara açılması ve 3097 ada 29 parselin ticaret ve turizm alanı yapılması talepleri reddedildi; parsel bölme şartı 20 kişi/ha konut alanlarında 1500 m², 50 kişi/ha konut alanlarında 750 m² olarak düşürüldü, pazar alanının bir kısmı rekreasyon alanına çevrildi ve 3105 ada 27 ve 28 parsellerdeki sosyal tesis alanının kuzeyinde 2000 m²'lik kısım pazar alanı yapıldı. Alipaşa Mahallesi'nde 8287 ada 1, 2, 4 ve 5 parseller kısmen Sanayi Alanı, kısmen Belediye Hizmet Alanı olarak düzenlendi ve karar oybirliğiyle alındı. Küçükkılıçlı'da arsasını bölmek isteyenler artık daha küçük parsellere ayırabilecek, reddedilen itirazlardaki parseller ise plandaki kullanımıyla kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Alipaşa"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Küçük Kılıçlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8eeac1ba9920",
+   "ozet": "Silivri'deki Fener Mahallesi Revizyon Nazım İmar Planı'na yapılan itirazlar karara bağlandı: üzerinde fabrika bulunan 3268 ada 96 parsel Sanayi Alanı'na, Türkiye Tarım Kredi Kooperatifleri'nin 3267 ada 1 parseli Depolama Alanı'na alındı; 3334 ada 13 parselin binaların bulunduğu 900 m²'lik kısmı güneyindeki yeşil alanla birlikte Konut Alanı (100 kişi/ha) oldu, tarım alanından çıkarma talepleri ise reddedildi. Ayrıca parsel bölme şartı 20 kişi/ha konut alanlarında 1500 m², 50 kişi/ha konut alanlarında 750 m² olarak belirlendi ve konuttan ayrı kümes, ahır, samanlık gibi yapılar parsel alanının %25'ini ve 250 m²'yi aşmamak şartıyla yapılabilecek. Karar oybirliğiyle alındı; Fener Mahallesi'nde arsası olanlar yapılaşma ve parsel bölme işlerinde bu yeni kurallara uyacak.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Fener"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f846615a0e30",
+   "ozet": "Büyüksinekli Mahallesi Revizyon Nazım İmar Planı'na yapılan itirazlardan 1, 2, 3 ve 4 nolu itirazlar ile belediyenin 4341 ada 1 parsel ve 4342 ada 1 parselin Ticaret ve Turizm Alanı'na alınması talebi reddedildi; Büyükkılıçlı Mahallesi 4338 ada 14 parsel Mera Alanı'ndan Tarımsal Niteliği Korunacak Alan'a alındı. Parsel bölme şartı 20 kişi/ha konut alanlarında 1500 m², 50 kişi/ha konut alanlarında 750 m² oldu, 4357 ada 1, 2, 3, 4, 6, 7 ve 10 parseller ile 4348 ada 1, 2, 6, 8, 10, 11, 12 ve 13 parsellerin konut kısımlarında yoğunluk 50 kişi/ha yapıldı, ahır ve kümes gibi ek yapılarda emsale sayılmayan sınır 250 m² oldu ve katı atık tesisi hükmü plan notlarından çıkarıldı. Karar oybirliğiyle alındı; Büyüksinekli'de arsası olanlar parsel bölme ve ek yapı yaparken bu yeni sınırlara uyacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5173e941960d",
+   "ozet": "Silivri'nin Büyüksinekli Mahallesi'ndeki eski 76 ve 81 parsellerde (yeni 4375 ada 1, 2, 3, 4, 5, 6, 7 parseller, 4376 ada 1 parsel, 4374 ada 13, 14, 15, 16 parseller) 12.07.1990 tarihli eski imar planının yeniden uygulanması talebi, mahkeme kararı üzerine meclise geldi; ancak meclis karar vermeden dosyayı başvuru sahibine geri gönderdi. Başvuru sahibinden, ilgili kurumların görüşlerini alarak kurallara uygun bir plan teklifi hazırlaması istendi ve karar oybirliğiyle alındı. Şimdilik bu parsellerde hiçbir şey değişmiyor; ağaçlandırılacak alan, yeşil alan, yol ve konut alanı olarak kalıyorlar.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cf331a5aeba3",
+   "ozet": "Silivri'nin Büyüksinekli Mahallesi Yerleşik Alanı 1/1000 ölçekli Uygulama İmar Planına yapılan itirazlarda, Silivri Belediye Meclisi'nin 34 parseli mera alanından, 1027 ve 1039 parsellerin park alanı kısımlarını ise Günübirlik Turizm ve Rekreasyon Alanı'na alma önerisi kabul edilmedi. Bu değişikliklerin önce 1/5000 ölçekli Nazım İmar Planı'nda ele alınması gerektiği gerekçesiyle mevcut plan aynen korundu ve karar oybirliğiyle alındı. Bu parsellerin sahipleri için plan şimdilik değişmiyor: 34 parsel mera alanı, 1027 ve 1039 parsellerin park alanındaki kısımları park olarak kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:da5ffd3fc239",
+   "ozet": "Silivri'de Çeltik, Seymen, Büyükkılıçlı, Büyüksinekli ve Fener Köyleri ile Küçükkılıçlı ve Yolçatı Mahallelerini kapsayan 1/5000 ölçekli Nazım İmar Planı'na Silivri Belediyesi'nin itirazları kısmen kabul edildi: köy yerleşik alanı dışındaki konut alanlarında yoğunluk hektar başına 20 kişi oldu, kişi başı konut inşaat alanı 35 m²'den 45 m²'ye çıkarıldı. Bu plandan önce ruhsat alan binalarda ruhsat yenileme ve iskân işlemleri ruhsat tarihindeki kurallara göre yürüyecek, tarım alanlarındaki tarım ve hayvancılık yapıları için köye uzaklık, rüzgar yönü ve koku gibi konularda kurumların uygun görüşü şartı getirildi; diğer konularda mevcut plan korunuyor. Karar oybirliğiyle alındı ve bu bölgelerde ev yapacak ya da hayvancılık tesisi kuracak olanlar yeni kurallara uymak zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Büyük Kılıçlı"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Büyük Sinekli"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Küçük Kılıçlı"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Seymen"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yolçatı"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Çeltik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:89a6cc49caf2",
+   "ozet": "Silivri'nin Büyüksinekli Mahallesi'nde 3 pafta 259 ve 278 parsellerin Özel Sosyal Tesis Alanı, Park Alanı ve 10.00 m'lik yol olarak planlandığı 1/1000 ölçekli uygulama imar planı teklifi, \"Bağımsız bölüm olarak konut ve ticaret birimleri yapılamaz.\" notu eklenerek değiştirilmiş haliyle onaylandı. Karar oybirliğiyle alındı. Bu boş ve ağaçlık parsellerde huzurevi gibi sosyal tesisler yapılabilecek, ancak konut ya da dükkân yapılamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:497908d3f82e",
+   "ozet": "Silivri'nin Büyüksinekli Mahallesi'nde, 1/1000 ölçekli uygulama planındaki Teknik Altyapı Alanı düzenlemeleri 1/5000 ölçekli nazım imar planına işlendi; ayrıca 1038 sayılı parselin güneyinde konut alanı içinde kalan tapuya kayıtlı olmayan alan da Teknik Altyapı Alanı'na alındı. Değişiklik, meclisin 16.10.2014 tarihli 1476 sayılı kararı doğrultusunda hazırlandı ve oybirliğiyle kabul edildi. Bu alanda konut yerine su, elektrik gibi altyapı tesisleri yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:31c0303c5ea0",
+   "ozet": "Silivri'deki Büyüksinekli Mahallesi'nin eski köy yerleşik alanı için hazırlanan 1/1000 ölçekli uygulama imar planı, Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Ancak dere koruma alanındaki 930, 931 ve 590, 994 parsellerdeki yeşil alanların konuta açılması ile 75 parselin kısmen parka alınması gibi düzenlemelerin 1/5000 ölçekli plana göre düzeltilmesi istendi; pazarlama alanlarının satılamayacağı da plana yazılacak. Mahallede yol, park, konut ve ticaret alanlarının yerini belirleyen bu plan, istenen düzeltmeler yapıldıktan sonra onaylanıp yürürlüğe girecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

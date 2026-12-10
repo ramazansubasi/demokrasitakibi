@@ -1,0 +1,40 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:987cdf1c575d",
+   "ozet": "Beykoz'da Anadoluhisarı Mahallesi'ndeki Otağ Evler Sokağı ile Paşamandıra Mahallesi'ndeki Filozof Sokağı iptal edildi; Paşamandıra'da 2817 ada 85 parsel ile 127 ada 282 parsel arasındaki adsız yola Filozof Çıkmazı Sokağı, Kılıçlı Mahallesi'ndeki adsız yola Erkan Yalçın Sokağı, Rüzgarlıbahçe Mahallesi'nde Cumhuriyet Caddesi'nden başlayan adsız yola Kısa Çıkmazı Sokağı adı verildi. Çubuklu Mahallesi'ndeki Sapan Sokağı ve Şehit Murat Öndin Çıkmazı Sokağı için istenen ad değişikliği ise adres sistemini bozacağı için teklife alınmadı ve karar oybirliğiyle kabul edildi. İptal edilen sokaklarda oturanların adresleri değişecek; Otağ Evler Sokağı'nda 57 kişinin, Filozof Sokağı'nda 12 kişinin nüfus kaydı güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Anadolu Hisarı"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Kılıçlı"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Paşamandıra"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Rüzgarlıbahçe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c2b919de5b02",
+   "ozet": "Kılıçlı Mahallesi'nde İnşa Çıkmazı Sokağı'nın parseller üzerinden geçen kısmı iptal edildi ve sokak 117 ada 8 parsel ile 117 ada 7 parsel arasından başlayıp 586 parselde bitecek şekilde yeniden çizildi; Çobanlar Sokağı'nın 117 ada 8 ve 9 parsellerden geçen kısmı iptal edilip sokak 121 ada 1 parselin önünden Şile Caddesi'ne kadar uzatıldı. Karar oybirliğiyle alındı. Bu iki sokakta oturanların adres ve kapı numarası bilgileri güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Kılıçlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

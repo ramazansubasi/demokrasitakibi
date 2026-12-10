@@ -1,0 +1,94 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:d6a027d7faa8",
+   "ozet": "Esenyurt'ta Mehterçeşme Mahallesi 1095 ada 6, 7 ve 11 parsellerin Meydan Düzenleme Alanı'ndan 390 ki/ha yoğunlukta Konut Alanı'na alınması ve buna karşılık İncirtepe 1790 ada 14, Saadetdere 3005 ada 24, Örnek 294 ada 15 ve 329 ada 6 parsellerin parka, Atatürk 400 ada 1 ve 28 parsellerin dini tesis alanına alınması teklifi onaylanmadı; bölge planları kapsamında yeniden değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik bu parsellerin imar durumu değişmiyor, meydan alanı meydan, konut alanları konut olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Mehterçeşme"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Saadetdere"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Örnek"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "İncirtepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7388f877bcc3",
+   "ozet": "Kıraç Mahallesi'nde 455 ada 2, 3, 4, 16, 17, 18 ve 19 parsellerin Dini Tesisler (Cami) Alanı'ndan 300 k/ha yoğunluklu Konut Alanı'na alınması teklifi onaylanmadı; cami alanı yerine eşdeğer alan ayrıldıktan sonra İlçe Müftülüğü görüşüyle birlikte yeniden değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik bu parseller cami alanı olarak kalıyor, plan değişikliği yürürlüğe girmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1c59d83cac42",
+   "ozet": "Esenyurt İncirtepe Mahallesi'ndeki 1264 ada 16 parsele ait 17.10.2014 onaylı 1/5000 ölçekli imar planı değişikliğine Esenyurt Belediyesi ve parsel sahibi itiraz ederek parselin tamamının Teknik Altyapı Alanı'ndan çıkarılıp Konut Dışı Kentsel Çalışma Alanı'na alınmasını istedi; itiraz plan ilke ve kararlarına aykırı bulunarak reddedildi. Karar oybirliğiyle alındı. Parselin büyük kısmı altyapı tesisleri için ayrılmış Teknik Altyapı Alanı olarak kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "İncirtepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:257361fbe83a",
+   "ozet": "Esenyurt İncirtepe Mahallesi'nde, içinde cami ve eklerinin bulunduğu, Türkiye Diyanet Vakfı'na ait 2960,7 m²'lik 1267 ada 13 parsel, imar planında Park Alanı'ndan Dini Tesis Alanı'na alındı. Karar oybirliğiyle alındı. Mevcut caminin yeri plana uygun hale geliyor; zemin riski nedeniyle burada yoğun ve yüksek katlı yapıdan kaçınılması, otoparkın parselin içinde karşılanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "İncirtepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9afaeb7e0d11",
+   "ozet": "Esenyurt Atatürk Mahallesi'ndeki 1802,78 m² büyüklüğündeki 130 ada 6 parsel, Belediye Hizmet Alanı'ndan çıkarılıp E:1.25, en fazla 12.50 metre yükseklikte, ön bahçe 10 ve yan bahçe 5 metre çekme mesafeli Sanayi Alanı'na alındı. Plana, ayrıntılı jeolojik-jeoteknik etüt raporu hazırlanıp Çevre ve Şehircilik Bakanlığı'na onaylatılmadan ve Deprem ve Zemin İnceleme Müdürlüğü'nden uygun görüş alınmadan inşaat yapılamayacağı notu eklendi; karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Bu parselde belediye hizmet binası yerine sanayi yapıları yapılabilecek, ancak zemin etüdü onaylanmadan uygulamaya geçilemeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d446e83151ee",
+   "ozet": "Esenyurt İncirtepe Mahallesi'nde Teknik Alt Yapı Alanı'nda kalan 1264 ada 16 parselin (eski 9 parsel) 770 m²'lik kısmı Konut Dışı Kentsel Çalışma Alanı'na (KDKÇA2) alındı, parselin geri kalanı teknik altyapı alanı olarak kaldı. Karar, CHP Grubunun karşı oyuyla oyçokluğuyla kabul edildi. Parselin teknik altyapı alanındaki kısmı kamuya bedelsiz geçmeden ve 1/1000 ölçekli plan yapılmadan bu alanda inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "İncirtepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d85bfdaf2865",
+   "ozet": "Esenyurt İncirtepe Mahallesi'ndeki 1264 ada 16 parselin (eski 9 parsel) teknik altyapı alanından konut dışı kentsel çalışma alanına alınması teklifi karara bağlanmadı; Esenyurt Belediyesi'nden parselin geçmişiyle ilgili bilgi alınması için teklif Şehir Planlama Müdürlüğü'ne geri gönderildi. Komisyon raporu oybirliğiyle kabul edildi. Şimdilik parselin plandaki durumu değişmiyor, teklif bilgi geldikten sonra yeniden görüşülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "İncirtepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,45 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:c64946582587",
+   "ozet": "Kıraç Mahallesi'nde 945 ada 4 ve 5 parsellerin İlköğretim Tesis Alanı'na, 1109 ada 1 parselin Sağlık Tesis Alanı ve Park Alanı'na alındığı 13.10.2017 onaylı plan değişikliğine Milli Emlak ve İl Sağlık Müdürlüğü'nün itirazları, mahkemede süren dava ve verilen yürütmeyi durdurma kararı nedeniyle şimdilik karara bağlanmadı; dava bitince yeniden görüşülmek üzere Planlama Müdürlüğü'ne geri gönderildi ve karar oybirliğiyle alındı. Bu boş arsalarda okul, sağlık tesisi ve park yapımı mahkeme süreci tamamlanana kadar belirsiz kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:adfcd0b8dcaf",
+   "ozet": "Büyükçekmece'nin Cumhuriyet Mahallesi'nde 297 ada 2 parselin kuzeyindeki, E-5 Karayolu kamulaştırma sınırında yol alanı olarak görünen tapusuz boş alanın bir kısmı, en fazla 3 katlı bina yapılabilecek İtfaiye Hizmet Alanı'na alındı. Karar oybirliğiyle verildi. Buraya kurulacak itfaiye istasyonu, Cumhuriyet ve çevresindeki mahallelere, Tüyap Fuar Merkezi'ne ve sanayi alanlarına 5 dakikayı geçmeyecek sürede ulaşmayı hedefliyor.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:50cd1cf6b263",
+   "ozet": "Esenyurt'ta Kıraç Mahallesi'ndeki 945 ada 4 ve 5 parseller İlköğretim Tesis Alanı'na, 1109 ada 1 parsel ile aradaki kadastral yol Sağlık Tesis Alanı'na alındı; ancak meclis komisyonu bu sağlık alanının bir kısmının park alanı olarak kalmasını şart koştu. Karar bu değişiklikle oybirliğiyle kabul edildi. Şu an boş olan bu Hazine arazilerinde ileride ilkokul ve sağlık tesisi yapılabilecek, yeşil alanın bir bölümü korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Barbaros Hayrettin Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:63f4da1e2b6e",
+   "ozet": "Barbaros Hayrettin Paşa Mahallesi'ndeki 6579,83 m² büyüklüğündeki 1013 ada 5 parselin konut alanından Ortaöğretim Tesis Alanı'na, yani lise alanına alınması teklifi karara bağlanmadı; ilgili kurum görüşleri alınıp mahkeme süreci bitince yeniden değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi. Parsel Maliye Hazinesi'ne ait, mülkiyeti için dava sürüyor ve özelleştirme programında; karar oybirliğiyle alındı. Şimdilik bu boş arsa konut alanı olarak kalıyor, okul yapılıp yapılmayacağı dava sonucuna bağlı.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Barbaros Hayrettin Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

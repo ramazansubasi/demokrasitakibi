@@ -1,0 +1,43 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:82915e437796",
+   "ozet": "Şişli'de Kaptanpaşa Mahallesi'ndeki (Halil Rıfat Paşa) 2071 ada 347 parselde, imar planında park alanında kalan gecekonduların kaldırılması onaylandı; burada hak sahibi olanlara belediyenin Mesken Müdürlüğü'ne ait konutlar verilecek ve enkaz bedeli ödenecek. Bu işlem, Şişli Belediyesi bütçesindeki gecekondu fonundan enkaz bedelleri ve kaldırma giderlerinin Mesken Müdürlüğü'ne aktarılması şartına bağlandı ve karar oybirliğiyle alındı. Bu parseldeki gecekondularda oturan hak sahipleri konut ve enkaz bedeli alabilecek, alan ileride park olarak kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "Kaptanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:00e828b83744",
+   "ozet": "Şişli'de Gülbahar Mahallesi'ndeki Kurtuluş Sokağı'nın adı \"Kurtuluş 1 Sokağı\", Halil Rıfat Paşa Mahallesi'ndeki Dereboyu Sokağı'nın adı \"Dereboyu 1 Sokağı\" olarak değiştirildi. Bu sokakların adları ilçedeki Kurtuluş Caddesi ve Dereboyu Caddesi ile karıştığı için değiştirildi ve karar oybirliğiyle alındı. Bu iki sokakta oturuyorsan adresin yeni sokak adıyla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "Gülbahar"
+    },
+    {
+     "ilce": "Şişli",
+     "mahalle": "Halil Rıfat Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d74f442a77a3",
+   "ozet": "Halil Rıfat Paşa Mahallesi'nde 2069 ada 326 parselin yanındaki yaklaşık 140 m²'lik yeşil bandın yol ve otopark cebine çevrilmesi teklifi, plan notları iptal edilip imar sınırı 09/05/1991 tarihli plandaki haline göre düzeltilerek değiştirilmiş haliyle kabul edildi. Karar oybirliğiyle alındı. Ulaşım Planlama Müdürlüğü bu değişikliğin ek yapılaşma, otopark ihtiyacı ve trafik yükü getireceği gerekçesiyle olumsuz görüş vermişti; parselin yanındaki bu alanın kullanımı yeni plana göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "Halil Rıfat Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

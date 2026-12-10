@@ -1,0 +1,72 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:b37da9e182db",
+   "ozet": "Beykoz'un Örnekköy Mahallesi'ndeki Rıdvan Sokağı'nın, 123 ada 21 parselin üzerinden geçen ve gerçekte yol olmayan kısmı çıkarıldı; sokak artık Mesut Sokağı ile 123 ada 18 parsel arasında kalan çıkmaz bir yol olacak. Sokağın adı \"Rıdvan Çıkmazı Sokağı\" olarak değiştirildi ve karar oybirliğiyle alındı. Bu sokakta oturanların adresleri yeni adla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Örnekköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b12e3fe2b8b9",
+   "ozet": "Beykoz'un Örnekköy Mahallesi'ndeki Tahtaköprü Sokağı üzerinde bulunan kadastral yola \"Tarlabaşı Sokağı\" adı verildi; daha önceki meclis kararında bu yolun mahallesi yanlışlıkla Anadolufeneri olarak yazılmıştı, bu kararla doğru mahalle Örnekköy olarak düzeltilmiş oldu. Karar oybirliğiyle alındı. Bu yol üzerindeki binalar artık Tarlabaşı Sokağı adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Örnekköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b3da90e6e4a7",
+   "ozet": "Beykoz'un Anadolufeneri Mahallesi'nde 152 ada 5 parsel-151 ada 2 parsel ile 148 ada 12 parsel-152 ada 16 parsel arasında kalan isimsiz yola \"Tarlabaşı Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yol üzerindeki binalar artık Tarlabaşı Sokağı adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Anadolufeneri"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fe16a4aff54b",
+   "ozet": "Beykoz'un Örnekköy Mahallesi'nde Beykoz Caddesi ile Esenler Çıkmazı Sokağı arasında kalan isimsiz yola \"Karakaya Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yol üzerindeki binalar artık Karakaya Sokağı adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Örnekköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6837cd73856d",
+   "ozet": "Beykoz Örnekköy Mahallesi'nde Alim Çıkmazı Sokağı üzerindeki, 123 ada 56 parsele sınır olan isimsiz yola Zümre Çıkmazı Sokağı adının verilmesi talebi karara bağlanmadı; önce Beykoz İlçe Meclisi'nin görüşü alınması için dosya Harita Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik yolun adı değişmiyor, ilçe meclisinin görüşünden sonra konu yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Örnekköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:82c68c7c6d45",
+   "ozet": "Beykoz'un Örnekköy Mahallesi'nde Tepetarla Caddesi 55 numaralı evin bulunduğu sokağa Kent Çıkmazı Sokağı adı verilmesi talebi, yol imar planında yol olarak görünmediği için reddedildi. Karar oybirliğiyle alındı. Bu yol fiilen kullanılsa da şimdilik resmi bir sokak adı almayacak ve adreslerde değişiklik olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Örnekköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

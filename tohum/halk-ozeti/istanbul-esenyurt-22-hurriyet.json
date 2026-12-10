@@ -1,0 +1,76 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:d306861664c1",
+   "ozet": "Esenyurt'un Hürriyet Mahallesi'nde 438 adanın güneyindeki 1.097 m² büyüklüğündeki tescil dışı alanın Park Alanı'ndan Kültürel Tesis Alanı'na alınması teklifi, yeşil alanı azaltacağı, trafik yükü getireceği ve plan ilkelerine aykırı olduğu gerekçesiyle reddedildi. Karar oybirliğiyle alındı. Bu alan imar planında park alanı olarak kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Hürriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6d42d1fe1a95",
+   "ozet": "Esenyurt Hürriyet Mahallesi'nde 506 ada 1 parselin batısındaki yaklaşık 211 m²'lik tapusuz park alanının bir kısmının Bitişik Nizam 4 katlı Ticaret+Konut Alanı'na alınması teklifi kabul edilmedi, mevcut imar koşulları korundu. Teklif park alanını yaklaşık 220 m²'den 50 m²'ye küçülteceği için reddedildi ve karar oybirliğiyle alındı. Bu alan park alanı olarak kalmaya devam edecek, buraya bina yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Hürriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7b1bb1a3c7b6",
+   "ozet": "Esenyurt Hürriyet Mahallesi'nde ilköğretim tesis alanında kalan 500 m² büyüklüğündeki 209 ada 2 parselin 300 kişi/ha yoğunlukta konut alanına alınması teklifi reddedildi. Teklif okul alanı yerine eşdeğer alan önermediği, yaklaşık 750 m² inşaat alanı artışı getirdiği ve alan yerleşime uygun olmayan bölgede kaldığı için plan ilkelerine aykırı bulundu; karar oybirliğiyle alındı. Parsel okul alanı olarak kalıyor, buraya konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Hürriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:11131dee9f2e",
+   "ozet": "Esenyurt Hürriyet Mahallesi'ndeki boş 381 ada 7 parselin konut alanında kalan kısmının inşaat hakları, üzerinde bina bulunan Gökevler Mahallesi 1088 ada 2 parsele aktarıldı; 381 ada 7 parselde 614 m²'lik kısım İlköğretim Tesis Alanı'na alındı. Komisyonun değişiklikleriyle, aktarılan hakkın E:1.50 üzerinden hesaplanması ve 381 ada 7 parsel kamuya geçmeden 1088 ada 2 parselde uygulama yapılamaması şartı eklendi; karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Hürriyet Mahallesi'ndeki bu arsaya okul yapılabilecek, Gökevler Mahallesi'ndeki parselde ise inşaat alanı artabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Gökevler"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Hürriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:78fa74844ad2",
+   "ozet": "Esenyurt'ta Piri Reis Mahallesi'ndeki 1755,990 m² büyüklüğündeki 3141 ada 2 parsel, Kültürel Tesisler Alanı'ndan çıkarılıp Park Alanı'na alındı. Bu değişiklik, Hürriyet Mahallesi'nde 381 adanın güneyindeki park alanının ilkokul alanına dönüştürülmesi sonucu kaybedilen yeşil alanı karşılamak için yapıldı ve karar oybirliğiyle alındı. Şu an boş olan bu arsaya kültür tesisi yerine park yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Piri Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0b9e33502526",
+   "ozet": "Esenyurt Atatürk Mahallesi'nde 381 adanın güneyindeki tapuya kayıtlı olmayan alan, park alanından çıkarılıp ilköğretim okulu alanına alındı. İstanbul Büyükşehir Belediye Meclisi kararı oyçokluğuyla kabul etti. Bu alanda park yerine ilkokul ya da ortaokul yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

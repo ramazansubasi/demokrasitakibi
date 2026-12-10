@@ -1,0 +1,43 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:3f05c0f1ba02",
+   "ozet": "Beyoğlu'nda Arap Cami Mahallesi'nde imar planında ve gerçekte yol olmayan 8 adet sokak iptal edildi, kullanılan 1 adet sokağın güzergâhı düzeltildi; Camiikebir Mahallesi'nde imar planında yol olmayan Melez Sokağı da iptal edildi. Harita ve Ulaşım ve Trafik komisyonlarının raporu oybirliğiyle kabul edildi. Bu sokaklarda adresi olanların adres bilgileri güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Arap Cami"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Camiikebir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8c80db885355",
+   "ozet": "Beyoğlu'nun Camiikebir Mahallesi'nde Güllehane Sokağı'nın Bahriye Caddesi ile Cezayirli Mektebi Sokağı arasında kalan kısmının aksı iptal edildi ve bu yola Milli Mücadele kahramanı Kara Fatma anısına \"Üsteğmen Kara Fatma Sokağı\" adı verildi. Kara Fatma savaştan sonra bu sokakta vakfa ait bir evde yaşamıştı ve karar oybirliğiyle alındı. Bu bölümdeki binalar artık Üsteğmen Kara Fatma Sokağı adıyla adres alacak; adres kayıtları Valilik onayından sonra güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Camiikebir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5adfb5fc7d23",
+   "ozet": "Beyoğlu'nda Camiikebir Mahallesi'ndeki Güllehane Sokağı'nın adının Kurtuluş Savaşı kahramanı Üsteğmen Kara Fatma'nın anısına Üsteğmen Kara Fatma Sokağı olarak değiştirilmesi talebi karara bağlanmadı, yeniden değerlendirilmek üzere Harita Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik sokağın adı değişmiyor, Güllehane Sokağı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Camiikebir"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

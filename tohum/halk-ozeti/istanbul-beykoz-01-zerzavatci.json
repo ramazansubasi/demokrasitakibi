@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:3a39f8ac37cb",
+   "ozet": "Beykoz'un Zerzavatçı Mahallesi'nde Kazım Karabekir Caddesi ile 120 ada 7 parsel ve 120 ada 2 parsel arasında kalan isimsiz yola \"Gazi Hüseyin Çelebi Çıkmazı Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yoldaki binalar artık bu sokak adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Zerzavatçı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:ea44aec2bcfd",
+   "ozet": "Küçükçekmece Yenimahalle Mahallesi'nde imar planında İlköğretim Tesis Alanı olarak ayrılan ama kamuya geçirilemeyen 3507, 3508, 3517, 3518 ve 5406 parseller ile tescil dışı bir alan için hazırlanan 1/5000 ve 1/1000 ölçekli imar planı değişikliği kabul edildi; bu yerlerde konut dışında başka bir kullanıma izin veren fonksiyon değişikliği yapılıyor. Karar, İl Milli Eğitim Müdürlüğü'nün sakınca görmediğini bildirmesi üzerine oybirliğiyle alındı. Yıllardır okul alanı olarak bekleyen bu parsellerin sahipleri artık arsalarını kullanabilecek, kamuya bırakılacak donatı alanları ise bedelsiz kamuya geçecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e8eae2dc9740",
+   "ozet": "Küçükçekmece'de Cennet Mahallesi ve Yenimahalle Mahallesi'ndeki 4761, 4762, 4763, 4764, 4794, 5086, 5087, 6007 ve 6531 parsellerin elektrik hattı direklerinin (pilon) yerine denk gelen ve planda park, çocuk bahçesi ve oyun alanı görünen kısımları \"Konut Alanı\" ve \"Ticaret+Konut Alanı\"na alındı. Elektrik hattı yeraltına alındığı için işlevini yitiren direk yerleri plandan kaldırıldı; karar Büyükşehir Meclisi'nde oybirliğiyle kabul edildi. Bu parsellerin sahipleri artık bu kısımları park olarak ayrılmış saymadan kullanabilecek, ancak bölgede toplamda yaklaşık 750 m² yeşil alan azalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Cennet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5583812f6647",
+   "ozet": "Küçükçekmece'de Tevfikbey Mahallesi'ndeki (tapu kaydında Safra) belediyeye ait 2.361,03 m²'lik 12292 parsel ile bitişiğindeki tescil dışı alanda, Sağlık Tesis Alanı'nın bir kısmı Anaokulu Alanı'na alındı; parseldeki Ahmet Ermiş Aile Sağlığı Merkezi binasının bulunduğu kısım sağlık alanı olarak kalıyor. Plan değişikliği, ilçe belediyesinden geldiği şekliyle Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Parselde fiilen kullanılan Ahmet Ermiş Anaokulu artık imar planında da eğitim alanında yer alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Tevfikbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:51cf74d8eca7",
+   "ozet": "Küçükçekmece Yeni Mahalle'deki Abdüsselam Camii ve Türbesi (Külliye), İmaret Çeşmesi ve Abdüsselam Çeşmesi çevresindeki 3828, 3829, 3830, 3831, 3832, 3833, 3834, 6590, 6591, 7923, 7924, 7925, 8002 ve 8104 parseller, mevcut cami, kamu tesisi ve konut kullanımları korunarak imar planına \"Tescilli Anıt Yapısı\" ve \"Tescilli Anıt Yapısı Koruma Alanı\" olarak işlendi. Karar oybirliğiyle alındı. Bu parsellerde yapılacak her türlü inşaat ve fiziki müdahaleden önce Kültür Varlıklarını Koruma Bölge Kurulu'nun görüşü alınması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ec097c5bb075",
+   "ozet": "Tevfikbey Mahallesi'nde Sağlık Tesisleri Alanı'ndaki Sefaköy 12292 parsel ve bir kısım tescil dışı alanın bir kısmı Eğitim Alanı'na alındı, Ahmet Ermiş Aile Sağlığı Merkezi binasının bulunduğu kısım ise Sağlık Alanı olarak korundu. Bu değişiklik, yakındaki 13287 parselde yol ve park için okul alanından kaybedilen yaklaşık 2000 m²'nin karşılığı olarak hazırlandı ve İmar ve Bayındırlık ile Sağlık ve Salgın Hastalıklar komisyonlarının raporu oybirliğiyle kabul edildi. Parselde fiilen çalışan Ahmet Ermiş Anaokulu'nun yeri planda eğitim alanı olacak, aile sağlığı merkezi de yerinde kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Tevfikbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:27d799095315",
+   "ozet": "Küçükçekmece Yenimahalle Mahallesi'ndeki Yenimahalle İlkokulu'nun bulunduğu 3507, 3508, 3509, 3510, 3511, 3512, 3513, 3514, 3515, 3516, 3517, 3518 ve 5406 sayılı parsellerde okul alanı korunarak binanın yola olan uzaklığı azaltıldı: Oğuzhan Sokak, Neşe Sokak ve Ankara Sokağı tarafında 10 metreden 5 metreye, İnönü Caddesi tarafında 15 metreden 10 metreye indi, trafo alanına 3 metre mesafe kondu. Plan değişikliği Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Böylece mahallenin tek okulu olan mevcut 18 derslikli bina yıkılıp yerine 32 derslikli yeni bir okul yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kucukcekmece:f2492319fb7d",
+   "ozet": "Tevfikbey Mahallesi'nde Beşir Kemal Caddesi ve Şehit Recep Sokağı üzerinde Çarşamba günü kurulan semt pazarı, mahallede yeni yapılan kapalı pazar yerine taşındı; pazar yine Çarşamba günü kurulacak ve bu karar oybirliğiyle alındı. Aynı oturumda Yeni Mahalle 22 pafta 8675 parseldeki kentsel yenileme projesinden 2 konutun Küçükçekmece Müftülüğü'ne verilmesi oy çokluğuyla, Mutlu Yuva Derneği ile protokol yapılması oy çokluğuyla, 2019 Küçükçekmece Veteranlar Turnuvası ödülleri oybirliğiyle, 5261, 5262, 5263, 5290, 5291, 6694, 6695 parseller için plan değişikliği oybirliğiyle ve Halkalı Caddesi ile çevresi için plan değişikliği oy çokluğuyla kabul edildi. Tevfikbey'de Çarşamba pazarına gidenler artık caddeye değil yeni kapalı pazar yerine gidecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Tevfikbey"
+    },
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kucukcekmece:f499f53b32ba",
+   "ozet": "Yeni Mahalle'deki 3226 parselle ilgili Hukuk Komisyonu raporu meclise okundu ve oy birliğiyle kabul edildi. Karar metninde raporun içeriği ve parselde neyin değişeceği yazmıyor. Bu parselin yakınında oturuyorsan ayrıntıları belediyeden öğrenebilirsin.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8892fbc0c505",
+   "ozet": "Küçükçekmece Yenimahalle'de Abdüsselam Camii ve Külliyesi'nin koruma alanında kalan 386,00 m², 419,00 m² ve 528,00 m² büyüklüğündeki 7923, 7924 ve 7925 parseller, konut alanından Dini Tesis Alanı'na alındı. Koruma kurulunun 13.10.2016 tarihli 2051 sayılı kararıyla uygun bulunan değişiklik oybirliğiyle kabul edildi. Bu şahıs parselleri cami ve külliye alanına katılacak; otopark ihtiyacı alanın kendi içinde karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:006190ff1333",
+   "ozet": "Küçükçekmece'de Yenimahalle'deki Abdüsselam Camii ve Külliyesi'nin yanındaki 7923, 7924 ve 7925 parsellerin konut alanından Dini Tesis Alanı'na alınması teklifi karara bağlanmadı; teklif, İstanbul I Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun kararı alındıktan sonra yeniden değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik bu parsellerin imar durumunda bir değişiklik yok, mahalleyi doğrudan etkileyen bir sonuç doğmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e2a297ed2119",
+   "ozet": "Küçükçekmece Yenimahalle'deki Abdüsselam Camii ve Külliyesi çevresinde 7923, 7924 ve 7925 parsellerin konut alanından Dini Tesis Alanı'na alındığı 16.05.2014 onaylı 1/5000 ölçekli plan değişikliğine yapılan itirazlar reddedildi. Koruma Bölge Kurulu 11.07.2013 tarihli 674 sayılı kararının geçerli olduğunu bildirdiği ve değişiklik kamu yararı taşıdığı için karar oybirliğiyle alındı. Bu parseller cami ve külliyenin koruma alanı içinde dini tesis alanı olarak kalıyor, buralarda konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kucukcekmece:d54ee992cca2",
+   "ozet": "Yeni Mahallesi 22 pafta 8675 parselde yürütülen kentsel yenileme projesi için hak sahipleriyle imzalanacak onay (muvafakat) senetleri, meclisin 11.07.2014 tarihli ve 2014/104 sayılı kararı çerçevesinde onaylandı. Hukuk Komisyonu raporu oy çokluğuyla kabul edildi. Bu parselde hak sahibiysen, kentsel yenileme projesine katılım için belediyeyle onay senedi imzalanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2f0cda9eb81a",
+   "ozet": "Küçükçekmece Yenimahalle'de Abdüsselam Camii ve Külliyesi Koruma Alanı içindeki, büyükşehir belediyesine ait 440,00 m²'lik 3829 parsel, üzerindeki tarihi hamam yapısı nedeniyle 1/5000 ölçekli planda Teknik Altyapı Alanı'ndan çıkarılıp Dini Tesis Alanı'na alındı. Karar oybirliğiyle alındı. Parselde uygulama, koruma kurulunun onayına uygun avan projeye ve zemin etüdüne göre yapılacak ve 1/1000 ölçekli uygulama planı yapılmadan inşaat başlamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6b81e49b97df",
+   "ozet": "Küçükçekmece Yenimahalle'de Abdüsselam Camii ve Külliyesi'nin yanındaki 7923, 7924 ve 7925 parsellerin konut alanından Dini Tesis Alanı'na alınmasını öngören 16.05.2014 onaylı 1/5000 ölçekli plan değişikliğine mülk sahiplerince itiraz edildi. Meclis itirazı karara bağlamadı; Küçükçekmece Kadastro Mahkemesi kararı ve parsellerin kazanılmış hakları koruma kurulunca incelenip parsellerin konut alanı olarak kalıp kalamayacağına dair görüş alınması için dosyayı Planlama Müdürlüğü'ne geri gönderdi ve karar oybirliğiyle alındı. Bu parsellerin sahipleri için şimdilik bir değişiklik yok, nihai karar kurul görüşünden sonra verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0ac4c0caf892",
+   "ozet": "Küçükçekmece Yenimahalle'de Abdüsselam Camii ve Külliyesi'nin bulunduğu 3828 parselin bölünmeden önceki sınırları koruma alanı yapıldı; bu parselden ayrılan 386,00 m²'lik 7923, 419,00 m²'lik 7924 ve 528,00 m²'lik 7925 parseller konut alanından Dini Tesis Alanı'na alındı. Karar oybirliğiyle alındı. Bu parseller şahıs mülkü olduğu için sahipleri etkilenecek; yapılacak uygulama ilçe belediyesinin onaylayacağı projeye göre olacak ve 1/1000 ölçekli uygulama planı yapılmadan başlamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e3a668b01c7a",
+   "ozet": "Küçükçekmece Merkez Bölgesi'nin 15.12.2006 onaylı 1/1000 ölçekli uygulama imar planının yapı kuralları (plan notları), 2008'den 2013'e kadar yapılan tüm değişiklikleri tek bir paftada toplayacak şekilde yeniden düzenlendi. Bu düzenleme, okunamaz hale gelen eski paftaları yenilemek için yapıldı ve Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bölgede yeni bir yapılaşma hakkı getirilmiyor; ruhsat ve inşaat işlerinde artık bu derlenmiş tek pafta esas alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dab8a8be742a",
+   "ozet": "Küçükçekmece Merkez Uygulama İmar Planı'na, tarihi kent merkezinin siluetini korumak için mahalle bazında en yüksek bina boyunu belirleyen yeni bir plan notu eklendi: örneğin Cennet Mahallesi'nde her kotta 95 m, Cumhuriyet ve Kanarya mahallelerinde zemin kotuna göre 135 m'den 95 m'ye, Fevzi Çakmak ve Sultan Murat mahallelerinde 75 m, Yeni Mahalle'de 95 m ile 75 m arasında sınır konuldu. Formüldeki teknik hata düzeltildi, \"İstanbul İmar Yönetmeliği\" ifadesi yürürlükteki imar yönetmeliği olarak değiştirildi ve karar oybirliğiyle kabul edildi. Bu mahallelerde yapılacak yeni binalar, bulundukları zemin yüksekliğine göre bu en yüksek boy sınırlarını aşamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5fdf031aaa93",
+   "ozet": "Küçükçekmece'de Yeni Mahalle'deki Mimar Sinan Caddesi'ne cepheli, 458,72 m² büyüklüğündeki 22 pafta 8060 parselin park alanında kalan kısmı 1/1000 ölçekli Uygulama İmar Planı'nda konut alanına alındı. Değişiklik, 26.02.2010 onaylı 1/5000 ölçekli plana uygun bulunarak oybirliğiyle kabul edildi. Bu parselde park alanı azalacak ve konut yapılabilecek; binanın Mimar Sinan Caddesi'nden en az 5 m geri çekilmesi ve otoparkını kendi parselinde çözmesi gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

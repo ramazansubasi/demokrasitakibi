@@ -1,0 +1,407 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:24fbaec66408",
+   "ozet": "Güngören Merkez Mahallesi'nde 2098 ve 2099 parsellerin bir kısmı ile yaklaşık 115 m²'lik tapusuz bir alan, mahkemenin 9 metrelik yol planını iptal etmesiyle plansız kalmıştı; bu alan yeniden \"İlkokul Alanı\" olarak planlandı. Karar oybirliğiyle alındı. Bu alana yol yerine ilkokul yapılabilecek, ancak ayrıntılı zemin etüdü yapılmadan inşaat başlayamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-gungoren:b2107dc14ce8",
+   "ozet": "Merkez Mahallesi'nde Ali Ruhi Bozkır, Levent, Uludağ ve Kumru sokakları ile Asalet Caddesi üzerinde cuma günleri kurulan semt pazarının taşınması talebi, Zabıta Müdürlüğü'nün teklifi ve komisyonlardan geldiği şekliyle kabul edildi. Karar oybirliğiyle alındı. Bu sokaklarda oturanlar ve pazara gidenler cuma pazarının yerinin değişeceğini bilmeli; yeni yer karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:59b6c49d1222",
+   "ozet": "Gençosman Mahallesi'ndeki 58 ada 11 parselin (688,12 m²) Özel Sosyal Tesis Alanı'na alınması için hazırlanan teklif hakkında karar verilmedi; bu parselle ilgili karar başka bir raporda zaten alındığı için teklif Müdürlüğüne geri gönderildi. Karar oybirliğiyle alındı. Bu karar parselin durumunu kendi başına değiştirmiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e74f0f1f0934",
+   "ozet": "Güngören'in Merkez Mahallesi'nde Soğanlı Caddesi'ne cepheli, İstanbul Büyükşehir Belediyesi'ne ait 291 ada 3 parsel, 10 yıl süreyle ve bedelsiz olarak Güngören Belediyesi'ne verildi. Amaç, bu parsel ile yakınındaki 7811 ve 7810 parsellerden oluşan alanda ilçeye aktif yeşil alan kazandırmak; karar CHP ve İYİ Parti grubunun karşı oyuna rağmen oyçokluğuyla alındı. Bu alanın yeşil alan olarak düzenlenmesinin önü açıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5a420448bb37",
+   "ozet": "Güngören'deki 58 ada 11 parselin (688.12 m²) imar planında Orta Yoğunlukta Konut Alanı'ndan Spor Alanı'na alınmasına, arsanın sahibi olan dernek itiraz etti; dernek parselin yeniden konut alanı ya da Özel Sosyal Tesis Alanı yapılmasını istedi. Meclis itirazı reddetti; karar CHP ve İYİ Parti grubunun muhalefetiyle oyçokluğuyla alındı. Parsel spor alanı olarak kalıyor ve plan notlarına göre burada cep havuzlu kapalı spor tesisi ile yer altı katlı otopark yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Gençosman"
+    },
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:173e2ece9857",
+   "ozet": "Güngören'de Merkez Mahallesi (tapuda Gençosman Mahallesi) 58 ada 11 parseldeki 688.12 m²'lik boş arsa, 4 katlı konut alanından çıkarılıp Kapalı Spor Tesisi Alanı'na alındı; burada cep havuzu yapılacak, ayrıca sosyal ve kültürel kullanımlar ile yer altında katlı otopark yer alabilecek. Planlama Müdürlüğü arsanın sahibi derneğin itirazı ve yönetmeliğe aykırılıklar nedeniyle olumsuz görüş verse de meclis, donatı alanını artırdığı gerekçesiyle teklifi CHP ve İYİ Parti grubunun muhalefetiyle oyçokluğuyla kabul etti. Bu arsaya konut yapılamayacak; komşu 58 ada 9 parseldeki spor tesisi projesiyle birlikte mahalleye kapalı havuzlu bir spor tesisi kazandırılması hedefleniyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Gençosman"
+    },
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6d6a0e63bc9e",
+   "ozet": "Güngören'de Gençosman Mahallesi'ndeki 688.12 m²'lik, şu an boş olan 58 ada 11 parsel, nazım imar planında Orta Yoğunlukta Konut Alanı'ndan çıkarılıp Spor Alanı'na alındı; amaç, cep havuzu yapılmak üzere ayrılan komşu 58 ada 9 parseldeki spor tesisiyle bütünlük sağlamak. Parselin sahibi olan dernek bu değişikliğe onay vermemişti, karar ise CHP ve İYİ Parti grubunun muhalefetine karşın oyçokluğuyla kabul edildi. Bu arsaya konut yerine spor tesisi yapılabilecek, ancak uygulama için önce 1/1000 ölçekli uygulama imar planının onaylanması ve ilgili kurumların görüşlerinin alınması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Gençosman"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3bb71b088e68",
+   "ozet": "Güngören'in Merkez Mahallesi'nde 802.78 m² büyüklüğündeki, Maliye Hazinesi'ne ait boş arsa olan 58 ada 9 parsel, \"Zemin Altı Katlı Otopark + Zemin Üstü Yeşil Alan (Park Alanı)\" olmaktan çıkarılıp \"Spor Alanı\" yapıldı; arsa cep havuzu olarak kullanılmak üzere Güngören Belediyesi'ne 2 yıllığına ön tahsis edilmişti. Planlama Müdürlüğü yerine eşdeğer yeşil alan ayrılmadığını, Ulaşım Planlama Müdürlüğü de olumsuz görüş verdiğini belirtse de komisyonun kabul önerisi meclisten oybirliğiyle geçti. Bu arsada park ve otopark yerine bir spor tesisi yapılabilecek, ancak uygulama için ayrıca 1/1000 ölçekli planın onaylanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:87ea7b5e5cc4",
+   "ozet": "Güngören Merkez Mahallesi'ndeki 58 ada 9 parselde, 802.78 m² büyüklüğündeki boş Hazine arsası \"Zemin Altı Katlı Otopark + Zemin Üstü Yeşil Alan (Park Alanı)\" olmaktan çıkarılıp \"Kapalı Spor Tesisi Alanı\" yapıldı; burada cep havuzu yapılacak, ayrıca sosyal ve kültürel kullanımlar ile zemin altı katlı otopark yer alabilecek. Planlama Müdürlüğü ve Ulaşım Planlama Müdürlüğü kaldırılan park alanının yerine yenisi ayrılmadığı için itiraz etse de komisyon raporu Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Mahallede park olarak ayrılan bu arsaya park yerine kapalı spor tesisi ve havuz yapılabilecek; uygulamadan önce zemin etüdü yapılması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4c1326d29a45",
+   "ozet": "Güngören'in Merkez Mahallesi'nde 3524, 3528, 13734, 13757 parseller ile 3525, 3526, 13733, 13761, 282 parsellerin ve 544 ada 4 parselin bir kısmı, 4 katlı konut alanından çıkarılıp Belediye Hizmet Alanı (Gençlik Merkezi) ve yer altı katlı otopark alanına alındı. Karar, ilçenin sosyal donatı bakımından en yoksun ilçelerden biri olduğu gerekçesiyle oybirliğiyle kabul edildi. Bu alana sosyal, kültürel ve sportif faaliyetler için bir gençlik merkezi ile yer altı otoparkı yapılabilecek; burada konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:929e178a707b",
+   "ozet": "Güngören'in Merkez Mahallesi'nde 3524, 3528 ve 13734 parseller ile 3525, 3526, 13733, 13761, 282 ve 544 ada 4 parsellerin bir kısmı ve tapuya kayıtlı olmayan alan, Orta Yoğunluklu Konut Alanı'ndan Belediye Hizmet Alanı ve yer altı katlı otopark alanına alındı. Burada sosyal, kültürel ve spor faaliyetlerine yönelik bir gençlik merkezi ile yer altı otoparkı yapılabilecek ve karar oybirliğiyle alındı. Alanda özel mülkler de bulunduğu için bu yerler kamulaştırılabilir, ancak 1/1000 ölçekli uygulama planı yapılmadan inşaata başlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e4e3359c4844",
+   "ozet": "Güngören Merkez Mahallesi'nde 4759, 1082 ve 1083 parsellerin arasından geçen 7.00 m'lik Efeler Sokağı'nın güzergâhı değiştirildi; yol artık 1082 parselin batısından geçerek doğrudan 8.00 m'lik yola bağlanacak, eski yol kısmı konut alanına katılacak. Plan değişikliği \"meri planda verilen toplam inşaat alanını geçemez\" notu eklenerek kabul edildi ve karar MHP Grubunun muhalefetiyle oyçokluğuyla alındı. Bu parsellerdeki binalar yeniden yapıldığında yol kesintisiz olacak, yeni yapılarda ayrıntılı zemin etüdü yapılması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0328469b0ed7",
+   "ozet": "Güngören Merkez Mahallesi'nde 5 pafta 58 ada 9 parsel (eski 3-4 parseller), konut alanından \"Zeminaltı Katlı Otopark ve Zeminüstü Yeşil Alan\"a alındı ve 1/1000 ölçekli uygulama imar planı buna göre değiştirildi. Karar oybirliğiyle alındı. Üzerinde bina bulunmayan bu arsanın altına katlı otopark, üstüne park yapılabilecek ve burada kamu kullanımı dışında bir kullanım getirilemeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ad982e5b743c",
+   "ozet": "Güngören Merkez Mahallesi'ndeki 802,78 m² büyüklüğündeki 58 ada 9 parselin konut alanından çıkarılıp zemin altı katlı otopark ve zemin üstü yeşil alana alındığı 17.01.2015 onaylı plan değişikliğine parsel sahibi derneğin yaptığı itiraz reddedildi. Karar oybirliğiyle alındı. Bu parselde konut yapılamayacak; plan değişikliği geçerli kalıyor ve yer otopark ile yeşil alan olarak kamu kullanımına ayrılmış durumda.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:69b59542e3d7",
+   "ozet": "Güngören Merkez Mahallesi'ndeki 802,78 m²'lik 58 ada 9 parsel (eski 3 ve 4 parseller), Orta Yoğunluklu Konut Alanı'ndan çıkarılarak altı katlı otopark, üstü park olan yeşil alana alındı. İmar ve Bayındırlık Komisyonu'nun eklediği \"kamu kullanımı dışında kullanım getirilemez\" notuyla teklif oybirliğiyle kabul edildi. Bu parsele konut yapılamayacak; yer altında otopark, üstünde mahalleli için park yapılabilecek, ancak uygulama için önce 1/1000 ölçekli planın hazırlanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6bc37eab421c",
+   "ozet": "Güngören Merkez Mahallesi 18/2 pafta 7417 ve 7418 parseller birleştirilerek tamamı Resmi Kurum Alanı, Emniyet Hizmet Birimleri ve Karakol yapılabilecek İdari Tesis Alanı'na alındı; şimdiye kadar 7417 parsel Yeşil Alan, 7418 parsel Karakol Alanı'ydı. Yeşil alan olan 7417 parselin üstüne bina yapılmayacak, yalnızca altına bu tesise hizmet edecek yer altı otoparkı yapılabilecek ve karar oybirliğiyle alındı. Hazineye ait, Emniyet Genel Müdürlüğü'ne ayrılmış bu iki parselde emniyet binası ya da karakol yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fd1912094fc9",
+   "ozet": "Küçükçekmece'de Halkalı Merkez Mahallesi'ndeki 94 m²'lik 64 ada 9 parselin kuzeyindeki imar yolu sınırı iptal edilip parselin tapudaki sınırına çekilecek şekilde yeniden çizildi; parsel B-3 yapılaşma şartlarında konut alanı olarak kalıyor. İmar ve Bayındırlık Komisyonu raporu Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Parselin önündeki yol genişleyecek; alan heyelan riski taşıdığından burada yapılacak binalar için önce ayrıntılı zemin etüdü yapılması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Halkalı Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ada9e2b18d52",
+   "ozet": "Güngören Merkez Mahallesi'nde 10 pafta 133 ada 1 parsel (107.95 m²) ile 12800 parselin (407.86 m²) konut alanı olan kullanımı, 1/1000 ölçekli planda Park Alanı'na çevrildi. Büyükşehir Belediye Meclisi kararı CHP Grubunun muhalefetiyle oy çokluğuyla aldı. Bu iki parsele konut yerine park yapılabilecek; parseller şu an kişilere ait olduğu ve sahiplerinin onayı bulunmadığı için parkın yapılması belediyenin bu yerleri almasına bağlı.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4b4c50cca2b2",
+   "ozet": "Güngören Merkez Mahallesi'nde 10 pafta 133 ada 1 parsel (107.95 m²) ile 12800 parselin (407.86m²) konut alanından yeşil alana alınmasına parsel sahiplerinin yaptığı itiraz görüşüldü; planda bu yerlerin iki yıl içinde kamulaştırılmazsa eski konut şartlarına döneceğini söyleyen 4 nolu plan notu iptal edildi, planın geri kalanı ise aynen korundu. Karar CHP Grubunun muhalefetine karşı oyçokluğuyla alındı. Bu iki parsel yeşil alan olarak kalıyor ve artık iki yıl sonra kendiliğinden konut alanına dönmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8e4d12f9b996",
+   "ozet": "Güngören Gençosman Mahallesi'nde 20 pafta 263 ada 4, 7, 8, 12, 13, 15, 7811 ve 13069 parsellerin yol, belediye hizmet alanı, idari merkez alanı ve ilköğretim alanındaki kısımları birleştirilerek Spor Tesis Alanı'na, 15 parselin otopark alanındaki kısmı da Park Alanı'na alındı. Büyükşehir Belediye Meclisi planı 18.02.2012 onaylı 1/5000 ölçekli plana uygun bulup oybirliğiyle kabul etti. Bu alanda spor tesisi ve park yapılabilecek, parkta açık spor alanı da olabilecek; ancak bölgedeki otopark alanı azalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Gençosman"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fd8004614b3b",
+   "ozet": "Merkez Mahallesi 10 pafta 133 ada 1 parsel ile 12800 parselin konut alanından yeşil alana alındığı planda, \"iki yıl içinde kamulaştırılmazsa eski konut şartlarına göre uygulama yapılacak\" notuna Güngören Belediyesi'nin itirazı kabul edildi ve uygulamanın ilçe belediyesinin itirazı doğrultusunda yapılması uygun görüldü. Karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Bu iki parselin konuta dönme yolu kapanıyor, alan yeşil alan olarak kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4a615a88d88d",
+   "ozet": "Büyükşehir Belediyesi'ne ait, ekli listede ada ve parsel numaraları verilen taşınmazların satışı uygun bulundu; ancak listedeki Eyüp Alibeyköy Mahallesi 638 ada 5 parsel, Eyüp Gümüşsuyu Mahallesi 29 ada 11 parsel, Beyoğlu Pirimehmetpaşa Mahallesi 1746 ada 4 parsel, Bayrampaşa Sağmalcılar Mahallesi 22372 parsel, Güngören Merkez Mahallesi 350 ada 3 parsel ile Pendik Doğu Mahallesi 836 ada 24 ve 184 parseller satıştan çıkarılıp yeniden değerlendirilmek üzere Emlak Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Geri gönderilen bu parseller şimdilik satılmayacak ve belediyenin mülkiyetinde kalmaya devam edecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:aefc70b6afd9",
+   "ozet": "Güngören'in Merkez Mahallesi'nde 10 pafta 133 ada 1 parsel (107.95 m²) ile 12800 parsel (407.86 m²) konut alanından yeşil alana alındı; parsellerin meydan olarak düzenlenmesi amaçlanıyor. Plana, yeşil alana alınan kısımlar 1/1000 ölçekli planın onayından itibaren iki yıl içinde kamulaştırılmazsa eski 1/5000 ölçekli plan şartlarının geçerli olacağı notu eklendi ve karar oybirliğiyle alındı. Bu parsellerin sahipleri için belediyenin kamulaştırma yapması gerekiyor; kamulaştırma yapılmazsa yerler yeniden konut alanı kuralına döner.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0adf7fb43b88",
+   "ozet": "Güngören'de Gençosman Mahallesi 20 pafta 263 ada 4, 7, 8, 12, 13, 15, 7811 ve 13069 parseller ile çevresindeki yollar ve tescilsiz alanlar birleştirilerek Spor Alanı'na alındı; 15 parselin otopark alanında kalan kısmı ise Park Alanı (yeşil alan) oldu. Meclis, \"1/1000 ölçekli plan yapılmadan uygulama yapılamaz\" notu eklenerek İmar ve Bayındırlık Komisyonu raporunu oybirliğiyle kabul etti. Belediye hizmet binası ve yönetim merkezi için ayrılan yerlere spor tesisi ve park yapılabilecek, ancak bölgedeki otopark alanı azalacak ve uygulama için önce 1/1000 ölçekli planın yapılması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Gençosman"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:440f2f652db6",
+   "ozet": "Güngören Merkez Mahallesi'nde 291 ada 2 parselin tamamı Cami Alanı'na alındı; cami alanı 5 m genişletildi, 291 ada 3 parsel Belediye Hizmet Alanı olarak kaldı ve Bahar Sokak üzerindeki cep otoparkı kaldırılarak bu alana katıldı, yol 10 m olacak. Büyükşehir Belediye Meclisi kararı oybirliğiyle verdi. Mahallede cami için daha geniş yer ayrılıyor, ancak Bahar Sokak'taki cep otoparkı kalkıyor; uygulama ilgili kurumların görüşü alınmadan yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1b9f48c30f1d",
+   "ozet": "Güngören Merkez Mahallesi'nde Ünlü Sokak ile Gaziosmanpaşa Caddesi kesişimindeki Fetih Camii'nin bulunduğu 17/1 pafta 7181, 7182, 7185 parseller ile 263 ada 11 parsel, 13070 parsel ve aralarındaki kadastral boşluk tümüyle Cami Alanı'na alındı; 263 ada 11 parsel ile 13070 parseldeki Belediye Sosyal Tesis Alanı kaldırıldı. Daha önce alınan kararda 7181 parselin yanlışlıkla 7118 yazılması nedeniyle karar yeniden alındı ve oybirliğiyle kabul edildi. Mevcut caminin ihtiyaca yetmediği gerekçesiyle burada daha büyük bir cami yapılabilecek; caminin otoparkı kendi alanında karşılanacak ve yollar için gereken pay bırakılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:53bb223ed703",
+   "ozet": "Güngören Merkez Mahallesi 17/1 pafta 7326, 7327, 7328, 7329, 7334 ve 7335 parseller ile yanlarındaki tescil dışı alanlar zemin altı katlı otopark, zemin üstü yeşil alan; 7330, 7331, 7332 ve 7333 parseller ile yanlarındaki tescil dışı alanlar ise yüzme havuzu yapılmak üzere spor alanı oldu. Parsellerin kuzeyindeki Ziya Paşa Caddesi 7 m genişliğinde Muallim Naci Sokak'a kadar uzatılacak, güneydeki çıkmaz yol da 7 m olarak düzenlenecek; karar oybirliğiyle alındı. Bu alanda konut yerine mahalleye otopark, yeşil alan ve yüzme havuzu yapılabilecek, uygulama öncesinde zemin etüdü yapılması şart.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0fe8a71968f7",
+   "ozet": "Güngören'in Merkez Mahallesi'nde Ünlü Sokak ile Gaziosmanpaşa Caddesi kesişimindeki Fetih Camii'nin bulunduğu 17/1 pafta 7181, 7182, 7185 parseller, 263 ada 11 parsel, 13070 parsel ve aralarındaki boşluk tamamen Cami Alanı'na alındı; 263 ada 11 parsel ile 13070 parseldeki Belediye Sosyal Tesis Alanı kaldırıldı. Karar, mevcut caminin ihtiyaca yetmediği gerekçesiyle oy çokluğuyla kabul edildi. Bu alanda daha büyük bir cami yapılabilecek; caminin otoparkı kendi alanı içinde karşılanacak ve sosyal tesis yapılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2d22eb2d945f",
+   "ozet": "Güngören'in Merkez Mahallesi'nde Karanfil Sokak ile Leylak Sokak kesişimindeki boş alanda bulunan 13720, 13721, 13797 ve 13798 parseller ile aralarından geçen kadastral yol, konut alanından çıkarılıp Sağlık Alanı'na alındı; burada 13813 parseldeki sağlık alanıyla birleştirilerek sağlık ocağı yapılacak. Karar oybirliğiyle alındı. Bu köşede konut yerine daha büyük bir sağlık tesisi yapılabilecek; yer sahibi olanlar için arsanın kullanımı konuttan sağlık alanına dönüştü.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:333f265f592b",
+   "ozet": "Güngören Merkez Mahallesi 17/1 pafta, Ziya Paşa Caddesi'nin güneyindeki 7326, 7327, 7328, 7329, 7334 ve 7335 parseller ile bitişiğindeki tescil dışı alanlar konut alanından çıkarılıp zemin altı katlı otopark ve üstü yeşil alan yapıldı; 7330, 7331, 7332 ve 7333 parseller ile bitişiğindeki tescil dışı alanlar da yüzme havuzu yapılmak üzere spor alanına alındı. Plan değişikliği, 1/1000 ölçekli plan yapılmadan uygulama yapılamayacağı notu eklenerek oybirliğiyle kabul edildi. Bu alanda otopark, yeşil alan ve yüzme havuzu yapılabilmesi için önce 1/1000 ölçekli uygulama planının hazırlanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6c3aaa22b8a3",
+   "ozet": "Güngören'in Merkez Mahallesi'nde Soğanlı Caddesi üzerindeki 20 pafta 291 ada 3 parseldeki 9631 m²'lik belediye parkına Bosna Hersek eski Cumhurbaşkanı Aliya İzzetbegoviç'in adı verildi ve park \"Aliya İzzetbegoviç Parkı\" oldu. Karar oybirliğiyle alındı. Soğanlı Caddesi'ndeki park artık bu yeni adla anılacak, mahalleliden yapması gereken bir şey yok.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f7b51dacd1af",
+   "ozet": "Küçükçekmece Merkez'de 104 ada 2 parsel Sağlık Tesis Alanı'ndan Belediye Hizmet Alanı'na alındı ve burada sağlık tesisi de yapılabileceği not edildi; 104 ada 1 ve 2 parsellerde bina çekme mesafeleri yeniden düzenlendi, 29 pafta 5090 parseldeki trafo alanı parselin güneybatısından kuzeydoğusuna taşındı. Plan değişikliği İmar ve Bayındırlık Komisyonu raporu doğrultusunda oybirliğiyle kabul edildi. Bu alanda sağlık ocağı binası ve verem savaş binası yapılması planlanıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4ef773f19826",
+   "ozet": "Güngören'in Merkez Mahallesi'nde Karanfil Sokak ile Leylak Sokak kesişimindeki 5 pafta 13720, 13721, 13797 ve 13798 parseller ile bunların bitişiğindeki kadastral yol, 1/5000 ölçekli nazım imar planında Konut Alanı'ndan Sağlık Alanı'na alındı. Meclis bu değişikliği kamusal nitelik taşıdığı için oybirliğiyle kabul etti. Bu boş alana konut yerine sağlık tesisi yapılabilecek, ancak uygulama için 1/1000 ölçekli uygulama imar planının da onaylanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:de4674c7531e",
+   "ozet": "Güngören Merkez Mahallesi'nde Ünlü Sokak ile Gaziosmanpaşa Caddesi kesişimindeki, Fetih Camii'ni de içine alan 17/1 pafta 7181, 7182, 7185 parseller, 263 ada 11 parsel ve 13070 parsel ile aralarındaki kadastral boşluk Dini Tesis Alanı'na alındı; 263 ada 11 parsel ve 13070 parseldeki Belediye Sosyal Tesis Alanı kaldırılarak Cami Alanı'na katıldı. 1/5000 ölçekli plan değişikliği kamu yararı gerekçesiyle oybirliğiyle kabul edildi. Bu alanda belediye sosyal tesisi yerine cami alanı genişleyecek; caminin otopark ihtiyacı kendi alanı içinde karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güngören",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1198c4f245a3",
+   "ozet": "Küçükçekmece Merkez Mahallesi 27 pafta 141 ve 146 parseller ile 142, 145 ve 147 parsellerin bir kısmında, 141 parseldeki Resmi Kurum Alanı 146 parsel yönünde büyütülerek sağlık ocağı, muhtarlık, ödeme veznesi ve bilgi evi yapılabilecek büyüklüğe getirildi; aradaki 7 metrelik imar yolu kaydırıldı, park alanının bir kısmı korunurken bir kısmı yola ve resmi kurum alanına alındı. İl Milli Eğitim Müdürlüğü olumsuz görüş verse de plan değişikliği Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Mahallede ilkokul alanı ve park alanı bir miktar azalırken bu alana sağlık ocağı ve muhtarlık gibi hizmet binaları yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1c5cb0d43ecf",
+   "ozet": "Küçükçekmece Halkalı Mahallesi'nde Mehmet Akif Ersoy Lisesi'nin çevresindeki 984 ve 594 parseller ile 654 ve 547 parsellerin bir kısmı Ortaöğretim Tesis Alanı'ndan çıkarılıp Park Alanı'na alındı; 545 ve 462 parseller arasındaki fiili kadastral yol imar yolu olarak plana işlendi ve okul alanının 30.00 metrelik imar yolu ile bu yol cephesindeki bina çekme mesafesi 20 metreden 10 metreye düşürüldü. Karar oybirliğiyle alındı. Özel mülkiyetteki parsellerin kamulaştırılmasına gerek kalmadan bu alanlar park olacak, lise binası yollara daha yakın yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Halkalı Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:917bb02274c8",
+   "ozet": "Küçükçekmece'de 28 paftadaki 1454, 1455, 8172, 8175, 8177 ve 8126 (eski 1462, 1475, 1494, 1474) parseller, imar planında Ortaöğretim Tesisi Alanı'ndan İlköğretim Tesisi Alanı'na alındı; bu parsellerde Kocatepe İlköğretim Okulu bulunuyor ve batıdaki 12.50 metrelik imar yolunun hattı yeniden düzenlendi. Karar oybirliğiyle alındı. Okulun alanı planda ilkokul olarak tanımlanmış oldu; otopark ihtiyacı okulun kendi alanında karşılanacak ve zemin sorunu nedeniyle yapılaşmadan önce ayrıntılı zemin etüdü yapılması gerekiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e1a864f0b77f",
+   "ozet": "Küçükçekmece Merkez'de 27 pafta 141, 142, 145, 146 ve 147 parsellerde sağlık ocağı, muhtarlık, ödeme veznesi ve bilgi evi yapılabilecek bir Resmi Kurum Alanı ayrılması için 1/5000 ölçekli plan değişikliği kabul edildi; yaklaşık 1380 m² olan park alanının yaklaşık 400 m²'si ilköğretim alanına, yaklaşık 535 m²'si idari tesis alanına katılıyor ve park 445 m²'ye düşüyor. İl Milli Eğitim Müdürlüğü uygun bulmasa da komisyon, Kanarya İlköğretim Okulu ile bu alanın fiili bir yolla ayrıldığını ve teklifin kamu yararı taşıdığını belirtti; karar oybirliğiyle alındı. Mahallede park küçülecek, buna karşılık muhtarlık ve sağlık ocağı gibi hizmetlerin bir arada olacağı bir kamu binası yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Kanarya"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

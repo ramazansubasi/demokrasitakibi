@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:d60eb3f6b292",
+   "ozet": "Beykoz'un Elmalı Mahallesi'ndeki Taylan Çıkmazı Sokağı uzatıldı, çıkmaz sokak olmaktan çıkarıldı ve adı \"Taylan Sokağı\" olarak değiştirildi. Uzatılan kısmın tapu kayıtlarında zaten yol olduğu ve yolun açık olduğu tespit edildi; karar oybirliğiyle alındı. Bu sokakta oturanların adresi artık Taylan Sokağı olarak geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Elmalı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f25ca4a3f4c6",
+   "ozet": "Beykoz'un Elmalı Mahallesi'nde Mehmet Akif Ersoy Caddesi 26 numaralı evin bulunduğu çıkmaz sokağa Cantürk Çıkmazı adı verilmesi talebi reddedildi. Gerekçe, yolun imar planının olmaması ve ad verilirse Mehmet Akif Ersoy Caddesi'nden numara alan binaların numaralarının değişecek olması; karar oybirliğiyle alındı. Bu sokaktaki binaların adresi değişmiyor, Mehmet Akif Ersoy Caddesi numaralarıyla kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Elmalı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:a9b4daaa5829",
+   "ozet": "Bahçelievler'de imar planı değişikliğiyle kapanan Kocasinan Merkez Mahallesi'ndeki Zümrüt Sokağı ile Hürriyet Mahallesi'ndeki Korucu Çıkmazı Sokağı'nın adları iptal edildi; Bahçelievler Mahallesi'ndeki Yonca 3 Sokağı'nın adının Ulvi Halim Kadıoğlu Sokağı, Zafer Mahallesi'ndeki Kumrulu Sokağı'nın adının ise Şehit Jandarma Er Mustafa Özel Sokağı yapılması talepleri kabul edilmedi. Şehidin adı ilçedeki Gençlik ve Spor Bakanlığı'nın yaptırdığı spor kompleksine verildiği için sokağa verilmedi; karar oybirliğiyle alındı. Yonca 3 ve Kumrulu sokaklarının adları değişmiyor, bu sokaklarda oturanların adresi aynı kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bahçelievler",
+     "mahalle": "Bahçelievler"
+    },
+    {
+     "ilce": "Bahçelievler",
+     "mahalle": "Hürriyet"
+    },
+    {
+     "ilce": "Bahçelievler",
+     "mahalle": "Kocasinan Merkez"
+    },
+    {
+     "ilce": "Bahçelievler",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c0435714639f",
+   "ozet": "Bahçelievler'de Çobançeşme Mahallesi'ndeki Ahmet Haşim Sokağı'nın adı Ahmet Haşim 1 Sokağı, Mimar Sinan Sokağı'nın adı Mimar Sinan 1 Sokağı, Hürriyet Mahallesi'ndeki Akgün Sokağı'nın adı da Akgün 1 Sokağı oldu. Bu sokakların adları Soğanlı, Cumhuriyet, Kocasinan Merkez ve Şirinevler mahallelerindeki aynı adlı caddelerle karıştığı için değiştirildi ve karar oybirliğiyle alındı. Bu üç sokakta oturuyorsan adresin yeni sokak adıyla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bahçelievler",
+     "mahalle": "Hürriyet"
+    },
+    {
+     "ilce": "Bahçelievler",
+     "mahalle": "Çobançeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

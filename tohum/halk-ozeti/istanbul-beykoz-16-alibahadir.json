@@ -1,0 +1,54 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:a7e22a900323",
+   "ozet": "Beykoz'da Riva Mahallesi ile Alibahadır Mahallesi'nden geçen ve yapımı süren köprüye \"Düşler Vadisi Köprüsü\" adı verildi. Köprü, Riva arsa satışı karşılığı gelir paylaşımı kapsamında yapılıyor ve karar oybirliğiyle alındı. Köprü tamamlandığında bu adla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Alibahadır"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Riva"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:276ac074f37f",
+   "ozet": "Beykoz'un Alibahadır Mahallesi'nde, mahkeme kararıyla 114 ve 115 parseller üzerinden geçit hakkı olarak açılan yola \"Mor Menekşe Çıkmazı Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yol üzerindeki binalar artık bu sokak adıyla adres alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Alibahadır"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ee77af765394",
+   "ozet": "Beykoz Alibahadır Mahallesi'nde, Kuzey Marmara Otoyolu üzerindeki Alibahardır Caddesi ile Riva Caddesi kavşağının yanındaki 330 parselin (eski 150 parsel) yaklaşık 6000 m² kısmı itfaiye alanı olarak planlandı; parselin bir bölümü de yol ve yeşil alan oldu. İtfaiye binası en çok 3 kat olabilecek ve karar oybirliğiyle alındı. Bölgede şu an geçici yerde çalışan Riva İtfaiye İstasyonu'na kalıcı bir yer açılmış oldu; alan doğal sit alanında olduğu için plan son onay için Çevre ve Şehircilik Bakanlığı'na gidecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Alibahadır"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:21c72f60e4dd",
+   "ozet": "Beykoz'un Alibahadır Mahallesi'nde 268 parselin yol ihtiyacı için 114 ve 115 parsellerden açılan geçit yoluna Zühre Çıkmazı Sokağı adı verilmesi talebi bu toplantıda karara bağlanmadı; ilk istenen Bahar Sokağı adı ilçede başka bir sokakta da olduğu için Zühre Çıkmazı Sokağı önerilmişti. Meclis, önce Beykoz Belediye Meclisi'nin görüşü alınsın diye dosyayı Harita Müdürlüğü'ne geri gönderdi ve karar oybirliğiyle alındı. Yol şimdilik resmi bir ad almadı, bu yoldaki binaların kapı numarası işi ilçe meclisinin görüşünden sonra yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Alibahadır"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
