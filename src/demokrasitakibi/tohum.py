@@ -11,6 +11,9 @@ yinelenmez, yalnızca tohumda olmayan yeni kararları ekler.
 İlk tohum: önceki demokrasitakip (yalnızca Tuzla) projesinde toplanan 634 Tuzla
 kararı (Nisan 2021 – Ekim 2026; ikisi bugünkü sitede olmayan, Wayback arşivinden
 alınmış kararlar).
+
+Bir kayıtta `"duzeltme": true` varsa ve havuzdaki metin/karar no farklıysa,
+havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için).
 """
 from __future__ import annotations
 
@@ -59,14 +62,19 @@ def ice_aktar(depo: Depo, yol: str | Path) -> dict:
             ham=r.get("ham") or {},
         )
         if depo.var_mi(k.id):
-            sonuc["atlandi"] += 1
-            continue
+            eski = depo.getir(k.id)
+            if not r.get("duzeltme") or (eski and eski.metin == k.metin):
+                sonuc["atlandi"] += 1
+                continue
+            # "duzeltme": tohumdaki kayıt düzeltildi (ör. yanlış PDF); havuzdakinin üstüne yaz
+            sonuc["duzeltildi"] = sonuc.get("duzeltildi", 0) + 1
+        else:
+            sonuc["yeni"] += 1
         k.konu = k.konu or konu_bul(k.metin)
         k.karar_no = k.karar_no if k.karar_no is not None else karar_no_bul(k.metin)
         k.tarih = k.tarih or tarih_bul(k.metin)
         mahalleleri_ata(k, mah, ilce_listesi)
         depo.kaydet(k)
-        sonuc["yeni"] += 1
     return sonuc
 
 
