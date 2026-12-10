@@ -1,0 +1,94 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-eyupsultan:ead3055405c8",
+   "ozet": "Ağaçlı, Akpınar, Çiftalan, Işıklar, İhsaniye, Odayeri ve Pirinççi mahallelerinde kırsal karakterini koruyan yerleşimlerin kırsal yerleşik alan sınırları, Kırsal Mahalle ve Kırsal Yerleşik Alan Yönetmeliği'ne göre hazırlanan çalışma raporu doğrultusunda belirlendi. Karar oybirliğiyle alındı. Bu mahallelerde sınırlar içinde kalan yerler, yönetmelikte kırsal yerleşik alanlar için öngörülen muafiyet ve indirimlerden yararlanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Akpınar"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Ağaçlı"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Işıklar"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Odayeri"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Pirinççi"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Çiftalan"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "İhsaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e6c790b5c2e4",
+   "ozet": "Eyüpsultan Ağaçlı Mahallesi 1. Etap 1/1000 ölçekli Uygulama İmar Planı teklifi, yol aksları, donatı alanları ve konut, ticaret+konut, tarım, orman gibi kullanım sınırları yeniden düzenlenerek ve plan notları değiştirilerek oybirliğiyle kabul edildi. Yeni notlara göre konut alanlarında en küçük parsel bölme şartı 1.000 m², ticaret+konut alanlarında 2.500 m² oldu; 12m ve daha geniş yollara bakan konutların zemin katında dükkân açılabilecek, 5.000 m²'den büyük konut parsellerinde otel ve pansiyon yapılabilecek. Ağaçlı'da taşkın önlemli alanda arsası olanlar, İSKİ Genel Müdürlüğü'nden görüş almadan yapı ruhsatı alamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Ağaçlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:224759ad4fca",
+   "ozet": "Akpınar Mahallesi'nde belediyeye ait 186 parselin krokide işaretli bölümü, Sayısal Telsiz Sistemi ekipmanlarının yerleştirilmesi için İstanbul İl Emniyet Müdürlüğü'ne 5 yıl süreyle tahsis edildi. Karar oybirliğiyle alındı. Bu alana emniyetin telsiz sistemi ekipmanları kurulacak; mahallelinin yapması gereken bir şey yok.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Akpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:56c846352dbc",
+   "ozet": "Belediye, orman sınırı dışına çıkarılan ve hak sahibi olduğu Ağaçlı, Akpınar, Çiftalan, Işıklar, İhsaniye, Pirinççi ve Göktürk mahallelerindeki parselleri Hazine'den satın alacak; bunların en büyüğü Çiftalan Mahallesi 101 ada 2 parseldeki 20.067,33 m²'lik, Akpınar Mahallesi 101 ada 2 parseldeki 11.287,21 m²'lik ve Göktürk Mahallesi 157 ada 7 parseldeki 9.912,83 m²'lik taşınmazlar. Belediye Başkanı satış sözleşmelerini imzalamaya yetkili kılındı ve karar oybirliğiyle alındı. Bu parseller Hazine'den belediyenin mülkiyetine geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Akpınar"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Ağaçlı"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Işıklar"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Pirinççi"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Çiftalan"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "İhsaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

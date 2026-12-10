@@ -1,0 +1,119 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:ba356c710b2d",
+   "ozet": "İstanbul genelinde konut alanlarındaki binaların çatılarına ilişkin plan notu eklenen nazım imar planlarına yapılan itirazlar karara bağlandı: Şile Belediye Başkanlığı'nın itirazı kabul edildi, Ümraniye ve Kartal belediyelerinin itirazları reddedildi, diğer tüm itirazlar da reddedildi. Altunizade Nazım İmar Planı'nda yanlışlıkla kaldırılan \"Çekme ve çatı katı yapılamaz\" kuralı, konut yapılabilen parseller dışında yeniden geçerli olacak; Ünalan, Örnek, Esatpaşa, Fetih Mahalleleri planında da bu kuralın kaldırılması geri alındı. Karar oybirliğiyle alındı ve Şile'deki Göçe, Bucaklı, Kadıköy, Çelebi gibi kırsal mahallelerde çatı plan notu uygulanmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Bucaklı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Göçe"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kadıköy"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çelebi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:34f06318ef4b",
+   "ozet": "İstanbul genelinde konut alanlarında çatı kullanımına izin veren ve 15.03.2025'te onaylanan plan notuna gelen itirazlarda, Şile Belediyesi ile Bakırköy Belediyesi'nin itirazları kabul edildi; Şile'de Göçe, Bucaklı, Kadıköy ve Çelebi gibi kırsal karakterli mahalleleri kapsayan planlardan ve 01.04.2003 onaylı Bakırköy Merkez ve Ataköy planından bu çatı plan notu çıkarılacak. Ümraniye ve Kartal belediyelerinin itirazları konusu kalmadığı için reddedildi; Altunizade ile Ünalan, Örnek, Esatpaşa, Fetih mahalleleri planlarında yanlışlıkla kaldırılan \"Çekme ve çatı katı yapılamaz\" hükmü konut dışı parseller için geri getirildi, diğer tüm itirazlar reddedildi. Karar oybirliğiyle alındı; Şile'nin kırsal mahallelerinde ve Bakırköy Merkez ile Ataköy'de çatılara yeni bağımsız bölüm yapma imkânı uygulanmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Bucaklı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Göçe"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kadıköy"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çelebi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:66dd9cd12baf",
+   "ozet": "Çelebi Mahallesi 1/1000 ölçekli uygulama imar planına askı süresinde yapılan 49 adet itiraz incelendi; itirazlar şimdilik karara bağlanmadı, ilgili kurumların görüşleri yenilenip planın revizyonu hazırlandıktan sonra yeniden değerlendirilmek üzere Plan ve Proje Müdürlüğü'ne geri gönderildi. Karar oy birliğiyle alındı. Çelebi Mahallesi'nde tarım alanının konut alanına alınması ya da parselden geçen yolun değiştirilmesi gibi itirazı olan mülk sahiplerinin talepleri, yeni plan revizyonu hazırlanana kadar bekleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çelebi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:209908f9944c",
+   "ozet": "Şile İlçesi Çelebi Mahallesi'nin 1/1000 ölçekli Uygulama İmar Planı, Şile Belediye Meclisi'nden geldiği şekliyle onaylandı; planda 862 parsel kısmen E:0.35 ve kısmen E:0.20 en çok 2 katlı konut alanı, kısmen de 7 metrelik yol olarak düzenlendi. Şehir Planlama Müdürlüğü planın nüfusunun yaklaşık 209 kişi fazla olduğunu ve bazı plan notlarının yönetmeliğe aykırı olduğunu belirtse de İmar ve Bayındırlık Komisyonu raporu oybirliğiyle kabul edildi. Çelebi Mahallesi'nde yapılaşma artık bu plana göre yapılacak; mahalledeki 41 mera parseli ve Yılgın Deresi çevresi için kurum uyarıları dikkate alınmalı.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çelebi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:762fbe26641b",
+   "ozet": "Şile'deki Bucaklı Mahallesi'nin 1/1000 ölçekli Uygulama İmar Planı, İmar ve Bayındırlık Komisyonu'nun düzeltmeleriyle onaylandı; planda 3265, 3266, 3104, 4015 ve 4016 parseller E:0.20, 3891 ile 3897 arasındaki parseller E:0.40 yoğunlukta en çok 2 katlı konut alanı ve yol olarak düzenlendi, 4348 ve 4349 parsellerdeki park alanı park, konut ve yol olarak yeniden bölündü. Karar oyçokluğuyla alındı. Bucaklı'da arsası olanlar artık bu yeni plana göre yapı izni alabilecek; dere yatakları ve Yılgın Göleti alanı korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Bucaklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:87115a16f163",
+   "ozet": "Şile İlçesi Doğu Sahili Bölgesi II. Etap 1/5000 ölçekli Nazım İmar Planı'na yapılan itirazlarda; Bucaklı Mahallesi 4245 parsel ve çevresi için düzenleme sınırının işlendiği bilgi paftası kabul edildi ve mera alanından geçen yollarda Mera Kanunu'na göre kamu yararı kararı alınmadan uygulama yapılamayacağını söyleyen plan notu eklenmesi uygun bulundu. Konut yoğunluğunun artırılması, tarım alanı, park, belediye hizmet alanı ve yol alanındaki parsellerin konut ya da turizm alanına alınması gibi diğer itirazlar reddedildi; karar CHP Grubu'nun muhalefetiyle oyçokluğuyla alındı. Bucaklı, Kadıköy ve Çelebi mahallelerinde itirazı reddedilen parsel sahipleri için plan büyük ölçüde onaylandığı gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Bucaklı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kadıköy"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çelebi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7205db181158",
+   "ozet": "Şile'de Büyükbucaklı, Kadıköy ve Çelebi mahallelerinin bir kısmını kapsayan yaklaşık 1770 hektarlık alan için 1/5000 ölçekli Doğu Sahili Bölgesi II. Etap Nazım İmar Planı kabul edildi; planda 506 hektar orman alanı, 782 hektar tarım alanı ve 128 hektar konut alanı yer alıyor. Ağva Mahallesi'nin tamamı bu plana alınmadı, ayrı bir 3. etap olarak planlanacak ve karar oybirliğiyle alındı. Bu üç mahallede hangi arazinin orman, tarım ya da konut olarak kullanılacağı artık bu plana göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Kadıköy"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çelebi"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

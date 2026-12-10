@@ -1,0 +1,366 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:02cc2466f636",
+   "ozet": "Fatih'te Şehremini Mahallesi'ndeki 1552 ada 13, 14, 15, 16, 17, 18, 21, 22, 24, 25, 51 ve 52 parsellerin bir kısmı, nazım imar planında Parklar ve Dinlenme Alanı'ndan Orta Yoğunlukta Konut Alanı'na (brüt 400 ve 500 kişi/hektar) alındı. Komisyon, bu kısımlarda mevcut haklar ve otopark hakları dışında ilave hiçbir yapılaşma yapılamayacağı notunu ekleyerek teklifi değiştirerek kabul etti, karar oybirliğiyle alındı. Park olarak ayrılan yerler binaların arka bahçesi olarak kalacak, buralara yeni bina yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:636eed2c99df",
+   "ozet": "Şehremini Mahallesi 1557 ada 2 parselde ve Derviş Ali Mahallesi 2553 ada 23 parselde yapılacak Aile Sağlığı Merkezi ve Eğitim Birimi binalarının ihalesinin 2026-2027 yıllarına yayılarak yapılmasına izin verildi. Valilik, Kaymakamlık ve Belediye arasında 30.04.2026 tarihinde imzalanan protokolle Şehremini'deki bina için KDV dâhil en fazla 80.000.000 TL, Derviş Ali'deki bina için en fazla 50.000.000 TL ayrıldı ve karar oybirliğiyle alındı. İşlerin 2026'da bitmesi mümkün olmadığından inşaat 2027'de de sürecek, bu iki mahallede yeni sağlık merkezleri açılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Derviş Ali"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b3c6b2fe9e72",
+   "ozet": "Şehremini Mahallesi'nde 1552 ada 15, 16, 17, 18, 21, 22, 23, 24, 25 ve 51 parsellerin park alanında kalan yaklaşık 690 m²'lik kısmı Konut Alanı'na alındı; ilçe belediyesi bu kısmın inşaat hakkı artırılmadan konutların arka bahçesi olarak kullanılacağını belirtiyor. Büyükşehir planlama birimi yeşil alanı azalttığı gerekçesiyle olumsuz görüş verse de meclis komisyonun raporunu oybirliğiyle kabul etti ve ilçe belediyesinden 1/5000 ölçekli nazım plan teklifi hazırlamasını istedi. Bu parsellerin park olarak kamulaştırılması gündemden çıkıyor, mahalleye burada park yapılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ff15b764208d",
+   "ozet": "Fatih'te Şehremini Mahallesi'ndeki 383.50 m² büyüklüğündeki vakıf mülkü 1557 ada 2 parselde, Sosyal Kültürel Tesis Alanı kullanımı ve en fazla 3 katlık yükseklik korunarak binanın oturacağı alan büyütüldü; parsel 04.10.2012 tarihli eski koruma amaçlı plandaki yapılaşma ölçülerine geri döndü. Kültür Varlıklarını Koruma Bölge Kurulu'nun 18.02.2026 tarihli onayının ardından karar Büyükşehir Belediye Meclisi'nde oybirliğiyle alındı. Şu an boş olan bu parselde daha geniş tabanlı bir sosyal kültürel tesis yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:95a396eaeb6c",
+   "ozet": "Belediye Başkanı'na, Derviş Ali Mahallesi'nde imar planında Kültürel Tesis Alanı'nda kalan 2553 ada 23 parsel ile Şehremini Mahallesi'nde Sosyal Kültürel Tesis Alanı'nda kalan 1557 ada 2 parselde belediyenin hazırladığı projeleri hayata geçirmek için İstanbul Valiliği ve ilgili kurumlarla kamu hizmet binalarına ilişkin işbirliği protokolü imzalama yetkisi verildi. Karar oybirliğiyle alındı. Bu iki parselde okuma, spor ve kültür faaliyetlerine yönelik kamu hizmet binaları yapılmasının yolu açıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Derviş Ali"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:117a0ef9dfde",
+   "ozet": "Şehremini Mahallesi'ndeki 1552 ada 15, 16, 17, 18, 21, 22, 23, 24, 25 ve 51 parsellerin imar planında park alanı olarak görünen kısmı iptal edildi ve inşaat hakkı artırılmadan konutların arka bahçesi olarak düzenlendi. Park alanı kamuya kazandırılamadığı ve plan uygulanamadığı için yapılan bu değişiklik, belediye meclisinde oybirliğiyle kabul edildi. Bu parsellerde planlanan park yapılmayacak, alan evlerin arka bahçesi olarak kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d9484e1a60b4",
+   "ozet": "Şehremini Mahallesi'nde vakfa ait, 383.50 m² büyüklüğündeki boş 1557 ada 2 parselde, 3 kat yükseklik sınırı ve Sosyal Kültürel Tesis Alanı kullanımı korunarak binanın oturacağı alan büyütüldü ve 04.10.2012 tarihli koruma amaçlı plandaki haline geri döndürüldü. İmar ve Bayındırlık Komisyonu raporu Büyükşehir Belediye Meclisinde oybirliğiyle kabul edildi. Bu parsele daha geniş tabanlı bir sosyal ve kültürel tesis binası yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:59ee3655eed4",
+   "ozet": "Şehremini Mahallesi'nde İETT Topkapı Garajı'nın bulunduğu 17567,07 m² büyüklüğündeki 3003 ada 68 parselin park ve yeraltı otoparkı alanı yapılmasını öngören imar planı değişikliği teklifi onaylanmadı; İETT Genel Müdürlüğü ve Metro İstanbul A.Ş. olumsuz görüş verdiği için teklif yeniden değerlendirilmek üzere Planlama Şube Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik parselde bir değişiklik yok; otobüs garajı ile tramvay bakım atölyesi ve trafo merkezi kullanılmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:0b0a669e4b46",
+   "ozet": "Şehremini Mahallesi'nde özel bir vakfa ait 383,5 m² büyüklüğündeki 1557 ada 2 parselin, şu an en fazla 3 katlı Sosyal Kültürel Tesis Alanı olan imar durumu, 04.10.2012 onaylı Koruma Amaçlı Uygulama İmar Planı'ndaki eski yapılaşma koşullarına geri döndürülüyor. Belediye, vakfın imar haklarının iade edilmesi ve vakıf malının gelir getirecek şekilde kullanılması gerekçesini öne sürdü; karar oyçokluğuyla kabul edildi. Bu parselde 2012 planındaki yapılaşma kuralları yeniden geçerli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:6a12d516764d",
+   "ozet": "Şehremini Mahallesi'nde 1469 ada 8, 9 ve 10 parsellerde yeniden ayağa kaldırılacak Yakupzade Yayla Mescidi'nin yapımının bağış yoluyla yapılabilmesi ve bunun için protokol imzalanabilmesi için Belediye Başkanı'na yetki verildi. Mescidin projeleri İstanbul IV Numaralı Kültür Varlıklarını Koruma Kurulu'nun 24.01.2024 tarihli kararıyla onaylanmıştı ve meclis kararı oyçokluğuyla aldı. Bağışçı bulunup protokol imzalandığında mahallendeki tarihi mescit yeniden inşa edilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:876fe4e8eb18",
+   "ozet": "Fatih'te 16 tarihi kabir, tekke ve cami haziresinin restorasyonu için İstanbul Valiliği Yatırım İzleme ve Koordinasyon Başkanlığı'ndan, emlak vergisinin %10'u oranında toplanan kültür varlıklarını koruma katkı payından para istenmesi kabul edildi; listede Ayvansaray'da Gülşeni (Gürcü Ali Efendi) Tekkesi ve Hakikizade Tekkesi hazireleri, Zeyrek'te Eşşeyh Kara Hoca Şemsuddın Kabri, Akşemseddin'de Sarı Güzel Cami haziresi, Mevlanakapı'da Peyk Dede Kabri, Şehremini'nde Mimar Kasım Tekke haziresi ve Silivrikapı'da Abdullah Dede Kabri gibi yapılar var. Karar oybirliğiyle alındı. Ödenek gelirse mahallendeki bu tarihi mezarlık ve kabirler belediye eliyle onarılacak; senin yapman gereken bir şey yok.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Atikali"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Ayvansaray"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cibali"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Derviş Ali"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hırka-i Şerif"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Mevlanakapı"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Saraç İshak"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Silivrikapı"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Sümbül Efendi"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Zeyrek"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "İskenderpaşa"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:a07e2784c5cb",
+   "ozet": "Şehremini Mahallesi Elif Lamet Sokağı'ndaki Örümceksiz Dede Türbe ve Haziresi (1475 ada 6 parsel), Molla Fenari Mahallesi Çarşıkapı Nur-u Osmaniye Caddesi'ndeki Nuruosmaniye Çeşmesi (299 ada 72 parsel), Cibali Mahallesi Tepedelen Aralığı'ndaki Anıt Eser Çeşme (1011 ada 1 parsel) ve Balat Mahallesi Çorbacı Çeşme Sokağı'ndaki Çorbacı Çeşmesi (1840 ada 6 parsel) için restorasyon yapılabilmesi amacıyla İstanbul Valiliği'nden ödenek istenmesi kabul edildi. Bu para, emlak vergisinin %10'u oranında toplanan kültür varlıklarını koruma katkı payından sağlanacak ve karar oybirliğiyle alındı. Ödenek gelirse mahallendeki bu tarihi türbe ve çeşmeler onarılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Balat"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cibali"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Molla Fenari"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-fatih:c263c1da5db8",
+   "ozet": "Şehremini Mahallesi'ndeki Dibekçi Ali Çeşmesi, Yedikule Mahallesi'ndeki Yedikule Meydan Çeşmesi, Hırka-i Şerif Mahallesi'ndeki Pertevniyal Valide Sultan Çeşmesi, Nişanca Mahallesi'ndeki Anıt Çeşme, Ayvansaray Mahallesi'ndeki Hatice Sultan Sıbyan Mektebi ve Süleymaniye Mahallesi'ndeki Sadrazam Kaptan-ı İbrahim Paşa Sebili'nin onarımı ile Yavuz Sultan Mahallesi 1968 ada 1-2 parseldeki tescilli tarihi yapının projelerinin hazırlanması için İstanbul Valiliği'nden emlak vergisinin %10'u oranında toplanan kültür varlıkları katkı payından para istenmesi kabul edildi. Karar oybirliğiyle alındı. Ödenek gelirse bu mahallelerdeki tarihi çeşmeler, sebil ve mektep onarılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Ayvansaray"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hırka-i Şerif"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Nişanca"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Süleymaniye"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Yedikule"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b361a327c5ca",
+   "ozet": "Fatih'te Millet Caddesi üzerinde, Çapa Tıp Fakültesi'nin güneybatısındaki 1550 ada 23 parselin bir kısmı ile yanındaki tescil dışı alanın yaya yolu ve park alanından çıkarılıp Deniz Abdal Camisi'nin yeniden yapılması için cami alanına alınması teklifi karara bağlanmadı; Koruma Bölge Kurulu teklifi uygun bulmamıştı. Meclis, Fatih Belediyesi'nin caminin yeri hakkındaki görüşü alındıktan sonra yeniden görüşülmek üzere dosyayı Planlama Müdürlüğü'ne geri gönderdi ve karar oybirliğiyle alındı. Şimdilik bu alan yaya yolu ve park olarak kalıyor, mahallede hemen bir değişiklik olmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7e06c1fd759a",
+   "ozet": "Şehremini Mahallesi'nde İETT Topkapı Garajı'nın bulunduğu 3003 ada 68 parselin bir kısmı ve yanındaki kadastral boşluk, imar planında 2. Derece Ticaret Alanı'ndan çıkarılıp sosyal kültürel tesis yerine park ve zemin altı otopark alanı olarak belirlendi; komisyon raporu meclisde oybirliğiyle kabul edildi. Belediyeye ait bu alana ileride park ve zemin altında kamuya açık otopark yapılabilecek, 1/5000 ölçekli plan da bu doğrultuda yeniden hazırlanıp meclise gelecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4365a39b0ec7",
+   "ozet": "Fatih'te Ereğli Mahallesi'ndeki 383,5 m² büyüklüğündeki, vakfa ait boş 1557 ada 2 parselde, hmaks:3 kat Sosyal Kültürel Tesis Alanı'nda yapılacak binanın oturduğu alan küçültülerek yeniden düzenlendi. Değişiklik, İstanbul II Numaralı Yenileme Alanları Kültür Varlıklarını Koruma Bölge Kurulu'nun 24.01.2017 tarihli 1818 sayılı kararındaki düzeltmeler doğrultusunda kabul edildi ve karar oybirliğiyle alındı. Bu parselde en fazla 3 katlı sosyal ve kültürel tesis, yeni çizilen sınırlar içinde yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f077e4bf11c1",
+   "ozet": "Fatih'te Şehremeni Mahallesi'ndeki belediyeye ait 3003 ada 68 parselin bir kısmı ile yanındaki kayıtsız bir alan 2. Derece Ticaret Alanı'ndan Sosyal Kültürel Tesis Alanı'na alındı, altına halka hizmet verecek zemin altı otopark yapılabilecek ve bina yüksekliği ile kat sayısı belediyenin onaylayacağı ön projede belirlenecek. Bu değişiklik Topkapı Mahallesi Yurt Projesi'nin yapılabilmesi için hazırlandı ve meclis kararı CHP Grubunun muhalefetiyle oyçokluğuyla aldı. Bu alanda ticaret yapıları yerine yurt gibi sosyal ve kültürel bir tesis kurulacak, çevrede oturanlar ise yeni kamu otoparkını kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5afaf5972569",
+   "ozet": "Fatih'te Şehremini, Rüstempaşa, Mercan, Taya Hatun ve Cankurtaran mahallelerinde adres kayıtlarında kullanılan ama meclis onayı olmayan 11 adet yol adı (Yeni Cami Meydanı Sokağı, Ketenciler Sokağı, Gülhane Parkı Sokağı, Osman Hamdibey Yokuşu Sokağı gibi) resmen onaylandı; ayrıca Şehzadebaşı Caddesi kısaltılarak Haşim İşcan Geçidi'nden İstanbul Büyükşehir Belediyesi önünden Gençtürk Caddesi kesişimine kadar uzanan 250 metrelik yola \"15 Temmuz Şehitleri Caddesi\" adı verildi. Karar, bir gün önce kabul edilen rapordaki hatanın düzeltilmesiyle oybirliğiyle alındı. Bu sokaklardaki adresler değişmeden resmîleşiyor; Şehzadebaşı Caddesi'nin bu 250 metrelik bölümündeki binalar ise artık 15 Temmuz Şehitleri Caddesi adresini alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cankurtaran"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Mercan"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Rüstempaşa"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Taya Hatun"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:575c9f3c75a0",
+   "ozet": "Fatih'te Şehremini Mahallesi'ndeki 383,5 m² büyüklüğündeki, vakıf mülkiyetindeki boş 1557 ada 2 parselin plan değişikliği kabul edildi: parselin kısmen yolda kalan bölümü çıkarılarak bina oturum alanı küçültüldü, alan en fazla 3 katlı Sosyal Kültürel Tesis Alanı olarak kaldı. Karar oybirliğiyle alındı. Bu parsele yapılacak sosyal ve kültürel tesis, küçültülmüş oturum alanına göre ve en fazla 3 kat olarak inşa edilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cf2d3d36ec1f",
+   "ozet": "Tarihi Yarımada koruma amaçlı imar planına yapılan iki itiraz kabul edildi: Cerrahpaşa Mahallesi'ndeki 2116 ada 169 parseldeki Samatya Hastanesi'nde taban alanı oranı TAKS:0.32'den TAKS:0.40'a çıkarıldı. Şehremini Mahallesi'ndeki 3002 ada 47 parseldeki Kredi Yurtlar Kurumu yurt binasının imar hakkı, binanın bugünkü büyüklüğü kadar artırıldı ve karar oybirliğiyle alındı. Samatya Hastanesi arazisinde daha geniş alana bina yapılabilecek, Şehremini'deki yurt binası mevcut haliyle imar planına uygun hale gelecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cerrahpaşa"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0f9241b28e10",
+   "ozet": "Tarihi Yarımada'nın 1/1000 ölçekli koruma amaçlı uygulama imar planına Fatih Belediyesi'nin yaptığı itirazlardan 1, 2 ve 11 numaralı olanlar kabul edildi; bunlar arasında Mollagürani Mahallesi'nde Mollagürani Caddesi'ne cephesi olan 1981 ada 16, 17, 18, 48 ve 50 numaralı parsellerin 5.00 m geriye çekilmesi var. Zeyrek Mahallesi 2435 ada 29 parseldeki sosyal kültürel tesis binasının şekli bilgi paftasındaki gibi düzenlenecek; Kemalpaşa'da 913 ada parsellerinin parktan ticarete alınması, Şehremini'nde 1700 ada 4 parseldeki ibadet alanının küçültülmesi, Aksaray'da 2390 ada 85 parselin sağlık tesisine alınması ve Ayvansaray'da Kandilli Türbe Sokak'taki 2895 ada parsellerinin parka alınması gibi diğer itirazlarda mevcut plan korunuyor. Karar CHP Grubu'nun karşı oyuyla oy çokluğuyla alındı; bu parsellerde oturanlar ve mülk sahipleri için yapılaşma kuralları bu karara göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Aksaray"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Ayvansaray"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cerrahpaşa"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Kemalpaşa"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Molla Gürani"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Zeyrek"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b302dd553ce2",
+   "ozet": "Fatih'te Tarihi Yarımada koruma amaçlı uygulama imar planında park ve dinlenme alanında kalan Şehremini Mahallesi 1710 ada 73 parsel (eski 18-19 parseller), itiraz üzerine H:9.50 m yükseklikle konut alanına alındı. Parselde 2011/9606 sayılı yapı kullanma izni olan ruhsatlı bir bina bulunduğu için Fatih Belediye Meclisinin kararı aynen kabul edildi ve karar oyçokluğuyla alındı. Bu parseldeki mevcut bina korunacak, burada park yapılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Fatih",
+     "mahalle": "Şehremini"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-eyupsultan:f6b3548690ee",
+   "ozet": "Gümüşsuyu Mahallesi'nde park alanında kalan 987 ada 16 parseldeki 91,69 m² ile Göktürk Mahallesi'nde kısmen konut kısmen yol alanında kalan 1638 parseldeki 80,50 m² taşınmaz, belediyeye ait İhsaniye Mahallesi 35 parseldeki 443,00 m² taşınmazla takas edilerek belediyeye geçecek. Takas için Belediye Encümeni ve Belediye Başkanı yetkilendirildi, karar oy çokluğuyla alındı. Böylece Gümüşsuyu'ndaki parsel park, Göktürk'teki parselin bir kısmı yol için belediyeye kazandırılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "İhsaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:c8ad54b68f8b",
+   "ozet": "İhsaniye Mahallesi'nde 34 parselin bitişiğindeki 48,95 m²'lik alanda, bölgenin elektrik ihtiyacını karşılamak için Türkiye Elektrik Dağıtım A.Ş. Genel Müdürlüğü'ne 25 yıllığına 1 TL sembolik bedelle kullanım hakkı verildi. Karar oybirliğiyle alındı. Bu alana mahallenin elektrik ihtiyacı için tesis kurulabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "İhsaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

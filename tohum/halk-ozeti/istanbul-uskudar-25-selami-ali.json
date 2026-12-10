@@ -1,0 +1,580 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-uskudar:30a592cd5c7e",
+   "ozet": "Selami Ali Mahallesi'nde 1210 ada 17, 107 ve 108 parsellerin bir kısmı ile tescil dışı bir alan, fiili kullanıma göre yeniden planlandı: alan Lise Alanı, en çok 3 katlı Özel Eğitim Tesis Alanı, Kapalı Spor Tesis Alanı, Kültürel Tesis Alanı ve Yol Alanı olarak düzenlendi. Burada Bağlarbaşı Mesleki ve Teknik Anadolu Lisesi, Bağlarbaşı Spor Kulübü tesisleri ve Bağlarbaşı Kültür Merkezi'ne ait altyapı tesisleri bulunuyor ve plan değişikliği oy birliğiyle kabul edildi. Değişiklik nüfus yoğunluğunu artırmıyor; okul, spor kulübü ve kültür merkezi mevcut kullanımlarını sürdürecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:26603f418f90",
+   "ozet": "Selami Ali Mahallesi'nde Selam-ı Ali Efendi Caddesi No: 122'deki (2606 ada 10 parsel) üç katlı binanın 536,55 metrekarelik zemin katı ile arkadaki 513,58 metrekarelik bahçe, Beylerbeyi Toplum ve Ruh Sağlığı Merkezi olarak kullanılmak şartıyla 3 yıl süreyle ücretsiz olarak İstanbul İl Sağlık Müdürlüğü'ne verilecek; bunun için Belediye Başkanına protokol imzalama yetkisi verildi. Karar oy birliğiyle alındı. Bu binada ruh sağlığı hizmeti verecek bir merkez açılacak ve mahalleli bu hizmetten yararlanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4661f640674d",
+   "ozet": "Üsküdar'ın Selamiali Mahallesi'ndeki 1132 ada 6, 7, 8, 9 ve 67 parsellerin büyük ölçüde mezarlık alanı görünen kısmının hektarda 700 kişi yoğunluklu konut alanına alınması teklifi reddedildi; teklif, aynı adadaki 300 kişi yoğunluğun üzerinde kaldığı, yapı ve nüfus yoğunluğunu artıracağı ve komşu 65 parseli mağdur edeceği gerekçesiyle uygun bulunmadı. Karar oybirliğiyle alındı. Bu parsellerde mevcut plan geçerliliğini koruyor, yoğunluk artışı olmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:7a6665f0f969",
+   "ozet": "Selami Ali Mahallesi Vakıf Sokak No:5/1 ve 5/2 adresindeki spor tesislerinde gençlerin spor ve eğitim etkinlikleri için Üsküdar Belediyesi ile Bağlarbaşı Spor Kulübü arasında iş birliği anlaşması yapılmasına karar verildi ve Belediye Başkanı anlaşmayı imzalamaya yetkili kılındı. Karar oybirliğiyle alındı. Kaymakamlığın izni alındıktan sonra mahalledeki gençler ve çocuklar bu tesislerde kulübün spor ve eğitim etkinliklerine katılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:45dfb7f91481",
+   "ozet": "Selami Ali Mahallesi'nde 488 ada 22 parseldeki 80,00 m² büyüklüğündeki taşınmaz, Maliye Hazinesi'nden Üsküdar Belediyesi adına tapuya geçirildikten sonra kanun gereği hak sahibine satılmasına karar verildi. Karar oybirliğiyle alındı. Bu küçük arsa, yasal hakkı olan kişiye satılarak onun mülkü olabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:d357159ed362",
+   "ozet": "Selami Ali Mahallesi'ndeki 488 ada 23 parselde bulunan 228,00 m² büyüklüğündeki taşınmaz, Maliye Hazinesi'nden belediyeye geçtikten sonra yasaya göre hak sahibine satılabilecek. Karar oybirliğiyle alındı. Bu parselin hak sahibi taşınmazı belediyeden satın alabilecek; mahallenin geri kalanı için bir değişiklik yok.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:94a8e9c6eb2e",
+   "ozet": "Hayrettin Çavuş Mahallesi 256 ada 73 parseldeki 2.249,75 m²'lik Hazine arsasına Anadolu Yakası Milli Emlak Dairesi Başkanlığı için belediyenin yapacağı hizmet binasının 40.249.800 TL'lik bedeline karşılık, Maltepe Altayçeşme Mahallesi 15080 ada 10 parseldeki 1.785,12 m²'lik ve Selamiali Mahallesi 2626 ada 183 parseldeki 64,22 m²'lik Hazine taşınmazlarının belediyeye devri için Belediye Encümenine yetki verildi. Daha önce sözü verilen 17 taşınmazdan 14'ünün devri tamamlanmış, devri uygun görülmeyenlerin yerine bu yeni taşınmazlar istenmişti ve karar oyçokluğuyla alındı. Hayrettin Çavuş'taki arsaya hizmet binası yapımı sürecek, Selamiali'deki taşınmaz ise belediyeye geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:a705e78d2e20",
+   "ozet": "Selamiali Mahallesi Çavuşdere Caddesi'ndeki 2625 ada 197 parselde, bir kısmı imar yolu olarak planlanıp kamulaştırılmadan yol yapılan taşınmaz için açılan ve belediyenin kaybettiği tazminat davasında, belediye ile mülk sahibi arasında uzlaşma protokolü hazırlayıp imzalaması için Belediye Başkanı'na yetki verildi. Karar oyçokluğuyla alındı. Bu parselin sahibine ödenecek tazminat icra takibi yerine anlaşmayla çözülebilecek, yol olduğu gibi kullanılmaya devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:f21597de7ce6",
+   "ozet": "Selami Ali Mahallesi'nde 1132 ada 1 parseldeki, mülkiyeti Vakıflar 2. Bölge Müdürlüğü'ne ait Bülbüldere Fevziye Hatun Camii'nin onaylı restorasyon projesinin uygulanması için Belediye Başkanı'na Vakıflar Genel Müdürlüğü ile iş birliği protokolü hazırlama ve imzalama yetkisi verildi. Karar oybirliğiyle alındı. Protokol imzalandığında belediye de caminin restorasyonuna katkı verebilecek ve cami onaylı projeye göre onarılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:009a85cbfc97",
+   "ozet": "Selamiali Mahallesi'nde Cumhuriyet Caddesi Güner Sokak'taki, belediyeye ait ve imar planında park alanında kalan 59 pafta, 96 ada, 32 parseldeki 227,85 m² arsa, 112 Acil Sağlık Hizmetleri İstasyonu yapılması için İstanbul İl Sağlık Müdürlüğü'ne 10 yıl süreyle bedelsiz verilecek. Belediye Başkanı bu iş için İl Sağlık Müdürlüğü ile işbirliği protokolü imzalamaya yetkili kılındı ve karar oybirliğiyle alındı. Mahallede artan acil vakalara ambulansın daha hızlı ulaşması bekleniyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:d64f7ae04f22",
+   "ozet": "Selamiali Mahallesi 58 pafta 1208 ada 73 parseldeki binanın H: 6.50 m yükseklikli iş merkezi alanından H: 12.50 m yükseklikli konut alanına alınması teklifi kabul edilmedi; mevcut imar planı aynen korundu. Karar oyçokluğuyla alındı. Bu parselde yapılaşma kuralları değişmiyor, bina yüksekliği 6.50 metre sınırında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:77e643bcb14a",
+   "ozet": "Üsküdar Selami Ali Mahallesi'ndeki 101 ada 12 ve 15 parsellerde, binanın arka cephesini güneydoğuya doğru genişletip taban alanını 263 m²'den 357 m²'ye çıkarmayı öneren plan değişikliği teklifi kabul edilmedi; mevcut plan şartlarının korunmasına karar verildi. Büyükşehir Ulaşım Planlama Müdürlüğü, teklifin inşaat alanını artırıp ek trafik yükü getireceğini ve çevreye örnek oluşturacağını belirterek olumsuz görüş vermişti. Karar oybirliğiyle alındı; bu parsellerde bina yüksekliği 12.50 metre ve mevcut yapılaşma kuralları olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:8aef7d4c94b2",
+   "ozet": "Selamiali Mahallesi'nde Cumhuriyet Caddesi üzerindeki 1132 ada 2 parselde bulunan parka \"Necmettin Öztürk Parkı\" adı verildi. Karar oyçokluğuyla alındı. Mahallendeki bu park artık yeni adıyla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:ca2748a8a8d8",
+   "ozet": "Selami Ali Mahallesi 57 pafta 101 ada 12 ve 15 parsellerde, konut kullanımı ve 12.50 m bina yüksekliği korunarak binaların arka bahçe yönünde genişletilmesine izin veren imar planı değişikliği kabul edildi. Büyükşehir Ulaşım Daire Başkanlığı inşaat alanının artıp ek trafik getireceği gerekçesiyle değişikliği uygun bulmamıştı, ancak meclis kararı oyçokluğuyla aldı. Bu iki parselde arka bahçenin bir kısmına bina yapılabilecek ve toplam inşaat alanı artacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:8790725a921f",
+   "ozet": "Selami Ali Mahallesi'nde Selami Ali Caddesi No:122'deki 2606 ada 10 parseldeki spor tesislerinde spor etkinlikleri yapılması için belediye ile Üsküdar Amatör Spor Kulüpleri Destekleme ve Dayanışma Derneği arasında işbirliği anlaşması imzalanmasına Belediye Başkanı yetkili kılındı. Anlaşma, ilçedeki en büyük mülki amirin izni alındıktan sonra imzalanacak ve karar oyçokluğuyla alındı. Bu tesiste özellikle gençler ve çocuklar için spor etkinlikleri düzenlenebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:2bdb1c47833e",
+   "ozet": "Selamiali Mahallesi'nde Yeni Dersane Sokak'taki, 48 pafta 125 ada 17-50-66 parsellerde bulunan ve Vakıflar Genel Müdürlüğü'ne ait Fransız Mektebi için Hazar Eğitim Kültür ve Dayanışma Derneği ile yapılan işbirliği protokolünün güncellenip yeniden imzalanması için Belediye Başkanına yetki verildi. Bina bu protokolle 30/10/2013 tarihinden itibaren 10 yıl süreyle derneğe sosyal ve kültürel amaçlarla kullanılmak üzere verilmişti; karar oyçokluğuyla alındı. Yeni protokol, ilçenin en büyük mülki amirinin izni alındıktan sonra imzalanacak ve bina dernek tarafından sosyal ve kültürel etkinlikler için kullanılmaya devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:66946a8ad9de",
+   "ozet": "Selamiali Mahallesi'nde 2606 ada 342 parseldeki 126,45 m²'lik taşınmazda bulunan özel mülkiyetteki 1 no'lu dükkan, 2 no'lu depolu dükkan ve 3 no'lu daire, bitişikteki 2606 ada 245 parseldeki Fatma Hatun Camii tarafından dini hizmetlerde kullanılmak üzere belediyece satın alınacak. Üsküdar İlçe Müftülüğü'nün talebi üzerine alınan karar oybirliğiyle kabul edildi. Bu bölümler satın alındıktan sonra Fatma Hatun Camii'nin hizmetine verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:729be1271094",
+   "ozet": "Selami Ali Mahallesi'nde Selami Ali Caddesi No:122'deki 2606 ada 10 parselde bulunan spor tesislerinde, belediye ile Üsküdar Anadolu Spor Kulübü'nün birlikte spor etkinlikleri düzenlemesi için işbirliği protokolü imzalamaya Belediye Başkanı yetkili kılındı. Protokol, mülki idare amirinin izni alındıktan sonra imzalanacak ve karar oybirliğiyle alındı. Amaç özellikle gençlerin ve çocukların bu tesislerde spora katılımını artırmak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7b8372633a15",
+   "ozet": "Üsküdar'ın Selami Ali Mahallesi'nde, Üsküdar Belediyesi Vakıfbank Spor Sarayı'nın yanında Cumhuriyet Caddesi ile Vakıf Sokağı arasında yeni açılan isimsiz yola \"Naim Süleymanoğlu Caddesi\" adı verildi. Önce sokak olarak önerilen ad, mecliste yapılan düzeltmeyle cadde olarak oybirliğiyle kabul edildi. Bu yol üzerindeki binalar artık bu adla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f8221ff90c2c",
+   "ozet": "Üsküdar Selamiali Mahallesi'ndeki 126 ada 8 parselde (123,69 m², boş arsa), parseldeki 2 adet tescilli tarihi sarnıcı korumak için plandaki bina bloğunun yeri kaydırıldı; konut alanı kullanımı ve H:12.50 yükseklik koşulu aynen korundu. Koruma Bölge Kurulu'nun onayından sonra yeniden görüşülen plan değişikliği, CHP ve MHP gruplarının karşı oyuna rağmen oyçokluğuyla kabul edildi. Bu parsele yapılacak bina, tarihi sarnıçlara zarar vermeyecek şekilde konumlanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:489e36c7ec70",
+   "ozet": "Selami Ali Mahallesi'nde Üsküdar Belediyesi Vakıfbank Spor Sarayı'nın yanında yeni açılan sokağa \"Naim Süleymanoğlu Sokak\" adı verildi. Karar oybirliğiyle alındı. Bu sokaktaki binalar artık bu adla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:87c4cd0d9332",
+   "ozet": "Üsküdar'ın Selamiali Mahallesi'ndeki 491 ada 33 ve 34 parseller birleştirilerek, iki parseldeki eski bina yerleri iptal edildi ve yerine 113,367 m² büyüklüğünde, en çok 6.50 metre yüksekliğinde tek bir yeni konut binası yeri belirlendi; toplam inşaat alanı ve yükseklik artmıyor. İmar ve Bayındırlık Komisyonu, 34 parselin güneyindeki komşu parsel tarafında 1 metre çekilerek ayrılan alanın belediyeye devredilmeden inşaat yapılamayacağı ve otoparkın parselin kendi içinde karşılanacağı şartlarını ekledi; rapor CHP Grubunun karşı oyuna rağmen oyçokluğuyla kabul edildi. Bu iki parselde yeni bina ancak parseller birleştirildikten ve yol için gereken alan bedelsiz olarak kamuya bırakıldıktan sonra yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:dff981d2e179",
+   "ozet": "Selamiali Mahallesi Fıstıkağacı Sokak'taki belediyeye ait, konut alanında kalan 1210 ada 143 parseldeki 466,78 m²'lik arsa, eğitim ve sosyal hizmet amaçlı kullanılmak üzere 30 yıllığına üst hakkı ihalesine çıkarılacak; ihaleyi yapma yetkisi Belediye Encümeni'ne verildi. Karar oyçokluğuyla alındı. Arsanın sahibi belediye olarak kalacak, ihaleyi kazanan bu arsada 30 yıl boyunca eğitim ve sosyal hizmet amaçlı bir tesis kurup kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:937dd920b5eb",
+   "ozet": "Üsküdar Selami Ali Mahallesi'nde 131 ada 1-2-3-4-5 parseller İlköğretim Tesisleri Alanı'na, 130 ada 1-30-31-32-33-34-35-36-37 parseller Park Alanı'na, 129 ada 4 parsel ile 130 ada'nın diğer parselleri İdari Tesis Alanı (Emniyet Hizmet Alanı) olarak ayrılan nazım imar planı değişikliği, İstanbul 6 Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun 22.03.2017 tarih 3941 sayılı uygun kararından sonra yeniden onaylandı. Karar oybirliğiyle alındı. Bu adalarda okul, park ve emniyet binası yapılabilecek; 130 ada 15 parseldeki korunması gerekli tarihi yapı korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:6ceb65ab1001",
+   "ozet": "Selami Ali Mahallesi Huzur Sokak No:6'daki spor tesislerinde gençlerin ve çocukların spora katılması için Üsküdar Belediyesi ile Valide Tayfun Spor Kulübü Derneği arasında ortak çalışma anlaşması yapılmasına karar verildi. Anlaşmayı imzalama yetkisi, ilçenin en büyük mülki amirinin izni alındıktan sonra kullanılmak üzere Belediye Başkanı'na verildi ve karar oyçokluğuyla alındı. Anlaşma imzalanınca mahalledeki çocuklar ve gençler bu tesiste kulübün spor etkinliklerine katılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:2525c7524b9f",
+   "ozet": "Kısıklı Mahallesi 161/1 pafta 2461 ada 1 parsel (268,00 m²), 2 parsel (285,00 m²) ve 4 parsel (512,00 m²) taşınmazlar, sahibiyle anlaşılarak belediye tarafından kamulaştırılacak. Bedelin bir kısmı nakit, bir kısmı da belediyeye ait Selamiali Mahallesi 58 pafta 1210 ada 54 parseldeki 93,00 m²'lik taşınmazla takas yoluyla ödenecek; karar oyçokluğuyla alındı. Kısıklı'daki bu parseller belediyenin olacak, Selamiali'deki belediye arsası ise yeni sahibine geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d97b31e2fed3",
+   "ozet": "Üsküdar Selamiali Mahallesi Üzümkızı Sokak'taki 157 ada 13 ve 14 parsellerin, üzerindeki tescilli tarihi yapıların korunması için Park Alanı'ndan Konut Alanı'na alınması teklifi onaylanmadı; teklif koruma kurulu kararı uyarınca bölge planı kapsamında değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik bu iki parsel planda park alanı olarak kalıyor ve konu bölge planı çalışmasında yeniden ele alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:9258b9b96d5d",
+   "ozet": "Selami Ali Mahallesi'nde Selami Ali Caddesi No:122'deki 2606 ada 10 parselde bulunan spor tesislerinde Anadolu Üsküdar 1908 Spor Kulübü ile ortak spor çalışmaları yapılması için belediye ile kulüp arasında iş birliği protokolü imzalanmasına karar verildi ve Belediye Başkanı'na yetki verildi. Karar oyçokluğuyla alındı. Protokol, ilçenin en büyük mülki amirinin (kaymakamın) izni alındıktan sonra imzalanacak ve bu tesislerde özellikle gençler ile çocuklar için spor etkinlikleri yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:bc9221aa553e",
+   "ozet": "Selamiali Mahallesi 48 pafta 491 ada 33 ve 34 parsellerin birleştirilmesi şartıyla, iki parseldeki ayrı bina yerleri kaldırılıp 32 parsele bitişik 113,367 m² büyüklüğünde tek bir bina yeri belirlendi; konut kullanımı, toplam 114 m² inşaat alanı ve 6.50 m en çok yükseklik aynı kaldı. Karar oyçokluğuyla alındı. Bu parsellerde ek yapılaşma ya da nüfus artışı olmayacak, yol alanına düşen kısım ise bedelsiz olarak kamuya bırakılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:48497d6bdd1a",
+   "ozet": "Üsküdar Selami Ali Mahallesi'nde 131 ada 1-2-3-4-5 parseller İlköğretim Tesisleri Alanı, 130 ada 1-30-31-32-33-34-35-36-37 parseller Park Alanı, 129 ada 4 parsel ile 130 ada'nın kalan parselleri İdari Tesis Alanı (Emniyet Hizmet Alanı) olacak şekilde 1/5000 ölçekli Nazım İmar Planı değişikliği kabul edildi. Daha önceki planda anaokulu olan yer, ilçe meclisinin isteğiyle ilköğretim alanına çevrildi ve karar oybirliğiyle alındı. Emniyet binalarının bulunduğu bu bölgede okul, park ve emniyet hizmet binaları için yer ayrılmış oldu; 130 ada 15 parseldeki korunması gereken tarihi yapı korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:5a41f1cc9ae2",
+   "ozet": "Selamiali Mahallesi Selamiali Caddesi'ndeki 2606 ada 245 parselde bulunan, Vakıflar Genel Müdürlüğü'ne ait tarihi Fatma Hatun Camii'nin restorasyonu için Belediye Başkanı'na, Vakıflar İstanbul 2. Bölge Müdürlüğü ile bağış protokolü hazırlayıp imzalama yetkisi verildi ve karar oyçokluğuyla alındı. Böylece koruma kurulunun 20/04/2016 tarihli kararıyla onaylanan restorasyon projesinin belediye desteğiyle hayata geçmesinin yolu açılıyor; mahallelinin yapması gereken bir şey yok.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a528ca46d85a",
+   "ozet": "Üsküdar Selamiali Mahallesi'nde 137 ada 48 parselde, konut alanı kullanımı, yaklaşık 70 m2 taban alanı ve en fazla 12.50 m bina yüksekliği korunarak binanın parsel üzerindeki şeklinin yeniden düzenlenmesine izin veren imar planı değişikliği kabul edildi. Parsel Marmaray tünellerinin etki alanında kaldığı için -1,55 metre kritik kotun altında inşaat ve kazı yapılamayacak; parseldeki yapılar riskli yapı olarak kayıtlı. Karar oy çokluğuyla alındı; parselde kat yüksekliği ve yapılaşma hakkı artmıyor, sadece binanın yerleşimi değişebilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:44ce00ae3269",
+   "ozet": "Selamiali Mahallesi 137 ada 48 parselde, konut alanı kullanımı ve en fazla 12.50 metrelik bina yüksekliği aynı kalmak şartıyla binanın ön ve yan bahçe mesafeleri yeniden düzenlendi; binanın oturduğu taban alanı mevcut plandakini aşmayacak. Karar oyçokluğuyla alındı. Parsel Marmaray tünellerinin etki alanında olduğu için yeni yapılaşmada Marmaray Bölge Müdürlüğü'nün görüşüne ve zemin etüdü raporlarına uyulması gerekecek; bölgede yapı yoğunluğu artmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:87854aa7d4a9",
+   "ozet": "Kısıklı Mahallesi 762 ada 1-2 parseldeki, Vakıflar Genel Müdürlüğü'ne ait tarihi Abdullahağa Camii'nin projelerinin hazırlanması, onarımı ve aslına uygun yeniden yapımı için belediye ile İstanbul Vakıflar 2. Bölge Müdürlüğü arasında bağış protokolü imzalamak üzere Belediye Başkanı'na yetki verildi. Karar oybirliğiyle alındı ve böylece belediye, koruma kurulunca 31/10/2012 tarihinde projesi onaylanan caminin restorasyonunu üstlenebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:e385bd6911e5",
+   "ozet": "Selamiali Mahallesi Katibim Azizbey Sokak'taki 41 pafta, 453 ada, 42 parseldeki Vakıflar Genel Müdürlüğü'ne ait binanın bilim, sanat, eğitim, sosyal ve kültürel etkinliklerde kullanılması için Selamiali Efendi İlim ve Sanat Vakfı ile ortak çalışma sözleşmesi imzalamaya Belediye Başkanı yetkilendirildi. Sözleşme, ilçenin en büyük mülki amirinin izni alındıktan sonra imzalanacak ve karar oybirliğiyle alındı. İzin çıkarsa bu bina Üsküdarlılara vakfın alanlarında kültür ve eğitim hizmeti verecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:7352f119fe2f",
+   "ozet": "Selamiali Mahallesi Yeni Dershane Sokak'taki, Vakıflar Genel Müdürlüğü'ne ait 48 pafta 125 ada 67 parselde Üsküdar ve çevresindeki okullarda okuyan öğrenciler için öğrenci yurdu yapılması amacıyla, yurdun yapımını bağış olarak üstlenmek isteyen GSI Meridyen Danışmanlık Hizmetleri Ltd Şti ile şartlı bağış protokolü imzalaması için Belediye Başkanı'na yetki verildi ve bu parselle ilgili 08/01/2015 tarihli 9 numaralı eski meclis kararı iptal edildi. Karar oyçokluğuyla alındı. Protokol imzalanırsa bu parsele öğrenci yurdu yapılabilecek ve öğrencilerin barınma ihtiyacına katkı sağlanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:895279a7805b",
+   "ozet": "Selamiali Mahallesi 69/1 pafta 2606 ada 341 parseldeki belediyeye ait taşınmaz, aynı adadaki 244 ve 245 parsellerde bulunan Fatma Hatun Camii alanıyla birleştirilip tamamı cami alanı olarak kullanılmak üzere Vakıflar Genel Müdürlüğü'ne bedelsiz devredilecek. Devir protokolünü hazırlayıp imzalamak için Belediye Başkanı'na yetki verildi ve karar oybirliğiyle alındı. Fatma Hatun Camii'nin alanı genişleyecek ve cami yeniden projelendirilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:91737ab2f3db",
+   "ozet": "Üsküdar Selami Ali Mahallesi'nde 129 ada 4 parsel, 130 ve 131 adalar ile aradaki kadastral yolları Emniyet Hizmet Alanı, Anaokulu ve Park Alanı yapan 12.03.2013 tarihli 1/1000 ölçekli plana Mahalle Muhtarı ve İlçe Milli Eğitim Müdürlüğü itiraz etti; itirazda 130 adadaki şahıs parsellerinin anaokulu alanından çıkarılması ve 131 adanın ilkokul alanı yapılması istendi. Meclis, konunun önce 1/5000 ölçekli planda ele alınması gerektiğine, bu planı Planlama Müdürlüğü'nün kurum görüşlerini alarak hazırlamasına ve o zamana kadar yürürlükteki 1/1000 ölçekli planın korunmasına oybirliğiyle karar verdi. Şimdilik alanda emniyet, anaokulu ve park düzenlemesi geçerli kalıyor; ilkokul talebi yeni bir 1/5000 ölçekli plan değişikliğiyle meclise gelecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:4de2be7f5c91",
+   "ozet": "Selamiali Mahallesi Yenidersane Sokağı'ndaki 125 ada 67 parselde, Kültürel Tesis Alanı olarak ayrılmış arsaya Üsküdar ve çevresindeki okullarda okuyan öğrenciler için yurt yapılmasına karar verildi. Yurt Yap-İşlet-Devret modeliyle yapılacak ve 30 yıl süreyle kiraya verilecek; ihaleyi yapma yetkisi Belediye Encümeni'ne verildi ve karar oyçokluğuyla alındı. Fransız Mektebi'nin bulunduğu bu alanda yurt ihalesi açılacak, inşaat tamamlandığında öğrenciler burada barınabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:957d90685f98",
+   "ozet": "Selamiali Mahallesi Yeni Dersane Sokağı'nda 48 pafta 125 ada 17-50-66 parsellerdeki, Vakıflar Genel Müdürlüğü'ne ait ve belediyenin restorasyon karşılığı kiraladığı Fransız Mektebi, Hazar Eğitim Kültür ve Dayanışma Derneği ile yapılacak ortak işbirliği protokolüyle 10 yıl süreyle bu derneğe tahsis edilecek. Karar oyçokluğuyla alındı. Bina, Üsküdar halkına kültür ve eğitim alanlarında hizmet vermek için kullanılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:f81b846a7642",
+   "ozet": "Selami Ali Mahallesi'nde 129 ada 4 parsel ile 130 ve 131 adaları kapsayan, bu alanı emniyet hizmet alanı, anaokulu ve park olarak düzenleyen plana yapılan itiraz kabul edildi; planın 15/09/1997 tarihli plandaki haline döndürülmesine ve anaokulu alanının ilköğretim alanına alınmasına karar verildi. Karar oybirliğiyle alındı. Mahallenin tek okulu Selami Ali Ortaokulu'nda ikili eğitim yapıldığı için buraya ilkokul yapılabilecek; ancak önce İstanbul Büyükşehir Belediyesi'nin 1/5000 ölçekli planı değiştirmesi, ardından Üsküdar Belediyesi'nin 1/1000 ölçekli planı düzenlemesi gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d1b979ca51c2",
+   "ozet": "Selamiali Mahallesi'nde 67 pafta 134 ada 15 ve 16 parsellerin bir kısmı ile kadastral yolda, plandaki otopark alanı ve parkın bir kısmı kaldırılarak cami ve hazireyi kapsayan Dini Tesis Alanı'na eklendi. Kurul kararına uygun hazırlanan bu plan değişikliği, plan notundaki \"İstanbul İmar Yönetmeliği\" ifadesi \"meri imar yönetmeliği\" olarak düzeltilerek oybirliğiyle kabul edildi. Bu alanda park ve yol alanı azalırken cami alanı büyüyecek; inşaat, Kültür Varlıklarını Koruma Bölge Kurulu onayı alınmadan yapılamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:7ff1fddca2ee",
+   "ozet": "Selamiali Mahallesi'nde Bülbülderesi ve Bağlarbaşı Sokağı'ndaki, Vakıflar Genel Müdürlüğü'ne ait 58 pafta, 1210 ada, 109 parseldeki 7262 m²'lik arazide spor salonu yaptırılıp işletilmesi için 25 yıllığına yapım karşılığı kiralama ihalesi açılmasına izin verildi. Belediyenin 25 yıllığına kiraladığı bu arazi için karar oybirliğiyle alındı. İhaleyi kazanan firma spor salonunu yapıp işletecek, böylece mahalleye yeni bir spor salonu kazandırılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:d43e248c492b",
+   "ozet": "Selamiali Mahallesi'nde Vakıflar Genel Müdürlüğü'ne ait, imar planında spor tesisleri alanında kalan 58 pafta 1210 ada 109 parseldeki taşınmaz, belediyenin burada spor kompleksi yapması karşılığında belediye adına uzun süreli kiralanacak. Karar oybirliğiyle alındı. Bu arsaya belediye tarafından mahalleye bir spor kompleksi yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:f271574c414e",
+   "ozet": "Selamiali Mahallesi 67 pafta 134 ada 15 ve 16 parsellerde planda park ve yol olarak görünen kısımlar ile kadastral yolun bir bölümü Dini Tesis Alanı'na alınarak cami ve hazire alanı büyütüldü; toplam planlama alanı 1247 m². Değişiklik, Kültür Varlıklarını Koruma Bölge Kurulu'nun 11/05/2011 tarihli 3586 sayılı kararı doğrultusunda hazırlandı ve meclis oybirliğiyle kabul etti. Şu an boş olan bu alanda koruma kurulunun onayı ve belediyenin onaylayacağı mimari projeye göre cami yapılabilecek, park ve yol olarak ayrılan kısım ise cami alanına katılmış oluyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:015a8a718db4",
+   "ozet": "Selamiali Mahallesi'nde Selman-i Pak Caddesi ile Bağrıyanık Sokak köşesindeki 97 ada 58, 59 ve 60 parsellerin önündeki kaldırım alanı, Üsküdar-Ümraniye Çekmeköy Metrosu'nun Fıstıkağacı İstasyonu inşaatında kullanılmak üzere İstanbul Büyükşehir Belediyesi'ne 5 yıl süreyle bedelsiz verildi. Karar oybirliğiyle alındı. Bu köşedeki kaldırım metro inşaatı süresince çalışma alanı olarak kullanılacağı için yayaların bu bölümden geçişi etkilenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:baf30f9cb609",
+   "ozet": "Selamiali Mahallesi 54 pafta 1132 ada 65 parseldeki 313,32 m²'lik yerin üst ölçekli planda Mezarlık Alanı'ndan çıkarılıp 9,50 metre yüksekliğe izin veren Konut Alanı'na alınması teklifi, plan bütünlüğünü bozduğu ve kurum görüşlerine aykırı olduğu gerekçesiyle reddedildi. Karar oybirliğiyle alındı. Parselin üst ölçekli plandaki durumu değişmiyor, burada bina yüksekliği artırılamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3b5caf3c12f8",
+   "ozet": "Üsküdar Selamiali Mahallesi'nde 129 ada 4 parsel, 130 ve 131 adalar ile bu adalar arasındaki kadastral yollar için hazırlanan imar planı değişikliği kabul edildi; alan Emniyet Hizmet Alanı, anaokulu, park ve yol olarak düzenlendi, emniyet alanında bina yüksekliği en fazla 4 kat olacak. 130 ada 15 parseldeki korunması gereken tarihi eser korunacak ve karar oybirliğiyle alındı. İlçe Emniyet Müdürlüğü binalarının ve futbol sahasının bulunduğu bu alanda emniyet tesisleri, anaokulu ve park yapılabilecek; bölgede parseli olan özel ve vakıf mülk sahipleri düzenleme ortaklık payı uygulamasından etkilenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:885e1c37e1d1",
+   "ozet": "Üsküdar'ın Selami Ali Mahallesi'ndeki 56 pafta, 152 ada, 14 parsele, mahkeme kararları doğrultusunda yapı izni verildi; daha önce yapılaşma hakkı olmayan 107 m²'lik bu parsel, H:12.50 m yükseklikte, yerleşimi belirlenmiş konut alanına alındı. Büyükşehir Belediye Meclisi kararı oybirliğiyle verdi. Bu parselde 12.50 metre yüksekliğe kadar konut yapılabilecek; uygulamadan önce zemin etüdü yapılması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:77ca2a1f3f9d",
+   "ozet": "Üsküdar Selami Ali Mahallesi'nde Selami Ali Efendi Vakfı'na ait 455,20 m²'lik boş arsada (56 pafta, 128 ada, 4 parsel) kamuya bırakılacak alan oranı yaklaşık %55'ten %40'a düşürüldü; bunun için plandaki otopark alanının sınırı düzeltildi. İlçenin istediği bina bloğunun büyütülmesi ise kabul edilmedi, blok ölçüleri mevcut plandaki gibi kaldı ve karar oybirliğiyle alındı. Bu arsaya yapılacak konut ve ticaret binası en fazla 12.50 m yükseklikte kalacak, otopark ihtiyacını kendi parseli içinden karşılayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Selami Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c7f6ae0eec16",
+   "ozet": "Üsküdar Selamiali Mahallesi'ndeki 96 ada 17-18-19 parsellerde park alanının bir kısmı iptal edilerek H:12.50 m yükseklikte konut alanına alındı; kamuya terk edilecek toplam pay (yol, yeşil alan) % 40 olacak. Park ve Bahçeler Müdürlüğü yeşil alanın korunması gerektiğini bildirmiş olsa da karar oybirliğiyle kabul edildi. Bu parsellerde parkın bir bölümü yerine konut yapılabilecek; kamuya bırakılacak alanlar devredilmeden inşaat başlayamayacak ve otopark ihtiyacı parselin içinde karşılanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7eb4f5090726",
+   "ozet": "Üsküdar Selamiali Mahallesi 54 pafta 1132 ada 65 parsel ile 6, 7, 8, 9, 11, 12, 13 ve 14 parsellerde konut yüksekliğinin 6,50 metreden 9,50 metreye çıkarılması teklifi kabul edilmedi; konunun önce 1/5000 ölçekli planda değerlendirilmesi gerektiği için mevcut plan kuralları korundu. Karar oybirliğiyle alındı. Bu parsellerde şimdilik en fazla 6,50 metre yüksekliğinde bina yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c852723d6774",
+   "ozet": "Selamiali Mahallesi 67 pafta 129 ada 4 parsel ile 130 ve 131 adalar ve aralarındaki kadastral yollar, İl Emniyet Müdürlüğü'nün isteğiyle İdari Tesis Alanı (Emniyet Hizmet Alanı), Anaokulu Alanı ve Yeşil Alan olarak yeniden planlandı; idari tesis alanında TAKS:0.40, KAKS:1.60 ve en çok 4 kat yapılabilecek. İmar ve Bayındırlık Komisyonu raporu oybirliğiyle kabul edildi. Alanda 1/1000 ölçekli plan yapılmadan inşaat başlayamayacak; bölgedeki emniyet binalarının yanına anaokulu ve yeşil alan ayrılmış oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6a59149ff614",
+   "ozet": "Üsküdar Selamiali Mahallesi'nde 129 ada 4 parsel, 130 ve 131 adalar ile aradaki yolların Emniyet Hizmet Alanı, anaokulu-kreş, çocuk bahçesi, tali ticaret alanı ve yol olarak yeniden düzenlenmesi teklifi meclisten onay almadı; Üsküdar Belediyesi'nin görüşü alınmak üzere Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik bu adalarda planda bir değişiklik yok, mevcut emniyet binaları, futbol sahası ve anaokulu ile çocuk bahçesi alanları eski planla kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7eaece321a14",
+   "ozet": "Üsküdar Selamiali Mahallesi'nde 59 pafta 96 ada 17, 18 ve 19 parsellerdeki vakıf arsalarında kamuya bırakılacak alan oranı yaklaşık %52'den %40'a düşürüldü; parkın bir kısmı konut alanına alındı, bina yüksekliği 12,50 metre olarak kaldı. Komisyon, teklifteki %35 oranını %40 olarak düzelterek uygun buldu ve meclis kararı oybirliğiyle verdi. Bu parsellerde inşaat alanı artmıyor ancak park alanı küçülüyor; 1/1000 ölçekli uygulama planı onaylanmadan ve kamuya bırakılacak alanlar devredilmeden inşaat yapılamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:10c89bd61902",
+   "ozet": "Üsküdar'ın Selamiali Mahallesi'nde 58 pafta, 1210 ada 102 ve 139 parsellerdeki toplam 2570 m²'lik alan, iş merkezi alanından \"Özel İlköğretim Tesis Alanı\"na alındı ve burada en fazla 4 katlı okul binası yapılabilecek. Komisyon, bodrum katlarda spor salonu, tiyatro salonu ve yemekhane yapılmasına izin veren plan notu cümlesini çıkararak teklifi değiştirip uygun buldu; Büyükşehir Meclisi bunu oybirliğiyle kabul etti. Bu parsellere özel bir ilkokul yapılabilecek; otopark ihtiyacı parselin içinde karşılanacak ve 1 bodrum kat kullanılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:14338f3ad3fd",
+   "ozet": "Üsküdar Selamiali Mahallesi'nde Bülbüldere Mezarlığı'na bitişik 1132 ada 15, 45, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63 ve 64 parsellerde bina yüksekliği 6,50 metreden 9,50 metreye çıkarıldı; ilçenin istediği 12,50 metre kabul edilmedi. Konut alanı kullanımı ve binaların oturduğu taban alanı değişmiyor, karar oybirliğiyle alındı. Bu parsellerde bundan sonra en fazla 9,50 metre yüksekliğinde konut yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bc09c98346b4",
+   "ozet": "Büyükşehir Belediyesi'ne ait, ekli listede pafta, ada ve parsel numaraları verilen taşınmazların satışı kabul edildi; ancak listede 20. sırada yer alan Üsküdar Selamiali'deki 57 pafta, 144 ada, 18 parseldeki 451,00 m2'lik taşınmaz satıştan çıkarılıp Emlak Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Selamiali'deki bu taşınmaz şimdilik satılmayacak, listedeki diğer taşınmazlar ise satışa çıkarılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6c4c04be8f82",
+   "ozet": "Üsküdar Selamiali Mahallesi'nde 56 pafta 152 ada 3, 5 ve 14 parsellerin H=12,50m yükseklikte konut alanına alınması ve bina alanlarının büyütülmesi teklifi kabul edilmedi; mevcut 1/1000 ölçekli plan korundu. Teklifin bölge planları kapsamında değerlendirilmesi gerektiği belirtildi, karar oybirliğiyle alındı. Bu parsellerde, bitişikteki tescilli Surp Hac Ermeni Kilisesi'nin çevresi dahil, şimdilik eski imar kuralları geçerli kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ecb7937db58e",
+   "ozet": "Üsküdar Selamiali Mahallesi 58 pafta 1210 ada 102 parselin Özel İlköğretim Alanı'na alındığı plan değişikliğine yapılan itirazlar görüşüldü; plan notundaki \"en fazla 12.50 metre\" yükseklik sınırı yerine okul alanında bina yüksekliği 4 kat olarak belirlendi. Karar oyçokluğuyla alındı. 624.00 m²'lik bu parselde, bitişikteki 139 parselle birlikte özel ilkokul binası 4 kata kadar yapılabilecek, planın diğer hükümleri aynen geçerli kalacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

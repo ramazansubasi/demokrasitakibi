@@ -1,0 +1,687 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:2e236898b83c",
+   "ozet": "Büyükçekmece Celaliye Mahallesi'nde 841 ada 5 parselin batısında kalan, kimseye ait olmayan yaklaşık 2600 m²'lik boş alan, imar planında park alanından çıkarılıp Dini Tesis Alanı (Cami) ve yol alanı yapıldı. Mahallede 1000m içinde cami alanı bulunmadığı, en yakın caminin kuş uçuşu yaklaşık 1500m uzakta olduğu gerekçesiyle karar oybirliğiyle alındı. Bu alana park yerine mahalleye cami yapılabilecek; azalan yeşil alanın plan sınırı içinde başka bir yerde karşılanması şartı da konuldu.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:50ede5516f5f",
+   "ozet": "Celaliye ve Kamiloba mahallelerindeki imar planlarına çatı katlarının daire olarak kullanılabilmesi için eklenen plan notlarına yapılan itirazlar reddedildi. İtirazlarda, bu plan notundan önce ruhsat veya iskan almış binaların da yeni çatı katı kurallarından yararlanması istenmişti; karar oybirliğiyle alındı. Bu plan notundan önce ruhsat ya da iskan almış binalar yeni çatı katı kurallarından yararlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1afa34344769",
+   "ozet": "Büyükçekmece'de Celaliye ve Kamiloba mahallelerinde D100 Karayolu'na cephesi olan ticaret alanlarının imar planlarında \"Ticaret\" olan kullanım \"Ticaret (+Konut)\" olarak değiştirildi; D100'e cephesi olmayan öteki ticaret alanlarında eski plan kuralları korunuyor. Değişiklik, Büyükçekmece Belediye Meclisi'nin teklifini komisyonun değiştirerek uygun bulduğu haliyle oybirliğiyle kabul edildi. D100 kenarındaki bu parsellerde yoldan bırakılması gereken mesafe ticari bina için 25 metre yerine konutta 5 metreye inebileceği için zemin katı dükkân, üst katları konut olan binalar yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:8fb007f2673f",
+   "ozet": "Celaliye Mahallesi'nde Güvercinlik Caddesi'nin ve Uludere Sokağı'nın tamamında, Celaliye, Şerefbey, Karşıyaka ve Türksoy caddelerinin belirlenen kısımlarında; Kamiloba Mahallesi'nde Cumhuriyet, Çamlı, Mustafa Kemal Atatürk, Park ve Aydınlar 1 caddeleri ile Cami 3 Sokağı'nın belirlenen kısımlarında binaların zemin katlarına halkın günlük ihtiyaçlarına yönelik dükkân açılabilmesi kabul edildi. Karar mevcudun oybirliğiyle alındı. Bu sokaklarda oturanlar, zemin katlarda bakkal, fırın gibi mahalle ihtiyacına yönelik işyerlerinin açıldığını görebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:19b7924fa0a8",
+   "ozet": "Büyükçekmece'de Celaliye ve Kamiloba mahallelerinin köy içi yerleşim alanlarına, 26.08.1983 tarihli 1/1000 ölçekli imar planına çatı dairesi yapılmasına izin veren plan notları eklendi; buna göre ikinci çatı yüzeyi %20 eğimle yapılacak, mahya yüksekliği 4.50 m'yi geçemeyecek ve çatı dairelerine asansör hizmet etmesi zorunlu olacak. Planlama birimi teklifi mevzuata aykırı bulsa da komisyon ilçeden geldiği şekliyle kabul etti ve meclis kararı oybirliğiyle verdi. Bu kural yalnızca imar planında 3 kat ve üzeri hakkı olan parseller için geçerli; bu plan notundan önce ruhsat ya da iskan almış binalarda uygulanmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1bbdc5be31c9",
+   "ozet": "Büyükçekmece'de Celaliye ve Kamiloba mahallelerini kapsayan 4 ayrı uygulama imar planına, 3 kat ve üzeri yapı hakkı olan parsellerde son kat tavanı ve çatı eğimi içinde kalan, asansörlü, bağımsız konut olarak kullanılabilen çatı dairesi yapılabilmesine izin veren kurallar eklendi; mahya yüksekliği 4.50 m'yi geçemeyecek ve yağmur suyu atık su hattına bağlanamayacak. İmar ve Bayındırlık ile Kentsel Yenileme komisyonlarının raporu oybirliğiyle kabul edildi, ancak bu kuralların dayandığı üst plan kararı için İstanbul 14. İdare Mahkemesi 06.01.2026 tarihinde yürütmeyi durdurma kararı vermişti. Bu kurallar yalnızca yeni yapılacak binalar için geçerli; bu düzenlemeden önce ruhsat veya iskân almış binalarda oturuyorsan senin binan kapsam dışında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:966fe0eba0f6",
+   "ozet": "Celaliye ve Kamiloba mahallelerinin uygulama imar planlarında, lejand paftalarında yer alan Ticaret ibaresinin yanına (+Konut) ibaresi eklendi; böylece D100 Karayolu kuzeyindeki ticaret alanlarında zemin katlar ticaret, üst katlar konut olabilecek. Değişiklik, karayolu kenarındaki 25 metrelik çekme mesafesi yüzünden yapı yapılacak alanı kalmayan parsel sahiplerinin mağduriyetini gidermek ve kentsel dönüşümü hızlandırmak amacıyla yapıldı ve karar oybirliğiyle alındı. D100 Karayolu'na cephesi olan bu mahallelerde ticaret alanında arsası veya binası olanlar artık üst katlarda konut yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:be414d2c7e92",
+   "ozet": "Celaliye ve Kamiloba mahallelerindeki 4 ayrı uygulama imar planına, imar planında 3 kat ve üzeri kat yüksekliği hakkı verilen parsellerde çatı katının çatı dairesi olarak kullanılabilmesini sağlayan plan notları eklendi; çatı daireleri bina yüksekliği sınırına dahil edilmeyecek, bu dairelere asansörün hizmet etmesi zorunlu olacak ve yağmur suyu atık su hattına bağlanamayacak. Karar oybirliğiyle alındı ve İstanbul Büyükşehir Belediye Meclisine gönderilecek. Bu kurallar yalnızca yeni yapılacak binalar için geçerli; plan notundan önce ruhsat ya da iskan almış binalar etkilenmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:b74b758eb332",
+   "ozet": "Celaliye Mahallesi'ndeki Atatürk-1 Caddesi üzerinde, imar planında konut alanı olsa da binaların zemin katlarında halkın günlük ihtiyaçlarına yönelik dükkân açılabilmesi (yol boyu ticaret) kararlaştırıldı. Karar İmar Komisyonu raporu doğrultusunda oybirliğiyle alındı. Bu caddedeki bina sahipleri zemin katlarını, yola bakan bodrum katlarını da dükkân olarak kullanabilecek; ancak dükkânların altında konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1bf68756dbca",
+   "ozet": "Büyükçekmece'de Celaliye ve Kamiloba mahalle merkezlerinde (eski köy içi), E-5 güneyi hariç blok düzende yapılaşmaya açık parseller için 1983 tarihli imar planına yeni plan notu eklendi: blok taban alanı ve inşaat alanı değişmemesi koşuluyla binanın parsele oturuş şeklini belirlemeye Büyükçekmece Belediyesi yetkili olacak. Meclis, İmar ve Bayındırlık Komisyonu'nun düzelttiği bu teklifi oybirliğiyle kabul etti. Bu bölgede arsası olanlar, yapılaşma miktarı artmadan birden fazla dağınık bina yerine tek ve bütünlüklü bina yapmak için belediyeye başvurabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4eaaf0993f35",
+   "ozet": "Büyükçekmece'de Celaliye, Kamiloba ve Kumburgaz mahallelerinin E-5 güneyi için hazırlanan 1/5000 ölçekli nazım imar planı teklifi onaylanmadı, yeniden değerlendirilmek üzere Şehir Planlama Şube Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Bu mahallelerde şimdilik yeni bir plan yürürlüğe girmiyor, plan teklifi müdürlükte yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kumburgaz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c779480c3fda",
+   "ozet": "Celaliye Mahallesi'nde Ağıltepe Tümülüsü'nün bulunduğu 1920 ve 2357 parselleri kapsayan yaklaşık 0.7 hektarlık 1. Derece Arkeolojik Sit Alanı için 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı, İstanbul I Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulu'nun 10.03.2023 tarihli ve 8008 sayılı kararındaki düzeltmelerle oybirliğiyle kabul edildi. Bu iki parselde bundan sonra yapılacak her iş, tümülüsün korunmasını esas alan bu plana ve koruma kurulu kurallarına uymak zorunda olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2290997cf414",
+   "ozet": "Büyükçekmece'nin Celaliye Mahallesi'nde Ağıltepe Tümülüsü'nün bulunduğu 1920 ve 2357 parselleri kapsayan yaklaşık 0.7 hektarlık 1. Derece Arkeolojik Sit Alanı için 1/5000 ölçekli Koruma Amaçlı Nazım İmar Planı, oybirliğiyle kabul edildi. Daha önce koruma haritasına yanlışlıkla eklenen 2318, 2320, 2321, 2322, 2323, 3516 ve 3517 parseller sit alanının dışında kaldı; bu parsellerde koruma planı uygulanmayacak, tümülüsün olduğu iki parselde ise yapılaşma bu koruma planının kurallarına göre olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e25636fe5026",
+   "ozet": "Büyükçekmece'deki Celaliye Mahallesi 1. ve 3. Bölge Uygulama İmar Planı'na yeni bir not eklendi: tehlikeli olduğu için boşaltılan ya da riskli yapı tespiti yapılmış ruhsatlı binalar yıkılıp yeniden yapılırken, eski ruhsattaki ya da iskândaki toplam inşaat alanı ve yol kotu üstündeki kat sayısı kadar yapılabilecek. Bodrumdaki otopark ve sığınak bu alana sayılmayacak, zemin etüdü ve gerekirse zemin iyileştirmesi şart, ilgili kurumların görüşü alınmadan yapım başlayamayacak; karar komisyonun değiştirdiği haliyle oybirliğiyle alındı. Celaliye'de riskli bir binada oturuyorsan, yeni planlar inşaat hakkını azaltmış olsa bile binanı eski ruhsatındaki alan ve kat sayısıyla yeniden yaptırabileceksin.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f5a62fde9f85",
+   "ozet": "Büyükçekmece'deki Celaliye Mahallesi 2.-4. Bölge Uygulama İmar Planı'na (10.11.2000 onaylı, 1/1000 ölçekli), riskli yapı tespiti yapılmış ya da tehlike nedeniyle boşaltılıp yıkılan binaların, ruhsatındaki veya yapı kullanma izin belgesindeki toplam inşaat alanı ve yol kotunun üzerindeki kat sayısıyla yeniden yapılabilmesini sağlayan plan notu, komisyonun düzelttiği haliyle eklendi. Bodrumdaki otopark ve sığınak gibi ortak alanlar inşaat alanına sayılmayacak, zemin etüdü ve gerekirse zemin iyileştirmesi ile ilgili kurum görüşleri olmadan yapı yapılamayacak; karar oybirliğiyle alındı. Celaliye'de riskli bir binada oturuyorsan, bina yıkılıp yeniden yapılırken eski ruhsatındaki inşaat alanı ve kat sayısı korunabilecek; imar affı (Geçici 16. madde) ile kayıt almış binalar bundan yararlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:d48b97c95dbc",
+   "ozet": "Celaliye Mahallesi 1.-3. Bölge'nin 16.07.1997 onaylı 1/1000 ölçekli imar planına 25. madde olarak yeni bir kural eklendi: deprem riski nedeniyle riskli yapı tespiti yapılmış ya da tehlikeli olduğu için boşaltılıp yıkılan binalar, eski ruhsatlarındaki toplam inşaat alanı ve kat sayısıyla yeniden yapılabilecek. Karar oybirliğiyle alındı. Riskli bir binada oturuyorsan, binan yıkılıp yeniden yapılırken eski ruhsattaki inşaat alanı ve kat sayısını talep edebilirsin; ancak yol ve kamu alanı için ayrılacak yerler bırakılmadan ve zemin etüdü yapılmadan inşaat başlayamaz, imar affından yararlanmış binalar ile sit, orman, kıyı ve heyelan alanlarındaki yerler bu kuraldan yararlanamaz.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:5216ce737f52",
+   "ozet": "Celaliye Mahallesi'nde belediyeye ait 581 ada 5 parselin kreş ve sosyal tesis alanında kalan kısmına ve 581 ada 7 parsele çok amaçlı fuar ve sergi alanı (kapalı pazar) yapılacak; inşaatı belediye yapacak ya da yaptıracak, içindeki satış yerleri ve ticari birimler 10 yıllığına açık teklifle ihale edilerek kiraya verilecek. Karar 11 ret oyuna karşı 15 kabul oyuyla, oyçokluğuyla alındı. 581 ada 5 parselde şu an Mehmet Akif Ersoy İlkokulu bulunduğu için komisyondaki muhalif üyeler pazarın okulla iç içe olacağını ve 1105 m2'lik alanın yetersiz kalacağını savundu; proje imar onayından sonra ihaleye çıkacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:17780592206d",
+   "ozet": "Celaliye Mahallesi'ndeki 719 parselde bulunan 1.812,00 m² büyüklüğündeki Celaliye Sosyal Tesisleri ile Celaliye Mahallesi 582 ada 1 parseldeki Celaliye Çamlık Yahya Kemal Beyatlı Sosyal Tesisi ve Fatih Mahallesi 1310 parseldeki Orhan Veli Kordonboyu Sosyal Tesisleri'nin tapusuna \"Kamu Hizmetine Tahsislidir\" notu düşülecek. Böylece belediyenin borçları yüzünden bu tesislere haciz konup icra yoluyla satılmasının önüne geçiliyor ve karar oybirliğiyle alındı. Bu sosyal tesisler belediyenin elinde kalacak ve mahalleliye hizmet vermeye devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:9fe1e142cd1c",
+   "ozet": "Belediyeye ait Cumhuriyet Mahallesi'ndeki 680,89 m² büyüklüğündeki 243 ada 21 parsel, 811,65 m² büyüklüğündeki 243 ada 22 parsel ve 359,21 m² büyüklüğündeki 192 ada 7 parsel ile Celaliye Mahallesi'ndeki 105,00 m² büyüklüğündeki 240 parsel ve Karaağaç Mahallesi'ndeki 5.819,06 m² büyüklüğündeki 266 ada 1 parsel ihaleyle satılacak. Karar 13 ret oyuna karşı 18 kabul oyuyla oyçokluğuyla alındı. Satıştan gelecek para belediyenin yatırım bütçesine aktarılacak; bu arsalar konut ve ticaret alanı olarak yeni sahiplerince kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Karaağaç"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:346fa8a2e1e9",
+   "ozet": "Büyükçekmece'de Celaliye ve Kamiloba mahallelerinin TEM Güneyi bölümü için hazırlanan 1/5000 ölçekli Nazım İmar Planı'na ilişkin 12.01.2018 tarihli ve 136 sayılı meclis kararı, değişikliklerin gösterildiği bilgi paftası Şehir Planlama Müdürlüğü'ne hiç ulaşmadığı için uygulanamadı. Meclis, planın Şehir Planlama Müdürlüğü tarafından yeniden değerlendirilip tekrar meclis onayına sunulmasını CHP Grubunun karşı oyuna rağmen oyçokluğuyla kabul etti. Bu iki mahallenin TEM'in güneyinde kalan kısmında imar planı henüz kesinleşmedi, plan yeniden meclise gelecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:108465dc626d",
+   "ozet": "Büyükçekmece Kumburgaz Mahallesi'nde içinde mevcut mezarların bulunduğu 167, 168, 169, 170 ve 1120 parseller ile 1121 ve 771 parsellerin bir kısmı, ağaçlandırılacak alan, otopark alanı ve dini tesis alanından çıkarılıp Mezarlık Alanı'na alındı. Kumburgaz Yeni Mezarlık Alanı'nın sınırlarını düzenleyen bu plan değişikliği oybirliğiyle kabul edildi. Bu alanda otopark ya da ağaçlandırma yerine mezarlık kullanımı resmileşiyor; İlçe Müftülüğü mevcut dini tesis alanının korunmasını istemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kumburgaz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:91101e02bfea",
+   "ozet": "Ulus Mahallesi 471 ada 1 parseldeki belediye hizmet binasının 2010'da 10 yıllığına İstanbul Üniversitesi Rektörlüğü'ne örgün eğitim için verilmesine dair protokol iptal edildi. Karar oybirliğiyle alındı. Belediye, İl Milli Eğitim Müdürlüğü ile yaptığı protokol kapsamında bu binada okul derslerine destek amaçlı ücretsiz kurslar açmak istiyor; binanın yeni kullanımına ayrıca karar verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Ulus"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:b8eb018121b9",
+   "ozet": "Celaliye Mahallesi'nde 954 ada 4 parselin kuzeyindeki park alanının 60,59 m²'lik kısmına trafo merkezi kurulması için Türkiye Elektrik Dağıtım A.Ş. (TEDAŞ) lehine 25 yıl süreyle irtifak hakkı verildi. TEDAŞ, belediyenin değer belirleme komisyonunun saptayacağı bedeli ödeyecek ve karar oybirliğiyle alındı. Parkın bu küçük bölümünde trafo yapılacak, böylece ilçenin artan elektrik ihtiyacı karşılanacak ve yeni abonelere elektrik verilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a884aaa2398d",
+   "ozet": "Büyükçekmece'de Celaliye ve Kamiloba mahallelerinin TEM Otoyolu'nun güneyinde kalan bölümü için 1/5000 ölçekli Nazım İmar Planı'na ilişkin 13/10/2017 tarihli 1622 sayılı meclis kararı, konut alanlarındaki nüfus yoğunluğu ile yapılaşma oranları birbirini tutmadığı için yeniden düzenlendi. Konut alanlarındaki yapılaşma oranları, her alanın kişi/hektar yoğunluk değerine karşılık gelecek şekilde düzeltildi ve karar oybirliğiyle alındı. Bu bölgede arsası olanlar için hangi alanda ne kadar inşaat yapılabileceği yeni düzenlemeye göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:62d4ddd3d161",
+   "ozet": "Büyükçekmece'de Celaliye ve Kamiloba mahallelerinin TEM Güneyi bölgesi için hazırlanan 1/5000 ölçekli Nazım İmar Planı, komisyonun değişiklikleriyle kabul edildi; konut alanlarında 110, 180 ve 210 ki/ha yoğunluklu yerlerde en fazla 3 kat (Kaks 0.75), 275 ki/ha yoğunluklu yerlerde en fazla 4 kat (Kaks 1.00) yapılaşmaya izin verildi. Kumburgaz, Celaliye ve Kamiloba köy merkezlerindeki eski planlardaki blok yapılaşmalar kazanılmış hak sayılarak korundu ve karar oybirliğiyle alındı. Bu iki mahallede yeni yapılacak binalar artık bu kat ve yoğunluk sınırlarına göre yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:7b5329238118",
+   "ozet": "Celaliye Mahallesi'nde Sudi Özkan Caddesi üzerinde Cumartesi günleri kurulan semt pazarı, kapalı pazar yeri yapılıncaya kadar Cumhuriyet Caddesi, Kahraman Mehmetçik Sokağı'na taşınacak; gerekirse kullanılmak üzere Beyazıt Caddesi'nin bir kısmı da yedek pazar yeri olarak ayrıldı. Pazarın ana ulaşım yolunu kapattığı, İSKİ ve İGDAŞ hatlarının bu caddede olduğu ve sağlık, yangın gibi acil durumlarda müdahaleyi zorlaştırdığı için alınan karar mevcudun oybirliğiyle verildi. Cumartesi pazarına gidenler artık Kahraman Mehmetçik Sokağı'na gidecek, Sudi Özkan Caddesi pazar günü trafiğe açık kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3ebb292208a7",
+   "ozet": "Büyükçekmece'de Celaliye ve Kamiloba mahallelerinin TEM Otoyolu'nun güneyinde kalan bölgesi için hazırlanan 1/5000 ölçekli Nazım İmar Planı teklifi onaylanmadı; plan ilkeleri, mevcut imar planı ve okul, park gibi sosyal alanların dengesi gözetilerek yeniden hazırlanması için Şehir Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Bu bölgede şimdilik mevcut imar planı geçerli kalıyor ve yeni plan hazırlanıp meclise tekrar gelene kadar bir değişiklik olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:016e47d54dc0",
+   "ozet": "Celaliye Mahallesi'nde Cumhuriyet Caddesi üzerinde Cumartesi günleri kurulan semt pazarı, yine Cumartesi günleri kurulmak üzere Sudi Özkan Caddesi'ne taşındı. Pazar ana ulaşım yolunu tamamen kapattığı ve su ile doğalgaz hatları nedeniyle sağlık ve yangın gibi acil durumlarda müdahaleyi zorlaştırdığı için karar mevcudun oybirliğiyle alındı. Cumartesi pazarına gidenler, kapalı pazar yeri yapılıncaya kadar alışverişlerini Sudi Özkan Caddesi'nde yapacak ve Cumhuriyet Caddesi pazar günü trafiğe açık kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:00ce71fdb890",
+   "ozet": "Celaliye Mahallesi'nde 756 ada 5 parselin güney batısındaki park alanının 71.45 m²'lik kısmına ve Türkoba Mahallesi'nde 127 ada 2 parselin doğusundaki yeşil alanın 50.76 m²'lik kısmına trafo merkezi yapılması için TEDAŞ'a 25 yıllık kullanım hakkı (irtifak hakkı) verildi. TEDAŞ, belediyenin değer biçme komisyonunun belirleyeceği bedeli ödeyecek ve karar oybirliğiyle alındı. Bu park ve yeşil alanın bir bölümüne trafo kurulacak, böylece mahallede artan elektrik ihtiyacı karşılanacak ve yeni abonelere elektrik verilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Türkoba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:016275af5c87",
+   "ozet": "Belediyeye ait ve imar planında konut alanında kalan 11 (On bir) adet arsa ihaleyle satılacak: Celaliye Mahallesi'nde 408 parsel (368,00 m²), 1339 ada 7 parsel (137,00 m²), 1339 ada 12 parsel (76,00 m²), 1320 ada 6 parsel (305,00 m²) ve 688 ada 2 parsel (482,80 m²); Kamiloba Mahallesi'nde 276 ada 2 parsel (303,75 m²) ve 276 ada 3 parsel (369,39 m²); Kumburgaz Mahallesi'nde 576 ada 2 parsel (231,37 m²) ve 2417 parsel (74,00 m²); Güzelce Mahallesi'nde 3192 parsel (1.115,00 m²); Mimarsinan Mahallesi'nde 591 ada 3 parsel (236,57 m²). Karar 13 ret oyuna karşılık 16 kabul oyuyla, oyçokluğuyla alındı. Satıştan gelecek para belediyenin yatırım bütçesine aktarılacak ve bu arsalar ihaleyi kazananlara geçerek konut yapımına açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Güzelce"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kumburgaz"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Mimarsinan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0c0f6b6d0fbc",
+   "ozet": "Kamiloba Mahallesi 21E-I pafta 2192 parselde blok 4 katlı konut alanında kalan kısmın \"Parklar-Çocuk Bahçeleri\" alanına alınması teklifi, parsel sahiplerinin onayı alınmadığı için Büyükçekmece Belediyesi'ne geri gönderildi. Karar oybirliğiyle alındı. Parselin plandaki durumu şimdilik değişmiyor; teklif, parsel sahiplerinin onayı alındıktan sonra yeniden değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b6cac42f9dc3",
+   "ozet": "Büyükçekmece'nin Celaliye Mahallesi'nde 22D-III paftadaki 4597 ve 287 parsellerin bir kısmı ile 4597 parselin kuzeyindeki park alanının bir kısmı yola alındı, 287 parselin konut alanında kalan kısmı ve 4597 parselin bir kısmı park ve çocuk bahçesi yapıldı. Bu parsellerin bulunduğu yapı adasında binalar bitişik düzende yapılacak, karar oybirliğiyle alındı. Hürriyetim Caddesi çevresinde oturanlar için yol ve park düzeni değişiyor; kamuya ayrılan alanlar belediyeye geçmeden bu parsellerde inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0a8d09c20931",
+   "ozet": "Büyükçekmece'nin Celaliye Mahallesi'nde 204, 205 ve 206 parsellerin birleştirilebilmesi için Ticaret Alanı'ndaki 206 parselin de Blok Nizam 4 kat Konut Alanı'na alınması teklifi, plan bütünlüğünü bozduğu gerekçesiyle reddedildi. Karar oybirliğiyle alındı. Yürürlükteki plan aynen kalıyor; 206 parsel ticaret alanı olarak kalacağı için bu üç parsel birleştirilip yeniden yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:a6e26c46a906",
+   "ozet": "Celaliye Mahallesi'nde 4597, 287, 288, 291, 292, 293, 294, 295, 296, 297 ve 298 parsellerin 1/1000 ölçekli imar planı değiştirildi: 4597 ve 287 parseller ile 4597 parselin kuzeyindeki park alanının bir kısmı imar yolu oldu, 287 parselin tamamı ve 4597 parselin bir kısmı park ve çocuk bahçesi alanına alındı. Yapı adası içindeki yapı yaklaşma sınırı kaldırıldı, 4 katlı konut alanındaki blok nizam bitişik nizama çevrildi ve karar oybirliğiyle alındı. Bu parsellerde binalar artık bitişik yapılabilecek, mahalleye yeni bir yol ve park alanı açılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:08b616b16452",
+   "ozet": "Celaliye Mahallesi'ndeki 206 parsel, 1/1000 ölçekli imar planında 4 katlı ticaret alanından 4 katlı konut alanına alındı; 204 ve 205 parseller 4 katlı konut alanı olarak kaldı. Böylece üç parsel birleştirilebilecek ve karar oybirliğiyle alındı. Bu parsellerdeki eski binalar yıkılıp yerine yeni konut binaları projelendirilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:e01a52a38492",
+   "ozet": "Celaliye Mahallesi'nde belediyeye ait 582 ada 1 parsel ile bitişiğindeki park alanı, üzerine sosyal tesis, havuz, tenis kortu, basketbol sahası ve voleybol sahası gibi sosyal ve sportif tesisler yapılıp işletilmesi için 15 yıllığına kiraya verilecek. Başta 20 yıl önerilen süre 15 yıla indirildi ve karar 18 kabul oyuna karşı 10 ret oyuyla oy çokluğuyla alındı. Celaliye Çamlık Parkı'nın bulunduğu bu alanda kiracı firmanın işleteceği spor ve sosyal tesisler kurulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:b67064561db2",
+   "ozet": "Celaliye Mahallesi'nde 145, 147-148, 150-151-152-153, 200, 217, 220, 247, 255-256, 266, 288 ve 3962 parsellerdeki 11 adet tescilli eski eser yapı ile Mimarsinan Merkez Mahallesi'nde 329 ada 6 parsel ve 1159, 1305, 1397, 1464 parsellerdeki 5 adet tescilli eski eser yapının onarılması için İl Özel İdaresi'nden 2013 yılı için yeniden katkı payı istenmesine karar verildi. Karar oybirliğiyle alındı. Para sağlanırsa mahallendeki bu tarihi yapılar aslına uygun şekilde onarılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d5124f3a5c2b",
+   "ozet": "Büyükçekmece'nin Celaliye ve Kamiloba mahallelerindeki 1/1000 ölçekli uygulama imar planlarında, binaların su basman kotunun (zemin kat taban yüksekliğinin) ön cephe orta noktasına ya da bina köşeleri ortalamasına göre belirlenmesi kuralı kaldırıldı; artık bu yükseklik İstanbul İmar Yönetmeliği'ne göre belirlenecek. Uygulamayı kolaylaştırdığı gerekçesiyle karar oybirliğiyle alındı. Bu iki mahallede yeni bina yapacak ya da ruhsat alacak olanlar zemin kat yüksekliğini İstanbul İmar Yönetmeliği'ne göre hesaplayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:85fcaf56b9f3",
+   "ozet": "Celaliye ve Kamiloba mahallelerinde geçerli 1/1000 ölçekli uygulama imar planlarının notlarında, bina su basman kotunun (binanın zemin kat taban yüksekliği) bina köşelerinin ortalamasına ya da ön cephe orta noktasındaki doğal zemine göre değil, İstanbul İmar Yönetmeliği'ne göre belirlenmesi kararlaştırıldı. Karar İmar Komisyonu raporu doğrultusunda oybirliğiyle alındı. Bu iki mahallede yeni yapılacak binaların zemin kat yüksekliği artık İstanbul İmar Yönetmeliği'ndeki kurallara göre hesaplanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:738ddc9fcfbb",
+   "ozet": "Büyükçekmece Celaliye Mahallesi'nde 849 ada 3 parselin kuzeyindeki konut alanından geçen 7 metrelik yol iptal edilerek bu alan yeniden konut alanına alındı; bunun yerine 849 ada 3 parselin doğusundan geçip güneydeki 10 metrelik yola bağlanan 7 metrelik yaya yolu planlandı. Karar oybirliğiyle alındı. Yeni konut alanında en fazla 3 kat yapılabilecek, uygulama öncesinde zemin etüdü yapılması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:b2c858c6a8b7",
+   "ozet": "Celaliye Mahallesi 3 pafta 145 parseldeki tamamen yanmış durumdaki tescilli eski eser yapı, kamulaştırılmadan belediye bütçesinden harcama yapılarak restore edilecek. Restorasyon için İl Özel İdaresi'nden katkı payı istenecek ve karar oybirliğiyle alındı. Mahalledeki bu tarihi yapı onarılarak korunacak ve gelecek kuşaklara aktarılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:7d4705499e02",
+   "ozet": "Celaliye Mahallesi'nde 200, 217, 255, 256 ve 288 parsellerdeki tescilli tarihi eski eser yapılar, onarılıp korunabilmesi için belediye tarafından kamulaştırılacak. Masraflar belediye bütçesinden karşılanacak ve İl Özel İdaresi'nden katkı payı istenecek; karar oybirliğiyle alındı. Bu parsellerin sahiplerinin yapıları kamulaştırma yoluyla belediyeye geçecek, tarihi binalar onarılarak gelecek kuşaklara korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:dba4880efff5",
+   "ozet": "Mimarsinan Merkez Mahallesi'ndeki 1305, 1397 ve 1464 parseller ile Celaliye Mahallesi 4 paftadaki 147, 148, 150, 151, 152, 153, 220, 247, 266, 3961 ve 3962 parsellerde bulunan koruma altındaki tarihi yapılar, onarılıp eski haline getirilmek üzere belediye tarafından kamulaştırılacak. Masraflar belediye bütçesinden karşılanacak, İl Özel İdaresi'nden de katkı payı istenecek; karar oybirliğiyle alındı. Bu parsellerdeki tarihi yapıların sahiplerinden yerler satın alınacak ya da kamulaştırılacak, yapılar onarılarak gelecek kuşaklara korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:a9b416467ab5",
+   "ozet": "Celaliye Mahallesi ve Kamiloba Mahallesi ile diğer mahallelerdeki tescilli eski eser binaların onarılmak üzere belediyece kamulaştırılması önerisi hakkında henüz kesin karar verilmedi; konu daha ayrıntılı incelenmesi için Fen İşleri Müdürlüğü'ne gönderildi. Müdürlüğün hazırlayacağı teklifin bir sonraki meclis toplantısında görüşülmesine oybirliğiyle karar verildi. Şimdilik bu tarihi binalar için kamulaştırma ya da onarım başlamıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:c39454298547",
+   "ozet": "Celaliye Mahallesi'nde 1017 ada 1 parsel ve güney-doğusundaki park-çocuk bahçesi ile yol alanına ilişkin imar planı değişikliğinde, 7 m genişliğindeki yolun kaldırılması için yapılan itiraz reddedildi. Karar oybirliğiyle alındı. İstanbul Büyükşehir Belediyesi'nin istediği gibi 7 m'lik yol planda korunuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5cbc6e727e2b",
+   "ozet": "Büyükçekmece Celaliye Mahallesi'ndeki 1017 ada 1 parselin 3306 m²'lik kısmı konut alanından park alanına alınıyor; parselin güneydoğusundaki park ve yol alanı ise Taks:0,25 Kaks:0,75, ayrık nizamda 3 katlık konut alanı oluyor. Meclis, daha önceki 2054 sayılı kararını düzeltti: mevcut plandaki 7 metrelik yol korunacak ve parseldeki park alanı kamuya geçmeden inşaat yapılamayacak; karar oybirliğiyle alındı. Bu parselde konut yapılabilmesi için önce park alanının kamuya devredilmesi gerekiyor, mahalleye yeni bir park alanı kazandırılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1e3fe50b846c",
+   "ozet": "Büyükçekmece Celaliye Mahallesi'nde 1017 ada 1 parselin 3306 m²'lik kısmı konut alanından park alanına alındı; parselin güneydoğusundaki park ve yol alanı (eski 1275 ve 1276 parselin bir kısmı) ise Taks:0,25 Kaks:0,75, ayrık nizam 3 kat yapılaşma şartlarıyla konut alanı oldu. Plan değişikliği, konut alanının kuzeyindeki 7 metrelik imar yolunun korunması şartıyla oybirliğiyle kabul edildi. Böylece mahalledeki park başka bir yere taşınıyor ve eski park yerine 3 katlı konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:790aca265c8e",
+   "ozet": "Celaliye Mahallesi'nde 1017 ada 1 parselin güney doğusundaki yaklaşık 2426 m²'lik park, çocuk bahçesi ve yol alanı, en fazla 3 katlı ayrık nizam konut alanına alındı; buna karşılık 1017 ada 1 parselde aynı büyüklükteki konut alanı park alanına dönüştürüldü. İmar Komisyonu raporu oybirliğiyle kabul edildi. Park ile konut alanının yeri değişiyor, mahallede kaybedilen park alanı kadar yeni park yeri ayrılıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:4dd69ad4e055",
+   "ozet": "Belediyeye ait Celaliye, Güzelce, Kamiloba, Kumburgaz, Mimarsinan ve Türkoba mahallelerindeki taşınmazların satılması ya da kat karşılığı inşaat yaptırılarak değerlendirilmesi teklifi reddedildi; bunlar arasında Türkoba Mahallesi'ndeki 395 parsel (36.500 m²) ve 113 ada 2 parsel (9298 m²) ile Mimarsinan Batıköy Mahallesi'ndeki 485 ada 2 parsel (2814.32 m²) de var. Teklif 15 kabul oyuna karşı 17 ret oyuyla, oyçokluğuyla reddedildi. Bu arsalar şimdilik belediyede kalıyor, satılmayacak ve üzerlerine kat karşılığı bina yapılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Batıköy"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Güzelce"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kumburgaz"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Mimarsinan"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Türkoba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:d5b2af77098a",
+   "ozet": "Belediyeye ait Celaliye, Güzelce, Kumburgaz, Mimarsinan ve Türkoba mahallelerindeki taşınmazların (en küçüğü Celaliye Mahallesi 1339 ada 7 parseldeki 137 m2, en büyüğü Türkoba Mahallesi 395 parseldeki 36.500 m2) ihaleyle satılması teklifi yeniden görüşüldü ve reddedildi. Belediye, bu yerler alacaklılar tarafından icra yoluyla satışa çıkarıldığı için değer kaybını önlemek amacıyla 07.09.2009 tarihli ve 41 sayılı ret kararının düzeltilmesini istemişti; teklif 15 kabul oyuna karşılık 17 ret oyuyla oyçokluğuyla reddedildi. Bu arsalar belediye tarafından ihaleyle satılmayacak, icra yoluyla satış süreci sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Güzelce"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kumburgaz"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Mimarsinan"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Türkoba"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sariyer:fb644351560d",
+   "ozet": "Baltalimanı Mahallesi'ndeki Sülün Sokak'ın güzergâhının güncellenip uzatılması talebi, sokakta betonarme perde duvarı ve asfalt olmadığı gerekçesiyle uygun görülmedi ve dosya Emlak ve İstimlak Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Sülün Sokak'ın güzergâhı şimdilik değişmiyor, sokaktaki adreslerde bir değişiklik olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Baltalimanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2c7e8e1dd677",
+   "ozet": "Sarıyer'in Baltalimanı Mahallesi'ndeki Baltalimanı Çayır Caddesi, Baltalimanı Hisarüstü Yolu Caddesi'nin kuzeyinden başlayıp Kanlı Kavak Deresi mevkii boyunca batıya, Reşitpaşa Mahallesi'ndeki İstanbul Teknik Üniversitesi Girişi'ne kadar uzatıldı. Bu yol imar planında yol olarak görünüyordu ama adı yoktu; karar oybirliğiyle alındı. Bu yol üzerindeki binalar artık Baltalimanı Çayır Caddesi adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Baltalimanı"
+    },
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Reşitpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

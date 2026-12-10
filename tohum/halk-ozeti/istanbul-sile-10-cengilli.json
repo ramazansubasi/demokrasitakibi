@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:e8590c7bc5cf",
+   "ozet": "Şile'nin Çengilli Mahallesi'nde adı olmayan 16 adet yola isim verildi, 3 adet yolun güzergâhı değiştirildi ve 4 adet yolun güzergâhı uzatıldı. Yeni isimlerin ilçede başka bir yolda kullanılmadığı kontrol edildi ve karar oybirliğiyle alındı. Bu yollardaki binalar yeni sokak adlarıyla adres alacak, oturanların adres bilgileri güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Çengilli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

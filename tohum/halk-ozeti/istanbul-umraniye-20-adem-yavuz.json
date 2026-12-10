@@ -1,0 +1,169 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:782e8cae6de6",
+   "ozet": "Ümraniye'de Çırçır Deresi çevresindeki 21.10.2025 tarihli plan değişikliğinde Aşağı Dudullu Adalı Mahallesi 256 ada 1 parselin park alanında kalan kısmının da E=1.30 konut alanına alınmasına İSKİ'nin yaptığı itiraz reddedildi. Belediyenin hesabına göre bu değişiklik bölgeye 12 kişilik nüfus ekliyor, toplam nüfus 1663 kişiyle İSKİ'nin 2436 kişilik sınırının altında kalıyor ve karar oybirliğiyle alındı. Plan değişikliği yürürlükte kalıyor; 256 ada 1 parselde inşaat yapılabilmesi için yanındaki 257 ada 1 parselin kamuya bedelsiz bırakılması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Aşağı Dudullu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:250ecd736267",
+   "ozet": "Namık Kemal Mahallesi'nde 538 ada 1 parseldeki ve Adem Yavuz Mahallesi'ndeki belediyeye ait arsalara, parası İstanbul Valiliği Yatırım İzleme ve Koordinasyon Başkanlığı tarafından karşılanacak iki ayrı muhtarlık binası yapılacak. Meclis, bu iş için valilikle yapılacak anlaşmayı imzalama yetkisini belediye başkanına oybirliğiyle verdi. Anlaşma imzalandıktan sonra bu iki mahallenin muhtarlıkları yeni binalarına kavuşacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Adem Yavuz"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Namık Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1612a748556e",
+   "ozet": "Ümraniye'de Çırçır Deresi ve çevresine ilişkin 14.06.2024 tarihli 1/5000 ve 1/1000 ölçekli imar planı değişikliklerine yapılan itirazlardan yalnızca biri kabul edildi: 256 ada 1 parselin park alanında kalan kısmı konut alanına alındı ve plana \"257 ada 1 parsel kamuya bedelsiz terk edilmeden 256 ada 1 parselde uygulama yapılamaz\" notu eklendi. Ruhsatlı 6519 ve 7069 parsellere ait itirazlar, yerler dere koruma bandında kaldığı için reddedildi; diğer tüm itirazlar da reddedildi ve karar oybirliğiyle alındı. Cemil Meriç, Parseller ve Adem Yavuz mahallelerinde dere kenarındaki parsellerde dere ıslahı bitene kadar İSKİ görüşü alınmadan inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Adem Yavuz"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Cemil Meriç"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Parseller"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3a3953772363",
+   "ozet": "Ümraniye'de Cemil Meriç, Parseller ve Adem Yavuz mahallelerinden geçen Çırçır Deresi'nin İSKİ'nin güncel dere ıslah ve işletme bantları imar planlarına işlendi, eski dere koruma bantları iptal edildi. Artık koruma bandı içinde kalmayan ve eskiden park olarak ayrılmış alanlara yeni kullanımlar verildi, yeni yaya ve taşıt yolları planlandı; karar oybirliğiyle alındı. Dere çevresinde mülkün varsa, arsanın imar durumu değişmiş olabilir; yeni plandaki durumunu belediyeden öğrenebilirsin.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Adem Yavuz"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Cemil Meriç"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Parseller"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:654f1ebef4fd",
+   "ozet": "Ümraniye'nin Adem Yavuz Mahallesi'ndeki Hayyam Sokağı'nın adının Beyhan Sokağı olarak değiştirilmesi talebi, adrese dayalı nüfus kayıt sistemini bozacağı gerekçesiyle reddedildi. Karar oybirliğiyle alındı. Sokağın adı Hayyam Sokağı olarak kalıyor, burada oturanların adresinde bir değişiklik olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Adem Yavuz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:10a5fad164f1",
+   "ozet": "Ümraniye Adem Yavuz Mahallesi'ndeki 194 ada 2 parselin imar planında mezarlık alanında kalan yaklaşık 30 m²'lik kısmı park olarak yeşil alana alındı; parsel sahibinin bu kısmı konut alanına alma isteği ise Ümraniye Belediyesi tarafından reddedilmişti. Büyükşehir Belediye Meclisi kararı oybirliğiyle verdi. Bu küçük alana konut yapılamayacak, mezarlık yerine yeşil alan olarak kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Adem Yavuz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4f15d9373bbe",
+   "ozet": "Ümraniye Adem Yavuz Mahallesi'nde 193 ada 1, 2, 3 ve 4 parsellerin açık otopark alanında kalan kısmı (toplam yaklaşık 183 m²) E:1.30 yapılaşma koşuluyla konut alanına alındı; 4 parselin bir kısmı yol alanı olarak kalıyor. Planlama Müdürlüğü otopark alanı azaldığı için olumsuz görüş verse de komisyon uygulamayı kolaylaştırdığı gerekçesiyle teklifi uygun buldu ve Büyükşehir Belediye Meclisi kararı oybirliğiyle verdi. Bu küçük parsellerde otopark yerine konut yapılabilecek; parseller bitişik arsaların sahiplerine ait.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Adem Yavuz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:03fe8d7425de",
+   "ozet": "Adem Yavuz Mahallesi 194 ada 2 parselin mezarlık alanında kalan yaklaşık 32 m²'lik kısmının E:1.30 konut alanına alınması teklifi, nazım imar planına aykırı olduğu ve yapı ile nüfus yoğunluğunu artıracağı gerekçesiyle reddedildi; bu kısım bunun yerine yeşil alana alındı. Karar oybirliğiyle alındı. Parselin bu küçük bölümüne konut yapılamayacak, alan yeşil alan olarak kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Adem Yavuz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:45206985fc17",
+   "ozet": "9 Mayıs 2018 tarihli Ümraniye Belediye Meclisi toplantısında birden çok karar alındı: 2017 yılı kesin hesabı oyçokluğuyla kabul edildi (gelir 410.497.676,30 TL ile %103, gider 399.928.352,14 TL ile %100 gerçekleşti) ve 2018 yılı otopark bedeli 1. grup için 16.000 TL, 2. grup için 12.800 TL, 3. grup için 9.600 TL, 4. grup için 8.000 TL, 5. grup için 6.400 TL olarak oybirliğiyle belirlendi. Ihlamurkuyu Mahallesi 88 ada 4 ve 5 parsellerin park alanından E=1,30 yapılaşma koşuluyla konut alanına alınması teklifi görüşüldü; ayrıca gençlere evlilik eğitimi seminerleri ve lise son sınıf öğrencilerine üniversite tercihi öncesi mesleki test sınavları için Belediye Başkanı'na oybirliğiyle yetki verildi. Parselinde otopark yapamayan yeni bina sahipleri bu yeni bedelleri ödeyecek, lise son sınıf öğrencileri ve gençler ise belediyenin düzenleyeceği bu eğitim ve sınavlardan yararlanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Ihlamurkuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:19f353460c13",
+   "ozet": "Ümraniye Adem Yavuz Mahallesi'ndeki 416,56 m²'lik 194 ada 2 parselde, park alanı olan kısım E:1.30 yapılaşma hakkıyla Konut Alanı'na alındı; mezarlık alanında kalan kısım korunuyor, yola bakan şerit şeklindeki park kısmı ise parselin yola çıkışı için yol alanı yapıldı. Ulaşım Planlama Müdürlüğü ve İSKİ olumsuz görüş verse de karar, CHP Grubu'nun karşı çıkmasıyla oyçokluğuyla kabul edildi. Bu parselde konut yapılabilecek, mahalledeki park alanı küçülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Adem Yavuz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:495954b1bb20",
+   "ozet": "Ümraniye Adem Yavuz Mahallesi'nde 189 ada 1, 2, 3, 4 ve 5 parsellerin Park Alanı'ndan E:1,30 yapılaşma koşullu Konut Alanı'na alınması teklifi reddedildi; yaklaşık 1300 m²'lik park alanının yerine eşdeğer alan ayrılmadığı ve 1690 m²'lik ek inşaat alanıyla yoğunluğu artıracağı gerekçe gösterildi. Karar oybirliğiyle alındı. Bu parseller mevcut planda olduğu gibi park ve yol alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Adem Yavuz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:1f5410f6ccba",
+   "ozet": "Ocak 2014 meclisinde üç karar alındı: belediyenin irtifak hakkı kurma ücreti 2013'teki 336 TL'den 2014 için 363 TL'ye çıkarıldı ve Adem Yavuz Mahallesi 189 ada 3 parsel park alanından çıkarılıp konut alanına alındı. Yukarı Dudullu Mahallesi 16 pafta 2600, 2601, 2602, 2609, 2610 ve 2611 parsellere yapılan itirazda kademeli emsal artışı istemi reddedildi, ancak konut alanı için emsal 1,60 olarak belirlendi ve çekme mesafesi tüm yol ve cepheler yerine yalnızca cephe alınan yollardan uygulanacak şekilde değiştirildi. Üç karar da oyçokluğuyla alındı; Adem Yavuz'daki parsele konut yapılabilecek, Yukarı Dudullu'daki parsellerde daha fazla inşaat alanı mümkün olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Adem Yavuz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:9fa4202fa16e",
+   "ozet": "Adem Yavuz Mahallesi'ndeki 200 metre uzunluğundaki Hayyam Sokağı'nın adı, site yöneticisinin talebiyle \"Beyhan Sokak\" olarak değiştirildi. Karar oyçokluğuyla alındı. Bu sokaktan adres alan tek yer Beyhan Sitesi olduğundan, sitede oturanların adresi artık Beyhan Sokak olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Adem Yavuz"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

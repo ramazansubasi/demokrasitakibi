@@ -1,0 +1,264 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-catalca:51d2e765b2ef",
+   "ozet": "Şubat 2024 meclisinde üç karar alındı: Afet İşleri Müdürlüğü'nün yönetmeliği kabul edildi, Çanakça Mahallesi 124 ada 17 parseldeki belediyeye ait 65,12 m²'lik alan su sondaj kuyusu olarak kullanılmak üzere İSKİ Genel Müdürlüğü'ne 25 yıl süreyle bedelsiz verildi ve Ormanlı Mahallesi'nde yapılan parka \"İlhan Engin\" adı verildi. Üç karar da oybirliğiyle alındı. Çanakça'da bu alana İSKİ su sondaj kuyusu açabilecek, Ormanlı'daki park artık İlhan Engin Parkı adını taşıyacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Ormanlı"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Çanakça"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-catalca:4e6d3d585fd3",
+   "ozet": "Belediye Başkanı'na, Aydınlar Mahallesi 125 ada 5 parselin güneyindeki mesire yeri, İhsaniye'de Çeşmeci Pınar, Ormanlı'da Devekoşan, Gümüşpınar'da 128 ada 4 parselin güneyindeki mesire yeri, Akalan'da Hacıçeşme ve Harmanlarüstü, Kabakça'da Karapınar, Kestanelik'te Küptepe ve Subaşı'da Ekmekçioğlu mesire yerlerini kiralamak ve bunların kiralama ihalelerine belediye adına katılmak için yetki verildi. Karar oybirliğiyle alındı. Belediye bu mesire yerlerini kiralarsa temizliği, bakımı ve güvenliği doğrudan belediye tarafından yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Akalan"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Aydınlar"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Gümüşpınar"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Kabakça"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Kestanelik"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Ormanlı"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Subaşı"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "İhsaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-catalca:f50c7bbd3b9d",
+   "ozet": "Ormanlı Mahallesi'ne yapılan parka \"İlhan Engin\" adı verildi. Park ve Bahçeler Müdürlüğü'nün teklifi meclis toplantısında oybirliğiyle kabul edildi. Mahalledeki bu park artık İlhan Engin Parkı adıyla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Ormanlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2f6ff2c23245",
+   "ozet": "Çatalca'da Atatürk, Akalan, Aydınlar, Bahşayiş, Başak, Belgrat, Celepköy, Çakıl, Çanakça, Çiftlikköy, Dağyenice, Elbasan, Fatih, Gökçeali, Gümüşpınar, Hallaçlı, Hisarbeyli, İhsaniye, İnceğiz, İzzettin, Kabakça, Kalfa, Karacaköy Merkez, Karamandere, Kestanelik, Kızılcaali, Muratbey Merkez, Nakkaş, Oklalı, Ormanlı, Ovayenice, Örcünlü, Örencik, Subaşı, Yalıköy, Yaylacık ve Yazlık mahallelerinde Çatalca Belediye Meclisi'nin krokilerde işaretlediği alanlar \"Kırsal Yerleşik Alan\" olarak belirlendi. Karar, Harita ve Kültür ve Sanat komisyonlarının ortak raporu doğrultusunda oybirliğiyle alındı. Bu sınırlar içinde kalıp imar planında \"Tarımsal Niteliği Korunacak Alan\" olan yerler yine yalnızca tarım ve hayvancılık için kullanılabilecek, buralara konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Bahşayiş"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Belgrat"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Celepköy"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Dağyenice"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Gökçeali"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Hallaçlı"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Hisarbeyli"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Kestanelik"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Nakkaş"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Oklalı"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Ormanlı"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Ovayenice"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Subaşı"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Yalıköy"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Yaylacık"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Yazlık"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Çanakça"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Örcünlü"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Örencik"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "İnceğiz"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "İzzettin"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0095f8dd9910",
+   "ozet": "Çatalca'nın Ormanlı Mahallesi kuzeyinde, Karadeniz kıyısında kıyı kenar çizgisinin deniz tarafındaki alanın kum terminali, depolama ve iskele alanı yapılmasını öngören NİP-27167 numaralı 1/5000 ölçekli nazım imar planı ve UİP-27168 numaralı 1/1000 ölçekli uygulama imar planı teklifi oyçokluğuyla kabul edildi. Denizden çıkarılan kumun burada depolanıp elenmesi ve kamyon trafiği yaratmadan gemilerle İstanbul'a dağıtılması amaçlanıyor. Planlar Çevre ve Şehircilik Bakanlığı'nın onayına gönderilecek; onaylanmadan ve ilgili bakanlık izinleri alınmadan inşaata başlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Ormanlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-catalca:dd65a433f39b",
+   "ozet": "Çatalca'da Akalan, Celepköy, Çanakça, Çiftlikköy, Dağyenice, Elbasan, Ferhatpaşa, Kaleiçi, Hallaçlı, Binkılıç (Atatürk), Binkılıç (Fatih), İhsaniye, İnceğiz, Kabakça, Karacaköy, Kestanelik, Kızılcaali, Oklalı, Ormanlı, Örcünlü, Yalıköy, Yaylacık ve Yazlık mahallelerinde orman sınırlarının düzeltilip tapuya işlenmesi çalışmalarında kadastro ekibine yardım edecek bilirkişiler seçildi; her mahalle için muhtarlığın bildirdiği 6 kişi kabul edildi. Karar oybirliğiyle alındı. Bu mahallelerde kadastro ekibi arazi çalışması yaparken mahalleden seçilen bu bilirkişiler de sahada görev alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Akalan"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Celepköy"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Dağyenice"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Elbasan"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Hallaçlı"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Kabakça"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Kaleiçi"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Kestanelik"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Kızılcaali"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Oklalı"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Ormanlı"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Yalıköy"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Yaylacık"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Yazlık"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Çanakça"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Çiftlikköy"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Örcünlü"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

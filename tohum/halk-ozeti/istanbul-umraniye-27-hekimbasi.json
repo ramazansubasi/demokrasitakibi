@@ -1,0 +1,567 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:6ab09e70fb7f",
+   "ozet": "Ümraniye'de Elmalıkent, Kazım Karabekir, İnkılap ve Atatürk mahallelerinin bir kısmını kapsayan imar planına, okul, sağlık tesisi, spor alanı, ibadet yeri gibi kamu hizmet alanlarındaki binalar için \"Bu alanlarda Yençok=6 kattır\" notu eklendi. Önceki planda bu alanlar için bir yükseklik sınırı unutulmuştu; teklif ilçeden geldiği şekliyle Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu mahallelerde yapılacak okul, sağlık ocağı, cami ve benzeri kamu binaları en fazla 6 kat olabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Elmalıkent"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Kazım Karabekir"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:24aa09035f1a",
+   "ozet": "Hekimbaşı Mahallesi'nde 2299 ada 9 parseldeki 113.806 m² alana yapılacak Ümraniye Spor Köyü Futbol Akademisi Projesi için Belediye Başkanı'na yetki verildi; başkan projenin işlerini yaptırabilecek, bir bağışçının yapacağı şartlı bağışı kabul edebilecek ve alanın kullanımı ile işletilmesi için iş birliği protokolü imzalayabilecek. Karar oyçokluğuyla alındı. Alanda önce katı atık ve dolgu malzemesi kaldırılıp zemin iyileştirilecek, ardından futbol akademisi, altyapı ve idari tesisler, zemin altı depo alanları ve profesyonel futbol sahaları yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Hekimbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:b04cf335fd9f",
+   "ozet": "Hekimbaşı Mahallesi'nde TEM Bağlantı Yolu ve kavşakların yapımı için Karayolları Genel Müdürlüğü ile belediye arasında protokol imzalanmasına Belediye Başkanı yetkili kılındı; yapım işi ve masraflar Karayolları Genel Müdürlüğü'ne, uygulama projelerinin hazırlanması belediyeye ait olacak. Karar oybirliğiyle alındı. Protokol imzalandıktan sonra Hekimbaşı'nda TEM bağlantısını sağlayacak yol ve kavşak çalışmalarının önü açılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Hekimbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b3ba008ad478",
+   "ozet": "Ümraniye Elmalıkent Mahallesi'ndeki 4335,54 m² büyüklüğündeki, Maliye Hazinesi'ne ait 210 ada 1 parselin imar planında Kültürel Tesis Alanı olan kısmı iptal edilerek Sağlık Tesis Alanı'na alındı; burada en çok 5 katlı bir kamu sağlık tesisi yapılabilecek. Değişiklik, Sağlık Bakanlığı'nın Aşağı Dudullu Mahallesi'nde ihtiyaç duyduğu Aile Sağlığı Merkezi için yeni yer bulma talebi üzerine hazırlandı ve İmar ve Bayındırlık ile Sağlık ve Salgın Hastalıklar komisyonlarının raporu oybirliğiyle kabul edildi. Bu parselde kültür tesisi yerine sağlık tesisi kurulabilecek; parseli kullananların yaptığı itiraz ise henüz karara bağlanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Elmalıkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:019ff1dfbac3",
+   "ozet": "Ümraniye'nin Elmalıkent Mahallesi'ndeki Maliye Hazinesi'ne ait 4335,54 m² büyüklüğündeki 210 ada 1 parselin tamamının Sağlık Tesis Alanı'na alındığı plan değişikliğine yapılan itiraz reddedildi. Plan değişikliği İl Sağlık Müdürlüğü'nün talebiyle kamu yararı için hazırlandığından itiraz kabul edilmedi ve karar oybirliğiyle alındı. Huzur Sokağı mevkiindeki bu parselde en çok 5 katlı bir kamu sağlık tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Elmalıkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dbda1418bca2",
+   "ozet": "Ümraniye'nin Elmalıkent Mahallesi'ndeki 202 ada 29 parselde, konut alanında kalan 59 m²'lik bölüm AYEDAŞ'ın talebiyle Trafo Alanı'na alındı. Büyükşehir Belediye Meclisi kararı oybirliğiyle verdi. Parselde 4 konut bloğu bulunuyor ve trafo şu an boş olan bu bölüme kurulacak; artan elektrik ihtiyacı için yapılan bu değişiklikle mahallenin elektrik altyapısı güçlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Elmalıkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:3b888a5a9a6a",
+   "ozet": "Belediye ekiplerinin çekiciyle kaldırıp Hekimbaşı Mahallesi Semerkant Sokağı'ndaki hurda araç otoparkına götürdüğü araçların sahiplerinden ücret alınacak: günlük otopark ücreti otomobil için 85 TL, minibüs ve kamyonet için 100 TL; çekici ücreti 10 kilometreye kadar 600 TL, 20 kilometreye kadar 800 TL. Karar oybirliğiyle alındı. Aracını sokakta hurda ya da terk edilmiş halde bırakırsan, çekilen aracı geri alırken bu ücretleri ödemen gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Hekimbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:843ca0dc7453",
+   "ozet": "Hekimbaşı Mahallesi'ndeki tarihi Hekimbaşı Av Köşkü'nün restorasyonunun 2. etap tamamlama inşaatı için İstanbul Valiliği Yatırım İzleme ve Koordinasyon Başkanlığı'ndan ödenek istenmesine ve bu iş için Belediye Başkanı'na yetki verilmesine karar verildi. Para, emlak vergisinin %10'u oranında toplanan kültür varlıklarını koruma katkı payından sağlanacak ve karar oyçokluğuyla alındı. Ödenek gelirse köşkün tarihi dokusu korunarak yenilenmesi sürecek, mahallelinin yapması gereken bir şey yok.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Hekimbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:d9de7bf48cd0",
+   "ozet": "Hekimbaşı Mahallesi'ndeki Ümraniye Şehir Ormanı mesire yerinin 27,40 hektarlık alanı içindeki 7,70 hektarlık bölüm ile 187 ada 1 parseldeki Hekimbaşı Spor Tesisleri'nin, belediyenin uygun göreceği bir projeye göre tasarlanıp işletilmesi için 31.12.2045 tarihine kadar kiraya verilmesi ya da üzerinde sınırlı hak kurulması için Encümene ve Belediye Başkanı'na yetki verildi. Karar oyçokluğuyla alındı. Hekimbaşı Spor Tesisleri'ni ve bu mesire alanını kullananlar için tesis ileride kiracı ya da hak sahibi bir işletmeci tarafından işletilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Hekimbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0d8d4a75abb7",
+   "ozet": "Ümraniye'de Aşağı Dudullu Mahallesi'nde Özenir Sokağı ile Müze Sokağı arasındaki isimsiz yola \"Boşnak Sokağı\" adı verildi; Atatürk Mahallesi'nde Kırgülü Sokağı, Koca Sinan Sokağı'ndan başlayıp Çalıbaba Sokağı'nda bitecek şekilde yeniden düzenlendi ve bu düzenlemeyle adsız kalan yola \"Ahlat Sokağı\" adı verildi. Hekimbaşı Mahallesi'nde imar planlarında yol olarak görünmeyen İskenderpaşa Sokağı, Şeyh Edebali Sokağı ve Cevval Çıkmazı Sokağı adları iptal edildi; karar oybirliğiyle alındı. Bu sokaklarda oturuyorsan adres bilgilerin yeni adlara ve düzenlemeye göre güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Aşağı Dudullu"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Hekimbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:1f5cf40f11d9",
+   "ozet": "Aşağı Dudullu Mahallesi'nde Özenir Sokak'tan başlayıp Müze Sokak'ta biten isimsiz yola Boşnak Sokağı, Atatürk Mahallesi'nde Kırgülü Sokağı'nın kopuk kalan parçasına Ahlat Sokağı adı verildi; Kırgülü Sokağı artık Koca Sinan Sokak'tan başlayıp Çalıbaba Sokak'ta bitecek. Hekimbaşı Mahallesi'nde Rezerv Yapı Alanı'nda kalan İskenderpaşa Sokağı, Şeyh Edebali Sokağı ve Cevval Çıkmazı Sokağı imar adası içinde kaldığı için iptal edildi ve karar oybirliğiyle alındı. Bu sokaklarda oturanların adres bilgileri yeni adlara ve değişen sokak sınırlarına göre güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Aşağı Dudullu"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Hekimbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:97f43a955a6f",
+   "ozet": "İnkılap Mahallesi'nde 2 katlı kafe-restoranın bulunduğu, belediyeye ait 2991 m²'lik 1832 ada 9 parselin 2000 m²'si E:1.50 ve en çok 25 katlı Yönetim+İş Merkezi'ne, 991 m²'si Park Alanı'na alındı; karşılığında Hüseyin Kaplan Parkı'nın bulunduğu 2079 adadaki park ve otopark alanının yaklaşık 2000 m²'lik kısmı, en çok 2 katlı Sosyal Tesis Alanı yapıldı. Planlama Müdürlüğü değişikliğin yapı ve trafik yoğunluğunu artıracağını belirtse de karar, CHP ve İYİ Parti grubunun karşı oyuna rağmen oyçokluğuyla kabul edildi. Kafe-restoranın yerine 25 kata kadar iş merkezi yapılabilecek, Hüseyin Kaplan Parkı'nın bir bölümünde ise yalnızca kamunun kullanacağı bir sosyal tesis kurulabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:798a64f7e411",
+   "ozet": "Ümraniye'de Elmalıkent, Kazım Karabekir, İnkılap ve Atatürk mahallelerinin bir kısmını kapsayan imar planında binaların oturabileceği taban alanı büyütüldü: konut alanlarında TAKS 0.30'dan 0.40'a, ticaret+konut alanlarında 0.40'tan 0.50'ye çıktı. Değişiklik kentsel dönüşümde parsellerin inşaat hakkının tamamen kullanılabilmesi için yapıldı, toplam inşaat hakkı ve nüfus yoğunluğu artmıyor; karar oybirliğiyle alındı. Bu bölgede binasını yenileyenler daha geniş tabanlı bina yapabilecek, ancak otoparkı kendi parselinde karşılamak zorunda olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Elmalıkent"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Kazım Karabekir"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9c700f06a78a",
+   "ozet": "Ümraniye İnkılap Mahallesi'nde dini tesis alanında kalan ve üzerinde konutlar bulunan 2100 ada 12 parselin bu kısmı ikiz nizam 3 kat, 13 parselin bir kısmı kitle nizam 3 kat yapılaşmayla Konut Alanı'na alındı; İlim Sarayı Camii ile İlçe Müftülüğü binalarının bulunduğu 8 ve 9 parsellerde bu konutlara bakan taraftaki bina çekme mesafesi 5 metre olarak düzenlendi. İmar ve Bayındırlık Komisyonu raporu oybirliğiyle kabul edildi. Bu parsellerdeki konut sahiplerinin yerleri artık plan üzerinde de konut olarak görünecek, cami ve müftülük alanı ise yerinde kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:18f104ea5a6b",
+   "ozet": "İnkılap Mahallesi 2100 ada 12 ve 13 parsellerin bir kısmı dini tesis alanından çıkarılıp 3 katlı konut alanına alındı; 13 parselde belediyenin daha önce kamulaştırdığı ve Hafız Mustafa Can Kur'an Kursu'nun kullandığı 85,65 m²'lik kısım dini tesis alanında kaldı. İlim Sarayı Cami, İlçe Müftülük binası ve Kuran Kursu'nun bulunduğu alanda binaların yola ve komşu parsellere ne kadar yaklaşabileceği yeniden belirlendi. Karar oyçokluğuyla alındı; bu parsellerde jeolojik inceleme yapılmadan ve Ümraniye-Ataşehir-Göztepe metro hattı için görüş alınmadan inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bc9b51eb4e72",
+   "ozet": "İnkılap Mahallesi'nde Ümraniye İlim Sarayı Camii ile İlçe Müftülüğü yapılarının bulunduğu 2100 ada 9 parselin bir kısmı İlköğretim Tesis Alanı'ndan Dini Tesis Alanı'na alındı; üzerinde konut yapıları bulunan özel mülkiyetteki 12 ve 13 parseller ise İlköğretim Tesis Alanı'ndan 280 ki/ha yoğunluklu Meskun Konut Alanı'na alındı. İmar ve Bayındırlık Komisyonu raporu Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Cami alanı planda resmileşirken 12 ve 13 parseldeki konutlar okul alanından çıkıyor; raylı sistem hattına yakın bu parsellerde Anadolu Yakası Raylı Sistem Müdürlüğü'nün görüşü alınmadan inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7a4375a1fed6",
+   "ozet": "Ümraniye İnkılap Mahallesi'nde 2100 ada 8-9-12-13 parseller ile bir kısım kadastral alana ilişkin 1/5000 ölçekli plan değişikliği teklifi karara bağlanmadı; teklif, 9 parselin ilköğretim alanından Dini Tesis Alanı'na, özel mülkiyetteki 12 ve 13 parsellerin ise 280 ki/ha yoğunluklu konut alanına alınmasını öngörüyordu. Milli Eğitim Bakanlığı'nın görüşü 12 ve 13 parselleri kapsamadığı için teklif, bakanlığın tüm teklife ilişkin görüşü alındıktan sonra yeniden değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi ve karar oybirliğiyle alındı. Şimdilik bu parsellerin planında bir değişiklik yok.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:22fdcb6ed196",
+   "ozet": "Hekimbaşı Mahallesi'nde Küçüksu Caddesi No: 275/1'deki Hekimbaşı Spor Tesisleri'nin 10 yıllığına kiraya verilmesi için ihaleye çıkılmasına karar verildi ve ihale yetkisi Belediye Başkanlığı ile Belediye Encümeni'ne verildi. Karar oybirliğiyle alındı. Spor tesisleri ihaleyi kazanan kiracı tarafından 10 yıl boyunca işletilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Hekimbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9191ad386207",
+   "ozet": "İnkılap Mahallesi'nde Ordu Caddesi No: 24 adresindeki 2112 ada 3 parselde, parsel içinde yanlış yere kaydırılarak kurulan binanın plana 3 katlı kitle olarak işlenmesi teklifi, imar adasındaki plan bütünlüğünü bozacağı ve emsal oluşturacağı gerekçesiyle reddedildi. Karar oybirliğiyle alındı. Parselde ikiz nizam 3 kat ve 3 metre bahçe mesafeli Ticaret+Konut Alanı kuralları aynen geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e8282cf86cab",
+   "ozet": "Ümraniye'de Hekimbaşı, Kazım Karabekir ve İnkılap mahallelerini kapsayan yaklaşık 750 ha alan için 1/5000 ölçekli yeni nazım imar planı (plan revizyonu) kabul edildi; gerekçe olarak 28.01.2002 tarihli planın güncelliğini yitirmesi, çarpık yapılaşma, deprem riski ve kentsel dönüşüm ihtiyacı gösterildi. Karar oybirliğiyle alındı. Bu üç mahallede yapılaşma kuralları yeni plana göre belirlenecek; plan, bölgedeki 2/B hak sahiplerini ve kentsel dönüşümü doğrudan ilgilendiriyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Hekimbaşı"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Kazım Karabekir"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:01e3886ce77e",
+   "ozet": "Ümraniye İnkılap Mahallesi'nde akaryakıt istasyonu ve ticaret binasının bulunduğu 883 ada 18 ve 19 parsellerin Ticaret Alanı'na alınıp 20 kata kadar yapılaşma ve otel kullanımı getiren nazım imar planı değişikliği teklifi reddedildi. Teklif sahibi şirket teklifini geri çekti, komisyon da değişikliği plan ilkelerine aykırı buldu; karar oybirliğiyle alındı. Parsellerdeki mevcut plan kuralları geçerliliğini koruyor, bölgeye 20 katlı yapı ya da otel yapılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:8a647b2fb917",
+   "ozet": "Belediyenin 01.01.2013 - 31.12.2013 tarihleri arasında yaptığı, onardığı ve genişlettiği yollar için mülk sahiplerinden yol harcamalarına katılım payı alınmayacak. Fen İşleri Müdürlüğü'nün teklifi oybirliğiyle kabul edildi. Bu yolların kenarında mülkü olanlar bu yol çalışmaları için belediyeye ek bir ödeme yapmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:154c4339ad44",
+   "ozet": "Ümraniye'deki Hekimbaşı, Kazım Karabekir ve İnkılap mahallelerini kapsayan yaklaşık 800 hektarlık 28.01.2002 tarihli 1/5000 ölçekli Nazım İmar Planı'na, İmar Kanunu'nun 18. maddesine göre arsa düzenlemesi yapılacak alanın sınırı ve bununla ilgili plan notları eklendi. Yeni nota göre düzenleme ancak 1/1000 ölçekli uygulama planı onaylandıktan sonra yapılabilecek, etaplar arasındaki ortaklık payı farkı en fazla %5 olabilecek ve karar oybirliğiyle alındı. Bu bölgedeki 2/B arazilerinde hak sahibi olanların mülkiyet haklarından eşit yararlanması hedefleniyor; okul, park, yol gibi kamu alanları ise kamulaştırma parası ödenmeden kamuya geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Hekimbaşı"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Kazım Karabekir"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b22152dc9a5b",
+   "ozet": "Ümraniye İnkılap Mahallesi 47 pafta 15 ada 19 parselin Park Alanı'ndan çıkarılıp ikiz nizam 3 katlı (ön, arka ve yan bahçe 3 m çekme mesafeli) Konut Alanı'na alınması teklifi kabul edilmedi; mevcut plan korundu. Gerekçe olarak teklifin yeşil alanı azalttığı, plan bütünlüğünü bozduğu ve bina ile nüfus yoğunluğunu artırdığı belirtildi, karar oybirliğiyle alındı. Hazineye ait bu parsel, üzerinde yaklaşık 30 yıllık binalar bulunsa da imar planında park alanı olarak kalmaya devam ediyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c2e90144db7c",
+   "ozet": "İnkılap Mahallesi'nde 2092 ada 1 parsel Akaryakıt İstasyonu Alanı'na alındı, 883 ada 13 parselin aynı büyüklükteki kısmı Ticaret+Konut Alanı'na çevrildi; böylece akaryakıt istasyonu kuzeydoğuya kaydırıldı ve 883 ada 8, 9, 10, 11, 13 parseller ile 2092 ada 1 parselde ada kenarlarından 5.00m, yan parsellerden 3.00m çekme mesafesi getirildi. Bu parsellere otel yapılmasının önünü açan 8 ve 9 nolu plan notları iptal edilerek teklif değiştirilmiş haliyle, CHP Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Küçüksu Caddesi çevresindeki bu parsellerde yapılacak yeni binalarda daire büyüklüğüne göre 1 ile 3 arası otopark yeri ayrılması gerekecek ve yerde otel yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:46c1f5a5b408",
+   "ozet": "Ümraniye'de Elmalıkent, Kazım Karabekir, İnkılap ve Atatürk mahallelerinin bir kısmını kapsayan imar planının 1.1 ve 1.2 numaralı plan notlarındaki \"tevhid edilmeksizin\" (birleştirilmeden) ifadesi kaldırıldı; böylece birleştirilmiş ama 1500 m²'nin altında kalan parseller de konut alanlarında TAKS:0.30 Hmax:45.50 m, konut+ticaret alanlarında TAKS:0.40 H:45.50 m yapılaşma hakkından yararlanabilecek. Ümraniye Belediyesi'nin oturulan katlarda yangın merdiveni dışında hiçbir alanın hesaptan düşülmemesi önerisi kabul edilmedi, bu konuda yürürlükteki plan aynen korundu ve karar oybirliğiyle alındı. Bu mahallelerde parselini komşu parselle birleştirmiş olan mülk sahipleri, yürürlükteki planda tanınan toplam inşaat alanını aşmamak şartıyla bu yapılaşma koşullarıyla bina yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Elmalıkent"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Kazım Karabekir"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:971a2790c13c",
+   "ozet": "Ümraniye İnkılap Mahallesi'nde 2092 ada 1 parsel ile 883 ada 8-9-10-11 ve 13 parsellere ilişkin 16/05/2012 onaylı 1/5000 ölçekli nazım imar planına yapılan itiraz reddedildi; parsel sahibi şirketin bölgeyi tümüyle Konut + Ticaret Alanı yapma, ikiz nizam 4 kat yapılaşma ve otel yapılabilmesine izin verme talepleri kabul edilmedi. Karar oybirliğiyle alındı. Plan olduğu gibi kalıyor: 2092 ada 1 parselde akaryakıt istasyonu, 883 ada 13 parselde kısmen ticaret+konut kısmen akaryakıt istasyonu alanı geçerli, 883 ada 8-9-10-11 parsellerde ise mevcut konut kullanımı sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0cb273b85fce",
+   "ozet": "Ümraniye İnkılap Mahallesi'nde 2092 ada 1 parsel ile 883 ada 8-9-10-11 ve 13 parsellere ait 1/5000 ölçekli nazım imar planı değişikliğine yapılan itiraz incelendi; 2092 ada 1 parsel akaryakıt istasyonu alanına alındı, 883 ada 8-9-10-11 parsellerin mevcut kullanım ve yapılaşma şartları korundu, 883 ada 13 parsel ise kısmen ticaret+konut alanı, kısmen akaryakıt istasyonu alanı olarak düzenlendi. Akaryakıt istasyonu alanında yapılaşma TAKS:0,15 KAKS:0,30 ve 2 kat olarak belirlendi ve 1/1000 ölçekli plan yapılmadan uygulama yapılamayacağı nota eklendi. Karar oyçokluğuyla alındı; bu parsellerde inşaat için önce 1/1000 ölçekli planın hazırlanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5ee190907348",
+   "ozet": "Ümraniye İnkılap Mahallesi'ndeki 2065 ada 18 parselde bulunan 838 m²'lik Belediye Hizmet Alanı kaldırılarak ikiz nizam 3 katlı (ön, arka ve yan bahçe 3m) Konut Alanı'na alındı. Şehir Planlama Müdürlüğü bu değişikliğin sosyal donatı alanını azalttığı ve üst plana aykırı olduğu görüşünü bildirse de komisyon raporu meclisçe oyçokluğuyla kabul edildi. Bu parselde belediye hizmet binası yerine 3 katlı konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:059c021f9e61",
+   "ozet": "Ümraniye'de Elmalıkent, Kazım Karabekir, İnkılap ve Atatürk mahallelerinin bir kısmını kapsayan imar planına İnkılap Mahallesi'ndeki parsel sahiplerinin yaptığı itiraz üzerine, minimum parsel büyüklüğünü 300 m² olarak koruyan kural kaldırılmadı; ancak komşu parsellerde yapı olduğu için birleşme imkânı olmayan parsellerde bu şart aranmayacak şekilde yeniden yazıldı. Ayrıca birleştirilmeden yapılaşan parsellerde konut alanında TAKS:0.30, ticaret+konut alanında TAKS:0.40 ve en fazla 45.50m yükseklik verildi; en az iki parsel birleşip 1.500m2 ve üzerinde parsel oluşursa inşaat alanı %20 artırılacak. Karar oybirliğiyle alındı; bu mahallelerde arsası olanlar yeni yapılaşma kurallarına göre bina yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Elmalıkent"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Kazım Karabekir"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3459eaab7845",
+   "ozet": "İnkılap Mahallesi'nde 47 pafta, 15 ada, 19 parseldeki yaklaşık 4100 m²'lik Park Alanı'nın kaldırılıp ikiz nizam 3 katlı Konut Alanı'na alınması için yapılan itiraz kabul edilmedi; parselin Maliye Hazinesi'ne ait olduğu ve yerine eşdeğer park alanı ayrılmadığı belirtildi. Karar oybirliğiyle alındı. Bu parsel yürürlükteki planda olduğu gibi park alanı olarak kalıyor, buraya konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7c4493b57c65",
+   "ozet": "İnkılap Mahallesi'nde imar planında yapılaşma koşulları yanlışlıkla boş bırakılan 2065, 2071, 2081, 2082 ve 2083 adalara, çevredeki adalar gibi ikiz düzende 3 kat ve 3 metre bahçe mesafesi anlamına gelen \"3/3/İ-3/3\" koşulu eklendi. Büyükşehir imar dairesi bunun üst plandaki yoğunluğu aştığını belirtse de komisyon raporu oybirliğiyle kabul edildi. Bu adalarda arsası olanlar artık 3 katlı ikiz düzende bina yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:951214bcc87a",
+   "ozet": "İnkılap Mahallesi'ndeki 2136 ada 10 parselde yaklaşık 4050 m² olan İlköğretim Tesis Alanı'nın 3300 m²'ye düşürülüp kalan kısmın konut alanına alınması ve 2134 ada 16 parsel ile 2136 ada 10 parseldeki 20 metrelik yolun genişliğine yapılan itiraz, üst ölçekli Nazım İmar Planı'na aykırı olduğu ve okul alanını küçülttüğü gerekçesiyle kabul edilmedi. Karar oybirliğiyle alındı. Bu parsellerde okul alanı ve yol, yürürlükteki planda olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f32b44aa48cc",
+   "ozet": "İnkılap Mahallesi'nde 47 pafta, 15 ada, 64 parsel ile 63 parsel arasındaki alan, yapılan itiraz üzerine imar planında \"Park Alanı\"ndan \"Park Alanı+Yer altı Otoparkı\"na alındı. Ümraniye Belediye Meclisi'nin önerdiği bu değişiklik, Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu alanın üstü park olarak kalacak, altına bölgenin otopark ihtiyacı için yer altı otoparkı yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:f98c3a6a815e",
+   "ozet": "Zabıta Müdürlüğü'nün 15/11/2011 tarihli zabıta personelinin sabit tutarlı fazla mesai ücretine ilişkin teklifi meclise geldi; bu kararın ayrıntıları (tutar, süre, oylama sonucu) elimizdeki metnin kısaltılan bölümünde kaldığı için özete taşınamadı. Karar belediyenin zabıta personelinin çalışma ücretleriyle ilgili bir iç düzenlemedir. Mahalle sakinlerinin yapması gereken bir şey yok.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:cba0b4075d22",
+   "ozet": "Ümraniye'de 2092 ada 1 parsel ile 883 ada 8, 9, 10, 11 ve 13 parsellere ilişkin, 16.05.2011 tarihinde onaylanan ve 2092 ada 1 parseli akaryakıt istasyonu alanına alan 1/5000 ölçekli plan değişikliğine yapılan itiraz karara bağlanmadı. İtirazda istasyon alanının 1500 m² olarak kaydırılması ve kalan kısmın Ticaret+Hizmet Alanı'na alınması isteniyordu; meclis, Ümraniye Belediye Başkanlığı'nın görüşü alındıktan sonra değerlendirilmek üzere dosyayı Planlama Müdürlüğü'ne geri gönderdi ve karar oybirliğiyle alındı. Şimdilik Küçük Su Caddesi'ndeki bu parsellerde planda bir değişiklik olmuyor, itiraz daha sonra yeniden görüşülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8b64963d0e2f",
+   "ozet": "Ümraniye'de Elmalıkent, Kazım Karabekir, İnkılap ve Atatürk mahallelerinin bir kısmını kapsayan 1/1000 ölçekli uygulama imar planı, komisyonun değişiklikleriyle kabul edildi: 2100 ada 12 parsel dini tesis alanına, 2136 ada 5 parsel ilköğretim tesisi alanına alındı; 1500 m2'den küçük konut ve ticaret+konut parsellerinde, yürürlükteki planın inşaat alanı aşılmamak şartıyla TAKS:0.30 ve yükseklik serbest uygulaması yapılabilecek, konut ve ticaret+konut alanlarında 1.20 m fazla çıkma yapılamayacak. Plan notlarındaki madde numarasındaki yazım hatası \"14 üncü madde\" olarak düzeltildi ve karar oybirliğiyle alındı. Bu mahallelerde planın onayından önce ruhsat alıp inşaata başlayanların ruhsatı, süre uzatılmaması şartıyla yasal süresi içinde geçerli kalacak; yeni yapılar bu plana göre yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Elmalıkent"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Kazım Karabekir"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1e40da0f8875",
+   "ozet": "Ümraniye'de Elmalıkent, Kazım Karabekir, İnkılap ve Atatürk mahallelerinin bir kısmını kapsayan 76 hektarlık bölgenin 1/1000 ölçekli uygulama imar planı, komisyonun değişiklikleriyle kabul edildi: 2100 ada 12 parsel dini tesis alanına, 2136 ada 5 parsel ilköğretim tesisi alanına alındı, konut alanlarında ikiz nizam 3 kat yapılaşma esas alındı, Küçüksu Caddesi, Adem Yavuz Caddesi ve Atatürk Caddesi boyu ticaret+konut alanı oldu. Plan notlarına göre 1500 m²'den küçük parsellerde yürürlükteki plandaki inşaat alanı aşılmamak şartıyla TAKS:0.30 ve yükseklik serbest uygulanabilecek, bu planın onayından önce ruhsat alıp inşaata başlayanların ruhsatı süre uzatılmaması kaydıyla yasal süresi içinde geçerli olacak. Karar oybirliğiyle alındı; bu bölgede ev ya da arsa sahibiysen yapılaşma hakların yeni plana göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Elmalıkent"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Kazım Karabekir"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dbdf125c7999",
+   "ozet": "Ümraniye'de 2092 ada 1 parsel, TAKS=0.15, KAKS=0,30 yapılaşma şartlarıyla akaryakıt satış ve servis istasyonu alanına alındı; 883 ada 8, 9, 10 ve 11 parsellerin konut alanından Ticaret+Konut+Hizmet Alanı'na alınması ve teklif edilen plan notları ise kabul edilmedi, bu parseller ile 13 parsel mevcut plandaki kullanım ve yapılaşma şartlarını koruyor. Karar oybirliğiyle alındı. Küçük Su Caddesi'ndeki mevcut akaryakıt istasyonunun yanındaki 2092 ada 1 parsel istasyon alanına katılabilecek, çevredeki konut parsellerinde ise yapılaşma artmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:3cb9e8228646",
+   "ozet": "Elmalıkent, Kazım Karabekir, İnkılap ve Atatürk mahallelerinin bir kısmını kapsayan 76.42 hektarlık alan için yeni 1/1000 ölçekli uygulama imar planı kabul edildi; konut alanlarında yapılaşma ikiz nizam 3 kat olacak, en az iki parsel birleştirilip 1500 m² parsel oluşturulursa ya da yapı adasının tamamı tek parsel yapılırsa inşaat alanı 1.20 ile çarpılarak kat yüksekliği serbest bırakılacak. Küçüksu Caddesi, Adem Yavuz Caddesi ve Atatürk Caddesi boyu ticaret + konut alanı oldu, park alanı 5.48 hektara çıkarıldı ve karar oyçokluğuyla alındı. Bu mahallelerde ev ya da arsa sahibiysen yeni yapılaşma bu plana göre olacak; birleştirme yapılamayan parsellerde en küçük parsel 300 m² olmalı, eski plana göre alınmış ruhsatlar ise yasal süresi içinde geçerli.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Elmalıkent"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Kazım Karabekir"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-umraniye:54f325effa26",
+   "ozet": "Çakmak Mahallesi 27 pafta 338 ada 1-2-3 parseller mahkeme kararıyla plansız kalınca park alanı ve kısmen yol olarak planlandı; Yukarı Dudullu Mahallesi 20 pafta 13860 parsel en fazla 2,80 emsalle yalnızca otel yapılabilecek alana alındı. İnkılap Mahallesi 47 pafta 15 ada 37 parsel ise yoğunluğu 700 kişi/Ha olacak şekilde 1,75 emsalli konut, yeşil alan ve yol olarak planlandı ve üç karar da oy çokluğuyla alındı. Çakmak'taki parsellere park, Yukarı Dudullu'daki parsele otel, İnkılap'taki parsele ise yol ve yeşil alan kamuya bedelsiz bırakıldıktan sonra konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Çakmak"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "İnkılap"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

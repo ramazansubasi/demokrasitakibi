@@ -1,0 +1,526 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:afc3f1becba0",
+   "ozet": "Eyüpsultan Yeşilpınar Mahallesi'nde Çiçeksuyu Caddesi üzerindeki 199 ada 15, 16 parseller ile 201 ada 11, 13 parsellerde konut alanı korunarak bina yerleri plan üzerinde belirlendi ve 4 kat yapılaşma hakkı tanındı; 201 ada 13 parselin bitişiğindeki yaklaşık 150 m² sahipsiz alan Park Alanı yapıldı ve yol sınırı mevcut yola göre yeniden çizildi. Teklif, fiili duruma uygun yol düzenlemesi olduğu gerekçesiyle Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu parsellere ileride bina yapıldığında Çiçeksuyu Caddesi bugünkü genişliğini koruyacak.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:da1a729fa85a",
+   "ozet": "Yeşilpınar Mahallesi'nde Çiçeksuyu Caddesi'nin Volkan ve İmbat sokaklarıyla kesiştiği kısım, mevcut yapılar ve kullanım dikkate alınarak imar planında 15 metrelik yol olarak genişletildi. Karar oybirliğiyle alındı. Plan değişikliği yürürlüğe girmek için onaya gidecek; caddenin bu kısmında oturanlar ve mülk sahipleri yol genişlemesinden etkilenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:d4932f46ed57",
+   "ozet": "Yeşilpınar Mahallesi'nde 200 ada 12 parselin yanında, Alibeyköy Uygulama İmar Planı'nda park alanında kalan yere Yeşilpınar Çocuk Etkinlik Merkezi binası yapılacak; binayı Seba İnşaat A.Ş. ücretsiz yapıp belediyeye bağışlayacak. Karar oybirliğiyle alındı ve işlemleri yürütme yetkisi Belediye Başkanı'na verildi. Mahalledeki çocuklar için belediyeye bir kuruş maliyeti olmadan yeni bir etkinlik merkezi kazandırılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:148c379bf01a",
+   "ozet": "Eyüpsultan'daki Yeşilpınar (Alibeyköy) Mahallesi 638 ada 7 parseldeki Yağlıdere Parkı, İETT manevra alanı olarak kullanılan kuzey kısmı hariç, park olarak kullanılmak üzere Eyüpsultan Belediyesi'ne 5 yıl süreyle bedelsiz verildi. Karar oybirliğiyle alındı. Parkın, içindeki tuvalet ve abdesthane, Yağlıdere Sosyal Tesisi ve halı sahanın bakımını artık Eyüpsultan Belediyesi yapacak; park aynı şekilde kullanılmaya devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:061203ef2a77",
+   "ozet": "Eyüpsultan Yeşilpınar Mahallesi'nde 190 ada içinde bugün Sevgi Sokak ve 1. Çetin Sokak olarak kullanılan 10 m genişliğindeki yolun güzergâhını değiştirip iptal edilen yol üzerine yeni bina bloğu öneren imar planı değişikliği teklifi, yeniden değerlendirilmek üzere Eyüpsultan Belediyesi'ne geri gönderildi. Büyükşehir planlama birimi teklifin yeni yeşil alan ya da hizmet alanı ayırmadan yalnızca inşaat alanını artırdığını ve parsel sahiplerinin onayının bulunmadığını belirtmişti; karar oybirliğiyle alındı. Şimdilik bu sokaklarda ve 190 adadaki parsellerde hiçbir değişiklik yok, mevcut plan geçerliliğini koruyor.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:038f221d3772",
+   "ozet": "Yeşilpınar Mahallesi'nde Çiçeksuyu Caddesi üzerindeki Yeşilpınar Bölge Parkı içindeki 9 adet bağımsız bölüm ile oyun parkı alanının 10 yıl süreyle kiraya verilmesi kabul edildi. Karar oybirliğiyle alındı. Parktaki bu bölümler ve oyun parkı alanı 10 yıl boyunca kiracı tarafından işletilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:609cec9707cb",
+   "ozet": "Akşemsettin, Çırçır, Karadolap ve Yeşilpınar mahallelerinde, etrafı parkla çevrili ve yola cephesi olmayan saçak parsellerin birleştirilip yeniden yapılmasıyla oluşan yeşil alanların altına müteahhit tarafından belediye adına yer altı otoparkı yapılması için belediye ile müteahhit arasında imzalanacak protokolde Belediye Başkanına yetki verildi. Bu otoparkları parsel sahipleri belirlenecek süre boyunca ücretsiz, süre bitince de bedelini ödeyerek kullanacak ve karar oybirliğiyle alındı. Depreme dayanıksız eski kooperatif sitelerinde oturuyorsan, yenilenen binanın otoparkı parselde yapılamazsa yeşil alanın altındaki bu otoparkı kullanabileceksin.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Akşemsettin"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Karadolap"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Çırçır"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:23227d38af1e",
+   "ozet": "Yeşilpınar Mahallesi 190 ada içinden geçen Çetin Sokak'ın 131 ve 132 parseller arasındaki kısmı için yeni imar planı değişikliği kabul edildi: daha önce 06.07.2023 tarih ve 2023/99 sayılı kararla çıkmaz sokak yapılıp park alanına alınan yolun, ana caddeye bağlanması uygun görüldü ve eski karar iptal edildi. Karar oybirliğiyle alındı. Çetin Sokak çıkmaz sokak olmayacak, ana caddeye bağlanacak; plan yürürlüğe girmeden önce İstanbul Büyükşehir Belediyesi'ne gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3340580c11c9",
+   "ozet": "Eyüpsultan'ın Yeşilpınar Mahallesi'nde belediyenin zemin altı otopark projesine elektrik sağlamak için 222 ada 4 ve 5 parseldeki 387,35 m²'lik alan, trafo merkezi yapılmak üzere 1 TL bedelle 25 yıllığına TEDAŞ Genel Müdürlüğü'ne kullanım hakkı olarak verildi. Karar oybirliğiyle alındı. Bu alana trafo kurulacak ve mahalledeki yeraltı otoparkının elektriği buradan karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:45d3232da32c",
+   "ozet": "Yeşilpınar Mahallesi 190 Ada'dan geçen Çetin Sokak'ın 131 ve 132 parseller arasında kalan kısmı Park Alanı'na alındı, yolun bu noktada çıkmaz sokak olarak bitmesi için dönüş alanı oluşturuldu. Uygulama imar planındaki bu değişiklik mecliste oybirliğiyle kabul edildi. Çetin Sokak'ın bu kısmından artık araçla geçilemeyecek, yerine park yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3d41b7fd29fc",
+   "ozet": "Eyüpsultan'ın Karadolap ve Yeşilpınar mahallelerinde Nilgün Sokağı'ndan başlayıp 742 ada 1 parselin önünden geçen ve 190 ada 98 parsel ile 194 ada 9 parsel arasında kalan isimsiz yola \"Muhtar Sami Demir Sokağı\" adı verildi. Karar CHP ve İYİ Parti gruplarının karşı oyuyla oyçokluğuyla alındı. Bu yol üzerindeki binalar artık bu sokak adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Karadolap"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:4dc6310f6dd9",
+   "ozet": "Yeşilpınar Mahallesi'nde Yeşilpınar Bölge Parkı'nın yanındaki 200 ada 4 parsel ve çevresindeki tescil dışı alan, sosyal kültürel tesis ve dini tesis alanından çıkarılarak Park Alanı'na alındı; 1/1000 ölçekli uygulama imar planı değişikliği kabul edildi, 1/5000 ölçekli plan değişikliği teklifi onay için İstanbul Büyükşehir Belediyesi'ne gönderilecek. Gerekçe olarak alanın yoğun ağaçlık olduğu ve parkın yürüme mesafesinde 8 adet dini tesis alanı bulunduğu belirtildi; karar oybirliğiyle alındı. Bugün otopark ve yeşil alan olarak kullanılan bu ağaçlık alana bina yapılmayacak, alan parkın parçası olarak kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:f00355ee4600",
+   "ozet": "Yeşilpınar Mahallesi'ndeki 500 ada 24 parselde belediyenin yapacağı 112 Acil Servis, Çocuk Evi, ESMEK ve ESADEM binasının 150,00 m² bodrum katı, 112 Acil Servis olarak kullanılmak üzere İl Sağlık Müdürlüğü'ne verildi; ortak kullanım protokolünü imzalamak için Belediye Başkanı'na yetki tanındı. Karar oybirliğiyle alındı. Bina tamamlandığında mahallede bir 112 Acil Servis noktası ile çocuk evi, ESMEK ve ESADEM hizmetleri aynı yerde sunulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:0370c8c6567b",
+   "ozet": "Yeşilpınar Mahallesi'nde 210 ada 1 parseldeki Fatih Sultan Mehmet İlkokulu ve Ortaokulu'nun bahçesinde kaba inşaatı biten ek binanın geri kalan işlerinin tamamlanması için Belediye Başkanı'na ilgili kurumlarla anlaşma imzalama yetkisi verildi. Karar oybirliğiyle alındı. Okulun ek binasının tamamlanması için yol açılmış oldu; bu okulda çocuğu okuyan aileler ileride ek binadan yararlanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:6d11a05e15a3",
+   "ozet": "Yeşilpınar Mahallesi'nde riskli alan ilan edilen 487 ada 12 parseldeki kentsel dönüşüm projesinde, hak sahiplerinin inşaat alanından yapılması planlanan %20'lik kesintinin yarısını Eyüpsultan Belediyesi'nin karşılaması için KİPTAŞ ile protokol imzalanması kabul edildi. Karar oybirliğiyle alındı. Bu parselde hak sahibiysen, kesintinin yarısı belediyece karşılanacağı için cebinden çıkacak pay azalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fdbc9d0b7a07",
+   "ozet": "Yeşilpınar Mahallesi'nde 487 ada 12 parsel üzerinden geçen ve imar planında yol olarak görünmeyen Kuşburnu Sokağı ile Pınar Camii Sokağı iptal edildi; Manzara Sokağı Gençlik Sokağı'nın sonundan Okutan Sokağı kesişimine kadar kısaltıldı, Çotanak Sokağı ise Okutan Sokağı kesişiminden başlayıp Muhtar Camii Sokağı'nda bitecek şekilde değiştirildi. Karar oybirliğiyle alındı. Bu sokaklarda oturanların adres bilgileri değişebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a2968ae825a9",
+   "ozet": "Eyüpsultan'da Akşemsettin, Çırçır, Karadolap ve Yeşilpınar mahallelerinde, etrafı parkla çevrili olup yola cephesi olmayan, 1980'li yıllarda kooperatifle yapılmış 5-6 katlı binaların bulunduğu \"saçak parseller\" için 19.03.2005 tarihli Alibeyköy imar planının notlarını değiştiren teklif, ilçeden geldiği şekliyle kabul edildi. Amaç, 1999 depreminden önce yapılan ve ömrünü tamamlamış bu binaların parseller birleştirilerek yenilenebilmesi ve birleştirilen parsellere tanınan inşaat alanı artışından yararlanabilmesi; karar oybirliğiyle alındı. Bu sitelerde oturuyorsan binanın kentsel dönüşümle yeniden yapılması önünde plan engeli kalkıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Akşemsettin"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Karadolap"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Çırçır"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fac44e6c555c",
+   "ozet": "Mithatpaşa Mahallesi'nde 331 ada 2 parsel ile 332 ada 14 ve 15 parseller arasındaki 7 metrelik yol kaldırılıp E:2,30 Hmax:12,50 yapılanma şartlı Konut Alanı'na alındı, buna karşılık 331 adanın kuzeyinde yaklaşık 534 m2 Açık Otopark Alanı ayrıldı. Komisyonun istediği değişikliklerle 5 ve 9 nolu plan notları iptal edildi ve Alibeyköy Yeşilpınar 500 ada 11 parsel komşuluğundaki alan için belediye ile müteahhit arasındaki protokol şartları yerine getirilmeden iskan belgesi verilmeyeceği notu eklendi. Karar CHP ve İYİ Parti Grubunun muhalefetiyle oyçokluğuyla alındı; parseller birleştirilerek riskli yapıların yıkılıp yeniden yapılmasının önü açılıyor, yapılaşma oranı artmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Mithatpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:7c942c76bfaf",
+   "ozet": "Alibeyköy'de Akşemsettin, Çırçır, Karadolap ve Yeşilpınar mahallelerinde 1980'li yıllarda kooperatif yöntemiyle yapılmış, etrafı parkla çevrili ve yola cephesi olmayan 5-6 katlı binaların yıkılıp yeniden yapılabilmesi için Alibeyköy Uygulama İmar Planı'nın notları değiştirildi. Bu sitelerde parseller birleştirilebilecek, artışlı inşaat alanı hakları kullanılabilecek, taban alanı oranı 0,80 olacak, bina ve otopark girişleri yeşil alandan verilebilecek ve otopark yeşil alanların altına yapılabilecek; karar oybirliğiyle alındı. Depreme dayanıksız eski kooperatif binalarında oturuyorsan, binan ilçe belediyesinin onaylayacağı yerleşim planına göre kentsel dönüşümle yenilenebilecek, gereken arazi değişimleri bedel alınmadan takasla yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Akşemsettin"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Karadolap"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Çırçır"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:45e1b2115c06",
+   "ozet": "Yeşilpınar Mahallesi'ndeki 231,06 m² büyüklüğündeki 199 ada 39 parselde İstanbul Büyükşehir Belediyesi'ne ait 195,22 m²'lik pay, 82.082,00 TL bedelle Eyüpsultan Belediyesi'ne devredilecek. Belediye bu payı daha sonra parselde yapısı bulunan tahsis sahibine gecekondu yasasına göre satacak ve karar oybirliğiyle alındı. Bu parseldeki yapının sahibi tapusunu alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ac97841020ce",
+   "ozet": "Yeşilpınar Mahallesi'nde Yeşilpınar Bölge Parkı içindeki 200 ada 1-2-3-4 parseller ve tescil dışı alan, parktan kısmen Sosyal Kültürel Tesis Alanı ile Dini Tesis Alanı'na (cami), kısmen Park Alanı'na alındı; plan, 13.07.2018 tarihli 1/5000 ölçekli plana uyacak şekilde değiştirilerek kabul edildi. Bu alanda bilgievi, gençlik merkezi, kültür merkezi, kreş, muhtarlık, sağlık birimi, aşevi, kütüphane, taziye evi ve cami gibi yapılar yapılabilecek; altına çevreye de hizmet edecek zemin altı katlı otopark ve haftanın belirli günlerinde kurulabilecek pazar alanı düzenlenebilecek. Karar CHP Grubunun muhalefetiyle oy çokluğuyla alındı ve parkın bir bölümü yapılaşmaya açılmış oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d86503ab2ec9",
+   "ozet": "Eyüpsultan'ın Yeşilpınar Mahallesi'ndeki Yeşilpınar Bölge Parkı içinde kalan 200 ada 1, 2, 3, 4 parseller ve çevresindeki tescil dışı alan için belediyenin istediği sosyal-kültürel tesis, dini tesis ve park alanı değişikliği değiştirilerek kabul edildi: park alanının 1.500 m²'yi geçmeyen kısmı İbadet Alanı (Cami) olacak. Karar, CHP Grubu karşı çıktığı için oyçokluğuyla alındı. Bölge parkının bu bölümüne cami yapılabilecek, parkın kalan kısmı park alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c0480ed98ef3",
+   "ozet": "Eyüp İlçesi Yeşilpınar Mahallesi'nde Yeşilpınar Bölge Parkı içinde kalan 200 ada 1, 2, 3 ve 4 parseller ile bir kısım tescil dışı alanın Park Alanı'ndan Dini Tesis Alanı'na alınarak cami ve külliye yapılması teklifi, plan ilke ve kararlarına aykırı bulunduğu için reddedildi. Komisyon raporu meclisde oybirliğiyle kabul edildi. Bu alan park olarak kalmaya devam ediyor, buraya cami ve külliye yapılmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0d0ccfb12a1b",
+   "ozet": "Eyüp ilçesindeki 09.05.2010 tarihli 1/1000 ölçekli Kemerburgaz Merkez Revizyon Uygulama İmar Planı'nda 9.50 metrelik bina yüksekliklerini 3 kata, 12.50 metrelik yükseklikleri 4 kata çevirme, bazı konut alanlarında 0.15/0.30 yapılanma koşulunu E=0.30 yapma ve B ile işaretli bitişik nizam konut alanlarında E:3.00 değerini kaldırma teklifi karara bağlanmadı. Teklif, ilgili koruma kurulu, İmar Müdürlüğü ve Şehir Planlama Müdürlüğü görüşleri alındıktan sonra yeniden değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi ve karar oybirliğiyle alındı. Şimdilik Kemerburgaz'daki bina yükseklikleri ve yapılaşma hakları değişmiyor, mevcut plan geçerliliğini koruyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:1718c8332e5e",
+   "ozet": "Maliye Hazinesi adına kayıtlı Alibeyköy (Yeşilpınar) Mahallesi 208 ada 7 parsel (336,00 m2), 8 parsel (179,00 m2) ve 9 parsel (291,00 m2), Göktürk Mahallesi 145 ada 3 parsel (143,15 m2) ile 139 ada 3 parsel (337,25 m2) ve Üçşehitler-İslambey Mahallesi 219 ada 103 parsel (88,00 m2) belediyeye devredilecek. Bunun için Milli Emlak Daire Başkanlığı ile yapılacak devir protokollerini imzalaması için Belediye Başkanına yetki verildi ve karar oybirliğiyle alındı. Bu arsalar devirden sonra belediyenin olacak ve belediye tarafından kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Alibeyköy"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "İslambey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:b5c342269752",
+   "ozet": "Belediyeye ait, Alibeyköy Mahallesi'nde (bugünkü Yeşilpınar Mahallesi) 247 pafta, 212 ada, 25 parseldeki 154,46 m²'lik konut alanı arsasının satılması için Belediye Encümeni'ne yetki verildi. Arsa için geçmişte gecekondu kanunu kapsamında bedelin bir kısmı ödenmiş ama hiç bina yapılmadığından hak sahipliğiyle satış yapılamıyor; arsa genel kurallara göre satılacak ve karar oy çokluğuyla alındı. Satıştan önce eski hak sahiplerine ve mirasçılarına bildirim yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Alibeyköy"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:56ea86f3505c",
+   "ozet": "Eyüp İlçesi Yeşilpınar Mahallesi'nde 454 ada 1 ve 2 parsellerin Sosyal Kültürel Tesis Alanı'na, 5 (eski 3) parselin Dini Tesis Alanı'na alındığı 28.01.2015 tarihli imar planı değişikliğine İstanbul Valiliği Halk Sağlığı Müdürlüğü'nün yaptığı itiraz reddedildi. Müdürlük, 1 parseldeki Eyüp 9 Nolu Aile Sağlığı Merkezi'nin hizmetinin sürmesini istemişti; meclis, planda bu alandaki sağlık biriminin İl Sağlık Müdürlüğü'ne verileceği hükmü bulunduğu için itirazı uygun bulmadı ve karar CHP Grubu'nun muhalefetiyle oyçokluğuyla alındı. Plan değişikliği geçerli kalıyor; bu alanda yapılacak sağlık birimi İl Sağlık Müdürlüğü'ne ayrılacak ve mahalledeki sağlık hizmeti bu birimde verilebilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:fb3226ab8e41",
+   "ozet": "Yeşilpınar Mahallesi'nde belediyeye ait 222 ada 2 parsel, yer altı otopark projesinin bütünlüğü için İstanbul Büyükşehir Belediyesi'ne tahsis edildi; aynı adadaki 3, 4 ve 5 parseller bu proje için daha önce 5 yıllığına tahsis edilmişti. Karar oybirliğiyle alındı. Bu parsellerin bulunduğu park alanının altına İstanbul Büyükşehir Belediyesi yer altı otoparkı yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:aebacc7cfaea",
+   "ozet": "Yeşilpınar Mahallesi Sancak Sokak'taki 491 ada 9 parselin önündeki 15.00 m'lik yolun köşesinin düzeltilip karşı tarafa kaydırılması teklifi reddedildi; çünkü yol, kentsel dönüşüm konutu yapılan 487 ada 10 parsele kayıyor ve 9 parsele ek inşaat alanı getiriyordu. Mesken Müdürlüğü'nün olumsuz görüşü gerekçe gösterildi ve karar oybirliğiyle alındı. Mevcut imar planı aynen geçerli kalıyor; yolun yeri ve parselin yapılaşma hakkı değişmiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:43aa3efe3b86",
+   "ozet": "Belediyenin Fethi Çelebi Mahallesi'ndeki 113 ada 2 parsel ve 103 ada 1 parsel için İstanbul Büyükşehir Belediyesi'ne açtığı davaların, 2013'te Yeşilpınar Mahallesi'ndeki 638 ada 1 parsel ve 44 ada 2 parselle yapılan takasla, işgal tazminatı (ecrimisil) dahil tamamen uzlaşmayla kapandığı kabul edildi. Hukuk Komisyonu raporu meclis üyelerinin oybirliğiyle kabul edildi. Bu, iki belediye arasındaki eski davaları kapatan bir hukuki işlem; mahallelide yapılması gereken bir şey yok.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:7089467485e7",
+   "ozet": "Yeşilpınar Mahallesi'nde Sancak Sokak, Saya Mevki'ndeki 491 ada 9 parselin önündeki 15.00 m genişliğindeki yolun köşe kırıklığını gidermek için hazırlanan 1/1000 ölçekli plan değişikliği, İmar Komisyonunun düzeltmeleriyle kabul edildi. Yolun genişliği değişmiyor, yolun bir kısmı konut alanına, konut alanının bir kısmı da yola alınıyor ve karar oybirliğiyle verildi. Bu yolun çevresinde oturanlar için yolun güzergâhı kayacak; yola düşen kısımların bedelsiz terk edilmesi ve parsellerde her daire için otopark yeri ayrılması şartı aranacak.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e58e034ef519",
+   "ozet": "Eyüp İlçesi Yeşilpınar Mahallesi'nde 454 ada 1 parsel Sağlık Tesis Alanı'ndan, 2 parsel İdari Tesis Alanı'ndan Sosyal Kültürel Tesis Alanı'na alındı, üzerinde cami bulunan 5 (eski 3) parsel Dini Tesis Alanı olarak kaldı; sosyal kültürel alanda bilgi evi, gençlik merkezi, kültür merkezi, çocuk bahçesi, yurt, muhtarlık, sağlık birimi, aşevi, kreş ve spor alanı, dini alanda yurt, Kuran kursu ve aşevi yapılabilecek. İl Sağlık Müdürlüğü, 1 parseldeki Eyüp 9 nolu Aile Sağlığı Merkezi nedeniyle karşı çıktığı için plana sağlık biriminin bu müdürlüğe ayrılacağı ve onayı olmadan uygulama yapılamayacağı notu eklendi; karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Mahalledeki aile sağlığı merkezinin yeri yeni yapılacak sosyal tesis içinde sağlık birimi olarak planlanıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e53e6725662b",
+   "ozet": "Eyüp'ün Yeşilpınar Mahallesi'ndeki 454 ada 1, 2 ve 5 (eski 3) parsellerin sağlık, idari ve dini tesis alanından Sosyal Kültürel Tesis Alanı ve Dini Tesis Alanı'na alınması teklifi karara bağlanmadı; İl Sağlık Müdürlüğü'nün görüşü alınsın diye Planlama Müdürlüğü'ne geri gönderildi. Halk Sağlığı Müdürlüğü, 1 parseldeki Eyüp 9 nolu Aile Sağlığı Merkezi nedeniyle değişikliğe karşı çıkmıştı ve meclis kararı oybirliğiyle aldı. Şimdilik bir şey değişmiyor, parsellerde mevcut plan geçerli ve aile sağlığı merkezi hizmet vermeye devam ediyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cc98ae1c9402",
+   "ozet": "Eyüp'te 671 ada 2 parselin metro güzergâhı dışında kalan kısmı, Yönetim Merkezleri Alanı ve Resmi Kurum alanından \"İBB Toplu Ulaşım Park Alanı\"na alındı; 4.035,19 m² büyüklüğündeki bu parselde araç park alanı, idari bina, itfaiye alanı ile zemin üstü ve zemin altı katlı otopark yapılabilecek. Değişiklik, metro ile otobüs gibi ulaşım türleri arasında aktarma sağlamak amacıyla İETT Genel Müdürlüğü'nün isteğiyle hazırlandı ve meclis oybirliğiyle kabul etti. Şu an boş olup otopark olarak kullanılan alanda uygulamaya, Mecidiyeköy-Mahmutbey metro hattı inşaatı bittikten sonra başlanabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:1aa8fca60855",
+   "ozet": "Alibeyköy-Yeşilpınar Mahallesi'nde Maliye Hazinesi'ne ait 246 pafta, 500 ada, 21 parseldeki 466,48 m²'lik taşınmazın belediyeye devri için İstanbul Defterdarlığı Milli Emlak Daire Başkanlığı ile hazırlanan protokolü imzalama yetkisi Belediye Başkanı'na verildi. Karar oybirliğiyle alındı. Protokol imzalanınca bu taşınmaz Hazine'den belediyenin mülkiyetine geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:3780dbefa77e",
+   "ozet": "Yeşilpınar Mahallesi Sancak Sokak'taki 491 ada 9 parselin cephe aldığı 15.00 m genişliğindeki yolun kuzeye kaydırılmasına ilişkin imar planı değişikliği onaylanmadı; yolun fiili kullanıma göre yeniden düzenlenip Ulaşım Planlama Müdürlüğü'nün görüşünün alınması için dosya Plan ve Proje Müdürlüğü'ne geri gönderildi. Büyükşehir'in konut ve ulaşım birimleri, yolun kentsel dönüşüm konutu yapılan 487 ada 10 parsele kaydığı ve yol geometrisini bozduğu gerekçesiyle değişikliği uygun bulmamıştı; karar oybirliğiyle alındı. Şimdilik yolda bir değişiklik yok, plan yeniden hazırlanınca meclise tekrar gelecek.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:c9fcdb9d0d9e",
+   "ozet": "Yeşilpınar Mahallesi Sancak Sokak'taki 491 ada 9 parselin cephe aldığı 15.00 m genişliğindeki yolun kuzeye kaydırılıp köşe kırıklığının giderilmesi teklifi, kurum görüşleri yeniden değerlendirilsin diye Plan ve Proje Müdürlüğü'ne geri gönderildi. Büyükşehir'in ulaşım birimi yolun geometrisini bozduğu, konut birimi ise yolun kentsel dönüşüm konutu yapılan 487 ada 10 parsele kaydığı gerekçesiyle teklifi uygun bulmamıştı; karar oybirliğiyle alındı. Şimdilik planda bir değişiklik yok, yol bugünkü yerinde kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Yeşilpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7746a9ad726e",
+   "ozet": "Gaziosmanpaşa'nın Kazım Karabekir Mahallesi'ndeki Şükran Sokağı'nın adı, cadde niteliği taşıdığı için Şükran Caddesi olarak değiştirildi. Aynı yolun Eyüp'teki Yeşilpınar Mahallesi kısmı daha önce Şükran Caddesi yapılmıştı ve iki ayrı adın karışıklık yaratması üzerine karar oybirliğiyle alındı. Bu yolda oturanların adresi artık Şükran Caddesi olarak geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Gaziosmanpaşa",
+     "mahalle": "Kazım Karabekir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:98b0b238e5f2",
+   "ozet": "Alibeyköy Mahallesi Girne Caddesi ile İstanbul Caddesi'ne cephesi olan 246 pafta 638 ada 4 parseldeki 1.772,42 m²'lik boş arsa için uygulama imar planına not eklendi: bina kotu, ilçe belediyesinin önerdiği Gaziosmanpaşa Caddesi'nden değil, üst plana uygun olarak Girne Caddesi'nden alınacak ve açığa çıkan bodrum katlarda oturulabilecek. Karar CHP Grubu'nun karşı oyuna rağmen oyçokluğuyla kabul edildi. Ticaret ve konut alanındaki bu arsaya yapılacak binada açığa çıkan bodrum katlar da kullanılabilecek, bu da yapıdaki kullanım alanını artırabilir.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:38a952eb6a9f",
+   "ozet": "Eyüp İlçesi Yeşilpınar Mahallesi'nde 638 ada 1 parsel, 639, 640, 641 adalar ile 487 ada 3-4 parsellere ait 19.05.2012 tarihli imar planlarına \"Açıklanmayan hususlarda meri plan hükümleri ve İstanbul İmar Yönetmeliği hükümleri geçerlidir\" notu eklendi. Karar oybirliğiyle alındı. Kentsel dönüşüm için park alanı ve en fazla 15,50 metre yükseklikte konut alanı olarak planlanan bu belediye arsalarında, planda yazmayan konularda yürürlükteki plan ve İstanbul İmar Yönetmeliği kuralları uygulanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:940d60228117",
+   "ozet": "Eyüp'te Alibeyköy-Yeşilpınar Mahallesi 246 pafta 638 ada 4 parseldeki 1.772,42 m²'lik boş arsa için \"1/1000 ölçekli plan yapılmadan uygulama yapılamaz\" notunun kaldırılıp yapının belediyece onaylanacak ön projeye göre yapılmasına izin verilmesi teklifi reddedildi. Teklifin imar kanunundaki plan sırasına, mahkeme kararlarına ve meclisin 14.05.2010 tarihli kararına aykırı olduğu belirtildi; karar oybirliğiyle alındı. Bu arsada inşaat başlayabilmesi için önce 1/1000 ölçekli uygulama imar planı hazırlanması gerekiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3e5911fc7517",
+   "ozet": "Eyüp'te Akşemseddin Mahallesi 35 ada 1-11 parseller, 113 ada 2, 3, 4, 5, 6, 7, 8, 85, 101, 102, 103 parseller ve 122 ada 333 parseli kapsayan 17.04.2012 onaylı uygulama imar planına plan notu eklendi: \"Konut ve Ticaret Alanlarında arazinin jeolojik durumuna göre avan projesinde gösterildiği şekliyle tesviye yapılabilir\". Büyükşehir Belediyesi Mesken Müdürlüğü'nün, konut ve ticaret alanlarında İstanbul Büyükşehir Belediyesi'nin onayladığı ön projeye göre uygulama yapılmasını öngören 11 numaralı plan notunun kaldırılması isteği ise kabul edilmedi ve bu konuda plan olduğu gibi korundu; karar CHP Grubunun karşı oyuna rağmen oy çokluğuyla alındı. Kentsel dönüşüm yapılacak bu alanda arazi jeolojik durumuna göre düzlenebilecek, ancak konut ve ticaret binaları yine Büyükşehir Belediyesi'nin onayladığı ön projeye göre yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:037c97161a62",
+   "ozet": "Eyüp'te Yeşilpınar-Akşemsettin Mahallesi'ndeki 35 ada 1-11 parseller, 113 ada 2, 3, 4, 5, 6, 7, 8, 85, 101, 102, 103 parseller ile 122 ada 333 parselde, Gecekondu Önleme Bölgesi'ne ait 16.04.2012 onaylı 1/5000 ölçekli plana yapılan itirazlar reddedildi. Burada yıllardır oturanlar, yerlerinin plandaki ortak kullanım alanlarından çıkarılıp konut alanına alınmasını ve tapularının kendilerine verilmesini istemişti; karar CHP Grubunun karşı oyuna rağmen oyçokluğuyla alındı. Bu parsellerde oturanlar için plan değişmiyor, yerleri konut alanına alınmadı ve tapu talepleri bu kararla karşılanmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bc69e3eac69d",
+   "ozet": "Eyüp'te Yeşilpınar Mahallesi'ndeki 35 ada 1-11 parseller, 113 ada 2, 3, 4, 5, 6, 7, 8, 85, 101, 102, 103 parseller ile 122 ada 333 parseldeki Gecekondu Önleme Bölgesi planına, Mesken Müdürlüğü'nün itirazı üzerine \"Konut ve ticaret alanlarında arazinin jeolojik durumuna göre avan projesinde gösterildiği şekliyle tesviye yapılabilir\" plan notu eklendi. Komisyonun 11 numaralı plan notunu değiştirme önerisi meclis görüşmesinde çıkarıldı; böylece konut ve ticaret alanlarında projeyi Büyükşehir Belediyesi onaylamaya devam edecek ve karar CHP Grubu'nun muhalefetiyle oyçokluğuyla kabul edildi. Büyükşehir Belediyesi'ne ait bu arazilerde yapılacak konut ve ticaret binaları için zemin, jeolojik duruma göre kazı ve dolguyla düzeltilebilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f61a7ba846f5",
+   "ozet": "Eyüp İlçesi Yeşilpınar Mahallesi'nde 639, 640, 641 adalar ile 487 ada 3 ve 4 parsellerin bulunduğu 22.000 m² alan Gecekondu Önleme Bölgesi'ne alınarak Hmax:15.50 m yükseklik şartıyla Konut Alanı yapıldı, bu adalar arasındaki imar yolları kaldırıldı ve şu an park olarak kullanılan 638 ada 1 parsel Park Alanı olarak belirlendi. Meclis, taban alanı oranının TAKS:0.40 yerine TAKS:0.35 olması düzeltmesiyle planı oybirliğiyle kabul etti. Alanda gecekondular kaldırılıp kentsel dönüşümle yeni konutlar yapılacak, ancak ayrıntılı jeolojik ve jeoteknik etüt raporları hazırlanmadan inşaata başlanamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6e8e16f8f6ca",
+   "ozet": "Eyüp İlçesi Alibeyköy-Yeşilpınar Mahallesi'nde Gecekondu Önleme Bölgesi içindeki 45 ha'lık alan için, 35 ada 1-11 parseller, 113 ada 2-3-4-5-6-7-8-85-101-102-103 parseller ve 122 ada 333 parseli kapsayan 1/1000 ölçekli Uygulama İmar Planı, 12.04.2012 tarihinde kabul edilen 1/5000 ölçekli Nazım İmar Planı'na göre düzeltilmek şartıyla oyçokluğuyla kabul edildi. Planla konut alanı 149057.7 m², ilköğretim alanı 29181.07 m², park alanı 95600.37 m² olarak belirlendi; bugün 4668 kişinin yaşadığı alanda nüfusun 10756 kişiye çıkması öngörülüyor. Bölgede eski yapıların yerine yeni konutlar yapılacak kentsel dönüşümün önü açılıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d6b901451053",
+   "ozet": "Eyüp'ün Yeşilpınar Mahallesi'nde 35 ada 1 ve 11 parseller, 113 ada 2, 3, 4, 5, 6, 7, 8, 85, 101, 102, 103 parseller ile 122 ada 333 parseli kapsayan kentsel dönüşüm alanının 19.03.2012 onaylı 1/5000 ölçekli planına Mesken Müdürlüğü'nün yaptığı itiraz kabul edildi; konut alanlarında inşaat alanının %5'i ticaret olarak kullanılabilecek, 122 ada 333 parseldeki Belediye Hizmet Alanı ve yeşil alan, Belediye Hizmet Alanı, yeşil alan ve ticaret alanı olarak yeniden düzenlenecek. Yeni planda konut, ilköğretim, belediye hizmet alanı ve yol alanları artarken sağlık, ortaöğretim ve ticaret alanları azalıyor; karar oyçokluğuyla alındı. Gecekondu önleme bölgesindeki bu alanda yapılacak toplu konutlar öncelikle gecekonduları yıkılarak açıkta kalacak hak sahiplerine verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0319ef8488b6",
+   "ozet": "Eyüp Yeşilpınar Mahallesi'nde Büyükşehir Belediyesi'ne ait 35 ada 1-11 parseller, 113 ada 2, 3, 4, 5, 6, 7, 8, 85, 101, 102, 103 parseller ve 122 ada 333 parselde gecekonduların yenilenmesi için hazırlanan kentsel dönüşüm amaçlı 1/5000 ölçekli imar planı değişikliği, komisyonun düzeltmeleriyle oybirliğiyle kabul edildi. Planda binalar en fazla 5 kat olacak, taban alanı oranı 0.40 yerine 0.35 olarak düzeltildi ve bodrum katlar İstanbul İmar Yönetmeliği'ne bağlandı. Bölgedeki gecekondu sahiplerine ve ihtiyaç sahiplerine konut ayrılması amaçlanıyor; ancak 1/1000 ölçekli uygulama imar planı onaylanmadan inşaat yapılamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:554599e2711b",
+   "ozet": "Eyüp'teki Alibeyköy Uygulama İmar Planı'na kentsel dönüşümü teşvik eden plan notları eklendi: parseller birleştirilince oluşan 750 m²'den büyük parsellerde inşaat alanı %15, 1.500 m²'den büyüklerde %20, 2.500 m²'den büyüklerde %25 artırılacak; bir yapı adasındaki parsellerin tamamı birleşip 500 ile 750 m² arası parsel oluşursa artış %10 olacak. Üzerinde bina olmayan parsellerde bu artışların %50'si uygulanacak, artış bir defadan fazla verilmeyecek, en fazla TAKS 0,40 ve bina yüksekliği en fazla 30.50 m olacak, otopark bodrum katlarda karşılanacak. Karar oybirliğiyle alındı; Alibeyköy'de parselini komşularıyla birleştirip yeniden yapmak isteyen mülk sahipleri daha fazla inşaat alanı elde edebilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:abbd55e10755",
+   "ozet": "Eyüp İlçesi Yeşilpınar Mahallesi'nde Büyükşehir Belediyesi'ne ait 670,89 m²'lik 503 ada 9 parsel, Kültürel Tesis Alanı'ndan Özel Sosyal ve Kültürel Tesis Alanı'na alındı; burada en fazla 4 kat yükseklikte kültür merkezi, kütüphane, sergi ve konferans salonu, öğrenci yurdu ya da meslek edindirme kursu gibi yapılar yapılabilecek. Karar oyçokluğuyla alındı. Bu parselde yapılacak binanın otopark ihtiyacını kendi arsası içinde karşılaması gerekecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0a508a427031",
+   "ozet": "Eyüp İlçesi Yeşilpınar Mahallesi'nde Büyükşehir Belediyesi'ne ait 670.89 m2'lik 503 ada 9 parselde, Mesken Müdürlüğü'nün 2 bodrum katın da emsale dahil sayılmaması ya da 5 numaralı plan notunun iptal edilmesi yönündeki itirazı kabul edilmedi. Meclis, 17.03.2011 tarihli plan hükümlerinin korunmasına oybirliğiyle karar verdi. Bu parseldeki Özel Sosyal ve Kültürel Tesis Alanı'nda yapılaşma TAKS:0.40, KAKS:1.60 ve en fazla 4 kat olarak kalıyor; emsale yalnızca 1 bodrum kat dahil edilmeyecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:122922463261",
+   "ozet": "Eyüp İlçesi Yeşilpınar Mahallesi'nde Büyükşehir Belediyesi'ne ait 503 ada 9 parseldeki 670.89 m²'lik arsa, Kültürel Tesis Alanı'ndan Özel Sosyal ve Kültürel Tesis Alanı'na alındı; komisyonun düzeltmesiyle yapılaşma TAKS: 0,40, KAKS: 1,60 ve en fazla 4 kat oldu, oturulan bodrum katta da TAKS değeri aşılamayacak. Karar oyçokluğuyla alındı. Bu arsaya kültür merkezi, kütüphane, öğrenci yurdu, meslek edindirme kursu gibi yapılar yapılabilecek, ancak 1/1000 ölçekli uygulama planı onaylanmadan inşaat başlayamaz.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:310b86e0b62b",
+   "ozet": "Eyüp İlçesi Yeşilpınar Mahallesi'nde Büyükşehir Belediyesi'ne ait 642 ada 1-10 parseller ile 487 ada 5, 6, 7, 8 ve 10 parsellerin birleştirilebilmesi için imar planı değiştirildi; 642 adadaki parseller TAKS=0.42 H=12.50 konut alanından TAKS=0.35 Hmax=15.50 konut alanına alındı ve tüm alan Gecekondu Önleme Bölgesi olarak tanımlandı. Meclis kararı oyçokluğuyla verdi. Bu parsellerde daha yüksek binalar yapılabilecek, ancak zemin raporuna göre 5 katı aşmamak, yol payı ve otopark yeri bırakmak gerekiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sile:b247f5733e8b",
+   "ozet": "Geredeli, Hasanlı, Kalemköy, Teke, Sortullu, Ulupelit, Satmazlı, Erenler, Korucuköy, İmrendere ve Göçe mahallelerindeki 1/1000 ölçekli uygulama imar planlarında yer alan 18. madde düzenleme (parselasyon) sınırları, yenilenen kadastro haritalarıyla uyuşmadığı için kaldırıldı. Planlardaki konut alanı, yol, park gibi kullanım kararları ve yapılaşma koşulları değişmiyor; karar oybirliğiyle alındı. Bu mahallelerde arsa birleştirme, ayırma ve parselasyon işlemlerinin güncel kadastroya göre daha sağlıklı ve hızlı yürümesi bekleniyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Geredeli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Göçe"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Hasanlı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Satmazlı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Sortullu"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Teke"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Ulupelit"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "İmrendere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5d093a56fc06",
+   "ozet": "Sortullu Mahallesi'nde 3541 ada 5, 6 ve 8 parsellerde köy konağı alanı ile konut alanı arasındaki sınır yeniden çizildi; alanların büyüklüğü değişmedi, köy konağı sınırı 8 parsele kaydırıldı ve 573 m² konut alanı ile köy konağının 116 m²'lik kısmı yeniden düzenlendi. Meclis bu değişikliği uygulamayı kolaylaştırdığı gerekçesiyle oybirliğiyle kabul etti. Parseller birleştirilerek yola cepheli tek parsel olacak, köy konağının yola cephesi artacak; konut alanında yapılaşma emsal 0.35 ve en fazla 6.50 m yükseklik olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Sortullu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c56493f6be93",
+   "ozet": "Şile'nin Sortullu Mahallesi'nde 2 yolun güzergâhı (aksı) değiştirildi ve adı olmayan 21 yola isim verildi; Sorullu Sokağı'nın türünün Sortullu Caddesi olarak değiştirilmesi de talep kapsamındaydı. Karar oybirliğiyle alındı. Bu yollardaki binalar yeni yol adlarıyla adres alacak, adres bilgileri güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Sortullu"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

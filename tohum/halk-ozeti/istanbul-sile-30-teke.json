@@ -1,0 +1,78 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:8eed6356d79d",
+   "ozet": "Şile'de 154 kV Şile-Teke Enerji İletim Hattı için 26.10.2020 tarihinde onaylanan 1/5000 ölçekli nazım imar planı değişikliğine yapılan itirazlar reddedildi; itirazlar 12 adet dilekçe, Karamandere Muhtarlığı ve İl Tarım ve Orman Müdürlüğü tarafından hattın kaldırılması, güzergâhının değiştirilmesi ya da yer altına alınması için yapılmıştı. Plan notlarına \"İl Tarım ve Orman Müdürlüğü görüşü alınmadan uygulama yapılamaz.\" ifadesi eklendi ve karar oybirliğiyle alındı. Teke, Korucuköy, Ahmetli ve Karamandere mahallelerinden geçen havai elektrik hattı planlandığı güzergâhta kalıyor, ancak uygulamaya başlamadan önce İl Tarım ve Orman Müdürlüğü'nün görüşü alınmak zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Ahmetli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Karamandere"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Teke"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6010bc6d1b32",
+   "ozet": "Şile'nin Teke Mahallesi'nde 1102, 1101, 1125, 1124, 1100 ve 1099 parsellerde cami alanının küçültülüp güneydeki mevcut cami yönüne kaydırılması, Halli Sokak ile Kavisli Sokak arasındaki 10 m genişliğindeki yolun kaldırılıp çıkmaz sokak yapılması ve boşalan yerin konut alanı olması teklifi kabul edilmedi; mevcut planın korunmasına karar verildi. Teklif konut alanını yaklaşık 765 m² artırdığı, yol bütünlüğünü bozduğu ve ulaşım, yeşil alan ve İSKİ birimlerinin olumsuz görüşleri olduğu için uygun bulunmadı; karar oybirliğiyle alındı. Cami çevresindeki yol ve cami alanı eski planda olduğu gibi kalıyor, bu bölgede yeni konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Teke"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dc3c03160a96",
+   "ozet": "Şile'de Türkiye Elektrik İletim A.Ş.'nin yapacağı 154 kV Şile-Teke Enerji İletim Hattı'nın güzergâhı, pilonları ve koruma kuşağı 1/5000 ölçekli Nazım İmar Planı'na işlendi; havai hat çoğunlukla orman alanlarından, kısmen tarım alanlarından geçiyor. Karar oybirliğiyle alındı. Hat ve koruma kuşağının geçtiği yerlerde Türkiye Elektrik İletim A.Ş.'nin görüşü alınmadan yapı yapılamayacak, hat için kamulaştırma yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Erenler"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Karamandere"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Ovacık"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Teke"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yeniköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b487d1754d7a",
+   "ozet": "Şile'nin Teke Mahallesi'nde yeni açılan 33 adet yola isim verildi, 3 adet yolun güzergâhı değiştirildi ve 5 adet yolun güzergâhı uzatıldı; Yeşilvadi Mahallesi'ndeki Çoruh Sokağı'nın güzergâhı da değiştirildi. Karar oybirliğiyle alındı. Bu yollarda oturanların adresleri yeni sokak adları ve güzergâhlara göre düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Teke"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yeşilvadi"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

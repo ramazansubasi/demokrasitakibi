@@ -1,0 +1,576 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-kartal:ca572149f896",
+   "ozet": "Esentepe Mahallesi'nde Millet Bahçesi çevresinde 12714 ada 1 parselin güneyinden geçen 15 m genişliğindeki yol, mevcut Muallim Sedat Bey Sokak'ın uzantısı sayıldı; Milangaz Caddesi ile Füsun Sokak kesişiminden başlayıp Ankara Caddesi ile kesişen 26 m genişliğindeki imar yoluna ise Yıldızlar Caddesi adı verildi. Karar oybirliğiyle alındı. 12714 ada 1 parseldeki yeni binalarda oturanlar bu adlarla adres alacak, Muallim Sedat Bey Sokak'taki mevcut adresler değişmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    },
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:912fb7ebdfc5",
+   "ozet": "Bir bağışçı, Kartal'da belediyenin belirleyeceği bir alana 150 m² tek katlı, 2 derslikli ve 50 özel öğrenci kapasiteli prefabrik Engelsiz Üretim Atölyesi yapıp belediyeye bedelsiz verecek; şart olarak binaya \"Hayat & Hasan Bingöl\" adı verilecek. Zemin betonu, elektrik, su, doğalgaz ve kanalizasyon altyapısını belediye hazırlayacak, karar oy çokluğuyla alındı. Atölyenin yeri henüz belirlenmedi; yapıldığında engelli öğrenciler burada eğitim alabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:00ea7e3630f0",
+   "ozet": "Esentepe Mahallesi'nde (Soğanlık Mahallesi) 10659 ada 166 parselin bir kısmında ticaret alanı, akaryakıt istasyonu alanı ve park alanının yerlerini değiştirmeyi öneren 1/1000 ölçekli imar planı değişikliği teklifi reddedildi. Gerekçe, teklifin üst ölçekli 1/5000 planda da değişiklik gerektirmesiydi ve karar oybirliğiyle alındı. Bu parselde park, ticaret ve akaryakıt istasyonu alanları şimdilik mevcut plandaki yerlerinde kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:c6d59ad328f3",
+   "ozet": "Esentepe Mahallesi'nde belediyeye ait 10531 ada 367 parsel, imar planında konut alanında kaldığı ve tek başına bina yapılamadığı için yanındaki 10531 ada 266 parselle birleştirilmek üzere satılacak. Karar Hukuk Komisyonu ile İmar Komisyonu raporları doğrultusunda oybirliğiyle alındı. Satıştan sonra iki parsel birleştirilip tek parsel olarak konut yapımında kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2df9bdd7adf4",
+   "ozet": "Kartal'ın Esentepe Mahallesi'ndeki 10661 (eski 4342) ada 160 parsel, mahkemenin eski planı iptal etmesiyle plansız kaldığı için 1/5000 ölçekli nazım imar planında tamamen T2 \"Ticaret Alanı\" olarak planlandı; parselin önceki planda park alanında kalan yaklaşık 374 m²'lik kısmı da ticaret alanına alındı. Karar oybirliğiyle alındı. Parseldeki 2562,37 m²'lik alanda bulunan iş merkezi binaları, bahçesi ve 58 araçlık otoparkı korunacak; ancak 1/1000 ölçekli uygulama planı onaylanmadan yeni yapılaşma yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:fe26d02f5443",
+   "ozet": "Esentepe Mahallesi'nde 10801 ada 8 parseldeki taşınmazda belediyeye ait 352/2400 oranındaki hisse, diğer hissedarlara satılacak; teklifte parsel numarası yanlışlıkla 1 yazıldığı için 8 olarak düzeltildi. Taşınmaz 485,74 m² büyüklüğünde ve imar planında konut ile ticaret alanında kalıyor; karar oybirliğiyle alındı. Bu parselin diğer ortakları belediyenin payını satın alarak taşınmazın tamamına sahip olabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:efa260adfcac",
+   "ozet": "Kartal'ın Esentepe Mahallesi'nde, mahkeme kararıyla planı iptal edilip plansız kalan 2410.18 m² büyüklüğündeki 10676 ada 168 parsel, en fazla 15 kat (52.5 m) yükseklikte ve 2.00 emsalle \"Ticaret+Konut Alanı\" olarak planlandı. Karar oybirliğiyle alındı. Şu an boş olan bu parsele, ayrıntılı zemin etüdü yapılması ve taşkına karşı önlem alınması şartıyla zemin katı dükkan, üst katları konut olabilecek bir bina yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:5037ae239db3",
+   "ozet": "Esentepe Mahallesi'nde mahkeme kararıyla plansız kalan 10676 (E:4485) ada 168 parsel için 1/1000 ölçekli uygulama imar planı kabul edildi ve parsel Konut+Ticaret Alanı'na alındı. Parsel taşkın önlemli yapılaşma alanında kaldığı için bina giriş kotunun taşkın risk kotunun üzerinde olması şartı plana eklendi; belediyenin teknik birimi teklifin nüfus ve yapı yoğunluğunu artırıp donatı alanı ayırmadığını belirtse de meclis İmar Komisyonu raporu doğrultusunda oybirliğiyle kabul etti. Bu parselde konut ve ticaret yapıları yapılabilecek, yeni binalarda taşkına karşı su sızdırmazlık önlemleri alınması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:662791b56c06",
+   "ozet": "Esentepe Mahallesi'ndeki 10676 (eski 4485) ada 168 parseli \"TK2\" Konut+Ticaret Alanı yapan 13.01.2023 onaylı 1/5000 ölçekli plana İSKİ Genel Müdürlüğü itiraz etmişti; İSKİ, parselin Savaklar Deresi'nin taşkın önlemli yapılaşma alanında kaldığını ve bunun plana işlenmesini istiyordu. Meclis itirazı reddetti; karar CHP ve İYİ Parti Grubunun karşı oylarına rağmen oyçokluğuyla alındı. 2410.18 m²'lik boş parselde konut ve ticaret alanı kararı, plana taşkın sınırı ve taşkın uyarısı eklenmeden olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b9b31b56d8b8",
+   "ozet": "Kartal Esentepe Mahallesi'ndeki 10676 (eski 4485) ada 168 parsel, eski planlar mahkeme kararlarıyla iptal edilip plansız kaldığı için yeniden TK2 simgeli Konut+Ticaret Alanı olarak planlandı. İmar ve Bayındırlık Komisyonu raporu meclis tarafından oybirliğiyle kabul edildi. Şu an boş olan bu parselde konut ve ticaret yapıları yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:0c5a316cf5d2",
+   "ozet": "Kartal Merkez S-11 Alt Bölgesi Uygulama İmar Planı'na askı süresinde yapılan itirazlar reddedildi; bunlar arasında 733 ada 36, 50, 51, 52, 53 parsellerin sahiplerinin dilekçeleri ve İSKİ'nin park alanından geçen Ø1200 çelik isale hattına ilişkin yazısı da var. Meclis, itirazların üst ölçekli 1/5000 Nazım İmar Planı'na aykırı olduğu gerekçesiyle İmar Komisyonu raporu doğrultusunda kararı çekimser oylara karşılık kabul etti. Bölgedeki plan değişmeden kalıyor; planda ticaret, turizm ve konut alanına alınan yerlerdeki sanayi tesisleri plan notlarına göre taşınmak zorunda.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:8c8fc5b63f19",
+   "ozet": "Kartal Merkez S-12 Alt Bölgesi Uygulama İmar Planı'na askı süresinde yapılan itirazların tamamı reddedildi; Anadolu Yakası Milli Emlak Dairesi Başkanlığı'nın 1094 ada 89, 90, 92 ve 66 parsellerin Ticaret+Konut alanına alınması isteği ile Nemrut Çıkmazı Sokağı, Şehit Koray Sokağı ve Sarı Çiğdem Sokağı'ndaki ev sahiplerinin yol, park ve emsal değerine yönelik itirazları üst ölçekli Nazım İmar Planı'na aykırı bulundu. Karar İmar Komisyonu raporu doğrultusunda, bazı üyelerin çekimser oyuna karşılık kabul edildi. Bu bölgede mülkü olanlar için plan askıya çıktığı haliyle geçerli kalıyor; donatı alanında kalan parsellerin imar hakları komşu TİCTK-2 adalarında kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:b87c08358ff2",
+   "ozet": "Kartal Merkez S-9 Alt Bölgesi Uygulama İmar Planı'na askı süresinde yapılan itirazlar reddedildi; bunlar arasında İSKİ'nin atıksu ve yağmursuyu hatlarıyla ilgili itirazı, Vakıflar Genel Müdürlüğü'nün Çavuşoğlu Mahallesi 733 ada 33 parsel ile 2370 ada 125 parsel ve Esentepe Mahallesi 1094 ada 91 parselin okul, teknik altyapı gibi kamu alanlarına ayrılmasına itirazı ve 2370 ada 629 parselle ilgili dilekçeler var. Belediye, itirazların üst ölçekli nazım imar planına aykırı olduğunu söyledi; karar, muhalefet üyelerinin çekimser oyuna karşılık kabul edildi. Plan 24.03.2022'de onaylandığı haliyle geçerli kalıyor, bu parsellerdeki kullanım kararları değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    },
+    {
+     "ilce": "Kartal",
+     "mahalle": "Çavuşoğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:1d234f6a1c0a",
+   "ozet": "Esentepe Mahallesi'nde belediyeye ait 10062 ada 17 parselin 134,87 m²'lik kısmı yola ayrıldıktan sonra konut alanında kalan 123,40 m²'lik bölümü, tek başına bina yapılamadığı için yanındaki 18 parselle birleştirilmek üzere satılacak. Karar oybirliğiyle alındı. Bu parça 18 parsele katılacak, böylece burada birleşik parsel üzerinde konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:ddf64f7d41c9",
+   "ozet": "Esentepe Mahallesi'nde belediyeye ait 10019 ada 3 parsel, konut alanında kalan ve tek başına bina yapılamayan bir arsa olduğu için yanındaki 10019 ada 182 parsel ile birleştirilmek üzere satılacak. Karar oybirliğiyle alındı. Bu satışla iki parsel birleşerek konut yapımına uygun hale gelecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bf91d4313899",
+   "ozet": "Kartal'ın Esentepe Mahallesi'nde 10396 ada 74 parselde kayıtlı, konut alanında kalan belediyeye ait arsanın satılması talebi reddedildi. Gerekçe, bu arsanın kentsel dönüşüm çalışmalarında, riskli binaların yenilenmesinde ya da kamulaştırmalarda takas yoluyla kullanılabilecek olması; karar CHP ve İYİ Parti Grubunun karşı oyuyla, oyçokluğuyla alındı. Arsa satılmayacak ve belediyenin elinde kalarak kentsel dönüşüm gibi kamusal işler için tutulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:05a1e7ed6309",
+   "ozet": "Esentepe Mahallesi'nde belediyeye ait 10062 ada 17 parsel, konut alanında olmasına rağmen tek başına bina yapılamayacak kadar uygun olmadığı için yanındaki 10062 ada 18 parselle birleştirilmek üzere satılacak. Karar oybirliğiyle alındı. Bu iki parsel birleşince bu yere konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4182c4ee2ebc",
+   "ozet": "Büyükşehir Belediyesi'ne ait Kartal Esentepe Mahallesi 10367 ada 181 parseldeki 1304/28843 hissenin, Şile Bozgaca Mahallesi 2958 ada 13 parseldeki 13/128 hissenin ve Ümraniye Yukarı Dudullu Mahallesi 114 ada 10 parselin satışı kabul edildi. Listedeki diğer taşınmazlar her biri için ayrı dosya hazırlanıp meclise yeniden getirilmek üzere Emlak Müdürlüğü'ne geri gönderildi ve karar oybirliğiyle alındı. Bu parsellerdeki belediye payları satışa çıkarılabilecek, diğer taşınmazlar için şimdilik bir değişiklik yok.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    },
+    {
+     "ilce": "Ümraniye",
+     "mahalle": "Yukarı Dudullu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2101b4cba932",
+   "ozet": "Büyükşehir Belediyesi'ne ait taşınmazlardan Bahçelievler Kocasinan Mahallesi 6263 parsel, Eyüpsultan Alibeyköy Mahallesi 103 ada 62 parsel, Fatih Hobyar Mahallesi 389 ada 34 parsel, Fatih Mimarsinan Mahallesi 2092 ada 22 parsel, Kağıthane Merkez Mahallesi 6039 ada 7 parsel ile Kartal Esentepe Mahallesi 10011 ada 105 parsel ve Pendik Dolayoba Mahallesi 10465 ada 2 parseldeki belediye payının satışı kabul edildi; Pendik Dolayoba Mahallesi 10465 ada 7 parselin satış talebi ise reddedildi. Karar oybirliğiyle alındı. Bu parsellerdeki belediye mülkü satışa çıkabilecek, Dolayoba'daki 7 parsel ise belediyede kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Alibeyköy"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Hobyar"
+    },
+    {
+     "ilce": "Kağıthane",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:881114d28eaf",
+   "ozet": "Kartal'da Soğanlık (yeni adı Esentepe) Mahallesi'ndeki 242,00 m² büyüklüğündeki 10788 ada 1 parselde, her daire için parselin içinde en az 1, 2 ya da 3 otopark yeri ayrılmasını zorunlu kılan plan notu kaldırıldı; yerine \"Otopark ihtiyacı meri otopark yönetmeliği hükümleri doğrultusunda karşılanacaktır\" notu kondu. Parselde otopark yapmak mümkün olmadığı için bu değişiklikle otopark bedeli ödenebilmesi amaçlanıyor; konut kullanımı ve 5 katlı bina hakkı değişmedi. Karar oybirliğiyle alındı ve riskli bina olduğu için yıkılan yapının yerine yeni bina yapılmasının önü açılıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e9c92dc764ce",
+   "ozet": "Büyükşehir Belediyesi'ne ait Pendik Dolayoba Mahallesi 10414 ada 11 parseldeki 10818/124181 hisse ile 10465 ada 9 parseldeki 4789/19669 hissenin satışı kabul edildi. Kartal Esentepe Mahallesi 10396 ada 74 parsel ile Tuzla Merkez Mahallesi 7962 parsel çevresi için istenen satışlar, bu yerlerin takas yoluyla kamuya kazandırılması amacıyla reddedildi; Tuzla Merkez Mahallesi 106 ada 4 parsel de ağaçlık ve halkın kullandığı bir alan olduğu için satılmayacak. Karar oybirliğiyle alındı ve satışı reddedilen yerler belediyede kalarak kamu kullanımına ayrılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1fec9b8dd175",
+   "ozet": "Kartal'ın Soğanlık (Esentepe) Mahallesi'ndeki Hazine'ye ait 210.7 m²'lik 10824 ada 8 parsel, 1/5000 ölçekli planda Konut Alanı'ndan çıkarılıp \"İçme Suyu Tesisleri Alanı\" yapıldı; böylece Ömerli Barajı'ndan gelen Emirli-Kartal su iletim hattının geçtiği yer korunacak. Karar oybirliğiyle alındı. Bu boş arsaya konut yapılamayacak; parselin 133,70 m²'lik kısmı su hattı koruma kuşağı, geri kalanı park olarak kullanılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6c9a2d98fd53",
+   "ozet": "Kartal'ın Soğanlık (Esentepe) Mahallesi'nde Hazine'ye ait, 210.7 m² büyüklüğündeki 10824 ada 8 parsel konut alanından çıkarıldı; parselin güneyindeki 133,70 m²'lik kısmı Ömerli Barajı içme suyu ana iletim hattı koruma kuşağına, tek başına yapı yapılamayan yaklaşık 80 m²'lik kısmı ise park alanına alındı. Büyükşehir Belediye Meclisi kararı oybirliğiyle verdi. Bu alana konut yapılmayacak, su hattının bakımı güvenle yapılabilecek ve mahalleye küçük bir park alanı eklenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1c0a0bb8e2e0",
+   "ozet": "Kartal'ın Esentepe Mahallesi'ndeki Gülpınar Sokağı'nın adı Şehit Koray Karaca Sokağı olarak değiştirildi. Raporda mahalle adı yanlışlıkla Esenler yazıldığı için Esentepe olarak düzeltildi ve karar bu düzeltmeyle oybirliğiyle kabul edildi. Bu sokakta oturuyorsan adresin, Valilik onayının ardından yeni sokak adıyla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:3e2a659e25ff",
+   "ozet": "Esentepe Mahallesi'nde 2623 ada üzerindeki Mercan Parkı'nın adı \"AK-EL Kooperatif Parkı\" olarak değiştirildi. Teklif, Hukuk Komisyonu'nun raporu doğrultusunda oybirliğiyle kabul edildi. Mahallendeki bu park artık yeni adıyla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:23f10d917da5",
+   "ozet": "Esentepe Mahallesi'nde Füsun Sokak'taki 10662 adada bulunan parka \"Toplum Bilinçlendirme ve Afet Eğitim Parkı\" adı verildi. Park ve Bahçeler Müdürlüğü'nün teklifi oybirliğiyle kabul edildi. Kaymakamlığın onayından sonra mahallendeki bu park yeni adıyla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:5632b19a9f74",
+   "ozet": "Esentepe Mahallesi'nde Tuna Caddesi ile Arpaçay Sokak kesişimindeki 10528 adadaki parka, belediyenin Engelliler Birimi'nde gönüllü olarak çalışan ve 24 yaşında hayatını kaybeden gencin adı verildi. Karar oybirliğiyle alındı. Kaymakamlığın onayıyla yürürlüğe girdikten sonra mahalledeki park bu yeni adla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:e58b72f697f3",
+   "ozet": "Esentepe Mahallesi'nde Hazine'ye ait 10824 ada 8 parsel (eski 8141 ada 8 parsel) konut alanından çıkarıldı; parselin Ömerli Barajı isale hattı üzerindeki 133,70 m²'lik kısmı İçme Suyu Ana İletim Hattı Koruma Kuşağı'na, kalan kısmı Park Alanı'na alındı, Yaşar Doğu Caddesi'nin döner kavşağa doğru genişleyen kısmı da kısmen daraltıldı. Karar oybirliğiyle alındı. Bu parsele artık bina yapılamayacak; bugün çevre halkının otopark olarak kullandığı alan su hattının korunması ve bakımı için ayrılıp park olarak düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:3f3d256e3de5",
+   "ozet": "Esentepe Mahallesi'ndeki Gülpınar Sokak'ın adı, 10.02.2018 tarihinde Afrin'deki operasyonda şehit olan Uzman Çavuş Koray Karaca'nın hatırasını yaşatmak için \"Şehit Koray Karaca Sokak\" olarak değiştirildi. Karar Hukuk Komisyonu raporu doğrultusunda oybirliğiyle alındı. Gülpınar Sokak'ta oturanların adresi artık Şehit Koray Karaca Sokak olarak geçecek ve sokak levhası yenilenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:3b44b0d2b893",
+   "ozet": "Esentepe Mahallesi Füsun Sokak No: 4'teki belediyeye ait park alanında bulunan afet eğitim alanı, 15.50 m yüksekliğindeki Yüksekte Çalışma Kulesi ve 236,10 m² taban alanlı Toplum Bilinçlendirme Eğitim ve Seminer Binası'nda Akut Vakfı ile 10 yıl süreli protokolle ortak eğitim projeleri yapılmasına karar verildi; Akut ile başka bir alanda gerçekleşemeyen proje için alınan 06.05.2016 tarihli 2016/86 sayılı karar da iptal edildi. Karar oyçokluğuyla alındı. Bu alanda okullara, gençlere ve isteyen herkese deprem, sel, heyelan, yangın gibi afetlere karşı eğitim ve seminerler verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:682131a63079",
+   "ozet": "Esentepe Mahallesi'nde daha önce yalnızca Uludağ Sokağı ile Çanakkale Caddesi arasındaki kısa bir yol parçasına verilen Şehit Şükrü Bayrakçı Sokağı adı, adres karışıklığı olmaması için yol aksının tamamına verildi. Kartal Belediyesi'nin isteği üzerine hazırlanan komisyon raporu oybirliğiyle kabul edildi. Bu yolda oturanların adresleri sokağın tamamında Şehit Şükrü Bayrakçı Sokağı olarak güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:eb1f10d77482",
+   "ozet": "Kartal'da Esentepe (Soğanlık) Mahallesi'nde Çanakkale Caddesi ile Anadolu Caddesi arasındaki 4485 ada 192, 299, 301, 303, 305 parsellerin bir kısmı ile 2281 ada 211 parselin bir kısmı için, mahkemenin eski planı iptal etmesiyle plansız kalan alana yeni 1/5000 ve 1/1000 ölçekli imar planı yapıldı. İlçe Milli Eğitim Müdürlüğü'nün okul ihtiyacı talebi doğrultusunda alanda eğitim tesisleri düzenlendi, yaklaşık 4000 m² büyüklüğündeki spor alanı ise küçültülmeden alanın batısına kaydırıldı; karar oy çokluğuyla alındı. Cami ve okulların bulunduğu bu kamu arazisinde yeni okul yapılmasının yolu açılıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:6055bb78c1f4",
+   "ozet": "Esentepe Mahallesi'nde belediyeye ait, imar planında Temel Eğitim Tesisleri alanında kalan 10670 ada 346 parseldeki 3707,40 m² büyüklüğündeki arsa, Asansör Okulu yapılması için 25 yıllığına Milli Eğitim Bakanlığı Temel Eğitim Genel Müdürlüğü'ne verildi. Karar oybirliğiyle alındı; okul yapılmazsa arsa belediyeye geri dönecek. Bölgenin acil okul ihtiyacını karşılamak için bu arsaya mahalle çocuklarının gideceği bir okul yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:34c0a3158cf2",
+   "ozet": "Esentepe Mahallesi'ndeki Uludağ Sokak'ın adı, 15 Temmuz 2016 tarihindeki darbe girişiminde şehit düşen Şükrü Bayrakçı'nın anısına Şehit Şükrü Bayrakçı Sokak olarak değiştirildi. Karar oybirliğiyle alındı. Bu sokakta oturanların adresi artık yeni sokak adıyla yazılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:0c7b44faa920",
+   "ozet": "Esentepe Mahallesi'ndeki 1106 ada 67 parselde bulunan 7 katlı, 27 daireli apartmanın ve bahçesinin bir kısmının imar planında yol olarak ayrılmasının kaldırılması talebi reddedildi. İmar Komisyonu, başvuruda gerekli belgelerin eksik olduğunu, yolun kapatılmasının da plandaki kamu alanlarını azaltacağını belirtti ve karar oybirliğiyle alındı. Bu parseldeki yol ayrımı imar planında olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:e6fab308e811",
+   "ozet": "Esentepe Mahallesi 138 pafta 2187 ada'da belediyeye ait 182 ve 183 parseller, tek başına bina yapılamadığı için birleştirilmesi gereken komşu 179 parselin sahibine satılacak. Bu parseller mahkeme kararıyla belediye adına kaydedilmişti ve imar planında konut alanında kalıyor; karar Hukuk Komisyonu raporu doğrultusunda oybirliğiyle alındı. Satıştan sonra üç parsel birleştirilerek üzerine konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b630625628d4",
+   "ozet": "Kartal'da Esentepe Mahallesi'ndeki eski Kur'an kursu binasının bulunduğu 138 pafta 7906 ada 1 parsel ile yanındaki kadastral boşluk, 1/5000 ölçekli planda Sağlık Tesis Alanı'ndan Sosyal ve Kültürel Tesis Alanı'na alındı; 1/1000 ölçekli planda parsel Sosyal ve Kültürel Tesis Alanı olarak korundu, kadastral boşluk ise cep otoparkı yapıldı. Karar oybirliğiyle alındı. Depreme dayanıksız olduğu için boşaltılan binanın yerine Kur'an kursu, kreş, kütüphane, öğrenci yurdu, aşevi ve lojman gibi sosyal ve kültürel yapılar yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e41008745042",
+   "ozet": "Kartal'da Esentepe Mahallesi'ndeki 138 pafta 7906 ada 1 parsel ve yanındaki kadastral boşluğu Sağlık Tesis Alanı'ndan Sosyal ve Kültürel Tesis Alanı'na almayı öneren 1/5000 ölçekli plan değişikliği onaylanmadı; teklif yeniden incelenmek üzere Şehir Planlama Müdürlüğü'ne geri gönderildi. Müdürlükten, parseldeki boşaltılmış eski Kur'an kursu binasının fiili kullanımını ve İlçe Müftülüğü'nün talebini dikkate alarak 1/5000 ile 1/1000 ölçekli planlar arasındaki uyumsuzluğu giderecek yeni bir plan hazırlaması istendi ve karar oybirliğiyle alındı. Şimdilik parselin plandaki durumu değişmiyor, buraya yatılı Kur'an kursu yapılıp yapılamayacağı yeni plan çalışmasıyla netleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:232bb1497292",
+   "ozet": "Esentepe Mahallesi'nde Maliye Hazinesi'ne ait 137 pafta 4342 ada 20 parselin 2344 m²'lik konut alanındaki kısmının Eğitim Tesisleri Alanı'na alınmasına Kartal Belediyesi'nin yaptığı itiraz reddedildi. Meclis, bölgenin okul ihtiyacını gerekçe gösterdi ve kararı oybirliğiyle verdi. Bu parselde konut yerine anaokulu ve ilkokul gibi eğitim tesisleri yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:05940455ab93",
+   "ozet": "Kartal'ın Esentepe Mahallesi'nde Maliye Hazinesi'ne ait 4342 ada 20 parselin 2344 m²'lik konut alanı kısmının 'Eğitim Tesisleri' alanına alınmasına Milli Emlak Daire Başkanlığı itiraz etti; itiraz reddedildi. Komisyon raporu oybirliğiyle kabul edildi. Bu parselin ilgili kısmı eğitim alanı olarak kalıyor ve buraya anaokulu ya da ilköğretim okulu yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1f06bbbf5a32",
+   "ozet": "Kartal Belediyesi, Esentepe Mahallesi'nde 4485 ada 299 ve 303 parsel, 301 parselin bir kısmı ile 2281 ada 211 parseli eğitim tesisi, meslek lisesi, spor ve dini tesis alanı yapan 19.05.2012 onaylı 1/5000 ölçekli plan değişikliğine itiraz etmişti; Büyükşehir Belediye Meclisi bu itirazı reddetti. İtirazda spor alanının eğitim alanına alınarak yapı yoğunluğunun artırıldığı ve yapılaşma kurallarının belirsiz kaldığı söylenmişti, ancak yoğunluk artışı olmadığı belirtildi ve karar oyçokluğuyla alındı. Hazineye ait bu alanlarda plan aynen geçerli kalıyor; burada okul, meslek lisesi, spor alanı ve dini tesis, İstanbul Büyükşehir Belediyesi'nin onaylayacağı ön projeye göre yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:67c68af40ca2",
+   "ozet": "Kartal'ın Esentepe Mahallesi'nde 137 pafta, 4342 ada 20 parselde Maliye Hazinesi'ne ait arsanın konut alanında kalan 2344 m²'lik kısmı Eğitim Tesisleri Alanı'na alındı; burada anaokulu ve ilköğretim okulu ile okula hizmet edecek kütüphane, spor tesisi, sergi ve konferans salonu yapılabilecek. Milli Emlak Dairesi Başkanlığı arsanın konut alanı olarak kalmasını istese de meclis plan değişikliğini oybirliğiyle kabul etti. Bu arsaya konut yerine okul yapılabilecek; bina yükseklikleri ve bahçe mesafeleri büyükşehir belediye başkanının onaylayacağı ön projede belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1bf6ded33bf3",
+   "ozet": "Kartal Esentepe Mahallesi'nde 4485 ada 299, 303 ve 301 parseller ile 2281 ada 211 parselde okul, meslek lisesi, spor ve dini tesis alanı belirleyen 17.01.2012 tarihli planla ilgili İlçe Milli Eğitim Müdürlüğü ve İl Özel İdaresi'nin itirazları kabul edildi; \"1/1000 ölçekli plan yapılmadan uygulama yapılamaz\" notu kaldırılarak yapımın avan projeye göre başlayabilmesi sağlandı. Kartal Belediyesi'nin itirazı üzerine plan sınırı notu 2281 ada 211 parseli doğru gösterecek şekilde düzeltildi ve karar oyçokluğuyla alındı. Böylece acil okul ihtiyacı için bu Hazine arazilerinde okul ve meslek lisesi yapımına daha hızlı başlanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:57ac2ed0fe22",
+   "ozet": "Kartal'da Maliye Hazinesi'ne ait 179 pafta 2026 ada 57 parselin imar planında İdari Tesis alanında kalan yaklaşık 6576 m²'lik kısmı Mesleki ve Teknik Eğitim Tesisleri alanına alındı. Parselin bir bölümünde komşu Kartal Ticaret Meslek ve Anadolu Ticaret Meslek Lisesi'nin bahçesi bulunuyor, boş kalan kısmına okulun yurt, kütüphane, spor tesisi ve konferans salonu gibi binaları yapılabilecek ve karar oyçokluğuyla alındı. Bina yükseklikleri ve bahçe mesafeleri İstanbul Büyükşehir Belediyesi'nin onaylayacağı ön projeyle belirlenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c7207e721d58",
+   "ozet": "Kartal'da 140 pafta 2373 ada 522 parselin akaryakıt istasyonu alanında kalan bölümünün bir kısmının E:2.00 yapılanma şartlarında (T2) Ticaret Alanı'na alınması teklifi, plan bütünlüğünü bozduğu gerekçesiyle reddedildi. Karar oybirliğiyle alındı. Parselin bu bölümü akaryakıt istasyonu alanı olarak kalıyor, burada ticaret binası yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1ed7b1006b2b",
+   "ozet": "Kartal Esentepe Mahallesi 4485 ada 303 parsel ile 301 parselin bir kısmının spor tesisleri alanından çıkarıldığı 1/5000 ölçekli plan değişikliğinde, daha önceki 25.11.2011 tarihli 2743 sayılı meclis kararı düzeltildi: plan sınırına 299 ve 211 parseller de eklendi ve alan eğitim tesisi, meslek lisesi, spor alanı ve dini tesis alanı olarak düzenlendi. Eğitim ve meslek lisesi alanında İl Milli Eğitim Müdürlüğü'nün görüşüne göre ilköğretim, ortaöğretim ve meslek lisesi ile yurt, spor salonu ve konferans salonu yapılabilecek; karar oyçokluğuyla alındı. Bu alanda 1/1000 ölçekli plan yapılmadan ve Büyükşehir Belediyesi ön projeyi onaylamadan inşaat başlamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1a6003079ea3",
+   "ozet": "Kartal Esentepe Mahallesi'nde Maliye Hazinesi'ne ait 4485 ada 303 parsel (10938,33 m²) ile 301 parselin bir kısmı, imar planında spor tesisleri alanından çıkarılarak eğitim tesisi alanı, meslek lisesi alanı, spor alanı ve dini tesis alanı olarak yeniden düzenlendi. Komisyonun önerdiği değişikliklerle kabul edilen karar oyçokluğuyla alındı. Bu alanda İl Milli Eğitim Müdürlüğü'nün görüşüne göre ilkokul, ortaokul, lise ve meslek okulu yapılabilecek, ancak 1/1000 ölçekli plan yapılmadan inşaata başlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:953f83d0c20e",
+   "ozet": "Kartal'da 2186 ada 202 parseldeki 650.00 m² büyüklüğündeki boş arsa Sosyal ve Kültürel Tesis Alanı'ndan çıkarılarak kısmen K3 Konut Alanı'na, kısmen Park Alanı'na alındı; komisyon konut alanını parselin % 50'sini sağlayacak şekilde düzelterek teklifi uygun buldu. Planlama Müdürlüğü teklifin yoğunluğu artırdığını ve plan bütünlüğünü bozduğunu belirtmesine rağmen meclis komisyon raporunu oyçokluğuyla kabul etti. Bu arsada sosyal ve kültürel tesis yerine konut yapılabilecek, kalan kısım parka ayrılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:40e98260822d",
+   "ozet": "Kartal'da 139 pafta 4485 ada 166 parselde dere koruma kuşağında kalan yaklaşık 755 m2'lik bölümün E:2.00 yapılanma şartlarında Ticaret/Konut Alanı'na alınması teklifi onaylanmadı; Savaklar Deresi'nin koruma bandı değiştiği için dere koruma bandının tamamı için kurum görüşleri alınarak yeni bir plan değişikliği çalışması yapılmak üzere teklif Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik bu parselin plandaki durumu değişmiyor, dere koruma alanlarının tümüyle ilgili yeni bir çalışma bekleniyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4d5bf0915a09",
+   "ozet": "Kartal'da Esentepe Mahallesi'ndeki 4485 ada 167 parselde, dere koruma kuşağında kalan yaklaşık 825 m²'lik bölümün E:2.00 yapılanma koşuluyla ticaret/konut alanına alınması teklifi onaylanmadı, dosya Planlama Müdürlüğü'ne geri gönderildi. Meclis, önce Savaklar Deresi'nin koruma bandının tamamı için ilgili kurumların görüşü alınarak yeni bir plan değişikliği çalışması yapılmasını istedi ve kararı oybirliğiyle aldı. Şimdilik parselin planı değişmiyor; dere çevresi için hazırlanacak yeni çalışma ileride bu bölgeyi etkileyebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6c45066830ba",
+   "ozet": "Kartal'da Soğanlık Mahallesi'ndeki (bilgi paftasında Esentepe Mahallesi) 7920 ada 5 parselde bulunan 3188.61 m²'lik Hazine arazisi, Sosyal ve Kültürel Tesis Alanı'ndan Sağlık Tesisi Alanı'na alındı; burada bugün Esentepe Sağlık Ocağı bulunuyor. Karar, 1/1000 ölçekli plan yapılmadan uygulama yapılamayacağı notu eklenerek oybirliğiyle kabul edildi. Bu arsa artık sağlık tesisi için ayrılmış oluyor; ancak yeni bir yapım işi için önce 1/1000 ölçekli planın hazırlanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Esentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

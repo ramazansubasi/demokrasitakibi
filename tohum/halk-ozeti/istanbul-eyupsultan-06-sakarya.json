@@ -1,0 +1,207 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-eyupsultan:3d0275c08f29",
+   "ozet": "Alibeyköy Uygulama İmar Planı'nın çatılarla ilgili plan notu değişikliğine askı süresinde gelen 3 itiraz reddedildi: İSKİ'nin yağmur suyu ve çatı su giderlerinin atık su hatlarına bağlanmamasına dair not ekleme isteği, asansörsüz binalarda çatı tamiri ve sundurmaya izin istenmesi ile saçak genişliğinin 0.5 metreden 0.6 metreye çıkarılması istekleri kabul edilmedi. Buna karşılık Plan ve Proje Müdürlüğü'nün isteğiyle plan notundaki \"j) Çatı piyesi kullanımlarında da yukarıdaki hükümler uygulanır.\" maddesi kaldırıldı ve karar oybirliğiyle alındı. Alibeyköy planı içinde çatı yapmak isteyenler için saçak sınırı ve asansör şartı aynen geçerli kalıyor, çatı dairesi için belirlenen koşullar artık çatı piyeslerine uygulanmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0795e173012b",
+   "ozet": "Eminönü-Alibeyköy Tramvay Hattı'nın Eyüpsultan'dan geçen bölümünün imar planlarına işlenmesi için Eyüp Koruma Amaçlı Revizyon Nazım İmar Planı, Haliç Düzenleme Uygulama İmar Planı, Eyüp Camii ve Merkez Civarı Uygulama Planı ve Sadabad Tarihi ve Kentsel Sit Alanı Nazım İmar Planı'nda değişiklik onaylandı; değişiklik Defterdar, Nişancı, Merkez, Silahtarağa, Sakarya ve Alibeyköy mahallelerinde çoğunlukla yol ve açık alanları kapsıyor. Karar oybirliğiyle alındı. Sadabad bölgesinin 1/1000 ölçekli planı koruma kurulunca uygun bulunmadığı için Eyüpsultan Belediyesi tarafından ayrıca hazırlanacak; diğer bölümlerde tramvay hattının yapımının önü açılıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Alibeyköy"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Defterdar"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Nişancı"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Sakarya"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Silahtarağa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b323ada192f3",
+   "ozet": "Eyüpsultan'da Sakarya ve Emniyettepe mahallelerinde, İSKİ'ye ait arazide Alibeyköy Deresi kıyısındaki isimsiz parka \"Silahtarağa Gençlik Parkı\" adı verildi. Daha önce \"İgdaş Parkı\" ve \"Haliç İgdaş Parkı\" diye de anılan bu park için karar oybirliğiyle alındı. Parkın yapım ve onarım çalışmaları sürüyor; park bundan sonra resmi olarak bu adla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Emniyettepe"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Sakarya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2140ccc1214c",
+   "ozet": "Eminönü-Alibeyköy Tramvay Hattı için Fatih ve Eyüpsultan ilçelerinde 1/5000 ve 1/1000 ölçekli imar planı ile koruma amaçlı imar planı değişiklikleri kabul edildi; hat Fatih'te Rüstempaşa, Sarıdemir, Yavuz Sinan, Cibali, Yavuz Sultan Selim, Balat ve Ayvansaray, Eyüpsultan'da Defterdar, Nişancı, Merkez, Silahtarağa, Sakarya ve Alibeyköy mahallelerinden geçiyor. Karar oybirliğiyle alındı, planın kıyı kenar çizgisinin deniz tarafında kalan kısmı onay için Çevre ve Şehircilik Bakanlığı'na gönderilecek. Plan alanında bina bulunmuyor; bu değişiklikle tramvay hattının yapımı için imar zemini hazırlanmış oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Alibeyköy"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Defterdar"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Nişancı"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Sakarya"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Silahtarağa"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Ayvansaray"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Balat"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Cibali"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Rüstempaşa"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Sarıdemir"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Yavuz Sinan"
+    },
+    {
+     "ilce": "Fatih",
+     "mahalle": "Yavuz Sultan Selim"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8557eef117fd",
+   "ozet": "Eyüpsultan'da Alibeyköy Deresi'nin Alibey Barajı'ndan Haliç'e uzanan, İstanbul Bilgi Üniversitesi Santral Kampüsü yakınından başlayıp Alibey Barajı'na kadar giden güzergâhı, taşkın riski yüksek görüldüğü için imar planlarında İSKİ Hizmet Alanı (Dere Islahı ve Kolektör Güzergahı) olarak ayrıldı. Karar oybirliğiyle alındı. Bu şerit içindeki yerler derenin eksik ıslah işleri tamamlanmak üzere kamulaştırılabilecek ve sel riskine karşı önlem alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Akşemsettin"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Alibeyköy"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Emniyettepe"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Esentepe"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Güzeltepe"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Karadolap"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Sakarya"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Silahtarağa"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Çırçır"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9a42156c0655",
+   "ozet": "Eyüp İlçesi Sakarya Mahallesi'ndeki 851 ada 14 parselde bulunan tarihi çeşme, 1/1000 ölçekli uygulama imar planında Ticaret+Konut Alanı'ndan çıkarılıp tescilli Anıtsal Yapılar Alanı olarak gösterildi. Belediyeye ait 152 m²'lik bu parseldeki çeşme Koruma Grubu I olarak korunacak ve karar oybirliğiyle alındı. Bu parselde artık ticaret ya da konut yapılamayacak, yapılacak her işte Kültür Varlıklarını Koruma Bölge Kurulu'nun kararına uyulacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-eyupsultan:fb0cfd1f88ca",
+   "ozet": "Sakarya Mahallesi 632 ada 3 parseldeki belediyeye ait 12 numaralı binanın (Sakarya Semt Konağı) 3. katı, Obezite ve Diyabet Birimi olarak kullanılmak üzere Eyüp Kaymakamlığı Toplum Sağlığı Merkezi'ne 10.03.2021 tarihine kadar ücretsiz verildi. Karar oybirliğiyle alındı. Bu binada mahalleli obezite ve diyabet için sağlık hizmeti alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Sakarya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:05b1db942215",
+   "ozet": "Eyüp'te Sakarya Mahallesi Silahtar Ağa Caddesi'ndeki 851 ada 14 parselde bulunan tarihi çeşme, 1/5000 ölçekli nazım imar planına tescilli anıtsal yapı olarak işlendi. Belediyeye ait 152 m²'lik bu parsel planda ticaret ve konut alanındaydı; değişiklik, çeşmeyi 25.06.2013 tarihli kararla koruma altına alan kültür varlıklarını koruma kurulunun kararı doğrultusunda yapıldı ve oybirliğiyle kabul edildi. Mahallendeki bu tarihi çeşme artık planda da korunan kültür varlığı olarak yer alacak, parselde yapılacak işler bu korumaya uymak zorunda olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6fe5e5348fe3",
+   "ozet": "İSKİ'ye ait Eyüp İlçesi Emniyettepe Mahallesi 575 ada 5 nolu parseldeki 95.75 m² (9527/42171) hisse ile Sakarya (Silahtarağa) Mahallesi 736 ada 3 nolu parseldeki 78,50 m² (1/2) hissenin satılmasına izin verildi. Karar oybirliğiyle alındı. Bu iki parseldeki İSKİ payları satışa çıkarılabilecek; parsellerdeki diğer hissedarlar ve komşular için mülkiyet durumu değişebilir.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c41f2d24003a",
+   "ozet": "Eyüp'te 1/1000 ölçekli Alibeyköy Uygulama İmar Planı'nda, Alibeyköy Merkez ve Çırçır mahallelerinde bir kısmı ticaret+konut, bir kısmı konut alanında kalan parsellerin her biri tek kullanım ve tek yapılaşma kuralına bağlandı. Karar oybirliğiyle alındı. Bu parsellerde artık parselin tamamı ya yalnızca ticaret+konut ya da yalnızca konut alanı sayılacak; yapılaşma jeolojik-jeoteknik etüt raporlarına göre yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3e5e5c65cfa7",
+   "ozet": "Eyüp ilçesinde Silahtarağa ve Sakarya mahallelerinde bulunan ve Derne Parkı olarak bilinen parkın adı, Tataristan'ın ünlü şairi anısına Gabdulla Tukay Parkı oldu. Uluslararası Türk Kültürü Teşkilatı 2011 yılını Abdullah Tukay yılı ilan ettiği için verilen bu ad, komisyonun önerdiği yazımla oybirliğiyle kabul edildi. Mahallendeki park artık bu yeni adla anılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:53165693e792",
+   "ozet": "Eyüp İlçesi Sakarya Mahallesi'nde 246 pafta 634 ada 7 parselin yanındaki kadastral yola kaydırılmış olan 5.00 m'lik imar yolu, 634 ada 8 ve 10 parsellerin üzerinden geçirilecek şekilde 1/1000 ölçekli Alibeyköy Uygulama İmar Planı değiştirildi. Yolun kadastral yolda kalmasının teknik açıdan daha uygun olacağı belirtilse de parsele yol bağlantısı sağladığı için teklif uygun bulundu ve karar oybirliğiyle alındı. 8 ve 10 parsellerin sahipleri arsalarının bir kısmının yola ayrılmasından etkilenecek, 7 parselin yola çıkışı sağlanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

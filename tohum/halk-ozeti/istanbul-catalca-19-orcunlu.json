@@ -1,0 +1,51 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-catalca:fb2b9cd10a4c",
+   "ozet": "Örcünlü Mahallesi'ndeki 105 ada 95 parsel, her türlü alkollü içeceğin verilebileceği içkili yerler bölgesine eklendi ve belediyenin içkili yerler haritasına işlendi. Karar, jandarma ve kaymakamlığın güvenlik görüşleri de dikkate alınarak katılanların oybirliğiyle verildi. Bu parselde açılacak işyerleri artık alkollü içki satışı ve sunumu için ruhsat alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Örcünlü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-catalca:cec3e558fd9a",
+   "ozet": "Ferhatpaşa Mahallesi 212 ada 1 parseldeki yapımı bitmek üzere olan Çatalca Belediyesi Ticaret Merkezi'nde belediyeye ait işyerleri ile Örcünlü Mahallesi'ndeki 19.769,67 m² büyüklüğündeki 105 ada 39 parsel ve 7.782,45 m² büyüklüğündeki 105 ada 16 parselin alım ve satımı için Belediye Encümeni'ne yetki verildi. Hukuk ile Plan ve Bütçe komisyonlarının ortak raporu oybirliğiyle kabul edildi. Bu işyerleri ve arsalar artık meclise yeniden gelmeden Encümen kararıyla satılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Ferhatpaşa"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Örcünlü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-catalca:d01088f4e51f",
+   "ozet": "Örcünlü Mahallesi'nde Kırman Çıkmazı No:7 (101 ada 147 parsel), İzzettin Mahallesi'nde Kestanelik Caddesi No:117/1A (147 ada 6 parsel) ve Subaşı Mahallesi'nde Pilotlar Çıkmazı No:11 (147 ada 6 parsel) adreslerindeki işyerleri, her türlü alkollü içeceğin verilebileceği içkili yer bölgesi haritasına eklendi. İmar Komisyonu raporu meclisin 10/06/2022 tarihli toplantısında oybirliğiyle kabul edildi. Bu adreslerdeki işyerleri artık içki ruhsatı alarak alkollü içecek sunabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Subaşı"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Örcünlü"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "İzzettin"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

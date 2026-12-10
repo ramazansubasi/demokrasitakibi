@@ -1,0 +1,397 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:e750a659b3f7",
+   "ozet": "Üsküdar ilçesindeki 1/5000 ölçekli nazım imar planlarına imar hakkı aktarımı kuralları eklendi: imar planında kamusal alanda kalan ve bu yüzden yapı yapılamayan parsellerin inşaat hakkı başka bir parsele aktarılabilecek. Değişiklik, Kısıklı Mahallesi 2773 ada 5 parsel ve 2774 ada 2 parsel sahiplerinin belediyeye açtığı ve belediyenin kaybettiği kamulaştırmasız el atma davaları gibi davaların yüksek mali yükünü azaltmak için hazırlandı ve oybirliğiyle kabul edildi. Arsası park, yol gibi kamusal alanda kalan sahipler, davalarından vazgeçerse inşaat haklarını aktarma yoluna gidebilecek; uygulama ayrıntıları alt ölçekli planlarda belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dab719fff987",
+   "ozet": "Üsküdar'da Altunizade, Acıbadem ve Barbaros mahallelerini kapsayan 382,23 hektarlık alan için hazırlanan yeni 1/5000 ölçekli Nazım İmar Planı teklifi onaylanmadı; plan yeniden değerlendirilmek üzere Şehir Planlama Şube Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik bu mahallelerde 1991 tarihli Altunizade ve 1997 tarihli Üsküdar Merkez planları geçerli kalıyor, mahalleli için yapılması gereken bir şey yok.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Acıbadem"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Altunizade"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2a71d16f2ad2",
+   "ozet": "Üsküdar'da Altunizade, Bulgurlu Kısıklı, Üsküdar Merkez, Ünalan, Örnek, Esatpaşa ve Fetih mahalleleri ile Ünalan Mahallesi Güneyi imar planlarına çatı yapımı için önerilen \"mansard çatı\" plan notları reddedildi; yerine konut yapılabilen parsellerde çatı dairesi yapılmasına izin veren yeni kurallar eklendi. Yeni kurallara göre çatı iki ayrı eğimli yapılabilecek: birinci yüzey son kattan 1,50 m içeri çekilip 2.20 m yükseklikle, ikinci yüzey %20 eğimle oluşturulacak, mahya yüksekliği 4.50 m'yi geçemeyecek ve çatı dairelerine asansör hizmet etmek zorunda olacak; karar oybirliğiyle alındı. Bu bölgelerde binanı yenilersen çatıda bu kurallara uygun, oturulabilir bağımsız daire yapabileceksin ve bu daireler bina yüksekliği sınırına sayılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Altunizade"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Bulgurlu"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Kısıklı"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ünalan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0616a745932e",
+   "ozet": "Üsküdar Merkez ve Altunizade imar planlarına, belediyenin planda gösterilen bina kütlelerinin yerini ve cephe ölçülerini değiştirebilmesini sağlayan yeni bir plan notu eklendi; bu değişiklik ancak kütle alanı aşılmadan, yapı düzeni bozulmadan, fazladan bodrum kat kazanılmadan ve imar planındaki kat sayısı artırılmadan yapılabilecek. Üsküdar Merkez planındaki Genel Hükümler 3 numaralı not ile 2.1 numaralı not iptal edildi ve karar oybirliğiyle alındı. Bu bölgelerde kentsel dönüşümle binasını yeniden yaptırmak isteyenler, otoparkı parsel içinde daha kolay çözebilecek ve kat sayısı artmadan daha uygun bina tasarımı yaptırabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Altunizade"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e875e980b811",
+   "ozet": "Barbaros Mahallesi'nde 1129 ada 42, 44, 45 ve 46 parseller çevresindeki imar planına yapılan itirazlar sonucunda, 42 parselin kuzeyinden geçen 7 metrelik yol iptal edilip Park Alanı'na, 44-45-46 parseller arasındaki 7 metrelik çıkmaz sokak iptal edilip 4 kata kadar yapılabilen Konut Alanı'na, 45 parselin kuzeyindeki yol ise kısmen konuta kısmen parka alındı. Böylece yol alanı 4783 m²'den 2832 m²'ye düşerken park alanı 5174 m²'den 6452 m²'ye, konut alanı 6948 m²'den 7621 m²'ye çıktı ve karar oybirliğiyle alındı. Bu parsellerde yapılabilecek toplam inşaat alanı değişmiyor, ancak değeri artan parsellerin sahiplerinden değer artış payı alınması değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:161aaa550d9d",
+   "ozet": "Altunizade Mahallesi'ndeki 11 ada 32 parsel için mahkeme iptal kararıyla plansız kalan alana yeni 1/5000 ölçekli nazım imar planı yapıldı ve parsel en çok 3 katlı Konut Alanı olarak belirlendi (TAKS 0,20, KAKS 0,60). Parselin altından metro hattı geçtiği için yapılacak işlerde Raylı Sistem Daire Başkanlığı'nın görüşü alınacak, otopark ihtiyacı parselin kendi içinde karşılanacak; karar oyçokluğuyla alındı. Bu parselde yeni yapılaşma için önce Üsküdar Belediyesi'nin 1/1000 ölçekli uygulama imar planını hazırlayıp onaylatması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Altunizade"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c67ccf86304d",
+   "ozet": "Altunizade Mahallesi'nde Atıfbey Sokağı'ndaki 1313 ada 86 parselin plana göre kaldırım (yol alanı) olarak ayrılan kısmı, TAKS 0.25, KAKS 1.00 ve en çok 14.50 metre (4 kat) yapılaşma şartlarıyla Konut Alanı'na alındı. Plan değişikliği, fiili duruma uygun olduğu ve inşaat alanını artırmadığı gerekçesiyle oyçokluğuyla kabul edildi. Parseldeki 1986 ruhsatlı 5 katlı binanın sahipleri, yolun araç izi değişmeden, binayı yıkıp yeniden yapma imkânı kazanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Altunizade"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:247cf9ba6bc9",
+   "ozet": "Barbaros Mahallesi 1129 ada 42, 44, 45 ve 46 parsellere ait imar planına yapılan 28 itiraz görüşüldü: 44 ve 45 parseller arasındaki 7 metre genişliğinde, yaklaşık 459 m²'lik çıkmaz yol kaldırılacak, 45 ile 50 parsel arasındaki yaklaşık 920 m²'lik yol ve 42 parselin kuzeydoğusundaki yol alanı da Belediyenin hazırladığı paftalara göre yeniden düzenlenecek. Park alanının konuta alınması, dere koruma ve taşkın alanı sınırının kaldırılması ve riskli binalara ilave 1 kat izni veren notun eklenmesi istekleri reddedildi; karar oybirliğiyle alındı. Bu parsellerde oturanlar yenileme sırasında kapalı site yapabilecek, ancak park ve dere çevresindeki yapılaşma kısıtlamaları aynen sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:d99637c3652c",
+   "ozet": "Üsküdar Merkez Bölgesi ve Altunizade Bölgesi uygulama imar planlarına, konut alanlarında planda çizilen bina kütlelerinin yerini ve cephe ölçülerini belediyenin değiştirebilmesine izin veren bir plan notu eklendi; bu, toplam bina alanını aşmamak ve yapı düzenini değiştirmemek şartına bağlı. Amaç, otopark girişleri yüzünden küçülen yeni binaları ve girintili çıkıntılı bina şekillerinin depremde yarattığı sorunları çözerek kentsel dönüşümü hızlandırmak; karar oy birliğiyle alındı. Bu bölgelerde binasını yıkıp yeniden yaptırmak isteyenler, kat ya da nüfus artışı olmadan binalarını daha rahat tasarlatabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Altunizade"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:760b2cd44167",
+   "ozet": "Üsküdar'ın Acıbadem Mahallesi'nde (tapuda Bulgurlu), Hasan Tan İlköğretim Okulu'nun bahçesine bitişik 626,00 m² büyüklüğündeki 1090 ada 7 parsel, eski planda ilkokul alanındayken mahkeme kararıyla plansız kalmıştı; meclis bu parseli TAKS:0.25, KAKS:1.00 yapılaşma şartlarıyla Konut Alanı'na alan 1/1000 ölçekli planı ilçeden geldiği şekliyle onayladı. Milli Eğitim bu yere ihtiyacı olmadığını bildirdi ve karar oybirliğiyle alındı. Üzerinde ruhsatlı bir konut bulunan bu parselin sahipleri artık konut planına göre yapı yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Acıbadem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8b6c4c29279e",
+   "ozet": "Üsküdar'da Altunizade, Bulgurlu Kısıklı, Üsküdar Merkez, Ünalan, Örnek, Esatpaşa ve Fetih mahalleleri ile Ünalan Mahallesi Güneyi imar planlarına binaların çatılarının \"mansard çatı\" şeklinde yapılmasını öngören plan notu ekleme teklifi onaylanmadı, yeniden değerlendirilmek üzere Üsküdar Belediyesi'ne geri gönderildi. Büyükşehir İmar Şube Müdürlüğü, teklifte çatı aralarının ayrı daire olarak kullanılamayacağına dair bir hüküm bulunmadığını ve bunun bölgeye ek yapı ve nüfus yoğunluğu getirebileceğini belirtti; karar oybirliğiyle alındı. Bu bölgelerdeki binalarda çatı yapımına ilişkin kurallar şimdilik değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Altunizade"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ünalan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fd6309e90b30",
+   "ozet": "Üsküdar Merkez imar planındaki riskli yapı plan notu yeniden düzenlendi: 309, 310, 311, 1204, 11, 12, 1164, 1808, 522, 521, 1188, 520, 1339 numaralı adalar gibi kapsam dışı bırakılan adalar ve 1340, 514, 648 adalardaki sayılan parseller dışında, riskli yapı tespiti yapılmış binalar yıkılıp yeniden yapılırken otoparkın tamamı parselde karşılanırsa, birleştirilerek en az 800 m² olan parsellerde ya da adanın tamamı birleştirilirse ilave 1 kat yapılabilecek. Komşu parsel tescilli, kamuya ait, donatı alanı ya da ruhsatlı binalıysa ve parseller teknik olarak birleştirilemiyorsa birleştirme şartı aranmayacak; komisyon raporu CHP ve İYİ Parti Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Üsküdar Merkez'de riskli binada oturuyorsan bu şartları sağladığında binan yeniden yapılırken 1 kat fazla hak alabilirsin.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:0c025eae8768",
+   "ozet": "Barbaros Mahallesi'nde 18 adadaki yeşil alana, bağışçılar tarafından belediyeye ücretsiz olarak bir aile sağlığı merkezi yaptırılacak; bağış, merkeze Sermin Uslu adının verilmesi şartıyla kabul edildi. Belediye Başkanına, inşaat için İl Sağlık Müdürlüğü ile iş birliği protokolü imzalama yetkisi verildi ve karar oybirliğiyle alındı. Merkez yapıldığında Barbaros Mahallesi'nde oturanlar aile hekimliği hizmetini mahallelerinde alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:a80e5e60c090",
+   "ozet": "Üsküdar Merkez imar planındaki riskli binalarla ilgili plan notuna gelen 64 itiraz incelendi; riskli binası yıkılıp yeniden yapılırken birleştirilerek en az 800 m² parsel oluşturan ya da adanın tamamını birleştiren yerlere 1 kat ek hak veren kuralın dışında tutulan adalara 11, 12, 1164, 1808, 522, 521, 1188, 520 ve 1339 adalar ile 1340, 514 ve 648 adalardaki belirlenen parseller de eklendi. Nuhkuyusu Caddesi'nin doğusunda Barbaros ve Altunizade mahallelerinde kalan 11, 12, 1164 ve 1808 adalarda binaların büyük kısmı yenilendiği için ek kata gerek görülmedi; ayrıca ruhsatlı ya da iskânlı binalara da birleştirme şartıyla ek kat yolu açıldı, diğer itirazlar reddedildi. Karar oybirliğiyle alındı; bu adalarda oturuyorsan kentsel dönüşümde 1 kat ek hakkından yararlanamayacaksın.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Altunizade"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:716c6da1cf9f",
+   "ozet": "Barbaros Mahallesi'nde Üsküdar Devlet Hastanesi, polis lojmanları ve Burhan Felek Köşkü'nün bulunduğu 1812 ada 101 parsele ilişkin 18.01.2022 tarihli imar planı değişikliğine askı süresinde yapılan 4 itiraz, üst ölçekli plana aykırı olduğu ve plan bütünlüğünü bozduğu gerekçesiyle reddedildi. İl Sağlık Müdürlüğü'nün 250 yataklı Devlet Hastanesi için 50.810 m² alanın tamamını sağlık alanı yapma talebi ile 12 m genişliğindeki eski imar yolunun ve cep otoparkının korunması talebi de reddedilenler arasında. Karar oybirliğiyle alındı; plan olduğu gibi kalacak, ancak Seyid Ahmet Deresi kamulaştırma hattı için İSKİ'den, parselin kuzeydoğusundaki İlkokul Alanı'na ihtiyaç olup olmadığı için de Milli Eğitim Müdürlüğü'nden yeniden görüş istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:36ea58fb5d58",
+   "ozet": "Barbaros Mahallesi'nde Üsküdar Devlet Hastanesi'nin bulunduğu 1812 ada 101 parselin bir kısmı için imar planı değişikliği, İstanbul 6 Numaralı Kültür Varlıklarını Koruma Bölge Kurulu'nun düzeltmeleriyle onaylandı: hastane binası yıkılıp yeniden yapılabilecek, park alanının bir kısmı sağlık tesisi ve rehabilitasyon ve bakım merkezi alanına, sağlık alanının bir kısmı sosyal kültürel merkez olarak belediye hizmet alanına alındı, ilkokul alanı korundu. Burhan Felek Köşkü ile Tebessüm Kafe tescilli bina olarak işlendi ve belediye hizmet alanında bu tescilli yapılar dışında yeni yapı yapılamayacak; karar CHP ve İYİ Parti Grubunun muhalefetiyle oyçokluğuyla alındı. Mahallede yeni hastane ve rehabilitasyon merkezi yapımının önü açılıyor, projeler için koruma kurulundan uygun görüş alınması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:68ffefb56efa",
+   "ozet": "Üsküdar Barbaros Mahallesi'nde 1129 ada 42, 44, 45 ve 46 parsellerde, mahkeme kararlarıyla iptal edilen 0.50 yapılaşma şartı yerine konut ve yol kullanımları korunarak yapılaşma koşulu 0.25/1.00 ve en çok 14.50 m bina yüksekliği olarak belirlendi; 45 parseldeki otopark alanının bir kısmı konut alanına alındı, 46 parselin kuzeyi Park Alanı'na, 44 ve 46 parsellerin güneyi Dere Koruma Bandı'na ayrıldı ve 50 parsel sınırından 7 m'lik yol önerildi. 44 ve 46 parseller taşkın önlemli yapılaşma alanına alındı ve plan Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu parsellerde oturanlar ve mülk sahipleri yeni koşullara göre bina yapabilecek; plan değişikliğinden doğan değer artışı için değer artış payı alınması gündemde.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d720574c659d",
+   "ozet": "Üsküdar Barbaros Mahallesi'ndeki 1812 ada 101 parselde, Üsküdar Devlet Hastanesi'nin yıkılıp yeniden yapılabilmesi için imar planı değiştirildi: alan çoğunlukla Sağlık Tesisi Alanı olacak, Burhan Felek Köşkü ile Tebessüm Kafe'nin bulunduğu kısım Belediye Hizmet Alanı (Sosyal Kültürel Merkez), park alanının bir kısmı Sosyal Tesis Alanı (Rehabilitasyon ve Bakım Merkezi) oldu; ilkokul alanı korunuyor ve tescilli yapılar plana işlendi. Değişiklik sağlık tesisi ve park alanını azaltıp belediye hizmet ve sosyal tesis alanını artırıyor; karar CHP ve İYİ Parti Grubunun muhalefetiyle oyçokluğuyla kabul edildi. Bu kararla hastanenin aynı arsada yeniden yapılmasının önü açılıyor, park alanı ise küçülüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:309ec0b81a36",
+   "ozet": "Barbaros Mahallesi'nde 1137 ada 40 ve 41 parseller arasındaki 653 m²'lik park alanının bir kısmının 7 metre genişliğinde yola çevrilerek çıkmaz Çamlık Sokağı'nın Sedef Sokağı'na bağlanmasına karşı çevredeki 6 sitenin yöneticilerinin yaptığı itiraz reddedildi. Belediye, itfaiye gibi acil durum araçlarının sokağa ulaşabilmesi ve park sorununun çözülmesi gerekçesini öne sürdü; karar oyçokluğuyla alındı. Plan değişikliği geçerli kalıyor, yani bu alan park yerine yol olarak açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:c4aaf651ed50",
+   "ozet": "Barbaros Mahallesi'nde Üsküdar Devlet Hastanesi, polis lojmanları ve Burhan Felek Köşkü'nün bulunduğu 1812 ada 101 parsel için uygulama imar planı değişikliği kabul edildi: tescilli eserler plana işlendi, sağlık tesisi alanının bir bölümü belediye hizmet alanına, park alanının bir kısmı ise sağlık tesisi, sosyal tesis ve yol alanına alındı. Karar oyçokluğuyla alındı. Hastane alanında yeni yapılaşmanın önü açılıyor; parkın bir kısmı yapılaşmaya açıldığı için çevrede trafik artabilir.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:68432ed6d77c",
+   "ozet": "Barbaros Mahallesi'nde 1129 ada 42, 44, 45 ve 46 parseller ile yanlarındaki tescil dışı alan için mahkeme kararları doğrultusunda yeni 1/1000 ölçekli uygulama imar planı kabul edildi; konut alanlarında yapılaşma KAKS:0,50'den KAKS:1,00'e çıkarıldı, en fazla 14.50 m yükseklikte 4 kat bina yapılabilecek. Planda park alanı, yol, dere koruma bandı ve taşkına karşı önlemli yapılaşma alanı da yer alıyor; karar oybirliğiyle alındı. Bu parsellerde yeni bina yapılabilmesi için park ve yol gibi kamuya ayrılan alanların belediyeye bedelsiz bırakılması ve otoparkın parsel içinde karşılanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1971d665492b",
+   "ozet": "Üsküdar'ın Barbaros Mahallesi'nde 1137 ada 40 ve 41 parseller arasında kalan 653 m² büyüklüğündeki park alanı, 7 metrelik yol alanına çevrildi ve 12 metrelik yola bağlanacak. Amaç, çıkmaz sokak olan Çamlık Sokağı'nı Sedef Sokağı'yla birleştirmek; karar oy çokluğuyla alındı. Çamlık Sokağı'nda araçların dönme ve park sorunu azalacak, itfaiye gibi acil durum araçları sokağa daha kolay ulaşabilecek, ancak bu park alanı ortadan kalkacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:a856eb5e2812",
+   "ozet": "Barbaros Mahallesi'nde 1137 ada 40 ve 41 parseller arasında kalan, 653 m² büyüklüğündeki yeşil alanın bir kısmı plandaki Park Alanı'ndan 7 metre genişliğinde Yol Alanı'na alındı; amaç çıkmaz olan Çamlık Sokağı'nı Sedef Sokağı'yla birleştirmek. Karar oyçokluğuyla kabul edildi. Çamlık Sokağı'nda oturanlar için araç manevrası ve park sorunu azalacak, yangın gibi acil durumlarda itfaiye ve yardım ekipleri sokağa daha kolay ulaşabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2734410677a5",
+   "ozet": "Üsküdar'daki Barbaros Mahallesi'nde bulunan Müjdat Gezen Sokağı'nın adının, 15 Temmuz Şehitler Köprüsü'nde gazi olan Tayyip Ayvalıoğlu'nun adıyla \"Tayyip Ayvalıoğlu Sokağı\" olarak değiştirilmesi talebi, coğrafi bilgi ve adres sistemini bozacağı gerekçesiyle reddedildi. Karar oybirliğiyle alındı. Sokağın adı Müjdat Gezen Sokağı olarak kalıyor, bu sokakta oturanların adresi değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ed4dcae48f41",
+   "ozet": "Üsküdar Barbaros Mahallesi'nde Altunizade Uygulama İmar Planı'nda konut alanında kalan 1164 ada 32 parselde, yaklaşık 550 m² taban alanlı tek blok ve H=12,50 m yükseklik kaldırılarak yerine yaklaşık 275 m² taban alanlı 2 yeni blok önerildi. Meclis bunu \"18.03.1991 tarihli 1/1000 ölçekli Altunizade Uygulama İmar Planı plan şartları aşılamaz\" notu eklenerek değiştirilmiş haliyle, CHP Grubu'nun karşı çıkmasıyla oy çokluğuyla kabul etti. Parseldeki 4 katlı binanın sahipleri binayı yıkıp aynı toplam taban alanıyla 2 ayrı blok olarak yeniden yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:f07cabc260ce",
+   "ozet": "Barbaros Mahallesi 169 pafta 1164 ada 32 parselde, şu an 4 katlı bina bulunan arsadaki eski plan bloğu kaldırılıp yerine 2 adet yeni bina bloğu çizildi; plandaki blok taban alanı ve izin verilen bina yüksekliği aynı kalıyor, yalnızca blokların şekli değişiyor. Belediye Meclisi kararı oyçokluğuyla kabul etti. Bu parselde bina yenilenirse 2 ayrı blok yapılabilecek, ancak bölgede bina ve nüfus yoğunluğu artmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:0bc8d0315eaf",
+   "ozet": "Barbaros Mahallesi Serçe Sokak Numara:15'teki belediye binasının giriş katı ön tarafındaki iki odalı bölüm, Çok Engelli Görmeyen Çocuklara ve Ailelerine Destek Derneği'nin kullanımına verilecek; bunun için dernekle ortak işbirliği protokolü imzalaması için Belediye Başkanına yetki verildi. Karar oybirliğiyle alındı. Protokol kaymakamlığın izni alındıktan sonra imzalanacak ve görme engelli çocuklar ile aileleri bu adreste derneğin hizmetlerinden yararlanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:ebfa466c856b",
+   "ozet": "Barbaros Mahallesi Serçe Sokak Numara:15'teki belediyeye ait iki katlı binanın 2'nci katı, Türkiye Yeşilay Cemiyeti ile yapılacak ortak hizmet projesi kapsamında Türkiye Bağımlılıkla Mücadele Eğitim Merkezi olarak kullanılacak; protokolü imzalamak için Belediye Başkanına yetki verildi. Karar oybirliğiyle alındı. Protokol imzalandıktan sonra bu binada bağımlılıkla mücadele eğitimleri verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8cbeaf3b2816",
+   "ozet": "Üsküdar'ın Barbaros Mahallesi'nde 458 ada 34-35-46 parseller ile 458 ada 48 parsel arasında kalan ve bugün açık otopark olarak kullanılan tescilsiz alanın bir kısmı, Yeşil Alan'dan Trafo Alanı'na alındı. Bu trafo, Üsküdar-Ümraniye-Çekmeköy metro hattının elektriğini TEİAŞ'tan sürekli alabilmesi için yapılacak ve karar oybirliğiyle kabul edildi. Bu yeşil alanda park yerine metro için trafo kurulabilecek; trafonun bulunacağı yerde can ve mal güvenliği için önlem alınması şartı konuldu.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fb774cd73941",
+   "ozet": "Üsküdar'da Altunizade, Acıbadem ve Barbaros mahallelerini kapsayan 18.03.1991 tarihli Altunizade Uygulama İmar Planı'na yeni plan notları eklendi: binası olan parsellerde bina yıkılıp yeniden yapılırsa eğim nedeniyle açığa çıkan 1. ve 2. bodrum katlar oturuma açılabilecek ve emsale sayılmayacak, boş parsellerde bu hüküm uygulanmayacak. Bina yükseklikleri de 2 katlı alanlarda en fazla 7.50 m, 3 katlılarda 11.00m, 4 katlılarda 14.50m, 5 katlılarda 18.00m olarak belirlendi; karar oybirliğiyle alındı. Bu mahallelerde eski binasını kentsel dönüşümle yeniden yaptıracak ev sahipleri bodrum katları daha geniş kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Acıbadem"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Altunizade"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:331e654a4140",
+   "ozet": "Altunizade, Acıbadem ve Barbaros mahallelerini kapsayan 18/03/1991 tarihli Altunizade İmar Planı'na yeni plan notları eklendi: bodrum kat ve çatı arası kullanımlarında yürürlükteki İmar Yönetmeliği geçerli olacak, kazanılan iskan katları emsale sayılmayacak ve bina yükseklikleri metre yerine kat olarak tanımlandı (6.50 m yerine 2 kat, 9.50 m yerine 3 kat, 12.50 m yerine 4 kat, 15.50 m yerine 5 kat). Karar, kentsel dönüşümü desteklemek amacıyla oybirliğiyle alındı. Bu mahallelerde eski binasını yenilemek isteyen mülk sahipleri, eğimli arazide açığa çıkan bodrum katları emsale saydırmadan kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Acıbadem"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Altunizade"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b5a4cf5b32d8",
+   "ozet": "Üsküdar Barbaros Mahallesi'nde Devlet Demiryolları'na ait 22834 m² büyüklüğündeki 190 pafta 1812 ada 73 parselin tamamen park alanı yapılması teklifi onaylanmadı; teklif yeniden hazırlanmak üzere Planlama Müdürlüğü'ne geri gönderildi. Yeni teklifte korunması gereken ağaçların olduğu kısım park, sert zeminli spor alanları ise ortaöğretim okulu alanı olarak düzenlenecek ve parselin güneyindeki park alanı da birlikte ele alınacak. Karar oybirliğiyle alındı; parselin plandaki durumu şimdilik değişmiyor, yeni plan hazırlanınca yeniden meclise gelecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

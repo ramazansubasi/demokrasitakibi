@@ -1,0 +1,395 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:918fd8bfbc25",
+   "ozet": "Şile'deki 1/1000 ölçekli uygulama imar planlarına, Yakuplu (Ağva) planı hariç, yeni bir plan notu eklendi: üstü açık yüzme havuzları emsal (inşaat alanı) hesabına katılmayacak, yola ve yan parsele en fazla 2.00 metre yaklaşabilecek, yanında park varsa bu mesafe 1 metreye kadar inebilecek ve havuz bahçe alanının %20'sini geçemeyecek. Büyükşehir Belediye Meclisi kararı, komisyonun eklediği bahçe sınırıyla birlikte oybirliğiyle aldı. Şile'de bahçesine açık havuz yapmak isteyenler bu mesafe ve büyüklük sınırlarına uymak zorunda olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Ahmetli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Akçakese"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Alacalı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Avcıkoru"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Ağaçdere"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Bozgoca"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Bucaklı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Bıçkıdere"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Darlık"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Değirmençayırı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Doğancılı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Erenler"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Geredeli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Hasanlı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Karabeyli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Karacaköy"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Karakiraz"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Karamandere"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kervansaray"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kurfallı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kurna"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kömürlük"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Meşrutiyet"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Oruçoğlu"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Osmanköy"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Ovacık"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Sahilköy"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Sofular"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Sortullu"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Teke"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Ulupelit"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yaka"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yaylalı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yazımanayır"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yeniköy"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yeşilvadi"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çavuş"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çelebi"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çengilli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Üvezli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "İmrendere"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "İsaköy"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Şuayipli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f5c75b57836f",
+   "ozet": "Şile İlçesi'ndeki 51 adet 1/1000 ölçekli uygulama imar planında havuz kuralı değişti: üstü kapalı olmayan yüzme havuzları yapılaşma hakkı hesabına katılmayacak, yola ve yan parsele en fazla 2.00 m yaklaşabilecek, park komşusuysa bu mesafe 1 metreye kadar inebilecek. İlçe belediyesinin teklifi, havuzun bahçe alanının %20'sini geçemeyeceği şartı eklenerek değiştirilmiş haliyle oybirliğiyle kabul edildi. Şile'de bahçesine açık havuz yapmak isteyenler bu sınırlara uymak zorunda olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Ahmetli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Akçakese"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Alacalı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Avcıkoru"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Ağaçdere"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Bozgoca"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Bucaklı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Bıçkıdere"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Darlık"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Değirmençayırı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Doğancılı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Erenler"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Geredeli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Hasanlı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kabakoz"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Karabeyli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Karacaköy"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Karakiraz"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Karamandere"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kervansaray"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kurfallı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kurna"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Kömürlük"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Meşrutiyet"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Oruçoğlu"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Osmanköy"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Ovacık"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Sahilköy"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Sofular"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Sortullu"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Teke"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Ulupelit"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yaka"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yaylalı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yazımanayır"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yeniköy"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yeşilvadi"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çavuş"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çayırbaşı"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çelebi"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Çengilli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Üvezli"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "İmrendere"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "İsaköy"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Şuayipli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sile:dd134241e010",
+   "ozet": "Yaylalı Mahallesi'nin 17.01.2014 tarihli 1/1000 ölçekli uygulama imar planı yenilendi; kadastro ölçüm ve çizim hatalarıyla düzeltilen parsel sınırları imar planıyla uyumlu hale getirilecek. Karar oybirliğiyle alındı. Yaylalı'da parsel sınırı ile imar planı uyuşmadığı için mağdur olan mülk sahiplerinin sorunu giderilecek; yeni yapılaşmada zemin etüdü, dere kenarlarında 13'er metrelik yapı yasağı ve doğal gaz hattına en az 1,25 metre mesafe gibi kurum şartlarına uyulması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Yaylalı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
