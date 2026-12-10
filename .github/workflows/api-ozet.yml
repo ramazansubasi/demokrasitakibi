@@ -1,0 +1,103 @@
+name: Halk Özeti (Claude API)
+# Kalan kararlara Claude API (Message Batches, yarı fiyat) ile Halk Özeti yazar.
+# İlçeler bekleyen karar sayısına göre küçükten büyüğe, ilçe içinde mahalle mahalle işlenir;
+# sonuçlar tohum/halk-ozeti/ dosyalarına yazılıp depoya eklenir, site bunları gösterir.
+# Anahtar: depo sırrı ANTHROPIC_API_KEY (Settings → Secrets and variables → Actions).
+on:
+  workflow_dispatch:
+    inputs:
+      ilceler:
+        description: "İlçe kodları, boşlukla (ör. istanbul-sultanbeyli). Boş: özet dosyası olmayan ilçeler sırayla"
+        default: ""
+      adet:
+        description: "İlçe boşsa kaç ilçe işlensin (0: hepsi)"
+        default: "1"
+      sinir:
+        description: "İlçe başına en fazla karar (0: hepsi; deneme için ör. 20)"
+        default: "0"
+      model:
+        type: choice
+        options: [claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5]
+        default: claude-opus-5-5
+      yayin:
+        type: choice
+        description: "main: doğrudan ana dala yaz; pr: ayrı dal ve çekme isteği"
+        options: [main, pr]
+        default: main
+      tahmin:
+        type: boolean
+        description: "Yalnızca maliyet tahmini (API'ye gitmez)"
+        default: false
+      devam:
+        description: "Önceki çalıştırmanın toplu istek kimlikleri (msgbatch_…), boşlukla; sonuçlarını toplar"
+        default: ""
+concurrency:
+  group: api-ozet
+  cancel-in-progress: false
+permissions:
+  contents: write
+  pull-requests: write
+  actions: write
+jobs:
+  ozet:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e ".[api]"
+      # topla.yml'in havuzu (yalnızca okunur; önbelleğe geri yazılmaz)
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            veri
+            cache
+          key: havuz-api-${{ github.run_id }}
+          restore-keys: havuz-
+      # Hazır özetler havuza yazılır (zaten özetlenenler atlansın), mahalle eşleştirmesi güncellenir
+      - run: python -m demokrasitakibi ice-aktar > /dev/null
+      - run: python -m demokrasitakibi eslestir
+      - name: Özetle
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ILCELER: ${{ inputs.ilceler }}
+          ADET: ${{ inputs.adet }}
+          SINIR: ${{ inputs.sinir }}
+          MODEL: ${{ inputs.model }}
+          TAHMIN: ${{ inputs.tahmin }}
+          DEVAM: ${{ inputs.devam }}
+        run: |
+          set -o pipefail
+          arg=(--model "$MODEL" --sure 320)
+          if [ -n "$ILCELER" ]; then arg+=($ILCELER); else arg+=(--sirayla "$ADET"); fi
+          [ "$SINIR" != "0" ] && arg+=(--sinir "$SINIR")
+          [ "$TAHMIN" = "true" ] && arg+=(--tahmin)
+          for b in $DEVAM; do arg+=(--devam "$b"); done
+          python -m demokrasitakibi api-ozet "${arg[@]}" 2>&1 | tee cikti.txt
+          { echo '```'; grep -v '^INFO' cikti.txt | grep -v '^|' ; echo '```'; grep '^|' cikti.txt || true; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Depoya yaz
+        if: ${{ !inputs.tahmin }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          YAYIN: ${{ inputs.yayin }}
+        run: |
+          git add tohum/halk-ozeti
+          if git diff --cached --quiet; then echo "yeni özet yok"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          n=$(git diff --cached --name-only | wc -l)
+          ilceler=$(git diff --cached --name-only | sed -E 's#.*/istanbul-([a-z]+)-[0-9]+-.*#\1#' | sort -u | tr '\n' ' ')
+          git commit -q -m "Halk Özeti (Claude API, ${{ inputs.model }}): ${ilceler}(${n} dosya)"
+          if [ "$YAYIN" = "main" ]; then
+            git pull -q --rebase origin main && git push -q origin HEAD:main
+            # GITHUB_TOKEN ile yapılan push başka iş akışını tetiklemez: siteyi elle yayınla
+            gh workflow run site.yml --ref main
+          else
+            dal="api-ozet/${{ github.run_id }}"
+            git push -q origin "HEAD:refs/heads/$dal"
+            gh api repos/${{ github.repository }}/pulls -f title="Halk Özeti (Claude API): ${ilceler}" \
+              -f head="$dal" -f base=main -f body="api-ozet iş akışı, çalıştırma ${{ github.run_id }}" \
+              --jq .html_url || echo "Çekme isteği açılamadı; dal: $dal"
+          fi
