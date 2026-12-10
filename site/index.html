@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mahallem · Demokrasi Takibi</title>
 <meta name="description" content="İstanbul'daki belediye meclis kararlarını mahallene göre gör: Halk Özeti, karar metni ve kaynağı.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#1f3fae">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -17,6 +20,7 @@ a{color:var(--lnk)}
 .hero{background:var(--cob);color:#fff;padding:calc(env(safe-area-inset-top,0px) + 20px) 0 28px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px;color:#cfd8ff}
 .top b{color:#fff;font-size:15px}
+.marka{display:inline-flex;align-items:center;gap:9px}.marka img{width:28px;height:28px;flex:none}
 .pick{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .pick label{color:#cfd8ff}
 .pick label:not(:first-child){margin-left:6px}
@@ -97,7 +101,7 @@ summary{cursor:pointer;color:var(--lnk);font-weight:600}
 </head>
 <body>
 <section class="hero"><div class="in">
-  <div class="top"><span><b>Demokrasi Takibi</b> · İstanbul</span>
+  <div class="top"><span class="marka"><img src="logo.svg" alt="" width="28" height="28"><span><b>Demokrasi Takibi</b> · İstanbul</span></span>
     <div class="pick"><label for="ilc">İlçe</label><select id="ilc"></select><label for="sel">Mahalle</label><select id="sel"></select></div></div>
   <p class="ilce" id="ilce"></p>
   <h1 id="ad">Mahallem</h1>
