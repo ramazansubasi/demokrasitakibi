@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:e0a6980207f8",
+   "ozet": "Feyzullah Mahallesi 25 paftadaki 1149 ve 1150 adalarda, mahkeme kararları üzerine 1/5000 ölçekli Maltepe E-5 Güneyi Nazım İmar Planı'ndaki toplu arsa düzenlemesi (18. Madde) sınırı kaldırıldı ve bu adalarda düzenleme sınırlarının 1/1000 ölçekli planda belirleneceği notu eklendi. İmar ve Bayındırlık Komisyonu raporu oybirliğiyle kabul edildi. Bu iki adada parselin varsa, arsa düzenlemesinin kapsamı artık 1/1000 ölçekli uygulama planına göre belirlenecek; 1150 ada 5, 6, 7 ve 8 parseller şimdilik park alanında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Feyzullah"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

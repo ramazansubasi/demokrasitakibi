@@ -1,0 +1,21 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-catalca:65f5d5bfc787",
+   "ozet": "Ferhatpaşa ve Kaleiçi mahallelerinde adı olmayan imar yollarına ad verilmesi önerildi: Ferhatpaşa'da Doktor Ali Rıza Düzgün, Doktor Veysel Karagözoğlu, Doktor Erol Kaşifoğlu, Oğuz Olcay, Doktor İsmet Bayram ve Doktor Cengiz Dinçer sokakları ile 1001 ile 1079 arası numaralı sokaklar, Kaleiçi'nde Diş Hekimi Yılmaz Üstün, Diş Hekimi Aydın Toptoprak ve Muhtar Ersan Çağlayan sokakları ile 2001 ile 2038 arası numaralı sokaklar. Sokak adlarını vermeye İstanbul Büyükşehir Belediyesi yetkili olduğu için öneri, ilçe meclisinde oybirliğiyle kabul edilip Büyükşehir Belediye Meclisi'ne gönderildi. Büyükşehir onaylarsa bu yollardaki binalar yeni sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Ferhatpaşa"
+    },
+    {
+     "ilce": "Çatalca",
+     "mahalle": "Kaleiçi"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

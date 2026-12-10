@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:fbb8d415c7ab",
+   "ozet": "Büyükçekmece'nin Güzelce Mahallesi'nde Trakya Caddesi üzerindeki 2882 parselde açılan yeni mezarlık, Güzelce Yeni Mezarlığı adıyla 2025 yılı ücret tarifesindeki II. Grup mezarlık listesine eklendi ve karar oybirliğiyle alındı. Böylece bu mezarlıktaki mezar yerleri II. Grup mezarlıklar için belirlenen ücretlerle verilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Güzelce"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

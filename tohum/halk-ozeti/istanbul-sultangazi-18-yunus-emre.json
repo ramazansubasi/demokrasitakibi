@@ -1,0 +1,23 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:a89778000ee7",
+   "ozet": "Yunus Emre Mahallesi'nde 1410 Sokak'tan başlayıp 565/2 Sokak'ta biten adsız yola 1408/2 Sokak adı verildi, 1410/3 Sokak adı kaldırıldı, 1410/1 ve 1410/6 sokakları Adem Yavuz Caddesi ile 1410 Sokak arasına kısaltıldı, 1408 ve 1408/1 sokaklarının güzergâhı da imar planına göre yeniden düzenlendi. Karar oybirliğiyle alındı. Bu sokaklarda oturanların adres bilgileri değişebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "Yunus Emre"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7d0d9fe081b6",
+   "ozet": "Sultangazi Yunusemre Mahallesi'nde 1059 ada 1 parseldeki trafo alanı ile bu parsel ve 17599 parsel arasındaki 6 metrelik yol kaldırılarak cami yapılacak Dini Tesis Alanı'na katıldı; 1059 ada 1 parsel ile 16822, 9485 ve 9486 parseller arasındaki 3 metrelik yol 7 metreye genişletildi. Plan değişikliği, Ulaşım Planlama Müdürlüğü'nün olumsuz görüşüne rağmen kamu kullanımını kolaylaştırdığı için oybirliğiyle kabul edildi. Mahallede ibadet yeri ihtiyacı için daha geniş bir cami alanı oluşacak, 6 metrelik ara yol ise kullanılamaz hale gelecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

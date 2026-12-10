@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:2a5ac580e608",
+   "ozet": "Esenler Turgutreis'teki 1086 ada 1 ve 2 parsellerin TAKS:0.50, KAKS:3.00 yapılanma şartlarında konut alanına alınmasını sağlayan 07.02.2010 tarihli 1/5000 ölçekli plan değişikliğine Şehir Plancıları Odası'nın yaptığı itiraz reddedildi. Meclis, Büyükşehir Belediyesi'ne ait bu parsellerde sosyal konut yapılarak kentsel dönüşüm amaçlandığı gerekçesiyle kararı oyçokluğuyla aldı. Belediye hizmet alanı ve yol olarak ayrılmış bu yerlerde sosyal konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Esenler",
+     "mahalle": "Turgut Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

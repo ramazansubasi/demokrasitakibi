@@ -1,0 +1,23 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sultangazi:2ef2e9b95629",
+   "ozet": "50. Yıl Mahallesi 2161. Sokak No:10A'daki yıkılıp yeniden yapılan Belediye Hizmet Tesisleri'nin zemin katındaki 128 m² ve 1. katındaki 438 m²'lik bölümler, Aile Sağlığı Merkezi olarak kullanılmak üzere İstanbul İl Sağlık Müdürlüğü'ne beş (5) yıl süreyle bedelsiz verildi ve karar oybirliğiyle alındı. Mahallen bu binada aile hekimliği hizmeti almaya devam edecek; sağlık hizmeti herhangi bir nedenle sona ererse tahsis iptal sayılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "50. Yıl"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:eec0e8da89d0",
+   "ozet": "Sultangazi Uygulama İmar Planı'na yapılan itirazlarda, Atışalanı Mahallesi 50 ada 9 parselin bir kısmının yanındaki 50 ada 10 parselde yapılacak belediye hizmet binası için Belediye Hizmet Alanı'na alınması kabul edildi; 50.yıl Mahallesi 2038 ada 2 parseldeki belediye hizmet alanının büyütülmesi istenmişti ancak bu konuda mevcut plan korundu. Ayrıca 2409 ada 4 parselde, mevcut plandaki inşaat alanı aşılmamak şartıyla zemin ve iskân edilen bodrum katlarda konut yapılabilecek, en çok 45,50 m yüksekliğe izin verildi ve karar oybirliğiyle alındı. Atışalanı'ndaki belediye hizmet binası için daha geniş alan açılırken 50.yıl Mahallesi'ndeki belediye hizmet alanı aynı kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

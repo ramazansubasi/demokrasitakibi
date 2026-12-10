@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:a464de5c0abc",
+   "ozet": "Büyükçekmece'deki Kamiloba Mahallesi'nin 29.08.1995 onaylı 1/1000 ölçekli imar planına, riskli bulunan ya da tehlikeli olduğu için boşaltılıp yıkılan binaların, ruhsatındaki ya da iskânındaki toplam inşaat alanı ve kat sayısıyla yeniden yapılabilmesini sağlayan plan notları, komisyonun düzelttiği haliyle eklendi. Bodrumdaki otopark ve sığınak gibi ortak alanlar bu hesaba katılmayacak, imar affından yararlanmış binalar bu haktan faydalanamayacak ve zemin etüdü ile ilgili kurum görüşleri alınmadan inşaata başlanamayacak; karar oybirliğiyle alındı. Kamiloba'da riskli bir binada oturuyorsan, binan yıkılıp yeniden yapılırken eski ruhsatındaki inşaat alanını ve kat sayısını koruyabileceksin.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d8fd4a140ee6",
+   "ozet": "Büyükçekmece'deki Celaliye Mahallesi 5.-6. Bölge Uygulama İmar Planı'na, riskli yapı tespiti yapılmış ya da tehlikeli olduğu için boşaltılıp yıkılan veya yıkılacak binaların, eski ruhsatındaki toplam inşaat alanı ve kat adedi korunarak yeniden yapılabilmesini sağlayan plan notu eklendi. İlçenin teklif ettiği notlar iptal edilip komisyonun değiştirdiği haliyle kabul edildi; bodrumdaki otopark ve sığınak gibi ortak alanlar inşaat alanına sayılmayacak, zemin etüdü ve kurum görüşü alınmadan inşaata başlanamayacak, karar oybirliğiyle alındı. Celaliye'de riskli bir binada oturuyorsan, binan eski ruhsatındaki inşaat alanı ve kat adedine göre yeniden yapılabilecek; imar kanununun geçici 16. maddesine göre yapı kayıt belgesi almış binalar bundan yararlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

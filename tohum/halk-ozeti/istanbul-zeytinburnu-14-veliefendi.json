@@ -1,0 +1,21 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:0d5d3537fc0c",
+   "ozet": "Beştelsiz Mahallesi'nde 110 Sokak, Şehit Er Faruk Sevim Sokağı'ndan başlayıp 3330 ada 3 parselin kuzeyinde bitecek şekilde kısaltıldı; kısalan bölüm 3329 ada 1 parselin güneyindeki adsız yola eklendi ve İnönü Bulvarı'ndan 109 Sokak'a kadar uzanan bu yola \"Mehmet Camlı Sokağı\" adı verildi. Veliefendi Mahallesi'nde Aziz Ergin Caddesi'nden başlayıp 2750 ada 20 parselde biten adsız yola \"Sude Vardar Sokağı\" adı verildi, imar planında yol olarak görünmeyen Çimen 1, Çimen 2 ve Çimen 3 sokakları iptal edildi ve karar oybirliğiyle alındı. Mehmet Camlı Sokağı'na geçen bölümdeki 2 yapı, 9 bağımsız bölüm ve 15 kişinin adres kaydı yeni sokak adıyla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    },
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Veliefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
