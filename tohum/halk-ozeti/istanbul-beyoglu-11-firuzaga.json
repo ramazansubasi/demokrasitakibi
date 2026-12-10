@@ -1,0 +1,75 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:b873be1daf46",
+   "ozet": "Beyoğlu'nun Firuzağa Mahallesi'ndeki sokağın adı, 2006'daki kararda yanlışlıkla \"Kadirler Yokuşu Sokağı\" yazıldığı için doğru hali olan \"Kadiriler Yokuşu Sokağı\" olarak düzeltildi; sokak adını üzerindeki Kadiriler Tekkesi'nden alıyor ve 1934 tarihli Şehir Rehberi'nde de böyle yazıyor. Karar oybirliğiyle alındı. Bu sokakta oturuyorsan adresin artık \"Kadiriler Yokuşu Sokağı\" olarak geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Firuzağa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2d2f002a4496",
+   "ozet": "Beyoğlu'nda tarihi dokuyu koruyan uygulama imar planına yapılan itirazlarda, Tepebaşı tarafındaki 112 ada 6, 9, 10, 11, 12 ve 13 parsellere ilişkin değişiklik, 108, 111 ve 112 adaları kapsayan alanda 1/5000 ölçekli planın yenilenmesi gerektiği için Beyoğlu Belediyesi'ne geri gönderildi. Diğer konularda Beyoğlu Belediye Meclisi'nin kararı uygulanacak; bu karar Ömer Avni Mahallesi'nde Hacı İzzet Paşa Yokuşu, Molla Bayırı, Muhtar Leyla ildir, Rıza Bey ve Sulak Çeşme sokaklarının, Tomtom Mahallesi'nde Nur-ı Ziya Sokağı'nın, Firuzağa Mahallesi'nde Çukurcuma Caddesi'nin, Kılıçalipaşa Mahallesi'nde Batarya ve Tüfekçi Salih sokaklarının servis yolu yapılmasını, Cihangir Caddesi'nin düzeltilmesini ve 51, 52 ve 148 adalardaki park alanlarının kaldırılmasını ya da yeniden çizilmesini kapsıyor. Karar oyçokluğuyla alındı; bu sokaklarda araç girişi mümkün hale gelecek, bazı ada içi park alanları ise azalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Firuzağa"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Kılıçali Paşa"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Tomtom"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Ömer Avni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ff7154b3c70d",
+   "ozet": "Beyoğlu Kentsel Sit Alanı Koruma Amaçlı Uygulama İmar Planı'na yapılan itirazlar karara bağlandı: Pürtelaşhasan Mahallesi'ndeki 30 ada 14 parselde mevcut plan korunacak, Tomtom Mahallesi'ndeki 317 ada 68 parselde yeşil alan ve konut alanı yeniden düzenlenecek; diğer konularda Beyoğlu Belediye Meclisi'nin kararı uygulanacak. Buna göre Firuzağa'da 492 ada 11 parsel H:3.50 m yükseklikte ticaret, hizmet ve turizm alanı olacak, Kılıçali'de 56 ada 11 parselin bina sınırları onaylı projesine göre düzeltilecek, Hüseyinağa'da 330 ada 10 parseldeki yeşil alan sınırı yeniden çizilecek, Cihangir'de 647 ada 24 ve 33 parsellerdeki katlı otoparkta yapı yaklaşma mesafesi 5 m olacak. Karar oyçokluğuyla alındı; bu parsellerin sahipleri yeni plan kurallarına göre yapı yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Firuzağa"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Hüseyinağa"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Kılıçali Paşa"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Pürtelaş Hasan Efendi"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Tomtom"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

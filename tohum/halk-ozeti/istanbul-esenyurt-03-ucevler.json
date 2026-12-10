@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:de517a0459bc",
+   "ozet": "Esenyurt Üçevler Mahallesi'nde 1339 ada 22 parselin 600 ki/ha yoğunluklu Konut Alanı'ndan blok nizam 14 katlı Ticaret+Konut Alanı'na alınması teklifi reddedildi. Ulaşım Planlama Müdürlüğü teklifin yaklaşık 15.000 m² inşaat alanı artışı getireceğini ve ek trafik yükü oluşturacağını belirtmişti; karar oybirliğiyle alındı. Parselde mevcut plan geçerli kalıyor, 14 katlı yapılaşma izni verilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Üçevler"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

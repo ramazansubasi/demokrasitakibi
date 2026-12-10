@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:fc17df0d6c53",
+   "ozet": "Beykoz'un Paşamandıra Mahallesi'nde, Paşamandıra Caddesi 2 numaralı evin bulunduğu sokağa \"Sınır Çıkmazı Sokağı\" adı verilmesi talebi reddedildi. Gerekçe, bu yolun kullanımda olmasına rağmen imar planlarında yol olarak görünmemesi; karar oybirliğiyle alındı. Bu sokak şimdilik adsız kalıyor, buradaki adreslerde bir değişiklik olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Paşamandıra"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

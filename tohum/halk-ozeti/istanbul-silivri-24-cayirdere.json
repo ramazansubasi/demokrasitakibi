@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:3d961dba125b",
+   "ozet": "Silivri'nin Çayırdere Mahallesi yerleşik alanı için hazırlanan 1/1000 ölçekli uygulama imar planı, plan notlarında düzeltmelerle onaylandı: E:0.10 ve KAKS:0.35 yapılaşma koşullu konut alanlarında en küçük parsel bölme şartı 600m2'den 1.000m2'ye çıkarıldı, tarım alanlarına bitişik konut parsellerinde binaların bu alanlara en az 20 m uzak olması kuralı getirildi ve kamuya ayrılan alanların satılamayacağı eklendi. Karar oybirliğiyle alındı. Mahallede bundan sonra yapılacak bina ve parsel işlemleri bu planın kurallarına göre yürütülecek; planla bir kısmı park alanına alınan konut parsellerinin sahiplerini de etkiliyor.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Çayırdere"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

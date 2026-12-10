@@ -1,0 +1,86 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:294fbdced93e",
+   "ozet": "Arnavutköy'de Mustafa Kemal Paşa, Anadolu, Deliklikaya, Karaburun, Mavigöl, Taşoluk ve Arnavutköy Merkez mahallelerinde 6 adet yolun adı değiştirildi, yeni açılan 4 adet yola da ad verildi; yeni adların hangi yollara verildiği karar metninde değil, ekindeki liste ve haritalarda yer alıyor. Arnavutköy Belediyesi'nin talebi Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Bu yollarda oturuyorsan adresin yeni yol adıyla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Anadolu"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Arnavutköy Merkez"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Deliklikaya"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Karaburun"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mavigöl"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mustafa Kemal Paşa"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9a094aaf722f",
+   "ozet": "Arnavutköy'de İslambey Mahallesi 544 parsel ile Bolluca'daki 415 ada 4 parsel (eski 414 ada 2 ve 415 ada 2 parsel) ve 420 ada 8 parsele ilişkin uygulama imar planı değişikliği onaylandı: 544 parseldeki konut alanı kaldırılıp İlköğretim Tesisleri Alanı ve Özel İlköğretim Tesisleri Alanı yapıldı, 415 ada 4 parseldeki özel okul alanı ile 420 ada 8 parseldeki sosyal tesis alanı E=0.17, en fazla 2 katlı konut alanına çevrildi, 420 ada 8 parselin yanındaki tescil dışı alan park oldu. Karar oybirliğiyle alındı. Bu parsellerde konutlarda her daire için büyüklüğüne göre 1 ile 3 arasında otopark yeri ayrılması zorunlu olacak ve 544 parselde kamuya bırakılması gereken alanlar bırakılmadan inşaata başlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Bolluca"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mavigöl"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İslambey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d4eb4005ceba",
+   "ozet": "Arnavutköy'ün Mavigöl Mahallesi'ndeki Melik Sokağı'nın adı iptal edildi; sokak imar planında yol olarak yer almıyor, plan değişikliğiyle kapatılmış ve okul alanının içinden geçiyor. Karar oybirliğiyle alındı. Bu sokaktan numara alan hiçbir bina olmadığı için kimsenin adresi değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mavigöl"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8bac0ca0fc51",
+   "ozet": "Arnavutköy'de İslambey Mahallesi 544 parsel ile Mavigöl Mahallesi 414 ada 2 parsel, 415 ada 2 parsel ve 420 ada 8 parselin imar durumunu değiştiren 1/5000 ölçekli plan teklifi, komisyonun düzeltmeleriyle kabul edildi: 544 parselin %55'i ilköğretim tesis alanı, %45'i özel okul alanı olacak; diğer parsellerdeki özel okul ve sosyal tesis alanları konut alanına alınıyor ve konut alanında yoğunluk 25 ki/ha olacak. Karar oybirliğiyle alındı. 544 parselde okul için kamuya geçmesi gereken alanlar kamuya geçmeden 414 ada 2, 415 ada 2, 420 ada 8 parsellerde ve 544 parselin özel okul kısmında inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mavigöl"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İslambey"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

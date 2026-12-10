@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:e352082c35af",
+   "ozet": "Arnavutköy'ün Taşoluk Mahallesi'nde 1444, 1445, 1446 ve 1672 parsellerin bir kısmından geçen 8.00 m genişliğindeki yol, Güvenç Sokak hattında yaklaşık %45 eğim yüzünden yapılamadığı için iptal edildi; bu alan ve bir kısım konut alanı Park Alanı'na katıldı, yol ise batıya kaydırıldı. Plan değişikliği Büyükşehir Belediye Meclisi'nde oybirliğiyle kabul edildi. Böylece Fatih Mahallesi Rüya Sokak No: 15'teki binaya yol, doğalgaz ve altyapı götürülebilecek, mahallede park alanı da büyüyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:79246c9a67d1",
+   "ozet": "Arnavutköy'ün Fatih Mahallesi'ndeki Şenkal Sokağı'nın adı, sokak sakinlerinin isteği üzerine yeniden eski adı olan Kahramanmaraş Sokağı yapıldı. Harita Müdürlüğü değişikliğe karşı çıksa da komisyonlar Şenkal adının adres sistemini bozduğunu belirterek değişikliği uygun buldu ve karar oybirliğiyle alındı. Bu sokakta oturuyorsan adresin artık Kahramanmaraş Sokağı olarak geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:23a51a949bd4",
+   "ozet": "Arnavutköy'ün Fatih Mahallesi'ndeki Trabzon Caddesi'nin, 14.09.2012 tarihli 1944 sayılı meclis kararıyla kısaltılan yol aksı uzatılarak eski haline getirildi. Karar, vatandaşların mağduriyetini gidermek için oybirliğiyle alındı. Caddenin kısaltılan bölümünde oturanların adresleri yeniden Trabzon Caddesi'ne bağlanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

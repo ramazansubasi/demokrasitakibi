@@ -1,0 +1,54 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:3d53acd7c638",
+   "ozet": "Beykoz'un Cumhuriyet Mahallesi'nde Ressam Mehmet Caddesi'nden başlayıp Beykoz Caddesi'nde biten, 168 ada ile 167 ada arasındaki isimsiz yola \"Kaşıkçı Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yol üzerindeki binalar artık Kaşıkçı Sokağı adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ec9b608d7575",
+   "ozet": "Beykoz'un Cumhuriyet Mahallesi'nde Beykoz Caddesi ile Esenler Çıkmazı Sokağı arasında kalan isimsiz yola \"Karakaya Sokağı\" adı verildi; daha önceki kararda mahalle adı yanlışlıkla Örnekköy yazıldığı için karar Cumhuriyet Mahallesi olarak yeniden alındı. Karar oybirliğiyle kabul edildi. Bu yoldaki binalar artık Karakaya Sokağı adıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:42246b26b54f",
+   "ozet": "Beykoz'un Cumhuriyet Mahallesi'nde 178 ada 6 parsel ile 178 ada 10 parsel arasında kalan isimsiz yola \"Müge Çıkmazı Sokağı\" adı verildi. Karar oybirliğiyle alındı. Bu yoldaki binalar artık Müge Çıkmazı Sokağı adresiyle numara alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8ce9f876bf0c",
+   "ozet": "Şile'de Balibey Mahallesi'ndeki \"Vatan Meydanı\"nın adı \"Demokrasi Meydanı\", Yeşilvadi Mahallesi'ndeki \"Su Değirmeni Sokağı\"nın adı \"Değirmenciler Sokağı\" olarak değiştirildi; Ağva Merkez Mahallesi'ndeki \"Cumhuriyet Meydan Sokağı\" ise Çavuş Mahallesi'ndeki \"Cumhuriyet Caddesi\" ile aynı adı taşımadığı için değiştirilmedi. Karar oybirliğiyle alındı. Demokrasi Meydanı ve Değirmenciler Sokağı'ndaki binaların adresleri yeni adlarla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Şile",
+     "mahalle": "Balibey"
+    },
+    {
+     "ilce": "Şile",
+     "mahalle": "Yeşilvadi"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:f0b45b52df65",
+   "ozet": "Esenyurt'ta Ahmet Arif Caddesi'nde yapımı süren park ve meydan düzenlemesi tamamlandığında, Yeşilkent, Pınar, Talatpaşa ve Fatih mahallelerinin sınırları içinde kalan bu meydana \"Yaşar Kemal Meydanı\" adı verilecek. İçinden dere geçen alan kısmen 1279 ada 1 parselde yer alıyor ve karar oybirliğiyle alındı. Proje bitince bu dört mahallenin ortak meydanı Yaşar Kemal Meydanı adıyla anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Pınar"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Talatpaşa"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Yeşilkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c8157399074a",
+   "ozet": "Esenyurt Pınar Mahallesi'nde 1255, 1256 ve 2567 adalar arasından geçen 10 m genişliğindeki imar yolu, genişliği değişmeden, 1255 ada 27, 28 (eski 9) parseller, 1256 ada 12 parsel ve 2567 ada 28, 29, 30 parseller arasındaki kısmında yoldaki gerçek duruma göre doğuya kaydırıldı; yaklaşık 60 m² konut alanı yola, yaklaşık 35 m² yol alanı bitişik nizam 5 kat konut alanına alındı. Karar oybirliğiyle alındı. Bu parsellerin sahipleri için yolun yeri plandaki ile yerindeki durum uyumlu hale geliyor, 1255 ada 27, 28 ve 1256 ada 12 parselde yapılaşma alanı genişliyor.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Pınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:79131b6ce32f",
+   "ozet": "Pınar Mahallesi'nde 1254, 1255, 1256 ve 2567 adalar arasından geçen 1237. Sokak'ın 8.00 m'den 7.00 m'ye daraltılması ve 1233. Sokak'ın 10.00 m'lik güzergâhının fiili duruma göre kaydırılması teklifi, ek yapılaşma getirdiği ve plan bütünlüğünü bozduğu gerekçesiyle reddedildi; karar oybirliğiyle alındı. Bu iki sokaktaki yol genişlikleri ve kenarındaki bitişik nizam 5 kat konut alanları mevcut planda olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Pınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c91b85baa7b5",
+   "ozet": "Esenyurt Belediyesi'nin TEM Güneyi 1/5000 ölçekli Nazım İmar Planı'na yaptığı itirazda, Kıraç Bölgesi'nde 9.50 m olan en fazla bina yüksekliğinin 12.50 m'ye çıkarılması gibi yoğunluğu artıran talepler reddedildi; Atatürk Mahallesi 545 ada 9, 10 parseller ile 1001 ada 2-4 parseller T4 alanına alındı, İstiklal Mahallesi'nde 215 adanın batısı ilköğretim tesis alanı ve park alanı oldu, Cumhuriyet Mahallesi 2949 ada önündeki 30m'lik yol 15m'ye indirildi, Pınar Mahallesi'ndeki 30m'lik yol ile İstiklal Mahallesi'ndeki 20m'lik yolun güzergâhı mevcut duruma göre düzeltildi. Talatpaşa Mahallesi'nde Esenyurt Devlet Hastanesi önündeki kavşak için Ulaşım Planlama Müdürlüğü'nün, 42 numaralı itiraz için Zemin ve Deprem İnceleme Müdürlüğü'nün görüşü beklenecek; karar oyçokluğuyla alındı. Esenyurt'ta yaşayanlar için reddedilen taleplerde mevcut plan kuralları aynen geçerli kalıyor, karara bağlanmayan diğer itirazlarda ise planlar Esenyurt Belediyesi'nin isteğine göre değiştirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Akçaburgaz"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Güzelyurt"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Mehterçeşme"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Pınar"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Talatpaşa"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Yenikent"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Yeşilkent"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Örnek"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "İnönü"
+    },
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:77fac2bfc7ba",
+   "ozet": "Pınar Mahallesi'ndeki 177 ada 1-2-3-4-5-6-7-8-9-10-11-12 parsellerin kreş alanından bitişik nizam 5 kat konut alanına alınması teklifi karara bağlanmadı; üst ölçekli 1/5000 planın yürütmesi mahkemece durdurulduğu için, hukuki süreç bitince yeniden değerlendirilmek üzere Esenyurt'a geri gönderildi. Karar oybirliğiyle alındı. Şimdilik bu parsellerde değişiklik yok ve yer planda kreş alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Esenyurt",
+     "mahalle": "Pınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

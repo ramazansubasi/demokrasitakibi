@@ -1,0 +1,128 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:540572b4418b",
+   "ozet": "Küçükçekmece Yeşilova Mahallesi'nde Maliye Hazinesi'ne ait 40.63 m²'lik 412 ada 5 parsel ile yanındaki yaklaşık 10 m²'lik tescil dışı alan, imar planında Ticaret Alanı'ndan çıkarılıp Trafo Alanı'na alındı. Büyükşehir Belediye Meclisi kararı oybirliğiyle verdi. Burada zaten bulunan elektrik trafosu artık imar planında da yer alıyor, mahallede görünür bir değişiklik olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeşilova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5bc73e59b19f",
+   "ozet": "Küçükçekmece Yeşilova Mahallesi'nde 7394 ve 7587 parseller arasında fiilen yol olarak kullanılan tescil dışı alan, plandaki konut alanından 8 metrelik yol alanına alındı; 7136, 7394, 7395, 7396 ve 7587 parseller B-3 (bitişik nizam 3 kat) konut alanı olarak kalıyor. Böylece yaklaşık 145 m2 konut alanı yola dönüştü ve karar oybirliğiyle alındı. Bu parsellerin arasındaki işlek yol artık planda da resmi yol olarak yer alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeşilova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kucukcekmece:1d77eb739615",
+   "ozet": "Yeşilova Mahallesi'nde 425 ada 20 parseldeki Belediye Hizmet Binası'nın zemin katında muhtarlık için ayrılan bölüm, Yeşilova Mahalle Muhtarlığı'nın kullanımına verildi. Hukuk Komisyonu raporu, yapılan düzeltmeyle birlikte oy birliğiyle kabul edildi. Mahalle muhtarlığı artık bu belediye binasının zemin katında hizmet verebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeşilova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kucukcekmece:259c7a252d13",
+   "ozet": "Yeşilova Mahallesi 425 ada 20 parseldeki Belediye Hizmet Binası'nın 2. ve 3. katları, Aile Sağlık Merkezi olarak kullanılmak üzere İstanbul İl Sağlık Müdürlüğü'ne verildi. Hukuk Komisyonu raporu yapılan düzeltmeyle birlikte oybirliğiyle kabul edildi. Mahallede oturanlar, bu binada açılacak aile sağlığı merkezinden sağlık hizmeti alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeşilova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:bc0e8bc45a5e",
+   "ozet": "Küçükçekmece'de Sefaköy Mahallesi 425 ada 20 parseldeki, Küçükçekmece Belediyesi'ne ait 573,31 m²'lik arsa 1/1000 ölçekli uygulama imar planında İdari Hizmet Alanı olarak düzenlendi; burada sağlık ocağı, muhtarlık ve trafo yapılabilecek. Plan, daha önceki planların mahkemece iptal edilmesiyle plansız kalan parsel için hazırlandı ve meclis kararı oyçokluğuyla aldı. Bu arsaya mahalleye hizmet verecek sağlık ocağı ya da muhtarlık binası yapılabilecek, otopark ihtiyacı arsanın içinde karşılanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:862679b2924d",
+   "ozet": "Küçükçekmece'de aynı adı taşıyan sokakların karışmaması için adlar değiştirildi: İnönü Mahallesi'ndeki 1.Özgür Sokağı 3.Özgür Sokağı, İstasyon Mahallesi'ndeki Aydınlar Sokağı 1.Aydınlar Sokağı ve Yeni Cami Sokağı 1.Yeni Cami Sokağı, Yeşilova Mahallesi'ndeki Barbaros Caddesi 4.Barbaros Caddesi, Halkalı Merkez Mahallesi'ndeki Erenler Sokağı 1.Erenler Sokağı, Atatürk Mahallesi'ndeki İnönü Caddesi 5.İnönü Caddesi, Kanarya Mahallesi'ndeki Nehir Sokağı 1.Nehir Sokağı, Yenimahalle'deki Park Sokağı 1.Park Sokağı, Fevzi Çakmak Mahallesi'ndeki Ümit Çıkmazı 1.Ümit Çıkmazı Sokağı oldu. Karar oybirliğiyle alındı. Bu sokaklarda oturuyorsan adresin yeni adla güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Fevzi Çakmak"
+    },
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Halkalı Merkez"
+    },
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Kanarya"
+    },
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeni"
+    },
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeşilova"
+    },
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "İnönü"
+    },
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "İstasyon"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7b8e733b5c40",
+   "ozet": "Küçükçekmece Sefaköy'de Yeşilova Mahallesi 30 pafta 9791 parseldeki 2098,48 m² büyüklüğündeki boş otel alanı için parsel sahibi şirketin itirazı kabul edildi; güney cephedeki çekme mesafesi 10 metreden 7 metreye düşürüldü, kuzeyde 4 metre, diğer cephelerde 5'er metre olarak kaldı. Karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Bina yoğunluğu ve 7 katlık otel yüksekliği değişmiyor, ancak otel binası güneydeki yola daha yakın yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeşilova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6f1671600111",
+   "ozet": "Küçükçekmece Sefaköy'de Yeşilova Mahallesi'ndeki 30 pafta 9791 parseldeki 2098,48 m² otel alanında E=2,25 yapılaşma şartının kaldırılması ve bina çekme mesafelerinin güneyde 7m, kuzeyde 4m, diğer cephelerde 5'er metre olarak yeniden düzenlenmesi teklifi değişikliklerle kabul edildi. Meclis güney cephesindeki mesafeyi 7m yerine 10m'ye çıkardı, otelde birden fazla bağımsız bölüm yapılamayacağı ve hava sahası yükseklik kurallarına uyulacağı notlarını ekledi; karar oyçokluğuyla alındı. Şu an boş olan bu parsele, güney tarafında komşulardan en az 10 metre geride kalacak ve bölünüp satılamayacak tek bir otel binası yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeşilova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8b759b8fd197",
+   "ozet": "Küçükçekmece Yeşilova Mahallesi'nde, Sefaköy 30 pafta 9791 parseldeki 2098.48 m²'lik otel alanı için istenen \"merdiven, asansör boşlukları, koridorlar ve açık balkonlar emsale dahil olmasın\" ile \"emsale dahil olmayan 3.5m yüksekliğinde tesisat katı yapılabilsin\" notları, İstanbul İmar Yönetmeliği'ne uymadığı ve emsal oluşturacağı için kabul edilmedi. Bunun yerine plan notu, otel alanında H=7 kat ve en fazla 4.5 m kat yüksekliği olacak, parsel otel dışında kullanılamayacak ve bağımsız bölüm olarak konut ya da dükkân yer alamayacak şekilde yeniden yazıldı; karar oyçokluğuyla alındı. Bu parselde yalnızca otel yapılabilecek, binaya konut ya da ayrı dükkân eklenemeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeşilova"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

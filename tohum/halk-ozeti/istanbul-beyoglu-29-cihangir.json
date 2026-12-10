@@ -1,0 +1,47 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:c5193e31df80",
+   "ozet": "Beyoğlu'nda Cihangir Mahallesi 661 ada 17 parselde, mahkeme kararıyla cami alanı iptal edilip plansız kalan 196,50 m² büyüklüğündeki yerin 1400 ki/ha yoğunluklu Konut Alanı'na alınması teklifi onaylanmadı; teklif, bölge planında değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi. Gerekçe olarak teklifin parseldeki ruhsatın verdiği 12.50 m yükseklik hakkının üzerinde hak istemesi ve Hacı Recep Camisi'nin aslında 34 parselde olduğu için iki parselin birlikte ele alınması gerektiği gösterildi. Karar oybirliğiyle alındı; parselin durumu belediyenin yeni hazırladığı Beyoğlu Kentsel Sit Alanı planıyla belirlenecek, şimdilik bir değişiklik yok.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Cihangir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:35bd940db2f1",
+   "ozet": "Beyoğlu Kentsel Sit Alanı koruma amaçlı imar planına yapılan itirazlarda, Ömer Avni Mahallesi 1486 ada 76 parselde Karun Çıkmazı cephesindeki bloğun 7 kat, diğer blokların 4 kat yapılması ve Cihangir Mahallesi 655 ada 44 parselde binanın parselin tamamına oturması değişiklikleri uygulanmayacak. Meclis, İstanbul 2 Nolu Kültür Varlıklarını Koruma Bölge Kurulu'nun 24.04.2012 gün 386 sayılı kararına uyulmasını oybirliğiyle kabul etti. Bu iki parselde Kurul bu değişiklikleri uygun bulmadığı için daha önce önerilen kat ve bina oturumu düzenlemeleri yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Ömer Avni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cbf81b5d01f6",
+   "ozet": "Beyoğlu'nda Ömer Avni Mahallesi 1486 ada 76 parselde, 4 Temmuz 1988 tarihli yapı kullanma izin belgesine göre blokların şekli korunacak; Karun Çıkmazı cephesindeki bloğun yüksekliği H:7 kat, diğer blokların H:4 kat olacak. Cihangir Mahallesi 655 ada 44 parselde ise binanın parselin tamamına oturabilmesine izin verildi; Beyoğlu Belediye Meclisi'nin kabul ettiği bu itirazlar Büyükşehir Belediye Meclisi'nde oybirliğiyle onaylandı. Bu iki parseldeki binaların mevcut hakları korunuyor ve yapılaşma bu yeni koşullara göre yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Cihangir"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Ömer Avni"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

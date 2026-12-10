@@ -1,0 +1,85 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:08d30d5720a6",
+   "ozet": "Beykoz Belediye Meclisi'nin Akbaba, Alibahadır, Anadolufeneri, Bozhane, Cumhuriyet, Dereseki, Elmalı, Göllü, Görele, İshaklı, Kaynarca, Kılıçlı, Mahmutşevketpaşa, Öğümce, Örnekköy, Paşamandıra, Polonezköy, Poyrazköy, Riva ve Zerzevatçı mahallelerinde krokilerle işaretlediği alanları \"Kırsal Yerleşik Alan\" olarak belirleme teklifi, belediyenin harita birimi bu sınırların eşitlik ilkesine uymadığını ve hangi ölçüte göre çizildiğinin açık olmadığını belirterek uygun bulmamasına rağmen, komisyonlarca ilçeden geldiği şekliyle uygun görüldü. Büyükşehir Belediye Meclisi komisyon raporunu oybirliğiyle aynen kabul etti. Bu mahallelerde işaretlenen alanlar artık kırsal yerleşik alan sayılacak; ancak bu sınırların içindeki tarım ve orman alanları yapılaşmaya kapalı kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Akbaba"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Alibahadır"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Anadolufeneri"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Bozhane"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Dereseki"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Elmalı"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Göllü"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Görele"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Kaynarca"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Kılıçlı"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Mahmutşevketpaşa"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Paşamandıra"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Polonezköy"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Poyrazköy"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Örnekköy"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Öğümce"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "İshaklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

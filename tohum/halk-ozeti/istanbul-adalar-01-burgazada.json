@@ -1,0 +1,280 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-adalar:f57c37fb379e",
+   "ozet": "Kınalıada ve Burgazada Sokak Hayvanları Çalışma Grubu'nun belediyenin veteriner hizmetlerine bağışladığı 1 adet 28 m2 konteyner, muayene ve operasyon masaları, mikroçip okuyucu, veteriner oksijen cihazı, 2 adet hasta kafesi ve klima kabul edildi. Bağış, malzemelerin yalnızca Kınalıada ve Burgazada'daki sokak hayvanları için kullanılması şartıyla alındı ve karar oybirliğiyle verildi. Bu iki adadaki sokak hayvanları muayene, tedavi ve ameliyat için daha iyi donanımlı bir veteriner hizmetine kavuşacak.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Kınalıada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:0ec0ef89fb78",
+   "ozet": "İstanbul Valiliği Kadastro Müdürlüğü'nün isteği üzerine, kadastro ekibiyle çalışmak üzere Kınalıada, Burgazada ve Heybeliada mahalleleri için birer bilirkişi seçildi. Karar oybirliğiyle alındı. Bu karar bir görevli seçimi olup mahallelerde doğrudan bir değişiklik yapmıyor; bilirkişiler bu mahallelerde yapılacak kadastro çalışmalarında görev alacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:f830425f038b",
+   "ozet": "Kınalıada, Burgazada, Heybeliada, Nizam ve Maden mahallelerinde yapılacak kadastro çalışmalarında kadastro ekipleriyle birlikte görev yapmak üzere her mahalle için 6 bilirkişi seçildi. İmar Çevre ve Sağlık Komisyonunun raporu oybirliğiyle kabul edildi. Seçilen bilirkişiler, mahallendeki taşınmazların sınırlarının ve sahipliğinin belirlenmesinde kadastro ekiplerine yardımcı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Kınalıada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Maden"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Nizam"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5a8c29fa727e",
+   "ozet": "Büyükşehir Belediyesi'ne ait Adalar, Zeytinburnu, Beşiktaş, Küçükçekmece, Eyüpsultan, Kadıköy, Kağıthane, Kartal, Pendik, Bağcılar ve Esenler'deki parseller ve üzerindeki yapılar 10 yıl süreyle bedelsiz olarak ilçe belediyelerine verildi; Arnavutköy Merkez Mahallesi'ndeki zeminaltı otoparkın giriş ve 1. bodrum katı, Kağıthane Yeşilce Mahallesi'ndeki top sahası altı otopark ve Esenler'deki Prof. Adem Baştürk Kültür Merkezi'nin zeminaltı katı pazar yeri olarak kullanılacak, Alibeyköy Mahallesi 26 ada 8 ve 10 parseller de pazar yeri olacak. Kartal'da 655 ada 2 parseldeki kültür merkezi hariç tutuldu, Esenler 1626 ada 3 parsel ile Menderes Mahallesi parsellerinde İSPARK'ın otopark olarak kullandığı ilk 2 kat hariç tutularak karar düzeltilmiş haliyle oybirliğiyle kabul edildi. Bu yerlerdeki pazar, park, otopark, kültür merkezi ve sosyal tesisleri artık ilçe belediyeleri işletecek; mahalleli için kullanımda bir değişiklik beklenmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Kınalıada"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    },
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Kirazlı"
+    },
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Mahmutbey"
+    },
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Yıldıztepe"
+    },
+    {
+     "ilce": "Beşiktaş",
+     "mahalle": "Ortaköy"
+    },
+    {
+     "ilce": "Esenler",
+     "mahalle": "Menderes"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Alibeyköy"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Düğmeciler"
+    },
+    {
+     "ilce": "Eyüpsultan",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    },
+    {
+     "ilce": "Kağıthane",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Kağıthane",
+     "mahalle": "Yeşilce"
+    },
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Kartaltepe"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Doğu"
+    },
+    {
+     "ilce": "Pendik",
+     "mahalle": "Güzelyalı"
+    },
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "50. Yıl"
+    },
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1eae00c2c67a",
+   "ozet": "Burgazada 29 pafta 87 ada 1 parseldeki 819,70 m² büyüklüğündeki boş arsanın Belediye Hizmet Alanı'ndan K3 Orta Yoğunluklu Konut Alanı'na alınması teklifi, plan kararlarına aykırı olduğu gerekçesiyle reddedildi. Teklifi İstanbul İl Özel İdaresi vermişti; Adalar Belediyesi de kentsel sit alanında donatı alanlarının azalmaması için karşı görüş bildirmişti ve karar oybirliğiyle alındı. Arsa belediye hizmet alanı olarak kalıyor; buraya konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dca1d0dc1cad",
+   "ozet": "Adalar Koruma Amaçlı Nazım İmar Planı'na yapılan itirazlar görüşüldü: Büyükada 173 ada 18 ve 19 parsellerde 100 kişi/hektar, Burgazada 73 ada 8 parselde 150 kişi/hektar yoğunluk, konut tabanında 200 m² sınırı, %33 çatı eğimi sınırı ve 2500 m²'ye kadar tek yapı kuralı itirazlara rağmen korundu. Çıkmalar ve çatı arası konularında meclisin 17.05.2012 tarihli 1029 sayılı kararına göre uygulama yapılacak, sit sınırının değiştirilmesi ise belediyenin yetkisinde olmadığı için kabul edilmedi. Karar oybirliğiyle alındı; Adalar'da arsası olanlar için plan kuralları büyük ölçüde aynen geçerli kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:09acc110a8ed",
+   "ozet": "Adalar Koruma Amaçlı Nazım İmar Planı'na yapılan itirazlardan Adalar Belediyesi'nin 1, 3 ve 22 numaralı itirazları kabul edildi: Büyükada 40 ada 3 parsel ile Heybeliada 65 ada 23 parsel Kültürel Tesisler Alanı'na alınacak, plan notlarına adalardaki motorlu taşıt yasağının sürmesi ve belediye izni olmadan akülü ya da motorlu araç kullanılamaması eklenecek. Konut alanlarında birden fazla yapı için aranan 2500 m² sınırının 2000 m²'ye indirilmesi itirazı doğrultusunda uygulama yapılacak; Rusya Federasyonu'na ait Büyükada 169 ada 4 parselde ise Dışişleri Bakanlığı ile görüşmeler bitene kadar mevcut plan geçerli kalacak ve diğer itirazlarda plan aynen korunacak. Karar oybirliğiyle alındı; adalarda fayton ve motorsuz ulaşım düzeni planda yer alacak, çoğu itiraz ise daha ayrıntılı 1/1000 ölçekli planlarda ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Kınalıada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b582020b2c78",
+   "ozet": "Adalar Koruma Amaçlı Nazım İmar Planı'nda Büyükada 165 ada 3 ve 19 parsellerin, daha önce konut alanı olarak önerilen kısımları İdari Tesis Alanı (Emniyet Lojman Alanı) olarak plana ve plan notlarına işlendi; bu alanlarda Emniyet Müdürlüğüne ait lojmanlar, taban alanı oranı 0,40'ı geçmemek üzere en fazla 2 katlı yapılar olarak yapılabilecek. Karar oybirliğiyle alındı. Hazineye ait bu parsellere polis lojmanı yapılabilecek, ancak projeler için önce Koruma Bölge Kurulunun uygun görüşü ve ilçe belediyesinin onayı gerekecek; diğer itiraz konularında 11.04.2012 tarihli 717 sayılı karar geçerli kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:447dc9d30d1a",
+   "ozet": "Vakıflar Genel Müdürlüğü İstanbul II. Bölge Müdürlüğü'nün 1/5000 Ölçekli Adalar Koruma Amaçlı Nazım İmar Planı'na yaptığı itirazlar üzerine, Kınalıada'da 49 ada 15-16 parseller, 39 ada 1 parsel, 99 ada 2 parsel, 98 ada 2,3,4,5,6 parseller ile 50 ada 1 ve 2 parseller için Şehir Planlama Müdürlüğü'nün hazırladığı öneriye göre planda düzenleme yapılmasına karar verildi; Meclisin 13.03.2012 tarih ve 440 sayılı kararına giren konularda o karar uygulanacak, Burgazada'daki parseller dahil diğer itirazlarda yürürlükteki plan aynen korunacak. Karar oybirliğiyle alındı. Kınalıada'daki bu parsellerin plandaki kullanımı değişebilecek, Burgazada'daki itiraz edilen parsellerde ise bir değişiklik olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Kınalıada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:73745212484a",
+   "ozet": "Adalar Koruma Amaçlı Nazım İmar Planı'na Milli Emlak ve İl Emniyet Müdürlüğü'nün itirazları görüşüldü: Kınalıada 82 ada 1, 2, 3, 4 parseller ve 137 ada 1 parselde meclisin 440 sayılı kararına göre işlem yapılacak, Büyükada 165 ada 3 ve 19 parsellerde binaların olduğu kısımlar Emniyet Lojman Alanı olarak plana işlenecek. Büyükada 38 ada 9 parsel, Heybeliada 104 ada 9 parsel, Burgazada 98 ada 2 parsel ve Kınalıada 1 ada önündeki balıkçı barınakları için meclisin 260 sayılı kararı uygulanacak, diğer itiraz konularında yürürlükteki plan aynen kalacak. Karar oybirliğiyle alındı; Burgazada ve Heybeliada'da kültürel tesis, park ve ağaçlandırma alanına alınan hazine parsellerinin eski kullanımına dönmesi talebi kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Kınalıada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:465b8e179c84",
+   "ozet": "Adalar Koruma Amaçlı Nazım İmar Planı'na yapılan iki itiraz reddedildi: Burgazada 38 ada 1 parselde park ve dinlenme alanının kaldırılıp konut ya da turizm alanı yapılması ile Heybeliada 104 ada 8 parselde belediye hizmet alanının kaldırılıp tamamının konaklamalı turizm alanına alınması istenmişti. Meclis, bu değişikliklerin Adalar'da nüfus yoğunluğunu artıracağı ve plan bütünlüğünü bozacağı gerekçesiyle kararı oybirliğiyle aldı. Burgazada'daki parselin park alanı ve Heybeliada'daki parselin belediye hizmet alanı planda olduğu gibi korunuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6217d32748ef",
+   "ozet": "Adalar Koruma Amaçlı Nazım İmar Planı'na yapılan iki itiraz reddedildi: Burgazada 28 ada 31 parselde Park ve Dinlenme Alanı'nın kaldırılıp Konut Alanı'na alınması ile Büyükada 223 ada 37 parselde Belediye Hizmet Alanı'nın kaldırılıp Konaklamalı Turizm Alanı'na alınması istekleri, 1/5000 ölçekli planda değil 1/1000 ölçekli uygulama planında değerlendirilebileceği gerekçesiyle uygun bulunmadı. Karar oybirliğiyle alındı. Bu iki parselin plandaki durumu şimdilik değişmiyor, talepler 1/1000 ölçekli uygulama planı hazırlanırken ele alınabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6560cf6edbf6",
+   "ozet": "Adalar ilçesi Burgazada'daki 53 ada 90 parselin Kentsel Tarım, Konut Alanı, Park ve Dinlenme Alanları'ndan çıkarılıp Konut Alanı ya da Turizm Alanı'na alınması için 1/5000 ölçekli Adalar Koruma Amaçlı Nazım İmar Planı'na yapılan itiraz reddedildi. Meclis, parselin bir kısmının kentsel tarım alanı kalmasıyla adanın eski bostanlarının korunacağını, konuta alınmasının ise nüfus yoğunluğunu artıracağını belirterek kararı oybirliğiyle aldı. Parselin büyük bölümü kentsel tarım alanı olarak kalıyor; burada yalnızca tarım, sera, hobi bahçeciliği ve fidan üretimi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8921d4d47881",
+   "ozet": "Adalar'ın Burgazada Mahallesi Ayanikola Mevkii'nde, Hazine'ye ait 28 pafta 80 ada 1 parselde Adalar Belediyesi'nin yaptırdığı isimsiz parka Dilek Dinç Güngörmez Parkı adı verilmesi teklifi reddedildi. Gerekçe, parkın Gönüllü Meydanı içinde yapılmasının ve bu adlandırmanın meydan niteliğini bozmasıydı; karar oybirliğiyle alındı. Park şimdilik bu adı almıyor ve isimsiz kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:7450f125e32f",
+   "ozet": "Belediye Meclisi, 5393 sayılı Belediye Kanunu'nun 25. maddesine göre kurulacak Denetim Komisyonu'nun 3 üyeden oluşmasına karar verdi ve gizli oylamayla 3 meclis üyesini bu komisyona seçti. Karar oyçokluğuyla alındı. Bu bir üye seçimi kararıdır, mahalleleri doğrudan etkilemez.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:a740bc93f240",
+   "ozet": "Adalar Belediye Meclisi, kurulacak Denetim Komisyonu'nun 3 üyeden oluşmasına karar verdi ve gizli oylamayla 3 meclis üyesini bu komisyona seçti. Karar oyçokluğuyla alındı. Bu bir üye seçimi kararı; mahallelerde doğrudan bir değişiklik getirmiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:325da31cd360",
+   "ozet": "Adalar Belediye Meclisi 05.01.2009 tarihli toplantısında Belediye Encümeni'ne üye seçimi yaptı. Bu karar meclisin iç işleyişiyle ilgili bir seçimdir ve mahalleyi doğrudan etkilemiyor, mahallelinin yapması gereken bir şey yok.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:491088859c33",
+   "ozet": "Adalar Belediye Meclisi, boşalan Meclis Birinci Başkan Vekilliği görevine gizli oylamayla bir meclis üyesini seçti. Bu bir meclis içi görev seçimidir. Mahalleyi doğrudan etkileyen bir değişiklik getirmiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

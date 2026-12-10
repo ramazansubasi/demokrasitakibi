@@ -1,0 +1,335 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:5bbc0cac0d72",
+   "ozet": "Başakşehir Mahallesi'nde adsız imar yollarına Demirağ Sokağı ve Atayurt Sokağı adları verildi, Sarıkamış Caddesi'nin adı Sarıkamış Şehitleri Caddesi oldu; Kayabaşı Mahallesi'nde adsız imar yoluna Şehit Er Doğan Kılıç Sokağı, Ziya Gökalp Mahallesi'nde ise Tuğra Sokağı adı verildi ve Başakşehir ile Ziya Gökalp mahallelerindeki Kadıköy Sokağı'nın güzergâhı imar planına uygun hale getirildi. Okan Buruk Sokağı adı ile G-1017, G-1018 ve G-1019 sokaklarının adlarının değiştirilmesi talepleri yeniden değerlendirilmek üzere geri gönderildi; karar oybirliğiyle alındı. Bu yollardaki binalar yeni adlarla adres alacak, Sarıkamış Caddesi'nde oturanların adresleri güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Başakşehir"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Kayabaşı"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:92cba32086ca",
+   "ozet": "Ziya Gökalp Mahallesi'ndeki riskli alanda yetki devrine ilişkin İmar Bayındırlık ve Hukuk Komisyonu ortak raporu kabul edildi. Karar oyçokluğuyla alındı. Metinde yetkinin kime devredildiği ve alanın sınırları yazmıyor; riskli alanda oturuyorsan dönüşüm işlerini yürütecek kurumla ilgili gelişmeleri takip etmen faydalı olur.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:5a26d3e06090",
+   "ozet": "Ziya Gökalp Mahallesi'ndeki riskli alanla ilgili yetki devrine dair İmar Bayındırlık ve Hukuk Komisyonu'nun ortak raporu kabul edildi. Karar oyçokluğuyla alındı. Riskli alanda oturuyorsan bu alandaki dönüşüm işlerinin hangi kurumca yürütüleceği bu yetki devrine göre belirlenecek; metinde yetkinin kime devredildiği yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:60c0ffce67e3",
+   "ozet": "Başakşehir'in Bahçeşehir 2.Kısım ve Ziya Gökalp mahallelerindeki 16 adet yola ve Bahçeşehir 2.Kısım ile Arnavutköy'ün Ömerli ve Delikkaya mahalleleri arasında sınır olan 2 adet yola ad verildi, bu iki mahalledeki 7 adet yolun güzergâhı da imar planına göre yeniden düzenlendi; Ziya Gökalp Mahallesi'ndeki Karşıyaka Caddesi Başkent Sokağı'na kadar uzatıldı. Karar oybirliğiyle alındı. Bu yollardaki binalar yeni adlarla adres alacak, güzergâhı değişen yollarda oturanların adres bilgileri güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:b73447bc7370",
+   "ozet": "Ziya Gökalp Mahallesi'ndeki 855 ada park parselinde TEDAŞ lehine 25 yıl süreyle irtifak hakkı kurulmasına ilişkin Hukuk ve Eğitim Kültür Komisyonu'nun ortak raporu kabul edildi. Karar oybirliğiyle alındı. TEDAŞ bu park parselinin bir bölümünü elektrik tesisi için 25 yıl boyunca kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:aa42c36b533f",
+   "ozet": "Belediyeye ait olan ve Ziya Gökalp (İkitelli-2) Mahallesi'nde bulunan taşınmazların bedel karşılığında İstanbul Büyükşehir Belediyesi'ne devredilmesine ilişkin Hukuk Komisyonu raporu kabul edildi. Karar oyçokluğuyla alındı. Bu taşınmazların sahibi artık İstanbul Büyükşehir Belediyesi olacak; metinde taşınmazların yeri, büyüklüğü ve devir bedeli yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:76eec3874117",
+   "ozet": "Belediyeye ait, Ziya Gökalp (İkitelli-2) Mahallesi'nde konut alanında kalan 36.377,67 m²'lik 1359 ada 9 parsel, 64.578,52 m²'lik 1423 ada 3 parsel, 44.620,74 m²'lik 1424 ada 4 parsel, 64.339,23 m²'lik 1425 ada 4 parsel ve 90.083,84 m²'lik 1426 ada 4 parsel ihaleyle satılacak. Satış; düz arsa satışı, kat karşılığı arsa satışı ya da hasılat paylaşımı yöntemlerinden biriyle yapılabilecek ve karar oyçokluğuyla kabul edildi. Mahallendeki bu konut arsaları ihaleyi kazanan şirket ya da kişilere geçecek ve buralarda konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:2da0bddbb283",
+   "ozet": "Başakşehir'deki Ziya Gökalp Mahallesi 1367 ada 6 parselde bulunan, Büyükşehir Belediyesine ait 160 sosyal konutun 2018 yılı kira artışları, belediyenin değer belirleme komisyonunun hesapladığı tutarlarla onaylandı. Karar oybirliğiyle alındı. Bu sosyal konutlarda kiracıysan 2018 yılında onaylanan yeni kira bedelini ödeyeceksin.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dd10b4cf7379",
+   "ozet": "Başakşehir'de İkitelli Mahallesi 858 ada 3 parseldeki 12.131,79 m² büyüklüğündeki taşınmazın Eğitim Alanı'ndan E:2.00 Hmax:Serbest yapılaşma şartlarında Ticaret+Hizmet Alanı'na alınması teklifi, plan ilke ve kararlarına aykırı bulunduğu için reddedildi. Ulaşım Planlama Müdürlüğü de bölgeye ek inşaat alanı geleceği ve trafiğin artacağı gerekçesiyle olumsuz görüş vermişti; karar oybirliğiyle alındı. Parsel eğitim alanı olarak kalıyor, burada ticaret yapısı yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:c25655404d0e",
+   "ozet": "Ziya Gökalp Mahallesi'ndeki 41 hektarlık alanda binaların deprem risk dağılımını belirlemek için İstanbul Teknik Üniversitesi Deprem Mühendisliği ve Afet Yönetimi Enstitüsü ile protokol imzalaması için Belediye Başkanı'na yetki verildi. Hukuk Komisyonu raporu oyçokluğuyla kabul edildi. Bu alandaki binaların depreme karşı ne kadar riskli olduğu üniversite tarafından incelenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:774119a7e5f2",
+   "ozet": "Başakşehir'deki Ziyagökalp Mahallesi'nde bulunan Küçükçekmece-İkitelli Atatürk Olimpiyat Parkı'nın 1/1000 ölçekli imar planına \"Olimpiyat Parkı Alanında İlgili Kurumların Talepleri Doğrultusunda Trafo Alanı Yapılabilir\" notu eklendi. Elektrik dağıtım şirketi BEDAŞ'ın, ilçede artan elektrik ihtiyacını karşılamak ve yeni abonelere elektrik vermek için yaptığı talep üzerine karar oybirliğiyle alındı. Olimpiyat Parkı alanına trafo yapılabilecek, bu da bölgedeki yeni binalara ve abonelere elektrik verilmesini kolaylaştıracak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d1f2004122e4",
+   "ozet": "Otogar-Bağcılar-Mahmutbey-İkitelli-Başak Konutları-Olimpiyat Köyü metro hattı için 1/5000 ve 1/1000 ölçekli imar planı değişikliği kabul edildi; Bağcılar'da İstoç, Mahmutbey, Yeni Mahalle, Kirazlı ve Üçyüzlü istasyonlarının alanları ve metro güzergâhı genişletildi, koruma sınırları yeniden çizildi. Riskli Alan ilan edildiği için Bağcılar İstasyonu plan sınırı dışına alındı, Üçyüzlü İstasyonu yanına üstü park, altı katlı otopark olacak bir alan ayrıldı ve karar oybirliğiyle alındı. Metro güzergâhı ve istasyonların koruma sınırı içinde yapılacak her inşaat ve zemin çalışması için Büyükşehir Belediyesi Raylı Sistem Daire Başkanlığı'nın görüşü alınması gerekecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bağcılar",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:257bae8bf463",
+   "ozet": "Otogar-Bağcılar-Mahmutbey-İkitelli-Başak Konutları-Olimpiyat Köyü metro hattı için hazırlanan 1/5000 ve 1/1000 ölçekli imar planı değişikliği teklifi onaylanmadı, plan hazırlayan müdürlüğe geri gönderildi. Gerekçe, hattın geçtiği yerlerde ilçe belediyelerinin daha önce imar uygulaması yapmış olması; plan Bağcılar, Esenler ve Başakşehir belediyelerinin görüşü alınarak yeniden hazırlanacak ve karar oybirliğiyle alındı. Şimdilik hat çevresindeki parsellerde mevcut imar planı geçerli, yani mahallende bir değişiklik olmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:4446b5a1fa38",
+   "ozet": "Ziya Gökalp Mahallesi'ndeki 818 ada 1 parsel ve 818 ada 3 parsel ile TOKİ'nin yapacağı imar uygulamasından sonra tamamı TOKİ adına kayıtlı olacak Kayabaşı Mahallesi 544 ada 6 parsel, belediyenin kendi görevlerinde kullanması için TOKİ'den belediyeye bedelsiz devredilecek. Hukuk Komisyonu raporu oybirliğiyle kabul edildi. Devir tamamlanınca bu arsalar belediye hizmetleri için kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Kayabaşı"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:a3be5e57d28e",
+   "ozet": "Ziya Gökalp Mahallesi'ndeki 786 ada 1 parsel için meclisin 05.10.2012 tarihli 2012/97 sayılı kararı iptal edildi ve parselde 07.06.2007 onaylı İkitelli Köyü ve Çevresi 3. Etap 1/1000 ölçekli Uygulama İmar Planı'ndaki eski kurallara geri dönüldü. İmar ve Bayındırlık Komisyonu raporu mevcudun oybirliğiyle kabul edildi. Bu parselde yapılaşma artık 2007 tarihli plandaki koşullara göre olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:e485feb23dc9",
+   "ozet": "Ziya Gökalp Mahallesi'nde planlama ve uygulama çalışmalarında kullanılmak üzere 2465, 2466, 2467, 2468, 2469, 2471, 2472, 2473, 2799, 2801, 2803, 2814, 3316, 3383, 3947, 3948, 3953, 3960, 3961 ve 4010 parsellerden belediyenin taşınmaz satın almasına izin verildi. Hukuk, İmar Bayındırlık ve Plan Bütçe komisyonlarının ortak raporu oyçokluğuyla kabul edildi. Bu parsellerde yer sahibiysen belediye senden arsa satın almak isteyebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:af4a8502d56e",
+   "ozet": "Ziya Gökalp Mahallesi'ndeki 858 ada 3 parsel sayılı taşınmazın satışına ilişkin Hukuk Komisyonu raporu kabul edildi. Karar oyçokluğuyla alındı. Metinde satış bedeli ve alıcı yazmıyor; bu parselin satışının önü açılmış oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:03a3ab8cce45",
+   "ozet": "Başakşehir İlçesi İkitelli 52 pafta 3969 parselin (eski 2875) 6 katlı Özel Sağlık Tesisi Alanı'ndan E: 2.70, en fazla 9 katlı Otel Alanı'na alınması teklifi, bölge planları kapsamında değerlendirilmesi gerektiği gerekçesiyle uygun bulunmadı. Karar oybirliğiyle alındı. 3061,92 m² büyüklüğündeki bu parsel özel sağlık tesisi alanı olarak kalıyor, otel yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f687cc78cafe",
+   "ozet": "Başakşehir'deki Ziya Gökalp Mahallesi'nde, Büyükşehir Belediyesi'ne ait 2.500 m² büyüklüğündeki boş 786 ada 1 parsel (eski 427 ada 1 parsel) konut alanından çıkarılıp TAKS:0,15 ve en fazla 6,50 m yükseklikle Akaryakıt + LPG İstasyonu Alanı'na alındı. Karar oyçokluğuyla, CHP Grubu'nun karşı oyuna rağmen kabul edildi. Bu parselde konut yerine akaryakıt ve LPG istasyonu yapılabilecek, ancak ayrıntılı jeolojik-jeoteknik etüt raporu Çevre ve Şehircilik Bakanlığı'na onaylatılmadan inşaata başlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:76327aea1506",
+   "ozet": "Başakşehir İkitelli'de 52 pafta 3969 parselin (eski 2875) Özel Sağlık Tesisi Alanı'ndan E: 2.70, en fazla 9 katlı Otel Alanı'na alınması teklifi karara bağlanmadı; Karayolları Genel Müdürlüğü'nden Kuzey Marmara Otoyolu ve bağlantı yolları için görüş alındıktan sonra yeniden değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Şimdilik parselin planı değişmiyor, yer özel sağlık tesisi alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fbac12e2d3e0",
+   "ozet": "Başakşehir Mahallesi'nde 802 ada 4 parselin (eski 449 ada 2-3 parsel) Başak Bulvarı'na bakan 1590 m²'lik kısmı konut alanından çıkarılıp Taks:0.15, en fazla 6.50 m yükseklikle Akaryakıt + LPG İstasyonu Alanı'na alındı. Planı İstanbul Büyükşehir Belediye Meclisi oyçokluğuyla onayladı. Şu an boş olan bu arsada konut yerine akaryakıt ve LPG istasyonu yapılabilecek; giriş ve çıkışlar kuzeydeki dönel kavşağa güvenli mesafede olacak ve otopark parsel içinde karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Başakşehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d4aeae1110c8",
+   "ozet": "Başakşehir Ziya Gökalp Mahallesi'nde 2349 parselin bir kısmı ile batısındaki kadastral boşluğu E:2.00 yapılanma şartıyla Ticaret Alanı yapan 25.11.2011 onanlı 1/5000 ölçekli plan değişikliğine bir yapı kooperatifi ile İkitelli Organize Sanayi Bölgesi Başkanlığı itiraz etti. Meclis, alanın organize sanayi bölgesi sınırları dışında kaldığı gerekçesiyle itirazları oyçokluğuyla reddetti. Bu alanın ticaret alanı olarak planlanması geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9095bd23f401",
+   "ozet": "Başakşehir'de İstanbul Büyükşehir Belediyesi'ne ait 2.500 m² büyüklüğündeki 786 ada 1 parselin tamamı konut alanından çıkarılarak TAKS 0,15 ve en fazla 6,50 m yükseklikle Akaryakıt + LPG İstasyonu Alanı'na alındı; daha önce 17.02.2012 tarihli 339 sayılı kararla yalnızca parselin 1927 m²'lik kısmı için verilen karardaki maddi hata düzeltildi. Karar oyçokluğuyla alındı. Ayrıntılı jeolojik-jeoteknik etüt raporu Çevre ve Şehircilik Bakanlığı'na onaylatılmadan ve 1/1000 ölçekli plan yapılmadan bu parselde istasyon inşaatı başlayamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Başakşehir"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:635aac8525d9",
+   "ozet": "Başakşehir'in Ziya Gökalp Mahallesi'nde Taş Ocakları Yolu'na bakan, Büyükşehir Belediyesi'ne ait 786 ada 1 parselin 1927 m²'lik kısmı konut alanından çıkarılıp Akaryakıt + LPG İstasyonu Alanı yapıldı; burada yapı en fazla 6,50 m yüksekliğinde olabilecek. Karar oyçokluğuyla alındı ve plana, 1/1000 ölçekli plan yapılmadan ve ayrıntılı jeolojik-jeoteknik etüt raporu Çevre ve Şehircilik Bakanlığı'na onaylatılmadan inşaat yapılamayacağı notu eklendi. Şu an boş olan bu parsele ileride akaryakıt ve LPG istasyonu kurulabilecek, ancak zemin raporu ve ayrıntılı plan onaylanmadan iş başlamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:75b075550656",
+   "ozet": "Başakşehir Mahallesi'ndeki (kurum yazılarında Ziya Gökalp Mahallesi olarak geçen) 802 ada 4 parselin Başak Bulvarı'na bakan bir kısmı konut alanından çıkarılıp TAKS 0.15 ve en fazla 6.50 m yükseklikle Akaryakıt + LPG İstasyonu Alanı'na alındı. Komisyon \"1/1000 ölçekli plan yapılmadan uygulama yapılamaz\" notunu ekledi ve meclis kararı oy çokluğuyla kabul etti. Bu parselde konut yerine akaryakıt ve LPG istasyonu yapılabilecek, ancak önce ayrıntılı uygulama planının hazırlanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Başakşehir"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e1e1a845f101",
+   "ozet": "Başakşehir'deki Ziya Gökalp Mahallesi'nde, Vakıflar Genel Müdürlüğü'ne ait 5.231,74 m² büyüklüğündeki 2349 parselin bir kısmı ile parselin batısındaki plansız kadastral boşluk, E:2.00 yapılanma şartıyla Ticaret Alanı olarak 1/1000 ölçekli uygulama imar planına işlendi. Meclis, bina yüksekliğini \"serbest\" yerine en fazla 36.50 m olarak sınırlayarak değişikliği oyçokluğuyla kabul etti. Bu alanda ticari bina yapılabilecek; Ayamama Deresi'ne yakın olduğu için dere duvarından 25 m'lik mesafe yapısız bırakılacak ve otopark ihtiyacı parselin kendi içinde karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-basaksehir:fc50d1502963",
+   "ozet": "Ziya Gökalp Mahallesi'ndeki 2349 parsel ile bu parselin batısındaki kadastral boşluk için 1/1000 ölçekli uygulama imar planı değişikliğine dair İmar Bayındırlık Komisyonu raporu kabul edildi. Karar oyçokluğuyla alındı. Metinde değişikliğin ne olduğu yazmıyor; bu parselin çevresinde oturuyorsan yeni plan kurallarını belediyeden öğrenebilirsin.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4ed78f2fad24",
+   "ozet": "Başakşehir'in Ziya Gökalp Mahallesi'nde Vakıflar Genel Müdürlüğü'ne ait 5.231,74 m² büyüklüğündeki 2349 parselin bir kısmı ile batısındaki plansız kadastral boşluk, E:2.00 yoğunlukta ve yükseklik sınırı olmadan (H:Serbest) Ticaret Alanı olarak 1/5000 ölçekli plana alındı. İmar ve Bayındırlık Komisyonu'nun olumlu raporu meclis tarafından oyçokluğuyla kabul edildi. Parselde dükkân, mağaza gibi ticari yapılar yapılabilecek; Ayamama Deresi'ne komşu olduğu için dere duvarından 25 m'lik alan yapısız kalacak ve yapılaşma için önce 1/1000 ölçekli uygulama planı yapılması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b03527ad1215",
+   "ozet": "Başakşehir İkitelli'de 52 pafta 3969 parselde (eski 2875 parsel) özel sağlık tesisi alanının otel alanına çevrilmesi teklifi karara bağlanmadı; bölgede bölge planı çalışmaları sürdüğü için dosya bu kapsamda değerlendirilmek üzere Planlama Müdürlüğü'ne geri gönderildi. Karar oybirliğiyle alındı. Parselin plandaki kullanımı şimdilik değişmiyor, konu bölge planı hazırlanırken yeniden ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Ziya Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

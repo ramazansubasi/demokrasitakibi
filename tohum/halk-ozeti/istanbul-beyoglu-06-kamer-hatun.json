@@ -1,0 +1,31 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:a1bd1208881d",
+   "ozet": "Beyoğlu'nda Kamerhatun Mahallesi'ndeki 428 ada ve 429 adadaki belediyeye ait parseller ile aralarındaki tescilsiz alan, toplam yaklaşık 930 m², park, yönetim merkezi ve yeraltı otoparkı alanından çıkarılıp İtfaiye Alanı'na alındı. Bugün kısmen Kamer Hatun Camii avlusu, kısmen park olarak kullanılan bu alan için karar oybirliğiyle verildi. Amaç bölgedeki yangınlara hızlı müdahale edebilmek; bu alana itfaiye tesisi yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e8401570fe52",
+   "ozet": "Beyoğlu Kentsel Sit Alanı koruma imar planına yapılan itirazlarda, Koruma Bölge Kurulu'nun uygun bulduğu değişiklikler uygulanacak: Sururi Mahallesi 857 ada 14 parseldeki çeşme, Çatmalı Mescit Mahallesi 896 ada 8, 9 ve 20 parseller, Kamer Hatun Mahallesi 432 ada 4 ve 20 parseller, Arap Cami Mahallesi 1101 ada 25 ve 26 parseller yanındaki tescilli duvar kalıntısı ve 1472 ada 75 parseldeki tescilli yapı plana korunacak eser olarak işlenecek. Ömer Avni Mahallesi 3 ada 38 parsel yeniden değerlendirilmek üzere Beyoğlu Belediyesi'ne geri gönderildi, Sururi Mahallesi 852 ada 20 ve 28 parsellerde ise mevcut plan korunuyor. Karar oyçokluğuyla alındı; bu parsellerdeki tarihi yapılar planda koruma altına girecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Arap Cami"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Kamer Hatun"
+    },
+    {
+     "ilce": "Beyoğlu",
+     "mahalle": "Ömer Avni"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

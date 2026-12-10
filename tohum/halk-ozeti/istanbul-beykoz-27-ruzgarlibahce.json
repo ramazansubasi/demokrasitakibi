@@ -1,0 +1,62 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:1409f59a4361",
+   "ozet": "Rüzgarlıbahçe Mahallesi'ndeki Kavak Sokağı, Şehit Sinan Eroğlu Caddesi ile Şık Sokağı arasında kalacak şekilde kısaltıldı; 1268 ada 1 parsel ile 1269 ada 1 parsel arasındaki kullanılmayan kısmı iptal edildi. 1267 ada 3 parsel ile Şehit Sinan Eroğlu Caddesi arasındaki adsız kalan yola, ilçede aynı adlı başka sokak olduğu için istenen \"Rüzgarlıbahçe Sokağı\" yerine \"Çam Pınarı Sokağı\" adı verildi ve karar oybirliğiyle alındı. Bu yoldaki binalar artık Çam Pınarı Sokağı adresiyle anılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Rüzgarlıbahçe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e1dc01d2b95e",
+   "ozet": "Beykoz'un Tokatköy Mahallesi'ndeki Yonca Çıkmazı'nın adı \"Gazi Serdar Karakullukçu Çıkmazı\" olarak değiştirildi; aynı ad Anadolu Kavağı, İncirköy ve Rüzgarlıbahçe mahallelerinde de bulunduğu için karışıklığı önlemek amaçlandı. Daha önce alınan kararda mahalle adı yazılmadığı için düzeltme yapıldı ve karar oybirliğiyle alındı. Tokatköy'deki bu çıkmazda oturanların adresi artık yeni adla yazılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Tokatköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:794f80b1ee66",
+   "ozet": "Beykoz'un Tokatköy Mahallesi'ndeki Yonca Çıkmazı'nın adı, aynı adın Anadolu Kavağı, İncirköy ve Rüzgarlıbahçe mahallelerinde de bulunması nedeniyle \"Gazi Serdar Karakullukçu Çıkmazı\" olarak değiştirildi. Ad, Tunceli'de gazi olan Serdar Karakullukçu'ya ithafen verildi ve karar oybirliğiyle alındı. Tokatköy'deki bu çıkmazda oturanların adresi artık yeni adla yazılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Tokatköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:14727e31adaa",
+   "ozet": "Beykoz'da 1/1000 ölçekli koruma amaçlı uygulama imar planı değişiklikleri onaylandı: Rüzgarlıbahçe Mahallesi'nde 186 ada 3 parsel, Soğuksu Mahallesi'nde kısmen 950 ada 1 parsel ile park olarak tanımlanmış kadastro parselindeki park alanları, Göztepe Mahallesi'nde 913 ada 7 ve 4 parseller ile Çubuklu Mahallesi'nde Kiremitdere Park ve Rekreasyon Alanı içindeki 184 ada 49 parsel Dini Tesis Alanı'na alındı; Gümüşsüyü Mahallesi'ndeki 315 ada 1 parsel ise Park Alanı oldu, 37 ada 72 parsel de yer altı yerine Açık Otopark Alanı yapıldı. Büyükşehir Belediye Meclisi kararı oybirliğiyle aldı. Bu mahallelerde belirtilen yerlere cami yapılabilecek, Gümüşsüyü'ndeki alan park olarak kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Göztepe"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Rüzgarlıbahçe"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Soğuksu"
+    },
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Çubuklu"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:d94c6e7fdb12",
+   "ozet": "Arnavutköy Boğazköy Mahallesi'nde 4231 ada 7 ve 20 parseller, 4232 ada 6 ve 22 parseller ile 4233 ada 22 parselin önündeki tescil dışı alanda, 7 metre genişliğindeki yol güneye kaydırıldı ve kalan kısım bütünlüklü bir Park Alanı olarak düzenlendi. Dere yapı yaklaşma sınırında kalan bu yerler kamuya bırakıldığı için imar hakları başka konut alanlarına aktarılabiliyor ve karar oybirliğiyle alındı. Bu bölgeye konut yapılmayacak, mahalleye yeşil alan ve park kazandırılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:566ee6d19fef",
+   "ozet": "Arnavutköy Boğazköy Mahallesi'nde 242 ve 1234 parseller ile 4658 ada 12 parsel arasındaki 7 metrelik yol, dere seviyesinin altında kaldığı için açılamadığından 4658 ada 12 parselin kuzeyinden geçerek 15 metrelik yola bağlanacak şekilde yeniden çizildi; iptal edilen yol ve park kısımları yaklaşık 230 m² park ve yaklaşık 240 m² meydan oldu. Atatürk Mahallesi'ndeki 30 parselin bir kısmı ile yanındaki yaklaşık 2200 m²'lik alan park olarak kalıp İSKİ görüşüyle su kanalı koruma kuşağına alındı ve karar oybirliğiyle kabul edildi. Bu bölgede yol açılabilecek, park ve meydan oluşacak; taşkın riskli alanda yapılacak binaların zemin kotu taşkın risk kotunun üzerinde olmak zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8eac9d03673a",
+   "ozet": "Arnavutköy'de 33 adet isimsiz yola ad verildi, 30 adet yolun aksı imar planına göre değiştirildi ve Anadolu, Arnavutköy Merkez ve Atatürk mahallelerinde 10 adet yol aksı iptal edildi; Taşoluk Mahallesi'ndeki 20 metre genişliğindeki Pazarkapı Sokağı'nın adı Pazarkapı Caddesi oldu. Boyalık Mahallesi'ndeki Şehit Ali Yılmaz Caddesi'nin adı Şehit Jandarma Asteğmen Ali Yılmaz Caddesi, Deliklikaya Mahallesi'ndeki Elmadağ Caddesi'nin adı Yüzbaşı Mehmet Hilmi Caddesi olarak değiştirildi ve karar oybirliğiyle alındı. Bu yollarda oturanların adres bilgileri yeni adlara ve düzenlemelere göre güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Anadolu"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Arnavutköy Merkez"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Bolluca"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boyalık"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boğazköy İstiklal"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Deliklikaya"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hastane"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mehmet Akif Ersoy"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mustafa Kemal Paşa"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yeşilbayır"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Ömerli"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
