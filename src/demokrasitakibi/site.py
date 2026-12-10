@@ -11,6 +11,9 @@
     veri/kapsam/<ilce-slug>/<yil>.json       ilçe belediyesinin ve ilçenin mahallelerini anan
                                              İBB kararları ("Tüm mahalleler"); tarihsizler <yil>=tarihsiz
 
+İlçe belediyesinin hiçbir mahalleyi anmayan kararları `ilce_geneli: true` taşır
+(meclis seçimleri, bütçe, kadro, tarifeler gibi bütün ilçeyi ilgilendiren kararlar).
+
 Bir kararın hangi mahalle sayfasında görüneceğini `karar_mahalle` tablosu
 belirler: satırdaki `belediye`, mahallenin bağlı olduğu ilçe belediyesinin kodudur
 (İBB kararları da ilgili ilçenin koduyla yazılır).
@@ -172,6 +175,8 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
             r = hepsi[k["id"]] = _kayit(k, ad)
             if k["belediye"] in ilceler:
                 ilce_kararlari[k["belediye"]][r["id"]] = r
+                # İlçe belediyesinin hiçbir mahalleyi anmayan kararı bütün ilçeyi ilgilendirir
+                r["ilce_geneli"] = k["id"] not in eslesme
             if es := eslesme.get(k["id"]):
                 tum[r["id"]] = r
                 r["mahalleler"] = [{"ilce": ilceler[bel]["ilce"], "ad": mah} for bel, mah in es]

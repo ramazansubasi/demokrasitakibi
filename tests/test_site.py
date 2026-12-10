@@ -78,6 +78,20 @@ def test_disa_aktar(tmp_path):
     assert [k["belediye"] for k in ist] == ["istanbul-ibb"]
     tz = json.loads((tmp_path / "site/veri/kapsam/tuzla/2024.json").read_text("utf-8"))
     assert tz[0]["mahalleler"] == [{"ilce": "Tuzla", "ad": "Aydınlı"}]
+    assert tz[0]["ilce_geneli"] is False
+
+
+def test_ilce_geneli(tmp_path):
+    db = tmp_path / "k.sqlite"
+    depo = Depo(db)
+    depo.kaydet(Karar(belediye="istanbul-tuzla", kaynak_id="a", tarih="2024-05-02", konu="Encümen üye seçimi"))
+    depo.kaydet(Karar(belediye="istanbul-ibb", kaynak_id="b", tarih="2024-06-01", konu="İBB bütçesi"))
+    depo.db.close()
+    disa_aktar(db, tmp_path / "site")
+    tz = json.loads((tmp_path / "site/veri/kapsam/tuzla/2024.json").read_text("utf-8"))
+    assert [k["ilce_geneli"] for k in tz] == [True]
+    ist = json.loads((tmp_path / "site/veri/kapsam/istanbul/2024.json").read_text("utf-8"))
+    assert "ilce_geneli" not in next(k for k in ist if k["belediye"] == "istanbul-ibb")
 
 
 def test_kapsam_ibb_ve_uzun_metin(tmp_path):

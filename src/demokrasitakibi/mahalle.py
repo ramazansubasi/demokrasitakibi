@@ -18,6 +18,9 @@ _TESIS = (r"halı\s+saha|çay\s+evi|çay\s+bahçe|düğün\s+salon|polis\s+merke
           r"yaşam\s+merkez|kreş|cemevi|cem\s+evi")
 
 
+_KUNYE_SOZCUK = {"yeni", "eski", "parseller", "parsel", "ada"}
+
+
 def _anahtar(s: str) -> str:
     return re.sub(r"[\s\-]+", "", kucuk(s))
 
@@ -30,8 +33,12 @@ def _derle(adlar: tuple[str, ...]):
     rb = re.compile(_B + "((?:" + ad + r"(?:\s+" + _MAHW + r")?\s*(?:,|\s+ve|\s+ile)\s*)+" + ad + r")\s+" + _MAHW)
     rc = re.compile(_B + "(" + ad + r"(?:\s*[-–,]\s*" + ad + r"|\s+ve\s+" + ad + r")*)\s+(?:" + _TESIS + ")")
     rd = re.compile(_B + "(" + ad + r")\s+\d{1,5}\s+\d{1,4}\s+[\d.,]+\s")
+    # "eski 154 yeni 1775 ada", "1 ve 2847 ada, 1 parseller 700" gibi künye sözcükleri mahalle sayılmaz
+    ad_e = "(?:" + "|".join(r"\s*-?\s*".join(re.escape(kucuk(x)) for x in m.split())
+                            for m in sorted(adlar, key=len, reverse=True) if kucuk(m) not in _KUNYE_SOZCUK) + ")"
+    re_ = re.compile(_B + "(" + ad_e + r")\s+\d{1,5}\s+(?:ada|parsel|pafta)" if ad_e != "(?:)" else r"(?!)")
     tek = re.compile(_B + ad + _E)
-    return ra, rb, rc, rd, tek, {_anahtar(m): m for m in adlar}
+    return ra, rb, rc, rd, re_, tek, {_anahtar(m): m for m in adlar}
 
 
 def mahalle_bul(metin: str, adlar: list[str]) -> list[str]:
@@ -43,15 +50,16 @@ def mahalle_bul(metin: str, adlar: list[str]) -> list[str]:
       B) sıralamalar: "akfırat, tepeören ve orhanlı mahalleleri"
       C) mahalle adını taşıyan tesisler: "aydınlı kreşi", "orhanlı sahili"
       D) tapu tabloları: "<ad> <ada> <parsel> <m²>"
+      E) tapu künyeleri: "orhanlı 7747 ada 6 parsel", "aydınlı 181 parseldeki"
     """
     if not adlar or not metin:
         return []
-    ra, rb, rc, rd, tek, sozluk = _derle(tuple(adlar))
+    ra, rb, rc, rd, re_, tek, sozluk = _derle(tuple(adlar))
     L = re.sub(r"\s+", " ", kucuk(metin))
     parcalar: list[str] = []
     for m in ra.finditer(L):
         parcalar += [m.group(1), m.group(2) or ""]
-    for rx in (rb, rc, rd):
+    for rx in (rb, rc, rd, re_):
         parcalar += [m.group(1) for m in rx.finditer(L)]
     bulunan = set()
     for p in parcalar:
