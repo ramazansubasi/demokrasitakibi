@@ -86,6 +86,13 @@ class Depo:
         with self.db:
             self.db.execute("INSERT OR IGNORE INTO islenen (belediye, kaynak_id) VALUES (?, ?)", (belediye, kaynak_id))
 
+    def sil(self, karar_id: str) -> bool:
+        """Bir kararı havuzdan kaldırır (ör. bölünen toplu belgenin metinsiz kaydı)."""
+        with self.db:
+            for tablo, alan in (("karar_mahalle", "karar_id"), ("halk_ozeti", "karar_id"), ("karar", "id")):
+                n = self.db.execute(f"DELETE FROM {tablo} WHERE {alan} = ?", (karar_id,)).rowcount
+        return bool(n)
+
     def kaydet(self, k: Karar) -> None:
         with self.db:
             self.db.execute(
