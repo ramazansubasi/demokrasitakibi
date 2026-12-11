@@ -1,0 +1,28 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:4a232f71089b",
+   "ozet": "Beykoz Acarlar Mahallesi'nde 9.Cadde'nin aksı uzatıldı, Çubuklu Çiftlik Yolu'nun 10.Cadde ile 51.Sokak arasında kalan kısmı ise iptal edildi. Karar oybirliğiyle alındı. Bu yollardaki binaların adres kayıtları yeni yol akslarına göre düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Acarlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d979c4a9c3e3",
+   "ozet": "Beykoz Kanlıca'daki 107 ada 12 parsel için yapılan 1/1000 ölçekli uygulama imar planı değişikliği, revizyon planının İstanbul 2 Numaralı Tabiat Varlıklarını Koruma Bölge Komisyonu'na iletileceği notu eklenerek kabul edildi. Karar CHP Grubunun muhalefetiyle oyçokluğuyla alındı. Bu parseldeki yapılaşma koşulları yeni plana göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beykoz",
+     "mahalle": "Kanlıca"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
