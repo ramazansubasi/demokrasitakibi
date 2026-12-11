@@ -180,3 +180,26 @@ def test_tohum_duzeltme_havuzdakinin_ustune_yazar(tmp_path):
     assert k.karar_no == 170 and k.tarih == "2025-11-03" and "komisyon" in k.metin
     # aynı düzeltme ikinci kez uygulanmaz
     assert ice_aktar(depo, yol) == {"yeni": 0, "atlandi": 1}
+
+
+def test_tohum_kaldir_kaydi_siler(tmp_path):
+    import gzip
+    import json
+    from demokrasitakibi.tohum import ice_aktar
+    yol = tmp_path / "istanbul-zeytinburnu.json.gz"
+    depo = Depo(tmp_path / "db.sqlite")
+
+    def yaz(kayitlar):
+        with gzip.open(yol, "wt", encoding="utf-8") as f:
+            json.dump(kayitlar, f)
+
+    yaz([{"kaynak_id": "toplu.pdf", "metin": ""}])
+    ice_aktar(depo, yol)
+    kid = Karar(belediye="istanbul-zeytinburnu", kaynak_id="toplu.pdf").id
+    assert depo.var_mi(kid)
+    yaz([{"kaynak_id": "toplu.pdf", "kaldir": True},
+         {"kaynak_id": "toplu.pdf#2025/67", "karar_no": 67, "metin": "Karar No: 2025/67 ihale"}])
+    assert ice_aktar(depo, yol) == {"yeni": 1, "atlandi": 0, "kaldirildi": 1}
+    assert not depo.var_mi(kid)
+    # ikinci kez: silinecek kayıt yok, bölünmüş karar zaten var
+    assert ice_aktar(depo, yol) == {"yeni": 0, "atlandi": 1}
