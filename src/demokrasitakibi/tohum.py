@@ -67,6 +67,7 @@ def ice_aktar(depo: Depo, yol: str | Path) -> dict:
             ham=r.get("ham") or {},
         )
         if r.get("kaldir"):
+            depo.islendi(k.belediye, k.kaynak_id)  # topla aynı belgeyi yeniden indirmesin
             if depo.sil(k.id):
                 sonuc["kaldirildi"] = sonuc.get("kaldirildi", 0) + 1
             continue
