@@ -201,5 +201,6 @@ def test_tohum_kaldir_kaydi_siler(tmp_path):
          {"kaynak_id": "toplu.pdf#2025/67", "karar_no": 67, "metin": "Karar No: 2025/67 ihale"}])
     assert ice_aktar(depo, yol) == {"yeni": 1, "atlandi": 0, "kaldirildi": 1}
     assert not depo.var_mi(kid)
+    assert depo.islendi_mi("istanbul-zeytinburnu", "toplu.pdf")  # topla yeniden indirmez
     # ikinci kez: silinecek kayıt yok, bölünmüş karar zaten var
     assert ice_aktar(depo, yol) == {"yeni": 0, "atlandi": 1}
