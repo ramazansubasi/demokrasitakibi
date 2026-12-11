@@ -2,6 +2,8 @@
 
 Liste: https://www.atasehir.bel.tr/kurumsal/liste/meclis-kararlari?page=N (15/sayfa, 2017–2026)
 Bağlantı metni "05.11.2026 tarihli ve 2026/107 sayılı karar"; PDF karar sayfasında (/upload/files/...pdf).
+PDF'i olmayan (ya da metni okunamayan) kararların metni sayfanın kendisinde,
+`<div class="desc" id="icerikTxt">` içinde duruyor; o zaman oradan alınır.
 Maltepe'nin ana sitesi aynı yazılımı kullanıyor (ayarlar.taban ile).
 """
 from __future__ import annotations
@@ -12,7 +14,7 @@ from typing import Iterator
 from ..metin import tarih_cevir
 from ..models import Belge, Karar
 from .base import Adaptor
-from .ortak import baglantilar
+from .ortak import baglantilar, html_metin
 
 
 class AtasehirAdaptor(Adaptor):
@@ -42,5 +44,13 @@ class AtasehirAdaptor(Adaptor):
             url = m.group(1) if m.group(1).startswith("http") else taban + m.group(1)
             karar.belgeler = [Belge(url=url, dosya_adi=url.rsplit("/", 1)[-1])]
             metin = belge_metni(url, self.belediye)
+        if not (metin or "").strip():
+            metin = sayfa_metni(s)
         karar.metin = metin
         return [karar]
+
+
+def sayfa_metni(s: str) -> str:
+    """Karar sayfasındaki `icerikTxt` kutusunun düz metni (PDF'siz kararlar için)."""
+    m = re.search(r'<div[^>]*id="icerikTxt"[^>]*>(.*?)(?:<!--\s*DÖKÜMAN|</div>)', s, re.S | re.I)
+    return html_metin(m.group(1)) if m else ""
