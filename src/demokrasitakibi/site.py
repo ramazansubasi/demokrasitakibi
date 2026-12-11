@@ -10,6 +10,12 @@
     veri/kapsam/istanbul/<yil>.json          o yılın bütün kararları ("Tüm ilçeler")
     veri/kapsam/<ilce-slug>/<yil>.json       ilçe belediyesinin ve ilçenin mahallelerini anan
                                              İBB kararları ("Tüm mahalleler"); tarihsizler <yil>=tarihsiz
+    veri/karar/<parca>.json                  {id: karar} — resmî metniyle birlikte her karar bir kez;
+                                             <parca> = karar_parcasi(id). Karara özel link (#karar/<id>)
+                                             ve kartlardaki "Resmî metin" buradan yüklenir.
+
+Listelerde (mahalle ve kapsam dosyaları) resmî metin yoktur: aynı metin onlarca
+mahallede tekrarlanınca site GitHub Pages'in 1 GB sınırına dayanıyordu.
 
 İlçe belediyesinin hiçbir mahalleyi anmayan kararları `ilce_geneli: true` taşır
 (meclis seçimleri, bütçe, kadro, tarifeler gibi bütün ilçeyi ilgilendiren kararlar).
@@ -60,7 +66,26 @@ _KOMISYON = re.compile(r"(?:plan ve bütçe|imar ve bayındırlık|imar|hukuk|sa
                        r"|engelliler|kadın|çevre|ulaşım|kentsel dönüşüm|tarife)[\w ,]{0,40}?\s+komisyon\w*")
 _MAKAM = re.compile(r"başkanlık makamına\s*(.{20,400})")
 METIN_SINIRI = 20000
-KAPSAM_METIN_SINIRI = 3000  # İstanbul ve ilçe listelerinde (yıl dosyaları) metin bu kadar
+_PARCA = re.compile(r":([0-9a-f]{3})")
+
+
+def karar_parcasi(kid: str) -> str:
+    """Kararın veri/karar/ altındaki dosyası: kimliğin özetinin ilk 3 hanesi (4096 dosya).
+
+    Sayfadaki karParca() ile aynı kural; kimlik beklenen biçimde değilse "_".
+    """
+    m = _PARCA.search(kid)
+    return m.group(1) if m else "_"
+
+
+def _hafif(r: dict) -> dict:
+    """Listelerdeki kayıt: resmî metin olmadan (kartta açılınca veri/karar/'dan yüklenir)."""
+    return {k: v for k, v in r.items() if k not in ("metin", "metin_kisaltildi")}
+
+
+def _yaz(yol: Path, veri) -> None:
+    yol.parent.mkdir(parents=True, exist_ok=True)
+    yol.write_text(json.dumps(veri, ensure_ascii=False, separators=(",", ":")), "utf-8")
 
 _TR = str.maketrans("çğıöşüâîû", "cgiosuaiu")
 
@@ -141,23 +166,12 @@ def _kaynak_sayfa(b: dict) -> str | None:
 
 
 def _kapsam_yaz(kdir: Path, ks: list[dict]) -> dict:
-    """Bir kapsamın (İstanbul ya da ilçe) kararlarını yıl yıl dosyalara yazar.
-
-    Bu listeler büyük olabildiği için resmî metin KAPSAM_METIN_SINIRI'nda kesilir;
-    tamamı mahalle dosyasında ve kaynakta durur.
-    """
+    """Bir kapsamın (İstanbul ya da ilçe) kararlarını yıl yıl, metinsiz dosyalara yazar."""
     yillar = _yillar(ks)
     for y in yillar:
         parca = [r for r in ks if ((r["tarih"] or "")[:4] or "tarihsiz") == y]
         parca.sort(key=lambda r: (r["tarih"] or "", r["id"]), reverse=True)
-        hafif = []
-        for r in parca:
-            r = dict(r)
-            if len(r["metin"]) > KAPSAM_METIN_SINIRI:
-                r["metin"], r["metin_kisaltildi"] = r["metin"][:KAPSAM_METIN_SINIRI], True
-            hafif.append(r)
-        kdir.mkdir(parents=True, exist_ok=True)
-        (kdir / f"{y}.json").write_text(json.dumps(hafif, ensure_ascii=False, separators=(",", ":")), "utf-8")
+        _yaz(kdir / f"{y}.json", [_hafif(r) for r in parca])
     return {"sayi": len(ks), "ozetli": sum(1 for r in ks if r["halk_ozeti"]), "yillar": yillar}
 
 
@@ -208,9 +222,7 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
             liste.append({"ad": m, "slug": slug(m), "sayi": len(ks),
                           "ilk": min(yillar) if yillar else None, "son": max(yillar) if yillar else None})
             if ks:
-                yol = mdir / slug(b["ilce"]) / f"{slug(m)}.json"
-                yol.parent.mkdir(parents=True, exist_ok=True)
-                yol.write_text(json.dumps(ks, ensure_ascii=False, separators=(",", ":")), "utf-8")
+                _yaz(mdir / slug(b["ilce"]) / f"{slug(m)}.json", [_hafif(r) for r in ks])
         iks = list(ilce_kararlari[kod].values())
         kapsam = _kapsam_yaz(cikti / "kapsam" / slug(b["ilce"]), iks)
         index_ilceler.append({"kod": kod, "ad": b["ilce"], "slug": slug(b["ilce"]), "belediye_ad": b["ad"],
@@ -218,6 +230,12 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
                               "ilce_geneli": sum(1 for r in iks if r.get("ilce_geneli")),
                               "ibb": sum(1 for r in iks if r["belediye"] != kod),
                               **kapsam, "mahalleler": liste})
+
+    parcalar: dict[str, dict[str, dict]] = defaultdict(dict)
+    for r in hepsi.values():
+        parcalar[karar_parcasi(r["id"])][r["id"]] = r
+    for p, ks in parcalar.items():
+        _yaz(cikti / "karar" / f"{p}.json", ks)
 
     konular = Counter(r["kategori"] for r in tum.values())
     en_cok = sorted(((len(v), ilceler[k[0]]["ilce"], k[1]) for k, v in gruplar.items()), reverse=True)[:8]
