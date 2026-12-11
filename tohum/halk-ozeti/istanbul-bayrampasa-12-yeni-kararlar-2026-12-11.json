@@ -1,0 +1,58 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:cb5d6c52bba1",
+   "ozet": "Bayrampaşa Muratpaşa Mahallesi'nde 7410, 7411, 7412, 7413, 7414, 7415 ve 7416 parsellerin bulunduğu adada, 102.Sokak'a bakan cephedeki parsellerin cephe aldığı yolu gösteren \"S\" işareti plandan kaldırıldı. Değişiklik uygulamayı kolaylaştırdığı için oybirliğiyle kabul edildi. Bu parsellerde yapılacak binalar artık bu yönden cephe almak zorunda olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayrampaşa",
+     "mahalle": "Muratpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d91afe852abb",
+   "ozet": "Bayrampaşa'da Kocatepe Mahallesi'nde Cicoz Deresi Sokağı ile 28.Sokak arasındaki isimsiz yola \"27.Sokak\", Terazidere Mahallesi'nde Ayvalı Dere 1.Sokağı ile Çeşme Sokağı arasındaki yola \"Levent Sokağı\" adı verildi. Kartaltepe'deki 67.Sokak kısaltıldı, kısaltılan kısım ile Kocatepe'deki Yel Sokağı \"Şemsi Paşa Caddesi\" oldu; karar oybirliğiyle alındı. Bu yollarda oturanların adresleri yeni adlara göre değişecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bayrampaşa",
+     "mahalle": "Kartaltepe"
+    },
+    {
+     "ilce": "Bayrampaşa",
+     "mahalle": "Kocatepe"
+    },
+    {
+     "ilce": "Bayrampaşa",
+     "mahalle": "Terazidere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:268d2b8c52c2",
+   "ozet": "Bayrampaşa Kocatepe Mahallesi'nde 22799 ve 20320 parseller, 22801 ve 22592 parsellerin bir kısmı ile yaklaşık 690 m² tescil dışı alan, Açık Spor Tesisleri Alanı'ndan nazım plana uygun olarak kapalı spor alanına alındı. Alt ve üst ölçekli planlar arasındaki uyumsuzluğu giderdiği için oybirliğiyle kabul edildi. Bu alanda açık saha yerine kapalı spor tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bayrampaşa",
+     "mahalle": "Kocatepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d79b5f711b7c",
+   "ozet": "Bayrampaşa Kocatepe Mahallesi'nde 12601, 12602 ve 12603 parsellerin Ticaret Alanı'ndan Orta Yoğunluklu Konut Alanı'na alınması teklifi, plan kararlarına aykırı bulunarak reddedildi. Karar oybirliğiyle alındı. Bu parseller ticaret alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bayrampaşa",
+     "mahalle": "Kocatepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
