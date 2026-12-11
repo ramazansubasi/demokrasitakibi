@@ -16,6 +16,9 @@ alınmış kararlar). Sonradan eklenenler: bugünkü sitede olmayan 140 eski kar
 
 Bir kayıtta `"duzeltme": true` varsa ve havuzdaki metin/karar no farklıysa,
 havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için).
+`"kaldir": true` olan kayıt havuzdan silinir: metni okunamadığı için bölünemeyen toplu
+belgeler (ör. taranmış aylık karar PDF'i) sonradan OCR ile bölününce, belgenin metinsiz
+tek kaydı yerine karar karar kayıtlar gelir.
 """
 from __future__ import annotations
 
@@ -63,6 +66,10 @@ def ice_aktar(depo: Depo, yol: str | Path) -> dict:
             metin=bosluk(norm(r.get("metin") or "")),
             ham=r.get("ham") or {},
         )
+        if r.get("kaldir"):
+            if depo.sil(k.id):
+                sonuc["kaldirildi"] = sonuc.get("kaldirildi", 0) + 1
+            continue
         if depo.var_mi(k.id):
             eski = depo.getir(k.id)
             if not r.get("duzeltme") or (eski and eski.metin == k.metin):
