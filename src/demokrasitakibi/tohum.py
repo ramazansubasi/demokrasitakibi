@@ -10,7 +10,9 @@ yinelenmez, yalnızca tohumda olmayan yeni kararları ekler.
 
 İlk tohum: önceki demokrasitakip (yalnızca Tuzla) projesinde toplanan 634 Tuzla
 kararı (Nisan 2021 – Ekim 2026; ikisi bugünkü sitede olmayan, Wayback arşivinden
-alınmış kararlar).
+alınmış kararlar). Sonradan eklenenler: bugünkü sitede olmayan 140 eski karar
+(Ekim 2006 – Eylül 2020), belediyenin eski sitesinin Wayback Machine kopyalarından
+(`kaynak_id` = `wayback-<yıl>-<karar no>`).
 
 Bir kayıtta `"duzeltme": true` varsa ve havuzdaki metin/karar no farklıysa,
 havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için).
