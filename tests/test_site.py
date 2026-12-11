@@ -2,7 +2,7 @@ import json
 
 from demokrasitakibi.depo import Depo
 from demokrasitakibi.models import Belge, Karar
-from demokrasitakibi.site import disa_aktar, kategori, oylama, slug
+from demokrasitakibi.site import disa_aktar, karar_parcasi, kategori, oylama, slug
 
 
 def test_slug():
@@ -113,11 +113,23 @@ def test_kapsam_ibb_ve_uzun_metin(tmp_path):
     i = disa_aktar(db, tmp_path / "site")
     tuzla = next(x for x in i["ilceler"] if x["kod"] == "istanbul-tuzla")
     assert tuzla["sayi"] == 2 and set(tuzla["yillar"]) == {"2025", "tarihsiz"}
+    # Listelerde resmî metin yok; karar bir kez, metniyle veri/karar/<parça>.json'da
     ks = json.loads((tmp_path / "site/veri/kapsam/tuzla/2025.json").read_text("utf-8"))
-    assert len(ks[0]["metin"]) == 3000 and ks[0]["metin_kisaltildi"]
-    # Mahalle dosyasında metin kesilmez
     m = json.loads((tmp_path / "site/veri/mahalle/tuzla/aydinli.json").read_text("utf-8"))
-    assert len(m[0]["metin"]) == 5000
+    assert "metin" not in ks[0] and "metin" not in m[0] and m[0]["id"] == kid
+    p = json.loads((tmp_path / f"site/veri/karar/{karar_parcasi(kid)}.json").read_text("utf-8"))
+    assert len(p[kid]["metin"]) == 5000 and not p[kid]["metin_kisaltildi"]
+    assert p[kid]["mahalleler"] == [{"ilce": "Tuzla", "ad": "Aydınlı"}]
+    # Her karar tam bir parçada
+    hepsi = {}
+    for f in (tmp_path / "site/veri/karar").glob("*.json"):
+        hepsi.update(json.loads(f.read_text("utf-8")))
+    assert len(hepsi) == 2
+
+
+def test_karar_parcasi():
+    assert karar_parcasi("istanbul-tuzla:deb01cb278ee") == "deb"
+    assert karar_parcasi("garip-kimlik") == "_"
 
 
 def test_bos_havuz(tmp_path):
