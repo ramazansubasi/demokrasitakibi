@@ -1,0 +1,25 @@
+name: Belgeleri Türkiye'den indir
+# Yurtdışını engelleyen belediye sitelerindeki (Zeytinburnu, Esenler, Pendik) karar belgelerini
+# Türkiye'deki self-hosted runner'da indirir ve "belgeler" adlı artifact olarak yükler.
+# Havuza dokunmaz; metinler sonradan tohum dosyası olarak depoya eklenir.
+on:
+  workflow_dispatch:
+    inputs:
+      liste:
+        description: "İndirilecek URL listesi (depodaki dosya)"
+        default: "belge-indir/liste.txt"
+jobs:
+  indir:
+    runs-on: [self-hosted, windows, turkiye]
+    timeout-minutes: 180
+    env:
+      PYTHONIOENCODING: utf-8
+      PYTHONUTF8: "1"
+    steps:
+      - uses: actions/checkout@v4
+      - run: python belge-indir/indir.py "${{ github.event.inputs.liste }}" belgeler
+      - uses: actions/upload-artifact@v4
+        with:
+          name: belgeler
+          path: belgeler
+          retention-days: 7
