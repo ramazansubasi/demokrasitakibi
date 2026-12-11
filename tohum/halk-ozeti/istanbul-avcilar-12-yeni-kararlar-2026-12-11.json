@@ -1,0 +1,42 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:b4cb3e5435a2",
+   "ozet": "Avcılar ve Başakşehir'de Ispartakule Caddesi'nin Fırat 1.Caddesi ile Pehlivan Sokak arasında kalan kısmı için yol projesine dayanan 1/5000 ve 1/1000 ölçekli nazım ve uygulama imar planı değişikliği kabul edildi. Karar oybirliğiyle alındı. Tahtakale çevresinde bu yol düzenlemesinin yapılabilmesi için plan engeli kalkıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Avcılar",
+     "mahalle": "Tahtakale"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:679dafb9cf36",
+   "ozet": "Başakşehir'de isimsiz imar yollarına ad verildi, planda yol olarak görünmeyen yolların aksları iptal edildi ve bazı yolların aksları değiştirildi. Karar oybirliğiyle alındı. Bu yollardaki binalar yeni adlarla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Bahçeşehir 1. Kısım"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Kayabaşı"
+    },
+    {
+     "ilce": "Başakşehir",
+     "mahalle": "Şamlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-avcilar:58f5ad8fadaf",
+   "ozet": "Avcılar Belediyesi'nin 2027 yılı performans esaslı program bütçesi oy çokluğuyla kabul edildi. Ayrıntılı harcama programları ile finansman programı ise oybirliğiyle onaylandı. Belediye 2027'de hizmet ve yatırımlarını bu bütçeye göre yapacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
