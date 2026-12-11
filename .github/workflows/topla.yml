@@ -1,9 +1,9 @@
 name: Kararları topla
 on:
   schedule:
-    # her gün 06:17 (Türkiye). Saat başı (ör. 03:00 UTC) GitHub'ın en yoğun anı; o dakikadaki
+    # her gün 02:07 (Türkiye) = 23:07 UTC. Saat başı GitHub'ın en yoğun anı; o dakikadaki
     # zamanlanmış işler gecikebiliyor ya da hiç başlamıyor (3 Aralık 06:00 toplaması hiç başlamadı).
-    - cron: "17 3 * * *"
+    - cron: "7 23 * * *"
   workflow_dispatch:
 # Havuzu (önbellek) aynı anda iki iş yazmasın; Türkiye işi (turkiye.yml) de bu grupta
 concurrency:
