@@ -1,0 +1,70 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:69bc090d44b9",
+   "ozet": "Üsküdar'ın Acıbadem, Ahmediye, Altunizade ve Aziz Mahmut Hüdayi mahallelerinde yol aksları düzeltildi, isimsiz yollara ad verildi ve planda karşılığı olmayan sokaklar iptal edildi. Karar oybirliğiyle alındı. Bu mahallelerde ilgili yollardaki binaların adres kayıtları güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Acıbadem"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ahmediye"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Altunizade"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Aziz Mahmut Hüdayi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:1f12f5586aab",
+   "ozet": "Üsküdar Belediye Meclisi, Acıbadem, Ahmediye, Altunizade ve Aziz Mahmut Hüdayi mahallelerinde yol aks düzeltmeleri, sokak iptalleri ve isimsiz sokaklara ad verilmesi teklifini kabul etti. Karar oybirliğiyle alındı. Teklif onay için İstanbul Büyükşehir Belediyesi'ne gidecek, sonra bu mahallelerdeki adresler güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Acıbadem"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Ahmediye"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Altunizade"
+    },
+    {
+     "ilce": "Üsküdar",
+     "mahalle": "Aziz Mahmut Hüdayi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:c8f201298591",
+   "ozet": "Üsküdar Belediye Meclisi'nde istifa eden Meclis 2.Başkan Vekili'nin yerine, kalan süreyi tamamlamak üzere gizli oylamayla yeni 2.Başkan Vekili seçildi. Bu karar meclisin iç işleyişiyle ilgili; doğrudan mahalleye bir etkisi yok.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:1b0c3c179c05",
+   "ozet": "Üsküdar Belediyesi'nin şirketi Üsküdar Kent Hizmetleri A.Ş.'nin 2'nci Olağanüstü Genel Kurulunda belediyeyi temsil edecek kişileri belirlemesi için Belediye Başkanı'na yetki verildi. Karar oyçokluğuyla alındı. Bu karar belediye şirketinin yönetimiyle ilgili; doğrudan mahalleye bir etkisi yok.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-uskudar:7cb3c5d329fa",
+   "ozet": "Üsküdar Belediyesi aleyhine İstanbul Anadolu 12.Asliye Hukuk Mahkemesi'nin 2021/170 K. sayılı kararıyla kesinleşen ve icraya konan alacağın uzlaşmayla ödenmesi için Belediye Başkanı'na protokol imzalama yetkisi verildi. Karar oyçokluğuyla alındı. Belediye bu borcu icra masrafı büyümeden anlaşarak ödeyecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

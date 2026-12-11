@@ -1,0 +1,39 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:fa13b6b24552",
+   "ozet": "Sarıyer Maslak Mahallesi'nde Atatürk Oto Sanayi içindeki isimsiz yollara AOS 56.Sokak, AOS 57.Sokak, AOS 58.Sokak ve AOS 59.Sokak adları verildi. Karar oybirliğiyle alındı. Sanayi sitesindeki bu yollardaki iş yerleri yeni sokak adlarıyla adres alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Maslak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:edeab192eeb9",
+   "ozet": "Sarıyer Ayazağa Mahallesi'nde kentsel dönüşüm sonrası fiili duruma göre Şehit Naci Canan Tuncer Sokağı'nın aksı kısaltıldı, 206.Sokak'ın aksı değiştirildi. Karar oybirliğiyle alındı. Bu sokaklardaki binaların adres kayıtları yeni duruma göre güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Ayazağa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sariyer:8b7471f4ae0b",
+   "ozet": "Sarıyer Ayazağa Mahallesi 108.Sokak'ta kurulan Yeşiltepe Semt Pazarı, mahalle muhtarının dilekçesi üzerine kapatıldı. Karar oybirliğiyle alındı. Bu sokakta artık semt pazarı kurulmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Sarıyer",
+     "mahalle": "Ayazağa"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

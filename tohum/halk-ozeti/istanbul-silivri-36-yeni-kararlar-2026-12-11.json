@@ -1,0 +1,157 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:3d22125140ba",
+   "ozet": "Fener Mahallesi'nden Akören Mahallesi'ne uzanan \"Bekir Sıtkı Soy Caddesi\"nin adı \"Bekir Sıtkı Say Caddesi\" olarak, Cumhuriyet Mahallesi'ndeki \"Kadri Haseki Caddesi\" de \"Kadri Haseski\" olarak düzeltiliyor; Selimpaşa'da da yeni isimler veriliyor. İBB Meclisi kararı oybirliğiyle kabul etti. Bu caddelerde oturanların adres kayıtlarında isim düzeltilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Akören"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Fener"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Selimpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:04c7c383662a",
+   "ozet": "Alipaşa Mahallesi'ndeki 7138.Sokak ve 7141.Sokak'ın yol aksları 1/1000 ölçekli imar planına göre yeniden düzenleniyor. İBB Meclisi bu değişikliği oybirliğiyle kabul etti. Bu sokaklardaki binaların adresleri değişebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Alipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fbd76cc438da",
+   "ozet": "Mimar Sinan Mahallesi'ndeki \"Çukur Sokağı\", Piri Mehmet Paşa Mahallesi'ndeki \"Yemenciler Sokağı\", \"Yemenciler Geçidi Sokağı\", \"Emek Çıkmazı Sokağı\" ile Selimpaşa'daki 2142.Sokak için isim iptali ve yeni isimlendirme yapılıyor. İBB Meclisi kararı oybirliğiyle kabul etti. Bu sokaklarda oturanların adresleri değişebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Mimar Sinan"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Piri Mehmet Paşa"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Selimpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:55ba0aaca3bc",
+   "ozet": "Gümüşyaka Mahallesi'ndeki \"2.Abdülhamid Paşa Caddesi\" adı \"2.Abdülhamid Han Caddesi\" olarak değiştiriliyor; Seymen ve Yolçatı'da da hatalı isimler düzeltiliyor. İBB Meclisi Silivri Belediye Meclisi'nin 110 sayılı kararını oybirliğiyle kabul etti. Bu yollarda oturanların adres kayıtları güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Gümüşyaka"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Seymen"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yolçatı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:503379531389",
+   "ozet": "Gümüşyaka Mahallesi'nde 7865 ada 39 parselin önünden başlayan yol başta olmak üzere Silivri'de yeni yollara isim veriliyor. İBB Meclisi Silivri Belediye Meclisi'nin 150 sayılı kararını oybirliğiyle kabul etti. İsimsiz yollarda oturanlar resmi adres alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Gümüşyaka"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Selimpaşa"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Çanta Balaban"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Çayırdere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:71952a14f5f6",
+   "ozet": "Yeni Mahalle'de 80 ada imar uygulaması nedeniyle aksı değişen \"Bilgi Sokağı\" iptal ediliyor, \"Öykü Sokağı\" yeniden düzenleniyor. İBB Meclisi Silivri Belediye Meclisi'nin 70 sayılı kararını oybirliğiyle kabul etti. Bu sokaklardaki binaların adresleri değişebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Selimpaşa"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:eee9ae891c0f",
+   "ozet": "Yeni Mahalle ve Selimpaşa Mahallesi'ndeki yollara, Aile ve Sosyal Hizmetler ile Şehit Yakınları ve Gaziler Genel Müdürlüğü yazıları doğrultusunda yeni isimler veriliyor. İBB Meclisi kararı oybirliğiyle kabul etti. Bu yollarda oturanların adresleri yeni isimlerle güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Selimpaşa"
+    },
+    {
+     "ilce": "Silivri",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b63df1a6e377",
+   "ozet": "1/5000 ölçekli Silivri Selimpaşa, Kavaklı ve Ortaköy TEM Otoyolu Güneyi Nazım İmar Planı'na yapılan itirazlar İBB Meclisi'nde karara bağlandı. Plan, İstanbul 10.İdare Mahkemesi kararı sonrası yeniden ele alınmıştı. Bölgede arsası olanların yapılaşma hakları bu plana göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Selimpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:44a1b665cced",
+   "ozet": "Sancaktepe ve Balaban mahallelerindeki Gölet Mevkii'nde bulunan 151 isimsiz sokağa numaralı isimler veriliyor. İBB Meclisi Silivri Belediye Meclisi'nin 87 sayılı kararını oybirliğiyle kabul etti. Bu sokaklarda oturanlar resmi adres alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Silivri",
+     "mahalle": "Selimpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
