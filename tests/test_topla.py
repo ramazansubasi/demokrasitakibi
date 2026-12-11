@@ -155,3 +155,28 @@ def test_tuzla_tohumu_okunur():
     from demokrasitakibi.tohum import _oku
     d = _oku(Path(__file__).parent.parent / "tohum" / "istanbul-tuzla.json.gz")
     assert len(d) >= 600 and all(r["kaynak_id"] for r in d)
+
+
+def test_tohum_duzeltme_havuzdakinin_ustune_yazar(tmp_path):
+    import gzip
+    import json
+    from demokrasitakibi.tohum import ice_aktar
+    yol = tmp_path / "istanbul-tuzla.json.gz"
+    depo = Depo(tmp_path / "db.sqlite")
+
+    def yaz(kayit):
+        with gzip.open(yol, "wt", encoding="utf-8") as f:
+            json.dump([kayit], f)
+
+    yaz({"kaynak_id": "x", "tarih": "2025-10-10", "karar_no": 169, "metin": "KARAR NO 169 bütçe"})
+    ice_aktar(depo, yol)
+    # düzeltme işareti yoksa havuzdaki kayda dokunulmaz
+    yaz({"kaynak_id": "x", "tarih": "2025-11-03", "karar_no": 170, "metin": "KARAR NO 170 komisyon adı"})
+    assert ice_aktar(depo, yol) == {"yeni": 0, "atlandi": 1}
+    yaz({"kaynak_id": "x", "tarih": "2025-11-03", "karar_no": 170, "metin": "KARAR NO 170 komisyon adı",
+         "duzeltme": True})
+    assert ice_aktar(depo, yol) == {"yeni": 0, "atlandi": 0, "duzeltildi": 1}
+    k = depo.getir(Karar(belediye="istanbul-tuzla", kaynak_id="x").id)
+    assert k.karar_no == 170 and k.tarih == "2025-11-03" and "komisyon" in k.metin
+    # aynı düzeltme ikinci kez uygulanmaz
+    assert ice_aktar(depo, yol) == {"yeni": 0, "atlandi": 1}
