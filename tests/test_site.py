@@ -79,6 +79,10 @@ def test_disa_aktar(tmp_path):
     tz = json.loads((tmp_path / "site/veri/kapsam/tuzla/2024.json").read_text("utf-8"))
     assert tz[0]["mahalleler"] == [{"ilce": "Tuzla", "ad": "Aydınlı"}]
     assert tz[0]["ilce_geneli"] is False
+    # Sağ sütundaki ilçe kutusu için: kaynak sayfası, ilçe geneli / İBB / özetli sayıları
+    assert tuzla["kaynak"].startswith("http") and "api" not in tuzla["kaynak"]
+    assert (tuzla["ilce_geneli"], tuzla["ibb"], tuzla["ozetli"]) == (0, 0, 0)
+    assert i["ibb_kaynak"] == "https://www.ibb.istanbul"
 
 
 def test_ilce_geneli(tmp_path):

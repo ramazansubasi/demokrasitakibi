@@ -91,6 +91,16 @@ summary{cursor:pointer;color:var(--lnk);font-weight:600}
 .bar span:nth-child(2){height:12px;border-radius:3px;background:var(--c)}
 .bar span:last-child{text-align:right;font-variant-numeric:tabular-nums;color:var(--mut)}
 .near{list-style:none;padding:0;margin:0}
+.near li.on{font-weight:700}.near li.on a{color:var(--lnk)}
+.fakt{list-style:none;padding:0;margin:0 0 12px;font-size:15px}
+.fakt li{display:flex;justify-content:space-between;gap:12px;padding:7px 0;border-bottom:1px solid var(--line)}
+.fakt li span:last-child{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}
+.kyn{font-size:15px;margin:0}
+.trk{position:relative;height:12px}
+.trk i{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:var(--c)}
+.trk b{position:absolute;top:-3px;bottom:-3px;width:2px;margin-left:-1px;background:var(--ink)}
+.lej{font-size:13px;color:var(--mut);margin:-10px 0 10px}
+.lej b{display:inline-block;width:2px;height:12px;background:var(--ink);vertical-align:-2px;margin:0 4px 0 8px}
 .near li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
 .near a{color:var(--ink)}
 .bos{color:var(--mut)}
@@ -123,13 +133,7 @@ summary{cursor:pointer;color:var(--lnk);font-weight:600}
     <ol class="tl" id="tl"></ol>
     <div id="more"></div>
   </section>
-  <aside class="side">
-    <div class="box"><h2>Açık veri</h2><p class="lede" id="acik">Tüm veriler ve kod MIT lisansıyla açık.</p>
-      <p><a href="https://github.com/ramazansubasi/demokrasitakibi">GitHub'da proje</a> · <a id="jsonlink" href="veri/index.json">Bu sayfanın verisi (JSON)</a></p></div>
-    <div class="box"><h2>En çok karar çıkan mahalleler</h2><ul class="near" id="near"></ul></div>
-    <div class="box"><h2>Kararların konusu</h2><p class="lede" id="bars-not">Havuzdaki, mahalleyle eşleşmiş kararlar.</p><div id="bars"></div></div>
-    <div class="box" id="tum-box" hidden><h2>Tüm kararların konusu</h2><p class="lede" id="bars-tum-not">Havuzdaki bütün kararlar, mahalleyle eşleşmeyenler de dahil.</p><div id="bars-tum"></div></div>
-  </aside>
+  <aside class="side" id="side" aria-label="Seçili yerle ilgili bilgiler"></aside>
 </main>
 <p class="note in">Bağımsız bir çalışmadır. Halk Özeti yapay zekâ ile resmî metinden hazırlanır; bağlayıcı olan belediyenin yayımladığı metindir. Her kararın kaynağı kartında yer alır. <span id="guncel"></span></p>
 
@@ -172,7 +176,7 @@ async function open(ilceSlug,mahSlug){
   const my=++seq;begin({kind:'mahalle',i,m,yillar:{}});
   $('ilce').textContent=i.ad+' ilçesi';$('ad').textContent=m.ad+' Mahallesi';
   document.title=`${m.ad}, ${i.ad} · Demokrasi Takibi`;
-  const url=`veri/mahalle/${i.slug}/${m.slug}.json`;$('jsonlink').href=m.sayi?url:'veri/index.json';
+  const url=`veri/mahalle/${i.slug}/${m.slug}.json`;cur.json=m.sayi?url:'veri/index.json';
   let d=[];
   if(m.sayi){try{const r=await fetch(url);d=r.ok?await r.json():[]}catch(e){d=[]}}
   if(my!==seq)return;
@@ -186,7 +190,7 @@ function openScope(i){
   begin({kind:i?'ilce':'tum',i,m:null,slug:i?i.slug:'istanbul',yillar:k.yillar||{},sayi:k.sayi||0,cache:{}});
   $('ilce').textContent=i?'Tüm mahalleler':'Tüm ilçeler';$('ad').textContent=i?i.ad+' ilçesi':'İstanbul';
   document.title=(i?i.ad+' · ':'')+'Demokrasi Takibi';
-  const y0=yorder(cur.yillar)[0];$('jsonlink').href=y0?`veri/kapsam/${cur.slug}/${y0}.json`:'veri/index.json';
+  const y0=yorder(cur.yillar)[0];cur.json=y0?`veri/kapsam/${cur.slug}/${y0}.json`:'veri/index.json';
   remember(i?i.slug:'istanbul');
   render();
 }
@@ -233,6 +237,7 @@ async function render(){
   else if(c.kind==='mahalle'){const ibb=data.filter(k=>k.belediye==='istanbul-ibb').length;kp=[[total,`karar (${Y0}–${Y1})`],[buyil,'bu yıl'],[total-ibb,ilce+' meclisinden'],[ibb,'İBB meclisinden']]}
   else if(c.kind==='ilce')kp=[[total,`karar (${Y0}–${Y1})`],[buyil,'bu yıl'],[c.i.mahalleler.filter(m=>m.sayi).length,'mahalle adıyla anıldı'],[c.i.mahalleler.length,'mahalle']];
   else kp=[[total,`karar (${Y0}–${Y1})`],[buyil,'bu yıl'],[IDX.ilceler.filter(i=>i.sayi).length,'ilçeden karar var'],[IDX.mahalleli_karar,'mahalleyle eşleşti']];
+  side();
   $('kpis').innerHTML=kp.map(x=>`<div><b>${esc(typeof x[0]==='number'?x[0].toLocaleString('tr-TR'):x[0])}</b>${esc(x[1])}</div>`).join('');
   $('seritkutu').hidden=!ys.length;
   if(ys.length){
@@ -270,20 +275,79 @@ async function render(){
   $('more').innerHTML=n>st.lim?`<button class="yb" id="mb">Daha eski kararları göster (${(n-st.lim).toLocaleString('tr-TR')} karar daha)</button>`:lastK&&lastK.tarih?`<p class="lede">Kaynakta ${esc(name||ilce||'İstanbul')} için ulaşılabilen en eski ${st.kat?'“'+esc(st.kat)+'” konulu ':''}karar: ${fmt(lastK.tarih)}.</p>`:'';
   if(n>st.lim)$('mb').onclick=()=>{st.lim+=10;$('mb').disabled=true;render()};
 }
-function bars(id,d){
-  const tot=Object.values(d).reduce((a,b)=>a+b,0),mx=Math.max(1,...Object.values(d));
-  $(id).innerHTML=tot?Object.entries(d).map(([c,n])=>`<div class="bar" style="--c:${col(c)}" title="${n.toLocaleString('tr-TR')} karar"><span>${esc(c)}</span><span style="width:${n/mx*100}%"></span><span>%${Math.round(n/tot*100)}</span></div>`).join(''):'<p class="bos">Henüz veri yok.</p>';
-  return tot;
+const tr=n=>n.toLocaleString('tr-TR');
+const yuzde=(a,b)=>b?'%'+Math.round(a/b*100):'–';
+const box=(h,ic)=>`<div class="box"><h2>${h}</h2>${ic}</div>`;
+const sum=o=>Object.values(o).reduce((a,b)=>a+b,0);
+const say=ks=>ks.reduce((o,k)=>(o[k.kategori]=(o[k.kategori]||0)+1,o),{});
+const yilsay=Y=>{const o={};Object.values(Y||{}).forEach(h=>Object.entries(h).forEach(([k,v])=>o[k]=(o[k]||0)+v));return o};
+function bars(d){
+  const tot=sum(d),mx=Math.max(1,...Object.values(d));
+  return tot?Object.entries(d).sort((a,b)=>b[1]-a[1]).map(([c,n])=>`<div class="bar" style="--c:${col(c)}" title="${tr(n)} karar"><span>${esc(c)}</span><span style="width:${n/mx*100}%"></span><span>%${Math.round(n/tot*100)}</span></div>`).join(''):'<p class="bos">Henüz veri yok.</p>';
+}
+// Konu dağılımı, çizgi: karşılaştırılan geniş kapsamın (ilçe ya da İstanbul) payı
+function kiyas(d,ref,ad,refAd){
+  const t=sum(d),rt=sum(ref);if(!t)return '<p class="bos">Henüz veri yok.</p>';
+  const ks=Object.keys(d).sort((a,b)=>d[b]-d[a]),p=k=>d[k]/t*100,q=k=>rt?(ref[k]||0)/rt*100:0;
+  const mx=Math.max(1,...ks.map(k=>Math.max(p(k),q(k))));
+  return `<p class="lej">Renkli çubuk: ${esc(ad)}<b></b>${esc(refAd)} geneli</p>`+ks.map(k=>`<div class="bar" style="--c:${col(k)}" title="${esc(ad)}: ${tr(d[k])} karar (%${Math.round(p(k))}) · ${esc(refAd)}: %${Math.round(q(k))}"><span>${esc(k)}</span><span class="trk"><i style="width:${p(k)/mx*100}%"></i>${rt?`<b style="left:${q(k)/mx*100}%"></b>`:''}</span><span>%${Math.round(p(k))}</span></div>`).join('');
+}
+const fakt=rows=>`<ul class="fakt">${rows.filter(Boolean).map(([a,b])=>`<li><span>${a}</span><span>${b}</span></li>`).join('')}</ul>`;
+const mlink=(i,m,on)=>`<li${on?' class="on"':''}><a href="#${esc(i.slug)}/${esc(m.slug)}">${esc(m.ad)}</a><span>${tr(m.sayi)} karar</span></li>`;
+const ust=i=>i.mahalleler.filter(m=>m.sayi).sort((a,b)=>b.sayi-a.sayi||a.ad.localeCompare(b.ad,'tr'));
+function kaynaklar(i){
+  return `<p class="kyn">${[i&&i.kaynak&&`<a href="${esc(i.kaynak)}" rel="noopener">${esc(i.belediye_ad)} meclis kararları</a>`,IDX.ibb_kaynak&&`<a href="${esc(IDX.ibb_kaynak)}" rel="noopener">İBB</a>`,`<a href="${esc(cur.json||'veri/index.json')}">Bu sayfanın verisi (JSON)</a>`].filter(Boolean).join(' · ')}</p>`;
+}
+const acik=()=>box('Açık veri',`<p class="lede">Havuzda ${tr(IDX.toplam_karar)} karar var; ${tr(IDX.mahalleli_karar)} tanesi bir mahalleyle eşleşti. Tüm veriler ve kod MIT lisansıyla açık.</p><p class="kyn"><a href="https://github.com/ramazansubasi/demokrasitakibi">GitHub'da proje</a> · <a href="${esc(cur.json||'veri/index.json')}">Bu sayfanın verisi (JSON)</a></p>`);
+function sideTum(){
+  const m=sum(IDX.konular),t=sum(IDX.konular_tum||{});
+  return acik()
+    +box('En çok karar çıkan mahalleler',`<ul class="near">${IDX.en_cok.length?IDX.en_cok.map(n=>`<li><a href="#${esc(n.ilce_slug)}/${esc(n.slug)}">${esc(n.ad)}, ${esc(n.ilce)}</a><span>${n.sayi} karar</span></li>`).join(''):'<li class="bos">Henüz veri yok.</li>'}</ul>`)
+    +box('Kararların konusu',`<p class="lede">${m?`Yalnız bir mahalleyle eşleşmiş ${tr(m)} karar.`:'Havuzdaki, mahalleyle eşleşmiş kararlar.'}</p>${bars(IDX.konular)}`)
+    +(IDX.konular_tum?box('Tüm kararların konusu',`<p class="lede">${t?`Havuzdaki ${tr(t)} kararın tamamı; mahalleyle eşleşmeyenler de dahil.`:'Havuzdaki bütün kararlar, mahalleyle eşleşmeyenler de dahil.'}</p>${bars(IDX.konular_tum)}`):'');
+}
+function sideIlce(i){
+  const n=i.sayi||0,ys=Object.keys(i.yillar||{}).filter(y=>y!=='tarihsiz').map(Number),ms=ust(i);
+  const ibb=i.ibb??0,ozet=i.ozetli??0;
+  const ust8=ms.slice(0,8);
+  const hic=i.mahalleler.length-ms.length;
+  return box(`${esc(i.ad)} ilçesi`,(n?fakt([
+      ['Toplanan karar',tr(n)],ys.length&&['Kapsadığı yıllar',`${Math.min(...ys)}–${Math.max(...ys)}`],
+      [`${esc(i.belediye_ad)} meclisi`,tr(n-ibb)],['İBB meclisi (mahalleyi anan)',tr(ibb)],
+      i.ilce_geneli!=null&&['Bütün ilçeyi ilgilendiren',tr(i.ilce_geneli)],
+      ['Mahalle adıyla anıldı',`${ms.length} / ${i.mahalleler.length} mahalle`],
+      ['Halk Özeti hazır',yuzde(ozet,n)]]):`<p class="lede">${esc(i.ad)} için henüz karar toplanmadı${i.durum&&i.durum!=='çalışıyor'?` (kaynak durumu: ${esc(i.durum)})`:''}. Toplanan belediyeler arttıkça bu bilgiler dolacak.</p>`)+kaynaklar(i))
+    +box(`${esc(i.ad)}${ekDa(i.ad)} en çok karar çıkan mahalleler`,ust8.length?`<ul class="near">${ust8.map(m=>mlink(i,m)).join('')}</ul>${hic?`<p class="lede" style="margin-top:10px">${hic} mahalle henüz hiçbir kararda adıyla anılmadı.</p>`:''}`:'<p class="bos">Henüz veri yok.</p>')
+    +box(`Konular: ${esc(i.ad)} ve İstanbul`,`<p class="lede">${esc(i.ad)} kararlarının konulara dağılımı; çizgi İstanbul'daki bütün kararlardaki payı gösterir.</p>${kiyas(yilsay(i.yillar),IDX.konular_tum||{},i.ad,'İstanbul')}`)
+    +acik();
+}
+function sideMah(i,m){
+  const n=data.length,ilk=data.filter(k=>k.tarih),son=ilk[0],ibb=data.filter(k=>k.belediye==='istanbul-ibb').length;
+  const ms=ust(i),sira=ms.findIndex(x=>x.slug===m.slug)+1;
+  const ort={};data.forEach(k=>(k.mahalleler||[]).forEach(x=>{if(x.ad===m.ad&&x.ilce===i.ad)return;const key=x.ilce+'\u0000'+x.ad;ort[key]=(ort[key]||0)+1}));
+  const birlikte=Object.entries(ort).sort((a,b)=>b[1]-a[1]).slice(0,8).map(([key,c])=>{const [il,ad]=key.split('\u0000');const ii=IDX.ilceler.find(z=>z.ad===il),mm=ii&&ii.mahalleler.find(z=>z.ad===ad);const t=esc(ad)+(il!==i.ad?`, ${esc(il)}`:'');return `<li>${mm?`<a href="#${esc(ii.slug)}/${esc(mm.slug)}">${t}</a>`:t}<span>${c} ortak karar</span></li>`});
+  const ust8=ms.slice(0,8);if(sira>8)ust8.push(m);
+  return box(`${esc(m.ad)} Mahallesi`,(n?fakt([
+      ['Adıyla anan karar',tr(n)],
+      son&&['Son karar',fmt(son.tarih)],ilk.length&&['En eski karar',fmt(ilk[ilk.length-1].tarih)],
+      [`${esc(i.belediye_ad)} meclisi`,tr(n-ibb)],['İBB meclisi',tr(ibb)],
+      sira&&[`${esc(i.ad)}${ekDa(i.ad)}ki sırası`,`${sira}. / ${i.mahalleler.length} mahalle`],
+      i.sayi&&['İlçedeki kararların payı',yuzde(n,i.sayi)],
+      ['Halk Özeti hazır',yuzde(data.filter(k=>k.halk_ozeti).length,n)]]):`<p class="lede">${esc(m.ad)} Mahallesi'ni adıyla anan bir karar henüz havuzda yok. Bütün ilçeyi ilgilendiren kararlar için ${esc(i.ad)} ilçesinin “Tüm mahalleler” görünümüne bak.</p>`)+kaynaklar(i))
+    +(birlikte.length?box('Birlikte anıldığı mahalleler',`<p class="lede">${esc(m.ad)} ile aynı kararda adı geçen mahalleler.</p><ul class="near">${birlikte.join('')}</ul>`):'')
+    +(n?box(`Konular: ${esc(m.ad)} ve ${esc(i.ad)}`,`<p class="lede">Bu mahalleyi anan kararların konulara dağılımı; çizgi ${esc(i.ad)} ilçesinin bütün kararlarındaki payı gösterir.</p>${kiyas(say(data),yilsay(i.yillar),m.ad,i.ad)}`):'')
+    +box(`${esc(i.ad)}${ekDa(i.ad)} en çok karar çıkan mahalleler`,ust8.length?`<ul class="near">${ust8.map(x=>mlink(i,x,x.slug===m.slug)).join('')}</ul>`:'<p class="bos">Henüz veri yok.</p>')
+    +acik();
+}
+// Bulunma eki: Tuzla'da, Kartal'da, Şile'de, Ataşehir'de, Eyüpsultan'da, Beşiktaş'ta
+function ekDa(ad){
+  const v=[...ad.toLocaleLowerCase('tr')].filter(c=>'aıoueiöü'.includes(c)).pop()||'a';
+  const sert='çfhksştp'.includes(ad.toLocaleLowerCase('tr').slice(-1));
+  return "'"+(sert?'t':'d')+('aıou'.includes(v)?'a':'e');
 }
 function side(){
-  const tr=n=>n.toLocaleString('tr-TR');
-  const m=bars('bars',IDX.konular);
-  if(m)$('bars-not').textContent=`Yalnız bir mahalleyle eşleşmiş ${tr(m)} karar.`;
-  if(IDX.konular_tum){$('tum-box').hidden=false;const t=bars('bars-tum',IDX.konular_tum);
-    if(t)$('bars-tum-not').textContent=`Havuzdaki ${tr(t)} kararın tamamı; mahalleyle eşleşmeyenler de dahil.`}
-  $('near').innerHTML=IDX.en_cok.length?IDX.en_cok.map(n=>`<li><a href="#${esc(n.ilce_slug)}/${esc(n.slug)}">${esc(n.ad)}, ${esc(n.ilce)}</a><span>${n.sayi} karar</span></li>`).join(''):'<li class="bos">Henüz veri yok.</li>';
-  $('acik').textContent=`Havuzda ${IDX.toplam_karar.toLocaleString('tr-TR')} karar var; ${IDX.mahalleli_karar.toLocaleString('tr-TR')} tanesi bir mahalleyle eşleşti. Tüm veriler ve kod MIT lisansıyla açık.`;
-  $('guncel').textContent='Son güncelleme: '+new Date(IDX.guncellendi).toLocaleString('tr-TR')+'.';
+  if(!IDX||!cur)return;
+  $('side').innerHTML=cur.kind==='mahalle'?sideMah(cur.i,cur.m):cur.kind==='ilce'?sideIlce(cur.i):sideTum();
 }
 function route(){
   let h=decodeURIComponent(location.hash.slice(1));
@@ -299,7 +363,7 @@ $('strip').onclick=e=>{const b=e.target.closest('[data-y]');if(b){const y=+b.dat
 $('keys').onclick=e=>{const b=e.target.closest('[data-k]');if(b){const k=b.dataset.k;st.kat=st.kat===k?null:k;st.lim=10;render()}};
 addEventListener('hashchange',route);
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{if(IDX)side();if(cur)render()});
-fetch('veri/index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{IDX=j;fillIlce();fillMah('');side();route()})
+fetch('veri/index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{IDX=j;fillIlce();fillMah('');$('guncel').textContent='Son güncelleme: '+new Date(IDX.guncellendi).toLocaleString('tr-TR')+'.';route()})
  .catch(()=>{$('lede').textContent='Veri yüklenemedi. Site henüz ilk kez yayınlanıyor olabilir; biraz sonra tekrar dene.'});
 }
 </script>
