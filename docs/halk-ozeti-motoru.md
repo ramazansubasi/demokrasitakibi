@@ -1,8 +1,8 @@
 # Halk Özeti motoru
 
-Her meclis kararına, mahallede oturan birinin tek okumada anlayacağı 2–3 cümlelik bir **Halk Özeti** yazar ve kararın etkilediği mahalleleri doğrular. Varsayılan olarak **kendi bilgisayarınızda çalışan açık bir model** kullanır (Ollama); hiçbir veri dışarı gönderilmez. İsterseniz barındırılan bir servisi yedek olarak tanımlayabilirsiniz.
+Her meclis kararına, mahallede oturan birinin tek okumada anlayacağı kısa (tek cümle esas, en fazla 2 cümle ve 250 karakter) bir **Halk Özeti** yazar ve kararın etkilediği mahalleleri doğrular. Varsayılan olarak **kendi bilgisayarınızda çalışan açık bir model** kullanır (Ollama); hiçbir veri dışarı gönderilmez. İsterseniz barındırılan bir servisi yedek olarak tanımlayabilirsiniz.
 
-Yazım kuralları: [halk-ozeti-yazim-kilavuzu.md](halk-ozeti-yazim-kilavuzu.md). Özetler muğlak değil somut olur: sokak, park, ada/parsel, metrekare, tutar, süre metinde nasıl geçiyorsa öyle yazılır. Son cümle kararın mahalleliye etkisini söyler.
+Yazım kuralları: [halk-ozeti-yazim-kilavuzu.md](halk-ozeti-yazim-kilavuzu.md). Özetler muğlak değil somut olur: sokak, park, ada/parsel, metrekare, tutar, süre metinde nasıl geçiyorsa öyle yazılır. Sonuç (kabul, ret, erteleme) açıkça söylenir; kararda adı geçen kişiler ad ve soyadıyla yazılır.
 
 ## Hızlı başlangıç
 
@@ -86,7 +86,10 @@ Tesseract yoksa bu kararlar havuza yine girer, özetleri `metin_yok` olarak işa
 2. **İstem**: Yazım kılavuzunun kuralları, belediye adı, karar tarihi/no, konu, kalıpla bulunan aday mahalleler ve ilçenin mahalle listesi modele verilir ([`ozet/istem.py`](../src/demokrasitakibi/ozet/istem.py)). Sıcaklık 0, yanıt JSON şemasına bağlı: `ozet`, `mahalleler` (`ilce`, `mahalle`), `ozet_belirsiz`.
 3. **Denetim** ([`ozet/denetim.py`](../src/demokrasitakibi/ozet/denetim.py)):
    - Özette geçen her sayı karar metninde (ya da künyesinde) geçmeli. Geçmiyorsa uydurmadır.
-   - En fazla 3 cümle (5 ve üstü reddedilir; 1 ya da 4 cümle uyarı).
+   - Tek cümle esas, en fazla 2 cümle ve 250 karakter (kişi adları sınıra sayılmaz); 5 ve üstü cümle reddedilir, fazlası uyarı. Yeniden yazdırmaya rağmen sınır aşılırsa baştaki cümleler tutulur (kişi adları düşecekse kısaltılmaz).
+   - Kararın asıl bölümünde adı geçen kişiler ("Ad SOYAD", "Sayın Ad Soyad") özette yoksa uyarı; toplantıya katılanların listesi, komisyon raporu imzaları ve kararın altındaki imzalar sayılmaz.
+   - Kanun/madde atfı, metinde yazmayan amaç ya da fayda yorumu (dolgu) ve "ücretler onaylandı" gibi içi boş sonuç uyarı sayılır; kalan dolgu cümleleri kayda geçmeden atılır.
+   - Özette karar metninde geçmeyen bir ad varsa (ör. istemdeki örnek adlar) reddedilir.
    - Özetin içine JSON alan adları karışmışsa (bozuk yanıt) reddedilir.
    - Kılavuzdaki muğlak kalıplar ("bir park ya da oyun alanı", "düzenleme yapıldı", "çeşitli") ve hukuk dili ("mezkur", "istinaden") uyarı sayılır.
    - Sorun bulunursa model sorunların listesiyle bir kez daha çağrılır.
