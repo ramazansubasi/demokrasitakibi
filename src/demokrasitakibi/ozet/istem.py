@@ -53,7 +53,7 @@ YAZIM KURALLARI
    yol iptali → yolun haritadan / adres sisteminden kaldırılması; imar planı değişikliği → o yerde ne yapılabileceğinin değişmesi;
    kamulaştırma → belediyenin parayla satın alması; ada/parsel → arsa (numarasıyla birlikte).
    Bir terimi sadeleştirmek anlamı bozacaksa terimi bırakma, yerine ne anlama geldiğini kısaca yaz.
-11. KİŞİ ADLARI: Kararın konusunda ya da sonucunda adı geçen kişileri (seçilen ya da görevlendirilen meclis üyeleri, yetki verilen başkan, adına sokak/park verilen kişi, başvuran ya da teklif veren kişi, taşınmaz sahibi) özete mutlaka ad ve soyadıyla yaz; "üyeler seçildi", "bir vatandaş" deyip geçme. Soyadını büyük harfle değil, normal yaz ("Ali Ekber KIZILKAN" → "Ali Ekber Kızılkan"). Kişi adları 250 karakter sınırına sayılmaz. Toplantıya katılan üyelerin listesindeki ve kararın altındaki imzalardaki adları yazma.
+11. KİŞİ ADLARI: Kararın konusunda ya da sonucunda adı geçen kişileri (seçilen ya da görevlendirilen meclis üyeleri, yetki verilen başkan, adına sokak/park verilen kişi, başvuran ya da teklif veren kişi, taşınmaz sahibi) özete mutlaka ad ve soyadıyla yaz; "üyeler seçildi", "bir vatandaş" deyip geçme. Soyadını büyük harfle değil, normal yaz ("Ali Ekber KIZILKAN" → "Ali Ekber Kızılkan"). Kişi adları 250 karakter sınırına sayılmaz. Toplantıya katılan üyelerin listesindeki ("... iştiraki ile toplandı"), komisyon raporunun altındaki ve kararın altındaki imzalardaki adları yazma. Bir üye hem katılımcı listesinde hem kararın kendisinde (seçilen, teklif veren, yetki verilen) geçiyorsa yalnızca karardaki rolüyle yaz. İstemde "Kararda adı geçen kişiler" satırı varsa o listeyi esas al.
    Yazma: "Çevre Komisyonu'na 5 meclis üyesi seçildi."
    Yaz: "Çevre Komisyonu'na Ayşe Kara, Mehmet Ak ve Can Er seçildi."
 
@@ -113,6 +113,11 @@ def kullanici_istemi(k: Karar, metin: str, belediye_adi: str, aday_mahalleler: l
                         + ", ".join(aday_mahalleler))
     if bilinen_mahalleler and len(bilinen_mahalleler) <= 120:
         satirlar.append("Bu ilçenin mahalleleri: " + ", ".join(bilinen_mahalleler))
+    from .denetim import kisi_adlari
+    kisiler = kisi_adlari(metin)
+    if kisiler:
+        satirlar.append("Kararda adı geçen kişiler (özete ad ve soyadıyla yaz; toplantıya katılanların listesi ve "
+                        "imzalar bunlara dahil değil): " + ", ".join(kisiler))
     satirlar += ["", "KARAR METNİ:", metni_kisalt(metin)]
     if duzeltme:
         satirlar += ["", "ÖNCEKİ YANITINDAKİ SORUNLAR (bunları düzelterek yeniden yaz):",
