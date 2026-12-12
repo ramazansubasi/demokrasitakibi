@@ -82,17 +82,44 @@ def icerik_bol(icerik: str) -> list[dict]:
             oturum = tarih_oku(yazi) or oturum
         else:
             (simdiki["html"] if simdiki else on_metin).append(m.group(0))
-    if not parcalar:  # başlıksız ay: tek karar
-        metin = html_metin("".join(on_metin))
+    # İlk kalın başlıktan önceki metin: numaralar satır başında olabilir ("2009/15 Belediye …")
+    metin = html_metin("".join(on_metin))
+    ilk = SATIR_NO.match(metin)
+    if ilk:
+        parcalar.insert(0, {"yil": int(ilk.group(1)), "no": int(ilk.group(2)), "html": [metin[ilk.end():]],
+                            "oturum": None, "duz": True})
+    elif not parcalar:  # başlıksız, numarasız ay: tek karar
         return [{"yil": None, "no": None, "metin": metin, "tarih": toplanti_tarihi(metin) or tarih_oku(metin)}] if metin else []
-    sonuc, onceki = [], None
+    sonuc, onceki, gorulen = [], None, set()
     for p in parcalar:
-        metin = html_metin("".join(p["html"]))
-        if metin:
+        # Bazı aylarda sonraki kararların numarası kalın değil, satır başında düz yazı ("2009/16 Belediye …")
+        ham = "".join(p["html"]) if p.get("duz") else html_metin("".join(p["html"]))
+        for yil, no, metin in _satir_bol(p["yil"], p["no"], ham):
+            # Kaynakta aynı karar iki kez yazılmış olabilir (2014/110): aynı numara ve aynı metin
+            imza = (yil, no, re.sub(r"\W", "", _kucuk(metin)))
+            if not metin or imza in gorulen:
+                continue
+            gorulen.add(imza)
             # Tarihi yazmayan karar, aynı oturumda önceki kararla aynı gün alınmıştır
             onceki = toplanti_tarihi(metin) or p["oturum"] or onceki
-            sonuc.append({"yil": p["yil"], "no": p["no"], "metin": metin, "tarih": onceki})
+            sonuc.append({"yil": yil, "no": no, "metin": metin, "tarih": onceki})
     return sonuc
+
+
+SATIR_NO = re.compile(r"^(?:KARAR\s*)?((?:19|20)\d{2})\s*/\s*(\d{1,4})\b\s*(?:Nolu|NOLU|SAYILI|Sayılı|KARAR|Karar)?\s*:?\s*", re.M)
+
+
+def _satir_bol(yil: int, no: int, metin: str) -> list[tuple[int, int, str]]:
+    """Metni, satır başındaki aynı yıla ait karar numaralarından böler."""
+    parca, bas, simdiki = [], 0, (yil, no)
+    for m in SATIR_NO.finditer(metin):
+        y, n = int(m.group(1)), int(m.group(2))
+        if y != yil or (y, n) == simdiki and m.start() == 0:
+            continue
+        parca.append((*simdiki, metin[bas:m.start()].strip()))
+        simdiki, bas = (y, n), m.end()
+    parca.append((*simdiki, metin[bas:].strip()))
+    return parca
 
 
 class BesiktasAdaptor(Adaptor):
@@ -102,6 +129,7 @@ class BesiktasAdaptor(Adaptor):
 
     def kararlari_listele(self) -> Iterator[Karar]:
         d = self.getir(self.ayarlar.get("api", self.API))
+        self._imzalar: set = set()  # iki ayda birden yazılmış aynı karar (2014/110) bir kez alınır
         # Kaynak yılları yeniden eskiye, ayları ve kararları eskiden yeniye veriyor;
         # artımlı toplama için hepsini yeniden eskiye çeviriyoruz.
         for yil in sorted(d.get("data", []), key=lambda y: y.get("year") or 0, reverse=True):
@@ -129,6 +157,10 @@ class BesiktasAdaptor(Adaptor):
         gorulen: dict[str, int] = {}
         kararlar = []
         for n, p in enumerate(icerik_bol(r["content"]), 1):
+            imza = (p["yil"], p["no"], re.sub(r"\W", "", _kucuk(p["metin"])))
+            if p["no"] is not None and imza in self._imzalar:
+                continue
+            self._imzalar.add(imza)
             anahtar = f"{p['yil']}/{p['no']}" if p["no"] is not None else str(n)
             gorulen[anahtar] = gorulen.get(anahtar, 0) + 1
             if gorulen[anahtar] > 1:
