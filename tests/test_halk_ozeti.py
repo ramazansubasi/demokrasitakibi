@@ -382,6 +382,26 @@ def test_kisi_adlari_katilimci_ve_imzalar_haric():
                                "oybirliğiyle kararlaştırılmıştır.") == ["Eren Ali Bingöl"]
 
 
+def test_kisi_adlari_raporu_hazirlayan_haric():
+    metin = ("ÖZÜ: SİPAŞ Genel Kurul Toplantısı. TALEP: Bu konuda Yazı İşleri Müdür Vk. Erker EKER’in hazırladığı "
+             "rapor okundu. RAPOR: genel kurulda Belediye Başkan Vekili Sayın Sacit TERZİ’ye temsil yetkisi verilmesi. "
+             "KARAR: Yapılan görüşmeler sonuncunda Oy birliğiyle karar verildi.")
+    assert denetim.kisi_adlari(metin) == ["Sacit Terzi"]
+
+
+def test_sayili_mahalle_adi_resmi_sayilir():
+    bilinen = ["Gazi", "50. Yıl", "75. Yıl"]
+    assert denetim.resmi_olmayan_mahalleler("50.Yıl Mahallesi'nde park yapılacak.", bilinen) == []
+    assert denetim.resmi_olmayan_mahalleler("50. Yıl Mahallesi ve Merkez Mahallesi", bilinen) == ["Merkez"]
+
+
+def test_kisi_adlari_kararda_hazir_bulunanlar_haric():
+    metin = ("Mustafa DEMİR tarafından sözlü bir öneri getirildi. Teklif- Karar olarak Oy Birliği ile kabul edildi. "
+             "KARARDA HAZIR BULUNANLAR: (Yoklama Listesi) ALİ YURT, Av. Hacı ORHAN Erdal UÇAR Serdar AYDUĞAN "
+             "Meclis 1. Başkan Vekili Meclis Kâtibi Meclis Kâtibi Cahit ALTUNAY Belediye Başkanı")
+    assert denetim.kisi_adlari(metin) == ["Mustafa Demir"]
+
+
 def test_eksik_kisi_adlari():
     tam = ("Çevre, Sağlık ve Ulaşım Komisyonu'na İbrahim Nazmi İş, Mustafa Gedikoğlu ve Erdal Yasin Tüysüz seçildi; "
            "Hasan Özdemir'in görevden uzaklaştırılması uzatıldı.")
