@@ -1,0 +1,103 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:8611389f952d",
+   "ozet": "Atakent Mahallesi'ndeki Selçuklu Caddesi'nin iki parçaya ayrıldığı görüldüğü için yol düzenlemesi yapılıyor; Halkalı Merkez Mahallesi'ndeki 1249.Sokak iptal ediliyor. Küçükçekmece Belediye Meclisi'nin isim talebi İBB Meclisi'nde oybirliğiyle kabul edildi. Bu yollarda oturanların adresleri değişebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Atakent"
+    },
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Halkalı Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0be22ba5eada",
+   "ozet": "Küçükçekmece'de 21 mahalledeki cadde ve sokak isimleri, Ulusal Adres Veri Tabanı düzenlemesi kapsamında değiştiriliyor. İBB Meclisi Küçükçekmece Belediye Meclisi'nin 2015/28 sayılı kararındaki isim değişikliklerini oybirliğiyle kabul etti. İsmi değişen sokaklarda oturanların adres kayıtları güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "İstasyon"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c45a45509a5a",
+   "ozet": "Halkalı Merkez Mahallesi'ndeki Koru Caddesi Halkalı Caddesi'nde sonlanacak, Tevfikbey Mahallesi'ndeki Tan Sokağı Gümüş Sokağı'na kadar, Kanarya Mahallesi'ndeki 1506.Sokak da İskete Sokağı'na kadar uzatılacak. İBB Meclisi bu yol aksı değişikliklerini oybirliğiyle kabul etti. Bu sokaklardaki bazı binaların adresleri değişebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Halkalı Merkez"
+    },
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Kanarya"
+    },
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Tevfikbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d5012c7cad86",
+   "ozet": "Tevfikbey Mahallesi'ndeki 6.Fatih Sokağı'nın yol aksı, imar planındaki değişiklik nedeniyle yeniden çiziliyor. İBB Meclisi Küçükçekmece Belediye Meclisi'nin 2025/59 sayılı talebini oybirliğiyle kabul etti. Sokakta oturanların adres bilgileri güncellenebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Tevfikbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e6b8cba9dab8",
+   "ozet": "Atakent ve Halkalı Merkez mahallelerinde 4 sokağa isim veriliyor, 1 sokağın aksı uzatılıyor, 1 sokağın aksı kısaltılıyor. İBB Meclisi Küçükçekmece Belediye Meclisi'nin 2025/46 sayılı kararını oybirliğiyle kabul etti. Bu sokaklarda oturanların adresleri yeni isimlere göre düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Atakent"
+    },
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Halkalı Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:99ea5284eada",
+   "ozet": "Atakent Mahallesi'nde yeni açılan yollara \"Tema Caddesi\" ve \"Temalı Sokağı\" isimleri veriliyor. İBB Meclisi bu isimleri oybirliğiyle kabul etti. Bu yollardaki yeni binalar resmi adres alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Atakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:87d222d2fbe1",
+   "ozet": "Atakent Mahallesi'nde daha önce imar planında yol görünmediği için reddedilen 243.Sokak ve 245.Sokak isim talebi yeniden ele alındı. İBB Meclisi Harita ve Kültür-Sanat komisyonlarının raporunu oybirliğiyle kabul etti. Bu sokaklarda oturanların adres sorunu çözülebilir.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Atakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
