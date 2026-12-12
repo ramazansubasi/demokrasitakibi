@@ -16,8 +16,33 @@ MUGLAK_KALIPLAR = [
     r"\bilgili (?:yer|alan|taşınmaz|parsel)", r"\bdüzenleme yapıldı\b", r"\bdüzenleme yapılacak\b",
     r"\bkullanımı değişti\b", r"\bbelirli bir\b", r"\bçeşitli konularda\b",
 ]
+# Dolgu: metinde yazmayan amaç, gerekçe ya da fayda yorumu. Küçük modeller
+# "son cümle etkiyi anlatsın" kuralını bilgi olmadığında bununla doldurur.
+DOLGU_KALIPLAR = [
+    r"\bbu (?:karar|düzenleme|değişiklik|isimlendirme|uygulama)\b[^.]*\b(?:için|amacıyla)\b[^.]*\b(?:alınmıştır|alındı|yapılmıştır|yapıldı|verilmiştir|verildi)\b",
+    r"\bkatkı (?:sağla|sun)", r"\bkolaylaştır", r"\byaşam kalitesi", r"\bhayat kalitesi",
+    r"\bönemli bir adım\b", r"\bfayda sağla", r"\bolumlu (?:katkı|etki)",
+    # okura bilgi vermeyen açıklama cümleleri
+    r"\badı geçmiyor\b", r"\byer geçmiyor\b", r"\bdoğrudan etki(?:si yok|lemiyor)",
+]
+# İçi boş sonuç cümlesi: "ücretler onaylandı" (sayı ya da somut bilgi olmadan)
+BOS_SONUC = (r"\b(?:ücret(?:ler|leri)?|tarife(?:si|ler)?|usul ve esaslar(?:ı)?|esaslar(?:ı)?)\b"
+             r"[^.]{0,40}\b(?:onaylandı|kabul edildi)\b")
+# Halk Özeti'nin karakter sınırı (istemde de geçer)
+EN_UZUN_OZET = 250
+# Mevzuat atfı: okur için gereksiz uzunluk
+MEVZUAT_KALIPLARI = [r"\b\d+ sayılı\b", r"\bkanun(?:u|unun|una)?\b", r"\b\d+\.? madde", r"\bmaddesi", r"\byönetmeli", r"\bbendi"]
+# Büyük harfle yazılabilen ama ad olmayan sözcükler (uydurma ad denetiminde atlanır)
+GENEL_ADLAR = {
+    "belediye", "belediyesi", "belediyesinin", "büyükşehir", "meclis", "meclisi", "mahalle", "mahallesi",
+    "mahalleleri", "sokak", "sokağı", "sokakları", "cadde", "caddesi", "bulvarı", "park", "parkı",
+    "başkanlığı", "başkanı", "müdürlüğü", "ilçe", "ilçesi", "istanbul", "türkiye", "mah", "sok", "cad",
+}
 # Hukuk dili: sade karşılığı olan sözcükler
-HUKUK_DILI = ["mezkur", "müdürlüğünce", "tadilen", "istinaden", "binaen", "işbu", "muhtelif"]
+HUKUK_DILI = ["mezkur", "müdürlüğünce", "tadilen", "istinaden", "binaen", "işbu", "muhtelif",
+              # sıradan okurun bilmediği belediye/imar terimleri
+              "aks", "aksı", "aksları", "akslarının", "tahsis", "tahsisi", "tahsisine", "iade", "iadesi",
+              "müdürlüğüne", "müdürlüğe", "encümen", "havale", "tadilat", "meri"]
 
 
 def cumleler(s: str) -> list[str]:
@@ -66,6 +91,90 @@ def muglak_ifadeler(ozet: str) -> list[str]:
     return bulunan
 
 
+def resmi_olmayan_mahalleler(ozet: str, bilinen: list[str]) -> list[str]:
+    """Özette "X Mahallesi" diye geçen ama ilçenin resmî mahalle listesinde olmayan adlar (ör. tapudaki "Merkez")."""
+    if not bilinen:
+        return []
+    resmi = {kucuk(b) for b in bilinen}
+    bulunan = re.findall(r"([A-ZÇĞİÖŞÜ][\wçğıöşü]*(?: [A-ZÇĞİÖŞÜ][\wçğıöşü]*)?) Mah(?:allesi|\.)", ozet)
+    sonuc = []
+    for ad in bulunan:
+        son = ad.split()[-1]
+        if kucuk(ad) not in resmi and kucuk(son) not in resmi:
+            sonuc.append(ad)
+    return sonuc
+
+
+def bos_sonuc(ozet: str) -> bool:
+    """Özet yalnızca "ücretler onaylandı" gibi içi boş bir sonuç söylüyor ve hiç sayı içermiyor mu?"""
+    yilsiz = re.sub(r"\b(?:19|20)\d\d\b", "", ozet)  # "2026 ücretleri" somut bilgi sayılmaz
+    return bool(re.search(BOS_SONUC, kucuk(ozet))) and not re.search(r"\d", yilsiz)
+
+
+def mevzuat_atiflari(ozet: str) -> list[str]:
+    k = kucuk(ozet)
+    return [re.search(x, k).group(0) for x in MEVZUAT_KALIPLARI if re.search(x, k)]
+
+
+# Özette kısaltmasıyla yazılabilen kurumlar: kısaltma → metinde aranacak açık yazım
+KISALTMALAR = {"ibb": "büyükşehir", "iski": "su ve kanalizasyon", "toki": "toplu konut", "afad": "afet"}
+
+
+def _sapkasiz(s: str) -> str:
+    return s.translate(str.maketrans("âîû", "aiu"))
+
+
+def _metinde_var(ad: str, kucuk_kaynak: str) -> bool:
+    """Ad (ya da kökü, kısaltmasının açılımı) kaynakta geçiyor mu? "Parseldeki" → "parsel", "Nikah" → "nikâh"."""
+    a, k = _sapkasiz(kucuk(ad)), _sapkasiz(kucuk_kaynak)
+    if a in GENEL_ADLAR or a in k:
+        return True
+    if a in KISALTMALAR and KISALTMALAR[a] in k:
+        return True
+    # Türkçe ekler: ilk 5 harf metinde bir sözcüğün başında geçiyorsa aynı sözcüktür
+    return len(a) >= 6 and re.search(r"\b" + re.escape(a[:5]), k) is not None
+
+
+def metinde_olmayan_adlar(ozet: str, kaynak: str) -> list[str]:
+    """Özette büyük harfle geçen (cümle başı olmayan) ama kaynak metinde bulunmayan adlar.
+
+    Küçük modeller istemdeki örnek adları (ör. "Şifa Parkı") özete taşıyabiliyor.
+    Ekler kesme işaretinden atılır: "Aydınlı'da" → "Aydınlı".
+    """
+    k = kucuk(kaynak)
+    sonuc = []
+    for c in cumleler(ozet):
+        for m in list(re.finditer(r"[A-ZÇĞİÖŞÜ][A-Za-zÇĞİÖŞÜçğıöşüâîû]+(?:['’][a-zçğıöşü]+)?", c))[0:]:
+            if m.start() == 0 or c[:m.start()].strip() in ('"', "“"):
+                continue
+            ad = re.split(r"['’]", m.group(0))[0]
+            if len(ad) >= 3 and not _metinde_var(ad, k):
+                sonuc.append(ad)
+    return sorted(set(sonuc))
+
+
+def kisalt(ozet: str, en_fazla_cumle: int = 2, en_uzun: int = EN_UZUN_OZET) -> str:
+    """Baştan, sınırları aşmayacak kadar cümle tutar; ilk cümle her zaman kalır."""
+    cs = cumleler(ozet)
+    kalan = cs[:1]
+    for c in cs[1:en_fazla_cumle]:
+        if len(" ".join(kalan + [c])) > en_uzun:
+            break
+        kalan.append(c)
+    return " ".join(kalan)
+
+
+def dolgu_cumleleri(ozet: str) -> list[str]:
+    """Dolgu kalıbı içeren cümleler."""
+    return [c for c in cumleler(ozet) if any(re.search(x, kucuk(c)) for x in DOLGU_KALIPLAR)]
+
+
+def dolguyu_at(ozet: str) -> str:
+    """Dolgu cümlelerini çıkarır; geriye cümle kalmazsa özeti olduğu gibi bırakır."""
+    kalan = [c for c in cumleler(ozet) if c not in dolgu_cumleleri(ozet)]
+    return " ".join(kalan) if kalan else ozet
+
+
 def mahalle_dogrula(mahalle: str, metin: str, bilinen: list[str]) -> str | None:
     """Mahalle metinde mahalle olarak anılıyorsa (ve biliniyorsa listedeki yazımıyla) döndürür."""
     ad = re.sub(r"\s+(mahallesi|mahalle|mah\.?|mh\.?)$", "", mahalle.strip(), flags=re.I).strip()
@@ -87,3 +196,142 @@ def ilce_dogrula(ilce: str, metin: str, ilceler: dict[str, str]) -> str | None:
     if k not in ilceler:
         return None
     return ilceler[k] if k in kucuk(metin) else None
+
+
+
+# -- kişi adları ---------------------------------------------------------------
+# Resmî yazıda kişi adı çoğunlukla "Ad SOYAD" biçimindedir: soyadı büyük harf.
+_BUYUK = "A-ZÇĞİÖŞÜÂÎÛ"
+_KUCUK = "a-zçğıöşüâîû"
+# Soyadı gibi büyük yazılan ama ad olmayan sözcükler (kısaltmalar dahil)
+_SOYAD_DEGIL = {
+    "KARAR", "KARARI", "TEKLİF", "TEKLİFİ", "KONUSU", "TARİHİ", "SAYI", "MECLİS", "MECLİSİ", "BELEDİYE",
+    "BELEDİYESİ", "BAŞKANLIĞI", "ÜYELER", "TEŞKİL", "EDEN", "ZEVAT", "KOMİSYON", "GÖRÜŞÜ", "RAPORU", "MAHALLESİ",
+    "SOKAK", "SOKAĞI", "CADDESİ", "CAD", "SOK", "MAH", "ADA", "PARSEL", "PAFTA", "LTD", "ŞTİ", "İLGİ", "EKLER",
+    "İMAR", "PLANI", "TUZLA", "İSTANBUL", "İBB", "UİP", "NİP", "KAT", "BLOK", "HAKKINDA", "TEKLİFİN", "ÖZÜ",
+    "ARZ", "OLUNUR", "DİVAN", "KÂTİBİ", "KATİBİ", "SAYFA", "MÜDÜRLÜĞÜ", "BAŞKANI", "ÜYESİ", "PARKI", "CAMİİ",
+    "OKULU", "OSB", "SGK", "KDV", "TOKİ", "AVM", "TMMOB", "TOPLAMI", "TOPLAM", "GENEL", "ÖZEL", "BÜTÇE",
+    "GİDER", "GELİR", "TABLO", "TABLOSU", "LİSTE", "LİSTESİ", "GÖRÜLDÜ", "AYEDAŞ", "İSKİ", "İGDAŞ", "TEİAŞ",
+    "TCDD", "PTT", "AFAD", "SİTESİ", "VE", "İLE", "DE", "DA", "ADI", "AÇIKLAMA", "SIRA", "KODU", "TEKMER",
+    "OYBİRLİĞİYLE", "OYÇOKLUĞUYLA", "AŞ", "AK", "CHP", "MHP", "İYİ", "PARTİ", "TEDAŞ", "DEM", "HDP", "KARARLAŞTIRILMIŞTIR", "GİSBİR", "TUGS", "RAPORU",
+}
+# Adın yerinde durabilecek ama ad olmayan sözcükler
+_AD_DEGIL = {
+    "sayın", "sn", "av", "dr", "prof", "doç", "op", "uzm", "müh", "mimar", "meclis", "üyesi", "üyeleri",
+    "üyeliklerine", "belediye", "belediyesi", "başkanı", "başkanımız", "başkan", "başkanvekili", "vekili", "vekil",
+    "müdürü", "mahallesi", "sokak", "sokağı", "caddesi", "ilçe", "ilçesi", "tuzla", "istanbul", "komisyonu",
+    "üye", "katip", "kâtip", "divan", "kâtibi", "katibi", "ve", "ile", "bay", "bayan", "merhum", "şehit",
+    "teklif", "karar", "konusu", "tarafından", "hakkında", "adına", "vatandaş", "vatandaşımız", "muhtarı",
+    "muhtar", "sahibi", "maliki", "karşılık", "gemi", "değişik", "kurum", "borçlanma", "türkiye", "cumhuriyeti",
+    "merkezi", "mahalle", "sorumlusu", "mülkiyeti", "mahsuben", "şefi", "sporcusu", "yardımcısı", "temsilcisi", "antrenörü", "hakemi", "oturumunda", "siciline", "göre", "dağılımı",
+}
+# "Vekilliğine", "Üyeliklerine" gibi makam ekli sözcükler ad değildir
+_MAKAM_EKI = re.compile(r"(?:l[iıuü][kğ](?:[iıuü]ne|[eı]|lerine|larına)|lerine|larına|lerinden|larından)$")
+# Komisyon raporunun altındaki üye listesi: "Türel AĞYOL (Kom.Bşk.), ... K A R A R :"
+_KOMISYON_LISTESI = re.compile(r"(?s)KOM[İI]SYONU(?:\s+RAPORU)?\s*:\s*(?=[^:]{0,600}\((?:Kom|Üye|Rpr|İzinli))[^:]{0,600}?(?=K\s?A\s?R\s?A\s?R\s*:)")
+# Rapor imzasındaki "(Üye)", "(Kom.Bşk.)" gibi görev notlu adlar
+_GOREV_NOTU = re.compile(r"[^,()]{0,40}\((?:Kom\.?\s?Bşk|Üye|Rpr|Raportör|Başkan|İzinli|[^()]{0,30}Müdür)[^)]*\)")
+
+
+def _kisi_bolumu(metin: str) -> str:
+    """Kararın kişi adı aranacak bölümü.
+
+    Toplantıya katılan üyelerin listesi (baştaki "... iştiraki ile toplandı")
+    ve sondaki imza bloğu (başkan, kâtipler) her kararda tekrar eder; bunlar
+    kararın konusu değildir ve atılır.
+    """
+    m = metin
+    bas = re.search(r"(?is)(?:iştirak|katılım)\w*\s+ile\s+toplandı\.?", m[:8000])
+    if bas:
+        m = m[bas.end():]
+    else:
+        # eski biçim (2011 dolayı): "teşkil eden zevat Meclis 1'nci Başkan Vekili X'in Başkanlığında;
+        # Üyelerden, A.ÇABUK - Fuat KİNSİZ - ... Ö N E R İ :"
+        m = re.sub(r"(?is)(?:teşkil eden zevat\s*)?(?:meclis\s+\d\S*\s+başkan\s+vekili|belediye\s+başkanı)[^;]{0,120}?"
+                   r"başkanlığında\s*;?\s*üyelerden.{0,3000}?"
+                   r"(?=Ö\s?N\s?E\s?R\s?İ|T\s?E\s?K\s?L\s?İ\s?F|K\s?A\s?R\s?A\s?R\s*:)", " ", m, count=1)
+    # sayfa başlarında tekrarlanan "Belediye meclisini teşkil eden zevat -Sayfa iki-"
+    m = re.sub(r"(?is)teşkil eden zevat\s*-?\s*sayfa\s*-?\s*\S+\s*-?", " ", m)
+    son = None
+    for son in re.finditer(r"(?:[Kk]ararla[şŞ]t[ıI]r[ıI]l|KARARLAŞTIRIL|[Kk]arar veril|[Kk]arar alın)\w*\.?", m):
+        pass
+    if son is not None:
+        m = m[:son.end()]
+    m = _KOMISYON_LISTESI.sub(" ", m)
+    m = re.sub(r"\b(Dr|Av|Sn|Prof|Doç|Müh)\.(?=\S)", r"\1. ", m)  # "Dr.Şadi" → "Dr. Şadi"
+    return _GOREV_NOTU.sub(" ", m)
+
+
+def _baslik(s: str) -> str:
+    return "-".join(p[:1] + kucuk(p[1:]) for p in s.split("-"))
+
+
+def _ad_mi(w: str) -> bool:
+    return (bool(re.fullmatch(rf"[{_BUYUK}][{_KUCUK}]+", w)) and kucuk(w) not in _AD_DEGIL
+            and not _MAKAM_EKI.search(kucuk(w)))
+
+
+def kisi_adlari(metin: str) -> list[str]:
+    """Karar metninin asıl bölümünde adı geçen kişiler, "Ad Soyad" yazımıyla.
+
+    "Ali Ekber KIZILKAN" gibi büyük harfli soyadları ve "Sayın Ad Soyad" kalıbı
+    aranır. Katılımcı listesi ve imza bloğundaki adlar alınmaz.
+    """
+    if not metin:
+        return []
+    m = _kisi_bolumu(metin)
+    bulunan: list[str] = []
+    for s in re.finditer(rf"(?<![{_KUCUK}{_BUYUK}])([{_BUYUK}]{{2,}}(?:[ -][{_BUYUK}]{{3,}})?)(?![{_KUCUK}{_BUYUK}])", m):
+        soyad = s.group(1)
+        parca = re.split(r"[ -]", soyad)
+        if (any(p in _SOYAD_DEGIL for p in parca) or not re.search(r"[AEIİOÖUÜ]", parca[0])
+                or re.fullmatch(r"[IVX]+", parca[0])):  # "YAYLA II" gibi Roma rakamları
+            continue
+        onceki = m[max(0, s.start() - 60):s.start()]
+        if not onceki.endswith((" ", "\n")):
+            continue
+        kelimeler = onceki.replace(",", ", ").split()
+        ad: list[str] = []
+        for w in reversed(kelimeler[-2:]):
+            w2 = re.sub(r"^\d+\s*[-.)]\s*", "", w.lstrip("(\"“"))  # "1-Derviş" → "Derviş"
+            if w2.endswith((",", ";", ":", ".")) or not _ad_mi(w2):
+                break
+            ad.insert(0, w2)
+            if w2 != w:
+                break
+        if not ad:
+            continue
+        bulunan.append(" ".join(ad) + " " + " ".join(_baslik(p) for p in soyad.split()))
+    for t in re.finditer(rf"(?:Sayın|Sn\.|Meclis Üyesi|Muhtarı)\s+((?:[{_BUYUK}][{_KUCUK}]+\s+){{1,2}}[{_BUYUK}][{_KUCUK}]+)", m):
+        sozcuk = [w for w in t.group(1).split() if _ad_mi(w)]
+        if len(sozcuk) >= 2:
+            bulunan.append(" ".join(sozcuk))
+    # tekrarları ve bir başkasının parçası olan kısa yazımları ("Eren Ali" ⊂ "Eren Ali Bingöl") at
+    sonuc: list[str] = []
+    for b in bulunan:
+        kb = kucuk(b)
+        if any(kb == kucuk(x) or f" {kb} " in f" {kucuk(x)} " for x in sonuc):
+            continue
+        sonuc = [x for x in sonuc if f" {kucuk(x)} " not in f" {kb} "]
+        sonuc.append(b)
+    return sonuc
+
+
+def eksik_kisi_adlari(ozet: str, kaynak: str) -> list[str]:
+    """Karar metninin asıl bölümünde adı geçen ama özette yazılmamış kişiler.
+
+    Ad ve soyadı birlikte aranır; "Ali Ekber Kızılkan" için "Ali Kızılkan" da yeter.
+    """
+    oz = re.sub(r"\s+", " ", kucuk(ozet))
+    eksik = []
+    for ad in kisi_adlari(kaynak):
+        p = kucuk(ad).split()
+        if " ".join(p) in oz or f"{p[0]} {p[-1]}" in oz:
+            continue
+        eksik.append(ad)
+    return eksik
+
+
+def ozet_siniri(kaynak: str) -> int:
+    """Özetin karakter sınırı: kişi adları sınıra sayılmaz."""
+    return EN_UZUN_OZET + sum(len(a) + 2 for a in kisi_adlari(kaynak))
