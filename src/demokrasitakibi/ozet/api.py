@@ -59,45 +59,41 @@ ONBELLEK_OKUMA = {"claude-opus-5-5": 0.05, "claude-sonnet-5-5": 0.05}
 PARCA_ISTEK = 10_000
 PARCA_BAYT = 180 * 1024 * 1024
 
-# Tuzla'da Claude'un elle yazdığı özetlerden örnekler (konu → özet)
+# Tuzla kararlarından örnekler (konu → özet), yazım kılavuzunun güncel kurallarıyla
 ORNEKLER = [
     ("Tuzla İlçesi, Aydınlı 4276 ve 4277 Parsellere ilişkin 1/1000 ölçekli Uygulama İmar Planı Değişikliği teklifi hk.",
-     "Aydınlı Mahallesi'nde konut alanındaki 4276 parsel ile 4277 parsel Otopark Alanı'na alındı. Meclis kararı "
-     "oybirliğiyle verdi. Bu iki parselde konut yerine mahalleye otopark yapılabilecek.",
+     "Aydınlı Mahallesi'nde konut alanındaki 4276 ve 4277 parseller otopark alanına alındı; burada konut yerine "
+     "otopark yapılabilecek.",
      [{"ilce": "Tuzla", "mahalle": "Aydınlı"}]),
     ("Tuzla İlçesi Aks Değişiklikleri Hk.",
-     "Postane Mahallesi'nde 6 sokağın güzergâhının bir kısmı iptal edildi, 2 yolun güzergâhı düzeltildi; Bayındır "
-     "Sokağı, Ağah Sokağı ve Haber Sokağı'nın aksları tamamen iptal edildi. Karar oybirliğiyle alındı. Bu sokaklarda "
-     "oturanların adres bilgileri güncellenebilir.",
+     "Postane Mahallesi'nde Bayındır, Ağah ve Haber sokakları adres sisteminden kaldırıldı; 6 sokağın bir kısmı "
+     "kaldırıldı, 2 yolun haritadaki çizgisi gerçek duruma göre düzeltildi.",
      [{"ilce": "Tuzla", "mahalle": "Postane"}]),
     ("Tuzla İlçesi, Aydınlı Mahallesi, 8-9 pafta, NİP-11669,1 Plan İşlem Numaralı 4496-4498-4499-4500-4501 parsellere "
      "ilişkin 1/5000 ölçekli Nazım İmar Planı değişikliği teklifi.",
-     "Aydınlı Mahallesi 8-9 pafta 4496, 4498, 4499, 4500 ve 4501 parsellerin Küçük Sanayi Alanı'ndan E:1.50 Ticaret "
-     "Alanı, park, ibadet alanı, kamu hizmet alanı ve yola bölünmesi teklifi, plan bütünlüğünü bozduğu gerekçesiyle "
-     "reddedildi. Karar oybirliğiyle alındı. Parseller küçük sanayi alanı olarak kalıyor.",
+     "Aydınlı Mahallesi'nde 4496, 4498, 4499, 4500 ve 4501 parsellerin küçük sanayi alanından ticaret, park, ibadet "
+     "ve kamu hizmet alanına çevrilmesi onaylanmadı; parseller küçük sanayi alanı olarak kalıyor.",
      [{"ilce": "Tuzla", "mahalle": "Aydınlı"}]),
     ("Mülkiyeti Belediyemize Ait 3 Adet Taşınmazın Belediyemizin ve Tuz-Yap İnşaat Yatırım ve Pazarlama A.Ş.'nin "
      "Vergi Borcuna Mahsuben Maliye Hazinesine Devir Edilmesi/Satılması",
-     "Belediyeye ait ve imar planında ilköğretim ile sağlık tesis alanında kalan toplam 11.421,14 m² büyüklüğündeki 3 "
-     "adet taşınmaz, belediyenin ve Tuz-Yap A.Ş.'nin vergi borcuna karşılık 145.222.317,50 ₺ bedelle Maliye "
-     "Hazinesi'ne devredilecek. Hazine bu yerleri okul ve sağlık tesisi için ilgili kurumlara tahsis edecek ve karar "
-     "oyçokluğuyla alındı. Belediyenin vergi borcu azalacak, bu arsalara okul ve sağlık tesisi yapılabilecek.",
+     "Belediyenin okul ve sağlık tesisi alanındaki toplam 11.421,14 m²'lik 3 arsası, belediyenin ve Tuz-Yap A.Ş.'nin "
+     "vergi borcuna karşılık 145.222.317,50 ₺ bedelle Hazine'ye devredilecek (oy çokluğuyla).",
      []),
     ("Cadde, Sokak İsimlendirmeleri.",
-     "Yeni açılan imar yollarına ad verildi: Aydınlı Mahallesi'nde Fazlı Sokağı, İstasyon Mahallesi'nde Bulancak ve "
-     "Kırdemir sokakları, Mescit Mahallesi'nde Ulugüney Sokağı, Tepeören Mahallesi'nde Birtan, Bilek ve Nihal "
-     "sokakları. Bu yollardaki binalar artık bu adlarla adres alacak.",
+     "Yeni yollara ad verildi: Aydınlı'da Fazlı Sokağı, İstasyon'da Bulancak ve Kırdemir sokakları, Mescit'te "
+     "Ulugüney Sokağı, Tepeören'de Birtan, Bilek ve Nihal sokakları.",
      [{"ilce": "Tuzla", "mahalle": "Aydınlı"}, {"ilce": "Tuzla", "mahalle": "İstasyon"},
       {"ilce": "Tuzla", "mahalle": "Mescit"}, {"ilce": "Tuzla", "mahalle": "Tepeören"}]),
     ("Ek Ödenek",
-     "Gelirler tahminin üzerinde gerçekleştiği için, özellikle sermaye gelirleri 650.560.000,00 TL fazla geldiği "
-     "için, 2023 bütçesine toplam 1.230.360.000,00 TL ek ödenek eklendi. Mali Hizmetler Müdürlüğü'nün teklifi "
-     "oybirliğiyle kabul edildi. Belediye bu ek parayla yıl sonuna kadar yeni harcama ve yatırımlar yapabilecek.",
+     "Gelirler beklenenden fazla geldiği için 2023 bütçesine toplam 1.230.360.000,00 TL ek ödenek eklendi.",
      []),
     ("İsim Değişikliği",
-     "Tuzla Belediyesi Şifa Çay Evi'nin adı \"Tuzla Mekan Şifa\" olarak değiştirildi. Karar oybirliğiyle alındı. "
-     "Mahalledeki belediye çay evi artık bu yeni adla hizmet verecek.",
+     "Şifa Çay Evi'nin adı \"Tuzla Mekan Şifa\" oldu.",
      [{"ilce": "Tuzla", "mahalle": "Şifa"}]),
+    ("Çevre, Sağlık ve Ulaşım Komisyonu Üye Seçimi",
+     "Çevre, Sağlık ve Ulaşım Komisyonu'na İbrahim Nazmi İş, Mustafa Gedikoğlu, Erdal Yasin Tüysüz, Ekin Gökmen ve "
+     "Musa Avyüzen seçildi.",
+     []),
 ]
 
 EK_KURALLAR = """
@@ -106,7 +102,7 @@ EK KURALLAR (denetimden geçmek için)
 - Özetteki her rakam karar metninde aynen geçmeli. Metinde yazmayan bir sayıyı (ör. "5 yol", "3 parsel") kendin sayıp yazma; sayıyı vermeden anlat.
 - "Dr.", "Av.", "vb." gibi noktalı kısaltmalar kullanma; cümle sonu sanılıyor.
 - "muhtelif", "bazı yerler", "çeşitli", "ilgili alan" gibi muğlak sözler yazma.
-- Meclis üyelerinin ve başvuru sahibi kişilerin adlarını yazma; makam ya da kurum adı yeterli.
+- Kararın konusunda ya da sonucunda adı geçen kişileri (seçilen üyeler, yetki verilen başkan, adına yer verilen kişi, başvuran ya da teklif veren kişi) ad ve soyadıyla yaz. Katılımcı listesindeki ve imzalardaki adları yazma.
 - Halka "sen" diye hitap edebilirsin ("Mahallendeki …", "Riskli bir binada oturuyorsan …").
 
 ÖRNEKLER (Konu → beklenen yanıt)"""
