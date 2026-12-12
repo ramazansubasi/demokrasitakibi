@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Mahallem · Demokrasi Takibi</title>
 <meta name="description" content="İstanbul'daki belediye meclis kararlarını mahallene göre gör: Halk Özeti, karar metni ve kaynağı.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Demokrasi Takibi">
+<meta property="og:title" content="Demokrasi Takibi · Mahallendeki meclis kararları">
+<meta property="og:description" content="İstanbul'daki belediye meclis kararları, mahalle mahalle ve sade dille: Halk Özeti, resmî metin ve kaynak.">
+<meta property="og:image" content="https://ramazansubasi.github.io/demokrasitakibi/apple-touch-icon.png">
+<meta name="twitter:card" content="summary">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <meta name="theme-color" content="#1f3fae">
@@ -81,6 +87,17 @@ h2{font-family:Fraunces,Georgia,serif;font-size:26px;line-height:1.15;margin:0 0
 .tags a.tag{color:inherit;text-decoration:none}
 .tags a.tag:hover{text-decoration:underline}
 .tag.oy{border:1px solid var(--line);background:none}
+.kart h3 a{color:inherit;text-decoration:none}
+.kart h3 a:hover{text-decoration:underline}
+.pay{margin-left:auto;font:inherit;font-size:13px;font-weight:600;border:1.5px solid var(--lnk);color:var(--lnk);background:none;border-radius:99px;padding:2px 12px;cursor:pointer;white-space:nowrap}
+.pay:hover{background:var(--soft)}
+.pay.ok{border-color:var(--tq);color:var(--tq)}
+.kucuk h1{font-size:clamp(30px,5vw,48px);margin-bottom:10px}
+.kucuk .ilce{margin-top:18px}
+.kucuk .kpis{gap:8px 22px;margin-bottom:0}
+.kucuk .kpis b{font-size:20px}
+.kucuk .kpis div{font-size:13px}
+.geri{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:15px;margin-top:4px}
 details{margin-top:8px;font-size:15px}
 summary{cursor:pointer;color:var(--lnk);font-weight:600}
 .metin{white-space:pre-wrap;overflow-wrap:anywhere;max-height:420px;overflow:auto;background:var(--soft);border-radius:8px;padding:12px;font-size:14px}
@@ -110,7 +127,7 @@ summary{cursor:pointer;color:var(--lnk);font-weight:600}
 </style>
 </head>
 <body>
-<section class="hero"><div class="in">
+<section class="hero" id="hero"><div class="in">
   <div class="top"><span class="marka"><img src="logo.svg" alt="" width="28" height="28"><span><b>Demokrasi Takibi</b> · İstanbul</span></span>
     <div class="pick"><label for="ilc">İlçe</label><select id="ilc"></select><label for="sel">Mahalle</label><select id="sel"></select></div></div>
   <p class="ilce" id="ilce"></p>
@@ -127,7 +144,7 @@ summary{cursor:pointer;color:var(--lnk);font-weight:600}
 
 <main class="in">
   <section>
-    <div class="fh"><h2>Mahallene dair kararlar</h2><span id="yfx"></span></div>
+    <div class="fh"><h2 id="h2">Mahallene dair kararlar</h2><span id="yfx"></span></div>
     <p class="lede" id="lede">İlçeni ve mahalleni seç; belediye meclislerinin mahalleni adıyla anan kararlarını gör.</p>
     <div id="alert"></div>
     <ol class="tl" id="tl"></ol>
@@ -150,7 +167,7 @@ const fmt=t=>{if(!t)return 'Tarih yok';const d=t.split('-');return `${+d[2]} ${A
 const TODAY=new Date();TODAY.setHours(0,0,0,0);
 const days=t=>Math.round((new Date(t)-TODAY)/864e5);
 const yr=k=>k.tarih?+k.tarih.slice(0,4):null;
-let IDX=null,cur=null,data=[],seq=0;const st={year:null,kat:null,lim:10};
+let IDX=null,cur=null,data=[],seq=0;const KART={},PARCA={};const st={year:null,kat:null,lim:10};
 const ykey=k=>k.tarih?k.tarih.slice(0,4):'tarihsiz';
 const ysum=c=>Object.values(c||{}).reduce((a,b)=>a+b,0);
 // JSON'da "2026" gibi anahtarlar sayısal sırayla gelir: yeniden eskiye, tarihsizler en sonda
@@ -212,21 +229,25 @@ async function listItems(){
 }
 function mtag(x){
   const i=IDX.ilceler.find(z=>z.ad===x.ilce),m=i&&i.mahalleler.find(z=>z.ad===x.ad);
-  const t=esc(x.ad)+(cur.kind==='tum'?`, ${esc(x.ilce)}`:'');
+  const t=esc(x.ad)+(cur.kind==='tum'||cur.kind==='karar'?`, ${esc(x.ilce)}`:'');
   return m?`<a class="tag" href="#${esc(i.slug)}/${esc(m.slug)}">${t}</a>`:`<span class="tag">${t}</span>`;
 }
 function card(k){
   const oz=k.halk_ozeti?`<div class="oz"><b>Halk Özeti</b><p>${esc(k.halk_ozeti)}</p><small>Yapay zekâ ile resmî metinden hazırlandı. Bağlayıcı olan resmî metindir.</small></div>`:`<div class="oz bos"><b>Halk Özeti</b><p>Bu kararın Halk Özeti henüz hazırlanmadı.${k.konu&&k.konu!==k.baslik?' Konusu: '+esc(k.konu):''}</p></div>`;
   const others=(k.mahalleler||[]).filter(x=>!(cur.m&&x.ad===cur.m.ad&&x.ilce===cur.i.ad));
   const src=[k.kaynak_url&&`<a href="${esc(k.kaynak_url)}" rel="noopener">Kaynak sayfa</a>`,...(k.belgeler||[]).map((b,n)=>`<a href="${esc(b)}" rel="noopener">Belge ${n+1}</a>`)].filter(Boolean).join(' · ');
+  KART[k.id]=k;
+  const metin=k.metin===undefined?'<div class="metin" data-yukle>Resmî metin yükleniyor…</div>':`<div class="metin">${esc(k.metin||'Metin yok.')}${k.metin_kisaltildi?'\n\n[Metin kısaltıldı; tamamı kaynakta.]':''}</div>`;
   return `<li style="--c:${col(k.kategori)}"><article class="kart">
     <div class="when"><b>${fmt(k.tarih)}</b><span>${esc(k.belediye_ad)}${k.karar_no?' · Karar '+esc(k.karar_no):''}</span></div>
-    <h3>${esc(k.baslik)}</h3>${oz}
-    <div class="tags"><span class="tag"><i style="background:${col(k.kategori)}"></i>${esc(k.kategori)}</span>${k.oylama?`<span class="tag oy">${esc(k.oylama)} ile kabul</span>`:''}${k.aski_bitis&&days(k.aski_bitis)>=0?`<span class="tag ask">Askıda · ${days(k.aski_bitis)} gün</span>`:''}${k.ilce_geneli?`<span class="tag" title="Belirli bir mahalleyi anmıyor; bütün ilçeyi ilgilendiriyor">İlçe geneli</span>`:''}${others.slice(0,6).map(x=>(cur.m?'+ ':'')+mtag(x)).join('')}${others.length>6?`<span class="tag">+${others.length-6} mahalle</span>`:''}</div>
-    <details><summary>Resmî metin ve kaynak</summary>${src?`<p>${src}</p>`:''}<div class="metin">${esc(k.metin||'Metin yok.')}${k.metin_kisaltildi?'\n\n[Metin kısaltıldı; tamamı kaynakta.]':''}</div></details>
+    <h3><a href="#karar/${esc(k.id)}" title="Bu kararın kalıcı linki">${esc(k.baslik)}</a></h3>${oz}
+    <div class="tags"><span class="tag"><i style="background:${col(k.kategori)}"></i>${esc(k.kategori)}</span>${k.oylama?`<span class="tag oy">${esc(k.oylama)} ile kabul</span>`:''}${k.aski_bitis&&days(k.aski_bitis)>=0?`<span class="tag ask">Askıda · ${days(k.aski_bitis)} gün</span>`:''}${k.ilce_geneli?`<span class="tag" title="Belirli bir mahalleyi anmıyor; bütün ilçeyi ilgilendiriyor">İlçe geneli</span>`:''}${others.slice(0,cur.kind==='karar'?60:6).map(x=>(cur.m?'+ ':'')+mtag(x)).join('')}${others.length>(cur.kind==='karar'?60:6)?`<span class="tag">+${others.length-(cur.kind==='karar'?60:6)} mahalle</span>`:''}<button type="button" class="pay" data-pay="${esc(k.id)}" title="Bu kararın linkini paylaş ya da kopyala">Linki paylaş</button></div>
+    <details data-id="${esc(k.id)}"${cur.kind==='karar'?' open':''}><summary>Resmî metin ve kaynak</summary>${src?`<p>${src}</p>`:''}${metin}</details>
   </article></li>`;
 }
 async function render(){
+  if(cur.kind==='karar')return renderKarar();
+  $('hero').classList.remove('kucuk');$('h2').textContent='Mahallene dair kararlar';
   const my=++seq,c=cur,Y=c.yillar,total=c.kind==='mahalle'?data.length:c.sayi;
   const name=c.m?c.m.ad:'',ilce=c.i?c.i.ad:'';
   const ys=Object.keys(Y).filter(y=>y!=='tarihsiz').map(Number),Y1=new Date().getFullYear(),Y0=ys.length?Math.min(...ys):Y1;
@@ -347,10 +368,69 @@ function ekDa(ad){
 }
 function side(){
   if(!IDX||!cur)return;
-  $('side').innerHTML=cur.kind==='mahalle'?sideMah(cur.i,cur.m):cur.kind==='ilce'?sideIlce(cur.i):sideTum();
+  $('side').innerHTML=cur.kind==='mahalle'?sideMah(cur.i,cur.m):cur.kind==='ilce'||(cur.kind==='karar'&&cur.i)?sideIlce(cur.i):sideTum();
 }
+// Karara özel link: #karar/<id>. Karar, metniyle birlikte veri/karar/<parça>.json'da (site.py karar_parcasi)
+const karParca=id=>(/:([0-9a-f]{3})/.exec(id)||[,'_'])[1];
+const karUrl=id=>location.href.split('#')[0]+'#karar/'+id;
+async function karAl(id){
+  const p=karParca(id);
+  PARCA[p]??=fetch(`veri/karar/${p}.json`).then(r=>r.ok?r.json():{}).catch(()=>{delete PARCA[p];return {}});
+  return (await PARCA[p])[id]||null;
+}
+async function openKarar(id){
+  const my=++seq;$('hero').classList.add('kucuk');
+  $('ilce').textContent='';$('ad').textContent='Karar';$('kpis').innerHTML='';$('seritkutu').hidden=true;
+  $('h2').textContent='Karar';$('yfx').innerHTML='';$('alert').innerHTML='';$('more').innerHTML='';
+  $('lede').textContent='Karar yükleniyor…';$('tl').innerHTML='';
+  const k=await karAl(id);
+  if(my!==seq)return;
+  const ilk=(k&&k.mahalleler||[])[0];
+  const i=k&&(IDX.ilceler.find(x=>x.kod===k.belediye)||(ilk&&IDX.ilceler.find(x=>x.ad===ilk.ilce)))||null;
+  begin({kind:'karar',i,m:null,k,id,yillar:{},json:`veri/karar/${karParca(id)}.json`});
+  renderKarar();
+}
+function renderKarar(){
+  const c=cur,k=c.k,i=c.i;seq++;
+  side();
+  if(!k){
+    $('ad').textContent='Karar bulunamadı';document.title='Karar bulunamadı · Demokrasi Takibi';
+    $('lede').textContent='Bu linkteki karar havuzda yok. Link eksik kopyalanmış olabilir.';
+    $('more').innerHTML='<p class="geri"><a href="#istanbul">İstanbul’daki bütün kararlar</a></p>';return;
+  }
+  $('ilce').textContent=`${k.belediye_ad} meclisi · ${fmt(k.tarih)}${k.karar_no?' · Karar '+k.karar_no:''}`;
+  $('ad').textContent=k.halk_ozeti?'Halk Özeti':'Meclis kararı';
+  document.title=`${k.baslik||'Meclis kararı'} · ${k.belediye_ad} · Demokrasi Takibi`;
+  $('kpis').innerHTML=[[fmt(k.tarih),'karar tarihi'],[k.kategori,'konu'],k.oylama&&[k.oylama,'ile kabul']].filter(Boolean).map(x=>`<div><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join('');
+  $('lede').textContent='Bu sayfanın linkiyle karar doğrudan açılır; “Linki paylaş” düğmesiyle gönderebilirsin.';
+  $('alert').innerHTML=k.aski_bitis&&days(k.aski_bitis)>=0?`<div class="alert"><span class="n">${days(k.aski_bitis)} gün</span><p><b>İtiraz süresi işliyor.</b> Bu karar askıda. ${fmt(k.aski_bitis)} tarihine kadar belediyeye dilekçeyle itiraz edebilirsin.</p></div>`:'';
+  $('tl').innerHTML=card(k);
+  const ms=(k.mahalleler||[]).map(x=>{const ii=IDX.ilceler.find(z=>z.ad===x.ilce),mm=ii&&ii.mahalleler.find(z=>z.ad===x.ad);return mm?`<a href="#${esc(ii.slug)}/${esc(mm.slug)}">${esc(x.ad)} Mahallesi’nin bütün kararları</a>`:''}).filter(Boolean);
+  $('more').innerHTML=`<p class="geri">${[...ms.slice(0,4),i&&`<a href="#${esc(i.slug)}">${esc(i.ad)} ilçesinin bütün kararları</a>`,`<a href="#istanbul">İstanbul’daki bütün kararlar</a>`].filter(Boolean).join('')}</p>`;
+}
+// Kartta "Resmî metin" açılınca metin veri/karar/'dan yüklenir
+$('tl').addEventListener('toggle',async e=>{
+  const d=e.target;if(!d.open||!d.dataset.id)return;
+  const yer=d.querySelector('[data-yukle]');if(!yer)return;yer.removeAttribute('data-yukle');
+  const k=await karAl(d.dataset.id);
+  yer.textContent=k?(k.metin||'Metin yok.')+(k.metin_kisaltildi?'\n\n[Metin kısaltıldı; tamamı kaynakta.]':''):'Metin yüklenemedi. Kaynak sayfaya bakabilirsin.';
+  if(!k)yer.setAttribute('data-yukle','');
+},true);
+$('tl').addEventListener('click',async e=>{
+  const b=e.target.closest('[data-pay]');if(!b)return;
+  const k=KART[b.dataset.pay]||{},url=karUrl(b.dataset.pay);
+  if(navigator.share&&matchMedia('(pointer: coarse)').matches){
+    try{await navigator.share({title:k.baslik||'Meclis kararı',text:k.halk_ozeti||k.baslik||'',url})}catch(err){}
+    return;
+  }
+  let ok=false;try{await navigator.clipboard.writeText(url);ok=true}catch(err){}
+  if(!ok){prompt('Kararın linki:',url);return}
+  b.textContent='Link kopyalandı ✓';b.classList.add('ok');
+  setTimeout(()=>{b.textContent='Linki paylaş';b.classList.remove('ok')},2200);
+});
 function route(){
   let h=decodeURIComponent(location.hash.slice(1));
+  if(h.startsWith('karar/'))return openKarar(h.slice(6));
   if(!h){try{h=localStorage.getItem('mahallem')||''}catch(e){}}
   const [a,b]=h.split('/');
   if(a&&b)return open(a,b);
