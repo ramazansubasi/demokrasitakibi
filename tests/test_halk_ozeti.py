@@ -455,6 +455,12 @@ def test_gercek_kararlar_katilimcilar_kararda_adi_gecenlerle_karismaz():
         "Eren Ali Bingöl", "Filiz Akyol Akar", "Gökhan Can"]
     # 2025/38: teklifi veren üye
     assert denetim.kisi_adlari(kararlar[("2025-02-06", "38")]["metin"]) == ["Eyüp Sunar"]
+    # 2011 biçimi: "teşkil eden zevat Meclis 1'nci Başkan Vekili Muzaffer AYTEMUR'un Başkanlığında; Üyelerden,
+    # A.ÇABUK - Fuat KİNSİZ ..." listesi ve oturum başkanı alınmaz; kararda teklif veren komisyon başkanı alınır
+    assert denetim.kisi_adlari(kararlar[("2011-05-06", "62")]["metin"]) == ["Serhan Kural"]
+    assert denetim.kisi_adlari(kararlar[("2011-06-10", "68")]["metin"]) == []
+    # yönetim kuruluna görevlendirilen başkan ve yedek üye ("Dr.Şadi YAZICI" bitişik yazımı dahil)
+    assert denetim.kisi_adlari(kararlar[("2011-05-04", "58")]["metin"]) == ["Şadi Yazıcı", "Ahmet Çabuk"]
     # kararda kimse adıyla geçmiyorsa katılımcılar, komisyon raporu imzaları ve imza bloğu hiç alınmaz
     for anahtar in [("2025-01-09", "12"), ("2023-12-07", "143"), ("2023-09-07", "99")]:
         assert denetim.kisi_adlari(kararlar[anahtar]["metin"]) == []
