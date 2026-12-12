@@ -87,6 +87,19 @@ def test_besiktas_pdfsiz_ay_kararlari_bolunur():
     assert k[0].metin.startswith("Akat Mahallesi") and k[0].belgeler == []
 
 
+def test_besiktas_duz_numara_ve_cift_karar():
+    from demokrasitakibi.adapters.besiktas import icerik_bol
+    # Kalın başlık yok, numaralar satır başında; aynı karar iki kez yazılmış
+    icerik = ('<p>2009/15 Belediye Meclisimiz 04.03.2009 tarihli toplantısında golf kulübü kararı.</p>'
+              '<p>2009/16 Belediye Meclisimizin 04 MART 2009 tarihli toplantısında mezarlık kararı.</p>'
+              '<p><strong>2009/17 KARAR :</strong></p><p>Balmumcu plan kararı OYBİRLİĞİ ile.</p>'
+              '<p><strong>2009/17 KARAR :</strong></p><p>Balmumcu plan kararı OY BİRLİĞİ ile.</p>')
+    p = icerik_bol(icerik)
+    assert [x["no"] for x in p] == [15, 16, 17]
+    assert [x["tarih"] for x in p] == ["2009-03-04"] * 3
+    assert p[1]["metin"].startswith("Belediye Meclisimizin 04 MART") and "golf" not in p[1]["metin"]
+
+
 def test_catalca_tek_sayfa():
     sayfa = '''
     <div class="aski-content-frame" onclick="return openPdfViewer(&quot;/uploads/pdfs/document/meclis-kararlari/a-1.pdf#toolbar=0&quot;, &quot;Kaleiçi Mahallesi plan değişikliği&quot;, event, &quot;classic&quot;)" style="cursor:pointer;">
