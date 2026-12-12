@@ -16,6 +16,12 @@ def belediyeler() -> dict[str, dict]:
 
 
 @cache
+def tarih_duzeltmeleri() -> dict[str, str]:
+    """Kaynağın kendi belgesinde yanlış yazılmış karar tarihleri: karar kimliği → doğru tarih."""
+    return {k: v["tarih"] for k, v in _yukle("tarih_duzeltme.json")["kararlar"].items()}
+
+
+@cache
 def mahalleler(belediye: str) -> list[str]:
     return _yukle("mahalleler.json").get(belediye, [])
 
