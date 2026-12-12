@@ -218,19 +218,19 @@ _SOYAD_DEGIL = {
 # Adın yerinde durabilecek ama ad olmayan sözcükler
 _AD_DEGIL = {
     "sayın", "sn", "av", "dr", "prof", "doç", "op", "uzm", "müh", "mimar", "meclis", "üyesi", "üyeleri",
-    "üyeliklerine", "belediye", "belediyesi", "başkanı", "başkanımız", "başkan", "başkanvekili", "vekili",
+    "üyeliklerine", "belediye", "belediyesi", "başkanı", "başkanımız", "başkan", "başkanvekili", "vekili", "vekil",
     "müdürü", "mahallesi", "sokak", "sokağı", "caddesi", "ilçe", "ilçesi", "tuzla", "istanbul", "komisyonu",
     "üye", "katip", "kâtip", "divan", "kâtibi", "katibi", "ve", "ile", "bay", "bayan", "merhum", "şehit",
     "teklif", "karar", "konusu", "tarafından", "hakkında", "adına", "vatandaş", "vatandaşımız", "muhtarı",
     "muhtar", "sahibi", "maliki", "karşılık", "gemi", "değişik", "kurum", "borçlanma", "türkiye", "cumhuriyeti",
-    "merkezi", "mahalle", "sorumlusu", "oturumunda", "siciline", "göre", "dağılımı",
+    "merkezi", "mahalle", "sorumlusu", "mülkiyeti", "mahsuben", "şefi", "sporcusu", "yardımcısı", "temsilcisi", "antrenörü", "hakemi", "oturumunda", "siciline", "göre", "dağılımı",
 }
 # "Vekilliğine", "Üyeliklerine" gibi makam ekli sözcükler ad değildir
 _MAKAM_EKI = re.compile(r"(?:l[iıuü][kğ](?:[iıuü]ne|[eı]|lerine|larına)|lerine|larına|lerinden|larından)$")
 # Komisyon raporunun altındaki üye listesi: "Türel AĞYOL (Kom.Bşk.), ... K A R A R :"
 _KOMISYON_LISTESI = re.compile(r"(?s)KOM[İI]SYONU(?:\s+RAPORU)?\s*:\s*(?=[^:]{0,600}\((?:Kom|Üye|Rpr|İzinli))[^:]{0,600}?(?=K\s?A\s?R\s?A\s?R\s*:)")
 # Rapor imzasındaki "(Üye)", "(Kom.Bşk.)" gibi görev notlu adlar
-_GOREV_NOTU = re.compile(r"[^,()]{0,40}\((?:Kom\.?\s?Bşk|Üye|Rpr|Raportör|Başkan|İzinli)[^)]*\)")
+_GOREV_NOTU = re.compile(r"[^,()]{0,40}\((?:Kom\.?\s?Bşk|Üye|Rpr|Raportör|Başkan|İzinli|[^()]{0,30}Müdür)[^)]*\)")
 
 
 def _kisi_bolumu(metin: str) -> str:
@@ -244,12 +244,21 @@ def _kisi_bolumu(metin: str) -> str:
     bas = re.search(r"(?is)(?:iştirak|katılım)\w*\s+ile\s+toplandı\.?", m[:8000])
     if bas:
         m = m[bas.end():]
+    else:
+        # eski biçim (2011 dolayı): "teşkil eden zevat Meclis 1'nci Başkan Vekili X'in Başkanlığında;
+        # Üyelerden, A.ÇABUK - Fuat KİNSİZ - ... Ö N E R İ :"
+        m = re.sub(r"(?is)(?:teşkil eden zevat\s*)?(?:meclis\s+\d\S*\s+başkan\s+vekili|belediye\s+başkanı)[^;]{0,120}?"
+                   r"başkanlığında\s*;?\s*üyelerden.{0,3000}?"
+                   r"(?=Ö\s?N\s?E\s?R\s?İ|T\s?E\s?K\s?L\s?İ\s?F|K\s?A\s?R\s?A\s?R\s*:)", " ", m, count=1)
+    # sayfa başlarında tekrarlanan "Belediye meclisini teşkil eden zevat -Sayfa iki-"
+    m = re.sub(r"(?is)teşkil eden zevat\s*-?\s*sayfa\s*-?\s*\S+\s*-?", " ", m)
     son = None
     for son in re.finditer(r"(?:[Kk]ararla[şŞ]t[ıI]r[ıI]l|KARARLAŞTIRIL|[Kk]arar veril|[Kk]arar alın)\w*\.?", m):
         pass
     if son is not None:
         m = m[:son.end()]
     m = _KOMISYON_LISTESI.sub(" ", m)
+    m = re.sub(r"\b(Dr|Av|Sn|Prof|Doç|Müh)\.(?=\S)", r"\1. ", m)  # "Dr.Şadi" → "Dr. Şadi"
     return _GOREV_NOTU.sub(" ", m)
 
 
@@ -275,7 +284,8 @@ def kisi_adlari(metin: str) -> list[str]:
     for s in re.finditer(rf"(?<![{_KUCUK}{_BUYUK}])([{_BUYUK}]{{2,}}(?:[ -][{_BUYUK}]{{3,}})?)(?![{_KUCUK}{_BUYUK}])", m):
         soyad = s.group(1)
         parca = re.split(r"[ -]", soyad)
-        if any(p in _SOYAD_DEGIL for p in parca) or not re.search(r"[AEIİOÖUÜ]", parca[0]):
+        if (any(p in _SOYAD_DEGIL for p in parca) or not re.search(r"[AEIİOÖUÜ]", parca[0])
+                or re.fullmatch(r"[IVX]+", parca[0])):  # "YAYLA II" gibi Roma rakamları
             continue
         onceki = m[max(0, s.start() - 60):s.start()]
         if not onceki.endswith((" ", "\n")):
@@ -283,7 +293,7 @@ def kisi_adlari(metin: str) -> list[str]:
         kelimeler = onceki.replace(",", ", ").split()
         ad: list[str] = []
         for w in reversed(kelimeler[-2:]):
-            w2 = w.lstrip("(\"“")
+            w2 = re.sub(r"^\d+\s*[-.)]\s*", "", w.lstrip("(\"“"))  # "1-Derviş" → "Derviş"
             if w2.endswith((",", ";", ":", ".")) or not _ad_mi(w2):
                 break
             ad.insert(0, w2)
