@@ -40,6 +40,9 @@ class Adaptor(ABC):
     # belge_metni(veri) -> str: özel OCR ayarı gereken kaynaklar (ör. Avcılar).
     belge_getir: Callable[[str], bytes] | None = None
     belge_metni: Callable[[bytes], str] | None = None
+    # tarih_duzelt(karar) -> None: metni okunmuş kararın tarihini kaynağa özgü kuralla düzeltir;
+    # topla.eslestir havuzdaki eski kararlar için de çağırır (ör. Büyükçekmece PDF başlık kutusu).
+    tarih_duzelt: Callable[[Karar], None] | None = None
 
     def hazirla(self, karar: Karar) -> None:
         """Havuzda olmayan bir karar indirilmeden hemen önce çağrılır.

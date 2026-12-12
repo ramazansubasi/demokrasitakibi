@@ -49,6 +49,8 @@ jobs:
           key: havuz-${{ github.run_id }}
       # tohum/ kararları gece toplamasını beklemeden sitede görünsün (havuz önbelleğine burada yazılmaz)
       - run: python -m demokrasitakibi ice-aktar
+      # Eşleştirme/tarih kuralları değiştiyse havuzdaki kararlar gece toplamasını beklemeden düzelsin
+      - run: python -m demokrasitakibi eslestir --gerekirse
       - run: python -m demokrasitakibi site --cikti site
       - uses: actions/configure-pages@v5
         with:
