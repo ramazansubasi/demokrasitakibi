@@ -26,7 +26,7 @@ a{color:var(--lnk)}
 .hero{background:var(--cob);color:#fff;padding:calc(env(safe-area-inset-top,0px) + 20px) 0 28px}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px;color:#cfd8ff}
 .top b{color:#fff;font-size:15px}
-.marka{display:inline-flex;align-items:center;gap:9px}.marka img{width:28px;height:28px;flex:none}
+.marka{display:inline-flex;align-items:center;gap:9px;color:inherit;text-decoration:none;border-radius:6px}.marka:hover b{text-decoration:underline}.marka:focus-visible{outline:2px solid #fff;outline-offset:3px}.marka img{width:28px;height:28px;flex:none}
 .pick{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .pick label{color:#cfd8ff}
 .pick label:not(:first-child){margin-left:6px}
@@ -128,8 +128,8 @@ summary{cursor:pointer;color:var(--lnk);font-weight:600}
 </head>
 <body>
 <section class="hero" id="hero"><div class="in">
-  <div class="top"><span class="marka"><img src="logo.svg" alt="" width="28" height="28"><span><b>Demokrasi Takibi</b> · İstanbul</span></span>
-    <div class="pick"><label for="ilc">İlçe</label><select id="ilc"></select><label for="sel">Mahalle</label><select id="sel"></select></div></div>
+  <div class="top"><a class="marka" id="ana" href="./" title="Ana ekrana dön"><img src="logo.svg" alt="" width="28" height="28"><b>Demokrasi Takibi</b></a>
+    <div class="pick"><label for="il">İl</label><select id="il"><option value="istanbul">İstanbul</option></select><label for="ilc">İlçe</label><select id="ilc"></select><label for="sel">Mahalle</label><select id="sel"></select></div></div>
   <p class="ilce" id="ilce"></p>
   <h1 id="ad">Mahallem</h1>
   <div class="kpis" id="kpis"></div>
@@ -444,6 +444,15 @@ $('sel').onchange=e=>go($('ilc').value+(e.target.value?'/'+e.target.value:''));
 $('strip').onclick=e=>{const b=e.target.closest('[data-y]');if(b){const y=+b.dataset.y;st.year=st.year===y?null:y;st.lim=10;render()}};
 $('keys').onclick=e=>{const b=e.target.closest('[data-k]');if(b){const k=b.dataset.k;st.kat=st.kat===k?null:k;st.lim=10;render()}};
 addEventListener('hashchange',route);
+// Logo: bütün seçimleri (il/ilçe/mahalle, yıl, konu, hatırlanan mahalle, adres) sıfırlayıp ana ekrana döner
+$('ana').onclick=e=>{
+  if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;
+  e.preventDefault();
+  try{localStorage.removeItem('mahallem')}catch(err){}
+  $('il').value='istanbul';
+  if(location.hash)history.pushState(null,'',location.pathname+location.search);
+  scrollTo(0,0);if(IDX)route();
+};
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{if(IDX)side();if(cur)render()});
 fetch('veri/index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{IDX=j;fillIlce();fillMah('');$('guncel').textContent='Son güncelleme: '+new Date(IDX.guncellendi).toLocaleString('tr-TR')+'.';route()})
  .catch(()=>{$('lede').textContent='Veri yüklenemedi. Site henüz ilk kez yayınlanıyor olabilir; biraz sonra tekrar dene.'});
