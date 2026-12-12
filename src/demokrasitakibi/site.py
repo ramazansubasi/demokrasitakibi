@@ -165,14 +165,18 @@ def _kaynak_sayfa(b: dict) -> str | None:
     return b.get("site") or None
 
 
-def _kapsam_yaz(kdir: Path, ks: list[dict]) -> dict:
-    """Bir kapsamın (İstanbul ya da ilçe) kararlarını yıl yıl, metinsiz dosyalara yazar."""
+def _kapsam_yaz(kdir: Path, ks: list[dict], ilce_kodlari) -> dict:
+    """Bir kapsamın (İstanbul ya da ilçe) kararlarını yıl yıl, metinsiz dosyalara yazar.
+
+    ``yillar_il``: yalnız il (büyükşehir) meclisi kararlarının yıllık sayıları; sitedeki
+    "İl / İlçe meclisi" süzgeci ilçe sayısını ``yillar - yillar_il`` diye bulur."""
     yillar = _yillar(ks)
     for y in yillar:
         parca = [r for r in ks if ((r["tarih"] or "")[:4] or "tarihsiz") == y]
         parca.sort(key=lambda r: (r["tarih"] or "", r["id"]), reverse=True)
         _yaz(kdir / f"{y}.json", [_hafif(r) for r in parca])
-    return {"sayi": len(ks), "ozetli": sum(1 for r in ks if r["halk_ozeti"]), "yillar": yillar}
+    return {"sayi": len(ks), "ozetli": sum(1 for r in ks if r["halk_ozeti"]), "yillar": yillar,
+            "yillar_il": _yillar([r for r in ks if r["belediye"] not in ilce_kodlari])}
 
 
 def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
@@ -224,7 +228,7 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
             if ks:
                 _yaz(mdir / slug(b["ilce"]) / f"{slug(m)}.json", [_hafif(r) for r in ks])
         iks = list(ilce_kararlari[kod].values())
-        kapsam = _kapsam_yaz(cikti / "kapsam" / slug(b["ilce"]), iks)
+        kapsam = _kapsam_yaz(cikti / "kapsam" / slug(b["ilce"]), iks, ilceler)
         index_ilceler.append({"kod": kod, "ad": b["ilce"], "slug": slug(b["ilce"]), "belediye_ad": b["ad"],
                               "durum": b.get("durum"), "kaynak": _kaynak_sayfa(b),
                               "ilce_geneli": sum(1 for r in iks if r.get("ilce_geneli")),
@@ -243,7 +247,7 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
         "guncellendi": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "toplam_karar": toplam,
         "mahalleli_karar": len(tum),
-        "istanbul": _kapsam_yaz(cikti / "kapsam" / "istanbul", list(hepsi.values())),
+        "istanbul": _kapsam_yaz(cikti / "kapsam" / "istanbul", list(hepsi.values()), ilceler),
         "ilceler": index_ilceler,
         "konular": dict(konular.most_common()),
         "konular_tum": dict(konular_tum.most_common()),
