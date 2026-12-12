@@ -124,8 +124,9 @@ class AnthropicSaglayici:
         sistem = sistem + "\n\nYalnızca şu JSON şemasına uyan tek bir JSON nesnesi döndür:\n" + json.dumps(
             sema, ensure_ascii=False)
         d = _post_json(self.adres.rstrip("/") + "/v1/messages",
-                       {"model": self.model, "max_tokens": 1024, "temperature": 0, "system": sistem,
-                        "messages": [{"role": "user", "content": istem}]},
+                       # Güncel modeller temperature kabul etmiyor (400); düşünme payı düşük tutulur
+                       {"model": self.model, "max_tokens": 4096, "output_config": {"effort": "low"},
+                        "system": sistem, "messages": [{"role": "user", "content": istem}]},
                        {"x-api-key": self.anahtar, "anthropic-version": "2023-06-01"})
         try:
             return dusunceyi_at("".join(b.get("text", "") for b in d["content"] if b.get("type") == "text"))

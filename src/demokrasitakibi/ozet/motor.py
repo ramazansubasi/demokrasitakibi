@@ -51,9 +51,17 @@ class OzetSonucu:
 
 
 class HalkOzetiMotoru:
-    def __init__(self, saglayici: Saglayici, en_fazla_deneme: int = 2):
+    def __init__(self, saglayici: Saglayici, en_fazla_deneme: int = 2, hazir: bool = False):
+        """hazir=True: önceden yazılmış özetler (tohum/halk-ozeti) içe aktarılıyor.
+
+        Bu özetler yazıldıkları anda denetlenmiştir; kurallar sonradan sıkılaştığında
+        sitedeki metin kendiliğinden değişmesin diye kısaltılmaz, dolgu cümlesi atılmaz
+        ve yalnızca uydurma sayı ya da bozuk yanıt gibi ağır sorunlarda reddedilir.
+        Yeni kurallara uymayanlar "uyarili" kaydedilir.
+        """
         self.saglayici = saglayici
         self.en_fazla_deneme = en_fazla_deneme
+        self.hazir = hazir
 
     # -- yardımcılar -------------------------------------------------------
     @staticmethod
@@ -97,23 +105,49 @@ class HalkOzetiMotoru:
                     uyari.append(f"metinde bulunmayan mahalle atlandı: {ad}")
         return sorted(set(kabul)), {kod: sorted(v) for kod, v in sorted(ilce_kabul.items())}, uyari
 
-    def _denetle(self, d: dict, kaynak: str) -> tuple[list[str], list[str]]:
+    def _denetle(self, d: dict, kaynak: str, bilinen: list[str] | None = None) -> tuple[list[str], list[str]]:
         """(ağır sorunlar, hafif sorunlar). Ağır sorun varsa özet kaydedilmez."""
         agir, hafif = [], []
         ozet = d.get("ozet")
         if not isinstance(ozet, str) or not ozet.strip():
             return ["özet boş"], []
+        resmi_disi = denetim.resmi_olmayan_mahalleler(ozet, bilinen or [])
+        if resmi_disi:
+            hafif.append("resmî mahalle listesinde olmayan ad mahalle gibi yazılmış: " + ", ".join(resmi_disi)
+                         + " (listedeki resmî adı kullan; metin vermiyorsa \"tapuda '...' olarak geçen bölge\" de)")
         if denetim.json_artigi(ozet):
             agir.append("özet metninin içine JSON alanları karışmış; yalnızca özet cümlelerini yaz")
         n = len(denetim.cumleler(ozet))
         if n > 4:
             agir.append(f"özet {n} cümle; en fazla 3 cümle yaz")
-        elif n != 2 and n != 3:
-            hafif.append(f"özet {n} cümle; 2 ya da 3 cümle yaz")
+        elif n > 2:
+            hafif.append(f"özet {n} cümle; tek cümle esas, en fazla 2 cümle yaz")
+        sinir = denetim.ozet_siniri(kaynak)
+        if len(ozet) > sinir:
+            hafif.append(f"özet {len(ozet)} karakter; en fazla {sinir} karakter yaz, "
+                         "yalnızca nerede ne değiştiğini söyle")
+        eksik_kisi = denetim.eksik_kisi_adlari(ozet, kaynak)
+        if eksik_kisi:
+            hafif.append("karar metninde adı geçen kişiler özette yok: " + ", ".join(eksik_kisi)
+                         + " (bu kişileri ad ve soyadıyla özete yaz)")
+        if denetim.bos_sonuc(ozet):
+            hafif.append("özet yalnızca 'onaylandı' diyor; ne değiştiğini (hizmet, fiyat, kimler, şart) yaz, "
+                         "ayrıntı metinde yoksa 'karar ekinde, metinde yazmıyor' de")
+        mevzuat = denetim.mevzuat_atiflari(ozet)
+        if mevzuat:
+            hafif.append("kanun ya da madde atfı: " + ", ".join(mevzuat) + " (mevzuat yazma)")
+        dolgu = denetim.dolgu_cumleleri(ozet)
+        if dolgu:
+            hafif.append("metinde yazmayan amaç ya da fayda yorumu (dolgu): " + " | ".join(dolgu)
+                         + " (bu cümleyi çıkar; yalnızca metindeki somut bilgiyi yaz)")
         uydurma = denetim.uydurma_sayilar(ozet, kaynak)
         if uydurma:
             agir.append("metinde olmayan sayılar: " + ", ".join(uydurma)
                         + " (sayıları metindekiyle birebir aynı ver)")
+        yabanci = denetim.metinde_olmayan_adlar(ozet, kaynak)
+        if yabanci:
+            (hafif if self.hazir else agir).append("karar metninde geçmeyen adlar: " + ", ".join(yabanci)
+                        + " (yalnızca metindeki adları kullan)")
         muglak = denetim.muglak_ifadeler(ozet)
         if muglak:
             hafif.append("muğlak ya da resmî ifadeler: " + ", ".join(muglak)
@@ -151,7 +185,7 @@ class HalkOzetiMotoru:
             except (ValueError, json.JSONDecodeError) as e:
                 agir, hafif, d = [f"yanıt geçerli JSON değil ({e})"], [], {}
             else:
-                agir, hafif = self._denetle(d, kaynak + "\n" + kunye)
+                agir, hafif = self._denetle(d, kaynak + "\n" + kunye, bilinen)
             mah, ilce_mah, mah_uyari = self._mahalleleri_dogrula(k, bel, d.get("mahalleler", []))
             son = OzetSonucu(
                 durum="reddedildi" if agir else ("uyarili" if hafif or mah_uyari else "tamam"),
@@ -169,6 +203,20 @@ class HalkOzetiMotoru:
             duzeltme = agir + hafif
             log.info("%s: özet yeniden isteniyor (%s)", k.id, "; ".join(duzeltme))
         assert son is not None
+        # Yeniden istemeye rağmen kalan dolgu cümleleri kayda geçmeden atılır (hazır özet olduğu gibi kalır)
+        if not self.hazir and son.ozet and denetim.dolgu_cumleleri(son.ozet):
+            son.ozet = denetim.dolguyu_at(son.ozet)
+            son.uyarilar.append("dolgu cümlesi özetten çıkarıldı")
+        # Uzunluk sınırı yeniden istemeye rağmen aşıldıysa baştaki cümleler tutulur
+        sinir = denetim.ozet_siniri(kaynak)
+        if not self.hazir and son.ozet and (len(denetim.cumleler(son.ozet)) > 2 or len(son.ozet) > sinir):
+            kisa = denetim.kisalt(son.ozet, en_uzun=sinir)
+            # kısaltma özetteki kişi adlarını düşürecekse özet olduğu gibi kalır
+            if len(denetim.eksik_kisi_adlari(kisa, kaynak)) > len(denetim.eksik_kisi_adlari(son.ozet, kaynak)):
+                son.uyarilar.append("kişi adları düşmesin diye özet kısaltılmadı")
+            else:
+                son.ozet = kisa
+                son.uyarilar.append("özet sınıra göre kısaltıldı")
         if son.durum == "uyarili" and any(u.startswith("muğlak") for u in son.uyarilar):
             son.belirsiz = True
         return son

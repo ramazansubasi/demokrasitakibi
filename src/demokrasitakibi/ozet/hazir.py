@@ -54,7 +54,7 @@ def _oku(yol: Path) -> dict:
 def ozet_dosyasi_uygula(depo: Depo, yol: str | Path) -> dict[str, int]:
     veri = _oku(Path(yol))
     saglayici = HazirSaglayici(veri.get("saglayici", "hazir"), veri.get("model", ""))
-    motor = HalkOzetiMotoru(saglayici, en_fazla_deneme=1)
+    motor = HalkOzetiMotoru(saglayici, en_fazla_deneme=1, hazir=True)
     sayac = {"yeni": 0, "ayni": 0, "karar_yok": 0, "reddedildi": 0}
     for r in veri.get("kararlar", []):
         k = depo.getir(r["id"])
