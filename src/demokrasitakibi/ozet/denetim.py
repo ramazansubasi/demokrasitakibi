@@ -213,7 +213,7 @@ _SOYAD_DEGIL = {
     "OKULU", "OSB", "SGK", "KDV", "TOKİ", "AVM", "TMMOB", "TOPLAMI", "TOPLAM", "GENEL", "ÖZEL", "BÜTÇE",
     "GİDER", "GELİR", "TABLO", "TABLOSU", "LİSTE", "LİSTESİ", "GÖRÜLDÜ", "AYEDAŞ", "İSKİ", "İGDAŞ", "TEİAŞ",
     "TCDD", "PTT", "AFAD", "SİTESİ", "VE", "İLE", "DE", "DA", "ADI", "AÇIKLAMA", "SIRA", "KODU", "TEKMER",
-    "OYBİRLİĞİYLE", "OYÇOKLUĞUYLA", "KARARLAŞTIRILMIŞTIR", "GİSBİR", "TUGS", "RAPORU",
+    "OYBİRLİĞİYLE", "OYÇOKLUĞUYLA", "AŞ", "AK", "CHP", "MHP", "İYİ", "PARTİ", "TEDAŞ", "DEM", "HDP", "KARARLAŞTIRILMIŞTIR", "GİSBİR", "TUGS", "RAPORU",
 }
 # Adın yerinde durabilecek ama ad olmayan sözcükler
 _AD_DEGIL = {
