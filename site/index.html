@@ -273,7 +273,9 @@ async function render(){
     if(st.kat&&!(st.kat in say))say[st.kat]=0;
     const used=Object.keys(say).sort((a,b)=>say[b]-say[a]||a.localeCompare(b,'tr'));
     $('khy').textContent=st.year?` · ${st.year}`:'';
-    $('keys').innerHTML=used.map(k=>`<button type="button" data-k="${esc(k)}" class="${st.kat===k?'on':st.kat?'dim':''}" aria-pressed="${st.kat===k}" title="${esc(k)} konusundaki kararları listele"><i style="background:${CAT[k]||CAT['Diğer']}"></i>${esc(k)}<small>(${say[k].toLocaleString('tr-TR')})</small></button>`).join('');
+    // Yüzde: konunun bu görünümdeki (yıl/ilçe/mahalle seçimine göre) bütün kararlar içindeki payı
+    const ktop=Object.values(say).reduce((a,b)=>a+b,0),pay=n=>{if(!ktop||!n)return '%0';const p=n/ktop*100;return p<1?'%<1':'%'+Math.round(p)};
+    $('keys').innerHTML=used.map(k=>`<button type="button" data-k="${esc(k)}" class="${st.kat===k?'on':st.kat?'dim':''}" aria-pressed="${st.kat===k}" title="${esc(k)} konusundaki kararları listele"><i style="background:${CAT[k]||CAT['Diğer']}"></i>${esc(k)}<small>(${say[k].toLocaleString('tr-TR')} · ${pay(say[k])})</small></button>`).join('');
   }
   const kim=c.kind==='mahalle'?`${ilce} Belediyesi ve İBB meclislerinin ${name} Mahallesi'ni adıyla anan`:c.kind==='ilce'?`${c.i.belediye_ad} meclisinin ve İBB meclisinin ${ilce} mahallelerini anan`:`İstanbul'daki ilçe belediyeleri ve İBB meclislerinin`;
   const bos=c.kind==='mahalle'?`${name} Mahallesi'ni adıyla anan bir karar henüz havuzda yok. Toplanan belediyeler arttıkça bu sayfa dolacak.`:c.kind==='ilce'?`${ilce} için henüz karar toplanmadı. Toplanan belediyeler arttıkça bu sayfa dolacak.`:'Havuzda henüz karar yok.';
