@@ -421,3 +421,68 @@ def test_istem_kisi_adi_kurali():
     # API örnekleri de güncel kurallara uyar: kısa, oybirliği yok
     for _, ozet, _ in api.ORNEKLER:
         assert len(denetim.cumleler(ozet)) <= 2 and "oybirliğiyle" not in ozet
+
+
+# --- gerçek Tuzla kararlarında katılımcı / kararda adı geçen ayrımı -----------
+
+def _tuzla_tohumu():
+    import gzip
+    from pathlib import Path
+    yol = Path(__file__).resolve().parent.parent / "tohum" / "istanbul-tuzla.json.gz"
+    with gzip.open(yol, "rt", encoding="utf-8") as f:
+        return {(k["tarih"], str(k["karar_no"])): k for k in json.load(f)}
+
+
+def _katilimcilar(metin):
+    """Kararın başındaki "... iştiraki ile toplandı" listesindeki soyadları."""
+    import re
+    bas = re.search(r"(?is)(?:iştirak|katılım)\w*\s+ile\s+toplandı", metin)
+    return re.findall(r"[A-ZÇĞİÖŞÜ][a-zçğıöşü]+ ([A-ZÇĞİÖŞÜ]{2,})", metin[:bas.end()])
+
+
+def test_gercek_kararlar_katilimcilar_kararda_adi_gecenlerle_karismaz():
+    kararlar = _tuzla_tohumu()
+    # 2026/147: 34 üye toplantıya katıldı; yalnızca komisyona seçilen 5 üye ve tedbiri uzatılan üye kararda geçiyor
+    k = kararlar[("2026-11-05", "147")]
+    assert len(_katilimcilar(k["metin"])) >= 30
+    assert denetim.kisi_adlari(k["metin"]) == ["Hasan Özdemir", "İbrahim Nazmi İş", "Mustafa Gedikoğlu",
+                                               "Erdal Yasin Tüysüz", "Ekin Gökmen", "Musa Avyüzen"]
+    # 2026/153: başkan hem toplantının başkanı hem imzacı; kararda yetki verilen kişi olarak geçtiği için yazılır,
+    # katılımcı listesindeki 34 üyenin hiçbiri yazılmaz
+    assert denetim.kisi_adlari(kararlar[("2026-11-05", "153")]["metin"]) == ["Eren Ali Bingöl"]
+    # 2025/24: genel kurula seçilen iki üye ve yetki verilen başkan
+    assert denetim.kisi_adlari(kararlar[("2025-02-03", "24")]["metin"]) == [
+        "Eren Ali Bingöl", "Filiz Akyol Akar", "Gökhan Can"]
+    # 2025/38: teklifi veren üye
+    assert denetim.kisi_adlari(kararlar[("2025-02-06", "38")]["metin"]) == ["Eyüp Sunar"]
+    # kararda kimse adıyla geçmiyorsa katılımcılar, komisyon raporu imzaları ve imza bloğu hiç alınmaz
+    for anahtar in [("2025-01-09", "12"), ("2023-12-07", "143"), ("2023-09-07", "99")]:
+        assert denetim.kisi_adlari(kararlar[anahtar]["metin"]) == []
+
+
+def test_gercek_kararlarda_her_ad_kararin_govdesinde_gecer():
+    """Bulunan her kişi, katılımcı listesi ve imzalar atıldıktan sonra kalan metinde adıyla geçmeli."""
+    import re
+
+    def buyuk(s):
+        return s.replace("i", "İ").replace("ı", "I").upper()
+
+    sayi = 0
+    for k in _tuzla_tohumu().values():
+        govde = denetim._kisi_bolumu(k.get("metin") or "")
+        for ad in denetim.kisi_adlari(k.get("metin") or ""):
+            p = ad.split()
+            assert ad in govde or re.search(re.escape(p[0]) + r"\s+(?:\S+\s+){0,2}" + re.escape(buyuk(p[-1])), govde), \
+                (k["karar_no"], ad)
+            sayi += 1
+    assert sayi > 300
+
+
+def test_istem_kararda_adi_gecenleri_listeler():
+    k = Karar(belediye="istanbul-tuzla", kaynak_id="t147", karar_no=147, metin=SECIM_METNI)
+    iste = istem.kullanici_istemi(k, SECIM_METNI, "Tuzla Belediyesi", [], [])
+    satir = next(x for x in iste.splitlines() if x.startswith("Kararda adı geçen kişiler"))
+    assert "Mustafa Gedikoğlu" in satir and "Hasan Özdemir" in satir
+    # toplantıya katılan ama kararda geçmeyen üyeler ve imzacılar listede yok
+    for ad in ("Gökhan Can", "Özcan Türk", "Adem Uçar", "Abdurrahman İsenç", "Arzu Yelken", "Eren Ali Bingöl"):
+        assert ad not in satir
