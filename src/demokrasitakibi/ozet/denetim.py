@@ -95,12 +95,14 @@ def resmi_olmayan_mahalleler(ozet: str, bilinen: list[str]) -> list[str]:
     """Özette "X Mahallesi" diye geçen ama ilçenin resmî mahalle listesinde olmayan adlar (ör. tapudaki "Merkez")."""
     if not bilinen:
         return []
-    resmi = {kucuk(b) for b in bilinen}
-    bulunan = re.findall(r"([A-ZÇĞİÖŞÜ][\wçğıöşü]*(?: [A-ZÇĞİÖŞÜ][\wçğıöşü]*)?) Mah(?:allesi|\.)", ozet)
+    def bosluksuz(x: str) -> str:  # "50. Yıl" ile "50.Yıl" aynı ad
+        return re.sub(r"\.\s*", ".", kucuk(x))
+    resmi = {bosluksuz(b) for b in bilinen}
+    bulunan = re.findall(r"((?:\d+\.\s?)?[A-ZÇĞİÖŞÜ][\wçğıöşü]*(?: [A-ZÇĞİÖŞÜ][\wçğıöşü]*)?) Mah(?:allesi|\.)", ozet)
     sonuc = []
     for ad in bulunan:
         son = ad.split()[-1]
-        if kucuk(ad) not in resmi and kucuk(son) not in resmi:
+        if bosluksuz(ad) not in resmi and bosluksuz(son) not in resmi:
             sonuc.append(ad)
     return sonuc
 
@@ -252,12 +254,18 @@ def _kisi_bolumu(metin: str) -> str:
                    r"(?=Ö\s?N\s?E\s?R\s?İ|T\s?E\s?K\s?L\s?İ\s?F|K\s?A\s?R\s?A\s?R\s*:)", " ", m, count=1)
     # sayfa başlarında tekrarlanan "Belediye meclisini teşkil eden zevat -Sayfa iki-"
     m = re.sub(r"(?is)teşkil eden zevat\s*-?\s*sayfa\s*-?\s*\S+\s*-?", " ", m)
+    # Sultangazi biçimi: kararın altında "KARARDA HAZIR BULUNANLAR: (Yoklama Listesi) ..." ve imzalar
+    hazir = re.search(r"KARARDA\s+HAZIR\s+BULUNANLAR", m)
+    if hazir:
+        m = m[:hazir.start()]
     son = None
     for son in re.finditer(r"(?:[Kk]ararla[şŞ]t[ıI]r[ıI]l|KARARLAŞTIRIL|[Kk]arar veril|[Kk]arar alın)\w*\.?", m):
         pass
     if son is not None:
         m = m[:son.end()]
     m = _KOMISYON_LISTESI.sub(" ", m)
+    # "Bu konuda Yazı İşleri Müdür Vk. Ad SOYAD'ın hazırladığı rapor okundu": raporu yazan memur kararın konusu değil
+    m = re.sub(r"(?is)\bbu\s+konuda[^:]{0,160}?hazırladığı\s+rapor\s+okundu\.?", " ", m)
     m = re.sub(r"\b(Dr|Av|Sn|Prof|Doç|Müh)\.(?=\S)", r"\1. ", m)  # "Dr.Şadi" → "Dr. Şadi"
     return _GOREV_NOTU.sub(" ", m)
 
