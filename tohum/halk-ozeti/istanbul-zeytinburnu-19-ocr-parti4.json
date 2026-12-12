@@ -1,0 +1,2609 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-zeytinburnu:77aba740f54a",
+   "ozet": "Kazlıçeşme Mahallesi 3339 ada 21 parselin, bölge yapılaşma değerlerini aşmayan yenileme tadilat avan projesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Kazlıçeşme"
+    }
+   ],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-zeytinburnu:e7738f3fd5b7",
+   "ozet": "Beştelsiz Mahallesi 2334 ada 200 parsel, okul alanını büyütmek için temel eğitim alanına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:f7260762f45b",
+   "ozet": "Merkezefendi Cami dış avlusunun mevcut durumu, 2933 ve 2934 adalardaki parsellerin bir kısmını kapsayacak şekilde imar planına işlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:356b769643eb",
+   "ozet": "Seyitnizam Mahallesi 3304 ada 42 parselde Hayat Sağlık ve Sosyal Hizmetler Vakfı'nın yaptırdığı öğrenci yurdunun çevre düzenlemesini belediye yapacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Seyitnizam"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:24b27fbf586e",
+   "ozet": "Belediye 2019'da ilçedeki kamu kurumlarının binalarında yapım, bakım, onarım ve çevre düzenlemesi yapacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:2e183366eb94",
+   "ozet": "Kazlıçeşme Mahallesi 3339 ada 20 parsel, mağduriyeti gidermek için kısmen konut-ticaret, kısmen cami, kısmen yol alanı olarak planlandı.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Kazlıçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:9ae70d753083",
+   "ozet": "19 mühendis, 3 mimar, 5 ekonomist ve 3 avukat dahil 36 sözleşmeli personelin sözleşmesi 2019 için yenilendi; ayrıca 4 mühendis daha sözleşmeli alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:cc17101ce9ef",
+   "ozet": "Merkezefendi 2933 ada 9 parselde belediyeye ait 732 m²'lik alanın takası ve 3269-3273 adalardaki kentsel dönüşüm projesi için TOKİ ile protokol yetkisi belediye başkanı ve encümene verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:6e678a4a4879",
+   "ozet": "18.Yüzyıl Sahn-ı Seman'dan Darülfünun'a Osmanlı'da İlim ve Fikir Dünyası kitabı kurumlara ücretsiz verilecek, perakende fiyatı 60,00 TL olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:11342af1c208",
+   "ozet": "İmar ve Şehircilik Müdürlüğü'nün 2019 tesisat ücretleri tarifesi kabul edildi; tutarlar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:660518c8dd70",
+   "ozet": "Gizli oylamada 21 oy alan Cemal Merdan iki yıl için meclis 1. başkan vekili seçildi; rakibi Şemsettin Loklar 13 oy aldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:e768bb9aacc6",
+   "ozet": "Gizli oylamada 24 oy alan Fatih Aydoğan iki yıl için meclis 2. başkan vekili seçildi; rakibi Selamettin Yeniyol 13 oy aldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:c9d65095dff0",
+   "ozet": "İki yıl için divan kâtipliğine Serdar Duran ve Bilal Akgül, yedek üyeliklere Hakan Güler ve Halis Özgenç seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:6ce5be8283ea",
+   "ozet": "Gizli oylamada 24'er oy alan Abdulhakim Kaya, Ridvan Çakar ve Sami Yapar bir yıl için encümen üyeliğine seçildi; Mustafa Güreler, Eyüp Cankurtaran ve Cemal Aydar 13'er oy aldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-zeytinburnu:d55ab9f8a617",
+   "ozet": "Meclisin ihtisas komisyonlarına üyeler bir yıl için seçildi; üye listesi metindeki tabloda (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:90084dd42e0d",
+   "ozet": "Marmara Belediyeler Birliği'ne asil üye olarak Muhammet Kaynar, yedek üye olarak Mahmut Şengül seçildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a7aa3bac80c2",
+   "ozet": "Türk Dünyası Belediyeler Birliği'ne asil üye olarak Reşide Yüksel, yedek üye olarak Hakan Güler seçildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:d6facd5edf99",
+   "ozet": "Tarihi Kentler Birliği'ne asil üye olarak Yücel Elibol, yedek üye olarak Serdar Duran seçildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:cf65090cc04f",
+   "ozet": "Nisan 2019'dan itibaren tüm meclis toplantıları sesli ve görüntülü olarak kaydedilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:d63a9bee76ca",
+   "ozet": "Yol, bordür ve kaldırım tamiri ile park ve peyzaj düzenleme işleri için 24 ay süreli ihaleye çıkılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:c366d62fd594",
+   "ozet": "Avrupa Ümit, Genç ve U-21 Karate Şampiyonası'nda 67 kiloda şampiyon olan Cengiz Deniz Spor Kulübü sporcusu Muratcan Deniz'e 30.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:92844fdf2212",
+   "ozet": "Türkiye Yıldızlar Ferdi Boks Şampiyonası'nda 60 kiloda üçüncü olan Zeytinburnu Olimpik Spor Boks Kulübü sporcusu Melih Şah Uzun'a 5.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:5d84cb49a40e",
+   "ozet": "Belediyede Kentsel Dönüşüm Müdürlüğü kuruldu ve Kentsel Dönüşüm Müdürü kadrosu açıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:8f991dd88245",
+   "ozet": "Kültür Vadisi 1-2 (120,00 TL), Bir Hayat Bir Hikaye-Hüseyin Su (20,00 TL), İslam Mecmuası 3.Cilt (135,00 TL) ve Vadi-i Hamuşan 4.Cilt (150,00 TL) kitaplarının perakende fiyatları belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:e9da06d1a37b",
+   "ozet": "Belediyenin 2018 yılı kesin hesabı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:98975fc28ca9",
+   "ozet": "Merkezefendi Mahallesi 3230 ada 26 parsel açık otopark alanı olarak planlandı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:1df430e9fd04",
+   "ozet": "Beştelsiz Mahallesi 2058 adada mahkemece iptal edilen plan, adayı bölen yol kaldırılıp eski bina büyüklükleri korunarak yeniden yapıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:9011f3ea5cfa",
+   "ozet": "Maltepe Mahallesi 2956 ada 50 parseldeki özel sağlık tesisinin sahibinin itirazı kabul edildi; ek otopark şartı getiren plan notu iptal edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:46cdb18cd669",
+   "ozet": "Merkezefendi Mahallesi 2987 ada 1 parseldeki Topkapı Kent Müzesi'nin revizyon mimari avan projeleri kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:c011362713fd",
+   "ozet": "Belediye taşınmazlarının devri, satışı ve 3 yıldan uzun kiraya verilmesi yetkisi belediye başkanı ve encümene verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:1c8a6eecafbe",
+   "ozet": "İSKİ'nin itirazı kabul edildi; Maltepe Mahallesi 2956 ada 16-17 parsel ve yolun bulunduğu alan planda taşkın önlemli yapılaşma alanı ve Ayvalı2 atıksu tüneli olarak gösterilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:d1fae20a682c",
+   "ozet": "İlçede işsizliği azaltmak ve iş arayanlarla işverenleri buluşturmak için İstanbul Çalışma ve İş Kurumu İl Müdürlüğü ile protokol yetkisi belediye başkanına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a943d39bed9f",
+   "ozet": "Sümer Mahallesi 2563 ada 4, 5 ve 23 parsellerin plan değişikliği, 5 parsel yolda kalıp kamulaştırma gerekeceği için reddedildi ve İmar ve Şehircilik Müdürlüğü'ne geri gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Sümer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:1e7edf1b4a9e",
+   "ozet": "İSKİ'nin Maltepe Mahallesi 2903 ada 19, 41, 53 parsellerin planına taşkın alanı işlenmesi itirazı, bunun tüm ilçe planlarına işlenmesi daha uygun olduğu için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:deaab4557b60",
+   "ozet": "Yeni kurulan Kentsel Dönüşüm Müdürlüğü'ne İmar ve Şehircilik Müdürlüğü bütçesinden 13.000.000,00 TL aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:9e9f38eca5df",
+   "ozet": "Kentsel Dönüşüm Müdürlüğü kurulduğu için İmar ve Şehircilik Müdürlüğü'nün görev ve çalışma kuralları yeniden düzenlendi; ayrıntılar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:40654012cd26",
+   "ozet": "Yeni kurulan Kentsel Dönüşüm Müdürlüğü'nün görev, yetki ve çalışma kuralları kabul edildi; ayrıntılar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:cc0e49bc072a",
+   "ozet": "Belediye ile Devlet Tiyatroları Genel Müdürlüğü arasında imzalanan işbirliği protokolü onaylandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:51ad319c273c",
+   "ozet": "Tüm mahallelerde çöp toplama, sokak süpürme ve yıkama, konteyner ve cami temizliği için gereken araçların 36 ay süreyle kiralanması için ihaleye çıkılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:b0ddbb2fb5cd",
+   "ozet": "Binek araç ve otobüs kiralama ile memur öğle yemeği hizmetleri 2020'den itibaren 36 ay için ihaleye çıkarılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:154e40736d26",
+   "ozet": "2.Amatör Lig 4. grupta birinci olup 1.Amatör Lig'e yükselen Zeytinburnu Zafer Spor Kulübü A takımı sporcularına toplam 15.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:b44f044d29c2",
+   "ozet": "Erkekler Bölgesel Ligi finalinde üçüncü olup Türkiye 2.Ligi'ne yükselen Irmak Spor Kulübü hentbol takımına toplam 50.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:bbea17d86977",
+   "ozet": "Şehit babası Erdin Korkut'un talebiyle Telsiz Mahallesi 85/8 Sokağı'nın adının Şehit Semih Korkut Sokağı olması için İstanbul Büyükşehir Belediyesi'ne başvurulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Telsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:1a353e800e0e",
+   "ozet": "Belediye şirketi Zeytinburnu Belediyesi Emek Personel A.Ş.'nin genel kurullarında belediyeyi Belediye Başkanı Ömer Arısoy temsil edecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:1a147f123154",
+   "ozet": "Zeyport Zeytinburnu Liman İşletmeleri A.Ş.'nin genel kurul ve yönetim kurulunda belediyeyi Belediye Başkanı Ömer Arısoy temsil edecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:ad0aff664fa7",
+   "ozet": "Boş mühendis ve şehir plancısı kadroları karşılığında 2019'da iki tam zamanlı sözleşmeli personel çalıştırılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:fdf73fdaee6a",
+   "ozet": "Başsavcılık, Milli Eğitim, Müftülük ve Emniyet'e araç verildi; Emniyet'e 11 hizmet aracı ve 5 motosiklet dahil, 2020 yakıt ve bakım giderlerini belediye karşılayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:d5c69c5dc709",
+   "ozet": "İlçedeki ilkokul öğrencilerinin kırtasiye ihtiyacı için Türk Dünyası Belediyeler Birliği ile protokol yetkisi Belediye Başkanı Ömer Arısoy'a verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:238ebaee2766",
+   "ozet": "Ruhsatsız günübirlik kiralanan daire, apart ve pansiyonlar tespit edilince 3 ay faaliyetten men edilecek, tekrarında ceza iki katına çıkacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:faa975b502fc",
+   "ozet": "Belediyenin 2020-2024 stratejik planı kabul edildi; ayrıntılar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:cd7034b4d1e6",
+   "ozet": "Beştelsiz Mahallesi 2321 adada parseller birleştirilirse zemin katı ticaret, üst katları konut olan ticaret-konut alanı yapılabilecek; ticari birimler alışveriş merkezi sayılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:4a7c0ce10d00",
+   "ozet": "Maltepe Mahallesi 2905 ada 18 parselin zemin altı, yağmur suyu ve atık su kolektörü geçişi için İSKİ'ye 25 yıllığına bedelsiz verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:008a2e569e6d",
+   "ozet": "Türkiye ikincisi olan Şehit Kadir Cihan Karagözlü Ortaokulu yıldız erkek futbol takımı ile İstanbul birincisi olan küçük erkek takımına 7.000,00'er TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:715abab5341e",
+   "ozet": "Veliefendi Mahallesi 2381 ada 10 parsel sahibinin açtığı davanın ardından 10 ve 11 parsellerin bina nizamını düzenleyen plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Veliefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:6b2e7ead0488",
+   "ozet": "Beştelsiz Mahallesi 1999 ada 65 parseldeki Zeytinpark'ta trafo yeri verilmesi teklifi yeniden değerlendirilmek üzere geri gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:92c4005937d2",
+   "ozet": "Norm kadroda boş 12 yardımcı hizmet kadrosundan 6'sı teknik personele aktarıldı; bir memur kadrosunun derece ve unvanı değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:8c6e7e4fb688",
+   "ozet": "İlçedeki bilboard gibi açık hava reklam alanları 5 yıl süreyle işletilmek üzere kiraya verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:98151e2e52f8",
+   "ozet": "Sağlık öğrencileri ve AKDEM çalışanlarının eğitim ve araştırma çalışmaları için Biruni Üniversitesi ile protokol yetkisi Belediye Başkanı Ömer Arısoy'a verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:88f0fee63f47",
+   "ozet": "Suriyeli Mülteciler ve Belediyelerin Süreç Yönetimi projesi için Türk Alman Üniversitesi ve Marmara Belediyeler Birliği ile protokol yetkisi Belediye Başkanı Ömer Arısoy'a verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:25115d93642c",
+   "ozet": "Buz pisti kompleksinin ince işleri ve çevre düzenlemesi için Spor Toto Teşkilat Başkanlığı ile yapılan, tesiste Spor Toto reklamlarına yer veren sözleşme onaylandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:40bb5049fc27",
+   "ozet": "Belediyenin 2020 yılı performans programı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:66f07db9ad1f",
+   "ozet": "Belediyenin 515.000.000,00 TL'lik 2020 bütçesini komisyon oy çokluğuyla uygun buldu; meclisin oylama sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:29cfe000c2d5",
+   "ozet": "Gökalp Mahallesi 2768 adadaki 231, 232, 233, 234, 235, 171 ve 196 parsellerin plan değişikliği teklifi geri gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a76af30321ca",
+   "ozet": "Minikler İstanbul Taekwondo Şampiyonası'nda 33 kiloda birinci olan Cihan Spor Kulübü sporcusu Şehrazat Şahpaz'a 3.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:ec77bd25014c",
+   "ozet": "Anadolu Yıldızlar Ligi Taekwondo müsabakalarında 33 kiloda birinci olan Cihan Spor Kulübü sporcusu Muhammed Barbaros Balkı'ya 5.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:8a34d7aeb30c",
+   "ozet": "Okul Sporları Gençler Taekwondo elemelerinde 68 kiloda üçüncü olan Cihan Spor Kulübü sporcusu Rümeysa Çelik'e 2.500,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:c33fb79c4367",
+   "ozet": "Minikler İstanbul Taekwondo Şampiyonası'nda 40 kiloda ikinci olan Cihan Spor Kulübü sporcusu Abdulsamet Öner'e 2.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:770d15e57c37",
+   "ozet": "Büyükler İstanbul Taekwondo Şampiyonası'nda 58 kiloda ikinci olan Cihan Spor Kulübü sporcusu Ertuğrul Pul'a 2.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:06670f80bee6",
+   "ozet": "Okul Sporları Yıldızlar Taekwondo Türkiye Şampiyonası'nda 47 kiloda birinci olan Cihan Spor Kulübü sporcusu Begüm Zeynep Taşkın'a 5.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:85b5db546149",
+   "ozet": "Okul Sporları Yıldızlar Taekwondo elemelerinde 45 kiloda ikinci olan Cihan Spor Kulübü sporcusu Ahmed Muhammed Türker'e 3.500,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:d757a8173598",
+   "ozet": "Seminer, staj ve ortak projeler için Yeni Yüzyıl Üniversitesi ile protokol yetkisi Belediye Başkanı Ömer Arısoy'a verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a313c3a211dd",
+   "ozet": "Sümer Mahallesi 2585 adadaki Deniz Bingöller Parkı'nda 69,50 m²'lik alan trafo için TEDAŞ'a 25 yıllığına yıllık 1 TL'ye verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Sümer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:dc16f3b9f483",
+   "ozet": "Maltepe Mahallesi'ndeki fonksiyon alanlarının genel plan notları değişti; notlar yürürlüğe girmeden ruhsat almış binalar eski kurallara tabi olacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:4a4354d1d199",
+   "ozet": "Zabıta personeline 2020'de fazla çalışma ücreti yasal üst sınırdan ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:b032825f2ec4",
+   "ozet": "Belediye 2020'de ilçedeki kamu kurumlarının binalarında yapım, bakım, onarım ve çevre düzenlemesi yapacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:71f7f990fbaf",
+   "ozet": "İlçedeki asansörlerin periyodik kontrolü için yetkili A Tipi Muayene Kuruluşu ile protokol yetkisi Belediye Başkanı Ömer Arısoy'a verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:f1fb798dcbb7",
+   "ozet": "Dolu memur kadrolarında değişiklik cetveli kabul edildi; ayrıntılar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:ca0f2b618119",
+   "ozet": "2020 ücret tarifeleri kabul edildi; Muhammet Kaynar'ın önergesiyle hafta sonu nikâh salonu ücretleri Karadeniz Salonu için 250 TL, Akdeniz Salonu için 400 TL'de kaldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:da39759e5dac",
+   "ozet": "Meclis üyelerinin huzur hakkı ile meclis üyesi başkan yardımcılarının aylık ödeneği 2020'de yasal üst sınırdan ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:7a7bbc0711e1",
+   "ozet": "Nuripaşa Mahallesi 2529 ada 12 parsel, yanındaki cami alanını genişletmek için özel öğrenci yurdu alanından cami alanına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Nuripaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:d0f17a0f8d4c",
+   "ozet": "Çırpıcı Mahallesi 2359 ada 3 ve 4 parsellerde yeni bina komşusunu mağdur etmesin diye iki bina da birer metre geri çekilecek, 4 parselin kaybı arka bahçeden verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Çırpıcı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:92ecf35e0506",
+   "ozet": "2020'de 29 mühendis, 6 mimar, 3 şehir plancısı, 6 tekniker, 5 ekonomist ve 3 avukat dahil sözleşmeli personel çalıştırılması ve ücretleri kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a2078a98f062",
+   "ozet": "Atık elektrikli ve elektronik eşyaların ayrı toplanıp geri kazanılması için lisanslı tesislerle sözleşme yetkisi belediye başkanına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:107fe8743d74",
+   "ozet": "Hüsamettin Arslan'ın Meselelerimizi Konuşmak kitabı kurumlara ücretsiz verilecek, perakende fiyatı 27,00 TL olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:51882fc1565d",
+   "ozet": "İstanbul ikincisi olan Irmak Spor Kulübü hentbol genç takımına toplam 2.500,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:20a6c2452ba3",
+   "ozet": "Maltepe Mahallesi 2940 adadaki park alanının bir kısmı cami alanına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:cf9a1b87f244",
+   "ozet": "Beştelsiz Mahallesi 1999 ada 65 parseldeki Zeytinpark'ın kuzeydoğusunda toplam 38.50 m²'lik iki alan trafo merkezi için TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:b4f6f3d21acc",
+   "ozet": "Boş 2 sağlık personeli kadrosu teknik personele aktarıldı; teknik kadro 115, sağlık kadrosu 10 oldu ve 2 tekniker sözleşmeli çalıştırılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:e7356f96d50f",
+   "ozet": "Maltepe Mahallesi 3007 ada 2 parsel sahibinin itirazı üzerine mevcut trafoyu koruyacak şekilde parsel sınırına paralel 5.00 metrelik trafo alanı eklendi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:394dd3af7877",
+   "ozet": "Seyitnizam Mahallesi'nde Mevlana Caddesi ve Ambarlar Caddesi çevresindeki ticaret alanlarına eğitim tesisi de yapılabileceğine dair plan notu eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Seyitnizam"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:1dfc69d0bec6",
+   "ozet": "Belediyenin düzenleyeceği iş deneyim belgesi için inşaat alanının metrekaresi başına 2,00 TL ücret alınacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:fe5479b0269a",
+   "ozet": "Yeşiltepe Mahallesi 1858 adadaki cami alanı, depreme dayanıklı kamusal alan oluşturmak için 2423 ada 465 parselin bir kısmı ve yol alanıyla birlikte yeniden planlandı.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Yeşiltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:f74255e77a11",
+   "ozet": "Merkezefendi Yolunda- Gönül Ehli İçin Seçilmişler Silsilesi kitabı kurumlara ücretsiz verilecek; Muhammet Kaynar'ın önergesiyle perakende fiyatı 55,00 TL oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:ac9ac94279af",
+   "ozet": "Zeytin Ağacı kitabı kurumlara ücretsiz verilecek; Muhammet Kaynar'ın önergesiyle perakende fiyatı 20,00 TL oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:31a60b4e249c",
+   "ozet": "Süper Amatör Lig 7. grubunu ikinci bitirip klasman grubuna yükselen Irmak Spor Kulübü'ne 20.000,00 TL nakdi yardım yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:22a4a61f957a",
+   "ozet": "Seyitnizam Mahallesi'nde G-9 ve G-10 sokaklardan boşalan alanı da içeren plan değişikliği kabul edildi; Seyitnizam Caddesi'ne cepheli binalar en fazla 15,50 metre olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Seyitnizam"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:f35127b2bbe6",
+   "ozet": "Merkezefendi Mahallesi 2980 ada 45 parselin planı İsmail Terzi'nin açtığı davadaki mahkeme kararı üzerine kabul edildi; belediyeye ait 839,37 m²'lik 44 parsel park olarak öngörülüp plan dışında bırakıldı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:fd17eb19a986",
+   "ozet": "Gizli oylamada 23'er oy alan Bilal Akgül, Ali Çebi ve Hakan Güler bir yıl için encümen üyeliğine seçildi; Selamettin Yeniyol, Satılmış Oral ve Düzgün Kaya 14'er oy aldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-zeytinburnu:64c63b7304f1",
+   "ozet": "Meclisin ihtisas komisyonlarına üyeler bir yıl için seçildi; üye listesi metindeki tabloda.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:b925c6794a32",
+   "ozet": "Belediyenin 2019 yılı kesin hesabı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:94b28ca83f0f",
+   "ozet": "Telsiz Mahallesi'nde yedi dönem muhtarlık yapan merhum Necdet Akşahin'in adının 85/3 Sokağa verilmesi için İstanbul Büyükşehir Belediyesi'ne başvurulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Telsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:23d0cde6f8c9",
+   "ozet": "Kazlıçeşme Mahallesi 245.Sokağın adının Hıfzıssıhha Sokak, Cinoğlu Çıkmazı'nın adının Cinoğlu Sokak olması için İstanbul Büyükşehir Belediyesi'ne başvurulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Kazlıçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:f0c9ae5cf013",
+   "ozet": "Beştelsiz Mahallesi 2334 ada 201 parselde yapılacak okulun maliyetini Şahemir Turizm İnş. A.Ş. bağış olarak karşılayacak; protokol yetkisi belediye başkanına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:dc4811a9bcc6",
+   "ozet": "Gökalp Mahallesi 1664 ada 121 parselin emniyet alanındaki kısmı yeni Emniyet Hizmet Binası için İl Emniyet Müdürlüğü'ne 25 yıllığına bedelsiz verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:f33508867646",
+   "ozet": "Merkezefendi Mahallesi 2951 adadaki parkta işaretli alan trafo merkezi için TEDAŞ'a 25 yıllığına yıllık 1 TL'ye verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:96e43117d36d",
+   "ozet": "Covid-19 nedeniyle belediye taşınmazlarının satış, kira ve ecrimisil bedelleri 3 ay ertelendi, faizsiz taksitle alınacak; faaliyeti durdurulan işletmelerden o dönemin kirası alınmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:f8f9364faad4",
+   "ozet": "Uluslararası Türkiye Açık Taekwondo Turnuvası'nda birinci olan Begüm Zeynep Taşkın'a 5.000,00 TL, ikinci olan Şehrazat Şahpaz'a 3.500,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:8e17c4509244",
+   "ozet": "Hentbol Erkekler 2.Lig B grubunu ikinci bitirip play-off'a kalan Irmak Spor Kulübü'ne 3.500,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:541fc008ff59",
+   "ozet": "Gülcülük-Gül ve Mahsulatı kitabı kurumlara ücretsiz verilecek; satış fiyatları metinde okunmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:f7e7d9c592d1",
+   "ozet": "KİPTAŞ ile yapılan sulh anlaşmasının ödeme hükümlerinin nasıl uygulanacağını belirleyen protokol onaylandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:af2d6b4624d8",
+   "ozet": "Beştelsiz Mahallesi'ndeki Şehit Er Ercan Üzer Sokağı'nın adı, şehidin rütbesine göre Şehit Piyade Çavuş Ercan Üzer Sokağı olarak düzeltildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:19ac727e1a23",
+   "ozet": "Eski İstanbul milletvekili Adnan Yıldız'ın adının Beştelsiz Mahallesi 114/1 Sokağa verilmesi için İstanbul Büyükşehir Belediyesi'ne başvurulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:630113b9e027",
+   "ozet": "İlkokul öğrencilerinin kırtasiye ihtiyacı için Türk Dünyası Belediyeler Birliği ile protokol yetkisi Belediye Başkanı Ömer Arısoy'a verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:469356363ab3",
+   "ozet": "Covid-19 nedeniyle ambalaj atığı toplama hakkını kiralayan firmanın 3 aylık kira bedeli 3 ay ertelendi, faizsiz taksitle alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:1d82894c5d45",
+   "ozet": "Haritada belirlenen bölgelerde şartları sağlayan kargo firmalarına işyeri açma ve çalışma ruhsatı verilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:0677c418c3da",
+   "ozet": "Z Dergisi'nin 4. sayısı (Müzik) kurumlara ücretsiz verilecek, perakende fiyatı 125,00 TL olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:fc1a108ce768",
+   "ozet": "Temizlik İşleri Müdürlüğü'nün görev ve çalışma kuralları yeniden düzenlendi; ayrıntılar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:26a273b05051",
+   "ozet": "Seyitnizam Mahallesi Gelişim Sitesi'nde 3279 ada 16 parseldeki belediyeye ait mobilya teşhir galerisi ihaleyle satılacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Seyitnizam"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:03cf49ac727d",
+   "ozet": "Seyitnizam Mahallesi Gelişim Sitesi'nde 3304 ada 17 parseldeki belediyeye ait otopark ve mobilya teşhir galerisi ihaleyle satılacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Seyitnizam"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:54fef8f57c3f",
+   "ozet": "Kazlıçeşme Mahallesi 1629 ada 36 parselin belediyeye ait 610,01 m²'lik kısmı, yapılacak spor kompleksi için Gençlik ve Spor Bakanlığı'na 25 yıllığına bedelsiz verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Kazlıçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:3b3f8ddc1afd",
+   "ozet": "Merkezefendi Mahallesi'nde Hazine'ye ait, Sur Tecrit Bandı'ndaki 2957 ada 31 parselin vaziyet planı yenileme avan projesi ile B ve C bloklarının avan projesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:952987ce43f0",
+   "ozet": "Kazlıçeşme Mahallesi'nde yeni 1629 ada 36 parsel (eski 8,12,14,26,28 parseller, 10 parselin bir kısmı ve kadastral yollar) alanına ilişkin yenileme avan projesi ve mimari avan projesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Kazlıçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:4b9468880dbf",
+   "ozet": "Park revizyonu ve peyzaj düzenleme yapım işi ile iş makinesi ve araç kiralama hizmet alımının 24 ay süreyle ihale edilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:d3b0be6eab15",
+   "ozet": "İstanbul Büyükşehir Belediyesi'nin ilçedeki yolların yapım, bakım ve onarımında kullanılmak üzere verdiği 1.773.631,30 TL (KDV dahil) şartlı hibe kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:0c64e85a6481",
+   "ozet": "Başsavcılık, İlçe Milli Eğitim Müdürlüğü ve İlçe Müftülüğü'ne yakıtı ve bakımı belediyece karşılanan birer binek araç, İlçe Emniyet Müdürlüğü'ne 11 hizmet aracı ve 5 motosiklet verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:3a08e8b7d436",
+   "ozet": "Taekwondo il birinciliğinde birinci olan Cihan Spor Kulübü sporcuları Ahmed Muhammed Türker ve Muhammed Barbaros Balkı'ya 3.000,00 TL'şer ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:fd340e5488b6",
+   "ozet": "Taekwondo il birinciliğinde dereceye giren Cihan Spor Kulübü sporcularından Rümeysa Çelik'e 3.000,00 TL, Zafer Erdem Delen'e 1.500,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:d92358b9f1ec",
+   "ozet": "Taekwondo il seçmelerinde 41 kg'da birinci olan Cihan Spor Kulübü sporcusu Abdulsamet Öner'e 3.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:31a80c450e42",
+   "ozet": "Loca Mahal projesinde KİPTAŞ'a kalacak 96 konutun tapusunun Hazine'ye devredilmesine dair Çevre ve Şehircilik Bakanlığı, KİPTAŞ ve belediye arasındaki Ek Sulh Protokolü onaylandı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:429283d585f0",
+   "ozet": "Beştelsiz Mahallesi'nde belediyeye ait 4234,56 m²'lik 2326 ada 49 parselde kapalı otopark ve spor tesisleri yapılması için 29 yıllık üst hakkı ihalesine çıkılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:552273fd5cc3",
+   "ozet": "İlçe geneli uygulama imar planı notunda, yola ve parka fazla alan terk eden parsellerde emsalin nasıl hesaplanacağını belirleyen değişiklik, komisyonca düzeltilen şekliyle kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:b0f14291d7bc",
+   "ozet": "Emsale dahil olmayan alanlara ilişkin 17/06/2016 onanlı uygulama imar planı notu değişikliğinin iptali kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a8f2fa602f3c",
+   "ozet": "Çırpıcı Mahallesi 2359 ada 3 ve 4 parsellerde binaların birbirine bakan cepheden zemin kattan itibaren birer metre çekilmesini sağlayan plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Çırpıcı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:8172d25ceb2e",
+   "ozet": "İş deneyim belgesi ücretinin teknik eleman ve müteahhitler için ayrı belirlenmesi, meclis üyesi Mahmut Şengül'ün önerisiyle mimar ve mühendislerden 500.00 TL alınacak şekilde kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:7ee396295af8",
+   "ozet": "Kazlıçeşme Mahallesi 246.Sokak'ın adının \"Fişekhane Caddesi\" olarak değiştirilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Kazlıçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:8c12b154fb53",
+   "ozet": "Maltepe Mahallesi'nde MİA ve ticaret-hizmet-konut alanlarında konut yapılan parsellerde gelecek nüfus için kişi başına 10 m² yeşil alan ayrılması plan notu olarak eklendi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:fc4a7aa7fe37",
+   "ozet": "\"Gelin Mevlidi\" kitabının perakende fiyatı 15,00 TL, \"Tarık Buğra Kitabı\" ile \"ZKS Kültür Sanat Yıllığı 2020\" kitaplarının 45,00 TL olarak belirlenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:858de7a9b525",
+   "ozet": "Türkiye Yeşilay Cemiyeti Vakfı ile bağımlılıkla mücadelede iş birliği protokolü yapılması için Belediye Başkanı Ömer Arısoy'a yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:6adfdc706062",
+   "ozet": "Belediyenin 2021 yılı performans programı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:1ccb110abb80",
+   "ozet": "Belediyenin 2021 yılı için toplam 530.000.000,00 TL'lik analitik bütçesi komisyonda oy çokluğuyla uygun bulunup meclise sunuldu; meclis oylamasının sonucu metinde okunamıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:dd2be6296749",
+   "ozet": "Yeşiltepe Mahallesi'nde 74.Sokak ile 53/4.Sokak kesişimindeki orta kaldırımda 41.25 m²'lik alanın trafo merkezi olarak 25 yıllığına sembolik bedelle TEDAŞ Genel Müdürlüğü'ne verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Yeşiltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:5579d16dc00f",
+   "ozet": "Kazlıçeşme Mahallesi'nde Abay Kız Anadolu İmam Hatip Lisesi'nin bulunduğu 771 ada 11 parselin takasına engel olan tapudaki \"İl Özel İdare Müdürlüğüne\" kullanım kaydının kaldırılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Kazlıçeşme"
+    }
+   ],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-zeytinburnu:76f8b9d5124d",
+   "ozet": "Kazlıçeşme Mahallesi'nde Hazine'ye ait 8090,84 m²'lik 1625 ada 34 parsel ile belediyeye ait, üzerinde Abay Kız Anadolu İmam Hatip Lisesi bulunan 771 ada 11 parselin takası kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Kazlıçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:8e7864d3e615",
+   "ozet": "Merkezefendi Mahallesi 3230 ada 18 parsel için 1/1000 ölçekli uygulama imar planı kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:f320d7f801ce",
+   "ozet": "Mardin Dargeçit Belediyesi ile kardeş kent ilişkisi kurulması ve protokol için Belediye Başkanı Ömer Arısoy'a yetki verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:ed446d4e2d74",
+   "ozet": "Yazı İşleri Müdürlüğü'nün eski görev ve çalışma kuralları kaldırılıp yenileri, bildirime tabi ihale kararlarının listesini kurumlara gönderme görevi eklenerek kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:dfdb682fd133",
+   "ozet": "İmar ve Şehircilik, Fen İşleri, Zabıta, Temizlik İşleri ve diğer müdürlüklerin 2021 yılı ücret tarifeleri kabul edildi; tek tek fiyatlar karar ekindeki kitapçıkta, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:c3b7ab244d40",
+   "ozet": "Zabıta personeline aylık maktu fazla çalışma ücretinin 2021 bütçe kanunundaki üst sınırdan ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:988b4b1c1049",
+   "ozet": "Maltepe Mahallesi'nde belediyeye ait 4614,67 m²'lik 2903 ada 51 parselin kültürel tesis alanından organik kompost tesisli Katı Atık Merkezi ve eğitim tesis alanına çevrilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:55736d25dec1",
+   "ozet": "Maltepe Mahallesi 2940 ada 46 parseldeki 4.660,22 m²'lik taşınmazın 32 derslikli okul yapılması için 25 yıllığına Milli Eğitim Bakanlığı'na bedelsiz verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:4afa6b432fc5",
+   "ozet": "KİPTAŞ ile 2013'te imzalanan ortak hizmet uygulamaları ek protokolündeki f, g ve h fıkralarını değiştiren yeni protokol onaylandı; değişikliklerin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:3adf11cca320",
+   "ozet": "Beştelsiz Mahallesi'nde yapılan yeni İlçe Emniyet Müdürlüğü binasının bodrum ve zemin kat kaba inşaatını belediyenin Emniyet'ten bedel almadan yapmasını öngören ek protokol kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:16bfff0edd13",
+   "ozet": "Beştelsiz Mahallesi 1664 ada 123 parselde yapılan yeni Emniyet Hizmet Binası'nın kaba inşaat dışındaki tüm işlerinin, maliyeti Emniyet'çe karşılanarak belediyece yapılması protokolü kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:4164715fc986",
+   "ozet": "Seyitnizam Mahallesi'nde Demirciler Sitesi 10.Cadde (Ambarlar Caddesi) ile 7.Cadde kesişimindeki yeşil alanın acil sağlık hizmetleri için 25 yıllığına İl Sağlık Müdürlüğü'ne bedelsiz verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Seyitnizam"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:0f300cfe8146",
+   "ozet": "2021'de meclisin ağustosta tatil yapması, diğer aylarda toplantıların ayın ilk pazartesi günü (ör. 04 Ocak 2021, 06 Aralık 2021) yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:4391cbbf6c6d",
+   "ozet": "Moğolistan'ın Darkhan Belediyesi ile kardeş kent ilişkisi kurulması ve protokol için Belediye Başkanı Ömer Arısoy'a yetki verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:7fa4bf401a5c",
+   "ozet": "Liseler arası İstanbul Taekwondo şampiyonasında 59 kg'da ikinci olan sporcu öğrenci Seher Kapıcıoğlu'na 2.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:25585743be8d",
+   "ozet": "Liseler arası İstanbul Taekwondo şampiyonasında 33 kg'da üçüncü olan sporcu öğrenci Nurevşan Akyüz'e 1.500,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:fbbefd73bfc2",
+   "ozet": "Meclis başkan ve üyelerine toplantı başına huzur hakkı ile meclis üyesi başkan yardımcılarına aylık ödeneğin kanundaki üst sınırdan ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:d02275b9909c",
+   "ozet": "2021'de 29 mühendis, 6 mimar ve avukat, psikolog gibi toplam 51 sözleşmeli personelin sözleşmesinin yenilenmesi ve 10 yeni sözleşmeli personel (mühendis, mimar, şehir plancısı) alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:e12db19c70e1",
+   "ozet": "Temizlik İşleri Müdürlüğü kaldırılıp tüm işlerini yürütecek Çevre Koruma ve Kontrol Müdürlüğü kuruldu; müdür kadrosu buna göre değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:9a10144b7ec3",
+   "ozet": "İlçedeki ticaret alanlarında hastane, aile sağlık merkezi, poliklinik, diş sağlığı merkezi gibi kamu veya özel sağlık tesislerinin de yapılabilmesini sağlayan plan notu eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:66d6b9917fd1",
+   "ozet": "Türkiye Kriket Şampiyonası'nda büyük erkeklerde birinci olan Zeytinburnu Zafer Spor Kulübü sporcularına 5.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:869f9ee92caa",
+   "ozet": "Türkiye Kulüpler Yarı Maraton Ligi'nde büyük erkeklerde birinci olan Beştelsiz Spor Kulübü sporcularına 5.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:bc8f647335fd",
+   "ozet": "2021 yılı içinde ilçedeki kamu kurumlarına ait binalarda belediyenin yapım, bakım, onarım ve çevre düzenleme işleri yapması kabul edildi; hangi binalar olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:6e0599a7b117",
+   "ozet": "Sümer Mahallesi 2573 ada 15, 17 ve 18 parseller cami alanı olarak bırakılıp 1,2,3,4,5,11,12,13,14 parseller cami alanından konut alanına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Sümer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:d7899901a6c5",
+   "ozet": "Temizlik İşleri Müdürlüğü'nün görev ve çalışma kuralları kaldırılıp yerine kurulan Çevre Koruma ve Kontrol Müdürlüğü'nün görev ve çalışma kuralları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:4a9f747034e5",
+   "ozet": "Arama Kurtarma Ekibi için bir çift kabin kamyonet ile afette afetzedelere yemek verecek seyyar aşevine dönüştürülecek bir kamyonet alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:d4e1e97c1f6f",
+   "ozet": "2021 yılında yol ve kaldırım kazıları için uygulanacak kazı tranşe birim fiyatları kabul edildi; fiyatlar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:0ae00d60d1ec",
+   "ozet": "Nikah salonu ücret tarifesindeki \"İzin Belgeli Gelenler\" başlıkları \"İkameti Zeytinburnu Olmayanlar İçin\" hafta içi ve hafta sonu nikah salon ücretleri olarak değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:de4d92f42850",
+   "ozet": "Kemal Tahir'in \"Bir Aydın Üç Dönem\" kitabının satış fiyatı belirlendi; perakende fiyatı 45.00 TL olarak okunuyor, diğer fiyatlar metinde okunamıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:519e95472c01",
+   "ozet": "Kazlıçeşme Mahallesi 1629 ada 36 parselde Basketbol Federasyonu Basketbol Gelişim Merkezi'nin yer alacağı spor kompleksine yönelik koruma amaçlı uygulama imar planı değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Kazlıçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:b04138674d18",
+   "ozet": "Belediyenin memur dolu kadro değişiklik cetveli kabul edildi; hangi kadroların değiştiği karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:5f1379863a9e",
+   "ozet": "Gizli oylamada Cemal Merdan 19 oyla meclis 1. başkan vekili, Fatih Aydoğan 20 oyla 2. başkan vekili seçildi; CHP adayları Şemsettin Loklar ve İsmail Terzi 13'er oy aldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:8badd41bbb63",
+   "ozet": "Divan katipliklerine Serdar Duran ve Bilal Akgül asil, Halis Özgenç ve Hakan Güler yedek üye olarak 20'şer oyla seçildi; CHP adayları Düzgün Kaya, Selamettin Yeniyol, Metin Aytekin Gazioğlu ve Hasan Ali Hayıroğlu 13'er oy aldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a330b8b48d60",
+   "ozet": "Gizli oylamada Cüneyt Tezcan, Adem Uluocak ve Rıdvan Durmaz 21'er oyla bir yıllığına encümen üyeliğine seçildi; CHP adayları Satılmış Oral, Eyüp Cankurtaran ve Mustafa Güreler 13'er oy aldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-zeytinburnu:0df5ac71821b",
+   "ozet": "İmar, plan ve bütçe, hukuk, tarife, kentsel dönüşüm deprem ve doğal afetler gibi 5 kişilik ihtisas komisyonları bir yıllığına kuruldu; seçilen üyelerin adları karar ekindeki tabloda, metinde okunmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:6d52dfda9380",
+   "ozet": "İlçe genelinde yol, bordür ve tretuvar tamiri yapım işinin 18 ay süreyle ihale edilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:1f61c352dc17",
+   "ozet": "Veliefendi Mahallesi'nde İstanbul Büyükşehir Belediyesi'ne ait 2602 ada 3 parselin yapılaşma bloğu, 2008'den beri süren itirazlar üzerine yeniden düzenlenerek plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Veliefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:75de18235c0b",
+   "ozet": "Esra Nur Ertanhan'ın başvurusuyla Merkezefendi (Maltepe) Mahallesi 2953 ada 42 parsel, özel üniversite ve sağlık uygulama araştırma merkezi yapılabilecek yüksek öğretim alanına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    },
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:bd27e22408e3",
+   "ozet": "Beştelsiz Mahallesi 2326 ada 49 parseldeki spor alanında yer altı otoparkı, spor sahaları ve sosyal tesislere izin veren plan notu, ticaret birimleri ve depoları toplamı 2000 m²'yi geçmeyecek şekilde düzeltilerek kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:f08177e09c62",
+   "ozet": "Sıfır atık, çevre kirliliğinin önlenmesi ve iklim değişikliğiyle mücadele için lisanslı kurum ve işletmelerle sözleşme imzalamak üzere belediye başkanına yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:7177c7727890",
+   "ozet": "Telsiz Mahallesi'ndeki riskli alanda maliklerin inşaat maliyetine katıldığı kentsel dönüşüm inşaat yapım sözleşmelerini imzalamak üzere belediye başkanına yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Telsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:0b971290fc92",
+   "ozet": "Maltepe Mahallesi 2903 ada 51 parselin eğitim tesis alanındaki 2.860,28 m²'lik \"B\" kısmının 25 yıl süreyle Milli Eğitim Bakanlığı'na bedelsiz verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:594956696cd7",
+   "ozet": "Belediyenin 2020 yılı kesin hesabı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:279a0e40f10d",
+   "ozet": "Çırpıcı-Ayvalıdere yatağına bitişik 1659, 1782, 2747, 2748, 2749, 2750, 2751 adalarda zemin ve deprem riski nedeniyle bodrum katlara kısıtlama getiren ve ticaret alanlarına yeni kurallar ekleyen plan notu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:6e619a353afb",
+   "ozet": "Veliefendi Mahallesi 1659 ada 57 parseldeki \"A\" alanının trafo merkezi ve kablo güzergahı olarak yıllık 1,00 TL bedelle 25 yıllığına TEDAŞ Genel Müdürlüğü'ne verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Veliefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a3a225874496",
+   "ozet": "\"Şehrin Kitabı\" adlı kitabın perakende satış fiyatı 30,00 TL, toptan fiyatı 19,50 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:743de9869a16",
+   "ozet": "\"Z Dergisi (5.Sayı Kütüphane)\" yayınının perakende satış fiyatı 125,00 TL, toptan fiyatı 81,25 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:9c0dd5544c44",
+   "ozet": "Kentsel dönüşüm için küçük parsellerin birleştirilmesiyle oluşan büyük parsellerde inşaat alanının artırılmasını öngören yeni plan notları, komisyonca düzeltilerek kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:51b797cea7fa",
+   "ozet": "Merkezefendi Mahallesi Arnavut Mevkii'nde riskli alan ilan edilen kentsel dönüşüm alanında maliklerle inşaat yapım sözleşmelerini imzalamak üzere belediye başkanına yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:8176aaa8ca94",
+   "ozet": "Merkezefendi Mahallesi Arnavut Mevkii riskli alanındaki dönüşüm için Çevre ve Şehircilik Bakanlığı ile işbirliği protokolü imzalamak üzere belediye başkanına yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:121e996f77fc",
+   "ozet": "Maltepe Mahallesi 2911, 2915 ve 2916 adalardaki parsellerde Koruma Bölge Kurulu'nun belirlediği Maltepe Kışlası Koruma Alanı sınırı imar planına işlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:bdcb73b76095",
+   "ozet": "Otopark bedeli için rayiç bedeli 20.000,00 TL ile 27.000,00 TL arası yerler 2. grup, 27.000,00 TL'den fazla olanlar 1. grup sayıldı; daha önce otopark bedeli ödeyenlerin ödediği araç sayısı düşülecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:86453dc0a9ed",
+   "ozet": "Kongre Merkezi yapımı, özel güvenlik ve yedek ödenek kalemlerinden alınan toplam 10.000.000,00 TL'nin Destek Hizmetleri Müdürlüğü'nün büro mefruşatı alımlarına aktarılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:cb8ac15c3a37",
+   "ozet": "\"Said Halim Paşa: Osmanlı Sadrazamı ve Düşünür\" kitabının perakende satış fiyatı 45,00 TL, toptan fiyatı 29,25 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:3344b157e04e",
+   "ozet": "Maltepe Mahallesi 2903 adada 54 parsel ve yanındaki park alanı ortaöğretim tesis alanı, 53 parsel ile bir kısım park ve yol cami alanı olarak planlandı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:444219213cf5",
+   "ozet": "Yeşiltepe Mahallesi 1858 adada 1 ve 2 parsellerin 3, 4 ve 5 parsellerle birleştirilip Konyalı Camii'nin yapılması ve işletilmesine dair protokoller onaylandı.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Yeşiltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:b3fcd8c75891",
+   "ozet": "Riskli alanlardaki kentsel dönüşümde hak sahipleriyle inşaat yapım sözleşmelerini imzalamak üzere belediye başkanına ve görevlendireceği başkan yardımcısına yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:88db3462181c",
+   "ozet": "Surlar boyunca uzanan yaklaşık 240 hektarlık Sur Tecrit Alanı içinde ekteki sınırları belirlenen kısmın yenileme alanı kapsamından çıkarılması teklifi kabul edildi; sınırlar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:e2d7ed95aa32",
+   "ozet": "Veliefendi Mahallesi 2602 ada 4 parselde riskli binanın yenilenebilmesi için iki yapı bloğu birleştirilip 146 m²'lik tek blok yapılmasına izin veren plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Veliefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:664f8692ebb9",
+   "ozet": "\"Sahn-ı Seman'dan Darülfünun'a Osmanlı'da İlim ve Fikir Dünyası\" sempozyum kitabının perakende satış fiyatı 30,00 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:1a5bda26a023",
+   "ozet": "İstanbul Büyükşehir Belediyesi'nin ilçedeki yolların yapım, bakım ve onarımı için verdiği 1.633.230,58 TL (KDV dahil) şartlı hibe kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:6d574f240305",
+   "ozet": "Seyitnizam Mahallesi'nde Mevlana Caddesi ve Seyitnizam Caddesi'ne cepheli parsellerde bina yüksekliği en çok 15,50 m (5 kat), diğer yollarda 12,50 m (4 kat) olacak şekilde itiraz düzeltilerek kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Seyitnizam"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a71e81813524",
+   "ozet": "Bina bahçelerinde yapılacak açık oturma yerleri için tüm parsel maliklerinin onayı ve gerektiğinde sökülme taahhüdü gibi aranacak şartlar kabul edildi; projeler belediyece onaylanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:33d01aaefd75",
+   "ozet": "Kazlıçeşme Mahallesi 1625 ada 41 parseldeki Biruni Üniversitesi Kütüphanesi'ne ilişkin yenileme avan projesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Kazlıçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:625871b0e2e4",
+   "ozet": "Beştelsiz Mahallesi 3331 adadaki 5.009,78 m²'lik cami alanına belediyece 3056 kişilik cami ve eklentilerinin yapılması ve yönetimine dair protokol onaylandı.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:93247e86f260",
+   "ozet": "İlkokul çağındaki öğrencilerin kırtasiye ve eğitim malzemesi ihtiyaçları için Türk Dünyası Belediyeler Birliği ile protokol yapmak üzere Belediye Başkanı Ömer Arısoy'a yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:ccce1ea8147a",
+   "ozet": "2022'de Başsavcılığa yakıtı ve bakımı belediyece karşılanan bir binek araç, İlçe Emniyet Müdürlüğü'ne 10 hizmet aracı ve 6 motosiklet ile yakıtlarının verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:c459e577a1aa",
+   "ozet": "Aksaray'ın Sultanhanı Belediyesi ile kardeş kent ilişkisi kurulması ve protokol için Belediye Başkanı Ömer Arısoy'a yetki verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:4072b24804ec",
+   "ozet": "Mehmet Şevket Eygi'yi anlatan \"İstanbul Beyefendisi - Müslüman Bir Münevverin Portresi\" kitabının perakende satış fiyatı 35,00 TL, toptan fiyatı 24,50 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:119d7b736a9a",
+   "ozet": "\"ZKS Kültür Sanat Yıllığı 2021\" kitabının perakende satış fiyatı 65,00 TL, toptan fiyatı 42,25 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:fa7089268511",
+   "ozet": "İstanbul Büyükşehir Belediyesi'ne ait 13 taşınmazın, Beştelsiz Mahallesi'nde itfaiye alanındaki belediyeye ait 2.985,10 m²'lik 1664 ada 122 parselle takası kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:7551fd38b6b8",
+   "ozet": "Bezmi Alem Valde Sultan Vakfı adına kayıtlı Beştelsiz Mahallesi 2326 ada 44 parseldeki 356,93 m²'lik taşınmazın bedel karşılığı belediyeye devri kabul edildi; bedel metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:00ad1f9a23ae",
+   "ozet": "Tarihi kent silüetini koruyan İstanbul Büyükşehir Belediyesi plan notlarındaki saçak yüksekliklerini aşmayan projelerin artık Büyükşehir'e gönderilmeden ilçede değerlendirilmesi plan notu olarak kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:fa6be4988529",
+   "ozet": "Memurların öğle yemeği hizmet alımının 2022'den itibaren 24 ay süreyle ihale edilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:36765ee861d5",
+   "ozet": "\"Osmanlı'dan Cumhuriyet'e Bir Ağır Sanayi Bölgesi Zeytinburnu\" kitabının perakende satış fiyatı 70,00 TL, toptan fiyatı 45,50 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:aa8238ff25ff",
+   "ozet": "Belediyenin memur dolu kadro değişiklik cetveli kabul edildi; hangi kadroların değiştiği karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:41ad26baa41d",
+   "ozet": "Belediyenin 2022 yılı performans programı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:670b86669fbc",
+   "ozet": "Belediyenin 2022 yılı için toplam 635.000.000,00 TL'lik analitik bütçesi komisyonda oy çokluğuyla uygun bulunup meclise sunuldu; meclis oylamasının sonucu metinde okunamıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:136a79c2819b",
+   "ozet": "Maltepe Mahallesi 2953 ada 16 parselin sahibinin, MİA ve ticaret-hizmet-konut alanlarına eklenen yeni plan notuna yaptığı itiraz reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:4e2fd224904c",
+   "ozet": "Maltepe Mahallesi plan değişikliğindeki yeni plan notuna bir başvuru sahibinin 15/10/2021 tarihli dilekçeyle yaptığı itiraz reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:7eb21d7a3646",
+   "ozet": "Çırpıcı Mahallesi 2359 ada 3 ve 4 parsellerde binaların birbirine bakan cepheden birer metre çekilmesini sağlayan plan değişikliği, iskan alamayan apartman sakinleri için yeniden kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Çırpıcı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:18f2f962923e",
+   "ozet": "Seyitnizam Mahallesi'nde 3284 ada 55 parselin güneyindeki 18 metrelik yola \"Hattat Mustafa Halim Özyazıcı Caddesi\", parka \"Topkapı Parkı\", Marmaray üstündeki alana \"Marmaray Zübeyde Hanım Parkı\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Seyitnizam"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:dda04fe3ca80",
+   "ozet": "Asitane Vakfı ile İstanbul Kalkınma Ajansı'na sunulan Sanat Fabrikası: \"İstanbul Kağıt\" projesinde belediyenin ortak olması ve proje belgelerini imzalamak üzere Belediye Başkanı Ömer Arısoy'a yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:ab0a968c4357",
+   "ozet": "Kazakistan'ın Türkistan Belediyesi ile kardeş kent ilişkisi kurulması ve protokol için Belediye Başkanı Ömer Arısoy'a yetki verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a656b41df0f5",
+   "ozet": "\"Şeyh Galip - Mevlevi Âyinleri Güfte Mecmuası\" kitabının perakende satış fiyatı 27.00 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:97381a1bb1c0",
+   "ozet": "2022 ücret tarifeleri, meclis üyesi Muhammet Kaynar'ın önerisiyle imar durumu, ağaç kesim ve salon ücretleri gibi kalemler düzeltilerek kabul edildi; fiyatlar karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:7a3042716e3f",
+   "ozet": "Zabıta personeline aylık maktu fazla çalışma ücretinin 2022 bütçe kanunundaki üst sınırdan ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:bdc814e0365a",
+   "ozet": "2022 yılı içinde ilçedeki kamu kurumlarına ait binalarda belediyenin yapım, bakım, onarım ve çevre düzenleme işleri yapması kabul edildi; hangi binalar olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:7ccd36b9f7b0",
+   "ozet": "2022'de meclisin ağustosta tatil yapması, diğer aylarda toplantıların ayın ilk pazartesi günü (ilki 03 Ocak 2022) yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:efc670c62c45",
+   "ozet": "Gazze'deki Beyt Hanun Belediyesi personelinin maaş ihtiyacının karşılanması için Türkiye Kızılay Derneği ile protokol yapmak üzere Belediye Başkanı Ömer Arısoy'a yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a4e30a159bba",
+   "ozet": "Vakıflar Genel Müdürlüğü'ne ait 13 taşınmazın, Merkezefendi Mahallesi'nde belediyeye ait, yüksek öğretim alanındaki 5.766,21 m²'lik 2957 ada 37 parselle takası kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:5d4a4a7f14da",
+   "ozet": "Kentsel dönüşüm plan notlarına göre imar hakkı transferi için parsellerin donatı alanı olarak belediyeye bedelsiz devri işlemlerini yapmak ve protokol imzalamak üzere belediye başkanına yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:763f4479cbc3",
+   "ozet": "Yeşiltepe Mahallesi 1858 adada 1, 2, 3, 4 ve 5 parsellerin birleşmesiyle oluşacak parselde belediyece 900 kişilik cami ve eklentilerinin yapılmasına dair protokol kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Yeşiltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:add53fd2b5c5",
+   "ozet": "Gökalp Mahallesi 39.Sokak'ın adı, uzun yıllar burada oturan merhum gazeteci Mehmet Alpay Karamul anısına \"Mehmet Alpay Sokak\" olarak değiştirildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:1a7961743121",
+   "ozet": "Gençler Türkiye Taekwondo Şampiyonası'nda üçüncü olan Cihan Spor Kulübü sporcusu Begüm Zeynep Taşkın'a 2.500,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:19768d0d521c",
+   "ozet": "Bilgi İşlem, Zabıta, Çevre Koruma ve Kontrol, Sağlık İşleri müdürlükleri ile Sivil Savunma Uzmanlığı'na Fen İşleri Müdürlüğü bütçesinden toplam 35.950.000,00 TL aktarılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:f972c4d1b1e5",
+   "ozet": "Belediyenin açacağı İzci Evi'nin kullanımı için Türkiye İzcilik Federasyonu ve Zeytinburnu İzci Kulübü ile iş birliği protokolü yapmak üzere belediye başkanına yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:27e139436b04",
+   "ozet": "İSFALT, İSTON ve İSBAK genel kurullarına katılmak için Belediye Başkanı Ömer Arısoy, yerine Başkan Yardımcısı Sertaç Güleç ve Mali Hizmetler Müdürü Mustafa Aymak yetkilendirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:20ef9c86d200",
+   "ozet": "Belediye spor kulübüyle İstanbul Kalkınma Ajansı'na sunulan Zeytinburnu Buz Hokeyi Akademisi projesinde belediyenin ortak olması için Belediye Başkanı Ömer Arısoy'a yetki verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:f642b0faf0f0",
+   "ozet": "İlçenin 1/1000 ölçekli plan notlarında açıklanmayan konularda 1/5000 ölçekli nazım imar planı notlarının geçerli olacağı plan notu olarak eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:43c488ddb249",
+   "ozet": "Kazlıçeşme Mahallesi'ndeki Zeytinburnu Kız Anadolu İmam Hatip Lisesi'nin konferans salonunun bağışçılarca yenilenip döşenmesine dair protokolü imzalamak üzere belediye başkanına yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Kazlıçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:940d09e0047d",
+   "ozet": "Sümer Mahallesi'nde okul önündeki yol çalışmasına engel trafonun taşınması için 78.45 m²'lik 1870 ada 34 parselin kullanım hakkı yıllık 1,00 TL bedelle 25 yıllığına TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Sümer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:d5098fe1a03a",
+   "ozet": "Merkezefendi Mahallesi'nde 2980 adadaki parkta trafo merkezi için istenen yer park girişini kapattığından, parkın batısındaki 51,08 m²'lik alanın yıllık 1,00 TL bedelle 25 yıllığına TEDAŞ'a verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:ccbf80d4d25f",
+   "ozet": "Kurtuluş Kayalı'nın \"Eskimeyen Entelektüellere Yaslanan Türk Düşüncesinin Dinamikleri\" kitabının perakende satış fiyatı 50,00 TL, toptan fiyatı 32,50 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:0fd9e386a30a",
+   "ozet": "Meclis başkan ve üyelerine toplantı başına huzur hakkı ile meclis üyesi başkan yardımcılarına aylık ödeneğin 2022'de kanundaki üst sınırdan ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:d8e3afc55950",
+   "ozet": "2022'de 38 mühendis, 9 mimar, 4 şehir plancısı, 3 avukat gibi kadrolarda çalışacak tam zamanlı sözleşmeli personele ödenecek ücret, unvanların ücret tavanından belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:62d435946f04",
+   "ozet": "Maltepe Mahallesi 2909 ada 1 parsel ve bir kısım yolda, cami alanı yetersiz olduğundan sağlık tesis alanının bir kısmı cami alanına çevrildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:fb5e2152467d",
+   "ozet": "\"Zeytinburnu Mozaikleri Sempozyumu Kitabı\"nın perakende satış fiyatı 40,00 TL, toptan fiyatı 26,00 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:4788717b60e4",
+   "ozet": "Dükkanlı binalarda zemin kat girişinin kaldırım hizasına indirilebilmesini öngören subasman kotu plan notu teklifi, yeniden değerlendirilmek üzere İmar ve Şehircilik Müdürlüğü'ne geri gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:5af8cd8127a7",
+   "ozet": "Gizli oylamada İbrahim Cin, Yücel Elibol ve Beytullah Bıyık 21'er oyla bir yıllığına encümen üyeliğine seçildi; Hasan Hüseyin Üsküdar'ın aday gösterdiği Hasan Ali Hayıroğlu, Asım Güven ve Mustafa Güreler 14'er oy aldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-zeytinburnu:03cfd4604f5a",
+   "ozet": "Muhammet Kaynar ve Hasan Hüseyin Üsküdar'ın önergeleriyle ihtisas komisyonlarına bir yıllığına üyeler seçildi; Fatma Balcı Acar, Adem Uluocak, Şemsettin Loklar gibi üyelerin tam listesi tabloda, metinde düzgün okunmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:6521e6bdd05c",
+   "ozet": "Beştelsiz Mahallesi 1664 ada 118 parselin 411,836 m²'lik ve 123 parselin 348,894 m²'lik bölümünün kablo güzergahı olarak yıllık 1,00 TL bedelle 25 yıllığına TEDAŞ'a kullandırılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:da86d81b3b93",
+   "ozet": "Beştelsiz Mahallesi 2334 adada okul, park ve kapalı spor alanına ayrılmış 66, 186, 197, 198, 199, 201 ve 205 parseller ile bir kısım yolun kullanım alanlarını yeniden düzenleyen plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:bc01271be1b5",
+   "ozet": "Maltepe Mahallesi 2999 ada 66 parselin sahibi Şarkent Yapı'nın, komşu parsel sahibinin kazandığı dava sonrası terk edeceği alanın belediyeye hibe alınması ve yol düzenlemesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:de64df469ccf",
+   "ozet": "Beştelsiz Mahallesi 2326 ada 49 ve 44 parsellere kapalı otopark, pazar yeri, dükkanlar ve spor tesisleri yapılması için 3'ten 12'ye kadar numaralı dükkanlar yükleniciye kalacak şekilde kat karşılığı ihaleye çıkılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:2283ee0fa112",
+   "ozet": "İlçe Emniyet Müdürlüğü yeni binasına taşınacağından Gökalp Mahallesi 1984 ada 42 ve 49 parseldeki eski emniyet binası için verilen kullanım kararı kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Gökalp"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a039db021aa1",
+   "ozet": "Saraybosna Belediyesi'nin davetiyle meclis üyeleri ve yöneticilerden 38 kişilik heyetin Bosna-Hersek'te Saraybosna, Mostar, Travnik ve diğer şehirlere inceleme gezisi masrafları belediye bütçesinden karşılanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:247cf5cbd151",
+   "ozet": "Belediyenin 2021 yılı kesin hesabı kabul edildi; gelirlerin giderleri karşılama oranı %121,97 oldu (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:50a371a911fb",
+   "ozet": "Belediye şirketlerinden Emek Personel A.Ş.'nin sermayesi 24.000.000 TL'ye, Güven Personel Ltd. Şti.'nin sermayesi 7.000.000 TL'ye çıkarıldı; artışı belediye karşılayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:efba23fe4927",
+   "ozet": "Seyitnizam Mahallesi 3239 ada 43 parseldeki belediyeye ait arsanın satılıp gelirinin Zabıta, Sosyal Yardım İşleri ve diğer müdürlüklere ek ödenek olarak verilmesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Seyitnizam"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:3858e677bd1d",
+   "ozet": "Maltepe Mahallesi'nde Cebe Ali Bey Sokak'ın 3319 ada ile 3226 ada arasındaki kısmının adı \"Karacabey Sokak\" olarak değiştirildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:42bd0c919528",
+   "ozet": "Beştelsiz Mahallesi 2327 ada 5 parselin bir kısmı, 1879 ada 483-484-485-486 parseller ve kadastral boşlukta park alanı ihtiyacını karşılayan plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:23ef4c46ae43",
+   "ozet": "Kentsel dönüşüm plan notlarında binaların yol cephesindeki çıkmaların en fazla 1,5 metre derinlikte olmasını ve komşu binalarla uyumunu düzenleyen değişiklik kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:c044b34f8cc6",
+   "ozet": "Tüm mahallelerde çöp toplama, sokakların araçla süpürülüp yıkanması, konteyner ve ibadethane temizliği için araçların 24 ay süreyle kiralanması ihalesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:afcbf4ea47b8",
+   "ozet": "Kazlıçeşme Mahallesi 1625 ada 28 parseldeki Saniye Sezgin Elmas İlkokulu-Ortaokulu'nun yenileme avan projesi, mimari avan projesi ve silüet paftasının onay süreci için karar alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Kazlıçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:0227fd9e86bb",
+   "ozet": "Ruhsatta otopark yeri gösterilemeyen binalardan otopark bedelinin bir kısmı alınarak ruhsat verilmesi, kalan bedelin otopark yeri ayrıldıktan sonra alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:faee75aae26d",
+   "ozet": "Afetlerde yardım ve kan temini konularında Türk Kızılay Zeytinburnu Şubesi ile protokol yapmak üzere Belediye Başkanı Ömer Arısoy'a yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:d4ef46614e34",
+   "ozet": "İlkokul öğrencilerinin kırtasiye ve eğitim malzemesi ihtiyaçları için Türk Dünyası Belediyeler Birliği ile protokol yapmak üzere Belediye Başkanı Ömer Arısoy'a yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:0df1d5feff2b",
+   "ozet": "Binek araç kiralama hizmet alımının 2023'ten itibaren 21 ay süreyle ihale edilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:da5f57afc669",
+   "ozet": "Seyitnizam Mahallesi'nde 3001, 3002, 3189, 3192, 3193 adalar ve 3268 ada 34 parselin bir kısmında kentsel dönüşümü teşvik eden, yol ağını ve sosyal donatı alanlarını yeniden düzenleyen plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Seyitnizam"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:4fe409b2c380",
+   "ozet": "Merkezefendi Mahallesi 2965 ada 30, 31 ve 32 parsellerde plan değişikliği, 31 parselin ham alanının en az %30'u donatı alanı olarak belediyeye geçmeden uygulama yapılamayacak şekilde düzeltilerek kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:0d231657216c",
+   "ozet": "Bina bahçelerindeki açık oturma yerlerine dair kurallar yeniden düzenlendi; yeni şartlar karar ekinde, metinde ayrıntılı yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:b345601a8bfe",
+   "ozet": "Maltepe Mahallesi 2903 ada 53 parsel ve kuzeyindeki alana bağışçı tarafından Konyalı Hacı Veyiszâde Camii ve eklentilerinin yapılmasına dair protokol kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:bb6079fa4d38",
+   "ozet": "Kazlıçeşme Mahallesi 774 ada 63 parselde aile sağlığı merkezi ve 112 acil sağlık istasyonu yapılması için alanın 25 yıllığına İl Sağlık Müdürlüğü'ne bedelsiz verilmesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Kazlıçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:94b3f8d88bc9",
+   "ozet": "Meclis başkan ve üyelerine toplantı başına huzur hakkı ile meclis üyesi başkan yardımcılarına aylık ödeneğin 2023'te kanundaki üst sınırdan ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:8b696c2276fe",
+   "ozet": "2023'te 40 mühendis, 8 mimar, 4 şehir plancısı, 3 avukat gibi kadrolarda tam zamanlı sözleşmeli personel çalıştırılması ve ücretlerinin ücret tavanından ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:794320a79403",
+   "ozet": "Muzaffer Öztürk'ün başvurusuyla Merkezefendi Mahallesi 2957 ada 35 parseldeki binanın değişiklik içeren yenileme avan projesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Merkezefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:c897b7b4e6c5",
+   "ozet": "Beştelsiz Mahallesi'nde iki isimsiz yola \"Mehmet Camlı Sokağı\" ve \"Ihlamur Sokağı\", Veliefendi Mahallesi'nde bir yola \"Sude Vardar Sokağı\" adı verildi; Çimen 1, 2 ve 3 sokakları kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    },
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Veliefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:c6a9eb27bafa",
+   "ozet": "Kazlıçeşme Mahallesi 3339 ada 20 parseldeki 13.808,06 m²'lik alanda devir sözleşmesi imzalayan maliklerin taşınmazlarının Bakanlığa devredilmek üzere belediye adına tescili kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Kazlıçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:6e15a6e54017",
+   "ozet": "Belediyenin 2022 yılı kesin hesabı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a16c247f0e3e",
+   "ozet": "1.Amatör Lig'de grubunu birinci bitirip Süper Amatör Lig'e çıkan Eroğlu Spor Kulübü sporcularına 25.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:7229361498b4",
+   "ozet": "1.Amatör Lig 11. grupta birinci olup Süper Amatör Lig'e çıkan İstanbul Batı Trakya Türkleri Spor Kulübü sporcularına 25.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:ed683b182c66",
+   "ozet": "Veliefendi Mahallesi 2800 adada yapılacak Veliefendi Yüzme Havuzu'nda Gençlik ve Spor Bakanlığı ile Spor Toto reklamlarına karşılık reklam bedeli alınmasına dair sözleşme onaylandı; bedel metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Veliefendi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:bc8ff039c726",
+   "ozet": "\"Türk Sanatında Bir Okul: Cahide Keskiner\" kitabının perakende satış fiyatı 165,00 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:cfb303743bd6",
+   "ozet": "1.Amatör Lig 5. grupta birinci olup Süper Amatör Lig'e çıkan Tepebağ Kültür Spor Kulübü sporcularına 25.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:4a47d8cf3362",
+   "ozet": "Hentbol Erkekler 1.Lig'de Süper Lig'e yükselme play-off'una kalan Irmak Spor Kulübü sporcularına 10.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:72c73dcda7f0",
+   "ozet": "Belediye hizmetlerinde kullanılmak üzere bir adet yerli üretim TOGG T10X V2 RWD uzun menzil elektrikli SUV alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:b2c69d4e05bb",
+   "ozet": "Belediyenin memur dolu kadro değişiklik cetveli kabul edildi; hangi kadroların değiştiği karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:e34410ec8851",
+   "ozet": "Belediyenin memur boş kadro değişiklik cetveli kabul edildi; hangi kadroların değiştiği karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:802052b37694",
+   "ozet": "Destek Hizmetleri, Zabıta, İmar ve Şehircilik, Fen İşleri ve diğer müdürlüklerin 2024 ücret tarifeleri kabul edildi; fiyatlar karar ekindeki kitapçıkta, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:86d9c9043a32",
+   "ozet": "Zabıta personeline aylık maktu fazla çalışma ücretinin 2024 bütçe kanunundaki üst sınırdan ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:ecfc5ebbd312",
+   "ozet": "2024'te meclisin ağustosta tatil yapması, toplantıların 02 Ocak 2024 Salı, 05 Şubat 2024 Pazartesi gibi tarihlerde, nisanda ise seçim sonrası kendiliğinden yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:849546309201",
+   "ozet": "Maltepe Mahallesi 2903 ada 60 parseldeki belediyeye ait 148,67 m²'lik hissenin İlçe Milli Eğitim Müdürlüğü kullanımı için 25 yıllığına Milli Eğitim Bakanlığı'na bedelsiz verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a57c4f8653b6",
+   "ozet": "İlçede elektrikli araç şarj istasyonları kurulup en fazla 10 yıl süreyle işletilmek üzere kiraya verilmesi kabul edildi; istasyonların yerleri metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:0a266d00b0cb",
+   "ozet": "19.06.2023 tarihli kentsel dönüşüm plan notlarına göre donatı alanı sayılacak taşınmazların belediyeye bedelsiz devri işlemlerini yapmak üzere belediye başkanına yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:2abc3d48b72c",
+   "ozet": "\"Sezai Karakoç Kitabı\"nın perakende satış fiyatı 335 TL, toptan fiyatı 217,75 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:47cc3e29424c",
+   "ozet": "Belediyenin memur dolu kadro değişiklik cetveli kabul edildi; hangi kadroların değiştiği karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:cf892280a602",
+   "ozet": "Gizli oylamada 45 iş günü çalışacak Denetim Komisyonu'na Cemal Merdan ve Fatma Balcı Acar 21'er oyla, Hasan Hüseyin Üsküdar 12 oyla seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:78fdd5d69781",
+   "ozet": "2024'te Başsavcılığa yakıtı ve bakımı belediyece karşılanan binek araç, İlçe Emniyet Müdürlüğü'ne bakımı ve yakıtı belediyece karşılanan 9 hizmet aracı verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:121506b1202b",
+   "ozet": "Meclis başkan ve üyelerine toplantı başına huzur hakkı ile meclis üyesi başkan yardımcılarına aylık ödeneğin 2024'te kanundaki üst sınırdan ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:755bd496803c",
+   "ozet": "Özbekistan'ın Navoi Belediyesi ile kardeş kent ilişkisi kurulması ve protokol için belediye başkanına yetki verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a2a9c3f1af19",
+   "ozet": "Belediyenin memur dolu kadro değişiklik cetveli kabul edildi; hangi kadroların değiştiği karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:e2417e1b35e0",
+   "ozet": "Seyitnizam Mahallesi 3193 ada 3 ve 4 parsellerde bağışçı tarafından Dutluk Camii Kur'an Kursu yapılmasına dair protokol onaylandı.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Seyitnizam"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:e37b382f6cea",
+   "ozet": "Kazlıçeşme Mahallesi 1625 ada 39 ve 44 parsellerdeki Yedikule Devlet Hastanesi'nin Sur Tecrit Alanı'ndaki mimari avan projesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Kazlıçeşme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:c840ecca4e6d",
+   "ozet": "Nuripaşa Mahallesi 2890 ve 2276 adalardaki plan değişikliğine 2276 ada 132 parselin sahibi Murat Yüksel'in yaptığı itiraz reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Nuripaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:4e715e686d5a",
+   "ozet": "Seyitnizam Mahallesi 3250 ada 67 parsel ticaret alanından, emsal artırılmadan özel sağlık tesisi alanına alındı ve çevresindeki yollar yeniden düzenlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Seyitnizam"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:b41c7e8fe5b2",
+   "ozet": "Zeytinburnu Sosyal Hizmet Merkezi'nin kira bedelinin belediye ile Aile ve Sosyal Hizmetler İl Müdürlüğü arasında yarı yarıya ödenmesine dair yeni protokol için belediye başkanına yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:0fe0ce7d0f2a",
+   "ozet": "Türk Dünyası Belediyeler Birliği koordinasyonundaki Filistin'e gıda, yakıt ve su gibi insani yardım projesine belediyenin nakdi destek vermesi ve miktarı belirlemesi için başkana yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:24ce9265be4f",
+   "ozet": "23.Balkan Taekwondo Şampiyonası'nda 55 kg'da üçüncü olan Cihan Spor Kulübü sporcusu Begüm Zeynep Taşkın'a 3.500,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:e1a21450facc",
+   "ozet": "\"Hüsamettin Arslan Kitabı\"nın perakende satış fiyatı 220,00 TL, toptan fiyatı 143,00 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a01e73860814",
+   "ozet": "Belediyenin memur dolu kadro değişiklik cetveli kabul edildi; hangi kadroların değiştiği karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:33441f12f773",
+   "ozet": "Gizli oylamada Muhammet Kaynar'ın aday gösterdiği Cüneyt Tezcan 22 oyla iki yıllığına meclis 1. başkan vekili seçildi; Selamettin Yeniyol'un adayı Hasan Hüseyin Üsküdar 16 oy aldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:62d849e6cdc4",
+   "ozet": "Gizli oylamada Muhammet Kaynar'ın aday gösterdiği Beytullah Bıyık 22 oyla iki yıllığına meclis 2. başkan vekili seçildi; Selamettin Yeniyol 15 oy aldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:39a4140c95ab",
+   "ozet": "Divan katipliklerine Emrehan Sav ve Suna Düzenli asil, Abdulkerim Turdi ve Ömer Ekin yedek üye olarak 22'şer oyla seçildi; Süleyman Dağ, Hande Zuhal Gençgüven, Gülşen Kal Uzunyayla ve Özdenur Şentürk 16'şar oy aldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:72fcf7b0b439",
+   "ozet": "Gizli oylamada Emrehan Sav, Hakan Güler ve Mehmet Can İlgörmüş 22'şer oyla bir yıllığına encümen üyeliğine seçildi; Rifat Avcı, Metin Gönültaş ve Mürsel Çırak 16'şar oy aldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-zeytinburnu:14006dbbf1d5",
+   "ozet": "Muhammet Kaynar ve Selamettin Yeniyol'un önergeleriyle 5 kişilik ihtisas komisyonları bir yıllığına kuruldu ve üyeleri seçildi; Ridvan Çakar, Hakan Güler, Ömer Ekin gibi üyelerin tam listesi tabloda.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:fc5356726d0d",
+   "ozet": "Marmara Belediyeler Birliği meclisine asil üye olarak Abdulhakim Kaya, yedek üye olarak Mustafa Yalçınkaya seçildi; Fahrettin Karakılıç ve Rifat Avcı seçilemedi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:8a23235812f5",
+   "ozet": "Türk Dünyası Belediyeler Birliği meclisine asil üye olarak Abdulkerim Turdi, yedek üye olarak Suna Düzenli seçildi; Adem Uluocak ve Cemal Aydar seçilemedi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:57439506e2cd",
+   "ozet": "Tarihi Kentler Birliği meclisine asil üye olarak Ömer Ekin, yedek üye olarak Nazif Tunç seçildi; Gülşen Kal Uzunyayla ve Hande Zuhal Gençgüven seçilemedi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:e61c9e80e160",
+   "ozet": "Belediye memurlarının çoğunluğunun üye olduğu sendika ile sosyal denge tazminatı sözleşmesi yapmak üzere belediye başkanına yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:f3b40302a771",
+   "ozet": "Nisan 2024'ten itibaren tüm meclis toplantılarının sesli ve görüntülü olarak kaydedilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:2beb97b9e081",
+   "ozet": "Belediyenin 2023 yılı faaliyet raporu 16 ret oyuna karşı 22 kabul oyuyla kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:a5b0460a5eca",
+   "ozet": "Çırpıcı Mahallesi'nde park alanındaki 1659 ada 10 parselin kiracısı Fatıh Spor Faaliyetleri Ltd. Şti. ile tahliye davasının sulh sözleşmesiyle bitirilmesi kabul edildi; sulh şartları metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Çırpıcı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:567bea859960",
+   "ozet": "Hazine'nin kullandığı belediyeye ait taşınmazların, belediye ile Emek Personel A.Ş. ve Güven Personel Ltd. Şti.'nin vergi borçlarına karşılık Maliye Hazinesi'ne devri kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:3473fc820776",
+   "ozet": "Nuripaşa Mahallesi'nde 2862 ada bütününde, adayı 300 m², 490 m² ve 1.243 m²'lik parçalara bölen yolları yeniden düzenleyen plan değişikliği düzeltilerek kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Nuripaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:7f2bf1a31b00",
+   "ozet": "2.000 m² ve üstü yeni binalarda kazan dairesi ve tesisat şaftı sağlanması ve tüm maliklerin onayı şartıyla bireysel (ferdi) ısıtma sistemiyle ruhsat verilebilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:efb3bcb11876",
+   "ozet": "Amatör Lig'de şampiyon olup Bölgesel Amatör Lig'e çıkan Merkezefendi Spor Kulübü'ne 65.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:776bc4761c2f",
+   "ozet": "Belediyenin 2025-2029 yıllarını kapsayan stratejik planı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:cd5f63fbf125",
+   "ozet": "Belediyenin 2025 yılı için toplam 4.800.000.000,00 TL'lik analitik bütçesi komisyonda oy çokluğuyla uygun bulunup meclise sunuldu; meclis oylamasının sonucu metinde okunamıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:41452e14370b",
+   "ozet": "Belediyenin 2024 yılı kesin hesabı kabul edildi; 2024'te bütçe geliri 2.884.090.980,88 TL, gideri 2.854.740.485,76 TL oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:74807e9c48e2",
+   "ozet": "Maltepe Mahallesi 2918 ada 17 parseldeki belediyeye ait 4.172,50 m²'lik taşınmazın 480.000.000,00 TL değerle belediye ve şirketlerinin prim borçlarına karşılık Sosyal Güvenlik Kurumu'na devri kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Maltepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:86d944df1aa1",
+   "ozet": "14.06.2024 tarihli plan notlarına göre donatı alanı sayılacak taşınmazların belediyeye bedelsiz devri işlemlerini yapmak üzere belediye başkanına yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:564b22baf170",
+   "ozet": "TFF U18/B kategorisinde sezonu şampiyon bitiren Zafer Spor Kulübü sporcularına 15.000,00 TL ödül verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:f1a31d456b1e",
+   "ozet": "\"Abdülhak Şinasi Hisar Kitabı\"nın perakende satış fiyatı 300,00 TL, toptan fiyatı 200,00 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:ab852733dc78",
+   "ozet": "Belediyenin memur dolu ve boş kadro değişiklik cetvelleri kabul edildi; hangi kadroların değiştiği karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:3f8b3191bc6f",
+   "ozet": "Beştelsiz Mahallesi 1664 ada 118 ve 10 parsellerde itfaiye alanı başka yere taşındığından parselin kullanımını yeni duruma uyduran plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Zeytinburnu",
+     "mahalle": "Beştelsiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:715dbd4614f2",
+   "ozet": "2026 ve 2027'de ilçedeki okul, cami, sağlık merkezi ve bilgi evlerinde bakım, onarım ve yapım işleri için \"Kamu Binalarında Bakım ve Onarım Yapılması\" ihalesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-zeytinburnu:0c55d6933bca",
+   "ozet": "Murat Aydın'ın \"Zeytinburnu Belediye Başkanları\" kitabının perakende satış fiyatı 250,00 TL, toptan fiyatı 162,50 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
