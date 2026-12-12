@@ -308,3 +308,116 @@ def test_ozet_bekleyenler_yil_suzgeci(tmp_path):
         depo.kaydet(Karar(belediye="istanbul-tuzla", kaynak_id=f"y{i}", tarih=t, metin="x"))
     ids = depo.ozet_bekleyenler(["istanbul-tuzla"], yillar=[2026])
     assert [depo.getir(i).tarih for i in ids] == ["2026-11-02", "2026-03-01"]
+
+
+def test_dolgu_cumlesi_bulunur_ve_atilir():
+    from demokrasitakibi.ozet import denetim
+    oz = ("Cami Mahallesi'ndeki Ova Sokak'taki park \"Drama Parkı\" adını aldı. "
+          "Bu karar, mahalle sakinlerinin parkı kullanabilmesi için alınmıştır.")
+    assert denetim.dolgu_cumleleri(oz) == ["Bu karar, mahalle sakinlerinin parkı kullanabilmesi için alınmıştır."]
+    assert denetim.dolguyu_at(oz) == "Cami Mahallesi'ndeki Ova Sokak'taki park \"Drama Parkı\" adını aldı."
+    # Somut bilgi taşıyan cümle dolgu sayılmaz; tek cümle kalmazsa özet korunur
+    assert denetim.dolgu_cumleleri("Gül Sokağı'na 2.400 m²'lik Şifa Parkı yapılacak.") == []
+    tek = "Bu düzenleme yaşam kalitesine katkı sağlayacak."
+    assert denetim.dolguyu_at(tek) == tek
+
+
+def test_mevzuat_atfi_bulunur():
+    from demokrasitakibi.ozet import denetim
+    assert denetim.mevzuat_atiflari("5393 Sayılı Belediye Kanunu'nun 18. maddesi kapsamında kabul edildi.")
+    assert denetim.mevzuat_atiflari("Cami Mahallesi'nde Ova Sokak'taki parkın adı Drama Parkı oldu.") == []
+
+
+def test_metinde_olmayan_ad_ve_kisaltma():
+    from demokrasitakibi.ozet import denetim
+    kaynak = "TUZLA BELEDİYE BAŞKANLIĞI ... Cami Mahallesi Ova Sokak üzerindeki parkın \"Drama Parkı\" olarak isimlendirilmesi"
+    assert denetim.metinde_olmayan_adlar("Cami Mahallesi'ndeki Ova Sokak'taki Şifa Parkı \"Drama Parkı\" oldu.", kaynak) == ["Şifa"]
+    assert denetim.metinde_olmayan_adlar("Tuzla Belediyesi, Cami Mahallesi'nde parkın adını \"Drama Parkı\" yaptı.", kaynak) == []
+    uzun = "Birinci cümle. İkinci cümle. Üçüncü cümle."
+    assert denetim.kisalt(uzun) == "Birinci cümle. İkinci cümle."
+
+
+def test_ici_bos_sonuc_ve_aciklama_cumlesi():
+    from demokrasitakibi.ozet import denetim
+    assert denetim.bos_sonuc("2026 yılında belediye hizmetlerinde uygulanacak ücretler kabul edildi.")
+    assert not denetim.bos_sonuc("Emekliler çayı 3 TL'ye içecek; ücret tarifesi kabul edildi.")
+    assert denetim.dolgu_cumleleri("Komisyona üç kişi seçildi. Kararda hiçbir yer adı geçmiyor.") == ["Kararda hiçbir yer adı geçmiyor."]
+
+
+def test_resmi_olmayan_mahalle():
+    from demokrasitakibi.ozet import denetim
+    tuzla = ["Aydınlı", "Postane", "Şifa", "Evliya Çelebi"]
+    assert denetim.resmi_olmayan_mahalleler("Merkez Mahallesi'ndeki 8206 parsel spor alanı oldu.", tuzla) == ["Merkez"]
+    assert denetim.resmi_olmayan_mahalleler("Postane Mahallesi ve Evliya Çelebi Mahallesi'nde park yapıldı.", tuzla) == []
+
+
+# --- kişi adları -------------------------------------------------------------
+
+SECIM_METNI = (
+    "T.C. TUZLA BELEDİYE BAŞKANLIĞI Meclis Kararı KARAR TARİHİ 05.11.2026 KARAR NO 147 KARAR KONUSU "
+    "“Çevre, Sağlık ve Ulaşım Komisyonu Üye Seçimi” BELEDİYE MECLİSİNİ TEŞKİL EDEN ÜYELER Belediye Meclisi, "
+    "Belediye Başkanı Av. Eren Ali BİNGÖL’ün Başkanlığında; Üyelerden, Gökhan CAN, Özcan TÜRK, Ali Ekber KIZILKAN "
+    "ve Adem UÇAR’ın iştiraki ile toplandı. TEKLİF VE KARAR : Meclis Üyesi Hasan ÖZDEMİR hakkındaki tedbir "
+    "uzatıldı. K A R A R : Yapılan Açık Oylama Neticesinde; Çevre, Sağlık ve Ulaşım Komisyonu Üyeliklerine; "
+    "1- İbrahim Nazmi İŞ, 2- Mustafa GEDİKOĞLU, 3- Erdal Yasin TÜYSÜZ’ün seçilmeleri, 2’nci birleşimi, 1’inci "
+    "oturumunda oy birliğiyle kararlaştırılmıştır. Av. Eren Ali BİNGÖL Abdurrahman İSENÇ Arzu YELKEN "
+    "Belediye ve Meclis Başkanı Divan Kâtibi Divan Kâtibi"
+)
+RAPORLU_METIN = (
+    "Ahmet YILMAZ’ın iştiraki ile toplandı. TEKLİF : Şehit Rasim KALAY ve Gülendam ŞEN isimlerinin Aydınlı'da "
+    "isimsiz yollara verilmesi. HUKUK, TARİFELER VE İSİMLENDİRME KOMİSYONU RAPORU: Türel AĞYOL (Kom.Bşk.), "
+    "Volkan BEŞİROĞLU (Rpr.), Hakan TUNÇTÜRK (Üye), K A R A R : komisyon raporunun kabulüne oybirliğiyle "
+    "kararlaştırılmıştır. Ülkü SAKALAR Meclis 1’inci Başkan V."
+)
+
+
+def test_kisi_adlari_katilimci_ve_imzalar_haric():
+    adlar = denetim.kisi_adlari(SECIM_METNI)
+    assert adlar == ["Hasan Özdemir", "İbrahim Nazmi İş", "Mustafa Gedikoğlu", "Erdal Yasin Tüysüz"]
+    # komisyon raporu imzaları ve kararın altındaki imza bloğu sayılmaz
+    assert denetim.kisi_adlari(RAPORLU_METIN) == ["Rasim Kalay", "Gülendam Şen"]
+    # yalnızca kurum, yer ve kısaltma içeren metinde kişi yok
+    assert denetim.kisi_adlari("Tepeören Mahallesi 441 Ada 1 Parsel TOKİ hissesi. KARAR : kabul edildi.") == []
+    assert denetim.kisi_adlari("Belediye Başkanımız Sayın Av. Eren Ali BİNGÖL'e yetki verilmesi. "
+                               "oybirliğiyle kararlaştırılmıştır.") == ["Eren Ali Bingöl"]
+
+
+def test_eksik_kisi_adlari():
+    tam = ("Çevre, Sağlık ve Ulaşım Komisyonu'na İbrahim Nazmi İş, Mustafa Gedikoğlu ve Erdal Yasin Tüysüz seçildi; "
+           "Hasan Özdemir'in görevden uzaklaştırılması uzatıldı.")
+    assert denetim.eksik_kisi_adlari(tam, SECIM_METNI) == []
+    # ilk ad + soyad yeterli
+    assert denetim.eksik_kisi_adlari(tam.replace("İbrahim Nazmi İş", "İbrahim İş"), SECIM_METNI) == []
+    assert denetim.eksik_kisi_adlari("Çevre Komisyonu'na 3 meclis üyesi seçildi.", SECIM_METNI) == [
+        "Hasan Özdemir", "İbrahim Nazmi İş", "Mustafa Gedikoğlu", "Erdal Yasin Tüysüz"]
+    # adlar karakter sınırına sayılmaz
+    assert denetim.ozet_siniri(SECIM_METNI) > denetim.EN_UZUN_OZET
+
+
+def test_kisi_adi_yoksa_yeniden_istenir():
+    k = Karar(belediye="istanbul-tuzla", kaynak_id="t147", tarih="2026-11-05", karar_no=147, metin=SECIM_METNI)
+    eksik = "Çevre, Sağlık ve Ulaşım Komisyonu'na 3 meclis üyesi seçildi."
+    tam = ("Çevre, Sağlık ve Ulaşım Komisyonu'na İbrahim Nazmi İş, Mustafa Gedikoğlu ve Erdal Yasin Tüysüz seçildi; "
+           "Hasan Özdemir'in görevden uzaklaştırılması uzatıldı.")
+    s = Sahte(yanit(eksik), yanit(tam))
+    sonuc = HalkOzetiMotoru(s).uygula(k)
+    assert "adı geçen kişiler özette yok" in s.istemler[1] and "Mustafa Gedikoğlu" in s.istemler[1]
+    assert sonuc.durum == "tamam" and k.halk_ozeti == tam
+
+
+def test_kisaltma_kisi_adlarini_dusurmez():
+    k = Karar(belediye="istanbul-tuzla", kaynak_id="t147", tarih="2026-11-05", karar_no=147, metin=SECIM_METNI)
+    uc_cumle = ("Çevre, Sağlık ve Ulaşım Komisyonu'na üye seçildi. Seçim oybirliğiyle yapıldı. "
+                "Seçilenler İbrahim Nazmi İş, Mustafa Gedikoğlu, Erdal Yasin Tüysüz ve Hasan Özdemir.")
+    sonuc = HalkOzetiMotoru(Sahte(yanit(uc_cumle), yanit(uc_cumle))).ozetle(k)
+    assert "Mustafa Gedikoğlu" in sonuc.ozet
+    assert "kişi adları düşmesin diye özet kısaltılmadı" in sonuc.uyarilar
+
+
+def test_istem_kisi_adi_kurali():
+    assert "KİŞİ ADLARI" in istem.SISTEM
+    from demokrasitakibi.ozet import api
+    assert "adlarını yazma" not in api.EK_KURALLAR
+    # API örnekleri de güncel kurallara uyar: kısa, oybirliği yok
+    for _, ozet, _ in api.ORNEKLER:
+        assert len(denetim.cumleler(ozet)) <= 2 and "oybirliğiyle" not in ozet
