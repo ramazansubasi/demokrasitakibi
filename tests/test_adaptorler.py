@@ -70,6 +70,23 @@ def test_besiktas_json_yeniden_eskiye():
     assert k[0].belgeler == [] and k[0].ham["yil"] == 2026
 
 
+def test_besiktas_pdfsiz_ay_kararlari_bolunur():
+    icerik = ('<p><strong>5 Ekim 2009 Meclis Kararları</strong></p><p><strong>2009 / 64 Karar</strong></p>'
+              '<p>Belediye Meclisimizin 05 Ekim 2009 tarihli EKİM dönemi toplantısının 1. birleşiminde, '
+              'kardeş şehir protokolüne OYBİRLİĞİ ile karar verildi.</p>'
+              '<p><strong style="color: red">2009/65 KARAR :</strong></p><p>Akat Mahallesi 1357 ada '
+              'plan değişikliğine OYÇOKLUĞU ile karar verildi.</p>')
+    veri = {"data": [{"year": 2009, "months": [{"month": 10, "decinions": [
+        {"id": 7, "title": None, "fileUrl": None, "content": icerik}]}]}]}
+    k = list(BesiktasAdaptor("istanbul-besiktas", getir=lambda u: veri).kararlari_listele())
+    assert [x.kaynak_id for x in k] == ["7#2009/65", "7#2009/64"]
+    assert [x.karar_no for x in k] == [65, 64]
+    # Tarihi yazmayan karar aynı oturumun tarihini alır; oturum başlığı metne katılmaz
+    assert [x.tarih for x in k] == ["2009-10-05", "2009-10-05"]
+    assert k[1].metin.startswith("Belediye Meclisimizin 05 Ekim 2009") and "Meclis Kararları" not in k[1].metin
+    assert k[0].metin.startswith("Akat Mahallesi") and k[0].belgeler == []
+
+
 def test_catalca_tek_sayfa():
     sayfa = '''
     <div class="aski-content-frame" onclick="return openPdfViewer(&quot;/uploads/pdfs/document/meclis-kararlari/a-1.pdf#toolbar=0&quot;, &quot;Kaleiçi Mahallesi plan değişikliği&quot;, event, &quot;classic&quot;)" style="cursor:pointer;">
