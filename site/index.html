@@ -55,6 +55,12 @@ h1{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(40px,7vw,7
 .keys small{color:#b9c4f0;font-size:12px;margin-left:3px;font-variant-numeric:tabular-nums}
 .keys button.on small{color:#fff}
 .ipucu{margin:8px 0 0;font-size:12px;color:#b9c4f0}
+.tarih{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 16px;font-size:14px;color:#cfd8ff}
+.tarih .th{font-size:13px;font-weight:700;color:#fff;letter-spacing:.02em;margin-right:4px}
+.tarih label:not(:first-of-type){margin-left:6px}
+.tarih select{font:inherit;font-size:15px;padding:7px 10px;border:0;border-radius:8px;background:#fff;color:#121a33;min-width:8.5em}
+.tarih select:disabled{opacity:.6}
+@media(max-width:600px){.tarih{display:grid;grid-template-columns:auto minmax(0,1fr)}.tarih .th{grid-column:1/-1}.tarih label:not(:first-of-type){margin-left:0}}
 .keys button:disabled{opacity:.35;cursor:default}.keys button:disabled:hover{background:none}
 main{display:grid;gap:40px;padding-block:32px 56px}
 @media(min-width:900px){main{grid-template-columns:minmax(0,7fr) minmax(0,4fr)}}
@@ -135,15 +141,14 @@ summary{cursor:pointer;color:var(--lnk);font-weight:600}
   <h1 id="ad">Mahallem</h1>
   <div class="kpis" id="kpis"></div>
   <div id="seritkutu" hidden>
+    <div class="tarih" role="group" aria-label="Tarihe göre süz"><span class="th">Tarih</span><label for="fy">Yıl</label><select id="fy"></select><label for="fa">Ay</label><select id="fa"></select></div>
     <div class="strip" id="strip" aria-label="Yıllara göre bu mahalleyi anan kararlar"></div>
     <div class="mlab" id="mlab"></div>
     <p class="kh" id="kh">Karar konuları<span id="khy"></span></p>
     <div class="keys" id="keys" role="group" aria-labelledby="kh"></div>
     <p class="kh" id="mh">Hangi meclis</p>
     <div class="keys" id="mec" role="group" aria-labelledby="mh"></div>
-    <div id="aykutu" hidden><p class="kh" id="ah">Aylar<span id="ahy"></span></p>
-    <div class="keys" id="aylar" role="group" aria-labelledby="ah"></div></div>
-    <p class="ipucu">Bir yıla, aya, konuya ya da meclise dokun, o kararlar listelensin. Tekrar dokununca seçim kalkar.</p>
+    <p class="ipucu">Yıl ve ayı yukarıdan seç ya da grafikte bir yıla dokun; konuya ya da meclise dokununca o kararlar listelenir. Tekrar dokununca seçim kalkar.</p>
   </div>
 </div></section>
 
@@ -315,14 +320,18 @@ async function render(){
   if(st.kat)$('kall').onclick=()=>{st.kat=null;st.lim=10;render()};
   $('alert').innerHTML='';
   if(c.kind!=='mahalle'&&st.lim===10)$('tl').innerHTML='<li class="bos">Kararlar yükleniyor…</li>';
-  if(!st.year)$('aykutu').hidden=true;
+  $('fy').innerHTML='<option value="">Tüm yıllar</option>'+[...YRS].reverse().map(y=>`<option value="${y}">${y} (${ycount(Y[y]).toLocaleString('tr-TR')})</option>`).join('');
+  $('fy').value=st.year?String(st.year):'';
+  $('fa').disabled=!st.year;
+  $('fa').innerHTML=st.year?'<option value="">Tüm aylar</option>'+AYTAM.map((t,n)=>`<option value="${String(n+1).padStart(2,'0')}">${t}</option>`).join(''):'<option value="">Önce yıl seç</option>';
+  $('fa').value=st.ay||'';
   const {items,total:n,yil}=await listItems();
   if(my!==seq||c!==cur)return;
   // Aylar: seçili yılın kararları, konu ve meclis seçimine göre
   if(st.year&&yil){
     const as={};yil.filter(k=>okat(k)&&omec(k)).forEach(k=>{const a=(k.tarih||'').slice(5,7);if(a)as[a]=(as[a]||0)+1});
-    $('ahy').textContent=` · ${st.year}`;$('aykutu').hidden=false;
-    $('aylar').innerHTML=AY.map((t,n)=>{const a=String(n+1).padStart(2,'0'),v=as[a]||0;return `<button type="button" data-a="${a}" class="${st.ay===a?'on':st.ay?'dim':''}" aria-pressed="${st.ay===a}"${v||st.ay===a?'':' disabled'} title="${AYTAM[n]} ${st.year}: ${v} karar">${t}<small>(${v})</small></button>`}).join('');
+    $('fa').innerHTML='<option value="">Tüm aylar</option>'+AYTAM.map((t,n)=>{const a=String(n+1).padStart(2,'0'),v=as[a]||0;return `<option value="${a}"${v||st.ay===a?'':' disabled'}>${t} (${v})</option>`}).join('');
+    $('fa').value=st.ay||'';
   }
   const pool=c.kind==='mahalle'?data:items;
   $('alert').innerHTML=pool.filter(k=>k.aski_bitis&&days(k.aski_bitis)>=0).map(k=>`<div class="alert"><span class="n">${days(k.aski_bitis)} gün</span><p><b>İtiraz süresi işliyor.</b> “${esc(k.baslik)}” askıda. ${fmt(k.aski_bitis)} tarihine kadar belediyeye dilekçeyle itiraz edebilirsin.</p></div>`).join('');
@@ -480,7 +489,8 @@ $('sel').onchange=e=>go($('ilc').value+(e.target.value?'/'+e.target.value:''));
 $('strip').onclick=e=>{const b=e.target.closest('[data-y]');if(b){const y=+b.dataset.y;st.year=st.year===y?null:y;st.ay=null;st.lim=10;render()}};
 $('keys').onclick=e=>{const b=e.target.closest('[data-k]');if(b){const k=b.dataset.k;st.kat=st.kat===k?null:k;st.lim=10;render()}};
 $('mec').onclick=e=>{const b=e.target.closest('[data-m]');if(b){const m=b.dataset.m||null;st.mec=st.mec===m?null:m;st.lim=10;render()}};
-$('aylar').onclick=e=>{const b=e.target.closest('[data-a]');if(b&&!b.disabled){const a=b.dataset.a;st.ay=st.ay===a?null:a;st.lim=10;render()}};
+$('fy').onchange=e=>{st.year=e.target.value?+e.target.value:null;st.ay=null;st.lim=10;render()};
+$('fa').onchange=e=>{st.ay=e.target.value||null;st.lim=10;render()};
 addEventListener('hashchange',route);
 // Logo: bütün seçimleri (il/ilçe/mahalle, yıl, konu, hatırlanan mahalle, adres) sıfırlayıp ana ekrana döner
 $('ana').onclick=e=>{
