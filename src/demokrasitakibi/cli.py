@@ -50,7 +50,9 @@ def main(argv: list[str] | None = None) -> int:
     ia.add_argument("dosya", nargs="*", help="yalnızca bu dosyalar (boş: tohum/ altındakilerin hepsi)")
     oi = alt.add_parser("ozet-ice-aktar", help="tohum/halk-ozeti/ altındaki hazır Halk Özetlerini havuza yazar")
     oi.add_argument("dosya", nargs="*", help="yalnızca bu dosyalar (boş: tohum/halk-ozeti/ altındakilerin hepsi)")
-    alt.add_parser("eslestir", help="mahalle listeleri değişmese de tüm kararları yeniden eşleştir")
+    es = alt.add_parser("eslestir", help="mahalle listeleri değişmese de tüm kararları yeniden eşleştir")
+    es.add_argument("--gerekirse", action="store_true",
+                    help="yalnızca eşleştirme kuralları ya da mahalle/tarih düzeltme dosyaları değiştiyse")
     alt.add_parser("ozet")
     o = alt.add_parser("ozetle", help="havuzdaki kararlara Halk Özeti yaz")
     o.add_argument("belediye", nargs="*", help="yalnızca bu belediyeler (boş: hepsi)")
@@ -127,7 +129,7 @@ def main(argv: list[str] | None = None) -> int:
     if a.komut == "ozet-ice-aktar":
         return main_ozet_ice_aktar(depo, a)
     if a.komut == "eslestir":
-        print(eslestir(depo, zorla=True), "karar yeniden eşleştirildi")
+        print(eslestir(depo, zorla=not a.gerekirse), "karar yeniden eşleştirildi")
         return 0
     if a.komut == "ozet":
         for kod, n in sorted(depo.sayim().items()):
