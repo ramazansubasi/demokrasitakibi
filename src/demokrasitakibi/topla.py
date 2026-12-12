@@ -16,7 +16,7 @@ from pathlib import Path
 from . import http
 from .adapters import ADAPTORLER
 from .depo import Depo
-from .kayit import belediyeler, ilceler, mahalleler
+from .kayit import belediyeler, ilceler, mahalleler, tarih_duzeltmeleri
 from .mahalle import ilce_mahalle_bul, mahalle_bul
 from .models import Karar
 from .metin import bosluk, karar_no_bul, konu_bul, norm, pdf_metni, tarih_bul
@@ -120,6 +120,7 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
                 p.karar_no = karar_no_bul(p.metin)
             # Son çare: kaynağın yayın tarihi (karar tarihinden birkaç gün sonra olabilir)
             p.tarih = p.tarih or tarih_bul(p.metin) or p.ham.get("yayin_tarihi")
+            p.tarih = tarih_duzeltmeleri().get(p.id, p.tarih)  # kaynağın kendi yazım hatası
             mahalleleri_ata(p, mah, ilce_listesi)
             if ozetleyici is not None:
                 try:
@@ -151,7 +152,8 @@ def siralama(kodlar: list[str], depo: Depo) -> list[str]:
 
 
 # Eşleştirme kuralları değişince artırılır; mahalle listesi değişince de yeniden eşleştirilir
-ESLESTIRME_SURUMU = "4"  # 3: eksik konu ve karar no; 4: "<mahalle> 7747 ada 6 parsel" künyeleri
+ESLESTIRME_SURUMU = "5"  # 3: eksik konu ve karar no; 4: "<mahalle> 7747 ada 6 parsel" künyeleri;
+# 5: kaynağa özgü tarih düzeltmesi (Büyükçekmece PDF kutusu) ve data/tarih_duzeltme.json
 
 
 def _mahalle_kaynagi(belediye_kodu: str):
@@ -171,12 +173,14 @@ def mahalleleri_ata(k: Karar, mah: list[str], ilce_listesi=None) -> None:
 
 
 def _surum() -> str:
-    veri = resources.files(__package__).joinpath("data", "mahalleler.json").read_bytes()
+    veri = b"".join(resources.files(__package__).joinpath("data", ad).read_bytes()
+                    for ad in ("mahalleler.json", "tarih_duzeltme.json"))
     return ESLESTIRME_SURUMU + ":" + hashlib.sha1(veri).hexdigest()[:12]
 
 
 def eslestir(depo: Depo, zorla: bool = False) -> int:
-    """Havuzdaki kararların mahallelerini yeniden bulur; boş konu ve karar numarasını metinden doldurur.
+    """Havuzdaki kararların mahallelerini yeniden bulur; boş konu ve karar numarasını metinden doldurur,
+    tarihleri kaynağa özgü kurallarla ve data/tarih_duzeltme.json'la düzeltir.
 
     Mahalle listeleri ya da eşleştirme kuralları değiştiyse (veya `zorla`)
     çalışır; önceden toplanmış kararlar yeniden indirilmeden güncellenir.
@@ -186,6 +190,7 @@ def eslestir(depo: Depo, zorla: bool = False) -> int:
     if not zorla and depo.ayar("eslestirme_surumu") == surum:
         return 0
     kaynaklar: dict[str, tuple] = {}
+    duzeltici: dict[str, object] = {}
     sayi = 0
 
     def kararlar():
@@ -198,6 +203,13 @@ def eslestir(depo: Depo, zorla: bool = False) -> int:
             k.konu = k.konu or konu_bul(k.metin or "")
             if k.karar_no is None:
                 k.karar_no = karar_no_bul(k.metin or "")
+            # Tarih kuralı iyileşen kaynaklar (adaptörün tarih_duzelt kancası) ve elle düzeltmeler
+            if k.belediye not in duzeltici:
+                ad = belediyeler().get(k.belediye, {}).get("adaptor")
+                duzeltici[k.belediye] = getattr(ADAPTORLER.get(ad), "tarih_duzelt", None)
+            if duzeltici[k.belediye] is not None:
+                duzeltici[k.belediye](k)
+            k.tarih = tarih_duzeltmeleri().get(k.id, k.tarih)
             sayi += 1
             yield k
 
