@@ -73,6 +73,8 @@ def test_disa_aktar(tmp_path):
     # "Tüm ilçeler" ve "Tüm mahalleler" görünümleri için yıl yıl dosyalar
     assert i["istanbul"]["sayi"] == 3 and list(i["istanbul"]["yillar"]) == ["2026", "2025", "2024"]
     assert i["istanbul"]["yillar"]["2024"] == {"Park ve yeşil alan": 1}
+    # İl / İlçe meclisi süzgeci için yalnız il (İBB) kararlarının yıllık sayıları
+    assert i["istanbul"]["yillar_il"] == {"2025": {"Diğer": 1}}
     assert (tuzla["sayi"], list(tuzla["yillar"])) == (2, ["2026", "2024"])
     ist = json.loads((tmp_path / "site/veri/kapsam/istanbul/2025.json").read_text("utf-8"))
     assert [k["belediye"] for k in ist] == ["istanbul-ibb"]
@@ -113,6 +115,7 @@ def test_kapsam_ibb_ve_uzun_metin(tmp_path):
     i = disa_aktar(db, tmp_path / "site")
     tuzla = next(x for x in i["ilceler"] if x["kod"] == "istanbul-tuzla")
     assert tuzla["sayi"] == 2 and set(tuzla["yillar"]) == {"2025", "tarihsiz"}
+    assert tuzla["yillar_il"] == {"2025": {"Park ve yeşil alan": 1}}
     # Listelerde resmî metin yok; karar bir kez, metniyle veri/karar/<parça>.json'da
     ks = json.loads((tmp_path / "site/veri/kapsam/tuzla/2025.json").read_text("utf-8"))
     m = json.loads((tmp_path / "site/veri/mahalle/tuzla/aydinli.json").read_text("utf-8"))
