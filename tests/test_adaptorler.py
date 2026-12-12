@@ -1,3 +1,4 @@
+from demokrasitakibi.models import Karar
 from demokrasitakibi.adapters import (BesiktasAdaptor, CatalcaAdaptor, IBBAdaptor, SultangaziAdaptor,
                                        TuzlaAdaptor)
 
@@ -141,6 +142,53 @@ def test_buyukcekmece_tablo():
         (112, "2026-11-04", "2026-11-04"), (3, None, "2009-01-06")]
     assert k[0].konu == "BAHÇE DÜZENLEME PROJELERİ-04.11.2026-(112)"
     assert k[0].belgeler[0].url == "https://www.bcekmece.bel.tr/upload/files/bahce-112.pdf"
+
+
+def test_buyukcekmece_tarih_pdf_kutusundan():
+    """Satırdaki tarih (ör. "03 Ekim, 2002") karar tarihi değildir; PDF'in başlık kutusu esas alınır."""
+    from demokrasitakibi.adapters import BuyukcekmeceAdaptor
+    from demokrasitakibi.adapters.buyukcekmece import baslik_tarihi
+    a = BuyukcekmeceAdaptor("istanbul-buyukcekmece", getir_metin=lambda u: "")
+    kutu = ("T.C. BÜYÜKÇEKMECE BELEDİYE BAŞKANLIĞI MECLİS KARARI Karar Tarihi Karar No Kararın- "
+            "Türkiye Belediyeler Birliğine Üye Seçimi; 07 / 04 /2009 ( 20 ) Konusu BAŞKAN : ...")
+    k = Karar(belediye="istanbul-buyukcekmece", kaynak_id="u1", baslik="TÜRKİYE BELEDİYELER BİRLİĞİNE ÜYE SEÇİMİ-20",
+              ham={"yayin_tarihi": "2002-10-03"})
+    [k] = a.bol(k, kutu)
+    assert (k.tarih, k.karar_no) == ("2009-04-07", 20)
+    # Başlıkta yanlış yıl: kutu kazanır
+    k = Karar(belediye="istanbul-buyukcekmece", kaynak_id="u2", baslik="SOKAK İSMİ-10.01.2018-(20)", tarih="2018-01-10")
+    [k] = a.bol(k, kutu)
+    assert k.tarih == "2009-04-07"
+    # Kutudaki numara başlıktakiyle uyuşmuyor: PDF başka karara ait, başlık tarihi kalır
+    k = Karar(belediye="istanbul-buyukcekmece", kaynak_id="u3", baslik="ARSA SATIŞI-09.12.2016-(118)", tarih="2016-12-09")
+    [k] = a.bol(k, kutu)
+    assert (k.tarih, k.karar_no) == ("2016-12-09", 118)
+    # Başlıkta iki tarih: ilki anılan planın onay tarihi
+    assert baslik_tarihi("17.06.2004 ONAYLI-B.ÇEKMECE İMAR PLAN NOTU TADİLATI-06.04.2016-60") == "2016-04-06"
+
+
+def test_eslestir_tarihleri_duzeltir(tmp_path, monkeypatch):
+    from demokrasitakibi.depo import Depo
+    from demokrasitakibi.topla import eslestir
+    d = Depo(tmp_path / "k.sqlite")
+    metin = "Karar Tarihi Karar No Kararın- İmar Plan Notu İlavesi; 05 / 03 /2010 ( 16 ) Konusu"
+    d.kaydet(Karar(belediye="istanbul-buyukcekmece", kaynak_id="a", baslik="İMAR PLAN NOTU İLAVESİ-(16)",
+                   tarih="2004-06-17", karar_no=16, metin=metin))
+    # data/tarih_duzeltme.json: kaynağın kendi belgesindeki yazım hatası
+    sile = Karar(belediye="istanbul-sile", kaynak_id="x", tarih="2021-04-09")
+    d.kaydet(sile)
+    monkeypatch.setattr("demokrasitakibi.topla.tarih_duzeltmeleri", lambda: {sile.id: "2024-04-09"})
+    assert eslestir(d, zorla=True) == 2
+    k = d.getir(Karar(belediye="istanbul-buyukcekmece", kaynak_id="a").id)
+    assert k.tarih == "2010-03-05"
+    assert d.db.execute("SELECT tarih FROM karar WHERE id = ?", (k.id,)).fetchone()[0] == "2010-03-05"
+    assert d.getir(sile.id).tarih == "2024-04-09"
+
+
+def test_tarih_duzeltme_dosyasi():
+    from demokrasitakibi.kayit import belediyeler, tarih_duzeltmeleri
+    for kid, tarih in tarih_duzeltmeleri().items():
+        assert kid.split(":")[0] in belediyeler() and len(tarih) == 10
 
 
 def test_kagithane_yil_sayfalari():

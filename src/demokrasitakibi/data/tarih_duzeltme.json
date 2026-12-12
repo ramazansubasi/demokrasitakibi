@@ -1,0 +1,15 @@
+{
+  "aciklama": "Kaynağın kendi belgesinde yanlış yazılmış karar tarihleri. Her kayıt elle doğrulandı: aynı yılın komşu karar numaralarının tarihleriyle ve kararın konusuyla karşılaştırıldı. topla.eslestir ve toplayıcı bu tarihi her şeyin üstüne yazar.",
+  "kararlar": {
+    "istanbul-buyukcekmece:1dffc06aabea": {"tarih": "2019-01-07", "neden": "PDF kutusunda 07.01.2018; 2019/6-11 kararları 07.01.2019"},
+    "istanbul-buyukcekmece:37704d624c1e": {"tarih": "2021-10-18", "neden": "PDF kutusunda 18.10.2010; 2021/107-108 kararları 18.10.2021"},
+    "istanbul-buyukcekmece:7ed67fe9376b": {"tarih": "2024-04-07", "neden": "PDF kutusunda 07.04.2019; 2024/29-33 kararları 07.04.2024"},
+    "istanbul-buyukcekmece:6bd7e26af2e3": {"tarih": "2021-05-20", "neden": "2020 kesin hesabı; PDF kutusunda 20.05.2020, 2021/57-58 kararları 20.05.2021"},
+    "istanbul-buyukcekmece:d76a6db0300c": {"tarih": "2026-11-04", "neden": "Kasım 2026 yönetmelik eki; metinde 04.11.2026 tarih ve 111 sayılı karar"},
+    "istanbul-sile:dccd0141c06c": {"tarih": "2024-04-09", "neden": "Karar No 2024/23; PDF'te 09/04/2021 yazılmış"},
+    "istanbul-sile:4cc5dfe44c82": {"tarih": "2024-04-09", "neden": "Karar No 2024/21; PDF'te 09/04/2021 yazılmış"},
+    "istanbul-sile:bded03d4449c": {"tarih": "2024-04-09", "neden": "Karar No 2024/22; PDF'te 09/04/2021 yazılmış"},
+    "istanbul-sile:79d726258558": {"tarih": "2024-04-09", "neden": "Karar No 2024/24; PDF'te 09/04/2021 yazılmış"},
+    "istanbul-umraniye:cf87f55affa8": {"tarih": "2026-03-05", "neden": "Karar No 2026/20 (komisyon raporu); metindeki 15.05.2005 yazım hatası; 2026/16-24 kararları 05.03.2026"}
+  }
+}
