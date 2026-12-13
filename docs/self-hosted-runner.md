@@ -22,7 +22,7 @@ Ayarlar (depo → Settings → Secrets and variables → Actions → Variables):
 | Değişken | Varsayılan | Açıklama |
 |---|---|---|
 | `DT_OZET_MODEL` | `gemma3:4b` | Ollama modeli (bu makinede 12b belleğe sığmıyor, aşağıya bakın) |
-| `DT_OZET_DAKIKA` | `960` | Gece başına özet süresi; `0` özet yazmaz |
+| `DT_OZET_DAKIKA` | `0` | Gece başına yerel modelle özet süresi (dakika); `0` özet yazmaz. Halk Özetleri artık Claude tarafından yazıldığı için varsayılan kapalı |
 
 ## Kurulum (Windows)
 

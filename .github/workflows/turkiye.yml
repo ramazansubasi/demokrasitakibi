@@ -11,8 +11,8 @@ on:
   workflow_dispatch:
     inputs:
       ozet_dakika:
-        description: "Halk Özeti için süre (dakika); 0 = özet yazma"
-        default: "960"
+        description: "Yerel modelle (Ollama) Halk Özeti için süre (dakika); 0 = özet yazma"
+        default: "0"
       toplama:
         description: "Önce Türkiye kaynaklarını topla"
         type: boolean
@@ -67,8 +67,19 @@ jobs:
       - name: Halk Özetleri
         timeout-minutes: 1000
         run: |
-          $dk = "${{ github.event.inputs.ozet_dakika || vars.DT_OZET_DAKIKA || '960' }}"
-          if ($dk -eq "0") { "Özet yazımı kapalı"; exit 0 }
+          # Halk Özetleri artık Claude tarafından yazılıyor (tohum/halk-ozeti); yerel model varsayılan olarak kapalı.
+          # Açmak için DT_OZET_DAKIKA değişkenini ya da elle başlatmada ozet_dakika'yı 0'dan büyük yapın.
+          $dk = "${{ github.event.inputs.ozet_dakika || vars.DT_OZET_DAKIKA || '0' }}"
+          if ($dk -eq "0") { "Yerel modelle özet yazımı kapalı"; exit 0 }
+          # Ollama çalışmıyorsa başlatmayı dene; yine açılmazsa toplanan kararları kaybetmemek için uyarıyla geç
+          function OllamaAcik { try { Invoke-WebRequest -UseBasicParsing -TimeoutSec 5 http://localhost:11434/api/tags | Out-Null; $true } catch { $false } }
+          if (-not (OllamaAcik)) {
+            if (Get-Command ollama -ErrorAction SilentlyContinue) {
+              Start-Process ollama -ArgumentList serve -WindowStyle Hidden
+              foreach ($i in 1..12) { Start-Sleep 5; if (OllamaAcik) { break } }
+            }
+          }
+          if (-not (OllamaAcik)) { "::warning::Ollama (localhost:11434) çalışmıyor; Halk Özeti adımı atlandı"; exit 0 }
           $ek = @()
           foreach ($b in ("${{ github.event.inputs.ozet_belediye }}" -split "\s+")) { if ($b) { $ek += $b } }
           foreach ($y in ("${{ github.event.inputs.ozet_yil }}" -split "\s+")) { if ($y) { $ek += @("--yil", $y) } }
