@@ -1,0 +1,1408 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-cekmekoy:aa580117f279",
+   "ozet": "Alemdağ Mahallesi 5 pafta 279 parselde binaların ormana yaklaşma sınırı 3 metre olarak belirlendi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Alemdağ"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:9627679626a4",
+   "ozet": "Merkez Mahallesi 304 ada 1 parsel ve 3431 parsel, Taşdelen Mahallesi 422 ada 8, 450 ada 4 ve 868 parsel ile Hamidiye Mahallesi 258 ada 1 parsel yanındaki alanlar 29 yıllığına 1 TL bedelle TEDAŞ'a trafo yeri olarak verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Hamidiye"
+    },
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Taşdelen"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:bb69389c1e75",
+   "ozet": "Kirazlıdere Mahallesi 418 ada 1 parsel, Cumhuriyet Mahallesi 102 ada 15 parselin okul alanı olarak belediyeye devri karşılığında belediye hizmet alanından emsal 1.20 ticaret+hizmet alanına alındı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Kirazlıdere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:b11788c71c96",
+   "ozet": "Soğukpınar Mahallesi'nde Gençlik Caddesi ve Deva Sokak'ta kurulan Salı Pazarı, Ihlamur Caddesi, Canan Sokak ve Şölen Sokak üzerine taşınıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Soğukpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:40ccf0ee020b",
+   "ozet": "Çatalmeşe Mahallesi'nde arazi düzenlemesine ilişkin plan kararlarına yapılan itiraz, üst ölçekli plana aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Çatalmeşe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:85c8926fb329",
+   "ozet": "Cumhuriyet Mahallesi Demokrasi Caddesi No:4'teki Murat Çobanoğlu Kültür Merkezi'nin giriş katında yaklaşık 25,00 m²'lik alan, 3 yıllığına Cumhuriyet Mahallesi PTT Şubesi olarak kullanılmak üzere PTT'ye verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:f8bc07cc803f",
+   "ozet": "Koçullu Mahallesi 92 parsele ilişkin imar planı itirazları, Ömerli Mahallesi Merkez ve Koçullu Köyü nazım planına aykırı olduğu için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Koçullu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:768030f578dc",
+   "ozet": "Koçullu Mahallesi 92 ve 93 parsellere ilişkin imar planı itirazı, Ömerli Mahallesi Merkez ve Koçullu Köyü nazım planına aykırı olduğu için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Koçullu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:41e67680c31d",
+   "ozet": "Mehmet Akif Mahallesi Petek Sokak No:5'teki Mehmet Akif Kültür Merkezi'nin 2. katı, Sultançiftliği'ndeki Turgut Özal Kültür Merkezi ve Mimar Sinan Mahallesi'nde kiralanacak bir yer İSMEK kursları için İBB'ye bedelsiz verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Mehmet Akif"
+    },
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Mimar Sinan"
+    },
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Sultançiftliği"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:bb8a940f0707",
+   "ozet": "Mehmet Akif Mahallesi'ndeki Mevlana Parkı ve İbni Sina Parkı ile Merkez Mahallesi Kızılkaya Sokak'taki park alanında 21 m²'lik trafo yerleri için 29 yıllığına 1 TL bedelle TEDAŞ lehine irtifak hakkı kuruldu; AYEDAŞ adına alınan eski karar kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Mehmet Akif"
+    },
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:9da2922a99be",
+   "ozet": "Mimar Sinan Mahallesi 3315 parsel ile 2428 parseldeki trafo tesis alanının bir kısmı belediye hizmet alanına, bir kısmı otoparka çevrildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Mimar Sinan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:30b6386940ab",
+   "ozet": "Nişantepe Mahallesi imar planına yapılan itiraz, bölgede mahkeme kararıyla yeniden imar uygulaması yapılacağı için reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Nişantepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:3efcfe55b2d2",
+   "ozet": "Nişantepe Mahallesi'ni kapsayan plan kararlarına yapılan itiraz, bölgede mahkeme kararıyla yeniden imar uygulaması yapılacağı için reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Nişantepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:63e1415bf083",
+   "ozet": "Çamlık Mahallesi Şahinbey Caddesi'nde 3016 parsel yanındaki parkın 153.57 m²'lik kısmı için 29 yıllığına 1 TL bedelle TEDAŞ lehine trafo yeri irtifak hakkı kuruldu; AYEDAŞ adına alınan eski karar kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Çamlık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:9b24d9d1d374",
+   "ozet": "Çamlık Mahallesi Şahinbey Caddesi'nde 3016 parsel yanındaki parkın 153.57 m²'lik kısmı, 29 yıllığına 1 TL bedelle Anadolu Yakası Elektrik Dağıtım AŞ'ye trafo yeri olarak verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Çamlık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:5c0a3aede57d",
+   "ozet": "Sultançiftliği Mahallesi'nde belediye hizmet alanında kalan, belediyeye ait 16.994,19 m²'lik 884 parsel, değerleme komisyonunun belirleyeceği bedelle İBB'ye satılacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Sultançiftliği"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:7cc1c3e38c91",
+   "ozet": "Sultançiftliği Mahallesi'nde 105 ada 1 ve 4 parseller ile 109 ada 1, 2, 3 ve 4 parsellerin önündeki 12 metrelik imar yolu parsel sınırlarına göre kaydırıldı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Sultançiftliği"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:ae007f781740",
+   "ozet": "Reşadiye Mahallesi'nde belediyeye ait 192, 193 ve 200 parseller, İlçe Müftülüğünün talebiyle dini tesis yapılmak üzere Maliye Hazinesine bedelsiz devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Reşadiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:28a79ee13f16",
+   "ozet": "Reşadiye Mahallesi'nde belediyeye ait 780 m²'lik 192 parsel ve 9 m²'lik 200 parsel üzerine, Çiçek Kardeşler İş Makinaları şirketinin 800.000,00 TL'ye kadar şartlı bağışıyla cami yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Reşadiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:778a1ba30caf",
+   "ozet": "Reşadiye Mahallesi'ndeki kadastro çalışmaları için bilirkişiler seçildi; Ömerli Mahallesi için mevcut bilirkişilerle devam edilmesi teklifi onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Reşadiye"
+    },
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:3f55686e4297",
+   "ozet": "Reşadiye Mahallesi 1097 parseldeki çıkmaz yolun daire biçimli dönüş kısmı dikdörtgen yapıldı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Reşadiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:81b62459d947",
+   "ozet": "Merkez Mahallesi'nde belediyeye ait 3007,11 m²'lik 3198 parselde Avusturya Liseliler Vakfı'nın sosyal tesis yapma şartlı bağışı, 2,5 yılda tesis yapılmadığı için kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:af76d1359699",
+   "ozet": "Merkez Mahallesi'nde 108 ada 43 parsel yanındaki parkın 44,51 m²'lik kısmı, 29 yıllığına 1 TL bedelle TEDAŞ'a trafo yeri olarak verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:7381cb0790db",
+   "ozet": "Merkez Mahallesi'nde 74 ada 19 parsel yanındaki yol alanında 10.88 m²'lik trafo yeri, 30 yıllığına 1 TL bedelle TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:0bd88ce6bfb2",
+   "ozet": "Merkez Mahallesi F22d24a1b-1c paftasında, yapılaşması tamamlanmış bölgedeki arazi düzenleme sınırı kaldırıldı; uygulama yürürlükteki plana göre yapılacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:abe8e6b3bb51",
+   "ozet": "Taşdelen Mahallesi 774 parselde yolun yönü mevcut duruma göre düzeltildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Taşdelen"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:b82ce8fa67b8",
+   "ozet": "Taşdelen Mahallesi 534 adadaki Aydınlar Parkı içinde 49,28 m²'lik alan, 30 yıllığına 1 TL bedelle TEDAŞ'a trafo yeri olarak verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Taşdelen"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:1b19df647668",
+   "ozet": "Taşdelen Mahallesi 40 adada ilköğretim okulu alanının sınırı 40 ada 12 parsel sınırına göre çizildi, komşu parseller de kullanımlarına göre düzenlendi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Taşdelen"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:bd4a631a5eca",
+   "ozet": "Taşdelen Mahallesi 758 parsel, imar planında ticaret+konut, konut, park ve yol alanı olarak düzenlendi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Taşdelen"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:fc5e05b83f54",
+   "ozet": "Taşdelen Mahallesi Ihlamur Kuyu Caddesi'nde 285 ada 3 parsel yanındaki parkın 75,17 m²'lik kısmı için 30 yıllığına 1 TL bedelle TEDAŞ lehine trafo yeri irtifak hakkı kuruldu; AYEDAŞ adına alınan eski karar kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Taşdelen"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:c537bd877129",
+   "ozet": "Taşdelen Mahallesi'nde özel mülkiyete geçmiş 555 ada 19 parsel, orman alanından A-1 konut alanına alındı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Taşdelen"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:61ef679a41cb",
+   "ozet": "Taşdelen Mahallesi Ihlamurkuyu Caddesi'nde 285 ada 3 parsel yanındaki parkta 57,31 m²'lik alan, 30 yıllığına 1 TL bedelle Anadolu Yakası Elektrik Dağıtım AŞ'ye trafo yeri olarak verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Taşdelen"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:758780ab8834",
+   "ozet": "Taşdelen Mahallesi 698 parsel ile yanındaki yol ve parkın yerleri değiştirilerek konut alanı, çocuk parkı, park ve yol olarak yeniden planlandı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Taşdelen"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:5b812ec9e42a",
+   "ozet": "Taşdelen Mahallesi 871 parseldeki Çekmeköy Nikah Salonu'nun 190 araçlık otoparkı, zemin kattaki 5 dükkân, kokteyl salonu ve 1. kattaki restoran 10 yıllığına ihaleyle kiraya verilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Taşdelen"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:46609466e496",
+   "ozet": "Ömerli Mahallesi 87 ada 15, 17, 19, 21 parseller ile 37 ada 48 parsel ağaçlandırılacak alandan konut alanına alındı; 81 ada 44 parselin konut alanı yapılması itirazı orman yaklaşma sınırında kaldığı için reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:d30a1d6a975e",
+   "ozet": "Ömerli Mahallesi 106 ada 1, 107 ada 1, 109 ada 1 ve 88 ada 51-52 parseller ağaçlandırılacak alandan konut alanına alındı; 103 ada 2-3 ile 88 ada 83 ve 4 parsel itirazları reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:fe397c3a7911",
+   "ozet": "Ömerli Mahallesi 37 ada 39 parseldeki 7 metrelik yaya yolu plandan kaldırıldı; 15 metrelik yolun yeniden düzenlenmesi ve 3 kat yapılaşma itirazı reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:24b52e05375a",
+   "ozet": "Ömerli Mahallesi 38 ada 26 parselde 10 metrelik yolun kaldırılması, 12 metrelik yolun genişletilmesi ve E=0,60 yapılaşma hakkının artırılması itirazları reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:3251e4c35d2e",
+   "ozet": "Ömerli Mahallesi Merkez ve Koçullu Köyü imar planı ve plan hükümleri, itirazlar doğrultusunda yeniden düzenlendi ve hatalar düzeltildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-cekmekoy:5ddea0c8ed55",
+   "ozet": "Ömerli Mahallesi Doğu Bölgesi imar planında orman alanlarına ilişkin Kanlıca Orman İşletme itirazı reddedildi; 35 ada 23 parselin orman alanı yapılması için nazım plan değişikliği İBB'ye gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:ac20bd9ba789",
+   "ozet": "Ömerli Mahallesi 24 ada 4 parseldeki park alanının konut alanına çevrilmesi itirazı reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:b84e2b928aea",
+   "ozet": "Ömerli Mahallesi 32 ada 9 parselin imar yolundan giriş alabilmesi için plan değişikliği istenen itiraz, dönüş yeri olmayan çıkmaz yol oluşacağı için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:538f546f05f3",
+   "ozet": "Ömerli Mahallesi Doğu Bölgesi imar planında Üsküdar-Şile Otoyolu Ömerli Kavşağı'nın kamulaştırma sınırı, Karayolları'nın bildirdiği sınıra göre yeniden çizildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:88343f9212da",
+   "ozet": "Ömerli Mahallesi Merkez ve Koçullu Köyü imar planı ve plan hükümleri itiraz üzerine yeniden düzenlendi, hatalı çizim düzeltildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-cekmekoy:fd4d2841bec8",
+   "ozet": "Ömerli Mahallesi Doğu Bölgesi imar planının askıya çıkış tarihi 04.12.2014 olarak düzeltildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:2ab8240e435c",
+   "ozet": "Ömerli Mahallesi 4 ada 41 parsele ilişkin imar planı itirazı, nazım plana ve DSİ görüşüne aykırı olduğu için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:4a9c6974056c",
+   "ozet": "Ömerli Mahallesi 60 ada 1 parselin tarım dışı kullanıma açılması itirazı, önce nazım planda değerlendirilmesi gerektiği için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:74fb4976f4e7",
+   "ozet": "Tapuda Koçullu Köyü olarak geçen bölgedeki 131 ve 123 parsellere ilişkin imar planı itirazları, nazım plana aykırı olduğu için reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:c0fa41c2307f",
+   "ozet": "Ömerli Mahallesi Merkez Cami için 5 yıllığına bir konut kiralanacak ve imam lojmanı olarak kullanılmak üzere aynı süreyle Kaymakamlığa bedelsiz verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:d14cf3cb9735",
+   "ozet": "Tapuda Koçullu Köyü olarak geçen bölgedeki 123, 124, 131, 132, 136 ve 137 parsellere ilişkin imar planı itirazları, nazım plana aykırı olduğu için reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:f854a16f5651",
+   "ozet": "Ömerli Mahallesi 78 ada 9,10 ve 11 parsellere ilişkin imar planı itirazları, nazım plana aykırı olduğu için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:02185a4df02f",
+   "ozet": "Ömerli Mahallesi 36 ada 30, 31 ve 32 parsellere ilişkin imar planı itirazı, nazım plana ve DSİ görüşüne aykırı olduğu için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:22b208aa9351",
+   "ozet": "Ömerli Mahallesi 36 ada 34, 35 ve 40 parsellere ilişkin imar planı itirazı, mahkeme kararlarına ve nazım plana aykırı olduğu için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:36b0f7071d2e",
+   "ozet": "Ömerli Mahallesi'nde 105, 97, 62, 85, 84, 64 ve 82 adalardaki çok sayıda parsele ilişkin imar planı itirazları, nazım plana aykırı olduğu için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:4e0a9c61c106",
+   "ozet": "Ömerli Mahallesi 15 ada 17 parsele ilişkin imar planı itirazı, nazım plana ve DSİ görüşüne aykırı olduğu için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:60d71143033a",
+   "ozet": "Ömerli Mahallesi Hanedan Caddesi'ndeki 10 metrelik taşıt yoluna yapılan itirazlar, bölgedeki nazım ve uygulama planlarına aykırı olduğu için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:713b6c7ba77b",
+   "ozet": "Ömerli Mahallesi 37 ada 42, 43, 44, 45 ve 46 parsellere ilişkin imar planı itirazları, orman alanına dönen 2/B alanları nedeniyle reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:7b1c9e0c610e",
+   "ozet": "Ömerli Mahallesi 5 ada 18 parsel ile 15 ada 14 parsele ilişkin imar planı itirazları, nazım plana ve DSİ görüşüne aykırı olduğu için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:8c7961ca531c",
+   "ozet": "Ömerli Mahallesi 35 ada 24, 20 ve 26 parsellere ilişkin imar planı itirazları, nazım plana ve Kanlıca Orman İşletme görüşüne aykırı olduğu için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:ac9d18158e5c",
+   "ozet": "Ömerli Mahallesi 6 ada 5 parsele ilişkin imar planı itirazı, mahkeme kararlarına ve nazım plana aykırı olduğu için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:bf7c3694ce18",
+   "ozet": "Ömerli Mahallesi 35 adadaki 14 parsele (2, 3, 5, 6, 8, 9, 11, 14, 15, 16, 17, 18, 23, 25) ilişkin imar planı itirazları, nazım plana ve DSİ görüşüne aykırı olduğu için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:c87553d08c20",
+   "ozet": "Ömerli Mahallesi'nde 4, 5, 6, 13, 49, 50 ve 60 adalardaki parsellere ilişkin imar planı itirazları reddedildi; 50 ada 1 ve 20 parsellerin tarım dışı kullanımı önce nazım planda ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:21ea8316d199",
+   "ozet": "Yaşanabilir meydan, cadde ve sokaklar için Mimari Estetik Komisyonu kuruldu; komisyon hangi cadde ve sokaklarda hangi projelerin uygulanacağını belirleyecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:dfebbe85985c",
+   "ozet": "İlçe Milli Eğitim Müdürlüğü ve Gençlik Hizmetleri ve Spor Müdürlüğü ile ortak spor faaliyetleri için protokol yapılmasına karar verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:e5672ed7a217",
+   "ozet": "İlçedeki federasyona kayıtlı amatör spor kulüplerine 2016'da toplam 431.473,08 TL'yi geçmeyecek nakdi yardım yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:190196536240",
+   "ozet": "158 ada 1 parsel konut alanından çıkarılıp ağaçlandırılarak korunacak alan oldu; 7 metrelik yaya yolunun 202 ada 1 parsele kadar olan kısmı cep otoparkıyla biten 10 metrelik taşıt yoluna çevrildi, orman içindeki kısmı kaldırıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:46a6148bce0f",
+   "ozet": "İstanbul Kalkınma Ajansı'nın 2016 çocuk-genç, girişimcilik ve yenilikçi İstanbul destek programlarına proje başvurusu için Başkan Yardımcısı Latif Coşar yetkili kılındı; eş finansman belediye bütçesinden karşılanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:8822e40be33b",
+   "ozet": "İmar ve şehircilik hizmetlerinin 2016 ücret tarifesinde değişiklik ve eklemeler yapıldı; yeni ücretler karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:da02dbd95a2e",
+   "ozet": "Belediye müdürlüklerinin görevlerini ve çalışma kurallarını belirleyen düzenleme kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:3889176ec2be",
+   "ozet": "İlçenin tarihini ve kültürel mirasını anlatan bir sergi salonu ya da müze, belediyeye ait uygun bir taşınmaz üzerine yapılacak; bağış ve sponsorlarla protokol yapma yetkisi Belediye Başkanına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:4e36d294e72e",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında 363-364-367-370-376 adalar arasındaki 12 metrelik imar yolu yeniden düzenlendi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:4fc997b094e4",
+   "ozet": "Fas'ın Berrechid Belediyesi ile kardeş şehir ilişkisi kuruldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:525e80851865",
+   "ozet": "24 saat esasıyla çalışan zabıta ve özel güvenlik memurlarına 2016 fazla mesai ücreti, bütçe kanunundaki en üst miktar üzerinden ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:8ce011d23740",
+   "ozet": "Belediyede 2016'da çalıştırılacak tam zamanlı sözleşmeli personelin sayısı ve ücretleri belirlendi; ücretler karar ekindeki çizelgede, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:ba5620104fc7",
+   "ozet": "Belediyedeki 11 geçici işçinin 2016'da da çalışmaya devam etmesi için 132 adam/ay geçici işçi vizesi verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:014169bb63f3",
+   "ozet": "Meclis 2016'da her ayın ilk pazartesisi toplanacak (ör. 04 Ocak, 01 Şubat, 07 Mart); Ağustos ayı tatil.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:07caf2c81833",
+   "ozet": "Kaymakamlık ve bağlı kurumlarının personel ihtiyacı, belediyenin ihaleyle çalıştırdığı personelden 01.01.2016-31.12.2016 arasında görevlendirilerek karşılanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:31adb0d04bf3",
+   "ozet": "İlçedeki tüm mahalle muhtarlarına il dışında ya da Kıbrıs'ta 5 gün sürecek mevzuat eğitimi düzenlenecek; konaklama ve yol giderleri ile yeterli sayıda belediye personelinin katılımı belediye bütçesinden karşılanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:3910c54420b6",
+   "ozet": "Merkez'deki 992 parselde izinsiz yol ve kaldırım yapıldığı için kooperatifin açtığı tazminat davası, 132,25 m²'lik kısmın yol olarak terk edilmesi karşılığında 75.811,08 TL ödenerek uzlaşmayla kapatılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:54e4aebab7ab",
+   "ozet": "Belediyede boş olan 3. dereceli programcı kadrosu kaldırılıp yerine 1. dereceli ekonomist kadrosu açıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:b7a9b5d9b3de",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında enerji nakil hatlarının güzergâhı, TEİAŞ görüşüne göre yeniden çizildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:e83d7192b136",
+   "ozet": "İhtiyaç sahiplerine yapılacak yardımların kuralları yenilendi: yardımları artık Sosyal Yardım İşleri yürütecek, metindeki 'özürlü' ifadeleri 'engelli' olarak değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:2b4447ec3ea6",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında konut+ticaret (TK1, TK2, TK3) alanlarına, 750 m²'den küçük parsellerde açık ve kapalı çıkmaları emsal dışı sayan plan notu eklendi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:67ba745597e4",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında pasif yeşil alan tanımı değişti: yol, orman, karayolu kenarı, refüj, kavşak ve dere kenarındaki yeşil alanlar bu kapsama girdi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:84e14f420867",
+   "ozet": "Kuzey Marmara Otoyolu'nun ilçeden geçen kısmında Km:2+500 civarındaki proje değişikliği için imar planı değiştirildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:a32cef64f454",
+   "ozet": "Fas'a yapılacak teknik inceleme programına Belediye Başkanı, başkan yardımcıları, meclis üyeleri ve personelin katılmasına; giderlerin belediye bütçesinden karşılanmasına karar verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:b42d100fdd4a",
+   "ozet": "Sağlık İşleri Müdürlüğünün kapatılıp yerine Çevre Koruma ve Kontrol Müdürlüğü kurulması teklifi onaylanmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:d4d9b8c83b4d",
+   "ozet": "İmar Komisyonu'ndan ayrılan üyenin yerine yeni üye belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:6745878119ea",
+   "ozet": "Belediyenin 2016 bütçesi ile 2017-2018 bütçe tahminleri kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:2f254a572031",
+   "ozet": "Belediyenin 2016'da uygulayacağı, vergi ve harç dışındaki hizmet ücretleri belirlendi; ücret listesi karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:61cd9a88463a",
+   "ozet": "186 ada 12 parsele yapılan imar planı itirazı, kamusal alanları azaltacağı için reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:8f97d7d559a9",
+   "ozet": "157 ada 18 parsel ile 179 ada 3-5-6 parsellerde, 13.03.2015 tarihli nazım plan değişikliğine uygun olarak imar planı değiştirildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-cekmekoy:9d438cf4e065",
+   "ozet": "Bosna-Hersek'in Vogoşça kentiyle kardeş şehir ilişkisi kuruldu; protokol yapma yetkisi Belediye Başkanına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:2f569366771e",
+   "ozet": "Spor İşleri Müdürlüğünün görev ve çalışma kuralları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:4583b2a126d1",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında İstanbul-Şile Devlet Yolu'nun Paşaköy ve Alemdağ kavşaklarının kamulaştırma sınırı, Karayolları görüşüne göre yeniden çizildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:676cb693a7ce",
+   "ozet": "İnsan Kaynakları ve Eğitim Müdürlüğünün görev ve çalışma kurallarında değişiklik yapıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:6ffd3d716abf",
+   "ozet": "Basın Yayın ve Halkla İlişkiler Müdürlüğünün görev ve çalışma kurallarında değişiklik yapıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:be824895efd2",
+   "ozet": "Karataş Sokağı boyunca 85 adadaki yol güzergâhı ve blok yapılaşma kaldırıldı; alan E:0.80, en fazla 4 katlı A tipi konut alanı oldu (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:ed6c322cfc6c",
+   "ozet": "Belediyedeki dolu 3. dereceli Basın Yayın ve Halkla İlişkiler Müdürü kadrosunun derecesi değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:09f7465fe257",
+   "ozet": "İBB'nin ilçeye yapacağı, %80'i asfalt olmak üzere toplam 5.472.754,26 TL şartlı yardım kabul edildi; yardımı yanlışlıkla 4.104.565,70 TL gösteren önceki karar iptal edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:0f1375ff1a0d",
+   "ozet": "479 parselin kuzeyinde üzerinde site yapıları bulunan 314.54 m²'lik kısım konut alanına alındı ve 478-479 parsellerin güneyindeki 7 metrelik yol plandan kaldırıldı; diğer itirazlar reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:16985cf1fe61",
+   "ozet": "Alemdağ Geçitağzı Mevkii'ndeki 4471,22 m²'lik 564 parselde İBB ile ortak hizmet projesi yapılacak; protokol yetkisi Belediye Başkanına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:4e5f77e2bba3",
+   "ozet": "Belediye kadrosunda boş bir zabıta memuru kadrosu açıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:699f72ba1e30",
+   "ozet": "441, 511, 572, 573 ve 721 parsellerin önündeki 7 metrelik imar yolunun kaydırılması itirazı, kurum görüşlerine aykırı olduğu için reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:7d8243877fa0",
+   "ozet": "3 ada 6 parsele yapılan imar planı itirazı, üst ölçekli plana ve kurum görüşlerine aykırı olduğu için reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:95a5b643683f",
+   "ozet": "397 ada 2-3-5-6, 399 ada 5-6 ve 396 ada 1-2-3-4 parsellere yapılan imar planı itirazı, üst ölçekli plana aykırı olduğu için reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:9ac676c91e10",
+   "ozet": "Belediyeye ait yerlerdeki mevcut ve kurulacak reklam panoları 5 yıllığına açık artırmayla kiraya verilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:c3ea2cdf94ba",
+   "ozet": "İlçedeki asansörlerin periyodik kontrolü için bakanlığın yetkilendirdiği A tipi muayene kuruluşlarıyla protokol yapma ve değiştirme yetkisi Belediye Başkanına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:cdcd7902a096",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planının plan notlarında değişiklik yapıldı; ayrıntılar bilgi paftasında, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-cekmekoy:e7ae12cc88de",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında 115, 116, 128 adaların bir kısmı ile 127 adanın tamamı ve 2 ile 294 parselleri kapsayan park alanı nazım plandaki gibi düzenlendi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:96a7d58ea0a5",
+   "ozet": "Çekmeköy Belediyesi Spor Kulübü Derneği'nin belediyenin adını kullanmasına izin verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:0d49baab116b",
+   "ozet": "509 parseldeki park alanı kaldırılarak E:0.90, en fazla 6 katlı konut alanına alındı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:14bb75d7fb0b",
+   "ozet": "Yol alanında kalan bir yerin trafo yeri olarak verilmesi teklifi, hangi parsel olduğu belirsiz ve teknik inceleme eksik olduğu için onaylanmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:512fc26665b9",
+   "ozet": "363, 364, 367, 370 ve 376 adaları etkileyen 12 metrelik imar yolu, 364 ada 5 ve 19 parsellerin itirazı üzerine parsel cepheleri korunacak şekilde yeniden düzenlendi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:51ac7c1cfa51",
+   "ozet": "09.08.2015'te Rize'de yapılacak Çekmeköy Dağ Bisikleti Yarışları'nda dereceye giren sporculara ve hakemlere toplam 20.000,00 TL ödül verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:6e1307eaba01",
+   "ozet": "62 ada 9,10,11,17 ve 18 ile 78 ada 37,38,41, 42 ve 44 parsellerde unutulan 'E=0,25, en fazla 3 kat' yapılaşma koşulu plana işlendi; 6 ada 32 parselde karayolu kamulaştırma sınırı yeniden çizildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:94d9bf6b2a76",
+   "ozet": "363, 364, 367, 370 ve 376 adaları etkileyen 12 metrelik imar yolu, 370 ada 17 parselin itirazı üzerine parsel cepheleri korunacak şekilde yeniden düzenlendi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:a6a9fc3bc34f",
+   "ozet": "182 ada 8 ve 10 parseller park ve dinlenme alanından çıkarılıp E:0.90, en fazla 6 katlı konut alanına alındı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:c0d18808e593",
+   "ozet": "İBB'nin ilçeye yapacağı, %80'i asfalt olmak üzere toplam 4.104.565,70 TL şartlı yardım kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:1c281ee3d69f",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında 219 ada 1 parsele yapılan itiraz, kamusal alanları azaltacağı için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:2104bf0e4936",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında 975 parsele yapılan itiraz, üst ölçekli plana ve kurum görüşlerine aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:216b7011a98f",
+   "ozet": "İBB Ulaşım Planlama'nın onayladığı bir yol düzenlemesi için imar planı değiştirildi; yerin adı metinde geçmiyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-cekmekoy:27d309027ce5",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında 377 ada 5, 378 ada 1-2-3, 380 ada 4-5 ve 381 ada 2-4 parsellere yapılan itirazlar reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:2cc8b9a894db",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında 196 ada 1 ve 2 parsellere yapılan itiraz, üst ölçekli plana aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:383e5c8b6c5e",
+   "ozet": "Merkez Mahallesi'nde Kuzey Marmara Otoyolu'nun Çekmeköy-Çavuşbaşı Yolu güzergâhı için imar planı, Karayolları'nın kamulaştırmasına uygun olarak değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:5241722f90d8",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında 285 ada 5, 9 ve 12 parselden geçen yolun kaldırılması talebi reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:5b3125a44611",
+   "ozet": "479 parselin kuzeyinde üzerinde site yapıları bulunan 314.54 m²'lik kısım konut alanına alındı ve 478-479 parsellerin güneyindeki 7 metrelik yol plandan kaldırıldı; diğer itirazlar reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:66e0d3f76e9d",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında 250 ada 1, 2, 3, 4 ve 8 parsellere yapılan itiraz reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:7ba4bea54e33",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında 207 ada 3 parsele yapılan itiraz, üst ölçekli plana aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:879c8e2cff1f",
+   "ozet": "496 ada 1 ve 4, 501 ada 1 ile 502 ada 1 ve 2 parsellere yapılan itiraz, bölgede yeniden imar uygulaması yapılacağı için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:a2d477275908",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında 301 ada 5 parselde istenen değişiklikler, üst ölçekli plana aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:dde68b5d1680",
+   "ozet": "214 ada 6, 8, 9 ve 10 parsellerin okul alanından çıkarılması talebi reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:de9972bff3e5",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında 411 parsel için istenen plan değişikliği reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:e40540d04179",
+   "ozet": "Belediyenin 2014 yılı kesin hesabı ve taşınır mal kesin hesabı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:e44ce35f686b",
+   "ozet": "256 ada 8 parselin tamamı ve 256 ada 15 parselin spor alanındaki kısmı, spor alanından çıkarılıp E:0.90, en fazla 6 katlı konut alanına alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:e7320fec99aa",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında 205 ada 7 parsel için istenen plan değişikliği reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:ea3b92f181c0",
+   "ozet": "169 ada 1-2 parsel ve 471 parsel ile 165 ada 3, 4, 5 ve 6 parsellerin park alanında kalan kısımları konut alanına alındı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:f272642d3669",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planında 206 ada 3 parsele yapılan itiraz, üst ölçekli plana ve kurum görüşlerine aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:06b71ff221ad",
+   "ozet": "Belediye kadrosunda boş kalan bir müdür kadrosu 'Muhtarlık İşleri Müdürü' olarak açıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:1225c9324efd",
+   "ozet": "246 ada 6 parsele yapılan imar planı itirazı, yapılacak bir işlem bulunmadığı için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:1448cdee5fb5",
+   "ozet": "104 ada 10 parsele yapılan imar planı itirazı, üst ölçekli plana ve kurum görüşlerine aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:1d8a3999351a",
+   "ozet": "189 ada 12, 193 ada 1 ve 194 ada 1-2 parsellere yapılan imar planı itirazı, üst ölçekli plana ve kurum görüşlerine aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:1e11fd384acd",
+   "ozet": "106, 108 ve 109 adalar arasındaki yolların plandan kaldırılması itirazı reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:21cf18c3943f",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planının geneline yapılan itiraz, üst ölçekli plana ve kurum görüşlerine aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:24086dbc8e7f",
+   "ozet": "370 ada 1 ve 9, 408 ada 6, 203 ada 22, 200 ada 13 ve 366 ada 22 parsellerde yan ve arka bahçeye çıkma yapılabilmesi için plan notu değişikliği talebi reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:30e3775ffc4b",
+   "ozet": "11 parsele yapılan imar planı itirazı, üst ölçekli plana aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:36f306df6d6f",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planı ve plan notlarına yapılan bir itiraz, üst ölçekli plana ve kurum görüşlerine aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:3756c080cd42",
+   "ozet": "Belediye personeli için disiplin amirlerini belirleyen düzenleme, İçişleri Bakanlığı'nın örnek düzenlemesine göre hazırlanarak kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:56c9095a433f",
+   "ozet": "436 ada 2, 439 ada 1, 443 ada 1-3, 444 ada 1, 446 ada 1, 447 ada 1 ve 448 ada 2 parsellerde istenen plan değişiklikleri reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:584db654a35b",
+   "ozet": "Evde bakım hizmeti için personel hizmeti birden fazla yılı kapsayan ihaleyle alınacak; cenaze evlerine taziye çadırı kurma işi bu kapsama alınmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:5c9aa0e42f8d",
+   "ozet": "102 ada 1 parsele yapılan imar planı itirazı reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:60b81e7594ec",
+   "ozet": "Alemdağ Merkez ve Çevresi imar planı ve plan notlarına yapılan bir itiraz, üst ölçekli plana ve kurum görüşlerine aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:63dfeba1fcf2",
+   "ozet": "112 ada 2, 6 ve 33 parsellerde istenen plan değişiklikleri, üst ölçekli plana ve kurum görüşlerine aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:6498c238d7f0",
+   "ozet": "251 ada 21 parsele yapılan imar planı itirazı, üst ölçekli plana aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:6507d8905ec7",
+   "ozet": "Sultansuyu Caddesi'nden geçen park alanının kaldırılması itirazı reddedildi; alan enerji nakil hattı olup araç geçişini engellemiyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:6af81f0011ab",
+   "ozet": "101 ada 8 parsel ile 101 ada 21 parsel arasındaki yolun kaldırılması itirazı reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:6b9e691722a5",
+   "ozet": "572 ve 573 parsellerden geçen yolun kaydırılması itirazı, kurum görüşlerine aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:728dc24b90a8",
+   "ozet": "118 ada 1 parselde istenen değişikliklerin bir kısmı zaten İBB Meclisine gönderildiği için işlem yapılmadı, diğer talepler reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:79c8d1a189b6",
+   "ozet": "126 ada 4 parselden geçen imar yoluna yapılan itiraz, yolun sürekliliği için gerekli olduğundan reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:7a1b16b844cc",
+   "ozet": "İnsan Kaynakları ve Eğitim Müdürlüğünün görev ve çalışma kurallarında değişiklik yapıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:7d6fc537cdcd",
+   "ozet": "İlçedeki mahalle muhtarlıklarına, isterlerse elektrik, su, doğalgaz, internet, telefon ve temizlik giderleri için 01.01.2015'ten itibaren ayda 600,00 TL nakdi yardım yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:7f44f4f9059b",
+   "ozet": "152 ada 32 parsele yapılan imar planı itirazı, üst ölçekli plana ve kurum görüşlerine aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:84babb6c4ced",
+   "ozet": "496 ada 4, 436 ada 6 ve 500 ada 2 parsellere yapılan itirazlar, mahkeme kararıyla yeniden imar uygulaması yapılacağı için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:933039c63986",
+   "ozet": "708 parsele yapılan imar planı itirazı, üst ölçekli plana aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:9bd789c2b32b",
+   "ozet": "112 ada 2, 6 ve 33 parseller ile 527, 529, 531 ve 532 parsellere yapılan imar planı itirazı reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:9bf18891b498",
+   "ozet": "510 parselden geçen 10 metrelik araç yolunun kaldırılması ya da parselin güneyine kaydırılması itirazı reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:9cfaf9d6f050",
+   "ozet": "238 ada 1-3-4-6 ve 17 parsellerde istenen değişikliklerin bir kısmı zaten İBB Meclisine gönderildiği için işlem yapılmadı, diğer talepler reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:a7bd2236e376",
+   "ozet": "178 ada 3 ve 8 parsellerde istenen plan değişiklikleri, üst ölçekli plana ve kurum görüşlerine aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:ac9200a512d4",
+   "ozet": "Belediyenin 2014 yılı faaliyet raporu kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:c25655404d0e",
+   "ozet": "389 parsele yapılan imar planı itirazı, üst ölçekli plana ve kurum görüşlerine aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:cba013534be7",
+   "ozet": "298 ada 14 parsele yapılan imar planı itirazı, üst ölçekli plana aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:d5fcbe30daa5",
+   "ozet": "747 parsel üzerindeki park alanının kaldırılması itirazı, kamusal alanları azaltacağı için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:df7bf0b45a32",
+   "ozet": "Kamu ve özel üniversitelerle işbirliği protokolü yapma yetkisi Belediye Başkanına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:df95a4509004",
+   "ozet": "115 ada 5 parselin belediye hizmet alanından çıkarılması ve 115 ada 5 ve 10 parsellerin doğusundaki yolun kaydırılması itirazları reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:eeb727dc9842",
+   "ozet": "179 ada 3 parsele yapılan imar planı itirazı, üst ölçekli plana ve kurum görüşlerine aykırı olduğu için reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:f24c72bd5a04",
+   "ozet": "Belediye kadrosunda boş olan 7. dereceli muhasebeci kadrosu yeniden düzenlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:feb7c2339191",
+   "ozet": "KBS Kalıp Bağlama Sistemleri şirketinin, belediyenin göstereceği bir arsaya 500.000,00 TL değerinde sağlık ocağı yapma şartlı bağışı kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:b69d858eb096",
+   "ozet": "Meclisin 1 yıl görev yapacak 5'er üyeli 7 komisyonu kuruldu: Plan ve Bütçe, İmar, Hukuk ve Tarife, Eğitim-Kültür-Gençlik ve Spor, Harita ve Gecekondu Önleme, Çevre ve Sağlık, Aile ve Kadın.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:fd2f661e4f8c",
+   "ozet": "Belediye Encümenine 1 yıl görev yapmak üzere gizli oylamayla üç meclis üyesi seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
