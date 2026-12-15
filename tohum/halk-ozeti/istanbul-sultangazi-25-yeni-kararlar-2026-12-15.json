@@ -1,0 +1,35 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sultangazi:53848085cad7",
+   "ozet": "Uğur Mumcu Mahallesi 3857 ada 7 parsele ilişkin 1/1000 ölçekli plan teklifi karara bağlandı; yazıda kararın içeriği yer almıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Sultangazi",
+     "mahalle": "Uğur Mumcu"
+    }
+   ],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sultangazi:b1ef4db765d7",
+   "ozet": "Plan ve Proje Müdürlüğünün plan notu değişikliği teklifi karara bağlandı; yazıda değişikliğin içeriği yer almıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sultangazi:d7c57c08e4d3",
+   "ozet": "Gazi Mahallesi 984 ada 9 parsel hakkında karar alındı; kararın metni yayımlanmamış.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sultangazi:63ac1b8f09fb",
+   "ozet": "Gazi Mahallesi 984 ada 9 parsel hakkında karar alındı; kararın metni yayımlanmamış.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  }
+ ]
+}
