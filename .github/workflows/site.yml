@@ -51,10 +51,14 @@ jobs:
       - run: python -m demokrasitakibi ice-aktar
       # Eşleştirme/tarih kuralları değiştiyse havuzdaki kararlar gece toplamasını beklemeden düzelsin
       - run: python -m demokrasitakibi eslestir --gerekirse
-      - run: python -m demokrasitakibi site --cikti site
-      - uses: actions/configure-pages@v5
+      # Pages'in o anki adresi (özel alan adı tanımlanınca kendiliğinden o olur). İstenirse SITE_ADRESI
+      # depo değişkeniyle elle verilebilir. Sayfa göreli yollarla çalışır; adres yalnız paylaşım önizlemesi,
+      # kanonik link, robots.txt ve sitemap.xml için kullanılır.
+      - id: pages
+        uses: actions/configure-pages@v5
         with:
           enablement: true
+      - run: python -m demokrasitakibi site --cikti site --adres "${{ vars.SITE_ADRESI || steps.pages.outputs.base_url }}"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
