@@ -225,3 +225,25 @@ def test_mukerrer_kayit(tmp_path):
     d.db.commit()
     assert d.mukerrerleri_temizle() == ["istanbul-buyukcekmece:x"]
     assert d.db.execute("SELECT count(*) FROM karar").fetchone()[0] == 2
+
+
+def test_ozet_satiri_ve_tam_metin(tmp_path):
+    from demokrasitakibi.depo import Depo
+    from demokrasitakibi.models import Karar
+    d = Depo(tmp_path / "k.sqlite")
+    oz = "https://esenler.bel.tr/kurumsal/meclis-kararlari/karar-ozeti/"
+    d.kaydet(Karar(belediye="istanbul-esenler", kaynak_id=oz + "#114", tarih="2026-11-04", karar_no=114,
+                   baslik="Esenler Belediye Meclisinin ...", halk_ozeti="Kardeş belediye olundu."))
+    tam = Karar(belediye="istanbul-esenler", kaynak_id="https://esenler.bel.tr/.../114-nolu-meclis-karari/",
+                tarih="2026-11-04", karar_no=114, konu="Kardeş Belediye Olma Talebi", metin="tam metin")
+    d.kaydet(tam)  # kendi sayfası gelince özet satırı kalkar, Halk Özeti taşınır
+    assert [r[0] for r in d.db.execute("SELECT id FROM karar")] == [tam.id]
+    assert d.getir(tam.id).halk_ozeti == "Kardeş belediye olundu."
+    # Sonra yeniden gelen özet satırı eklenmez
+    d.kaydet(Karar(belediye="istanbul-esenler", kaynak_id=oz + "#114", tarih="2026-11-04", karar_no=114, baslik="x"))
+    assert d.db.execute("SELECT count(*) FROM karar").fetchone()[0] == 1
+    # Havuzda önceden ikisi birden varsa temizlik özet satırını siler
+    d.db.execute("INSERT INTO karar (id, belediye, kaynak_id, tarih, karar_no, veri) VALUES "
+                 "('istanbul-esenler:o', 'istanbul-esenler', ?, '2026-11-04', 114, '{}')", (oz + "#114",))
+    d.db.commit()
+    assert d.mukerrerleri_temizle() == ["istanbul-esenler:o"]
