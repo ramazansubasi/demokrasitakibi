@@ -16,8 +16,13 @@
 <meta name="theme-color" content="#1f3fae">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600..800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>try{if(localStorage.getItem('tema')==='koyu')document.documentElement.dataset.theme='dark'}catch(e){}</script>
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1020);--ink:light-dark(#121a33,#eef1fb);--mut:light-dark(#566079,#a3abc4);--line:light-dark(#e1e5ef,#232b45);--soft:light-dark(#f3f6fd,#121a30);--cob:light-dark(#1f3fae,#1a2f80);--lnk:light-dark(#1f3fae,#9db0ff);--tq:light-dark(#0f8f8f,#3cc9c4);--tom:light-dark(#d9361e,#ff6a4d)}
+:root[data-theme=dark]{color-scheme:dark}
+.tema{font:inherit;font-size:13px;font-weight:600;color:#fff;background:rgb(255 255 255/.12);border:1px solid rgb(255 255 255/.35);border-radius:99px;padding:4px 12px;min-height:32px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.tema:hover{background:rgb(255 255 255/.2)}.tema:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ilg .neden{display:inline-block;font-size:12px;font-weight:600;color:var(--mut);border:1px solid var(--line);border-radius:99px;padding:0 8px;margin-left:4px}
+:root{color-scheme:light;--bg:light-dark(#fff,#0b1020);--ink:light-dark(#121a33,#eef1fb);--mut:light-dark(#566079,#a3abc4);--line:light-dark(#e1e5ef,#232b45);--soft:light-dark(#f3f6fd,#121a30);--cob:light-dark(#1f3fae,#1a2f80);--lnk:light-dark(#1f3fae,#9db0ff);--tq:light-dark(#0f8f8f,#3cc9c4);--tom:light-dark(#d9361e,#ff6a4d)}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
@@ -177,7 +182,7 @@ dialog.hd::backdrop{background:rgb(8 12 30/.7)}
 </head>
 <body>
 <section class="hero" id="hero"><div class="in">
-  <div class="top"><a class="marka" id="ana" href="./" title="Ana ekrana dön"><img src="logo.svg" alt="" width="28" height="28"><b>Demokrasi Takibi</b></a>
+  <div class="top"><a class="marka" id="ana" href="./" title="Ana ekrana dön"><img src="logo.svg" alt="" width="28" height="28"><b>Demokrasi Takibi</b></a><button type="button" class="tema" id="tema" aria-pressed="false">Koyu tema</button>
     <div class="pick"><label for="il">İl</label><select id="il"><option value="istanbul">İstanbul</option></select><label for="ilc">İlçe</label><select id="ilc"></select><label for="sel">Mahalle</label><select id="sel"></select></div></div>
   <p class="ilce" id="ilce"></p>
   <h1 id="ad">Mahallem</h1>
@@ -217,7 +222,7 @@ const CATD={'İmar':'#d9361e','Ulaşım':'#1f6fd1','Park ve yeşil alan':'#0f8f6
 const AY=['Oca','Şub','Mar','Nis','May','Haz','Tem','Ağu','Eyl','Eki','Kas','Ara'];
 const $=id=>document.getElementById(id);
 const esc=t=>String(t??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-const dark=()=>matchMedia('(prefers-color-scheme: dark)').matches;
+const dark=()=>document.documentElement.dataset.theme==='dark';
 const col=c=>(dark()?CAT:CATD)[c]||CATD['Diğer'];
 const fmt=t=>{if(!t)return 'Tarih yok';const d=t.split('-');return `${+d[2]} ${AY[+d[1]-1]} ${d[0]}`};
 const TODAY=new Date();TODAY.setHours(0,0,0,0);
@@ -315,7 +320,7 @@ function card(k){
     <h3><a href="#karar/${esc(k.id)}" title="Bu kararın kalıcı linki">${esc(k.baslik)}</a></h3>
     <div class="ic iki"><div>${oz}${k.konum?'<dl class="tapu"></dl>':''}</div>${gorsel(k)}</div>
     <div class="tags"><span class="tag"><i style="background:${col(k.kategori)}"></i>${esc(k.kategori)}</span>${k.oylama?`<span class="tag oy">${esc(k.oylama)} ile kabul</span>`:''}${k.aski_bitis&&days(k.aski_bitis)>=0?`<span class="tag ask">Askıda · ${days(k.aski_bitis)} gün</span>`:''}${k.ilce_geneli?`<span class="tag" title="Belirli bir mahalleyi anmıyor; bütün ilçeyi ilgilendiriyor">İlçe geneli</span>`:''}${others.slice(0,cur.kind==='karar'?60:6).map(x=>(cur.m?'+ ':'')+mtag(x)).join('')}${others.length>(cur.kind==='karar'?60:6)?`<span class="tag">+${others.length-(cur.kind==='karar'?60:6)} mahalle</span>`:''}<button type="button" class="pay" data-pay="${esc(k.id)}" title="Bu kararın linkini paylaş ya da kopyala">Linki paylaş</button></div>
-    ${k.konum?'<div class="dgw"></div>':''}
+    ${ilgiliKutu(k)}
     <details data-id="${esc(k.id)}"${cur.kind==='karar'?' open':''}><summary>Resmî metin ve kaynak</summary>${src?`<p>${src}</p>`:''}${metin}</details>
   </article></li>`;
 }
@@ -569,13 +574,26 @@ function haritaKutu(k){
   return `<div class="hr md" data-hk="${esc(k.id)}"><div class="hm" role="img" aria-label="Kararın yeri, uydu görüntüsü"></div><div class="zm"><button type="button" data-z="1" aria-label="Yakınlaştır">+</button><button type="button" data-z="-1" aria-label="Uzaklaştır">−</button><button type="button" data-z="b" aria-label="Büyük haritada aç">⤢</button></div>
    <div class="alt"><span class="seg" data-k="src"><button type="button" data-v="osm" aria-pressed="false">Harita</button><button type="button" data-v="uydu" aria-pressed="true">Uydu</button></span><span class="seg" data-k="lvl"><button type="button" data-v="y" aria-pressed="true">Yakın</button><button type="button" data-v="c" aria-pressed="false">Çevre</button></span><a class="gm" href="#" rel="noopener" target="_blank">Google Haritalar'da aç</a></div></div>`;
 }
+// İlgili kararlar: aynı parsel, birbirine atıf, aynı yer (site.py / ilgili.py). Listelerde yalnız [id, neden] var;
+// başlık ve tarih kutu açılınca kararın kendi kaydından (veri/karar/) gelir.
+const NEDEN={p:'Aynı parsel',a:'Bu kararda anılıyor',d:'Bu karara dayanıyor',y:'Aynı yer'};
+const ilgiliLi=([i,n,t,b,bel,no])=>`<li><a href="#karar/${esc(i)}"><b>${fmt(t)}</b> · ${esc(bel)}${no?' · Karar '+esc(no):''}</a> <span class="neden">${NEDEN[n]||''}</span><br><span>${esc(b)}</span></li>`;
+function ilgiliKutu(k){
+  const l=k.ilgili||[];if(!l.length)return '';
+  const tam=l[0].length>2;
+  return `<details class="ilg" data-ilg="${esc(k.id)}"${cur.kind==='karar'?' open':''}><summary>İlgili kararlar (${l.length})</summary><ul class="dg"${tam?'':' data-yukle'}>${tam?l.map(ilgiliLi).join(''):'<li>Yükleniyor…</li>'}</ul></details>`;
+}
+$('tl').addEventListener('toggle',async e=>{
+  const d=e.target;if(!d.open||!d.dataset.ilg)return;const u=d.querySelector('[data-yukle]');if(!u)return;u.removeAttribute('data-yukle');
+  const k=await karAl(d.dataset.ilg);
+  if(k&&k.ilgili)u.innerHTML=k.ilgili.map(ilgiliLi).join('');else{u.innerHTML='<li>Yüklenemedi.</li>';u.setAttribute('data-yukle','')}
+},true);
 function gorsel(k){return k.konum?haritaKutu(k):uyeGorsel(k)||rakamGorsel(k)||ikonGorsel(k)}
 // Kararın geometrisi: veri/konum/<ilçe>.json'dan
 async function geo(k){
-  const z=k.konum||{},out={tur:z.p?'p':z.y?'y':'m',halka:[],nokta:null,parsel:[],diger:new Map(),ad:''};
+  const z=k.konum||{},out={tur:z.p?'p':z.y?'y':'m',halka:[],nokta:null,parsel:[],ad:''};
   if(z.p){for(const x of z.p){const [s,a]=ayir(x),d=await konumAl(s),e=(d.p||{})[a];if(!e)continue;
-      if(e.g){out.halka.push(...e.g);out.parsel.push([a,e])}
-      (e.k||[]).forEach(i=>{if(i!==k.id&&d.d&&d.d[i])out.diger.set(i,d.d[i])})}}
+      if(e.g){out.halka.push(...e.g);out.parsel.push([a,e])}}}
   else{const [s,a]=ayir(z.y||z.m),d=await konumAl(s),e=((z.y?d.y:d.m)||{})[a];out.ad=a;if(e){out.halka=e.g||[];out.nokta=e.c||null}}
   return out;
 }
@@ -632,9 +650,6 @@ function ekBilgi(kart,k,g){
       :g.parsel.slice(0,4).map(([a,e])=>[a,[e.m,fmtA(e.a),e.n].filter(Boolean).join(' · ')]).concat(g.parsel.length>4?[['',`+${g.parsel.length-4} parsel`]]:[])}
     else if(g.ad)r=[[g.tur==='y'?'Konum':'Mahalle',g.ad]];
     dl.innerHTML=r.filter(x=>x[1]).map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}
-  const w=kart.querySelector('.dgw');
-  if(w&&g.diger.size){const l=[...g.diger].sort((a,b)=>(b[1][0]||'').localeCompare(a[1][0]||''));
-    w.innerHTML=`<details><summary>${g.parsel.length>1?'Bu parsellerle':'Bu parselle'} ilgili diğer kararlar (${l.length})</summary><ul class="dg">${l.map(([i,[t,b,bel,no]])=>`<li><a href="#karar/${esc(i)}"><b>${fmt(t)}</b> · ${esc(bel)}${no?' · Karar '+esc(no):''}</a><br><span>${esc(b)}</span></li>`).join('')}</ul></details>`}
 }
 const GOZ='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){GOZ.unobserve(e.target);kartHarita(e.target)}}),{rootMargin:'300px'}):null;
 new MutationObserver(()=>$('tl').querySelectorAll('.hr[data-hk]:not([data-g])').forEach(el=>{el.dataset.g=1;GOZ?GOZ.observe(el):kartHarita(el)})).observe($('tl'),{childList:true,subtree:true});
@@ -688,7 +703,11 @@ $('ana').onclick=e=>{
   if(location.hash)history.pushState(null,'',location.pathname+location.search);
   scrollTo(0,0);if(IDX)route();
 };
-matchMedia('(prefers-color-scheme: dark)').addEventListener('change',()=>{if(IDX)side();if(cur)render()});
+// Tema: açık varsayılan; koyu tema seçilirse hatırlanır
+function temaYaz(){const d=dark();$('tema').textContent=d?'Açık tema':'Koyu tema';$('tema').setAttribute('aria-pressed',String(d))}
+temaYaz();
+$('tema').onclick=()=>{const d=!dark();if(d)document.documentElement.dataset.theme='dark';else delete document.documentElement.dataset.theme;
+  try{localStorage.setItem('tema',d?'koyu':'acik')}catch(e){}temaYaz();if(IDX)side();if(cur)render()};
 fetch('veri/index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{IDX=j;ILCEKOD=new Set(IDX.ilceler.map(i=>i.kod));fillIlce();fillMah('');$('guncel').textContent='Son güncelleme: '+new Date(IDX.guncellendi).toLocaleString('tr-TR')+'.';route()})
  .catch(()=>{$('lede').textContent='Veri yüklenemedi. Site henüz ilk kez yayınlanıyor olabilir; biraz sonra tekrar dene.'});
 }
