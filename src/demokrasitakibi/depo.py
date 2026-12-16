@@ -103,14 +103,14 @@ class Depo:
         """Aynı belediyenin aynı tarih ve karar no'lu, aynı konulu başka kaydı (ör. kaynakta iki kez
         yayımlanmış karar). Aynı tarih ve sayıda farklı konulu kayıtlar ikiz sayılmaz: bazı
         kaynaklar karar numarasını yanlış yazıyor ya da özet ve tam metni ayrı yayımlıyor."""
-        if not k.tarih or k.karar_no in (None, "") or not (k.konu or k.baslik):
+        if not k.tarih or k.karar_no in (None, ""):
             return None
         ad = self._ad(k.konu, k.baslik)
-        for kid, konu, baslik in self.db.execute(
-                "SELECT id, konu, baslik FROM karar WHERE belediye = ? AND tarih = ? AND karar_no = ? AND id != ?",
+        for kid, konu, baslik, kaynak in self.db.execute(
+                "SELECT id, konu, baslik, kaynak_id FROM karar WHERE belediye = ? AND tarih = ? AND karar_no = ? AND id != ?",
                 (k.belediye, k.tarih, k.karar_no, k.id)):
-            if self._ad(konu, baslik) == ad:
-                return kid
+            if (ad and self._ad(konu, baslik) == ad) or ("#" in k.kaynak_id and "#" not in kaynak):
+                return kid  # aynı konu ya da kararın kendi sayfası varken gelen özet satırı
         return None
 
     def mukerrerleri_temizle(self) -> list[str]:
@@ -129,11 +129,56 @@ class Depo:
             for *_, kid in sorted(liste)[1:]:
                 self.sil(kid)
                 silinen.append(kid)
+        return silinen + self.ozet_parcalarini_temizle()
+
+    def ozet_parcalarini_temizle(self) -> list[str]:
+        """Aynı kararın hem toplu belgeden bölünmüş özet satırı (kaynak kimliğinde "#", ör. Esenler'in
+        oturum özetleri) hem kendi sayfası (tam metin) varsa özet satırını siler. Tam metinli kaydın
+        Halk Özeti yoksa özet satırınınki ona taşınır."""
+        gruplar: dict[tuple, list] = {}
+        for kid, bel, tarih, no, kaynak in self.db.execute(
+                """SELECT id, belediye, tarih, karar_no, kaynak_id FROM karar
+                   WHERE (belediye, tarih, karar_no) IN (SELECT belediye, tarih, karar_no FROM karar
+                     WHERE tarih IS NOT NULL AND karar_no IS NOT NULL GROUP BY 1, 2, 3 HAVING count(*) > 1)"""):
+            gruplar.setdefault((bel, tarih, no), []).append((kid, "#" in kaynak))
+        silinen = []
+        for liste in gruplar.values():
+            tam = [k for k, parca in liste if not parca]
+            parcalar = [k for k, parca in liste if parca]
+            if len(tam) != 1 or not parcalar:
+                continue
+            for p in parcalar:
+                self._ozeti_tasi(p, tam[0])
+                self.sil(p)
+                silinen.append(p)
         return silinen
+
+    def _ozeti_tasi(self, kaynak: str, hedef: str) -> None:
+        h = self.db.execute("SELECT halk_ozeti, veri FROM karar WHERE id = ?", (hedef,)).fetchone()
+        k = self.db.execute("SELECT halk_ozeti FROM karar WHERE id = ?", (kaynak,)).fetchone()
+        if not h or h[0] or not k or not k[0]:
+            return
+        veri = json.loads(h[1])
+        veri["halk_ozeti"] = k[0]
+        with self.db:
+            self.db.execute("UPDATE karar SET halk_ozeti = ?, veri = ? WHERE id = ?",
+                            (k[0], json.dumps(veri, ensure_ascii=False), hedef))
+            if not self.db.execute("SELECT 1 FROM halk_ozeti WHERE karar_id = ?", (hedef,)).fetchone():
+                self.db.execute("UPDATE halk_ozeti SET karar_id = ? WHERE karar_id = ?", (hedef, kaynak))
 
     def kaydet(self, k: Karar) -> None:
         if not self.var_mi(k.id) and self.ikizi(k):
             return  # aynı karar başka kimlikle zaten havuzda
+        self._kaydet(k)
+        if "#" not in k.kaynak_id and k.tarih and k.karar_no not in (None, ""):
+            # kararın kendi sayfası geldi: daha önce girmiş özet satırı varsa kaldırılır
+            for (p,) in self.db.execute("SELECT id FROM karar WHERE belediye = ? AND tarih = ? AND karar_no = ? "
+                                        "AND id != ? AND kaynak_id LIKE '%#%'",
+                                        (k.belediye, k.tarih, k.karar_no, k.id)).fetchall():
+                self._ozeti_tasi(p, k.id)
+                self.sil(p)
+
+    def _kaydet(self, k: Karar) -> None:
         with self.db:
             self.db.execute(
                 """INSERT INTO karar (id, belediye, kaynak_id, tarih, karar_no, baslik, konu, kaynak_url, metin, halk_ozeti, veri)
