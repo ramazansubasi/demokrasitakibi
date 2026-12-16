@@ -204,3 +204,24 @@ def test_tohum_kaldir_kaydi_siler(tmp_path):
     assert depo.islendi_mi("istanbul-zeytinburnu", "toplu.pdf")  # topla yeniden indirmez
     # ikinci kez: silinecek kayıt yok, bölünmüş karar zaten var
     assert ice_aktar(depo, yol) == {"yeni": 0, "atlandi": 1}
+
+
+def test_mukerrer_kayit(tmp_path):
+    from demokrasitakibi.depo import Depo
+    from demokrasitakibi.models import Karar
+    d = Depo(tmp_path / "k.sqlite")
+    konu = "2027 YILININ GÜVENLİ KENT VE DAYANIŞMA YILI İLANI-10.12.2026-(114)"
+    d.kaydet(Karar(belediye="istanbul-buyukcekmece", kaynak_id="a.pdf", tarih="2026-12-10", karar_no=114, konu=konu,
+                   metin="uzun metin"))
+    # Kaynakta ikinci kez yayımlanan aynı karar eklenmez
+    d.kaydet(Karar(belediye="istanbul-buyukcekmece", kaynak_id="b.pdf", tarih="2026-12-10", karar_no=114, konu=konu))
+    # Aynı gün ve sayıda farklı konulu karar (kaynaktaki numara hatası) eklenir
+    d.kaydet(Karar(belediye="istanbul-buyukcekmece", kaynak_id="c.pdf", tarih="2026-12-10", karar_no=114,
+                   konu="Başka bir konu"))
+    assert d.db.execute("SELECT count(*) FROM karar").fetchone()[0] == 2
+    # Önceden girmiş mükerrerler temizlenir: metni olan kalır
+    d.db.execute("INSERT INTO karar (id, belediye, kaynak_id, tarih, karar_no, konu, veri) VALUES "
+                 "('istanbul-buyukcekmece:x', 'istanbul-buyukcekmece', 'x', '2026-12-10', 114, ?, '{}')", (konu,))
+    d.db.commit()
+    assert d.mukerrerleri_temizle() == ["istanbul-buyukcekmece:x"]
+    assert d.db.execute("SELECT count(*) FROM karar").fetchone()[0] == 2
