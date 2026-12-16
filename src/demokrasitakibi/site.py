@@ -33,8 +33,10 @@ from collections import Counter, defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
 
-from .kayit import belediyeler, mahalleler
+from . import konum as _konum
+from .kayit import _yukle, belediyeler, mahalleler
 from .metin import kucuk
+from .parsel import parseller
 
 # Sıra önemli: ilk eşleşen kategori seçilir ("parka isim verilmesi" → İsim verme).
 KATEGORILER: list[tuple[str, str]] = [
@@ -149,6 +151,42 @@ def _kayit(k: dict, ad: dict[str, str]) -> dict:
     }
 
 
+# Üye seçimi kararları: komisyon, encümen, başkan vekili, divan
+_SECIM = re.compile(r"seçim|seçil|başkan vekil|divan üye|encümen üye|komisyon üye")
+# "1- Filiz AKYOL AKAR, 2- Abdurrahman İSENÇ, ..., 5- Dilek ATEŞ’in seçilmeleri"
+_UYE = re.compile(r"(?<!\d)\d{1,2}\s*[-–.)]\s*(?:(?:Av|Dr|Prof|Doç)\.\s*)?"
+                  r"((?:[A-ZÇĞİÖŞÜ][a-zçğıöşüâîû]+\s+){1,3}[A-ZÇĞİÖŞÜ]{2,}(?:\s+[A-ZÇĞİÖŞÜ]{2,})?)(?![a-zçğıöşü])")
+
+
+def _ad(s: str) -> str:
+    """"Filiz AKYOL AKAR" → "Filiz Akyol Akar" (Türkçe büyük/küçük harf)."""
+    return " ".join(kucuk(w)[:1].replace("i", "İ").upper() + kucuk(w)[1:] for w in s.split())
+
+
+def uye_fotolari() -> dict[str, dict]:
+    """Belediye kodu → {"kaynak": resmî sayfa, "uyeler": {ad: fotoğraf adresi}}."""
+    return _yukle("meclis_uyeleri.json")["belediyeler"]
+
+
+def secilen_uyeler(k: dict, uyeler: dict[str, str] | None) -> list[str]:
+    """Üye seçimi kararında seçilenler, metindeki sırayla. Yalnız üye listesi olan belediyelerde.
+
+    Metindeki ad listedeki adın başıysa (evlilikle eklenen soyadı: "Duygu Keskin" →
+    "Duygu Keskin Sabu") listedeki ad kullanılır."""
+    if not uyeler or not _SECIM.search(kucuk(f"{k.get('baslik') or ''} {k.get('konu') or ''}")):
+        return []
+    metin = re.sub(r"\s+", " ", k.get("metin") or "")
+    if (i := metin.rfind("K A R A R")) > 0:
+        metin = metin[i:]
+    out: list[str] = []
+    for m in _UYE.finditer(metin):
+        ad = _ad(m.group(1))
+        tam = next((u for u in uyeler if u == ad or u.startswith(ad + " ")), ad)
+        if tam not in out:
+            out.append(tam)
+    return out if len(out) >= 1 else []
+
+
 def _yillar(ks: list[dict]) -> dict[str, dict[str, int]]:
     """{yıl: {kategori: sayı}}; tarihsiz kararlar "tarihsiz" anahtarında."""
     d: dict[str, Counter] = defaultdict(Counter)
@@ -179,12 +217,62 @@ def _kapsam_yaz(kdir: Path, ks: list[dict], ilce_kodlari) -> dict:
             "yillar_il": _yillar([r for r in ks if r["belediye"] not in ilce_kodlari])}
 
 
-def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
+def _konum_yaz(cikti: Path, hepsi: dict[str, dict], yerler: dict[str, tuple], ilceler: dict,
+               onbellek: Path, tohum: Path) -> None:
+    """veri/konum/<ilçe>.json dosyalarını yazar ve kararlara `konum` alanını ekler.
+
+    `yerler`: karar id → ("p", [(ilçe kodu, "ada/parsel"), ...]) | ("y", ilçe kodu, [yer adları])
+    | ("m", ilçe kodu, mahalle). Yalnız geometrisi bilinen yerler (parselde ayrıca başka kararı
+    olanlar: "Bu parselle ilgili diğer kararlar") yayımlanır."""
+    parsel_kararlari: dict[tuple[str, str], list[str]] = defaultdict(list)
+    for kid, y in yerler.items():
+        if y[0] == "p":
+            for ilce, a in y[1]:
+                parsel_kararlari[(ilce, a)].append(kid)
+    kodlar = {i for y in yerler.values() for i in ([i for i, _ in y[1]] if y[0] == "p" else [y[1]])}
+    dosyalar: dict[str, dict] = {}
+    for kod in sorted(kodlar & set(ilceler)):
+        kn = _konum.yukle(kod, onbellek, tohum)
+        out = dosyalar[kod] = {"p": {}, "y": {}, "m": {}, "d": {}}
+        sl = slug(ilceler[kod]["ilce"])
+        for (ilce, a), ids in parsel_kararlari.items():
+            if ilce != kod:
+                continue
+            g = {k: v for k, v in kn["parsel"].get(a, {}).items() if k in ("g", "m", "a", "n")}
+            if "g" not in g and len(ids) < 2:
+                continue
+            ids.sort(key=lambda i: (hepsi[i]["tarih"] or "", i), reverse=True)
+            out["p"][a] = {**g, "k": ids}
+            if len(ids) > 1:
+                for i in ids:
+                    r = hepsi[i]
+                    out["d"][i] = [r["tarih"], r["baslik"][:200], r["belediye_ad"], r["karar_no"]]
+            for i in ids:
+                hepsi[i].setdefault("konum", {"p": []})["p"].append(f"{sl}:{a}")
+        for kid, y in yerler.items():
+            if y[0] == "p" or y[1] != kod:
+                continue
+            tur, kaynak, adlar = ("y", kn["yer"], y[2]) if y[0] == "y" else ("m", kn["mahalle"], [y[2]])
+            for n in adlar:
+                v = kaynak.get(n) or {}
+                if "g" in v or "c" in v:
+                    out[tur][n] = {k: v[k] for k in ("g", "c") if k in v}
+                    hepsi[kid]["konum"] = {tur: f"{sl}:{n}"}
+                    break
+    for kod, out in dosyalar.items():
+        if out["p"] or out["y"] or out["m"]:
+            _yaz(cikti / "konum" / f"{slug(ilceler[kod]['ilce'])}.json", out)
+
+
+def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str | Path = _konum.ONBELLEK,
+               konum_tohumu: str | Path = _konum.TOHUM) -> dict:
     """Havuzu siteye uygun JSON dosyalarına yazar, index içeriğini döndürür."""
     cikti = Path(cikti) / "veri"
     kayit = belediyeler()
     ad = {k: b["ad"] for k, b in kayit.items()}
     ilceler = {k: b for k, b in kayit.items() if b.get("ilce")}
+    fotolar = uye_fotolari()
+    yerler: dict[str, tuple] = {}
 
     gruplar: dict[tuple[str, str], list[dict]] = defaultdict(list)
     tum: dict[str, dict] = {}       # mahalleyle eşleşen kararlar
@@ -209,10 +297,21 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
                 for bel, mah in es:
                     gruplar[(bel, mah)].append(r)
                     ilce_kararlari[bel][r["id"]] = r  # İBB kararları da ilgili ilçede görünür
+            if ps := parseller(k, [bel for bel, _ in es or []]):
+                yerler[r["id"]] = ("p", [(p.ilce, p.anahtar) for p in ps])
+            else:
+                ilce = k["belediye"] if k["belediye"] in ilceler else (es[0][0] if es else None)
+                if ilce and (yer := _konum.yer_adlari(k)):
+                    yerler[r["id"]] = ("y", ilce, yer)
+                elif es and len(es) == 1:
+                    yerler[r["id"]] = ("m", *es[0])
+            if uy := secilen_uyeler(k, (fotolar.get(k["belediye"]) or {}).get("uyeler")):
+                r["uyeler"] = uy
         toplam = len(hepsi)
         db.close()
     else:
         toplam = 0
+    _konum_yaz(cikti, hepsi, yerler, ilceler, Path(konum_onbellegi), Path(konum_tohumu))
     konular_tum = Counter(r["kategori"] for r in hepsi.values())
 
     mdir = cikti / "mahalle"
@@ -242,6 +341,9 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
         _yaz(cikti / "karar" / f"{p}.json", ks)
 
     konular = Counter(r["kategori"] for r in tum.values())
+    gerekli: dict[str, set] = defaultdict(set)
+    for r in hepsi.values():
+        gerekli[r["belediye"]].update(r.get("uyeler", ()))
     en_cok = sorted(((len(v), ilceler[k[0]]["ilce"], k[1]) for k, v in gruplar.items()), reverse=True)[:8]
     index = {
         "guncellendi": datetime.now(timezone.utc).isoformat(timespec="seconds"),
@@ -252,6 +354,9 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path) -> dict:
         "konular": dict(konular.most_common()),
         "konular_tum": dict(konular_tum.most_common()),
         "ibb_kaynak": _kaynak_sayfa(kayit["istanbul-ibb"]) if "istanbul-ibb" in kayit else None,
+        # Üye seçimi kararlarındaki fotoğraflar: resmî sayfadan bağlantı, kaynak kartta yazılır
+        "uyeler": {kod: {"kaynak": f["kaynak"], "foto": {u: f["uyeler"][u] for u in sorted(gerekli[kod]) if u in f["uyeler"]}}
+                   for kod, f in fotolar.items() if gerekli.get(kod)},
         "en_cok": [{"ilce": i, "ad": m, "slug": slug(m), "ilce_slug": slug(i), "sayi": n} for n, i, m in en_cok],
     }
     cikti.mkdir(parents=True, exist_ok=True)
