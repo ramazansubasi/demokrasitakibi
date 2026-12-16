@@ -14,7 +14,7 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 |---|---|---|
 | çalışıyor | 33 | İBB, Adalar, Ataşehir, Avcılar, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Beşiktaş, Beylikdüzü, Büyükçekmece, Çatalca, Çekmeköy, Esenler\*, Esenyurt, Eyüpsultan, Fatih, Güngören, Kadıköy, Kağıthane, Kartal, Küçükçekmece, Maltepe, Pendik\*, Sarıyer, Sultanbeyli, Sultangazi, Şile, Şişli, Tuzla, Ümraniye, Üsküdar, Zeytinburnu\* |
 | incelendi | 1 | Arnavutköy (reCAPTCHA: otomatik toplanmaz) |
-| yayımlamıyor | 5 | Beyoğlu, Beykoz, Gaziosmanpaşa (yalnızca gündem), Sancaktepe, Silivri (ana sitedeki "kararlar" aslında gündem) |
+| yayımlamıyor | 4 | Beykoz, Gaziosmanpaşa (yalnızca gündem), Sancaktepe (e-Belediye karar modülü giriş istiyor), Silivri (ana sitedeki "kararlar" aslında gündem; e-Devlet'te yalnız kısa özetler) |
 
 \* Yalnızca Türkiye IP'sinden açılıyor; Türkiye'deki self-hosted runner'da toplanıyor ([self-hosted-runner.md](self-hosted-runner.md)).
 
@@ -68,7 +68,7 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 | Sultanbeyli | [meclis-kararlari](https://www.sultanbeyli.bel.tr/meclis-kararlari/) | birleşim başına karar özeti (PDF ya da Word, "SIRA NO" maddeleri, "(K:101)"); yalnız komisyona havaleler alınmaz | 2026 (sayfada yalnız bu yıl ve bir 2022 belgesi) | çalışıyor (`sultanbeyli_pdf`) |
 | Ümraniye | [meclis-kararlari](https://umraniye.bel.tr/kurumsal/meclis-kararlari/) | 518 birleşim PDF'i (`YYYYAAGG-ilkNo-sonNo.pdf`) | 2007–2026 | çalışıyor (`umraniye_pdf`) |
 | Üsküdar | [e-belediye](https://ebelediye.uskudar.bel.tr/bilgilendirme/meclisOturumlari/list) | e-belediye JSON API: dönem → oturum → karar (`uskapi…/api/YiMeclisKarar/select`), tam metin RTF | 2004–2026 | çalışıyor (`uskudar_api`) |
-| Beyoğlu | [belediye-meclisi](https://beyoglu.bel.tr/kurumsal/belediye-meclisi/) | düzenli karar listesi yok | yayımlamıyor |
+| Beyoğlu | [e-Belediye](https://ebelediye.beyoglu.bel.tr/MeclisEncumenKararlari/Index/) | Universal Yazılım formu (Esenyurt ile aynı), metin yok | yalnız 2026 (6 karar) | çalışıyor (`beyoglu_form`, Türkiye runner'ı) |
 | Beykoz | [meclis-gundemi](https://www.beykoz.bel.tr/kurumsal/meclis/meclis-gundemi) | yalnızca gündemler | yayımlamıyor |
 | Büyükçekmece | [meclis-kararlari](https://www.bcekmece.bel.tr/kurumsal/liste/meclis-kararlari) | tek HTML tablo + karar başına PDF | 1.827 karar, 2009–2026 | çalışıyor (`buyukcekmece_html`) |
 | Kağıthane | [2026 kararları](https://www.kagithane.istanbul/kagithane_belediyesi/meclis-2026/2026-Meclis-Kararlari/672/0/0) | yıl başına HTML (tarih, no, özet) + karar başına taranmış JPEG/PNG ya da PDF (OCR) | 725 karar, 2019–2026 | çalışıyor (`kagithane_html`) |
@@ -165,3 +165,11 @@ HTTP/1.1 ile HTTP/2 hiçbir sitede sonucu değiştirmedi, yani engeller bot tan�
 
 Not: Bulut oturumunun çıkışı bir vekil sunucudan geçiyor, ama bu siteler için TLS uçtan uca
 geçiriliyor (openssl ile sitenin kendi sertifikası görüldü), yani sertifika bulguları gerçek.
+
+## Kararı olmayan ilçeler (16 Aralık 2026)
+
+- **Arnavutköy**: e-hizmetler.arnavutkoy.bel.tr/meclisencumenkararlari her sorguda görünmez reCAPTCHA doğrulaması yapıyor (`RecaptchaVerify`), yalnız karar başlığı veriyor; otomatik toplanmaz. e-Devlet'te "Encümen / Meclis Gündem ve Karar Sorgulama" hizmeti var (2021–2026, karar no, özet, sonuç), ama birkaç istekten sonra bağlantıyı kesiyor.
+- **Silivri**: aynı e-Devlet hizmeti var; ana sitede yalnız gündem.
+- **Beykoz, Gaziosmanpaşa**: yalnız gündem belgeleri; e-Belediye'de karar modülü yok, e-Devlet'te hizmet yok.
+- **Sancaktepe**: e-Belediye'de karar modülü var ama üye girişi istiyor.
+- Bu ilçeler için gerçekçi yol: 5393 sayılı Kanun md. 23 (kesinleşen karar özetlerinin halka duyurulması) ve 4982 sayılı Bilgi Edinme Kanunu ile belediyeden karar özetlerini istemek.

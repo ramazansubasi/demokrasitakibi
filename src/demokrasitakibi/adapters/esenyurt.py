@@ -78,3 +78,16 @@ class EsenyurtAdaptor(Adaptor):
                         ham={"donem": donem.get("Value")},
                         kaynak_url=self.SAYFA,
                     )
+
+
+class BeyogluAdaptor(EsenyurtAdaptor):
+    """Beyoğlu: aynı e-Belediye yazılımı (Universal Yazılım). Yurt dışından bağlantı kesiliyor,
+    Türkiye runner'ında toplanır. 16 Aralık 2026'da yalnız 2026 dönemi vardı (6 karar);
+    tabloda karar metni sütunu boş, kararın konusu metin olarak kullanılır."""
+    TABAN = "https://ebelediye.beyoglu.bel.tr"
+    SAYFA = TABAN + "/MeclisEncumenKararlari/Index/"
+
+    def kararlari_listele(self) -> Iterator[Karar]:
+        for k in super().kararlari_listele():
+            k.metin = k.metin or k.konu
+            yield k
