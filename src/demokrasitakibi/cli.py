@@ -123,6 +123,8 @@ def main(argv: list[str] | None = None) -> int:
         if a.hepsi or a.turkiye:
             kodlar = siralama(kodlar, depo)
         motor = _motor(a) if a.halk_ozeti else None
+        if sil := depo.mukerrerleri_temizle():
+            print(len(sil), "mükerrer kayıt silindi")
         eslestir(depo)  # mahalle listeleri güncellendiyse eski kararlar da güncellenir
         hata = 0
         for kod in kodlar:
@@ -143,6 +145,8 @@ def main(argv: list[str] | None = None) -> int:
     if a.komut == "ozet-ice-aktar":
         return main_ozet_ice_aktar(depo, a)
     if a.komut == "eslestir":
+        if sil := depo.mukerrerleri_temizle():
+            print(len(sil), "mükerrer kayıt silindi")
         print(eslestir(depo, zorla=not a.gerekirse), "karar yeniden eşleştirildi")
         return 0
     if a.komut == "ozet":
