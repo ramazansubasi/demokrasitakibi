@@ -166,17 +166,40 @@ def test_konum_ve_diger_kararlar(tmp_path):
     i = disa_aktar(db, tmp_path / "site", konum_onbellegi=tmp_path / "bos", konum_tohumu=kon)
     k = json.loads((tmp_path / "site/veri/konum/tuzla.json").read_text("utf-8"))
     p = k["p"]["8068/1"]
-    assert p["m"] == "Aydınlı" and p["g"] and len(p["k"]) == 2 and p["k"][0].startswith("istanbul-ibb")
-    assert set(k["d"]) == set(p["k"]) and k["d"][p["k"][1]][0] == "2025-11-06"
-    assert "9999/5" not in k["p"]  # geometrisi yok, başka kararı yok
+    assert p["m"] == "Aydınlı" and p["g"] and "k" not in p
+    assert "9999/5" not in k["p"]  # geometrisi yok
     assert list(k["y"]) == ["Kömürcü Sokak Parkı"] and list(k["m"]) == ["Aydınlı"]
     ks = {r["konu"][:12]: r for r in json.loads((tmp_path / "site/veri/kapsam/tuzla/2024.json").read_text("utf-8"))}
     assert ks["Kömürcü Soka"]["konum"] == {"y": "tuzla:Kömürcü Sokak Parkı"}
     assert ks["49 isimsiz y"]["konum"] == {"m": "tuzla:Aydınlı"}
     assert "konum" not in ks["9999 ada 5 p"]
     ibb = json.loads((tmp_path / "site/veri/kapsam/istanbul/2026.json").read_text("utf-8"))
-    assert next(r for r in ibb if r["belediye"] == "istanbul-ibb")["konum"] == {"p": ["tuzla:8068/1"]}
+    r = next(r for r in ibb if r["belediye"] == "istanbul-ibb")
+    assert r["konum"] == {"p": ["tuzla:8068/1"]}
+    # İlgili kararlar: aynı parseldeki ilçe kararı
+    assert [x[1] for x in r["ilgili"]] == ["p"]
+    tam = json.loads((tmp_path / f"site/veri/karar/{karar_parcasi(r['id'])}.json").read_text("utf-8"))[r["id"]]
+    assert tam["ilgili"][0][2] == "2025-11-06"
     # Üye seçimi: listedeki ad (evlilikle eklenen soyadıyla), listede olmayan üye adıyla
     secim = next(r for r in ibb if r["konu"].startswith("Hukuk"))
     assert secim["uyeler"] == ["Duygu Keskin Sabu", "Eski Üye"]
     assert list(i["uyeler"]["istanbul-tuzla"]["foto"]) == ["Duygu Keskin Sabu"]
+
+
+def test_ilgili_kararlar_atif(tmp_path):
+    db = tmp_path / "k.sqlite"
+    depo = Depo(db)
+    depo.kaydet(Karar(belediye="istanbul-tuzla", kaynak_id="a", tarih="2025-11-06", karar_no=181,
+                      konu="Plan teklifi"))
+    depo.kaydet(Karar(belediye="istanbul-catalca", kaynak_id="b", tarih="2025-10-09", karar_no=100, konu="Bütçe"))
+    depo.kaydet(Karar(belediye="istanbul-ibb", kaynak_id="c", tarih="2026-04-16", karar_no=417, konu="UİP onayı",
+                      metin="Tuzla Belediye Meclisinin 06.11.2025 tarih ve 181 sayılı kararı ile uygun görülen ... "
+                            "Sultanbeyli Belediye Meclisinin 09/10/2025 tarih ve 2025/100 sayılı kararı ..."))
+    depo.db.close()
+    disa_aktar(db, tmp_path / "site", konum_onbellegi=tmp_path / "x", konum_tohumu=tmp_path / "y")
+    ks = {r["belediye"]: r for f in ("2025", "2026")
+          for r in json.loads((tmp_path / f"site/veri/kapsam/istanbul/{f}.json").read_text("utf-8"))}
+    assert [x[:2] for x in ks["istanbul-ibb"]["ilgili"]] == [[ks["istanbul-tuzla"]["id"], "a"]]
+    assert [x[:2] for x in ks["istanbul-tuzla"]["ilgili"]] == [[ks["istanbul-ibb"]["id"], "d"]]
+    # Sultanbeyli'nin kararı havuzda yok: aynı gün aynı sayılı Çatalca kararı bağlanmaz
+    assert "ilgili" not in ks["istanbul-catalca"]
