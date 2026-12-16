@@ -21,6 +21,7 @@ from __future__ import annotations
 import argparse
 import json
 import logging
+import os
 import sys
 import time
 
@@ -85,6 +86,8 @@ def main(argv: list[str] | None = None) -> int:
     kn.add_argument("--es-zamanli", type=int, default=3, help="aynı anda kaç TKGM isteği")
     s = alt.add_parser("site")
     s.add_argument("--cikti", default="site")
+    s.add_argument("--adres", default=os.environ.get("DT_SITE_ADRESI", ""),
+                   help="yayın adresi (ör. https://ornek.com/): paylaşım önizlemesi, robots.txt, sitemap.xml")
     a = p.parse_args(argv)
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
 
@@ -96,6 +99,9 @@ def main(argv: list[str] | None = None) -> int:
         from .site import disa_aktar
         i = disa_aktar(a.veritabani, a.cikti)
         print(f"{i['toplam_karar']} karar, {i['mahalleli_karar']} mahalle eşleşmeli karar → {a.cikti}/veri")
+        if a.adres:
+            from .adres import adres_yaz
+            print(f"yayın adresi: {adres_yaz(a.cikti, a.adres)}")
         return 0
     if a.komut == "konum":
         return main_konum(a)

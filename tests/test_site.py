@@ -1,4 +1,5 @@
 import json
+from pathlib import Path
 
 from demokrasitakibi.depo import Depo
 from demokrasitakibi.models import Belge, Karar
@@ -203,3 +204,24 @@ def test_ilgili_kararlar_atif(tmp_path):
     assert [x[:2] for x in ks["istanbul-tuzla"]["ilgili"]] == [[ks["istanbul-ibb"]["id"], "d"]]
     # Sultanbeyli'nin kararı havuzda yok: aynı gün aynı sayılı Çatalca kararı bağlanmaz
     assert "ilgili" not in ks["istanbul-catalca"]
+
+
+def test_adres_yaz(tmp_path):
+    from datetime import date
+
+    from demokrasitakibi.adres import adres_yaz, adresi_duzelt
+
+    assert adresi_duzelt("nekarar.com") == "https://nekarar.com/"
+    assert adresi_duzelt("https://ramazansubasi.github.io/demokrasitakibi") == \
+        "https://ramazansubasi.github.io/demokrasitakibi/"
+    kaynak = Path(__file__).resolve().parents[1] / "site" / "index.html"
+    (tmp_path / "index.html").write_text(kaynak.read_text(encoding="utf-8"), encoding="utf-8")
+    for _ in range(2):  # iki kez çalışınca etiketler çoğalmamalı
+        adres_yaz(tmp_path, "ornek.com", bugun=date(2026, 12, 16))
+    html = (tmp_path / "index.html").read_text(encoding="utf-8")
+    assert '<meta property="og:image" content="https://ornek.com/apple-touch-icon.png">' in html
+    assert html.count('property="og:url"') == 1 and 'content="https://ornek.com/"' in html
+    assert html.count('rel="canonical"') == 1
+    assert "github.io" not in html
+    assert "Sitemap: https://ornek.com/sitemap.xml" in (tmp_path / "robots.txt").read_text()
+    assert "<loc>https://ornek.com/</loc>" in (tmp_path / "sitemap.xml").read_text()
