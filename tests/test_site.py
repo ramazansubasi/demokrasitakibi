@@ -139,3 +139,44 @@ def test_bos_havuz(tmp_path):
     i = disa_aktar(tmp_path / "yok.sqlite", tmp_path / "site")
     assert i["toplam_karar"] == 0 and (tmp_path / "site/veri/index.json").exists()
     assert i["konular_tum"] == {}
+
+
+def test_konum_ve_diger_kararlar(tmp_path):
+    from demokrasitakibi import konum
+    db = tmp_path / "k.sqlite"
+    depo = Depo(db)
+    depo.kaydet(Karar(belediye="istanbul-ibb", kaynak_id="a", tarih="2026-04-16", mahalleler=[],
+                      konu="Tuzla İlçesi, Mimar Sinan Mahallesi, 8068 Ada 1 Parsele İlişkin UİP Değişikliği"))
+    depo.kaydet(Karar(belediye="istanbul-tuzla", kaynak_id="b", tarih="2025-11-06",
+                      konu="Mimar Sinan Mahallesi 8068 ada 1 parsel plan teklifi", mahalleler=["Mimar Sinan"]))
+    depo.kaydet(Karar(belediye="istanbul-tuzla", kaynak_id="c", tarih="2024-01-01",
+                      konu="Kömürcü Sokak Parkı'nın isminin değiştirilmesi", mahalleler=["Aydınlı"]))
+    depo.kaydet(Karar(belediye="istanbul-tuzla", kaynak_id="d", tarih="2024-02-01", konu="49 isimsiz yola isim",
+                      mahalleler=["Aydınlı"]))
+    depo.kaydet(Karar(belediye="istanbul-tuzla", kaynak_id="e", tarih="2024-03-01", konu="9999 ada 5 parsel satışı"))
+    depo.kaydet(Karar(belediye="istanbul-tuzla", kaynak_id="f", tarih="2026-11-02", konu="Hukuk Komisyonu üye seçimi",
+                      metin="K A R A R : Üyeliklerine; 1- Duygu KESKİN, 2- Eski ÜYE’nin seçilmeleri, 8’inci seçim dönemi"))
+    depo.db.close()
+    kon = tmp_path / "konum"
+    konum.yaz("istanbul-tuzla", {**konum.bos(),
+                                 "parsel": {"8068/1": {"m": "Aydınlı", "a": "118,00", "n": "Arsa", "g": [[[29.36, 40.83]]]},
+                                            "9999/5": {"yok": "2026-12-16"}},
+                                 "yer": {"Kömürcü Sokak Parkı": {"g": [[[29.3, 40.8]]], "c": [29.3, 40.8]}},
+                                 "mahalle": {"Aydınlı": {"g": [[[29.1, 40.1]]]}}}, kon)
+    i = disa_aktar(db, tmp_path / "site", konum_onbellegi=tmp_path / "bos", konum_tohumu=kon)
+    k = json.loads((tmp_path / "site/veri/konum/tuzla.json").read_text("utf-8"))
+    p = k["p"]["8068/1"]
+    assert p["m"] == "Aydınlı" and p["g"] and len(p["k"]) == 2 and p["k"][0].startswith("istanbul-ibb")
+    assert set(k["d"]) == set(p["k"]) and k["d"][p["k"][1]][0] == "2025-11-06"
+    assert "9999/5" not in k["p"]  # geometrisi yok, başka kararı yok
+    assert list(k["y"]) == ["Kömürcü Sokak Parkı"] and list(k["m"]) == ["Aydınlı"]
+    ks = {r["konu"][:12]: r for r in json.loads((tmp_path / "site/veri/kapsam/tuzla/2024.json").read_text("utf-8"))}
+    assert ks["Kömürcü Soka"]["konum"] == {"y": "tuzla:Kömürcü Sokak Parkı"}
+    assert ks["49 isimsiz y"]["konum"] == {"m": "tuzla:Aydınlı"}
+    assert "konum" not in ks["9999 ada 5 p"]
+    ibb = json.loads((tmp_path / "site/veri/kapsam/istanbul/2026.json").read_text("utf-8"))
+    assert next(r for r in ibb if r["belediye"] == "istanbul-ibb")["konum"] == {"p": ["tuzla:8068/1"]}
+    # Üye seçimi: listedeki ad (evlilikle eklenen soyadıyla), listede olmayan üye adıyla
+    secim = next(r for r in ibb if r["konu"].startswith("Hukuk"))
+    assert secim["uyeler"] == ["Duygu Keskin Sabu", "Eski Üye"]
+    assert list(i["uyeler"]["istanbul-tuzla"]["foto"]) == ["Duygu Keskin Sabu"]

@@ -13,6 +13,7 @@
     demokrasitakibi ozetle --karar ID --kuru # tek kararı dene, kaydetme
     demokrasitakibi api-ozet --tahmin        # Claude API ile kalan özetlerin maliyet tahmini
     demokrasitakibi api-ozet --sirayla 1     # başlanmamış en küçük ilçeyi Claude API ile özetle
+    demokrasitakibi konum --sure 15          # kararlardaki ada/parsel, park ve mahallelerin haritası (TKGM, OSM)
     demokrasitakibi site --cikti site        # statik site için JSON üretir
 """
 from __future__ import annotations
@@ -77,6 +78,11 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--sure", type=float, metavar="DAKIKA", help="toplu isteklerin bitmesini en fazla bu kadar bekle")
     ap.add_argument("--devam", action="append", metavar="MSGBATCH",
                     help="önceki çalıştırmanın toplu isteğinin sonuçlarını topla (yeni istek göndermeden)")
+    kn = alt.add_parser("konum", help="kararlardaki ada/parsel, yer adı ve mahalle sınırlarını sorgula (TKGM, OSM)")
+    kn.add_argument("--sure", type=float, metavar="DAKIKA", help="en fazla bu kadar sorgula")
+    kn.add_argument("--ilce", action="append", metavar="KOD", help="yalnız bu ilçe(ler); ör. istanbul-tuzla")
+    kn.add_argument("--dizin", default="veri/konum", help="sonuçların yazılacağı klasör")
+    kn.add_argument("--es-zamanli", type=int, default=3, help="aynı anda kaç TKGM isteği")
     s = alt.add_parser("site")
     s.add_argument("--cikti", default="site")
     a = p.parse_args(argv)
@@ -91,6 +97,8 @@ def main(argv: list[str] | None = None) -> int:
         i = disa_aktar(a.veritabani, a.cikti)
         print(f"{i['toplam_karar']} karar, {i['mahalleli_karar']} mahalle eşleşmeli karar → {a.cikti}/veri")
         return 0
+    if a.komut == "konum":
+        return main_konum(a)
     depo = Depo(a.veritabani)
     if a.komut == "ozetle":
         return ozetle(depo, a)
@@ -137,6 +145,27 @@ def main(argv: list[str] | None = None) -> int:
         for durum, n in sorted(depo.ozet_sayim().items()):
             print(f"halk özeti: {durum:18} {n}")
         return 0
+    return 0
+
+
+def main_konum(a) -> int:
+    import sqlite3
+    from collections import defaultdict
+    from pathlib import Path
+
+    from .konum import ihtiyaclar, topla as konum_topla
+    db = sqlite3.connect(a.veritabani)
+    eslesme: dict[str, list] = defaultdict(list)
+    for kid, bel, mah in db.execute("SELECT karar_id, belediye, mahalle FROM karar_mahalle ORDER BY rowid"):
+        eslesme[kid].append((bel, mah))
+    kararlar = (json.loads(v) for (v,) in db.execute("SELECT veri FROM karar"))
+    ihtiyac = ihtiyaclar(kararlar, eslesme)
+    db.close()
+    if a.ilce:
+        ihtiyac = {k: v for k, v in ihtiyac.items() if k in a.ilce}
+    for kod, n in konum_topla(ihtiyac, sure=a.sure * 60 if a.sure else None, ilceler=a.ilce,
+                              es_zamanli=a.es_zamanli, onbellek=Path(a.dizin)).items():
+        print(f"{kod:28} {n} yeni konum")
     return 0
 
 
