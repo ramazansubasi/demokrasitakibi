@@ -1,0 +1,63 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-buyukcekmece:ab32e2419bcd",
+   "ozet": "Fatih ve Atatürk mahalleleri arasındaki Kordonboyu Caddesi'nin adının Belediye Başkanı Hasan Akgün'ün adıyla \"Dr. Hasan Akgün Kordonboyu Caddesi\" olması için İBB'ye öneri yapılacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:7d2b28530f70",
+   "ozet": "Celaliye'de 1173, 1188, 1213, 1230, 1258 ve 1255 adalar ile Kamiloba'da 151, 902, 1045, 212, 876 adalar ve 344 ada 9-10 parsellerde, planda eksik olan yapılaşma koşulları konut alanı olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:8a8588615f74",
+   "ozet": "Celaliye ve Kamiloba'da ticaret alanlarına Ticaret+Konut hakkının yalnız D100 cepheli parsellere verilmesine yapılan 25 itiraz kabul edildi; diğer ticaret parselleri için plan yeniden düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Celaliye"
+    },
+    {
+     "ilce": "Büyükçekmece",
+     "mahalle": "Kamiloba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:1e65260fd318",
+   "ozet": "Belediye hizmetlerinde 2027'de alınacak ücretler belirlendi, bazı müdürlüklerin fiyatları Tarife Komisyonu'nca değiştirildi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-buyukcekmece:44dcf448d177",
+   "ozet": "2027 yılı \"Güvenli Kent ve Dayanışma Yılı\" ilan edildi; belediyenin 2027'deki tüm yazışma ve tanıtımlarında bu tema için hazırlanacak logo kullanılacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
