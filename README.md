@@ -46,7 +46,7 @@ Havuz `veri/kararlar.sqlite` dosyasıdır; indirilen belgeler `cache/` altında 
 | `veri/index.json` | ilçeler, mahalleler ve karar sayıları, konu dağılımı, en çok karar çıkan mahalleler |
 | `veri/mahalle/<ilçe>/<mahalle>.json` | o mahalleyi anan kararlar, yeniden eskiye |
 
-Yerelde denemek için: `python -m demokrasitakibi site --cikti site && python -m http.server -d site`. `.github/workflows/site.yml` siteyi her `main` güncellemesinden ve her gece toplamadan sonra GitHub Pages'e yayınlar. Halk Özeti yazım kuralları: [docs/halk-ozeti-yazim-kilavuzu.md](docs/halk-ozeti-yazim-kilavuzu.md).
+Yerelde denemek için: `python -m demokrasitakibi site --cikti site && python -m http.server -d site`. `.github/workflows/site.yml` siteyi her `main` güncellemesinden ve her gece toplamadan sonra GitHub Pages'e yayınlar. Kendi alan adına taşıma: [docs/alan-adi.md](docs/alan-adi.md). Halk Özeti yazım kuralları: [docs/halk-ozeti-yazim-kilavuzu.md](docs/halk-ozeti-yazim-kilavuzu.md).
 
 ## Yapı
 
