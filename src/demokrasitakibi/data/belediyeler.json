@@ -194,12 +194,13 @@
       "tur": "ilçe",
       "ad": "Beyoğlu Belediyesi",
       "site": "https://www.beyoglu.bel.tr",
-      "durum": "yayımlamıyor",
-      "adaptor": null,
-      "kaynak": "https://beyoglu.bel.tr/kurumsal/belediye-meclisi/",
-      "bicim": "düzenli karar listesi yok",
+      "durum": "çalışıyor",
+      "adaptor": "beyoglu_form",
+      "kaynak": "https://ebelediye.beyoglu.bel.tr/MeclisEncumenKararlari/Index/",
+      "bicim": "e-Belediye (Universal Yazılım) Meclis Encümen Kararları formu: yıl → dönem → tablo (no, tarih, konu)",
       "platform": "WordPress",
-      "not": "Yalnızca dağınık birkaç karar PDF’i (wp-json/wp/v2/media ile aranabilir)."
+      "not": "Ana sitede düzenli liste yok; e-Belediye'deki Meclis Encümen Kararları formunda 16 Aralık 2026'da yalnız 2026 dönemi vardı (6 karar, metin sütunu boş). Yurt dışından bağlantı kesiliyor: Türkiye runner'ında toplanır.",
+      "erisim": "türkiye"
     },
     {
       "kod": "istanbul-buyukcekmece",
