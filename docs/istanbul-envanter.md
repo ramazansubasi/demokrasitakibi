@@ -50,22 +50,22 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 | Ataşehir | [kurumsal/liste/meclis-kararlari](https://www.atasehir.bel.tr/kurumsal/liste/meclis-kararlari) | sayfalı liste (`?page=N`) → karar sayfası → PDF | 2017–2026 | çalışıyor (`atasehir_html`) |
 | Avcılar | [meclis-kararlari](https://www.avcilar.bel.tr/meclis-kararlari) | yıl → ay başına bir PDF (taranmış, tam metin); zorla OCR + karar tablosundan bölme | 2020–2026 | çalışıyor (`avcilar_pdf`) |
 | Bağcılar | [meclis-karar](https://www.bagcilar.bel.tr/meclis-karar) | birleşim başına karar özetleri (HTML) | çalışıyor (`bagcilar_html`) |
-| Bahçelievler | [meclis-kararlari](https://www.bahcelievler.istanbul/meclis-kararlari) | ay başına karar özeti PDF | 2023–2026 | çalışıyor (`bahcelievler_pdf`) |
-| Bakırköy | [meclis-kararlari](https://www.bakirkoy.bel.tr/meclis-kararlari) | liste + karar başına PDF (adında no, konu, tarih) | son ~20 karar görünüyor | çalışıyor (`bakirkoy_son`) |
+| Bahçelievler | [meclis-kararlari](https://www.bahcelievler.istanbul/meclis-kararlari) | ay başına karar özeti: 2025'ten beri PDF, öncesinde tablo sayfada | 2023–2026 | çalışıyor (`bahcelievler_pdf`) |
+| Bakırköy | [meclis-kararlari](https://www.bakirkoy.bel.tr/meclis-kararlari) | liste + karar başına PDF (adında no, konu, tarih), sayfa başına 20 (`/meclis-kararlari/N`) | 2013–2026 (~1.400) | çalışıyor (`bakirkoy_son`) |
 | Başakşehir | [meclis-karar-ozetleri](https://www.basaksehir.bel.tr/meclis-karar-ozetleri) | tek sayfada tüm özetler (HTML) | ~2016–2026 | çalışıyor (`basaksehir_html`) |
-| Beylikdüzü | [CityPlus](https://ebys.beylikduzu.bel.tr/ebelediye?cid=cp0204) | CityPlus, tam metin | ≥1000 karar | çalışıyor (`cityplus`) |
+| Beylikdüzü | [CityPlus](https://ebys.beylikduzu.bel.tr/ebelediye?cid=cp0204) | CityPlus, tam metin | yalnız içinde bulunulan yıl (Aralık 2026'da 118 karar; eski yıllar listeden kalkıyor) | çalışıyor (`cityplus`) |
 | Eyüpsultan | [meclis-kararlari](https://eyupsultan.bel.tr/tr/main/pages/meclis-kararlari/28) | yıl → ay → karar sayfası, tam metin HTML | 2014–2026 | çalışıyor (`eyupsultan_html`) |
 | Fatih | [meclis_kararlar](https://www.fatih.bel.tr/tr/main/meclis_kararlar) | `?yil=&ay=` liste → karar sayfası → PDF | 2010–2026 | çalışıyor (`fatih_html`) |
 | Güngören | [kurumsal/meclis-kararlari](https://www.gungoren.bel.tr/kurumsal/meclis-kararlari) | GraphQL duyuru listesi + birleşim başına karar özeti PDF'i (`one.gungoren.bel.tr/file/view/<id>`) | 63 birleşim, 2023–2026 | çalışıyor (`gungoren_pdf`) |
 | Kadıköy | [CityPlus](https://eybs.kadikoy.bel.tr/ebelediye?cid=cp0204) | CityPlus, tam metin + oy listesi | ≥1000 karar | çalışıyor (`cityplus`) |
 | Kartal | [e-belediye](https://e-belediye.kartal.bel.tr/BilgiSorgulama/MeclisKarar) | e-belediye tablosu (tarih, esas no, başlık, PDF); tarayıcı dışı istemciler reddediliyor, tablo ve PDF'ler tarayıcı oturumuyla | 2.567 karar, 2023–2026 | çalışıyor (`kartal_tarayici`) |
 | Küçükçekmece | [meclis-kararlari](https://www.kucukcekmece.bel.tr/icerikler/meclis-kararlari) | yıl → ay → aylık karar özetleri PDF | 2014–2026 | çalışıyor (`kucukcekmece_pdf`) |
-| Maltepe | [CityPlus](https://ebys.maltepe.bel.tr/ebelediye?cid=cp0204) | CityPlus, tam metin | ≥1000 karar | çalışıyor (`cityplus`) |
+| Maltepe | [CityPlus](https://ebys.maltepe.bel.tr/ebelediye?cid=cp0204) | CityPlus, tam metin | yalnız içinde bulunulan yıl (Aralık 2026'da 118 karar; eski yıllar listeden kalkıyor) | çalışıyor (`cityplus`) |
 | Sarıyer | [meclis-kararlari](https://sariyer.bel.tr/meclis-kararlari) | sayfalı liste (API yalnızca sitenin ön yüzüne açık; sayfa tarayıcıda gezilir) + karar başına PDF | 748 karar, 2000–2026 | çalışıyor (`sariyer_tarayici`) |
 | Silivri | [ana sayfa](https://www.silivri.bel.tr/) | son kararlar (PDF), arşiv bulunamadı; CityPlus da var | yayımlamıyor |
 | Şile | [meclis-kararlari](https://sile.bel.tr/tr/kurumsal/meclis-kararlari/) | ay başına bir PDF | ~2024–2026 | çalışıyor (`sile_pdf`) |
 | Şişli | [meclis-kararlari](https://www.sisli.bel.tr/kurumsal/meclis-kararlari) | aylık karar özetleri PDF; CityPlus da var | çalışıyor (`sisli_pdf`) |
-| Sultanbeyli | [meclis-kararlari](https://www.sultanbeyli.bel.tr/meclis-kararlari/) | birleşim başına PDF + karar özeti | 2022–2026 | çalışıyor (`sultanbeyli_pdf`) |
+| Sultanbeyli | [meclis-kararlari](https://www.sultanbeyli.bel.tr/meclis-kararlari/) | birleşim başına karar özeti (PDF ya da Word, "SIRA NO" maddeleri, "(K:101)"); yalnız komisyona havaleler alınmaz | 2026 (sayfada yalnız bu yıl ve bir 2022 belgesi) | çalışıyor (`sultanbeyli_pdf`) |
 | Ümraniye | [meclis-kararlari](https://umraniye.bel.tr/kurumsal/meclis-kararlari/) | 518 birleşim PDF'i (`YYYYAAGG-ilkNo-sonNo.pdf`) | 2007–2026 | çalışıyor (`umraniye_pdf`) |
 | Üsküdar | [e-belediye](https://ebelediye.uskudar.bel.tr/bilgilendirme/meclisOturumlari/list) | e-belediye JSON API: dönem → oturum → karar (`uskapi…/api/YiMeclisKarar/select`), tam metin RTF | 2004–2026 | çalışıyor (`uskudar_api`) |
 | Beyoğlu | [belediye-meclisi](https://beyoglu.bel.tr/kurumsal/belediye-meclisi/) | düzenli karar listesi yok | yayımlamıyor |
