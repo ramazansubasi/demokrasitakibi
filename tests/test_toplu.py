@@ -130,3 +130,30 @@ def test_cityplus_satir_satir_okuma(tmp_path, monkeypatch):
     SahteTarayici.tiklanan.clear()
     topla("istanbul-kadikoy", d, adaptor=a, onbellek=tmp_path)
     assert SahteTarayici.tiklanan == ["oge118"]
+
+
+def test_sultanbeyli_karar_ozeti_maddeleri():
+    from demokrasitakibi.adapters.ozet_pdf import SultanbeyliAdaptor
+    a = SultanbeyliAdaptor.__new__(SultanbeyliAdaptor)
+    k = Karar(belediye="istanbul-sultanbeyli", kaynak_id="u.docx")
+    metin = ("SULTANBEYLİ BELEDİYE MECLİSİNİN\n04/11/2026 TARİHLİ TOPLANTI KARAR ÖZETİ\n"
+             "SIRA NO: 1\nYazı İşleri Müdürlüğü’nün 28/10/2026 tarih ve 2990 sayılı “Komisyonlara Üye Seçimi.” "
+             "Konulu teklifi üzerine OYÇOKLUĞU ile seçilmelerine karar verildi. (K:101)\n"
+             "SIRA NO: 2\nMali Hizmetler Müdürlüğü’nün “2027 Yılı Ücret Tarifesi” konulu teklifi Plan ve Bütçe "
+             "Komisyonuna havalesine OYBİRLİĞİ ile karar verildi.\n")
+    p = a.bol(k, metin)
+    assert len(p) == 1  # yalnız havale edilen madde alınmaz
+    assert (p[0].karar_no, p[0].tarih, p[0].baslik) == (101, "2026-11-04", "Komisyonlara Üye Seçimi")
+    assert p[0].kaynak_id == "u.docx#sira1"
+
+
+def test_sultanbeyli_ozetli_birlesimin_tam_pdfi_atlanir(monkeypatch):
+    from demokrasitakibi.adapters.ozet_pdf import SultanbeyliAdaptor
+    a = SultanbeyliAdaptor.__new__(SultanbeyliAdaptor)
+    t = "https://www.sultanbeyli.bel.tr/wp-content/uploads/"
+    sayfa = (f'<a href="{t}2026/01/07-ocak-2026.pdf">x</a><a href="{t}2026/01/07-ocak-karar-ozeti.docx">x</a>'
+             f'<a href="&quot;{t}2026/05/4_Mayis_2026_Karar_Ozeti_1.pdf&lt;/a">x</a>'
+             f'<a href="{t}2026/02/Mart_Meclis_Gundemi.pdf">x</a><a href="{t}2026/01/09-ocak-2026.pdf">x</a>')
+    monkeypatch.setattr(a, "getir_metin", lambda url: sayfa, raising=False)
+    adlar = [u.rsplit("/", 1)[1] for u, _ in a.pdfler()]
+    assert adlar == ["4_Mayis_2026_Karar_Ozeti_1.pdf", "07-ocak-karar-ozeti.docx", "09-ocak-2026.pdf"]

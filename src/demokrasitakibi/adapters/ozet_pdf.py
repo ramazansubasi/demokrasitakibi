@@ -14,12 +14,13 @@ satırlarından kararlara bölünür.
 from __future__ import annotations
 
 import re
+from dataclasses import replace
 from typing import Iterator
 
-from ..metin import bosluk, kucuk
+from ..metin import bosluk, kucuk, tarih_cevir
 from ..models import Belge, Karar
 from .base import Adaptor
-from .ortak import BASLIK_KARAR_NO, SATIR_OZET, baglantilar, bol_kararlar
+from .ortak import BASLIK_KARAR_NO, SATIR_OZET, baglantilar, bol_kararlar, html_metin
 
 _AY = {"ocak": 1, "subat": 2, "şubat": 2, "mart": 3, "nisan": 4, "mayis": 5, "mayıs": 5, "haziran": 6,
        "temmuz": 7, "agustos": 8, "ağustos": 8, "eylul": 9, "eylül": 9, "ekim": 10, "kasim": 11,
@@ -84,8 +85,13 @@ class SisliAdaptor(TopluPdfAdaptor):
 
 
 class BahcelievlerAdaptor(TopluPdfAdaptor):
+    """Ay başına "karar özeti" sayfası: 2025'ten beri taranmış PDF (OCR katmanlı), öncesinde
+    tablo sayfanın kendisinde. Karar sayısı "2026/61" (OCR'da "2026l6l"); tarih çoğu satırda
+    önünde, PDF'te sayıdan önceki satırda ya da hiç yok (bir önceki satırın tarihi geçerli)."""
     TABAN = "https://www.bahcelievler.istanbul"
-    DESEN = SATIR_OZET
+    _NO = r"(?P<yil>20[\dlI|]{2})[ \t]*[/l|][ \t]*(?P<no>[\dlI|]{1,4})"
+    DESEN = (r"(?m)(?:(?P<tarih>\d{1,2}[./]\d{1,2}[./]\d{4})\s+|^[ \t]*(?=" + _NO.replace("?P<yil>", "").replace("?P<no>", "")
+             + r"[ \t]*$))" + _NO + r"(?=\s)")
     OZET = True
 
     def pdfler(self):
@@ -94,9 +100,32 @@ class BahcelievlerAdaptor(TopluPdfAdaptor):
         sayfalar.sort(key=lambda x: yil_ay(x[0]), reverse=True)
         sonuc = []
         for url, ad in sayfalar:
-            pdf = [a for a, _ in baglantilar(self.getir_metin(url), self.TABAN, r"/upload/files/[^\"']+\.pdf")]
-            sonuc += [(p, ad or url) for p in pdf]
+            sayfa = self.getir_metin(url)
+            pdf = [a for a, _ in baglantilar(sayfa, self.TABAN, r"/upload/files/[^\"']+\.pdf")]
+            tablolar = [t for t in re.findall(r"(?is)<table\b.*?</table>", sayfa) if re.search(r"20\d\d\s*/\s*\d", t)]
+            if pdf or tablolar:
+                sonuc += [(p, ad or url, None) for p in pdf] or [(url, ad or url, html_metin("\n".join(tablolar)))]
         return sonuc
+
+    def kararlari_listele(self):
+        for url, ad, metin in self.pdfler():
+            ya = yil_ay(ad + " " + url)
+            yield Karar(belediye=self.belediye, kaynak_id=url, kaynak_url=url, baslik=ad, metin=metin or "",
+                        belgeler=[] if metin else [Belge(url=url, dosya_adi=url.rsplit("/", 1)[-1])],
+                        ham={"belge": ad, "yil": ya[0] or None, "ay": ya[1] or None, "ozet_mi": True})
+
+    def bol(self, karar, metin):
+        # Tablo dışındaki "...tarih ve 2024/25 sayılı" anmaları satır başında olmadığından eşleşmez.
+        parcalar = super().bol(karar, metin)
+        son = None
+        for p in parcalar:
+            if p is karar:
+                continue
+            if p.tarih and p.tarih[:4] == str(p.ham.get("yil") or p.tarih[:4]):
+                son = p.tarih
+            else:
+                p.tarih = son
+        return parcalar
 
 
 class KucukcekmeceAdaptor(TopluPdfAdaptor):
@@ -147,10 +176,58 @@ class UmraniyeAdaptor(TopluPdfAdaptor):
 
 
 class SultanbeyliAdaptor(TopluPdfAdaptor):
+    """Birleşim başına "Karar Özeti" (PDF ya da Word) ve eski tam metin karar PDF'leri.
+
+    Özette her gündem maddesi "SIRA NO: 3" ile başlar; komisyona havale dışındaki
+    kararların sonunda karar sayısı yazar: "(K:101)". Yalnız komisyona havale edilen
+    maddeler alınmaz; konu, komisyon raporuyla karara bağlandığı gün gelir. Aynı birleşimin hem tam metin
+    PDF'i hem özeti varsa yalnız özet okunur (taranmış PDF tek parça kalıyordu).
+    """
     SAYFA = "https://www.sultanbeyli.bel.tr/meclis-kararlari/"
+    _BELGE = re.compile(r"https?://www\.sultanbeyli\.bel\.tr/+wp-content/uploads/(\d{4})/(\d{2})/"
+                        r"[^\"'<>&\s]+?\.(?:pdf|docx)", re.I)
+
+    @staticmethod
+    def _gun_ay(url: str) -> tuple[int, int] | None:
+        ad = kucuk(url.rsplit("/", 1)[-1])
+        m = re.match(r"0?(\d{1,2})[-_]+([a-zçğışöü]+)", ad)
+        if not m:
+            return None
+        ay = next((n for k, n in _AY.items() if m.group(2).startswith(k)), 0)
+        return (int(m.group(1)), ay) if ay else None
 
     def pdfler(self):
         s = self.getir_metin(self.SAYFA)
-        pdf = [x for x in baglantilar(s, self.SAYFA, r"/wp-content/uploads/[^\"']+\.pdf")
-               if not re.search(r"ndem|zet|ilan", x[0], re.I)]  # gündem, özet, ilan belgeleri değil
-        return sorted(pdf, key=lambda x: re.search(r"uploads/(\d{4}/\d{2})", x[0]).group(1), reverse=True)
+        gorulen, belgeler = set(), []
+        for m in self._BELGE.finditer(s):
+            url = m.group(0).replace("bel.tr//", "bel.tr/")
+            if url not in gorulen:
+                gorulen.add(url)
+                belgeler.append((url, (m.group(1), m.group(2))))
+        ozet = [(u, k) for u, k in belgeler if re.search(r"zet", u, re.I)]
+        ozetli = {(k[0], self._gun_ay(u)) for u, k in ozet}
+        tam = [(u, k) for u, k in belgeler
+               if not re.search(r"ndem|zet|ilan", u, re.I) and (k[0], self._gun_ay(u)) not in ozetli]
+        sonuc = [(u, u.rsplit("/", 1)[-1]) for u, k in sorted(ozet + tam, key=lambda x: x[1], reverse=True)]
+        return sonuc
+
+    def bol(self, karar: Karar, metin: str) -> list[Karar]:
+        if not re.search(r"SIRA\s*NO\s*:", metin, re.I):
+            return super().bol(karar, metin)
+        b = re.search(r"(\d{1,2}[./]\d{1,2}[./]\d{4})\s*TAR[İI]HL[İI]\s+TOPLANTI", metin, re.I)
+        tarih = tarih_cevir(b.group(1)) if b else karar.tarih
+        parcalar = []
+        maddeler = re.split(r"SIRA\s*NO\s*:\s*(\d{1,3})", metin, flags=re.I)
+        for i in range(1, len(maddeler) - 1, 2):
+            sira, govde = int(maddeler[i]), maddeler[i + 1].strip()
+            if not govde:
+                continue
+            k = re.search(r"\(\s*K\s*[:.]\s*(\d{1,4})\s*\)", govde)
+            if not k and re.search(r"havalesine", govde, re.I):
+                continue  # yalnız komisyona havale: asıl karar, rapor görüşülünce (K:..) çıkar
+            konu = re.search(r"[“\"]\s*(.+?)\s*[”\"]\s*(?:konulu|konu)", govde, re.S | re.I)
+            baslik = bosluk(konu.group(1)).rstrip(" .") if konu else bosluk(govde)[:200]
+            parcalar.append(replace(karar, kaynak_id=f"{karar.kaynak_id}#sira{sira}", tarih=tarih,
+                                    karar_no=int(k.group(1)) if k else None, baslik=baslik, konu=baslik,
+                                    metin=bosluk(govde), ham={**karar.ham, "sira_no": sira}))
+        return parcalar
