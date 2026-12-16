@@ -13,7 +13,7 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 | Durum | Sayı | Belediyeler |
 |---|---|---|
 | çalışıyor | 33 | İBB, Adalar, Ataşehir, Avcılar, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Beşiktaş, Beylikdüzü, Büyükçekmece, Çatalca, Çekmeköy, Esenler\*, Esenyurt, Eyüpsultan, Fatih, Güngören, Kadıköy, Kağıthane, Kartal, Küçükçekmece, Maltepe, Pendik\*, Sarıyer, Sultanbeyli, Sultangazi, Şile, Şişli, Tuzla, Ümraniye, Üsküdar, Zeytinburnu\* |
-| incelendi | 2 | Arnavutköy (reCAPTCHA: otomatik toplanmaz), Bayrampaşa (Python istemcisine 403) |
+| incelendi | 1 | Arnavutköy (reCAPTCHA: otomatik toplanmaz) |
 | yayımlamıyor | 5 | Beyoğlu, Beykoz, Gaziosmanpaşa (yalnızca gündem), Sancaktepe, Silivri (ana sitedeki "kararlar" aslında gündem) |
 
 \* Yalnızca Türkiye IP'sinden açılıyor; Türkiye'deki self-hosted runner'da toplanıyor ([self-hosted-runner.md](self-hosted-runner.md)).
