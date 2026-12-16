@@ -6,10 +6,11 @@ alınabilir ve açık veri olarak olduğu gibi paylaşılabilir.
 from __future__ import annotations
 
 import json
+import re
 import sqlite3
 from pathlib import Path
 
-from .metin import metin_parmak_izi
+from .metin import kucuk, metin_parmak_izi
 from .models import Karar
 
 KARAR_MAHALLE = """
@@ -93,7 +94,46 @@ class Depo:
                 n = self.db.execute(f"DELETE FROM {tablo} WHERE {alan} = ?", (karar_id,)).rowcount
         return bool(n)
 
+    @staticmethod
+    def _ad(konu, baslik) -> str:
+        """Mükerrer karşılaştırması için konu/başlık: küçük harf, yalnız harf ve rakam."""
+        return re.sub(r"[\W_]+", "", kucuk(konu or baslik or ""))[:120]
+
+    def ikizi(self, k: Karar) -> str | None:
+        """Aynı belediyenin aynı tarih ve karar no'lu, aynı konulu başka kaydı (ör. kaynakta iki kez
+        yayımlanmış karar). Aynı tarih ve sayıda farklı konulu kayıtlar ikiz sayılmaz: bazı
+        kaynaklar karar numarasını yanlış yazıyor ya da özet ve tam metni ayrı yayımlıyor."""
+        if not k.tarih or k.karar_no in (None, "") or not (k.konu or k.baslik):
+            return None
+        ad = self._ad(k.konu, k.baslik)
+        for kid, konu, baslik in self.db.execute(
+                "SELECT id, konu, baslik FROM karar WHERE belediye = ? AND tarih = ? AND karar_no = ? AND id != ?",
+                (k.belediye, k.tarih, k.karar_no, k.id)):
+            if self._ad(konu, baslik) == ad:
+                return kid
+        return None
+
+    def mukerrerleri_temizle(self) -> list[str]:
+        """Aynı belediye, tarih, karar no ve konudaki kayıtlardan birini bırakır (Halk Özeti olan,
+        sonra metni en uzun, sonra ilk eklenen); silinenlerin kimliklerini döndürür."""
+        gruplar: dict[tuple, list] = {}
+        for kid, bel, tarih, no, konu, baslik, ozet, uz, eklendi in self.db.execute(
+                """SELECT id, belediye, tarih, karar_no, konu, baslik, halk_ozeti, length(metin), eklendi FROM karar
+                   WHERE (belediye, tarih, karar_no) IN (SELECT belediye, tarih, karar_no FROM karar
+                     WHERE tarih IS NOT NULL AND karar_no IS NOT NULL GROUP BY 1, 2, 3 HAVING count(*) > 1)"""):
+            if konu or baslik:
+                gruplar.setdefault((bel, tarih, no, self._ad(konu, baslik)), []).append(
+                    (not ozet, -(uz or 0), eklendi or "", kid))
+        silinen = []
+        for liste in gruplar.values():
+            for *_, kid in sorted(liste)[1:]:
+                self.sil(kid)
+                silinen.append(kid)
+        return silinen
+
     def kaydet(self, k: Karar) -> None:
+        if not self.var_mi(k.id) and self.ikizi(k):
+            return  # aynı karar başka kimlikle zaten havuzda
         with self.db:
             self.db.execute(
                 """INSERT INTO karar (id, belediye, kaynak_id, tarih, karar_no, baslik, konu, kaynak_url, metin, halk_ozeti, veri)
