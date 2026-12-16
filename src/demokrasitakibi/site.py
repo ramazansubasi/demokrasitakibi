@@ -36,6 +36,7 @@ from pathlib import Path
 from . import konum as _konum
 from .kayit import _yukle, belediyeler, mahalleler
 from .metin import kucuk
+from .ilgili import atiflar, ilgili_kararlar
 from .parsel import parseller
 
 # Sıra önemli: ilk eşleşen kategori seçilir ("parka isim verilmesi" → İsim verme).
@@ -81,8 +82,11 @@ def karar_parcasi(kid: str) -> str:
 
 
 def _hafif(r: dict) -> dict:
-    """Listelerdeki kayıt: resmî metin olmadan (kartta açılınca veri/karar/'dan yüklenir)."""
-    return {k: v for k, v in r.items() if k not in ("metin", "metin_kisaltildi")}
+    """Listelerdeki kayıt: resmî metin ve ilgili kararların ayrıntısı olmadan (kartta açılınca veri/karar/'dan yüklenir)."""
+    h = {k: v for k, v in r.items() if k not in ("metin", "metin_kisaltildi")}
+    if "ilgili" in h:  # listede yalnız kimlik ve neden; başlık ve tarih veri/karar/'da
+        h["ilgili"] = [x[:2] for x in h["ilgili"]]
+    return h
 
 
 def _yaz(yol: Path, veri) -> None:
@@ -222,8 +226,7 @@ def _konum_yaz(cikti: Path, hepsi: dict[str, dict], yerler: dict[str, tuple], il
     """veri/konum/<ilçe>.json dosyalarını yazar ve kararlara `konum` alanını ekler.
 
     `yerler`: karar id → ("p", [(ilçe kodu, "ada/parsel"), ...]) | ("y", ilçe kodu, [yer adları])
-    | ("m", ilçe kodu, mahalle). Yalnız geometrisi bilinen yerler (parselde ayrıca başka kararı
-    olanlar: "Bu parselle ilgili diğer kararlar") yayımlanır."""
+    | ("m", ilçe kodu, mahalle). Yalnız geometrisi bilinen yerler yayımlanır."""
     parsel_kararlari: dict[tuple[str, str], list[str]] = defaultdict(list)
     for kid, y in yerler.items():
         if y[0] == "p":
@@ -233,20 +236,12 @@ def _konum_yaz(cikti: Path, hepsi: dict[str, dict], yerler: dict[str, tuple], il
     dosyalar: dict[str, dict] = {}
     for kod in sorted(kodlar & set(ilceler)):
         kn = _konum.yukle(kod, onbellek, tohum)
-        out = dosyalar[kod] = {"p": {}, "y": {}, "m": {}, "d": {}}
+        out = dosyalar[kod] = {"p": {}, "y": {}, "m": {}}
         sl = slug(ilceler[kod]["ilce"])
         for (ilce, a), ids in parsel_kararlari.items():
-            if ilce != kod:
+            if ilce != kod or "g" not in kn["parsel"].get(a, {}):
                 continue
-            g = {k: v for k, v in kn["parsel"].get(a, {}).items() if k in ("g", "m", "a", "n")}
-            if "g" not in g and len(ids) < 2:
-                continue
-            ids.sort(key=lambda i: (hepsi[i]["tarih"] or "", i), reverse=True)
-            out["p"][a] = {**g, "k": ids}
-            if len(ids) > 1:
-                for i in ids:
-                    r = hepsi[i]
-                    out["d"][i] = [r["tarih"], r["baslik"][:200], r["belediye_ad"], r["karar_no"]]
+            out["p"][a] = {k: v for k, v in kn["parsel"][a].items() if k in ("g", "m", "a", "n")}
             for i in ids:
                 hepsi[i].setdefault("konum", {"p": []})["p"].append(f"{sl}:{a}")
         for kid, y in yerler.items():
@@ -264,6 +259,15 @@ def _konum_yaz(cikti: Path, hepsi: dict[str, dict], yerler: dict[str, tuple], il
             _yaz(cikti / "konum" / f"{slug(ilceler[kod]['ilce'])}.json", out)
 
 
+def _ilgili_ekle(hepsi: dict[str, dict], yerler: dict[str, tuple], atif: dict[str, list]) -> None:
+    """Kararlara `ilgili` alanı: [[id, neden, tarih, başlık, belediye, karar no], ...] (ilgili.py)."""
+    parsel = {kid: y[1] for kid, y in yerler.items() if y[0] == "p"}
+    yer = {kid: [(y[1], kucuk(a)) for a in y[2]] for kid, y in yerler.items() if y[0] == "y"}
+    for kid, liste in ilgili_kararlar(hepsi, parsel, yer, atif).items():
+        hepsi[kid]["ilgili"] = [[i, n, hepsi[i]["tarih"], hepsi[i]["baslik"][:160], hepsi[i]["belediye_ad"],
+                                 hepsi[i]["karar_no"]] for i, n in liste]
+
+
 def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str | Path = _konum.ONBELLEK,
                konum_tohumu: str | Path = _konum.TOHUM) -> dict:
     """Havuzu siteye uygun JSON dosyalarına yazar, index içeriğini döndürür."""
@@ -273,6 +277,7 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
     ilceler = {k: b for k, b in kayit.items() if b.get("ilce")}
     fotolar = uye_fotolari()
     yerler: dict[str, tuple] = {}
+    atif: dict[str, list] = {}
 
     gruplar: dict[tuple[str, str], list[dict]] = defaultdict(list)
     tum: dict[str, dict] = {}       # mahalleyle eşleşen kararlar
@@ -297,6 +302,8 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
                 for bel, mah in es:
                     gruplar[(bel, mah)].append(r)
                     ilce_kararlari[bel][r["id"]] = r  # İBB kararları da ilgili ilçede görünür
+            if at := atiflar(k, [bel for bel, _ in es or []]):
+                atif[r["id"]] = at
             if ps := parseller(k, [bel for bel, _ in es or []]):
                 yerler[r["id"]] = ("p", [(p.ilce, p.anahtar) for p in ps])
             else:
@@ -312,6 +319,7 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
     else:
         toplam = 0
     _konum_yaz(cikti, hepsi, yerler, ilceler, Path(konum_onbellegi), Path(konum_tohumu))
+    _ilgili_ekle(hepsi, yerler, atif)
     konular_tum = Counter(r["kategori"] for r in hepsi.values())
 
     mdir = cikti / "mahalle"
