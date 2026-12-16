@@ -13,6 +13,7 @@ from .avcilar import AvcilarAdaptor
 from .bagcilar import BagcilarAdaptor
 from .base import Adaptor
 from .basaksehir import BasaksehirAdaptor
+from .bayrampasa import BayrampasaAdaptor
 from .besiktas import BesiktasAdaptor
 from .buyukcekmece import BuyukcekmeceAdaptor
 from .catalca import CatalcaAdaptor
@@ -50,6 +51,7 @@ ADAPTORLER: dict[str, type[Adaptor]] = {
     "eyupsultan_html": EyupsultanAdaptor,
     "fatih_html": FatihAdaptor,
     "bahcelievler_pdf": BahcelievlerAdaptor,
+    "bayrampasa_tarayici": BayrampasaAdaptor,
     "kucukcekmece_pdf": KucukcekmeceAdaptor,
     "sile_pdf": SileAdaptor,
     "sisli_pdf": SisliAdaptor,
