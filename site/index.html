@@ -524,7 +524,7 @@ $('tl').addEventListener('click',async e=>{
   setTimeout(()=>{b.textContent='Linki paylaş';b.classList.remove('ok')},2200);
 });
 // ---- Kart görseli: parsel / yer / mahalle haritası, seçilen üyeler, kararın rakamları ya da konu simgesi
-const KONUM={},HM={};
+const KONUM={};  // harita durumu kartın kendi öğesinde (kok._h): liste yeniden çizilince yeni kartlar yeni harita alır
 const konumAl=s=>KONUM[s]??=fetch(`veri/konum/${s}.json`).then(r=>r.ok?r.json():{}).catch(()=>{delete KONUM[s];return {}});
 const ayir=x=>{const i=x.indexOf(':');return [x.slice(0,i),x.slice(i+1)]};
 const trs=n=>n.toLocaleString('tr-TR',{maximumFractionDigits:2});
@@ -603,16 +603,16 @@ function yeniHarita(kok,el,g,etkilesim,src='uydu',lvl='y'){
   const h={kok,map,geo:g,src,lvl,kat:null};map.on('zoomend',()=>durum(h));return h;
 }
 async function kartHarita(kok){
-  const id=kok.dataset.hk,k=KART[id];if(!k||HM[id])return;HM[id]={};
+  const id=kok.dataset.hk,k=KART[id];if(!k||kok._h)return;kok._h={};
   let g;try{g=await geo(k)}catch(e){g=null}
   const kart=kok.closest('.kart');
   if(!g||(!g.halka.length&&!g.nokta))kok.outerHTML=uyeGorsel(k)||rakamGorsel(k)||ikonGorsel(k);
   if(kart&&g)ekBilgi(kart,k,g);
   if(!g||(!g.halka.length&&!g.nokta))return;
   try{await leaflet()}catch(e){kok.querySelector('.hm').textContent='Harita yüklenemedi.';return}
-  const h=HM[id]=yeniHarita(kok,kok.querySelector('.hm'),g,false);ciz(h);
+  const h=kok._h=yeniHarita(kok,kok.querySelector('.hm'),g,false);ciz(h);
   if(h.c){const c=L.latLng(h.c);kok.querySelector('.gm').href=`https://www.google.com/maps/search/?api=1&query=${c.lat.toFixed(6)},${c.lng.toFixed(6)}`}
-  h.map.on('click',()=>buyut(id));
+  h.map.on('click',()=>buyut(kok));
 }
 function ekBilgi(kart,k,g){
   const dl=kart.querySelector('.tapu'),fmtA=a=>a?a.replace(/,00$/,'')+' m²':'';
@@ -629,27 +629,27 @@ const GOZ='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEa
 new MutationObserver(()=>$('tl').querySelectorAll('.hr[data-hk]:not([data-g])').forEach(el=>{el.dataset.g=1;GOZ?GOZ.observe(el):kartHarita(el)})).observe($('tl'),{childList:true,subtree:true});
 // Büyük harita (aynı düğmeler, sürüklenebilir)
 let BH=null;
-function buyut(id){
-  const h=HM[id];if(!h||!h.map)return;const d=$('hd'),k=KART[id];
+function buyut(kok){
+  const h=kok._h;if(!h||!h.map)return;const d=$('hd'),k=KART[kok.dataset.hk];
   $('hdt').textContent=k?(h.geo.tur==='p'?'Ada/parsel: '+h.geo.parsel.map(x=>x[0]).join(', '):h.geo.ad)||k.baslik:'';
   $('hdg').href=h.kok.querySelector('.gm').href;
   if(d.showModal)d.showModal();else d.setAttribute('open','');
   if(BH)BH.map.remove();
-  BH=yeniHarita(d,$('hdm'),h.geo,true,h.src,h.lvl);BH.id=id;ciz(BH);
+  BH=yeniHarita(d,$('hdm'),h.geo,true,h.src,h.lvl);BH.kart=h;ciz(BH);
 }
 $('hd').addEventListener('click',e=>{
   if(e.target===$('hd')||e.target.closest('.kapat'))return $('hd').close();
   const b=e.target.closest('.seg button,.zm button');if(b&&BH)ayar(BH,b);
 });
-$('hd').addEventListener('close',()=>{const h=BH&&HM[BH.id];if(h&&h.map){h.src=BH.src;h.lvl=BH.lvl;ciz(h)}});
+$('hd').addEventListener('close',()=>{const h=BH&&BH.kart;if(h&&h.map&&h.kok.isConnected){h.src=BH.src;h.lvl=BH.lvl;ciz(h)}});
 function ayar(h,b){
   if(b.dataset.z){if(b.dataset.z==='b')return;h.map.setZoom(h.map.getZoom()+ +b.dataset.z);return}
   const k=b.parentElement.dataset.k;h[k]=b.dataset.v;ciz(h,k==='lvl');
 }
 $('tl').addEventListener('click',e=>{
   const b=e.target.closest('.hr .seg button,.hr .zm button');if(!b)return;
-  const id=b.closest('.hr').dataset.hk,h=HM[id];if(!h||!h.map)return;
-  if(b.dataset.z==='b')return buyut(id);ayar(h,b);
+  const kok=b.closest('.hr'),h=kok._h;if(!h||!h.map)return;
+  if(b.dataset.z==='b')return buyut(kok);ayar(h,b);
 });
 function route(){
   let h=decodeURIComponent(location.hash.slice(1));
