@@ -611,7 +611,7 @@ async function kartHarita(kok){
   if(!g||(!g.halka.length&&!g.nokta))return;
   try{await leaflet()}catch(e){kok.querySelector('.hm').textContent='Harita yüklenemedi.';return}
   const h=HM[id]=yeniHarita(kok,kok.querySelector('.hm'),g,false);ciz(h);
-  const c=h.c;if(c)kok.querySelector('.gm').href=`https://www.google.com/maps/search/?api=1&query=${c[0].toFixed(6)},${c[1].toFixed(6)}`;
+  if(h.c){const c=L.latLng(h.c);kok.querySelector('.gm').href=`https://www.google.com/maps/search/?api=1&query=${c.lat.toFixed(6)},${c.lng.toFixed(6)}`}
   h.map.on('click',()=>buyut(id));
 }
 function ekBilgi(kart,k,g){
