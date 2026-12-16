@@ -57,7 +57,9 @@ jobs:
       - name: Kurulum
         run: |
           python -m venv .venv
-          .venv/Scripts/python -m pip install -q -e .
+          .venv/Scripts/python -m pip install -q -e .[tarayici]
+          # Bayrampaşa sayfası yalnız gerçek tarayıcıda açılıyor (Cloudflare)
+          .venv/Scripts/python -m playwright install chromium
       # Depodaki tohum kararları (ör. Tuzla'nın önceki projeden gelen kararları) havuzda olsun
       - run: .venv/Scripts/python -m demokrasitakibi ice-aktar
       - name: Türkiye kaynaklarını topla

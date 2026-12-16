@@ -134,12 +134,13 @@
       "tur": "ilçe",
       "ad": "Bayrampaşa Belediyesi",
       "site": "https://www.bayrampasa.bel.tr",
-      "durum": "incelendi",
-      "adaptor": null,
+      "durum": "çalışıyor",
+      "adaptor": "bayrampasa_tarayici",
       "kaynak": "https://www.bayrampasa.bel.tr/kurumsal/meclis-karar-ozetleri",
       "bicim": "JSON API (/sunucu/genel/icerikler/{id}) + oturum başına Word (.docx) karar özeti",
       "platform": null,
-      "not": "3 Aralık 2026'da Türkiye IP'sinden (İstanbul, TurkNet) incelendi. Yıl sayfaları /sunucu/genel/icerikler/meclis-karar-ozetleri altında; her oturum bir .docx ('01 NOLU KARAR ÖZETİ: … KARAR: …'). Cloudflare, tarayıcı ve curl'e açık ama Python istemcisine 403 veriyor (istemci parmak izi engeli); adaptör yazılmadı, belediyeden erişim izni ya da açık veri istenmeli."
+      "not": "Cloudflare veri merkezi ağlarını ve tarayıcı olmayan istemcileri geri çeviriyor; Türkiye runner'ında gerçek tarayıcıyla, sayfanın kendi JSON servisi ve Word belgeleriyle okunur (16 Aralık 2026: 185 belge, 2019 sonundan bugüne).",
+      "erisim": "türkiye"
     },
     {
       "kod": "istanbul-besiktas",
