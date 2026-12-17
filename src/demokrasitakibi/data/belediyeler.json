@@ -242,7 +242,7 @@
       "kaynak": "https://webportal.cekmekoy.bel.tr/engine/index.php?param=kararlar",
       "bicim": "Saysis 'Kararlar Takip Sistemi': Karar Türü=MECLİS, yıl, ay formu → tablo (no, tarih, özet) + karar PDF'i (indirme)",
       "platform": "Saysis",
-      "not": "Buluttan erişiliyor; coğrafi engel yok. Portal Sectigo ara sertifikasını göndermediği için tarayıcının portal istekleri Python'un doğrulayan bağlantısından geçiyor. 03.12.2026: form ay ay sorgulanıyor, karar PDF'i indirilip okunuyor; 2012, 2019, 2025 ve 2026 kararları canlı denendi."
+      "not": "Buluttan erişiliyor; coğrafi engel yok. Portal Sectigo ara sertifikasını göndermediği için tarayıcının portal istekleri Python'un doğrulayan bağlantısından geçiyor. 03.12.2026: form ay ay sorgulanıyor, karar PDF'i indirilip okunuyor; 2012, 2019, 2025 ve 2026 kararları canlı denendi. 17.12.2026: portal 2010–2026 (2010'dan önce kayıt yok); 2010–2013'ün 1.106 kararı tohum/istanbul-cekmekoy.json.gz'de. Yarıda kalan ilk tarama kaldığı yıldan sürer (devam noktası)."
     },
     {
       "kod": "istanbul-esenler",
