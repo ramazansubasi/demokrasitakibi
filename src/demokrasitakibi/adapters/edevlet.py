@@ -133,17 +133,23 @@ class EDevletOturumu:
     def tarihler(self, yil: int) -> list[str]:
         return [x["id"] for x in self._ajax({"islem": "kararTarihi", "id": str(yil), "kararSorguTuru": MECLIS})]
 
-    def liste(self, yil: int, tarih: str, deneme: int = 2) -> list[dict]:
-        """O oturumun kararları. Kararı olmayan tarihlerde (ör. yalnız gündem) e-Devlet
-        sıradaki isteği "FAILED" ile bitiriyor; bir kez yeniden denenir, yine olmazsa boş döner."""
-        for _ in range(deneme):
+    def liste(self, yil: int, tarih: str, deneme: int = 4, ara: float = 20.0) -> list[dict]:
+        """O oturumun kararları.
+
+        e-Devlet bazen sorguyu sıraya alıp "FAILED" ile bitiriyor ya da boş liste dönüyor;
+        aynı sorgu biraz sonra sorunsuz geliyor (17.12.2026'da 04/01/2021 ve 16/10/2026).
+        Bu yüzden boş sonuç da hata sayılır ve sorgu araya bekleme konarak yinelenir."""
+        for i in range(deneme):
+            if i:
+                time.sleep(ara * i)
+                self.tarihler(yil)  # sunucu oturumunda seçili yılı tazele
             self._istek("karar=Sorgula")
             sayfa = self._istek("karar=Sorgula&submit", {
                 "kararSorguTuru": MECLIS, "yil": str(yil), "tarih": tarih, "kararNo": "", "aramaMetni": "",
                 "token": self.token, "btn": "Sorgula"})
             for _ in range(12):  # sonuç sıraya alındıysa sayfanın yaptığı gibi bitmesini bekle
                 if "asyncRequired" not in sayfa:
-                    return liste_coz(sayfa)
+                    break
                 yon = re.search(r"var redirectURL = '([^']*)'", sayfa)
                 durum = json.loads(self._istek("karar=Listesi&submit", {
                     "ajax": "1", "token": self.token, "asyncQueue": "", "redirectURL": yon.group(1) if yon else ""}))
@@ -151,7 +157,9 @@ class EDevletOturumu:
                     sayfa = self._istek("karar=Listesi")
                 elif durum.get("requestStatus") != "RESUMING":
                     break
-        log.warning("%s: %s oturumunun kararları alınamadı (kararsız oturum olabilir)", self.adres, tarih)
+            if satirlar := liste_coz(sayfa):
+                return satirlar
+        log.warning("%s: %s oturumunun kararları alınamadı", self.adres, tarih)
         return []
 
     def detay(self, index: int) -> dict:
