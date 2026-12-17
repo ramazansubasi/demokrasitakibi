@@ -427,12 +427,13 @@
       "tur": "ilçe",
       "ad": "Sancaktepe Belediyesi",
       "site": "https://www.sancaktepe.bel.tr",
-      "durum": "yayımlamıyor",
-      "adaptor": null,
-      "kaynak": null,
-      "bicim": null,
+      "durum": "çalışıyor",
+      "adaptor": "sancaktepe_duyuru",
+      "kaynak": "https://www.sancaktepe.bel.tr/search/results/?query=meclis+karar",
+      "bicim": "Duyurular'da aylık \"Meclis Karar Özeti ve Raporu\" PDF'i (künye: karar no, tarih, özet; ardından komisyon raporlarının tam metni) ve \"Meclis Gündemi\"; kararlar gündem maddeleriyle eşleştirilir",
       "platform": null,
-      "not": "3 Aralık 2026'da Türkiye IP'sinden (İstanbul, TurkNet) incelendi. Belediye Meclisi sayfasında yalnızca parti grupları ve üyeler var; karar, karar özeti ya da gündem yayımlanmıyor. Site yalnızca Türkiye'den açılıyor."
+      "not": "17 Aralık 2026'da Türkiye IP'sinden incelendi: Belediye Meclisi sayfasında yalnız üyeler var, e-Belediye'deki karar ekranı giriş istiyor, ama kararlar Ekim 2024'ten beri Duyurular'da yayımlanıyor (duyuru listesi sayfalanmadığı için sitenin aramasıyla bulunur). PDF'teki Türkçe yazı tipi ToUnicode'suz gömülü; glifler yazı tipinin kendi tablosundan çözülür. Site yalnızca Türkiye'den açılıyor.",
+      "erisim": "türkiye"
     },
     {
       "kod": "istanbul-sariyer",
