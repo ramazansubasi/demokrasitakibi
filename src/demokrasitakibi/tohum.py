@@ -26,6 +26,8 @@ Aralık 2026 eksik karar taraması (kaynak listesi havuzla karşılaştırıldı
 - Ümraniye: 2007–2017 birleşim PDF'leri "Sayfa: 1/2 09/08/2012 2012/88" başlığından bölündü; 1.892 karar,
   326 bölünmemiş kayıt `kaldir` ile siliniyor.
 - Küçükçekmece: 2017'nin özet tabloları PDF'te değil ay sayfasında; 114 karar.
+- Kadıköy (859, 2019–2026), Beylikdüzü (88), Maltepe (18): CityPlus listesi yavaş yüklenince erken
+  bitiyor, büyük karar formları da JSON hatasıyla sessizce atlanıyordu.
 
 Bir kayıtta `"duzeltme": true` varsa ve havuzdaki metin/karar no farklıysa,
 havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için).
