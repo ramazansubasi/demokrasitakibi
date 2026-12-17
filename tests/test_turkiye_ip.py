@@ -168,7 +168,8 @@ def test_hepsi_turkiye_kaynaklarini_dislar(monkeypatch, tmp_path):
     monkeypatch.setattr(cli, "eslestir", lambda depo: 0)
     db = str(tmp_path / "db.sqlite")
     turkiye = {k for k, b in belediyeler().items() if b.get("erisim") == "türkiye" and b.get("adaptor")}
-    assert turkiye == {"istanbul-pendik", "istanbul-zeytinburnu", "istanbul-esenler", "istanbul-bayrampasa", "istanbul-beyoglu"}
+    assert turkiye == {"istanbul-pendik", "istanbul-zeytinburnu", "istanbul-esenler", "istanbul-bayrampasa", "istanbul-beyoglu",
+                       "istanbul-sancaktepe"}
     cli.main(["--veritabani", db, "topla", "--hepsi"])
     assert secilen and not turkiye & set(secilen)
     secilen.clear()
