@@ -73,10 +73,16 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
     ardisik = 0
     sonuna_kadar = f"sonuna_kadar_tarandi:{belediye_kodu}"
     erken_dur = adaptor.yeniden_eskiye and not tam and depo.ayar(sonuna_kadar) is not None
+    devam = f"devam:{belediye_kodu}"
+    if not erken_dur and not tam:
+        adaptor.devam = depo.ayar(devam) or None
     for k in adaptor.kararlari_listele():
         if bitis is not None and time.monotonic() > bitis:
             log.info("%s: süre doldu, kalan kararlar sonraki çalıştırmada", belediye_kodu)
             sonuc["sure_doldu"] = True
+            nokta = adaptor.devam_noktasi(k)
+            if nokta:
+                depo.ayarla(devam, nokta)
             break
         # Toplu belgeler (bir PDF'te birçok karar) bölündükten sonra kendi kimliğiyle
         # bulunmaz; bu yüzden işlenmiş kaynak kayıtları ayrıca tutulur.
@@ -138,6 +144,8 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
     else:
         # Kaynağın sonuna ulaşıldı: bundan sonra yalnızca yeni kararlar için taranır
         depo.ayarla(sonuna_kadar, datetime.now().isoformat(timespec="seconds"))
+        if depo.ayar(devam):
+            depo.ayarla(devam, "")
     return sonuc
 
 

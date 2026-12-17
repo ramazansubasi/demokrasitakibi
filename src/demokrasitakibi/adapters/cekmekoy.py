@@ -159,7 +159,9 @@ class CekmekoyAdaptor(Adaptor):
     def kararlari_listele(self) -> Iterator[Karar]:
         self._t = self.tarayici_sinifi(self.ayarlar.get("adres", SAYFA))
         try:
-            bos_yil, yil = 0, int(self.ayarlar.get("son_yil") or date.today().year)
+            # Yarıda kalan ilk tam taramada kalınan yıldan: portal ay ay sorgulanıyor, 2026'dan
+            # geriye yalnızca listelemek bile gece işinin kaynak başına 20 dakikasını dolduruyordu.
+            bos_yil, yil = 0, int(self.devam or self.ayarlar.get("son_yil") or date.today().year)
             en_eski = int(self.ayarlar.get("ilk_yil") or 2000)
             while yil >= en_eski and bos_yil < self.BOS_YIL_SINIRI:
                 bulundu = False
@@ -178,6 +180,9 @@ class CekmekoyAdaptor(Adaptor):
                 yil -= 1
         finally:
             self._t.kapat()
+
+    def devam_noktasi(self, karar: Karar) -> str | None:
+        return str(karar.ham["yil"])
 
     def bol(self, karar: Karar, metin: str) -> list[Karar]:
         try:
