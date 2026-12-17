@@ -69,9 +69,9 @@ jobs:
           python -m venv .venv
           .venv/Scripts/python -m pip install -q -e .[tarayici]
           .venv/Scripts/python -m playwright install chromium
-          # RAR açan araçlar (Pendik arşivleri): tar her zaman var, 7-Zip yedek
-          tar --version
-          .venv/Scripts/python -c "from demokrasitakibi.metin import yedek_rar_programi as y; print('yedek RAR aracı:', y())"
+      - name: RAR araçları (Pendik arşivleri)
+        continue-on-error: true
+        run: .venv/Scripts/python -c "from demokrasitakibi.metin import rar_programi as r, yedek_rar_programi as y; print('tar:', r(), 'yedek:', y())"
       - name: Denetle (Türkiye kaynakları)
         timeout-minutes: 280
         run: .venv/Scripts/python -m demokrasitakibi denetle --turkiye --sure 30
