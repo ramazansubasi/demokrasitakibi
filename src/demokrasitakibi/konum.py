@@ -35,7 +35,7 @@ from datetime import date, timedelta
 from pathlib import Path
 
 from .http import USER_AGENT, get as _get, ssl_baglami
-from .kayit import belediyeler
+from .kayit import belediyeler, mahalleler
 from .metin import kucuk
 
 log = logging.getLogger(__name__)
@@ -129,6 +129,36 @@ def halkalar(geo: dict, tol: float = 0) -> list:
             h = _sadelestir(p[0], tol) if tol else p[0]
             out.append(_yuvarla(h))
     return out
+
+
+def _icinde(x: float, y: float, halka: list) -> bool:
+    """Nokta halkanın içinde mi (ışın yöntemi)."""
+    ic = False
+    for (x1, y1), (x2, y2) in zip(halka, halka[1:] + halka[:1]):
+        if (y1 > y) != (y2 > y) and x < x1 + (y - y1) * (x2 - x1) / (y2 - y1):
+            ic = not ic
+    return ic
+
+
+def parsel_mahalleleri(veri: dict, anahtarlar) -> list[str]:
+    """Parsellerin bugünkü mahalleleri: parselin ağırlık noktası hangi mahalle sınırının içindeyse.
+
+    Kararlar parseli çoğu kez tapu (kadastro) mahallesiyle anar ("Merkez Mahallesi 9308 ada 1 parsel");
+    tapu mahallesi birkaç bugünkü mahalleyi kapsayabildiği için ad değil, konum esas alınır.
+    `veri`: yukle() çıktısı; geometrisi olmayan parsel ve mahalleler atlanır."""
+    sinirlar = [(ad, v["g"]) for ad, v in veri.get("mahalle", {}).items() if v.get("g")]
+    out = set()
+    for a in anahtarlar:
+        g = (veri.get("parsel", {}).get(a) or {}).get("g")
+        if not g or not g[0]:
+            continue
+        h = g[0][:-1] if len(g[0]) > 1 and g[0][0] == g[0][-1] else g[0]
+        x, y = sum(p[0] for p in h) / len(h), sum(p[1] for p in h) / len(h)
+        for ad, halkalar_ in sinirlar:
+            if any(_icinde(x, y, hk) for hk in halkalar_):
+                out.add(ad)
+                break
+    return sorted(out)
 
 
 # ---------------------------------------------------------------- TKGM
@@ -265,6 +295,11 @@ def ihtiyaclar(kararlar, eslesme: dict[str, list[tuple[str, str]]]):
             eski = d["parsel"].get(p.anahtar)
             if not eski or t > eski[0]:
                 d["parsel"][p.anahtar] = (t, p.ipucu, [m for b, m in es if b == p.ilce])
+            if not es and p.ilce == k["belediye"]:
+                # Mahalle anmayan (ya da tapu mahallesiyle anan) karar: mahallesi parselin konumundan
+                # bulunur (parsel_mahalleleri), bunun için ilçenin bütün mahalle sınırları gerekir
+                for m in mahalleler(p.ilce):
+                    d["mahalle"][m] = max(t, d["mahalle"].get(m, ""))
         if ps:
             continue
         ilce = k["belediye"] if belediyeler().get(k["belediye"], {}).get("ilce") else (es[0][0] if es else None)
