@@ -100,3 +100,20 @@ def test_kesme_isareti_duzeltilir():
     satir = LISTE.replace("Plan ve B&uuml;t&ccedil;e Komisyonu &Uuml;ye se&ccedil;imi.",
                           "Silivri Ezgi A.Ş.?nin UYSAL?ın temsili. Uygun mu? Evet")
     assert liste_coz(satir)[0]["ozet"] == "Silivri Ezgi A.Ş.’nin UYSAL’ın temsili. Uygun mu? Evet"
+
+
+def test_bos_ya_da_basarisiz_liste_yinelenir():
+    from demokrasitakibi.adapters.edevlet import EDevletOturumu
+
+    o = EDevletOturumu("x", bekleme=0)
+    cevaplar = iter([
+        "<html>form</html>",                                   # 1. deneme: Sorgula
+        "<div class='asyncRequired'></div> var redirectURL = 'eA==';",  # sıraya alındı
+        '{"requestStatus": "FAILED"}',
+        "{}",                                                  # 2. deneme: tarihler (ajax)
+        "<html>form</html>",
+        "<p>boş</p>",                                          # sıraya alınmadan boş liste
+        "{}", "<html>form</html>", LISTE,                      # 3. deneme: sonuç
+    ])
+    o._istek = lambda sorgu, veri=None: next(cevaplar)
+    assert [s["no"] for s in o.liste(2026, "16/10/2026", ara=0)] == [141, 142]
