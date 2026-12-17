@@ -168,9 +168,10 @@ def siralama(kodlar: list[str], depo: Depo) -> list[str]:
 
 
 # Eşleştirme kuralları değişince artırılır; mahalle listesi değişince de yeniden eşleştirilir
-ESLESTIRME_SURUMU = "6"  # 3: eksik konu ve karar no; 4: "<mahalle> 7747 ada 6 parsel" künyeleri;
+ESLESTIRME_SURUMU = "7"  # 3: eksik konu ve karar no; 4: "<mahalle> 7747 ada 6 parsel" künyeleri;
 # 5: kaynağa özgü tarih düzeltmesi (Büyükçekmece PDF kutusu) ve data/tarih_duzeltme.json
-# 6: "Karar Tarih:" / "Karar Tarihi =" yazımları; Adalar'da tarihi boş kararlar metinden
+# 6: data/mahalle_takma.json (mahallelerin kararlarda geçen başka yazımları)
+# 7: "Karar Tarih:" / "Karar Tarihi =" yazımları; Adalar'da tarihi boş kararlar metinden
 
 
 def _mahalle_kaynagi(belediye_kodu: str):
@@ -191,7 +192,7 @@ def mahalleleri_ata(k: Karar, mah: list[str], ilce_listesi=None) -> None:
 
 def _surum() -> str:
     veri = b"".join(resources.files(__package__).joinpath("data", ad).read_bytes()
-                    for ad in ("mahalleler.json", "tarih_duzeltme.json"))
+                    for ad in ("mahalleler.json", "mahalle_takma.json", "tarih_duzeltme.json"))
     return ESLESTIRME_SURUMU + ":" + hashlib.sha1(veri).hexdigest()[:12]
 
 

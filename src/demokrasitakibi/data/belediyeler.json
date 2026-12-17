@@ -455,12 +455,13 @@
       "tur": "ilçe",
       "ad": "Silivri Belediyesi",
       "site": "https://www.silivri.bel.tr",
-      "durum": "yayımlamıyor",
-      "adaptor": null,
-      "kaynak": "https://www.silivri.bel.tr/",
-      "bicim": "ana sayfada son kararlar (PDF); ayrıca CityPlus (ebys.silivri.bel.tr)",
-      "platform": "\"/source/\" site altyapısı + CityPlus",
-      "not": "Ana sayfadaki \"Meclis Kararları\" bölümünde aslında toplantı gündemleri var; karar arşivi bulunamadı. CityPlus’ta (ebys.silivri.bel.tr) olabilir."
+      "durum": "çalışıyor",
+      "adaptor": "edevlet_sorgu",
+      "ayarlar": {"hizmet": "silivri-belediyesi-meclis-karari-sorgulama", "bekleme": 3},
+      "kaynak": "https://www.turkiye.gov.tr/silivri-belediyesi-meclis-karari-sorgulama",
+      "bicim": "e-Devlet karar sorgulama: oturum tarihi → karar listesi → karar başına tam metin (Detay)",
+      "platform": "e-Devlet Kapısı belediye karar sorgulama hizmeti",
+      "not": "Belediye sitesinde yalnız gündem var; CityPlus 'Meclis Kararları' e-Devlet girişi istiyor. e-Devlet hizmeti girişsiz, 2021–2026 kararlarını tam metinle veriyor (17.12.2026). İstekler arası 3 sn beklenir."
     },
     {
       "kod": "istanbul-sultanbeyli",
