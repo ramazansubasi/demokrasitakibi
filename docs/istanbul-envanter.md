@@ -14,7 +14,7 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 |---|---|---|
 | çalışıyor | 33 | İBB, Adalar, Ataşehir, Avcılar, Bağcılar, Bahçelievler, Bakırköy, Başakşehir, Beşiktaş, Beylikdüzü, Büyükçekmece, Çatalca, Çekmeköy, Esenler\*, Esenyurt, Eyüpsultan, Fatih, Güngören, Kadıköy, Kağıthane, Kartal, Küçükçekmece, Maltepe, Pendik\*, Sarıyer, Sultanbeyli, Sultangazi, Şile, Şişli, Tuzla, Ümraniye, Üsküdar, Zeytinburnu\* |
 | incelendi | 1 | Arnavutköy (reCAPTCHA: otomatik toplanmaz) |
-| yayımlamıyor | 4 | Beykoz, Gaziosmanpaşa (yalnızca gündem), Sancaktepe (e-Belediye karar modülü giriş istiyor), Silivri (ana sitedeki "kararlar" aslında gündem; e-Devlet'te yalnız kısa özetler) |
+| yayımlamıyor | 3 | Beykoz, Gaziosmanpaşa (yalnızca gündem), Silivri (ana sitedeki "kararlar" aslında gündem; e-Devlet'te yalnız kısa özetler) |
 
 \* Yalnızca Türkiye IP'sinden açılıyor; Türkiye'deki self-hosted runner'da toplanıyor ([self-hosted-runner.md](self-hosted-runner.md)).
 
@@ -79,7 +79,7 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 | Zeytinburnu | [meclis-kararlari](https://zeytinburnu.istanbul/zeytinburnu-kurumsal/belediye-meclisi/meclis-kararlari/) | tek sayfada oturum başına toplu PDF; künyede no, tarih, konu, özet | ~1.400 PDF, 2006–2026 (2019–2021 kısmen taranmış) | çalışıyor (`zeytinburnu_pdf`, Türkiye IP) |
 | Esenler | [meclis-karar-ve-ozetleri](https://esenler.bel.tr/e-belediye/meclis-karar-ve-ozetleri/) | oturum ya da karar başına sayfa + gömülü PDF; oturumlarda kısa özet tablosu | ~960 sayfa, 2014–2026 | çalışıyor (`esenler_html`, Türkiye IP) |
 | Bayrampaşa | [meclis-karar-ozetleri](https://www.bayrampasa.bel.tr/kurumsal/meclis-karar-ozetleri) | JSON API + oturum başına Word (.docx) karar özeti | 2021 öncesi–2026 | incelendi (Cloudflare Python istemcisine 403 veriyor) |
-| Sancaktepe | [belediye-meclisi](https://www.sancaktepe.bel.tr/kurumsal/belediye-meclisi/) | yalnızca meclis üyeleri | | yayımlamıyor |
+| Sancaktepe | [Duyurular (arama)](https://www.sancaktepe.bel.tr/search/results/?query=meclis+karar) | aylık "Meclis Karar Özeti ve Raporu" PDF'i + komisyon raporları; gündemle eşleştirilir | Ekim 2024– | çalışıyor (`sancaktepe_duyuru`, Türkiye runner'ı) |
 | Gaziosmanpaşa | [ana sayfa](https://www.gaziosmanpasa.bel.tr) | yalnızca aylık meclis gündemi | | yayımlamıyor |
 
 ## Önemli notlar
@@ -171,5 +171,5 @@ geçiriliyor (openssl ile sitenin kendi sertifikası görüldü), yani sertifika
 - **Arnavutköy**: e-hizmetler.arnavutkoy.bel.tr/meclisencumenkararlari her sorguda görünmez reCAPTCHA doğrulaması yapıyor (`RecaptchaVerify`), yalnız karar başlığı veriyor; otomatik toplanmaz. e-Devlet'te "Encümen / Meclis Gündem ve Karar Sorgulama" hizmeti var (2021–2026, karar no, özet, sonuç), ama birkaç istekten sonra bağlantıyı kesiyor.
 - **Silivri**: aynı e-Devlet hizmeti var; ana sitede yalnız gündem.
 - **Beykoz, Gaziosmanpaşa**: yalnız gündem belgeleri; e-Belediye'de karar modülü yok, e-Devlet'te hizmet yok.
-- **Sancaktepe**: e-Belediye'de karar modülü var ama üye girişi istiyor.
+- **Sancaktepe**: e-Belediye'deki karar modülü giriş istiyor, ama kararlar Ekim 2024'ten beri Duyurular'da aylık özet + komisyon raporu PDF'i olarak yayımlanıyor (17 Aralık 2026). Meclis gündemleri de Duyurular'da; `gundem.py` maddeleri kararlarla eşleştirir.
 - Bu ilçeler için gerçekçi yol: 5393 sayılı Kanun md. 23 (kesinleşen karar özetlerinin halka duyurulması) ve 4982 sayılı Bilgi Edinme Kanunu ile belediyeden karar özetlerini istemek.
