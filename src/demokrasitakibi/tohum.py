@@ -18,6 +18,11 @@ alınmış kararlar). Sonradan eklenenler: bugünkü sitede olmayan 140 eski kar
 (1.106 karar, PDF metinleriyle; `kaynak_id` = `<yıl>/<karar no>`, adaptörünkiyle aynı).
 Gece işi bu yıllara ulaşamadan kaynağa ayrılan süreyi dolduruyordu.
 
+Silivri (`istanbul-silivri.json.gz`): e-Devlet karar sorgulamasındaki 2021–2026 meclis
+kararları (855 karar, tam metinle; `kaynak_id` = `<oturum tarihi>/<karar no>`, adaptörünkiyle
+aynı). e-Devlet karar başına ~8 sn sürdüğü için ilk tarama 17.12.2026'da tek oturumla yapıldı.
+16/10/2026, 17/10/2025 ve 13/05/2022 oturumlarının listesi e-Devlet'te açılmıyor ("FAILED").
+
 Bir kayıtta `"duzeltme": true` varsa ve havuzdaki metin/karar no farklıysa,
 havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için).
 `"kaldir": true` olan kayıt havuzdan silinir: metni okunamadığı için bölünemeyen toplu
