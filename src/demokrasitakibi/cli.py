@@ -16,6 +16,7 @@
     demokrasitakibi konum --sure 15          # kararlardaki ada/parsel, park ve mahallelerin haritası (TKGM, OSM)
     demokrasitakibi site --cikti site        # statik site için JSON üretir
     demokrasitakibi denetle --hepsi          # kaynak listesini havuzla karşılaştırır (eksik kararlar)
+    demokrasitakibi denetle --turkiye        # aynısı, Türkiye IP'si gereken kaynaklar için
 """
 from __future__ import annotations
 
@@ -88,6 +89,8 @@ def main(argv: list[str] | None = None) -> int:
     dn = alt.add_parser("denetle", help="kaynak listesini havuzla yıl yıl karşılaştır (belge indirmez)")
     dn.add_argument("belediye", nargs="*")
     dn.add_argument("--hepsi", action="store_true", help="adaptörü olan tüm belediyeler (Türkiye IP'si gerekenler hariç)")
+    dn.add_argument("--turkiye", action="store_true",
+                    help="yalnızca Türkiye IP'sinden açılan kaynaklar (Türkiye runner'ında)")
     dn.add_argument("--sure", type=float, metavar="DAKIKA", help="bir kaynağın listesine en fazla bu kadar dakika")
     s = alt.add_parser("site")
     s.add_argument("--cikti", default="site")
@@ -110,15 +113,18 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if a.komut == "denetle":
         from .denetle import rapor
-        kodlar = list(a.belediye) or [k for k, b in belediyeler().items()
-                                      if a.hepsi and b.get("adaptor") and b.get("erisim") != "türkiye"]
+        kodlar = list(a.belediye) or [
+            k for k, b in belediyeler().items()
+            if b.get("adaptor") and ((a.hepsi and b.get("erisim") != "türkiye")
+                                     or (a.turkiye and b.get("erisim") == "türkiye"))]
         if not kodlar:
-            p.error("belediye kodu verin ya da --hepsi kullanın")
+            p.error("belediye kodu verin ya da --hepsi / --turkiye kullanın")
         metin = rapor(kodlar, Depo(a.veritabani), a.sure * 60 if a.sure else None)
         print(metin)
         if os.environ.get("GITHUB_STEP_SUMMARY"):
+            baslik = "Eksik karar denetimi" + (" (Türkiye kaynakları)" if a.turkiye else "")
             with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
-                f.write("## Eksik karar denetimi\n\n" + metin + "\n")
+                f.write(f"## {baslik}\n\n" + metin + "\n")
         return 0
     if a.komut == "konum":
         return main_konum(a)
