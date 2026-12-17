@@ -19,6 +19,7 @@ from .buyukcekmece import BuyukcekmeceAdaptor
 from .catalca import CatalcaAdaptor
 from .cekmekoy import CekmekoyAdaptor
 from .cityplus import CityPlusAdaptor
+from .edevlet import EDevletAdaptor
 from .esenyurt import BeyogluAdaptor, EsenyurtAdaptor
 from .esenler import EsenlerAdaptor
 from .eyupsultan import EyupsultanAdaptor
@@ -68,6 +69,7 @@ ADAPTORLER: dict[str, type[Adaptor]] = {
     "uskudar_api": UskudarAdaptor,
     "gungoren_pdf": GungorenAdaptor,
     "avcilar_pdf": AvcilarAdaptor,
+    "edevlet_sorgu": EDevletAdaptor,
     # Yalnızca Türkiye IP'sinden açılanlar (kayıt defterinde "erisim": "türkiye")
     "pendik_arsiv": PendikAdaptor,
     "zeytinburnu_pdf": ZeytinburnuAdaptor,
