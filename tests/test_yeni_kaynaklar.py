@@ -178,3 +178,42 @@ def test_avcilar_yil_sayfalari_ve_bolme():
     assert [(x.karar_no, x.tarih, x.konu) for x in p] == [
         (94, "2026-11-02", "Taşınmaz Tahsisi ve İşbirliği Protokolü"), (95, "2026-11-02", "Kadro Değişikliği")]
     assert "ikinci sayfa metni" in p[0].metin and "AVCILAR" not in p[0].metin
+
+
+def test_cekmekoy_yarida_kalan_tarama_kaldigi_yildan_surer(tmp_path, monkeypatch):
+    yillar = {2026: 9, 2025: 8, 2024: 7}  # yıl -> o yılın ilk ayındaki karar sayısı
+
+    class Sahte:
+        sorgulanan: list = []
+
+        def __init__(self, adres):
+            pass
+
+        def sorgula(self, yil, ay):
+            Sahte.sorgulanan.append(yil)
+            return [{"yil": yil, "no": n, "tarih": f"{yil}-0{ay}-01", "ozet": "X", "dok": f"{yil}{n}"}
+                    for n in range(1, yillar.get(yil, 0) + 1)] if ay == 1 else []
+
+        def pdf(self, dok):
+            return dok.encode()
+
+        def kapat(self):
+            pass
+
+    monkeypatch.setattr("demokrasitakibi.adapters.cekmekoy.pdf_metni", lambda b: "karar " + b.decode())
+    saat = iter(range(0, 10_000, 10))
+    monkeypatch.setattr("demokrasitakibi.topla.time.monotonic", lambda: next(saat))
+    depo = Depo(tmp_path / "db.sqlite")
+
+    def yap():
+        a = CekmekoyAdaptor("istanbul-cekmekoy", {"son_yil": 2026})
+        a.tarayici_sinifi = Sahte
+        return a
+
+    s = topla("istanbul-cekmekoy", depo, adaptor=yap(), sure=120)  # 2025'in ortasında süre dolar
+    assert s["sure_doldu"] and depo.ayar("devam:istanbul-cekmekoy") == "2025"
+    Sahte.sorgulanan = []
+    topla("istanbul-cekmekoy", depo, adaptor=yap())
+    assert Sahte.sorgulanan[0] == 2025 and 2026 not in Sahte.sorgulanan  # bilinen yıl yeniden listelenmez
+    assert len(list(depo.kararlar())) == 24
+    assert depo.ayar("sonuna_kadar_tarandi:istanbul-cekmekoy") and not depo.ayar("devam:istanbul-cekmekoy")

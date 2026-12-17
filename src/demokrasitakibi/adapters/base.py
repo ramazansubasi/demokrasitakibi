@@ -43,6 +43,14 @@ class Adaptor(ABC):
     # tarih_duzelt(karar) -> None: metni okunmuş kararın tarihini kaynağa özgü kuralla düzeltir;
     # topla.eslestir havuzdaki eski kararlar için de çağırır (ör. Büyükçekmece PDF başlık kutusu).
     tarih_duzelt: Callable[[Karar], None] | None = None
+    # İlk tam taraması birkaç geceye yayılan kaynaklar için kaldığı yer. Süre dolunca
+    # toplayıcı `devam_noktasi(karar)` değerini saklar, kaynak sonuna kadar taranana dek
+    # sonraki çalıştırmalarda `self.devam` olarak geri verir (ör. Çekmeköy: yıl). Böylece
+    # her gece en yeni kararlardan başlayıp aynı yılları yeniden listelemekle süre dolmaz.
+    devam: str | None = None
+
+    def devam_noktasi(self, karar: Karar) -> str | None:
+        return None
 
     def hazirla(self, karar: Karar) -> None:
         """Havuzda olmayan bir karar indirilmeden hemen önce çağrılır.

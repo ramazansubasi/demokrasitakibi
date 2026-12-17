@@ -14,6 +14,10 @@ alınmış kararlar). Sonradan eklenenler: bugünkü sitede olmayan 140 eski kar
 (Ekim 2006 – Eylül 2020), belediyenin eski sitesinin Wayback Machine kopyalarından
 (`kaynak_id` = `wayback-<yıl>-<karar no>`).
 
+Çekmeköy (`istanbul-cekmekoy.json.gz`): Saysis portalındaki 2010–2013 meclis kararları
+(1.106 karar, PDF metinleriyle; `kaynak_id` = `<yıl>/<karar no>`, adaptörünkiyle aynı).
+Gece işi bu yıllara ulaşamadan kaynağa ayrılan süreyi dolduruyordu.
+
 Bir kayıtta `"duzeltme": true` varsa ve havuzdaki metin/karar no farklıysa,
 havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için).
 `"kaldir": true` olan kayıt havuzdan silinir: metni okunamadığı için bölünemeyen toplu
