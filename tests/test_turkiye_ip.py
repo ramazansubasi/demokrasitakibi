@@ -168,9 +168,38 @@ def test_hepsi_turkiye_kaynaklarini_dislar(monkeypatch, tmp_path):
     monkeypatch.setattr(cli, "eslestir", lambda depo: 0)
     db = str(tmp_path / "db.sqlite")
     turkiye = {k for k, b in belediyeler().items() if b.get("erisim") == "türkiye" and b.get("adaptor")}
-    assert turkiye == {"istanbul-pendik", "istanbul-zeytinburnu", "istanbul-esenler", "istanbul-bayrampasa", "istanbul-beyoglu"}
+    assert turkiye == {"istanbul-pendik", "istanbul-zeytinburnu", "istanbul-esenler", "istanbul-bayrampasa", "istanbul-beyoglu",
+                       "istanbul-sisli"}
     cli.main(["--veritabani", db, "topla", "--hepsi"])
     assert secilen and not turkiye & set(secilen)
     secilen.clear()
     cli.main(["--veritabani", db, "topla", "--turkiye"])
     assert set(secilen) == turkiye
+
+
+def test_denetle_turkiye_yalniz_turkiye_kaynaklari(monkeypatch, tmp_path):
+    import demokrasitakibi.denetle as dn
+    secilen = []
+    monkeypatch.setattr(dn, "rapor", lambda kodlar, depo, sure=None: secilen.extend(kodlar) or "")
+    db = str(tmp_path / "db.sqlite")
+    turkiye = {k for k, b in belediyeler().items() if b.get("erisim") == "türkiye" and b.get("adaptor")}
+    cli.main(["--veritabani", db, "denetle", "--turkiye"])
+    assert set(secilen) == turkiye
+    secilen.clear()
+    cli.main(["--veritabani", db, "denetle", "--hepsi"])
+    assert secilen and not turkiye & set(secilen)
+
+
+def test_rar_bsdtar_acamazsa_7zip_denenir(monkeypatch, tmp_path):
+    import shutil
+    import stat
+
+    from demokrasitakibi import metin
+    sahte7z = tmp_path / "7z"
+    sahte7z.write_text('#!/bin/sh\nfor a in "$@"; do case "$a" in -o*) d="${a#-o}";; esac; done\n'
+                       'echo icerik > "$d/12 - Park Yapimi.txt"\n')
+    sahte7z.chmod(sahte7z.stat().st_mode | stat.S_IEXEC)
+    monkeypatch.setattr(metin, "rar_programi", lambda: shutil.which("false"))
+    monkeypatch.setattr(metin, "yedek_rar_programi", lambda: str(sahte7z))
+    monkeypatch.setattr(metin, "_arsiv_dosyalari", lambda dosyalar, ocr: [a for a, _ in dosyalar])
+    assert metin.rar_metni(b"Rar!", ocr=False) == ["12 - Park Yapimi.txt"]
