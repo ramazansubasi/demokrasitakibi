@@ -12,6 +12,10 @@ bu iş akışında yazılmaz; her sabah 04:00'teki görevle yazılır.
    `topla --turkiye` ile Türkiye kaynaklarını ekler ve havuzu önbelleğe geri kaydeder.
 3. `site.yml`: her iki işten sonra siteyi havuzdan yeniden üretir; yeni özetler sitede görünür.
 
+4. `denetle.yml` (her pazar): kaynak listeleri havuzla yıl yıl karşılaştırılır. Bulut kaynakları
+   GitHub'ın sunucusunda, Türkiye kaynakları bu makinede (`denetle --turkiye`); havuzu yalnız okur.
+   Eksik çıkan eski kararlar için `turkiye.yml` elle `tam` seçeneğiyle başlatılır (`topla --tam`).
+
 İki iş aynı `havuz` eşzamanlılık grubunda olduğu için havuzu aynı anda yazmaz. Makine kapalıysa
 2. iş kuyrukta bekler (GitHub en fazla 24 saat bekletir), site yine Ubuntu toplamasıyla güncellenir.
 **Makine gece ve gündüz açık kalmalı**; uyku modu kapalı olmalı.
@@ -20,7 +24,7 @@ bu iş akışında yazılmaz; her sabah 04:00'teki görevle yazılır.
 
 Gerekenler: Python 3.12, Git for Windows, `zstd`
 (önbellek arşivi; `PATH`'te olmalı), Türkçe OCR için isteğe bağlı Tesseract. RAR açmak için
-Windows'un kendi `tar` aracı (libarchive) yeterli.
+Windows'un kendi `tar` aracı (libarchive); açamadığı arşivler için kuruluysa 7-Zip kullanılır.
 
 Runner'ı kaydetmek için depo yöneticisinin `gh` oturumu gerekir:
 
