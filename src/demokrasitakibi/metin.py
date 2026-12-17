@@ -68,6 +68,14 @@ def pdf_metni(veri: bytes, ocr: bool | None = None, zorla: bool = False, psm: in
         return zip_metni(veri, ocr)
     if veri[:4] == b"Rar!":
         return rar_metni(veri, ocr)
+    # Eski Kartal kararları (2009–2015): .rtf ve RTF içerikli .doc, Word'den kaydedilmiş .htm, gerçek .doc
+    bas = veri[:512].lstrip(b"\xef\xbb\xbf \t\r\n")
+    if bas.startswith(b"{\\rtf"):
+        return rtf_metin(veri.decode("latin-1"))
+    if re.match(rb"(?i)<(!doctype html|html|\?xml)", bas):
+        return html_belge_metni(veri)
+    if veri[:8] == b"\xd0\xcf\x11\xe0\xa1\xb1\x1a\xe1":
+        return word97_metni(veri)
     parcalar = []
     with pymupdf.open(stream=veri, filetype="pdf") as doc:
         for sayfa in doc:
@@ -81,7 +89,7 @@ def pdf_metni(veri: bytes, ocr: bool | None = None, zorla: bool = False, psm: in
 # Arşivdeki her dosyanın metni bu başlıkla başlar; adaptörler dosya adından karar no/konu okur.
 DOSYA_BASLIGI = "[[DOSYA: {}]]"
 DOSYA_DESENI = r"\[\[DOSYA: (?P<dosya>[^\]]+)\]\]"
-_BELGE_UZANTILARI = (".pdf", ".docx", ".jpg", ".jpeg", ".png", ".zip", ".rar")
+_BELGE_UZANTILARI = (".pdf", ".docx", ".doc", ".rtf", ".htm", ".html", ".jpg", ".jpeg", ".png", ".zip", ".rar")
 
 
 def docx_metni(veri: bytes) -> str:
@@ -95,6 +103,46 @@ def docx_metni(veri: bytes) -> str:
     x = re.sub(r"<w:tab/>", "\t", x)
     x = re.sub(r"</w:p>|<w:br/>", "\n", x)
     return html.unescape(re.sub(r"<[^>]+>", "", x))
+
+
+def html_belge_metni(veri: bytes) -> str:
+    """Word'ün "Web sayfası" olarak kaydettiği .htm belgeleri: kodlama sayfadan okunur,
+    Office üst verisi (<xml>, koşullu yorumlar) atlanır."""
+    from .adapters.ortak import html_metin
+
+    m = re.search(rb"charset\s*=\s*[\"']?([\w-]+)", veri[:65536], re.I)
+    try:
+        s = veri.decode(m.group(1).decode("ascii") if m else "utf-8")
+    except (LookupError, UnicodeDecodeError):
+        s = veri.decode("cp1254", "replace")  # Türkçe Windows'ta kaydedilmiş, kodlaması yazılmamış
+    s = re.sub(r"(?is)<!--.*?-->|<xml\b.*?</xml>|<head\b.*?</head>", " ", s)
+    return html_metin(s)
+
+
+def word97_metni(veri: bytes) -> str:
+    """Eski Word (.doc, OLE) belgesi: kuruluysa `antiword`, yoksa LibreOffice ile metne çevrilir."""
+    import os
+    import shutil
+    import subprocess
+    import tempfile
+
+    with tempfile.TemporaryDirectory() as d:
+        yol = os.path.join(d, "belge.doc")
+        with open(yol, "wb") as f:
+            f.write(veri)
+        if shutil.which("antiword"):
+            r = subprocess.run(["antiword", "-m", "UTF-8.txt", "-w", "0", yol], capture_output=True, timeout=120)
+            if r.returncode == 0 and r.stdout.strip():
+                return r.stdout.decode("utf-8", "replace")
+        ofis = shutil.which("soffice") or shutil.which("libreoffice")
+        if ofis:
+            subprocess.run([ofis, "--headless", "--convert-to", "txt:Text (encoded):UTF8", "--outdir", d, yol],
+                           capture_output=True, timeout=300)
+            txt = os.path.join(d, "belge.txt")
+            if os.path.exists(txt):
+                with open(txt, encoding="utf-8", errors="replace") as f:
+                    return f.read()
+    raise RuntimeError("eski Word belgesi okunamadı (antiword ya da LibreOffice gerekli)")
 
 
 def _arsiv_dosyalari(dosyalar: list[tuple[str, bytes]], ocr: bool) -> str:
@@ -190,7 +238,7 @@ def tarih_cevir(s: str | None) -> str | None:
 def tarih_bul(metin: str) -> str | None:
     """Karar metnindeki 'Karar Tarihi: 05.11.2026' ya da 'Meclisinin 02.11.2026 tarihinde yapılan'
     ifadesinden tarihi çıkarır."""
-    m = (re.search(r"KARAR\s+TAR[İI]H[İI]\s*[:.…]*\s*(\d{1,2}\s*[./]\s*\d{1,2}\s*[./]\s*\d{4})", metin, re.I)
+    m = (re.search(r"KARAR\s+TAR[İI]H[İI]?\s*[:.…=]*\s*(\d{1,2}\s*[./]\s*\d{1,2}\s*[./]\s*\d{4})", metin, re.I)
          or re.search(r"Meclis[İIi]n[İIi]n\s+(\d{1,2}[./]\d{1,2}[./]\d{4})\s+tarih", metin, re.I))
     return tarih_cevir(re.sub(r"\s+", "", m.group(1))) if m else None
 

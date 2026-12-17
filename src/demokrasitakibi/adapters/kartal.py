@@ -7,7 +7,7 @@ ziyaretçi gibi tarayıcıda açılır, tablonun "Hepsi" seçeneğiyle bütün s
 gösterilir ve tablodan okunur. PDF'ler (yonsis.kartal.bel.tr) de aynı korumanın
 arkasında olduğu için aynı tarayıcı oturumuyla indirilir.
 3 Aralık 2026'da tabloda 2.567 karar vardı (Karar tarihi, esas no "2026/111",
-başlık, PDF bağlantısı).
+başlık, belge bağlantısı). 2009–2015 kararlarının belgesi PDF değil Word/RTF/HTM'dir.
 """
 from __future__ import annotations
 
@@ -49,12 +49,23 @@ class KartalTarayici:
     def indir(self, url: str) -> bytes:
         r = self.sayfa.request.get(url, timeout=120_000)
         govde = r.body()
-        if r.status != 200 or not govde.startswith(b"%PDF"):
+        if r.status != 200 or not belge_mi(govde, r.headers.get("content-type", "")):
             raise RuntimeError(f"{url}: {r.status} {r.headers.get('content-type')}")
         return govde
 
     def kapat(self) -> None:
         self._o.kapat()
+
+
+def belge_mi(govde: bytes, tur: str) -> bool:
+    """Karar belgesi mi, yoksa güvenlik duvarının ret sayfası mı? 2016'dan önceki kararlar
+    PDF değil .docx, .rtf, .doc (çoğu RTF) ya da Word'den kaydedilmiş .htm."""
+    if govde.startswith((b"%PDF", b"PK\x03\x04", b"{\\rtf", b"\xd0\xcf\x11\xe0")):
+        return True
+    # Güvenlik duvarının ret sayfası ya da JavaScript sınaması (<APM_DO_NOT_TOUCH>) belge değildir
+    bas = govde[:4000]
+    return ("html" in tur.lower() and b"Request Rejected" not in bas and b"APM_DO_NOT_TOUCH" not in bas
+            and b"<body" in govde.lower() and len(govde) > 2000)
 
 
 def satir_karar(belediye: str, x: dict) -> Karar | None:
