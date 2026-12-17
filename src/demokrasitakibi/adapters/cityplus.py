@@ -78,11 +78,18 @@ class Tarayici:
         if f:
             self.formlar[f"{f.get('KARAR_TARIH')}/{f.get('KARAR_NO')}"] = f
 
-    def satirlar(self) -> Iterator[tuple[str, object]]:
-        """Görünen satırları (metin, tıklanabilir öğe) olarak verir; sonra listeyi kaydırır."""
-        bos = 0
+    def satirlar(self, sabir: float = 20) -> Iterator[tuple[str, object]]:
+        """Görünen satırları (metin, tıklanabilir öğe) olarak verir; sonra listeyi kaydırır.
+
+        Izgara satırları kaydırıldıkça sunucudan parça parça gelir (ızgara boyu baştan 1000
+        satırlık). Eskiden 3 × 1,5 sn içinde yeni satır gelmeyince liste bitti sayılıyordu;
+        sunucu yavaşken tarama 2026'da kalıyor, eski yıllara hiç inilmiyordu (Kadıköy 2019–2025,
+        Beylikdüzü). Artık listenin dibine varılmadıkça her kaydırmada `sabir` saniyeye kadar
+        yeni satır beklenir.
+        """
         goruldu: set[str] = set()
-        while bos < 3:
+        bos = 0
+        while True:
             yeni = 0
             ogeler = self.izgara.locator("table.obj tr:not(:first-child)")
             for i in range(ogeler.count()):
@@ -95,9 +102,26 @@ class Tarayici:
                     goruldu.add(metin)
                     yeni += 1
                     yield metin, oge
-            self.izgara.evaluate("e => e.scrollTop += e.clientHeight")
-            self.sayfa.wait_for_timeout(1500)
-            bos = bos + 1 if yeni == 0 else 0
+            dipte = self.izgara.evaluate("e => e.scrollTop + e.clientHeight >= e.scrollHeight - 4")
+            if yeni:
+                bos = 0
+            else:
+                bos += 1
+                if (dipte and bos >= 3) or bos >= 6:
+                    return
+            if not dipte:
+                self.izgara.evaluate("e => e.scrollTop += e.clientHeight")
+            self._yeni_satir_bekle(len(goruldu), sabir)
+
+    def _yeni_satir_bekle(self, bilinen: int, sabir: float) -> None:
+        son = time.monotonic() + sabir
+        self.sayfa.wait_for_timeout(500)
+        while time.monotonic() < son:
+            dolu = self.izgara.evaluate(
+                "e => Array.from(e.querySelectorAll('table.obj tr')).filter(t => t.innerText.trim()).length")
+            if dolu > bilinen + 1:  # +1: başlık satırı
+                return
+            self.sayfa.wait_for_timeout(500)
 
     def form(self, anahtar: str, oge, bekle: float = 15) -> dict | None:
         if anahtar not in self.formlar:

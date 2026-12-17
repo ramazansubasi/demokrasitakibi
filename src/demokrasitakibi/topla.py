@@ -116,7 +116,15 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
             continue  # hiçbir belge alınamadı: kaydetme, sonraki çalıştırmada yeniden denensin
         # Bazı kaynaklar (ör. İBB) tam metni doğrudan verir; belge yoksa o metin korunur.
         ham_metin = norm("\n".join(x for x in [k.metin, *metinler] if x))
-        for p in adaptor.bol(k, ham_metin):
+        try:
+            parcalar = adaptor.bol(k, ham_metin)
+        except Exception as e:
+            # Tek bir bozuk karar (ör. Ataşehir'de listede olup açılmayan, 404 veren sayfa) kaynağın
+            # geri kalanını durdurmasın; kaydedilmez, sonraki çalıştırmada yeniden denenir.
+            log.warning("%s okunamadı: %s", k.kaynak_url or k.kaynak_id, e)
+            sonuc["hata"] += 1
+            continue
+        for p in parcalar:
             if p is not k and depo.var_mi(p.id):
                 continue  # güncellenen toplu sayfada önceden alınmış karar
             p.metin = bosluk(p.metin)
@@ -160,8 +168,9 @@ def siralama(kodlar: list[str], depo: Depo) -> list[str]:
 
 
 # Eşleştirme kuralları değişince artırılır; mahalle listesi değişince de yeniden eşleştirilir
-ESLESTIRME_SURUMU = "5"  # 3: eksik konu ve karar no; 4: "<mahalle> 7747 ada 6 parsel" künyeleri;
+ESLESTIRME_SURUMU = "6"  # 3: eksik konu ve karar no; 4: "<mahalle> 7747 ada 6 parsel" künyeleri;
 # 5: kaynağa özgü tarih düzeltmesi (Büyükçekmece PDF kutusu) ve data/tarih_duzeltme.json
+# 6: "Karar Tarih:" / "Karar Tarihi =" yazımları; Adalar'da tarihi boş kararlar metinden
 
 
 def _mahalle_kaynagi(belediye_kodu: str):
