@@ -119,3 +119,24 @@ def test_tohumlar_okunur():
         with gzip.open(f"tohum/istanbul-{ad}.json.gz", "rt", encoding="utf-8") as f:
             d = json.load(f)
         assert d and all("kaynak_id" in r for r in d)
+
+
+def test_cityplus_formunda_ham_sekme():
+    from demokrasitakibi.adapters.cityplus import form_coz
+    govde = '{"meta": ["KARAR-KARAR_TARIH","KARAR-KARAR_NO","KARAR-KARAR_METIN"],"item": [["08.10.2026","80","a\tb"]]}'
+    assert form_coz(govde)["KARAR_METIN"] == "a\tb"
+
+
+def test_denetim_eksikleri_yil_yil_sayar(tmp_path):
+    from demokrasitakibi.denetle import kaynak_karsilastir, numara_bosluklari
+
+    class A(Adaptor):
+        def kararlari_listele(self):
+            for i, t in ((1, "2020-01-02"), (2, "2021-03-04"), (3, "2021-05-06")):
+                yield Karar(belediye=self.belediye, kaynak_id=str(i), tarih=t, karar_no=i * 20, metin="m")
+
+    depo = Depo(tmp_path / "k.sqlite")
+    depo.kaydet(Karar(belediye="istanbul-kartal", kaynak_id="1", tarih="2020-01-02", karar_no=20, metin="m"))
+    s = kaynak_karsilastir("istanbul-kartal", depo, adaptor=A("istanbul-kartal"))
+    assert (s["listede"], s["eksik"], dict(s["yillar"]), s["tamam"]) == (3, 2, {"2021": 2}, True)
+    assert numara_bosluklari(depo, "istanbul-kartal") == {"2020": (1, 20)}

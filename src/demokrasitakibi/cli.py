@@ -15,6 +15,7 @@
     demokrasitakibi api-ozet --sirayla 1     # başlanmamış en küçük ilçeyi Claude API ile özetle
     demokrasitakibi konum --sure 15          # kararlardaki ada/parsel, park ve mahallelerin haritası (TKGM, OSM)
     demokrasitakibi site --cikti site        # statik site için JSON üretir
+    demokrasitakibi denetle --hepsi          # kaynak listesini havuzla karşılaştırır (eksik kararlar)
 """
 from __future__ import annotations
 
@@ -84,6 +85,10 @@ def main(argv: list[str] | None = None) -> int:
     kn.add_argument("--ilce", action="append", metavar="KOD", help="yalnız bu ilçe(ler); ör. istanbul-tuzla")
     kn.add_argument("--dizin", default="veri/konum", help="sonuçların yazılacağı klasör")
     kn.add_argument("--es-zamanli", type=int, default=3, help="aynı anda kaç TKGM isteği")
+    dn = alt.add_parser("denetle", help="kaynak listesini havuzla yıl yıl karşılaştır (belge indirmez)")
+    dn.add_argument("belediye", nargs="*")
+    dn.add_argument("--hepsi", action="store_true", help="adaptörü olan tüm belediyeler (Türkiye IP'si gerekenler hariç)")
+    dn.add_argument("--sure", type=float, metavar="DAKIKA", help="bir kaynağın listesine en fazla bu kadar dakika")
     s = alt.add_parser("site")
     s.add_argument("--cikti", default="site")
     s.add_argument("--adres", default=os.environ.get("DT_SITE_ADRESI", ""),
@@ -102,6 +107,18 @@ def main(argv: list[str] | None = None) -> int:
         if a.adres:
             from .adres import adres_yaz
             print(f"yayın adresi: {adres_yaz(a.cikti, a.adres)}")
+        return 0
+    if a.komut == "denetle":
+        from .denetle import rapor
+        kodlar = list(a.belediye) or [k for k, b in belediyeler().items()
+                                      if a.hepsi and b.get("adaptor") and b.get("erisim") != "türkiye"]
+        if not kodlar:
+            p.error("belediye kodu verin ya da --hepsi kullanın")
+        metin = rapor(kodlar, Depo(a.veritabani), a.sure * 60 if a.sure else None)
+        print(metin)
+        if os.environ.get("GITHUB_STEP_SUMMARY"):
+            with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+                f.write("## Eksik karar denetimi\n\n" + metin + "\n")
         return 0
     if a.komut == "konum":
         return main_konum(a)
