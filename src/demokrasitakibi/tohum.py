@@ -23,6 +23,17 @@ kararları (855 karar, tam metinle; `kaynak_id` = `<oturum tarihi>/<karar no>`, 
 aynı). e-Devlet karar başına ~8 sn sürdüğü için ilk tarama 17.12.2026'da tek oturumla yapıldı.
 16/10/2026, 17/10/2025 ve 13/05/2022 oturumlarının listesi e-Devlet'te açılmıyor ("FAILED").
 
+Aralık 2026 eksik karar taraması (kaynak listesi havuzla karşılaştırıldı):
+- Kartal: 2009–2015'in 1.005 kararı; belgeleri PDF değil Word/RTF/HTM olduğundan okunamıyordu.
+- Ataşehir: 2018–2023'ün 364 kararı; listede açılmayan (404) tek bir sayfa her gece toplamayı durduruyordu.
+- Adalar: 2006–2017 yıl sayfaları "Karar No : 12" (yılsız) yazımı yüzünden bölünemiyordu; 939 karar,
+  bölünmemiş 11 yıl kaydı `kaldir` ile siliniyor.
+- Ümraniye: 2007–2017 birleşim PDF'leri "Sayfa: 1/2 09/08/2012 2012/88" başlığından bölündü; 1.892 karar,
+  326 bölünmemiş kayıt `kaldir` ile siliniyor.
+- Küçükçekmece: 2017'nin özet tabloları PDF'te değil ay sayfasında; 114 karar.
+- Kadıköy (859, 2019–2026), Beylikdüzü (88), Maltepe (18): CityPlus listesi yavaş yüklenince erken
+  bitiyor, büyük karar formları da JSON hatasıyla sessizce atlanıyordu.
+
 Bir kayıtta `"duzeltme": true` varsa ve havuzdaki metin/karar no farklıysa,
 havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için).
 `"kaldir": true` olan kayıt havuzdan silinir: metni okunamadığı için bölünemeyen toplu
