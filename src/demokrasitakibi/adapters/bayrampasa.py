@@ -29,7 +29,8 @@ SAYFA = f"{TABAN}/kurumsal/meclis-karar-ozetleri"
 SERVIS = f"{TABAN}/sunucu/genel/icerikler/"
 BASLIK = re.compile(r"(?m)^[ \t]*(?P<no>\d{1,3})[ \t]*NOLU[ \t]+KARAR[ \t]+ÖZET[İI][ \t]*:?", re.I)
 
-_HAZIR_JS = "u => fetch(u, {credentials: 'same-origin'}).then(r => r.ok).catch(() => false)"
+_HAZIR_JS = """u => fetch(u, {credentials: 'same-origin'})
+  .then(r => r.ok && (r.headers.get('content-type') || '').includes('json')).catch(() => false)"""
 _JSON_JS = "u => fetch(u, {credentials: 'same-origin'}).then(r => r.json())"
 _BELGE_JS = """async u => {
   const r = await fetch(u, {credentials: 'same-origin'});
@@ -53,9 +54,15 @@ class BayrampasaTarayici:
             self.sayfa.goto(adres, wait_until="domcontentloaded", timeout=120_000)
             self.sayfa.wait_for_function(_HAZIR_JS, arg=f"{SERVIS}meclis-karar-ozetleri",
                                          timeout=120_000, polling=3_000)
-        except Exception:
+        except Exception as e:
+            baslik = ""
+            try:
+                baslik = self.sayfa.title()
+            except Exception:
+                pass
             self._o.kapat()
-            raise
+            raise RuntimeError(f"JSON servisi yanıt vermedi (sayfa başlığı: {baslik!r}); "
+                               "site otomatik tarayıcıyı doğrulama sayfasında tutuyor olabilir") from e
 
     def json(self, url: str) -> dict:
         return self.sayfa.evaluate(_JSON_JS, url)
