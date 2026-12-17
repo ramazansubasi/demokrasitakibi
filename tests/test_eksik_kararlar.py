@@ -115,7 +115,7 @@ def test_bozuk_karar_kaynagin_kalanini_durdurmaz(tmp_path):
 
 
 def test_tohumlar_okunur():
-    for ad in ("adalar", "umraniye", "kartal"):
+    for ad in ("adalar", "umraniye", "kartal", "kadikoy", "beylikduzu", "maltepe"):
         with gzip.open(f"tohum/istanbul-{ad}.json.gz", "rt", encoding="utf-8") as f:
             d = json.load(f)
         assert d and all("kaynak_id" in r for r in d)
