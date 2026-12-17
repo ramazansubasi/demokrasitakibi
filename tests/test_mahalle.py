@@ -80,3 +80,13 @@ def test_istanbul_mahalle_listeleri_dolu():
     il = ilceler("İstanbul")
     assert len(il) == 39 and all(len(m) >= 5 for _, m in il.values())
     assert "Eyüp" in il["istanbul-eyupsultan"][0]
+
+
+def test_baska_yazimlar():
+    assert mahalle_bul("Ümraniye İlçesi Y.Dudullu Mah. 18 pafta", mahalleler("istanbul-umraniye")) == ["Yukarı Dudullu"]
+    assert mahalle_bul("A. Dudullu Mahallesi, 9 pafta", mahalleler("istanbul-umraniye")) == ["Aşağı Dudullu"]
+    assert mahalle_bul("Esenler İlçesi, Nenehatun Mahallesi, 77 ada", mahalleler("istanbul-esenler")) == ["Nine Hatun"]
+    assert mahalle_bul("F.Çakmak Mah. ve Oruç Reis Mahallesi", mahalleler("istanbul-esenler")) == ["Fevzi Çakmak", "Oruçreis"]
+    assert mahalle_bul("Büyükçekmece İlçesi, Muratçeşme Mahallesi", mahalleler("istanbul-buyukcekmece")) == ["Murat Çeşme"]
+    # Başka yazım yalnız resmî adı listede olan ilçede aranır
+    assert mahalle_bul("Y.Dudullu Mahallesi", mahalleler("istanbul-tuzla")) == []

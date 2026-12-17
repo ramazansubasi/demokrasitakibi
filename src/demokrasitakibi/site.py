@@ -20,7 +20,11 @@ mahallede tekrarlanınca site GitHub Pages'in 1 GB sınırına dayanıyordu.
 İlçe belediyesinin hiçbir mahalleyi anmayan kararları `ilce_geneli: true` taşır
 (meclis seçimleri, bütçe, kadro, tarifeler gibi bütün ilçeyi ilgilendiren kararlar).
 
-Bir kararın hangi mahalle sayfasında görüneceğini `karar_mahalle` tablosu
+Metninde bilinen mahalle adı geçmeyen ama ada/parsel anan ilçe kararının mahallesi,
+parselin konumu bugünkü mahalle sınırlarının içine düşürülerek bulunur (konum.parsel_mahalleleri);
+kararlar parseli çoğu kez tapu mahallesiyle anar (Tuzla "Merkez Mahallesi" = bugün Postane vb.).
+
+Bir kararın hangi mahalle sayfasında görüneceğini bunun dışında `karar_mahalle` tablosu
 belirler: satırdaki `belediye`, mahallenin bağlı olduğu ilçe belediyesinin kodudur
 (İBB kararları da ilgili ilçenin koduyla yazılır).
 """
@@ -289,12 +293,21 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
         for kid, bel, mah in db.execute("SELECT karar_id, belediye, mahalle FROM karar_mahalle ORDER BY rowid"):
             if bel in ilceler:  # ilçesi bilinmeyen eşleşme (ör. yalnız İBB kodu): sayfası yok
                 eslesme[kid].append((bel, mah))
+        konumlar: dict[str, dict] = {}
         for (veri,) in db.execute("SELECT veri FROM karar"):
             k = json.loads(veri)
             r = hepsi[k["id"]] = _kayit(k, ad)
-            if k["belediye"] in ilceler:
-                ilce_kararlari[k["belediye"]][r["id"]] = r
-                # İlçe belediyesinin hiçbir mahalleyi anmayan kararı bütün ilçeyi ilgilendirir
+            bel = k["belediye"]
+            if bel in ilceler and k["id"] not in eslesme and (ps := parseller(k)):
+                # Metinde bilinen mahalle adı yok ama parsel var (çoğu kez tapu mahallesiyle anılır,
+                # ör. Tuzla "Merkez Mahallesi"): mahalle, parselin konumundan bulunur
+                if bel not in konumlar:
+                    konumlar[bel] = _konum.yukle(bel, Path(konum_onbellegi), Path(konum_tohumu))
+                if ms := _konum.parsel_mahalleleri(konumlar[bel], [p.anahtar for p in ps if p.ilce == bel]):
+                    eslesme[k["id"]] = [(bel, m) for m in ms]
+            if bel in ilceler:
+                ilce_kararlari[bel][r["id"]] = r
+                # İlçe belediyesinin hiçbir mahalleyle eşleşmeyen kararı bütün ilçeyi ilgilendirir
                 r["ilce_geneli"] = k["id"] not in eslesme
             if es := eslesme.get(k["id"]):
                 tum[r["id"]] = r

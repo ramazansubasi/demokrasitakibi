@@ -27,6 +27,12 @@ def mahalleler(belediye: str) -> list[str]:
 
 
 @cache
+def takma_adlar() -> dict[str, str]:
+    """Kararlarda geçen başka yazım → resmî mahalle adı (data/mahalle_takma.json)."""
+    return {t: m for m, ts in _yukle("mahalle_takma.json")["adlar"].items() for t in ts}
+
+
+@cache
 def ilceler(il: str) -> dict[str, tuple[list[str], list[str]]]:
     """İldeki ilçe belediyeleri: kod → (ilçenin adları, mahalle listesi)."""
     from .mahalle import ESKI_ILCE_ADLARI

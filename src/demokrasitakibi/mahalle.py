@@ -8,6 +8,7 @@ from __future__ import annotations
 import re
 from functools import lru_cache
 
+from .kayit import takma_adlar
 from .metin import kucuk
 
 _B = r"(?<![\wçğıöşü])"  # kelime başı
@@ -26,7 +27,10 @@ def _anahtar(s: str) -> str:
 
 
 @lru_cache(maxsize=None)
-def _derle(adlar: tuple[str, ...]):
+def _derle(resmi: tuple[str, ...]):
+    # Kararlarda geçen başka yazımlar ("Y.Dudullu", "Nenehatun"): listede resmî adı olan ilçede aranır
+    takma = {t: m for t, m in takma_adlar().items() if m in resmi}
+    adlar = resmi + tuple(takma)
     ad = "(?:" + "|".join(r"\s*-?\s*".join(re.escape(kucuk(x)) for x in m.split())
                           for m in sorted(adlar, key=len, reverse=True)) + ")"
     ra = re.compile(_B + "(" + ad + r")\s*[)\-–]?\s*(\([^)]{0,40}\)\s*|[-–]\s*[^-–]{1,30}?[-–]\s*)?" + _MAHW)
@@ -38,7 +42,7 @@ def _derle(adlar: tuple[str, ...]):
                             for m in sorted(adlar, key=len, reverse=True) if kucuk(m) not in _KUNYE_SOZCUK) + ")"
     re_ = re.compile(_B + "(" + ad_e + r")\s+\d{1,5}\s+(?:ada|parsel|pafta)" if ad_e != "(?:)" else r"(?!)")
     tek = re.compile(_B + ad + _E)
-    return ra, rb, rc, rd, re_, tek, {_anahtar(m): m for m in adlar}
+    return ra, rb, rc, rd, re_, tek, {**{_anahtar(t): m for t, m in takma.items()}, **{_anahtar(m): m for m in resmi}}
 
 
 def mahalle_bul(metin: str, adlar: list[str]) -> list[str]:
