@@ -225,3 +225,35 @@ def test_adres_yaz(tmp_path):
     assert "github.io" not in html
     assert "Sitemap: https://ornek.com/sitemap.xml" in (tmp_path / "robots.txt").read_text()
     assert "<loc>https://ornek.com/</loc>" in (tmp_path / "sitemap.xml").read_text()
+
+
+def test_tapu_mahallesi_parselin_konumundan(tmp_path):
+    """Tuzla 2026/153: "Merkez Mahallesi 9308 Ada 1 Parsel" — Merkez tapu mahallesi, bugün Postane."""
+    from demokrasitakibi import konum
+    db = tmp_path / "k.sqlite"
+    depo = Depo(db)
+    depo.kaydet(Karar(belediye="istanbul-tuzla", kaynak_id="a", tarih="2026-11-05", konu="Protokol Yapma Yetkisi",
+                      metin="İlçemiz Merkez Mahallesi 9308 Ada 1 Parsel üzerinde kapalı pazar yeri yapılması"))
+    depo.kaydet(Karar(belediye="istanbul-tuzla", kaynak_id="b", tarih="2026-11-06", konu="7777 ada 1 parsel satışı"))
+    depo.db.close()
+    kare = lambda x, y, d: [[[x, y], [x + d, y], [x + d, y + d], [x, y + d], [x, y]]]
+    kon = tmp_path / "konum"
+    konum.yaz("istanbul-tuzla", {**konum.bos(),
+                                 "parsel": {"9308/1": {"m": "Merkez", "g": kare(29.301, 40.811, .001)},
+                                            "7777/1": {"m": "Merkez", "g": kare(29.9, 40.9, .001)}},
+                                 "mahalle": {"Postane": {"g": kare(29.3, 40.8, .02)},
+                                             "Cami": {"g": kare(29.4, 40.8, .02)}}}, kon)
+    disa_aktar(db, tmp_path / "site", konum_onbellegi=tmp_path / "bos", konum_tohumu=kon)
+    ks = {r["konu"][:8]: r for r in json.loads((tmp_path / "site/veri/kapsam/tuzla/2026.json").read_text("utf-8"))}
+    assert ks["Protokol"]["ilce_geneli"] is False
+    assert ks["Protokol"]["mahalleler"] == [{"ilce": "Tuzla", "ad": "Postane"}]
+    assert (tmp_path / "site/veri/mahalle/tuzla/postane.json").exists()
+    assert ks["7777 ada"]["ilce_geneli"] is True  # parsel hiçbir mahalle sınırına düşmüyor
+
+
+def test_konum_ihtiyaci_eslesmeyen_parselli_karar_ilcenin_mahalleleri():
+    from demokrasitakibi import konum
+    from demokrasitakibi.kayit import mahalleler
+    k = {"id": "x", "belediye": "istanbul-tuzla", "tarih": "2026-11-05", "konu": "Merkez Mahallesi 9308 ada 1 parsel"}
+    ih = konum.ihtiyaclar([k], {})["istanbul-tuzla"]
+    assert "9308/1" in ih["parsel"] and set(ih["mahalle"]) == set(mahalleler("istanbul-tuzla"))

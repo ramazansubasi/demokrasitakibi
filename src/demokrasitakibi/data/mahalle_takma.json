@@ -1,0 +1,16 @@
+{
+ "aciklama": "Kararlarda mahalle adının geçen başka yazımları: resmî ad → yazımlar. Yazım, yalnız resmî adı mahalle listesinde olan ilçede aranır. Yalnız aynı mahallenin kısaltma, bitişik ya da eski yazımları girer; birden çok bugünkü mahalleye bölünen tapu (kadastro) mahalle adları (ör. Tuzla 'Merkez', Eyüpsultan 'Kemerburgaz') girmez, onlar parselin konumundan bulunur (site.py).",
+ "adlar": {
+  "Fevzi Çakmak": ["F.Çakmak", "F. Çakmak", "Fevziçakmak"],
+  "Nine Hatun": ["Nenehatun", "Nene Hatun", "Ninehatun"],
+  "Oruçreis": ["Oruç Reis"],
+  "Turgut Reis": ["Turgutreis"],
+  "Yukarı Dudullu": ["Y.Dudullu", "Y. Dudullu", "Yukarıdudullu"],
+  "Aşağı Dudullu": ["A.Dudullu", "A. Dudullu", "Aşağıdudullu"],
+  "Murat Çeşme": ["Muratçeşme", "Murat Çesme"],
+  "Nişancı": ["Nişanca"],
+  "Mehmet Akif": ["M.Akif", "M. Akif"],
+  "Mehmet Akif Ersoy": ["M.Akif Ersoy", "M. Akif Ersoy"],
+  "Kazım Karabekir": ["Kâzım Karabekir", "Kazımkarabekir", "Kâzımkarabekir"]
+ }
+}
