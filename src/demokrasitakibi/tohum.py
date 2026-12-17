@@ -18,6 +18,15 @@ alınmış kararlar). Sonradan eklenenler: bugünkü sitede olmayan 140 eski kar
 (1.106 karar, PDF metinleriyle; `kaynak_id` = `<yıl>/<karar no>`, adaptörünkiyle aynı).
 Gece işi bu yıllara ulaşamadan kaynağa ayrılan süreyi dolduruyordu.
 
+Aralık 2026 eksik karar taraması (kaynak listesi havuzla karşılaştırıldı):
+- Kartal: 2009–2015'in 1.005 kararı; belgeleri PDF değil Word/RTF/HTM olduğundan okunamıyordu.
+- Ataşehir: 2018–2023'ün 364 kararı; listede açılmayan (404) tek bir sayfa her gece toplamayı durduruyordu.
+- Adalar: 2006–2017 yıl sayfaları "Karar No : 12" (yılsız) yazımı yüzünden bölünemiyordu; 939 karar,
+  bölünmemiş 11 yıl kaydı `kaldir` ile siliniyor.
+- Ümraniye: 2007–2017 birleşim PDF'leri "Sayfa: 1/2 09/08/2012 2012/88" başlığından bölündü; 1.892 karar,
+  326 bölünmemiş kayıt `kaldir` ile siliniyor.
+- Küçükçekmece: 2017'nin özet tabloları PDF'te değil ay sayfasında; 114 karar.
+
 Bir kayıtta `"duzeltme": true` varsa ve havuzdaki metin/karar no farklıysa,
 havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için).
 `"kaldir": true` olan kayıt havuzdan silinir: metni okunamadığı için bölünemeyen toplu
