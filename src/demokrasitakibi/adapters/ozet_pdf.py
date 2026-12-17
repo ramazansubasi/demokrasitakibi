@@ -4,11 +4,13 @@ Hepsi aynı kalıpta: bir liste sayfasından PDF bağlantıları toplanır, her 
 okunup (gerekirse OCR) "Karar No" başlıklarından ya da özet tablosu
 satırlarından kararlara bölünür.
 
-- Şişli: aylık "Karar Özetleri" PDF'leri (tarih, no, konu tablosu), sayfalı AJAX liste.
+- Şişli: aylık "Karar Özetleri" PDF'leri (tarih, no, konu tablosu), sayfalı AJAX liste; Mart 2025'ten
+  beri "Meclis Sıfatlı Encümen Karar Özetleri" kategorisinde.
 - Bahçelievler: ay başına "karar özeti" sayfası → PDF (taranmış, tablo).
-- Küçükçekmece: yıl → ay sayfası → aylık özet PDF (tablo).
+- Küçükçekmece: yıl → ay sayfası → aylık özet PDF (tablo); 2017'de tablo ay sayfasının kendisinde.
 - Şile: tek sayfada aylık tam metin PDF'leri ("Karar No : 2024/54").
-- Ümraniye: tek sayfada birleşim başına tam metin PDF'leri ("KARAR NO: 2026/132").
+- Ümraniye: tek sayfada birleşim başına tam metin PDF'leri ("KARAR NO: 2026/132"; 2008–2018'de
+  sayfa başlığı "Sayfa: 1/2 09/08/2012 2012/88", 2015'ten sonra ":02/02/2015 :2015/28").
 - Sultanbeyli: birleşim başına karar PDF'leri (WordPress).
 """
 from __future__ import annotations
@@ -72,15 +74,22 @@ class SisliAdaptor(TopluPdfAdaptor):
     DESEN = SATIR_OZET
     OZET = True
 
+    # 1: Karar Özetleri (Mart 2025'e kadar). 5: "Meclis Sıfatlı Encümen Karar Özetleri": Mart 2025'ten
+    # beri meclisin yerine encümen karar veriyor ve aylık özetler yalnız bu kategoride (taranmış PDF).
+    KATEGORILER = (1, 5)
+
     def pdfler(self):
-        sonuc, sayfa = [], 1
-        while sayfa < 100:
-            s = self.getir_metin(f"{self.TABAN}/kurumsal/meclis-kararlari?page={sayfa}&categoryId=1")
-            yeni = baglantilar(s, self.TABAN, r"/Content/council-resolution/[^\"']+\.pdf")
-            if not yeni:
-                break
-            sonuc += yeni
-            sayfa += 1
+        sonuc = []
+        for kategori in self.KATEGORILER:
+            sayfa = 1
+            while sayfa < 100:
+                s = self.getir_metin(f"{self.TABAN}/kurumsal/meclis-kararlari?page={sayfa}&categoryId={kategori}")
+                yeni = [x for x in baglantilar(s, self.TABAN, r"/Content/council-resolution/[^\"']+\.pdf")
+                        if x not in sonuc]
+                if not yeni:
+                    break
+                sonuc += yeni
+                sayfa += 1
         return sorted(sonuc, key=lambda x: yil_ay(x[1]), reverse=True)
 
 
@@ -142,10 +151,25 @@ class KucukcekmeceAdaptor(TopluPdfAdaptor):
             aylar = baglantilar(self.getir_metin(yurl), self.TABAN, re.escape(yurl.split(self.TABAN)[1]) + r"/[^\"']+/\d+$")
             aylar.sort(key=lambda x: int(x[0].rsplit("/", 1)[1]), reverse=True)
             for aurl, ad in aylar:
-                pdf = [a for a, _ in baglantilar(self.getir_metin(aurl), self.TABAN, r"/Content/dosya/\d+/[^\"']+\.pdf")
+                sayfa = self.getir_metin(aurl)
+                pdf = [a for a, _ in baglantilar(sayfa, self.TABAN, r"/Content/dosya/\d+/[^\"']+\.pdf")
                        if "/" + aurl.rsplit("/", 1)[1] + "/" in a]
-                sonuc += [(p, ad or aurl) for p in pdf]
+                if pdf:
+                    sonuc += [(p, ad or aurl, None) for p in pdf]
+                    continue
+                # 2017: özet tablosu PDF'te değil, ay sayfasının kendisinde
+                metin = html_metin(sayfa)
+                i = metin.find("ALINAN KARARLAR")
+                if i >= 0 and re.search(self.DESEN, metin[i:]):
+                    sonuc.append((aurl, ad or aurl, metin[i:]))
         return sonuc
+
+    def kararlari_listele(self):
+        for url, ad, metin in self.pdfler():
+            ya = yil_ay(ad + " " + url)
+            yield Karar(belediye=self.belediye, kaynak_id=url, kaynak_url=url, baslik=ad, metin=metin or "",
+                        belgeler=[] if metin else [Belge(url=url, dosya_adi=url.rsplit("/", 1)[-1])],
+                        ham={"belge": ad, "yil": ya[0] or None, "ay": ya[1] or None, "ozet_mi": True})
 
 
 class SileAdaptor(TopluPdfAdaptor):
@@ -166,6 +190,19 @@ class UmraniyeAdaptor(TopluPdfAdaptor):
             m = re.search(r"/(\d{8})-", x[0])
             return m.group(1) if m else re.sub(r".*/uploads/(\d{4})/(\d{2})/.*", r"\1\g<2>00", x[0])
         return sorted(baglantilar(s, self.SAYFA, r"/wp-content/uploads/[^\"']+\.pdf"), key=anahtar, reverse=True)
+
+    # 2008–2018 birleşim PDF'lerinde "KARAR NO" başlığı yok; her karar sayfası
+    # "Sayfa: 1/2 09/08/2012 2012/88" diye başlar (çok sayfalı kararda aynı numara tekrar eder).
+    SAYFA_BASLIGI = (r"Sayfa:\s*\d+\s*/\s*\d+\s+:?\s*(?P<tarih>\d{2}/\d{2}/\d{4})\s+:?\s*"
+                     r"(?P<yil>\d{4})\s*/\s*(?P<no>\d{1,4})\b")
+
+    def bol(self, karar: Karar, metin: str) -> list[Karar]:
+        parcalar = super().bol(karar, metin)
+        if len(parcalar) == 1 and parcalar[0] is karar and re.search(self.SAYFA_BASLIGI, metin):
+            parcalar = bol_kararlar(karar, metin, self.SAYFA_BASLIGI)
+            for p in parcalar:
+                p.baslik = f"{p.ham.get('yil') or ''} {karar.baslik} karar {p.karar_no}".strip()
+        return parcalar
 
     def kararlari_listele(self):
         for k in super().kararlari_listele():
