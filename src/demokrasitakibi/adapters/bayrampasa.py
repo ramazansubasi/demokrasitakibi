@@ -65,7 +65,14 @@ class BayrampasaTarayici:
                                "site otomatik tarayıcıyı doğrulama sayfasında tutuyor olabilir") from e
 
     def json(self, url: str) -> dict:
-        return self.sayfa.evaluate(_JSON_JS, url)
+        # Ardışık isteklerde servis ara sıra JSON yerine HTML sayfası döndürüyor: biraz bekleyip yeniden dene
+        for deneme in range(3):
+            try:
+                return self.sayfa.evaluate(_JSON_JS, url)
+            except Exception:
+                if deneme == 2:
+                    raise
+                self.sayfa.wait_for_timeout(10_000 * (deneme + 1))
 
     def indir(self, url: str) -> bytes:
         return base64.b64decode(self.sayfa.evaluate(_BELGE_JS, url))
