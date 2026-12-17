@@ -517,7 +517,8 @@
       "kaynak": "https://www.sisli.bel.tr/kurumsal/meclis-kararlari",
       "bicim": "aylık \"karar özetleri\" PDF; ayrıca CityPlus (eybs.sisli.bel.tr)",
       "platform": "özel CMS + CityPlus",
-      "not": "Sitede yalnızca özetler; CityPlus’ta cp0204 boş döndü, modül kodu farklı olabilir. 02.12.2026: Aylık özet PDF’leri bölünüyor; yalnızca özet. CityPlus’ta tam metin olabilir."
+      "not": "Sitede yalnızca özetler; CityPlus’ta cp0204 boş döndü, modül kodu farklı olabilir. 02.12.2026: Aylık özet PDF’leri bölünüyor; yalnızca özet. CityPlus’ta tam metin olabilir. 17.12.2026: GitHub (Azure) ve bulut sunucularından bağlantı zaman aşımına uğruyor (gece toplaması her gece hata verdi); Türkiye runner'ında toplanır.",
+      "erisim": "türkiye"
     },
     {
       "kod": "istanbul-tuzla",

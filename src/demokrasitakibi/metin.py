@@ -196,21 +196,54 @@ def rar_programi() -> str | None:
     return None
 
 
-def rar_metni(veri: bytes, ocr: bool) -> str:
+def yedek_rar_programi() -> str | None:
+    """bsdtar'ın açamadığı RAR'lar (RAR5'in bazı türleri, bozuk başlıklar) için 7-Zip ya da unrar."""
+    import os
+    import shutil
+
+    for ad in ("7z", "7za", "unrar"):
+        if shutil.which(ad):
+            return shutil.which(ad)
+    for yol in (r"C:\Program Files\7-Zip\7z.exe", r"C:\Program Files (x86)\7-Zip\7z.exe"):
+        if os.path.exists(yol):
+            return yol
+    return None
+
+
+def _rar_ac(arsiv, hedef) -> None:
     import subprocess
+
+    prog = rar_programi()
+    yedek = yedek_rar_programi()
+    if prog is None and yedek is None:
+        raise RuntimeError("RAR açmak için bsdtar gerekli (apt install libarchive-tools)")
+    if prog is not None:
+        try:
+            subprocess.run([prog, "-xf", str(arsiv), "-C", str(hedef)], check=True,
+                           capture_output=True, timeout=600)
+            return
+        except (subprocess.CalledProcessError, subprocess.TimeoutExpired):
+            if yedek is None:
+                raise
+            for p in list(hedef.rglob("*"))[::-1]:  # yarım kalan çıktı yedek programın üzerine yazmasın
+                p.unlink() if p.is_file() else p.rmdir()
+    if "unrar" in yedek.lower():
+        komut = [yedek, "x", "-o+", "-y", str(arsiv), str(hedef) + "/"]
+    else:
+        komut = [yedek, "x", "-y", f"-o{hedef}", str(arsiv)]
+    subprocess.run(komut, check=True, capture_output=True, timeout=600)
+
+
+def rar_metni(veri: bytes, ocr: bool) -> str:
     import tempfile
     from pathlib import Path
 
-    prog = rar_programi()
-    if prog is None:
-        raise RuntimeError("RAR açmak için bsdtar gerekli (apt install libarchive-tools)")
     with tempfile.TemporaryDirectory() as d:
         arsiv = Path(d) / "a.rar"
         arsiv.write_bytes(veri)
         hedef = Path(d) / "x"
         hedef.mkdir()
-        subprocess.run([prog, "-xf", str(arsiv), "-C", str(hedef)], check=True,
-                       capture_output=True, timeout=600)
+        _rar_ac(arsiv, hedef)
         dosyalar = [(str(p.relative_to(hedef)), p.read_bytes()) for p in hedef.rglob("*") if p.is_file()]
     return _arsiv_dosyalari(dosyalar, ocr)
 
