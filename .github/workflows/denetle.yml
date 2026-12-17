@@ -25,11 +25,17 @@ jobs:
           python-version: "3.12"
       - run: pip install -e .[tarayici]
       - run: python -m playwright install --with-deps chromium
-      - uses: actions/cache/restore@v4
+      - id: havuz
+        uses: actions/cache/restore@v4
         with:
-          path: veri
+          # yollar gece toplamasıyla aynı olmalı, yoksa önbellek sürümü tutmaz ve havuz bulunamaz
+          path: |
+            veri
+            cache
           key: havuz-denetim-${{ github.run_id }}
           restore-keys: havuz-
+      - name: Havuz bulundu mu
+        run: test -f veri/kararlar.sqlite || { echo "Havuz önbellekten alınamadı"; exit 1; }
       - name: Denetle
         run: timeout 280m python -m demokrasitakibi denetle --hepsi --sure 30 || [ $? -eq 124 ]
 
@@ -48,7 +54,9 @@ jobs:
       - id: havuz
         uses: actions/cache/restore@v4
         with:
-          path: veri
+          path: |
+            veri
+            cache
           key: havuz-denetim-turkiye-${{ github.run_id }}
           restore-keys: havuz-
           enableCrossOsArchive: true
