@@ -1,0 +1,25 @@
+name: Eksik karar denetimi
+# Her kaynağın listesini havuzla karşılaştırır; sonuç işin özet sayfasında tablo olarak görünür.
+# Havuzu yalnızca okur (önbelleğe yazmaz), bu yüzden gece toplamasını beklemez.
+on:
+  schedule:
+    - cron: "37 9 * * 0"   # her pazar 12:37 (Türkiye)
+  workflow_dispatch:
+jobs:
+  denetle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -e .[tarayici]
+      - run: python -m playwright install --with-deps chromium
+      - uses: actions/cache/restore@v4
+        with:
+          path: veri
+          key: havuz-denetim-${{ github.run_id }}
+          restore-keys: havuz-
+      - name: Denetle
+        run: timeout 280m python -m demokrasitakibi denetle --hepsi --sure 30 || [ $? -eq 124 ]

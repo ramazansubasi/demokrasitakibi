@@ -32,7 +32,7 @@ FORM_ISTEGI = re.compile(r"epa\.egr\.doms")
 def form_coz(govde: str) -> dict | None:
     """Karar formu yanıtı: {"meta": ["KARAR-KARAR_NO", ...], "item": [[...]]}."""
     try:
-        j = json.loads(govde)
+        j = json.loads(govde, strict=False)  # büyük kararlarda metinde ham sekme/satır sonu var
         meta, satir = j["meta"], j["item"][0]
     except (ValueError, KeyError, IndexError, TypeError):
         return None
