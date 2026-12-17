@@ -1,12 +1,21 @@
 name: Eksik karar denetimi
-# Her kaynağın listesini havuzla karşılaştırır; sonuç işin özet sayfasında tablo olarak görünür.
+# Her kaynağın listesini havuzla yıl yıl karşılaştırır; sonuç işin özet sayfasında tablo olarak görünür.
 # Havuzu yalnızca okur (önbelleğe yazmaz), bu yüzden gece toplamasını beklemez.
+# İki iş: GitHub'ın sunucusunda açılan kaynaklar ve yalnızca Türkiye'den açılanlar
+# (kayıt defterinde "erisim": "türkiye"; Ramazan'ın bilgisayarındaki turkiye-1 runner'ı).
 on:
   schedule:
     - cron: "37 9 * * 0"   # her pazar 12:37 (Türkiye)
   workflow_dispatch:
+    inputs:
+      hangisi:
+        description: "Hangi kaynaklar"
+        type: choice
+        options: [hepsi, bulut, turkiye]
+        default: hepsi
 jobs:
   denetle:
+    if: github.event_name != 'workflow_dispatch' || github.event.inputs.hangisi != 'turkiye'
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
@@ -16,10 +25,53 @@ jobs:
           python-version: "3.12"
       - run: pip install -e .[tarayici]
       - run: python -m playwright install --with-deps chromium
-      - uses: actions/cache/restore@v4
+      - id: havuz
+        uses: actions/cache/restore@v4
         with:
-          path: veri
+          # yollar gece toplamasıyla aynı olmalı, yoksa önbellek sürümü tutmaz ve havuz bulunamaz
+          path: |
+            veri
+            cache
           key: havuz-denetim-${{ github.run_id }}
           restore-keys: havuz-
+      - name: Havuz bulundu mu
+        run: test -f veri/kararlar.sqlite || { echo "Havuz önbellekten alınamadı"; exit 1; }
       - name: Denetle
         run: timeout 280m python -m demokrasitakibi denetle --hepsi --sure 30 || [ $? -eq 124 ]
+
+  turkiye:
+    if: github.event_name != 'workflow_dispatch' || github.event.inputs.hangisi != 'bulut'
+    runs-on: [self-hosted, windows, turkiye]
+    timeout-minutes: 300
+    env:
+      PYTHONIOENCODING: utf-8
+      PYTHONUTF8: "1"
+    defaults:
+      run:
+        shell: powershell
+    steps:
+      - uses: actions/checkout@v4
+      - id: havuz
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            veri
+            cache
+          key: havuz-denetim-turkiye-${{ github.run_id }}
+          restore-keys: havuz-
+          enableCrossOsArchive: true
+      - name: Havuz bulundu mu
+        run: |
+          if (-not (Test-Path veri/kararlar.sqlite)) { throw "Havuz önbellekten alınamadı" }
+          "Önbellek: ${{ steps.havuz.outputs.cache-matched-key }}"
+      - name: Kurulum
+        run: |
+          python -m venv .venv
+          .venv/Scripts/python -m pip install -q -e .[tarayici]
+          .venv/Scripts/python -m playwright install chromium
+      - name: RAR araçları (Pendik arşivleri)
+        continue-on-error: true
+        run: .venv/Scripts/python -c "from demokrasitakibi.metin import rar_programi as r, yedek_rar_programi as y; print('tar:', r(), 'yedek:', y())"
+      - name: Denetle (Türkiye kaynakları)
+        timeout-minutes: 280
+        run: .venv/Scripts/python -m demokrasitakibi denetle --turkiye --sure 30
