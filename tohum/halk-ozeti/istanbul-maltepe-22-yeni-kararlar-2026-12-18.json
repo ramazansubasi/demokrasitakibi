@@ -1,0 +1,203 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-maltepe:69ae6c8f17b7",
+   "ozet": "Belediyenin 2027 bütçesi gelir ve gider olarak 11.500.000.000,00 TL'lik denk bütçe olarak kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:14f5ee20b6bd",
+   "ozet": "Ara sokaklarda kazı yapan altyapı kurumlarından alınacak geçiş hakkı bedeli 2026 için metre başına yıllık 16,55 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:b78593f2a53f",
+   "ozet": "Zümrütevler Mahallesi'nde Candan Sokak'tan Mercan Sokak'a uzanan isimsiz yola \"Kopuz Sokak\" adı verildi; Çınar Mahallesi'nde artık kullanılmayan Mum Çiçeği Sokak adres sisteminden kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Zümrütevler"
+    },
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Çınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:278e8d2f445b",
+   "ozet": "Büyükbakkalköy Mahallesi'nde 17049 ve 17065 adalar çevresindeki iki isimsiz yola \"Melisa Sokak\" ve \"Begonvil Caddesi\" adları verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Büyükbakkalköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:052fb09d883a",
+   "ozet": "Büyükbakkalköy Mahallesi'nde 17061 ve 17060 adalar çevresindeki iki isimsiz yola \"Çuha Sokak\" ve \"Adaçayı Sokak\" adları verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Büyükbakkalköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:3aeda64b5911",
+   "ozet": "İnşaat alanı 10.000 m² ve üstü binalara 1, 30.000 m² üstüne 2, 60.000 m² üstüne 3 deprem konteyneri koymadan iskân verilmeyecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:dbb75630df0f",
+   "ozet": "Zübeyde Hanım Çocuk Evleri'nde Eylül 2026-Eylül 2027 aylık ücreti ilçede oturan çocuk için 10.000,00 TL + KDV'den 15.000,00 TL'ye, aynı haneden ikinci çocuk için 13.500,00 TL'ye çıktı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:11b255f821e2",
+   "ozet": "Vatandaş şikâyetleri üzerine sundurma yapımında alınan, Bağdat Caddesi'nin kuzeyi ve güneyine göre değişen metrekare ücretleri yeniden belirlendi; yeni fiyatlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:fe0f5465ee81",
+   "ozet": "Cevizli Mahallesi'nde Selim Sokak'tan İncirli Sokak'a uzanan isimsiz yola \"Dilan Sokak\" adı verilmesi, Karacan Çıkmazı Sokak'ın \"Karacan Sokak\" olup Tugay Yolu Caddesi'ne kadar uzatılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Cevizli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:ddbafac38471",
+   "ozet": "Esenkent Mahallesi'nde Kanipaşa Caddesi ile Aksu Sokak arasındaki yola \"Aras Sokak\", Şirinevler ve Üstün sokakları arasındaki yola \"Balıkçı Sokak\" adı verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Esenkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:cfef0c86a960",
+   "ozet": "Esenkent Mahallesi'nde Özgür Sokak ile Aydın Caddesi arasındaki yola \"Lavanta Sokak\", Zümrütevler'de Başaran ve Anıt sokakları arasındaki yola \"Ayaz Sokak\" adı verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Esenkent"
+    },
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Zümrütevler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:8ee64b0c32a6",
+   "ozet": "Cevizli Mahallesi'ndeki Olay Çıkmazı Sokak'ın adı \"Olay Sokak\" olacak ve Duru Sokak'tan 15060 ada 21 parsele kadarki kısmı kısaltılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Cevizli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:65488eb8f602",
+   "ozet": "Bağlarbaşı Mahallesi'nde Cemalbey Caddesi'nden Özcan Sokak'a uzanan yola \"Uzay Sokak\", Esenkent'te Yaman Sokak'tan Esin Sokak'a uzanan yola \"Esas Sokak\" adı verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Bağlarbaşı"
+    },
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Esenkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:210afef4a244",
+   "ozet": "Bağlarbaşı Mahallesi'ndeki Yiğitler Çıkmazı Sokak'ın adı \"Yiğitler Sokak\" olacak; Cevizli Mahallesi'ndeki İncirli Sokak kısaltılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Bağlarbaşı"
+    },
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Cevizli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:16c0d82a23e4",
+   "ozet": "Cevizli Mahallesi'ndeki Selim Sokak'ın Deniz Sokak'a kadarki kısmı ile Duru Sokak'ın Selim Sokak'a kadarki kısmı kısaltılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Cevizli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:0c96c9225c94",
+   "ozet": "Altıntepe Mahallesi'nde Ortayol Sokak'tan uzanan yola \"Fide Çıkmazı Sokak\", Bağlarbaşı'nda Hamit Kaplan ve Nergis sokakları arasındaki yola \"Melen Sokak\" adı verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Altıntepe"
+    },
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Bağlarbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:6efbed7ddb86",
+   "ozet": "Cevizli Mahallesi'nde Saraylar Caddesi'nden 30 Ağustos Caddesi'ne uzanan yola \"Ada Sokak\", Sanayiciler Caddesi'nden 30 Ağustos Caddesi'ne uzanan yola \"Adliye Sokak\" adı verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Cevizli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-maltepe:2b2eb574134a",
+   "ozet": "Cevizli Mahallesi'nde Güvenli Sokak'a uzanan isimsiz yola \"Yakamoz Sokak\" adı verilmesi ve Zümrütevler'deki Karayemiş Sokak'ın Adatepe Caddesi'ne kadar uzatılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Cevizli"
+    },
+    {
+     "ilce": "Maltepe",
+     "mahalle": "Zümrütevler"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
