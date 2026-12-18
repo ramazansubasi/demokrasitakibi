@@ -1,0 +1,659 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-beylikduzu:7b2cf328b4cb",
+   "ozet": "Cumhuriyet, Büyükşehir ve Barış mahallelerinde Cumhuriyet Caddesi yayalaştırılacak; caddenin çevresindeki belediye arsalarında kamu, ticaret, hizmet ve konut yapılabilmesini sağlayan plan değişikliği kabul edildi, onay için İBB'ye gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Barış"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Büyükşehir"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:847771cfbd4c",
+   "ozet": "Kavaklı Mahallesi'nde Elmas Sokak ile Kınalı Kuzu Sokak kesişimindeki 1.710 m²'lik parkın adı \"Haydar Baş\" oldu; diğer 4 parkın adı daha sonra belirlenecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Kavaklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:ce66b10a5b43",
+   "ozet": "Büyükşehir Mahallesi 646 ada 9 ve 16 parsellerdeki belediye hizmet alanı planına yapılan itiraz kabul edildi; alandaki ticari birimlerin toplam inşaat alanının %20'sini geçemeyeceği notu plana yeniden eklenecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Büyükşehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:5322b22717d0",
+   "ozet": "Cumhuriyet Mahallesi 678 ada 1 ve 3 parseller ile Barış Mahallesi 264 ada 7 parseldeki ticaret alanlarının planındaki hatalar düzeltildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Barış"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:0fee4251a0a5",
+   "ozet": "6 park ve dernekler yerleşkesine isim verildi: Adnan Kahveci'de Gül Esen ve Ara Güler, Gürpınar'da Sabiha Gökçen, Kavaklı'da Safiye Ali, Sahil'de Rıfat Ilgaz, Cumhuriyet'te Halit Kıvanç Spor Parkı; yerleşkeye İsmail Hakkı Tonguç adı verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Adnan Kahveci"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Kavaklı"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Sahil"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:5c05a12e1b2f",
+   "ozet": "Yeni kreşlere isim verildi: Kavaklı'da 100.Yıl, Barış'ta Cumhuriyet Çocukları, Dereağzı'nda Mehmet Nuri Solmaz, Adnan Kahveci'de Güli Akkuş Gündüz Çocuk Bakımevi; Kayış Dağı Sokak'taki merkezin adı 100.Yıl Güli Akkuş Anne Çocuk Merkezi oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Adnan Kahveci"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Barış"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Dereağzı"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Kavaklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:5b1a6fb89b15",
+   "ozet": "11 parka isim verildi; aralarında Halide Edip Adıvar, Hayrettin Karaca, Vecihi Hürkuş, Fatma Aliye, Safiye Ali, Muharrem Dalkılıç, Tarık Buğra, Halit Tuna, Atmaca Deresi, Cumhuriyet Doğa ve İzci ile Defne parkları var; 6 parkın adı sonra belirlenecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Adnan Kahveci"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Barış"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Dereağzı"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Kavaklı"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Marmara"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Sahil"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Yakuplu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:343942534239",
+   "ozet": "Dereağzı Mahallesi Korukent Caddesi No: 6/1'de yapılacak hizmet binasının adı \"Beylikdüzü Muhammed Soytekin Otizm Aktivite Merkezi\" oldu; yanındaki binanın adı sonra belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Dereağzı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:1675c2774557",
+   "ozet": "21 parktan 20'sine isim verildi; aralarında Aşık Mahsuni Şerif, Fatma Seher Erden, Selden Ali Faik, Sezin Rüstem Akansoy-Sibel Rüstem Akansoy, Nene Hatun, Nezahat Onbaşı ve Ata parkları var. Büyükdere Caddesi'ndeki parkın adını çocuklar oylayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Adnan Kahveci"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Dereağzı"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Kavaklı"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Marmara"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Yakuplu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:8351f734a51e",
+   "ozet": "Adnan Kahveci Mahallesi Erman Sokak'taki 5.052 m²'lik parkın adı \"29 Ekim 100.Yıl Parkı\", Gürpınar Mahallesi Vatan Caddesi'ndeki 26.000 m²'lik alanın adı \"Gürpınar 100.Yıl Kent Ormanı\" oldu; 4 parkın adı sonra belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Adnan Kahveci"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:1e091fd7a0b2",
+   "ozet": "Marmara Mahallesi 294 ada 5 parseldeki belediye arsasının 40,45 m²'lik kısmından elektrik kablosu geçirmesi için TEDAŞ'a 25 yıllığına, toplam 40,45 TL karşılığında kullanım hakkı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Marmara"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:95366cb9b0c3",
+   "ozet": "Kavaklı Mahallesi 102 ada 4 ve 5 parseller için hazırlanan, yenilenen zemin etütlerine dayanan plan değişikliği kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Kavaklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:931112a92f1e",
+   "ozet": "5 yeni yola isim verildi: Adnan Kahveci'de Orkestra Caddesi ve Hasan Ali Yücel Caddesi, Yakuplu'da Salih Bozok Caddesi, Kavaklı'da Şehit Astsubay Sinan Aktay Caddesi, Gürpınar'da Vuslat Sokak.",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Adnan Kahveci"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Kavaklı"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Yakuplu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:0a4e0727d97f",
+   "ozet": "Karacaahmet Sultan Cemevi'nin bulunduğu Gürpınar 446 ada 3 parsel ile Fatma Ana Cemevi'nin bulunduğu 799 ada 1-2 parsellerin planda \"İbadethane (Cemevi)\" olarak gösterilmesi kabul edildi, İBB'ye gönderilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:8fe2be1fb869",
+   "ozet": "Gürpınar ve Adnan Kahveci mahallelerinde 1501, 1503, 1504 ve 1511 adaları kapsayan, daha önce planı olmayan bölge için ayrıntılı imar planı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Adnan Kahveci"
+    },
+    {
+     "ilce": "Beylikdüzü",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:051e435fa25b",
+   "ozet": "Yeni belediye hizmet binalarına para bulmak için tapuda Kavaklı olarak geçen bölgedeki 14 belediye arsası ihaleye çıkarılabilecek: kat karşılığı yaptırma, satış, 30 yıla kadar kullandırma ya da 10 yıl kiralama yolu açıldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:dbb31f2dbd45",
+   "ozet": "Atık motor yağı, atık pil ve akü, bitkisel atık yağ, elektronik atık ve ömrü bitmiş lastiklerin toplanmasıyla ilgili protokolleri imzalaması için Belediye Başkan Vekili'ne yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:df37d7bbc9ed",
+   "ozet": "2025 bütçesine personel hizmet alımları için 420.000.000,00 TL ek bütçe eklendi; 16 kabul, 9 ret oyu çıktı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:633c70e8a500",
+   "ozet": "2026 bütçesi kabul edildi: gelir ve gider 6.600.000.000,00 TL olarak belirlendi; maddeler 19 kabul, 10 ret oyuyla geçti (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:c8cf9fb78be3",
+   "ozet": "Belediyenin 2026'da hangi hedeflere ulaşmaya çalışacağını gösteren performans programı 19 kabul, 10 ret oyuyla kabul edildi; hedefler karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:821b63fd10f4",
+   "ozet": "Belediyenin 2024 harcama hesapları kabul edildi: 3.721.129.975,38 TL'lik gider bütçesinin 3.513.458.756,51 TL'si, yani % 94,42'si harcandı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:321719503fb0",
+   "ozet": "Yakuplu planında yapı kuralları değişti: 1000-2000 m² arsalarda inşaat hakkı %15, 2000-5000 m²'de %20, 5000-10000 m²'de %25, daha büyüklerde %30 artırılacak; 20 m²'yi geçmeyen teraslar inşaat alanına sayılmayacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:3c9a145c8dd6",
+   "ozet": "Gürpınar 3.Etap planında yapı kuralları değişti: 1000-2000 m² arsalarda inşaat hakkı %15, 2000-5000 m²'de %20, 5000-10000 m²'de %25, daha büyüklerde %30 artırılacak; 20 m²'yi geçmeyen teraslar inşaat alanına sayılmayacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:5da9fda4f687",
+   "ozet": "Beylikdüzü genel planında yapı kuralları değişti: cephesi 12 m'den dar arsalarda birleştirme şartı kalktı, mahkeme kararıyla 600 m²'den küçük arsalarda inşaat hakkını %55 azaltan kural kaldırıldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:89e8726733bd",
+   "ozet": "Gürpınar 1.Etap planında yapı kuralları değişti: 40 daireden büyük sitelerde bahçenin %20'sini geçmeyen kameriye, pergola, havuz ve 250 m²'ye kadar sökülebilir sosyal tesis ruhsatsız yapılabilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:fd3ea9dbb037",
+   "ozet": "Gürpınar 2.Etap planında yapı kuralları değişti: 40 daireden büyük sitelerde bahçenin %20'sini geçmeyen kameriye, pergola, havuz ve 250 m²'ye kadar sökülebilir sosyal tesis ruhsatsız yapılabilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:8d4f549bb720",
+   "ozet": "Belediye Başkanı Mehmet Murat Çalık'a, AB destekli Belediye Başkanları Sözleşmesi projesinin enerji ve iklim platformuna ortak olmak için işbirliği onay mektubunu imzalama yetkisi verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:8628c57e08a1",
+   "ozet": "2024 bütçesine personel hizmet alımları için 300.000.000,00 TL ek ödenek eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:47c69605efec",
+   "ozet": "Belediyenin 2025 hedeflerini gösteren performans programı 23 evet, 10 ret oyuyla kabul edildi; hedefler karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:8106d1d483c5",
+   "ozet": "Tapuda Kavaklı olarak geçen 191 ada 14 ve 15 parseller, yeni belediye hizmet binası için ihaleye çıkarılacak arsalar listesine eklendi; arsalar kat karşılığı yaptırılabilecek, satılabilecek ya da 10 yıl kiralanabilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:6254c7e4dd7e",
+   "ozet": "2025 bütçesi kabul edildi: gelir ve gider 4.780.000.000,00 TL olarak belirlendi; maddeler 24 kabul, 9 ret oyuyla geçti (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:9be013c8fad0",
+   "ozet": "Belediyenin 2025-2029 yıllarını kapsayan stratejik planı 23 evet, 10 ret oyuyla kabul edildi; planın hedefleri karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:d0ee21e64fdc",
+   "ozet": "Beylikdüzü Gürpınar Trakyalılar ve Rumelililer Derneği ile kültür ve sanat etkinlikleri için ortak çalışma protokolü yapması için Belediye Başkanı'na yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:d75bbaa707a6",
+   "ozet": "Belediyenin 2023 harcama hesapları kabul edildi: 2.108.120.000,00 TL'lik gider bütçesinin 1.825.526.506,39 TL'si, yani % 86,59'u harcandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:44ff843c66cf",
+   "ozet": "Belediyenin Vakıfbank, Türkiye Ekonomi Bankası ve Ziraat Bankası'ndaki açılmış ve açılacak hesaplarına haciz konulamayacağına dair karar alındı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:01b8ce90f1c9",
+   "ozet": "2024 bütçesi kabul edildi: gelir ve gider 3.335.000.000,00 TL olarak belirlendi; maddeler 16 kabul, 10 ret oyuyla geçti (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:d68dbd50ea64",
+   "ozet": "Belediyenin 2024 hedeflerini gösteren performans programı 16 evet, 10 ret, 1 çekimser oyla kabul edildi; hedefler karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:f3d061e7ac57",
+   "ozet": "Belediyenin 2022 harcama hesapları kabul edildi: 1.203.861.000,00 TL'lik bütçenin 1.103.147.844,04 TL'si, yani % 91,63'ü harcandı; Rukiye Doğruyol ve Dilaver Arvas ret oyu verdi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:9d68c2a3b5d7",
+   "ozet": "2023 bütçesi kabul edildi: gelir ve gider 1.705.000.000,00 TL olarak belirlendi; maddeler 20 kabul, 8 ret oyuyla geçti (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:be2474e6ce79",
+   "ozet": "Belediyenin 2023 hedeflerini gösteren performans programı 20 evet, 8 ret oyuyla kabul edildi; hedefler karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:801a0cf24396",
+   "ozet": "Kamu kurumlarının yaptırdığı binalardan da yapı kullanma izni harcı alınacak; ücret inşaat m² başına m²x1,00 olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:3946babe92c8",
+   "ozet": "İnşaat ruhsatında alınan 2022 yol ve kanal katılım ücretleri belirlendi: asfalt kaplama m² başına 831,64 TL yerine 793,73 TL, beton yol 494,12 TL, kilittaşı 410,68 TL, bordür metre başına 153,85 TL.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:d10646dbdb7d",
+   "ozet": "Belediyenin 2021 harcama hesapları kabul edildi: 611.910.982,81 TL'lik bütçenin 603.938.751,65 TL'si, yani % 98,70'i harcandı; Rukiye Doğruyol ve Dilaver Arvas ret oyu verdi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:f56c1810eb03",
+   "ozet": "Devletten beklenenden fazla pay geldiği için 2021 bütçesi 62.000.000,00 TL artırılarak 607.081.000,00 TL'ye çıkarıldı; 4.000.000,00 TL Fen İşleri'ne, 58.000.000,00 TL Mali Hizmetler'e eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:25a35b8e4b02",
+   "ozet": "Belediyenin 2020-2024 stratejik planının 2022-2024 yıllarına ait güncellemesi kabul edildi; hedefler karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:a32024971388",
+   "ozet": "Belediyenin 2022 hedeflerini gösteren, 742.313.000,00 TL'lik bütçeye dayanan performans programı 22 evet, 8 ret oyuyla kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:cc3dd30bab81",
+   "ozet": "2022 bütçesi kabul edildi: gelir ve gider 742.313.000,00 TL olarak belirlendi; gelir ve gider toplamları 22 kabul, 8 ret oyuyla geçti (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:08ce30ad6505",
+   "ozet": "Pergola, ATM ve baz istasyonu yapım kuralları değişti; özel arsalara kurulacak ATM'ler için önerilen 10.000,00 TL'lik ücret 2.500,00 TL'ye düşürüldü (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:2ea389f488a1",
+   "ozet": "Belediyenin 2020 harcama hesapları kabul edildi: 493.141.201,75 TL'lik gider bütçesinin 433.531.552,78 TL'si, yani % 87,91'i harcandı; Rukiye Doğruyol ret oyu verdi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:484f79dfc43e",
+   "ozet": "Kazı izinlerinden gelen ek gelirle 2021 bütçesi 8.000.000,00 TL artırılarak 545.081.000,00 TL oldu; bu para yol yapımına ayrıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:afdf1f6fe14a",
+   "ozet": "İnşaat ruhsatında alınan 2021 yol ve kanal katılım ücretleri belirlendi: asfalt kaplama m² başına 234,34 TL, beton yol 217,12 TL, kilittaşı 225,37 TL, bordür metre başına 54,12 TL.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:588e7dd32d12",
+   "ozet": "2021 bütçesi kabul edildi: gelir ve gider 537.081.000,00 TL olarak belirlendi; toplamlar 20 kabul, 10 ret, 1 çekimser oyla geçti (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:855aed8fb14e",
+   "ozet": "Belediyenin 2021 hedeflerini gösteren, 537.081.000,00 TL'lik bütçeye dayanan performans programı 20 evet, 10 ret, 1 çekimser oyla kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:1e8557eb3b01",
+   "ozet": "Gürpınar 2.Etap planında plan notu değişti: parklar ve açık alanlar afette toplanma için kullanılabilecek, ticari olmayan kent bahçeleri ve bostanlar planlanabilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:274306cf7cfe",
+   "ozet": "Gürpınar 1.Etap planında plan notu değişti: parklar ve açık alanlar afette toplanma için kullanılabilecek, ticari olmayan kent bahçeleri ve bostanlar planlanabilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:73b1691a8f74",
+   "ozet": "Yakuplu genel planında plan notu değişti: parklar ve açık alanlar afette toplanma için kullanılabilecek, ticari olmayan kent bahçeleri ve bostanlar planlanabilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:7a9f9afc9364",
+   "ozet": "Gürpınar 3.Etap planında plan notu değişti: parklar ve açık alanlar afette toplanma için kullanılabilecek, ticari olmayan kent bahçeleri ve bostanlar planlanabilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:c77d16ce599c",
+   "ozet": "Beylikdüzü genel planında plan notu değişti: parklar ve açık alanlar afette toplanma için kullanılabilecek, ticari olmayan kent bahçeleri ve bostanlar planlanabilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:156f6983062c",
+   "ozet": "Gürpınar 2.Etap planında, yola ve kamuya bırakılan pay %40'ı aşan arsalarda sahibi bu payı bedelsiz verirse inşaat hakkı arsanın %60'ı üzerinden hesaplanacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:398e028960d8",
+   "ozet": "Beylikdüzü genel planında bina yüksekliği \"serbest\" olan arsalarda yükseklik artık çevredeki en yüksek kat sayısına göre belirlenecek; 01.07.2020'den önce ruhsat alan binalar eski kurala göre değişiklik yapabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:639367e12f1c",
+   "ozet": "Yakuplu genel planında bina yüksekliği \"serbest\" olan arsalarda yükseklik artık çevredeki en yüksek kat sayısına göre belirlenecek; 01.07.2020'den önce ruhsat alan binalar eski kurala göre değişiklik yapabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:8b5231cb2450",
+   "ozet": "Gürpınar 3.Etap planında, yola ve kamuya bırakılan pay %40'ı aşan arsalarda sahibi bu payı bedelsiz verirse inşaat hakkı arsanın %60'ı üzerinden hesaplanacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:2897c3311b10",
+   "ozet": "Belediyenin 2019 harcama hesapları kabul edildi: 526.089.153,09 TL'lik gider bütçesinin 420.110.585,16 TL'si, yani % 79,86'sı harcandı; Sevda Elmas ve Dilaver Arvas ret oyu verdi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:a0696c637baa",
+   "ozet": "Yaşam Vadisi 1.Etap'taki sahnenin adı \"6 Mayıs Gençliğimiz Var Sahnesi\" oldu; sahnenin kirası hafta içi 1.500,00 TL, hafta sonu 1.900,00 TL olarak belirlendi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:24316e00d898",
+   "ozet": "2020 bütçesi kabul edildi: gelir ve gider 488.300.000,00 TL olarak belirlendi; toplamlar 21 kabul, 11 ret oyuyla geçti (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:2e12d00ddeee",
+   "ozet": "Belediyenin 2020-2024 stratejik planı 21 evet, 12 ret oyuyla kabul edildi; planda 39 hedef var, hedeflerin tahmini maliyeti 304.232.000,00 TL (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:73d122008286",
+   "ozet": "Belediyenin 2020 hedeflerini gösteren, 488.300.000,00 TL'lik bütçeye dayanan performans programı 21 evet, 12 ret oyuyla kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:2a0e1ff09b59",
+   "ozet": "Beylicium AVM'deki belediye tiyatro salonunun seans kirası hafta içi 242 ₺, hafta sonu 350 ₺ oldu; bilet tam 5 TL, indirimli 4 TL. İndirim öğrenci, öğretmen, emekli, engelli, 65 yaş üstü, şehit aileleri, gaziler ve 0-4 yaş çocuklu annelere uygulanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:0d1f88089abb",
+   "ozet": "Belediyenin 2018 harcama hesapları kabul edildi: 645.350.000,00 TL'lik gider bütçesinin 465.458.069,63 TL'si, yani % 72,12'si harcandı; Sevda Elmas ve Dilaver Arvas ret oyu verdi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:1593109e16ae",
+   "ozet": "İnşaat ruhsatında alınan 2019 yol ve altyapı katılım ücretleri belirlendi: asfalt kaplama m² başına 138,46 TL'den 144,57 TL'ye, beton yol 111,67 TL'den 133,97 TL'ye çıktı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:b05393eb562a",
+   "ozet": "Park ve yeşil alanlarda 2019 fidan bedelleri belirlendi: 16-20 cm ıhlamur, dişbudak ve süs eriği 500 TL, çınar, akçaağaç ve erguvan 400 TL; 25-30 cm ıhlamur 2.000 TL (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:d0fa5b11d738",
+   "ozet": "2019'da gençlik ve çocuk tiyatroları için sahne kirası: Atatürk Kültür ve Sanat Merkezi Beylikdüzü Sahnesi hafta içi 1.345, hafta sonu 1.480; Gürpınar Aşık Veysel Sahnesi 538 ve 673; Erol Günaydın Sahnesi 121 ve 175 (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-beylikduzu:169d32db9b8b",
+   "ozet": "2019 bütçesi kabul edildi: gelir ve gider 481.181.000,00 TL olarak belirlendi; toplamlar 19 kabul, 11 ret oyuyla geçti (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:9b2a0d5e44b1",
+   "ozet": "Belediyenin 2019 hedeflerini gösteren performans programı 19 evet, 10 ret, 1 çekimser oyla kabul edildi; hedefler karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:a1dc4c7b6910",
+   "ozet": "2018 bütçesinde hizmet binası için ayrılan 13.500.000,00 TL'nin parklar ve bahçeler kalemine aktarılması önerildi; meclisin oylama sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:03a4357076f8",
+   "ozet": "2018 bütçesinde kadın ve aile hizmetlerinden 34.400,00 TL ile sağlık işlerinden 190.000,00 TL, toplam 224.400,00 TL gençlik ve spor hizmetlerine aktarıldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:970b9fe46215",
+   "ozet": "Yeni binalardan alınan çöp konteyneri bedeli değişti: 1-9 daireli binalar için 2.500,00 TL, 30-39 daire için 10.000,00 TL, 40 daire ve üzeri her bina için yeraltı konteyneri 30.000,00 TL (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:790eef04a1f1",
+   "ozet": "İnşaat ruhsatında alınan 2018 yol ve altyapı katılım ücretleri belirlendi: asfalt kaplama m² başına 143,37 TL, beton yol 111,67 TL, kilittaşı 168,51 TL.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-beylikduzu:d62419ea37f8",
+   "ozet": "Belediyenin 2017 harcama hesapları kabul edildi: 473.408.560,50 TL'lik gider bütçesinin 407.277.631,86 TL'si, yani % 86,03'ü harcandı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  }
+ ]
+}

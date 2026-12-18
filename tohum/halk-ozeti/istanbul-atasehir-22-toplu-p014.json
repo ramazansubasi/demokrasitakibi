@@ -1,0 +1,606 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-atasehir:6d8c623d3721",
+   "ozet": "Belediye araçlarının niteliğine ilişkin düzenleme kabul edildi; ayrıntılar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:97d52bb518cd",
+   "ozet": "Ayni sermaye artışı kabul edildi; ayrıntılar karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:9948778923a5",
+   "ozet": "2022 yılı ücret tarifesinde değişiklik yapıldı; fiyatlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:b321c3fd8d2b",
+   "ozet": "Belediye bir gündüz bakım evi açıp işletecek; adı \"Fidan Kalpler Gündüz Bakım Evi\" oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:dad478fc6f60",
+   "ozet": "Belediyenin kadın ve aile hizmetleri biriminin görev ve çalışma kurallarında değişiklik kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:dedd7b5bd903",
+   "ozet": "Belediyeye şartlı araç bağışı kabul edildi; aracın ve şartların ayrıntısı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:ecc57cd5bf28",
+   "ozet": "Belediye çalışanlarına aylık sabit fazla çalışma ücreti ödenmesi kabul edildi; tutar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:a5da23521a49",
+   "ozet": "Belediyenin boş memur kadrolarında değişiklik yapıldı; ayrıntılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:3ad6c115be34",
+   "ozet": "Bağımsız atık toplayıcılarının çalışma şartları ve sıfır atık uygulamalarının kuralları kabul edildi; ayrıntılar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:3f4eb836693f",
+   "ozet": "Belediye bütçesine ek ödenek verilmesi kabul edildi; tutar metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:58b08f8dc551",
+   "ozet": "Şartlı hibe yardımı kabul edildi; kime ve ne kadar verileceği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:f9a89d69fdb7",
+   "ozet": "Belediyenin Enerji Yönetim Birimi'nin nasıl çalışacağını belirleyen yönerge kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:228905d1036a",
+   "ozet": "Belediyeye şartlı taşınmaz bağışı kabul edildi; taşınmazın yeri ve şartlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:2d37f1084f02",
+   "ozet": "Necaattin İlme'nin mirasçılarıyla sulh ve ödeme protokolü yapması için Belediye Başkanına yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:4b5a0e5abdaa",
+   "ozet": "Hesapların niteliğine ilişkin düzenleme kabul edildi; ayrıntılar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:bd079bf0a888",
+   "ozet": "Daha önce alınan şartlı bağış kararında düzeltme yapıldı; düzeltmenin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:d2ff1410f68c",
+   "ozet": "Sokak ve caddelerde kazı izni ücretleri için fiyatlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:fc332efc5fbd",
+   "ozet": "Belediyenin fen işleri biriminin görev ve çalışma kurallarında değişiklik kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:fd2401079a0e",
+   "ozet": "Belediyenin İklim Değişikliği ve Sıfır Atık biriminin görev ve çalışma kuralları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:effefdcdb587",
+   "ozet": "Belediyenin boş memur kadrolarında daha önce yapılan değişiklik iptal edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:15cd246be160",
+   "ozet": "Belediyede yeni memur kadroları açıldı; kadroların sayısı ve unvanları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:d1a34f9d6d36",
+   "ozet": "Belediyenin 2021 yılı kesin hesabı ve taşınır mal kesin hesabı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:4a3a4dee81db",
+   "ozet": "Belediye Başkanının 2021 yılı faaliyet raporu 22 kabul, 11 ret oyuyla kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:8da51d0a16d8",
+   "ozet": "2022 yılı ücret tarifesine yeni kalemler eklendi; fiyatlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:e4e83d31c240",
+   "ozet": "Belediyeye şartlı taşınmaz bağışı kabul edildi; taşınmazın yeri ve bağışın şartları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:f3ba56f6975e",
+   "ozet": "Kazılarda bozulan yol ve kaldırımlar için alınan ücretler güncellendi; fiyatlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:783602783726",
+   "ozet": "Meclisin 10 çalışma komisyonu belirlendi ve her biri 5'er üyeden oluşacak; yeni Toplumsal Cinsiyet Eşitliği Komisyonu oy çokluğuyla kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:e06e7f057179",
+   "ozet": "Belediyenin yürütme kuruluna 1 yıllığına Oğuz Sarul, Şeref Uzun ve Ertuğrul Baysal 22'şer oyla seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:0ed16f3ea4fe",
+   "ozet": "Belediyenin sağlık işleri biriminin görev ve çalışma kurallarında değişiklik kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:dda9bedcca7c",
+   "ozet": "Meclisin 10 komisyonuna 1 yıllığına üyeler seçildi (Toplumsal Cinsiyet Eşitliği Komisyonu oy çokluğuyla): Sadık Semih Kayhan, Cemal Şerifoğlu, İsmail Tan, Haluk Sadıkoğlu, Şerafettin Bal, Birkan Birol Yıldız, Vedat Akyol, Arif Kuşcu, Fatih Kayacı, Bayram Varol, İnan Bektaş, Sevgi Uluğ, Selami İgrek, Mustafa Naim Yağcı, Salih Kızılhan, Cengiz Kayayurt, Kurtuluş Özaydın, Abubekir Bozkızıl, Esma Ersin, Erdal Kaya, Zekeriya Angi, İdris Taşkın, Ekrem Köse, Veli Arslan, Şerafettin Ay, Tuğba Dönmez, Erdem Konak ve Merve Çomoğlu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:3073fcde1495",
+   "ozet": "2022 yılında çalıştırılacak sözleşmeli personelin sayısı ve ücretleri belirlendi; rakamlar karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:6d3b6f36de72",
+   "ozet": "Belediye Başkanına, Ataşehir Eğitim Kültür ve Dayanışma Derneği ile ortak işler için protokol imzalama yetkisi verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:73ad8a7427b4",
+   "ozet": "Ayni sermaye artışı kabul edildi; ayrıntılar karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:adfd9bbc757c",
+   "ozet": "Belediyenin sosyal yardım işleri biriminin görev ve çalışma kurallarında değişiklik kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:b2d966aa0241",
+   "ozet": "Hesap niteliğine ilişkin düzenleme kabul edildi; ayrıntılar karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:f9fd9ae1fe6e",
+   "ozet": "Belediyeye şartlı taşınmaz bağışı kabul edildi; taşınmazın yeri ve şartlar metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:d953d7f5d491",
+   "ozet": "Belediyenin boş memur kadrolarında değişiklik yapıldı; ayrıntılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:332e996edf29",
+   "ozet": "Belediyenin strateji geliştirme biriminin görev ve çalışma kurallarında değişiklik kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:39aa4cc194e0",
+   "ozet": "Belediyeye yapılan şartlı bağış kabul edildi; neyin bağışlandığı ve şartlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:a36d6c0060e6",
+   "ozet": "Belediyenin GOSB (Gebze Organize Sanayi Bölgesi) Teknopark ile ortak faaliyetler yürütmesine dair protokol kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:ab4e0e7b8670",
+   "ozet": "Belediyenin Personel Limited Şirketi'nin olağan ve olağanüstü genel kurullarını yapabilmesi için yetkilendirme ve görevlendirme kabul edildi; görevlendirilenler metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:c153e9c5a8cd",
+   "ozet": "2022 yılı ücret tarifesi yeniden düzenlendi; fiyatlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:cdc5d9a5cb9d",
+   "ozet": "Belediye Başkanına, ilçenin Sürdürülebilir Enerji Eylem Planı'nı (SEEP) uygulama yetkisi verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:b3e62b2d6c22",
+   "ozet": "Belediyenin boş memur kadrolarında değişiklik yapıldı; ayrıntılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:285629009f1b",
+   "ozet": "Meclis üyelerinin toplantılar için alacağı huzur hakkı ücreti belirlendi; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:4ac7b2aef378",
+   "ozet": "2022 yılında çalıştırılacak sözleşmeli personelin sayısı ve ücretleri belirlendi; rakamlar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:67f5b0c205b1",
+   "ozet": "Belediye, günlük harcamaları için İller Bankası'ndan 40.000.000 TL kredi alacak; geri ödeme belediye gelirlerinden yapılacak ve Belediye Başkanına işlemler için yetki verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:67fd3d815d92",
+   "ozet": "Belediyeye şartlı taşınmaz bağışı kabul edildi; taşınmazın yeri ve şartlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:ba4c4cb99806",
+   "ozet": "Zabıta personelinin aylık sabit fazla mesai ücretleri belirlendi; tutarlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:d80d0afeadcf",
+   "ozet": "Belediyenin mali hizmetler biriminin görev ve çalışma kurallarında değişiklik kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:dd3da464732e",
+   "ozet": "Kazılarda bozulan yol ve kaldırımlar için alınan ücretler belirlendi; fiyatlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:ef68747437b7",
+   "ozet": "İstanbul Kalkınma Ajansı'nın (İSTKA) Çocuklar ve Gençler Mali Destek Programı'na sunulan \"İstanbul İnovatif Çevre Eğitim Merkezi\" projesini uygulamak için Belediye Başkanına yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:6a1e7a60a9a7",
+   "ozet": "Meclisin denetim kurulu 3 kişiden oluşacak; Birkan Birol Yıldız (19 oy), İlhami Yılmaz (19 oy) ve Fatih Kayacı (14 oy) seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:8a3fb3c96d04",
+   "ozet": "Belediyenin boş memur kadrolarında değişiklik yapıldı; ayrıntılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:a878b3f04686",
+   "ozet": "Meclisin 2022 yılı toplantı takvimi kabul edildi; toplantı günleri metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:2b61c136a17e",
+   "ozet": "Belediyenin plan ve proje biriminin görev ve çalışma kurallarında değişiklik kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:5830bd0dead9",
+   "ozet": "Belediyenin strateji geliştirme biriminin görev ve çalışma kurallarında değişiklik kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:5fff077c440b",
+   "ozet": "Belediye Başkanına, Gülten Dayıoğlu ile sulh ve ödeme protokolü yapma yetkisi verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:68db49d745c8",
+   "ozet": "Belediyenin dolu memur kadrolarında değişiklik yapıldı; ayrıntılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:7a45010dd7b7",
+   "ozet": "Belediyenin çevre koruma ve kontrol biriminin görev ve çalışma kurallarında değişiklik kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:86d8fec363ac",
+   "ozet": "Belediye, kardeş belediyesi Kahramanmaraş'ın Nurhak ilçesine pazar yeri ve binası yapacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:8f59de16e9da",
+   "ozet": "Belediye Başkanına, Cuma Nas ile sulh ve ödeme protokolü yapma yetkisi verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:eb53b5100ffe",
+   "ozet": "Belediyeye şartlı araç bağışı kabul edildi; aracın ve şartların ayrıntısı metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:238c08b9fade",
+   "ozet": "Belediye Başkanına altyapı tesisi protokolü yapma yetkisi verildi; protokolün tarafı ve yeri metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:d81401029cea",
+   "ozet": "İstanbul Anadolu Cumhuriyet Başsavcılığı'na belediye aracı verilecek ve aracın giderlerini belediye karşılayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:46b15f0696eb",
+   "ozet": "Belediyeye şartlı araç bağışı kabul edildi; aracın ve şartların ayrıntısı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:1b3d32c021a7",
+   "ozet": "Belediye Başkanına, Avrupa Yerel Yaşamda Kadın-Erkek Eşitliği Şartı'nı imzalama yetkisi verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:92ccb3cae9b1",
+   "ozet": "Belediye şirketi ATABEL'in sermayesinin artırılması kabul edildi; tutar metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:ceaf92f7f987",
+   "ozet": "Belediye şirketi ATAPER'in sermayesinin artırılması kabul edildi; tutar metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:3ed3492d64e7",
+   "ozet": "Belediye hizmetlerinin 2022 yılı ücretleri için fiyatlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:5e1881b63a24",
+   "ozet": "Fon payına ilişkin düzenleme kabul edildi; ayrıntılar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:2dc7b41d6a01",
+   "ozet": "Belediye kreşlerinin ücret tarifesi değiştirildi ve ekli listedeki KHK'lı personelin çocuklarına da kreş ücreti tarifesi uygulanacak; fiyatlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:89b3a447ee97",
+   "ozet": "2021 yılı ücret tarifesinde değişiklik yapıldı; fiyatlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:aac267ed730e",
+   "ozet": "Belediyenin çevre koruma ve kontrol biriminin görev ve çalışma kurallarında değişiklik kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:32c1ac8190fb",
+   "ozet": "Salgında faaliyeti duran ya da azalan işletmelerin belediyeden kiraladığı yerler için, durumlarına göre işlem yapma yetkisi Belediye Başkanına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:5beb169078e4",
+   "ozet": "Belediye Başkanına, Sur Asfalt A.Ş. ile sulh ve ödeme protokolü yapma yetkisi verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:5f97c09d4135",
+   "ozet": "2021 yılı ücret tarifesine binalar için \"Güçlendirme İzin Belgesi Ücreti\" eklendi; fiyatlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:95d331093c9e",
+   "ozet": "Belediyeye yapılan şartlı bağış kabul edildi; neyin bağışlandığı ve şartlar metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:e593b3ae792f",
+   "ozet": "Kastamonu'nun Araç ilçesiyle kardeş kent ilişkisi kuruldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:f75095f92659",
+   "ozet": "Şartlı hibe yardımı kabul edildi; kime ve ne kadar verileceği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:01c5b16f3bff",
+   "ozet": "2021 yılı ücret tarifesindeki \"İskan Ücreti\"nin adı \"Tetkik Ücreti\" olarak değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:03f1f7666c09",
+   "ozet": "Belediye arsaları üzerine kreş ve park yapılması bağışı kabul edildi; kreşe Saadet ve Hasan Gülbaran'ın adı verilecek ve Belediye Başkanına sözleşme imzalama yetkisi verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:4104bf986014",
+   "ozet": "Belediye bir gündüz bakım evi açıp işletecek; adı \"Bahri Behçet Yıldız Gündüz Bakım Evi\" oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:da6c41075644",
+   "ozet": "Belediyenin 33 ay süreyle araç kiralamak için ihaleye çıkması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:4c81710de580",
+   "ozet": "2021 yılı ücret tarifesinde değişiklik yapıldı; fiyatlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:7bb6aff7d520",
+   "ozet": "Belediyenin 2020 yılı kesin hesabı ve taşınır mal kesin hesabı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:a28941af580c",
+   "ozet": "Rize'nin Fındıklı ilçesiyle kardeş kent ilişkisi kuruldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:bb1a30b5f3da",
+   "ozet": "Bir belediye taşınmazının güncel piyasa değeri belirlenerek Yalvaç Grup İnşaat Gayrimenkul Turizm Otomotiv Medya Yayıncılık ve Reklam Hizmetleri San. ve Tic. A.Ş.'ye satışı kabul edildi; yeri ve bedeli metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:c1b42a5f1584",
+   "ozet": "Şartlı bağış kabul edildi ve bağışlanan yere \"Gönüllü Hizmet Vakfı Huriye Öğücü Tıp Merkezi\" adı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:06e43142d0e1",
+   "ozet": "2021 yılı ücret tarifesinde değişiklik yapıldı; fiyatlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:1efeb48425f3",
+   "ozet": "İlçe Milli Eğitim'in kullandığı 34 HF 9708 plakalı aracın haftada 40 litre yakıtını belediye karşılayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:42c251f4beca",
+   "ozet": "Belediye Başkanının 2020 yılı faaliyet raporu 22 kabul, 13 ret oyuyla kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:4507743ce9eb",
+   "ozet": "Salgında faaliyeti duran ve belediyeye kullanım bedeli ödeyen spor sahalarından, kapalı kaldıkları dönem için bu bedel alınmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:9741644cb19c",
+   "ozet": "Hesap niteliğine ilişkin düzenleme kabul edildi; ayrıntılar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:c608c87e0134",
+   "ozet": "Belediye Başkanına, Girişimcilik ve İnovasyon Merkezi İNOVATA'ya kabul edilecek girişimcilerle sözleşme imzalama yetkisi verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:f26ae1f0ecd7",
+   "ozet": "Lions Dernekleri Anadolu Yakası federasyonuyla imzalanacak Sürdürülebilir Etki Projesi protokolü kararı iptal edildi; bunun yerine ekli listedeki malzeme, araç ve donanımlar şartlı bağış olarak kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:06da6ff9b583",
+   "ozet": "Meclisin 10 komisyonuna 1 yıllığına üyeler seçildi (Toplumsal Cinsiyet Eşitliği Komisyonu oy çokluğuyla): Sadık Semih Kayhan, Cemal Şerifoğlu, Sabahattin Barış, Haluk Sadıkoğlu, Şerafettin Bal, Birkan Birol Yıldız, Ertuğrul Baysal, Arif Kuşcu, Fatih Kayacı, Bayram Varol, İnan Bektaş, Selami İgrek, Sevgi Uluğ, Mustafa Naim Yağcı, Salih Kızılhan, Şeref Uzun, Kurtuluş Özaydın, Abubekir Bozkızıl, Esma Ersin, Erdal Kaya, Zekeriya Angi, İdris Taşkın, Ekrem Köse, Veli Arslan, Şerafettin Ay, Tuğba Dönmez, Erdem Konak, Merve Çomoğlu ve İsmail Tan.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:071b8374ea73",
+   "ozet": "Meclisin 10 çalışma komisyonu belirlendi ve her biri 5'er üyeden oluşacak; Toplumsal Cinsiyet Eşitliği Komisyonu oy çokluğuyla kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:0cfebb88d3ec",
+   "ozet": "Meclis 1. başkan vekilliğine Kudret Arslan, 2. başkan vekilliğine Tuğba Dönmez 24'er oyla, ilk yerel seçimlere kadar görev yapmak üzere seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:705b3c66d515",
+   "ozet": "Meclis kâtip üyeliklerine asıl olarak Arif Kuşcu ve Ertuğrul Baysal, yedek olarak Selami İgrek ve Zekeriya Angi 24'er oyla, ilk yerel seçimlere kadar seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  }
+ ]
+}
