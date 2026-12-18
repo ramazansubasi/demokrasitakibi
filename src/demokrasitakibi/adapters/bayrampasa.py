@@ -29,6 +29,8 @@ SAYFA = f"{TABAN}/kurumsal/meclis-karar-ozetleri"
 SERVIS = f"{TABAN}/sunucu/genel/icerikler/"
 BASLIK = re.compile(r"(?m)^[ \t]*(?P<no>\d{1,3})[ \t]*NOLU[ \t]+KARAR[ \t]+ÖZET[İI][ \t]*:?", re.I)
 
+_HAZIR_JS = """u => fetch(u, {credentials: 'same-origin'})
+  .then(r => r.ok && (r.headers.get('content-type') || '').includes('json')).catch(() => false)"""
 _JSON_JS = "u => fetch(u, {credentials: 'same-origin'}).then(r => r.json())"
 _BELGE_JS = """async u => {
   const r = await fetch(u, {credentials: 'same-origin'});
@@ -46,10 +48,31 @@ class BayrampasaTarayici:
 
         self._o = TarayiciOturumu()
         self.sayfa = self._o.sayfa
-        self.sayfa.goto(adres, wait_until="networkidle", timeout=120_000)
+        try:
+            # "networkidle" bu sitede gelmeyebiliyor (17 Aralık 2026, Türkiye runner'ında 120 sn
+            # zaman aşımı). Sayfa açılınca kendi JSON servisinin yanıt vermesini bekle.
+            self.sayfa.goto(adres, wait_until="domcontentloaded", timeout=120_000)
+            self.sayfa.wait_for_function(_HAZIR_JS, arg=f"{SERVIS}meclis-karar-ozetleri",
+                                         timeout=120_000, polling=3_000)
+        except Exception as e:
+            baslik = ""
+            try:
+                baslik = self.sayfa.title()
+            except Exception:
+                pass
+            self._o.kapat()
+            raise RuntimeError(f"JSON servisi yanıt vermedi (sayfa başlığı: {baslik!r}); "
+                               "site otomatik tarayıcıyı doğrulama sayfasında tutuyor olabilir") from e
 
     def json(self, url: str) -> dict:
-        return self.sayfa.evaluate(_JSON_JS, url)
+        # Ardışık isteklerde servis ara sıra JSON yerine HTML sayfası döndürüyor: biraz bekleyip yeniden dene
+        for deneme in range(3):
+            try:
+                return self.sayfa.evaluate(_JSON_JS, url)
+            except Exception:
+                if deneme == 2:
+                    raise
+                self.sayfa.wait_for_timeout(10_000 * (deneme + 1))
 
     def indir(self, url: str) -> bytes:
         return base64.b64decode(self.sayfa.evaluate(_BELGE_JS, url))
