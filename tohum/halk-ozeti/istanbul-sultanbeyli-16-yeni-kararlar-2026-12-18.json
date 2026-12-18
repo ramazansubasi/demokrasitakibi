@@ -1,0 +1,379 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sultanbeyli:fc55a54ece37",
+   "ozet": "Mimar Sinan Mahallesi'ndeki 6515 ada ile 18-27 ada için irtifak hakkı kurulması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Mimar Sinan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:e8847184c3df",
+   "ozet": "Adil Mahallesi'ndeki 6161 ada 14 parselin bir kuruma kullanım için verilmesi kabul edildi; kime verildiği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Adil"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:c02f9810303b",
+   "ozet": "Belediyenin Battalgazi Mahallesi'ndeki 6465 ada 4 parseli satın alması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Battalgazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:595af7b6bba3",
+   "ozet": "Battalgazi Mahallesi'ndeki 4607 ada 8 parselin borca sayılarak devredilmesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Battalgazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:fe6d7dea7d11",
+   "ozet": "Bir konuda yetki verilmesi kabul edildi; yetkinin konusu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sultanbeyli:a8696cb0323f",
+   "ozet": "Belediye meclisinin 2027 yılı toplantı takvimi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:4a6bae267e57",
+   "ozet": "Belediyeden araç hibe edilmesi talebi kabul edildi; aracın ve kime verildiğinin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sultanbeyli:c668d466229c",
+   "ozet": "İstanbul Kalkınma Ajansı'nın Yaratıcı Ekonominin Güçlendirilmesi Programı'na başvuru için yetki verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:949ab7e7f38c",
+   "ozet": "Bütçede kalemler arasında para aktarılması kabul edildi; tutarlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:36b610bc82dd",
+   "ozet": "Belediyenin 2027 yılı ücret tarifesi belirlendi; fiyat listesi metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:ecdef34510cd",
+   "ozet": "Orhangazi Mahallesi'ndeki 8530 ada 5 parsel için irtifak hakkı kurulması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Orhangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:b518ea839988",
+   "ozet": "Abdurrahmangazi'deki 7889 ada 75 parsel için irtifak hakkı kurulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:451b5fee077a",
+   "ozet": "Necip Fazıl Mahallesi'ndeki 219 ada 12 parselle ilgili teklif kabul edildi; ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Necip Fazıl"
+    }
+   ],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sultanbeyli:43b17ba9e3e6",
+   "ozet": "Akşemsettin Mahallesi'ndeki 8591 ada 12 parsel için irtifak hakkı kurulması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Akşemsettin"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:33884d906b34",
+   "ozet": "Mimar Sinan Mahallesi'ndeki 8825 ada 16 parselde imar planı değişikliği kabul edildi; ne değiştiği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Mimar Sinan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:7582d0ba2ca6",
+   "ozet": "Boşalan komisyon üyeliklerine Hukuk Komisyonu için Melek Naz, Çevre, Sağlık ve Spor Komisyonu için Ferudun Ayırkan seçildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:b47fff70a701",
+   "ozet": "Belediyeye borçların yeniden yapılandırılmasıyla ilgili uygulama kuralları kabul edildi; ayrıntılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sultanbeyli:96ee68fd099c",
+   "ozet": "Fatih Mahallesi'ndeki 8319 ada 6 ve 18 parsellerin bir kuruma kullanım için verilmesi kabul edildi; kime verildiği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:5298720e49eb",
+   "ozet": "Mehmet Akif Mahallesi'ndeki 8227 ada 26 parsel için irtifak hakkı kurulması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Mehmet Akif"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:1e7b6b54081b",
+   "ozet": "Mehmet Akif Mahallesi'ndeki 8176 ada 28 parsel için irtifak hakkı kurulması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Mehmet Akif"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:0e0aa225274d",
+   "ozet": "Belediyenin 2027 yılı performans programı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:059d2d4c2d64",
+   "ozet": "Belediyenin 2027 bütçesi 30 kabul, 6 ret oyuyla kabul edildi (oy çokluğuyla); bütçe tutarı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:f79f050c43c5",
+   "ozet": "Belediyenin borçlanmasına izin verildi (oy çokluğuyla); tutarı ve kaynağı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:f31e7372fea9",
+   "ozet": "Sıfır Atık Hibe Programı'na başvuru için yetki verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:df8cd2a303da",
+   "ozet": "Belediyenin ikinci bir borçlanmasına izin verildi (oy çokluğuyla); tutarı ve kaynağı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:af3e16dfd601",
+   "ozet": "İlçedeki bakıma muhtaç kişilere sıcak yemek yardımı yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:abdd692a9c92",
+   "ozet": "Belediyeden iş makinesi hibe edilmesi kabul edildi; makinenin ve kime verildiğinin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sultanbeyli:9ef93c27c091",
+   "ozet": "Belediyenin bir başka borçlanmasına izin verildi (oy çokluğuyla); tutarı ve kaynağı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:540e30f5bb1c",
+   "ozet": "Belediye araçlarının süreli olarak bir kuruma kullandırılması kabul edildi (oy çokluğuyla); araç ve kurum metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sultanbeyli:2f26c90c6d61",
+   "ozet": "Bir kütüphaneye isim verilmesi kabul edildi; kütüphane ve verilen ad metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sultanbeyli:025744745c4f",
+   "ozet": "Bütçede kalemler arasında para aktarılması kabul edildi; tutarlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:a20c5df61405",
+   "ozet": "Hamidiye Mahallesi'ndeki 7935 ada 1 parselin imar hakkının başka bir yere aktarılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Hamidiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:3a08ba0f19d2",
+   "ozet": "Darül Eytam Vakfı ile işbirliği protokolü imzalanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:22875ca068ae",
+   "ozet": "Mecidiye Mahallesi'ndeki 7711 ada 1 parselin imar hakkının başka bir yere aktarılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Mecidiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:fd8cd6cade0e",
+   "ozet": "Mehmet Akif Mahallesi'ndeki 8180 ada 6 parsel için irtifak hakkı kurulması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Mehmet Akif"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:e967421a24db",
+   "ozet": "Belediyenin 2026 hizmet ücret tarifesi güncellendi; yeni fiyatlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:c86e6739f809",
+   "ozet": "Ahmet Yesevi Mahallesi'ndeki 8699 ada 2 parsel için irtifak hakkı kurulması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Ahmet Yesevi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:45cf0dd576b8",
+   "ozet": "Başarı, üstün hizmet ve topluma katkı için verilecek ödüllerin kuralları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:3fd8a36d3a5c",
+   "ozet": "Mecidiye Mahallesi'ndeki 109 ada 10 parsel için irtifak hakkı kurulması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Mecidiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:ee3362278667",
+   "ozet": "Büyükşehir Belediyesi'nin 2026'da ilçe belediyelerine yapacağı yardımın alınması kabul edildi; tutarı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:dbc1e598160d",
+   "ozet": "Belediyenin 2025 yılı kesin hesabı kabul edildi (oy çokluğuyla); tutarlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:d3bbd9fb646e",
+   "ozet": "Belediyede bazı memur kadrolarının kaldırılıp yerine yenilerinin açılması kabul edildi; kadrolar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:689e85743d9d",
+   "ozet": "Kat karşılığı inşaat ihalesi yapılması kabul edildi (oy çokluğuyla); arsa ve proje metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sultanbeyli:65aed5050eec",
+   "ozet": "Belediye müdürlüklerinin görev ve çalışma kuralları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:458059900951",
+   "ozet": "Belediyeye ait binek otomobilin bir kuruma kullandırılması kabul edildi (oy çokluğuyla); kurum metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sultanbeyli:d4cfc24d8507",
+   "ozet": "Mahalle muhtarlıklarına belediyece yardım yapılması kabul edildi; yardımın türü ve tutarı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:72098c67057e",
+   "ozet": "Belediyenin 7086 ada 7 parseli ihaleyle satın alması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sultanbeyli:2fa86a58ca2c",
+   "ozet": "Mimar Sinan Mahallesi'ndeki 274 ada 1 parselde uygulama imar planı değişikliği kabul edildi; ne değiştiği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Sultanbeyli",
+     "mahalle": "Mimar Sinan"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
