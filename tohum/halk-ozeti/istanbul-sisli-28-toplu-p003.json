@@ -1,0 +1,590 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-sisli:9fb79764d916",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 1005 ada 28 parseldeki taşınmazın Türkiye Yeşilay Cemiyeti'nin kullanımına verilmesi talebi hakkında karar alındı; sonucu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:0957999bd578",
+   "ozet": "Gülbahar Mahallesi'ndeki Sebzeciler Sokak'ın adının \"Kemal Şen Sokak\" olarak değiştirilmesinin İstanbul Büyükşehir Belediye Meclisi'ne önerilmesi hakkında karar alındı; sonucu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "Gülbahar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:58bc27c70183",
+   "ozet": "Belediyedeki boş memur kadrolarının derecelerinin değiştirilmesi hakkında karar alındı; ayrıntıları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:3b33837e98f0",
+   "ozet": "Kaptanpaşa Mahallesi Darülaceze Caddesi No:35/1A'daki taşınmazın Türkiye Yeşilay Cemiyeti'nin kullanımına verilmesi talebi hakkında karar alındı; sonucu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "Kaptanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:3d141b2c2147",
+   "ozet": "Mecidiyeköy'deki 9221 ada 2 parsel ile 2410 ada 248 ve 249 parsellerde üst hakkı kurulması hakkında karar alındı; ayrıntıları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:aac66b04cab6",
+   "ozet": "Merkez Mahallesi Sıracevizler Caddesi'ndeki Sıracevizler Parkı'nın adının \"Sıracevizler Engin Çağlar Parkı\" olarak değiştirilmesi hakkında karar alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Şişli",
+     "mahalle": "Merkez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:63d19bf1e141",
+   "ozet": "2026 yılı alt yapı ve yol katılma payı ücretlerinin yeniden düzenlenmesi hakkında karar alındı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:7be73ed232af",
+   "ozet": "Bir taşınmaz takası hakkında karar alındı; hangi taşınmazlar olduğu ve sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:a39744d153eb",
+   "ozet": "Belediyenin 2027 yılı bütçesi hakkında karar alındı; bütçe tutarları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:ad1a4c9f0497",
+   "ozet": "Vergi borcuna karşılık bir taşınmazın devredilmesi hakkında karar alındı; taşınmaz ve tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:c413a769d3a5",
+   "ozet": "Belediyenin 2027 yılı performans programı hakkında karar alındı; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:e5f785335ddc",
+   "ozet": "İstanbul Cumhuriyet Başsavcılığı'nın kullanımına verilen belediye aracının kullanım süresinin uzatılması hakkında karar alındı; süre metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:e716f40ab531",
+   "ozet": "Camilerin ve Yüksek Seçim Kurulu hizmet binasının bakım ve onarım işleri hakkında karar alındı; hangi camiler olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:01e4ae001caa",
+   "ozet": "Hacı Bektaş Veli Anadolu Kültür Vakfı'nın kullanımına verilen belediye aracının kullanım süresinin uzatılması hakkında karar alındı; süre metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:3369a6e557d7",
+   "ozet": "Kreş biriminin belediye teşkilatından çıkarılıp görevlerinin Sosyal Hizmetler birimine devredilmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:4d702555d24d",
+   "ozet": "Makine İkmal, Bakım ve Onarım biriminin belediye teşkilatından çıkarılıp görevlerinin Ulaşım Hizmetleri birimine devredilmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:54649e5303b0",
+   "ozet": "Belediyedeki boş kadroların unvan ve derecelerinin değiştirilmesi hakkında karar alındı; ayrıntıları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:646749819390",
+   "ozet": "Belediye şirketi Kentim Kent Hizmetleri A.Ş.'ye sermaye olarak mal devredilmesi hakkında karar alındı; devredilen mallar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:683df2dec818",
+   "ozet": "Belediyenin kültür, sanat etkinliklerinde uygulanacak bilet ücretleri hakkında karar alındı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:869d4fe00baf",
+   "ozet": "Muhtarlık İşleri biriminin belediye teşkilatından çıkarılıp görevlerinin Özel Kalem birimine devredilmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:92ff5e9b26ab",
+   "ozet": "İlçede ana arterler dışındaki cadde ve sokaklarda dış cephe reklamlarından alınacak ücretler hakkında karar alındı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:be08d79a6548",
+   "ozet": "Belediyedeki boş kadroların unvanlarının değiştirilmesi hakkında karar alındı; ayrıntıları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:e384929b53fe",
+   "ozet": "Belediyede 2 yeni avukat kadrosu açılması hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:5e14e2af9c2c",
+   "ozet": "Belediye kreşlerinin 2026-2027 eğitim yılında uygulayacağı ücretler hakkında karar alındı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:60ce79159ffa",
+   "ozet": "Şişli Kaymakamlığı ile okullara destek ve iş birliği protokolü imzalaması için Belediye Başkan Vekili'ne yetki verilmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:6c7efe7fbd58",
+   "ozet": "Hopa, Gölbaşı ve Hozat belediyelerinin kullanımına verilen belediye araçlarının kullanım sürelerinin uzatılması hakkında karar alındı; süre metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:d26e840fbd7d",
+   "ozet": "Belediyedeki boş kadroların sınıf, unvan ve derecelerinin değiştirilmesi hakkında karar alındı; ayrıntıları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:872886d650ab",
+   "ozet": "Bütçe kalemleri arasında ödenek aktarılması hakkında karar alındı; tutarlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:94ea246617a6",
+   "ozet": "Belediye ile Türkiye Yeşilay Cemiyeti Vakfı arasında iş birliği protokolü yapılması hakkında karar alındı; protokolün içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:99d79335420e",
+   "ozet": "Daday Belediyesi'nin kullanımına verilen belediye aracının kullanım süresinin 2 yıl uzatılması hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:9bb581d84743",
+   "ozet": "Belediyenin bütçe içi işletmesinin çalışma kurallarını belirleyen taslak hakkında karar alındı; kuralların içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:ebf6a5fc002f",
+   "ozet": "Antika Pazarı'nın işleyiş kuralları hakkında karar alındı; kuralların içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:f10449dc120e",
+   "ozet": "Antika Pazarı'nda 2026 yılında uygulanacak ücretler hakkında karar alındı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:0651f62de870",
+   "ozet": "Pergola, sundurma, ATM, çardak, GSM baz istasyonu ve konteyner gibi geçici yapılara ilişkin kurallar ve ücretlerin değiştirilmesi hakkında karar alındı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:21a478b9f06b",
+   "ozet": "Belediyedeki boş kadroların derece ve unvanlarının değiştirilmesi hakkında karar alındı; ayrıntıları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:5a24047bca90",
+   "ozet": "Belediye ile Şişli Yeditepe Engelliler Spor Kulübü arasında iş birliği protokolü yapılması hakkında karar alındı; protokolün içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:639f5f30173f",
+   "ozet": "Pazar yerlerinde tezgâh yeri ve işgal ücretlerinin ödeme tarihlerinin yeniden düzenlenmesi hakkında karar alındı; yeni tarihler metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:7b40acf4c262",
+   "ozet": "Aile Sağlığı Merkezi yapılması için Sağlık Bakanlığı'na yer verilmesi hakkında karar alındı; yerin neresi olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:c03402f59c8e",
+   "ozet": "Belediyenin ortağı olduğu İSBAK İstanbul Bilişim ve Akıllı Kent Teknolojileri A.Ş.'nin sermaye artışına katılması ve payına düşen tutarı ödemesi hakkında karar alındı; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:c6898de9d204",
+   "ozet": "Çevre temizliği işleri için Devlet Malzeme Ofisi'nden satın alma yapılması hakkında karar alındı; alınacaklar ve tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:dd131179599a",
+   "ozet": "Belediyedeki memurlar ve sözleşmeli personelle sosyal denge sözleşmesi imzalaması için Belediye Başkan Vekili'ne yetki verilmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:f14a80eab3da",
+   "ozet": "Belediye, Kentyol Kent Hizmetleri A.Ş. ve işe geri dönme davası açan bir işçi arasında davadan vazgeçme ve uzlaşma protokolü yapılması hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:f46eaf32cc1e",
+   "ozet": "Belediyenin Şile Eğitim ve Dinlenme Tesisleri'nde 2026 yılında uygulanacak ücretler hakkında karar alındı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:6231ac336886",
+   "ozet": "İlçedeki cadde ve sokaklar için asfalt alımına İstanbul Büyükşehir Belediyesi'nden KDV dahil 13.250.576 TL şartlı yardım istenmesi ve kabulü hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:7798dfbf3481",
+   "ozet": "Belediyenin 2025 yılı kesin hesabı hakkında karar alındı; gelir ve gider rakamları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:b00fa28b1407",
+   "ozet": "Şişli Kaymakamlığı ve İstanbul Valiliği ile sahipsiz hayvanların kısırlaştırılmasına mali destek protokolü imzalaması için Belediye Başkan Vekili'ne yetki verilmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:c3609941deb6",
+   "ozet": "Ekonomik ömrünü dolduran belediye araçlarının Mecidiyeköy Vergi Dairesi eliyle satılması hakkında karar alındı; araç sayısı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:de15f9f6444c",
+   "ozet": "Dolapdere ve Piyalepaşa bulvarları çevresinde \"S\" ve \"Y\" işaretli alanlarda yapılaşma kurallarını değiştiren plana yapılan itirazlar hakkında karar alındı; itirazların sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:03b56b170575",
+   "ozet": "Halka açık eğlence ve dinlenme yerlerinden alınan ücretlerin taksitle ödenebilmesi hakkında karar alındı; taksit sayısı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:0591636e4f10",
+   "ozet": "Belediyenin Mali Hizmetler biriminin görev ve çalışma kurallarının yenilenmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:4637f3961be8",
+   "ozet": "Pergola, sundurma, ATM, çardak, GSM baz istasyonu ve konteyner gibi geçici yapıların kontrol, denetim ve onay ücretleri hakkında karar alındı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:4bbffc623a53",
+   "ozet": "Belediyenin 2025 yılı faaliyet raporu hakkında karar alındı; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:4f85fa4dbdf8",
+   "ozet": "Pergola, sundurma, ATM, çardak, GSM baz istasyonu ve konteyner gibi geçici yapılara ilişkin kuralların değiştirilmesi hakkında karar alındı; değişiklikler metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:62e084be0ab0",
+   "ozet": "Belediyenin Gelirler biriminin görev ve çalışma kuralları hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:84d4c3f6b5f2",
+   "ozet": "Belediyenin Teftiş Kurulu biriminin görev ve çalışma kurallarının değiştirilmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:87cf3967ce9c",
+   "ozet": "Belediyedeki kadrolu işçiler için Genel-İş Sendikası ile yeni dönem toplu iş sözleşmesini imzalaması için Belediye Başkan Vekili'ne yetki verilmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:8ae25add66c8",
+   "ozet": "Belediyenin bütçe içi işletmesinin çalışma kuralları hakkında karar alındı; kuralların içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:d6b323c74073",
+   "ozet": "Bir taşınmazın Hazine'ye geri verilmesi talebi hakkında karar alındı; taşınmaz ve sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:00b2d2293544",
+   "ozet": "Şişli Merkez ve çevresindeki imar planının notlarında yapılan değişikliğe askı süresinde gelen itirazlar hakkında karar alındı; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:12af9be5d0f1",
+   "ozet": "Mali Hizmetler bütçesinden Gelirler bütçesine para aktarılması hakkında karar alındı; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:78a35a3042ed",
+   "ozet": "Derviş Eroğlu Kültür Merkezi'nde fotoğraf ve video çekimi ücretleri hakkında karar alındı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:83d6bd8a8746",
+   "ozet": "Belediyenin bütçe içi işletmesinin çalışma kuralları hakkında karar alındı; kuralların içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:a1e6ba1462f8",
+   "ozet": "Belediyenin Mali Hizmetler biriminin görev ve çalışma kurallarının yenilenmesi ile Gelirler biriminin görev ve çalışma kuralları hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:d9494084adf0",
+   "ozet": "Yapı kontrol hizmetlerinin 2026 yılı ücretlerinde düzenleme yapılması hakkında karar alındı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:3faf0eb67a6c",
+   "ozet": "Zabıta personeline ödenecek aylık sabit fazla mesai ücretinin belirlenmesi hakkında karar alındı; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:98e71cc170fe",
+   "ozet": "Belediyenin radyoloji ve görüntüleme biriminin ücretleri hakkında karar alındı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:9a7c93250a81",
+   "ozet": "Belediyenin Destek Hizmetleri biriminin görev ve çalışma kurallarının yeniden düzenlenmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:b4e19378aae6",
+   "ozet": "Belediyenin kokteyl menüsü ve organizasyon hizmeti ücretleri hakkında karar alındı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:bc77dee653aa",
+   "ozet": "Pergola, sundurma, ATM, çardak, GSM baz istasyonu ve konteyner gibi geçici yapılara ilişkin kuralların değiştirilmesi hakkında karar alındı; değişiklikler metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:e32ec2b77cb4",
+   "ozet": "Ulaşım Hizmetleri ve Destek Hizmetleri birimleri için bütçe içinde para aktarılması hakkında karar alındı; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:18d6bb427b34",
+   "ozet": "Belediyenin Afet İşleri biriminin adının \"Afet İşleri ve Risk Yönetimi\" olarak değiştirilmesi, 1. dereceli bir yönetici kadrosu açılması ve görev kurallarının yenilenmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:1ad5f3ca7b19",
+   "ozet": "Belediyedeki boş kadroların derece ve unvanlarının değiştirilmesi hakkında karar alındı; ayrıntıları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:2aca0f2e4da0",
+   "ozet": "Pazar yerlerinde 2026 yılında uygulanacak ücretler hakkında karar alındı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:3ae063d292f1",
+   "ozet": "Belediyenin Kültür ve Sosyal İşler biriminin adının \"Kültür, Sanat ve Sosyal İşler\" olarak değiştirilmesi, 1. dereceli bir yönetici kadrosu açılması ve görev kurallarının yenilenmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:6acb994ce10a",
+   "ozet": "Belediyedeki tam zamanlı sözleşmeli personelin net ücret tavanı ile ek ödeme oran ve tutarlarının belirlenmesi hakkında karar alındı; tutarlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:765326a7eb7b",
+   "ozet": "Belediyede Gelirler birimi kurulması, 1. dereceli bir yönetici kadrosu açılması ve görev kurallarının düzenlenmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:881d53c7b374",
+   "ozet": "Belediyenin Sosyal Demokrat Kamu İşverenleri Sendikası (SODEMSEN) üyeliğinin sona erdirilmesi ve buna ilişkin eski meclis kararının iptali hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:8c5c48cb1f5e",
+   "ozet": "Belediyenin Muhtarlık ve Toplumsal Katılım biriminin adının \"Muhtarlık İşleri\" olarak değiştirilmesi ve görev kurallarının yenilenmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:a07a1aaf13d3",
+   "ozet": "Ruhsat ve denetim ile sağlık hizmetlerinde 2026 yılında uygulanacak ücretler hakkında karar alındı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:b45f78f43d4c",
+   "ozet": "Belediyenin Sosyal Destek Hizmetleri biriminin adının \"Sosyal Hizmetler\" olarak değiştirilmesi, 1. dereceli bir yönetici kadrosu açılması ve görev kurallarının yenilenmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:b694ad1ce638",
+   "ozet": "Arsuz Belediyesi ile birlikte kurulan Şişli-Arsuz Psikososyal Destek Merkezi'nin devri için iş birliği protokolü yapılması hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:b9779b75c037",
+   "ozet": "Belediyenin sahibi ya da ortağı olduğu 6 taşınmazın satılması ve satış işlemleri için yetki verilmesi hakkında karar alındı; taşınmazların yeri metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:dcd12dadc942",
+   "ozet": "Kent Lokantaları ile Maçka Evlendirme Dairesi'ndeki fotoğraf ve video çekiminin 2026 ücretleri hakkında karar alındı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:e8185366b88d",
+   "ozet": "Belediyenin Teftiş Kurulu biriminin adının \"Rehberlik ve Teftiş Kurulu\" olarak değiştirilmesi, 1. dereceli bir yönetici kadrosu açılması ve görev kurallarının yenilenmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:ed89ca241808",
+   "ozet": "Belediyenin İşletme biriminin adının \"İşletme ve İştirakler\" olarak değiştirilmesi, 1. dereceli bir yönetici kadrosu açılması ve görev kurallarının yenilenmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:f533d73b8f61",
+   "ozet": "Belediyenin Kreş ve Gündüz Bakımevi biriminin adının \"Kreş\" olarak değiştirilmesi, 1. dereceli bir yönetici kadrosu açılması ve görev kurallarının yenilenmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:1d0da7ae038c",
+   "ozet": "Merkez Mahallesi'ndeki 10624 ada ve 10626 ada parselleri ile aradaki kadastro boşluğundan oluşan alanda imar planı değişikliği hakkında karar alındı; ayrıntıları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:775761f32c63",
+   "ozet": "Merkez ve çevresine ait genel imar planı notlarındaki değişikliğe askı süresinde yapılan itirazlar hakkında karar alındı; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-sisli:6d048c29871f",
+   "ozet": "Belediyenin borçlanma talebi hakkında karar alındı; tutar ve kaynak metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:ad88992e450a",
+   "ozet": "Belediyenin ulaşım hizmetleri biriminin görev ve çalışma kurallarının yeniden düzenlenmesi hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:ef7cc46b6db0",
+   "ozet": "Arsuz Belediyesi ile birlikte kurulan psikososyal destek merkezinin devri için iş birliği protokolü yapılması hakkında karar alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:9d9374a7cb40",
+   "ozet": "Meclisin 2023 ve 2024 yıllarında imarla ilgili aldığı iki eski kararın iptali hakkında karar alındı; iptal edilen kararların konusu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:01cf365f74b6",
+   "ozet": "Hibe alınması için belediye başkan vekiline yetki verilmesi hakkında karar alındı; hibenin kaynağı ve tutarı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-sisli:4bf52cb9905c",
+   "ozet": "İller Bankası'ndan hibe istenmesi için belediye başkan vekiline yetki verilmesi hakkında karar alındı; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  }
+ ]
+}

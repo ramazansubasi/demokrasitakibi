@@ -1,0 +1,606 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-bakirkoy:160ba4a15153",
+   "ozet": "Yardıma muhtaç ailelerin çocuklarına 2024-2025 eğitim yılında 8 ay boyunca aylık eğitim yardımı verilecek: ilkokul ve ortaokul öğrencilerine 900 TL, lise ve dengi okul öğrencilerine 1.250 TL. İlçede oturma şartı aranıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:5014a18ef716",
+   "ozet": "Riskli bulunup yıkılan binaların yerine yapılacak yeni binalarda, parselde karşılanamayan her 20 m²'lik araç park yeri için 245.000 TL otopark bedeli alınacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:6f0808305fab",
+   "ozet": "Belediyeye ait 20 noktada megalight reklam panosu yerlerinin 10 yıllığına kiraya verilmesi kabul edildi; Ataköy 2-5-6.Kısım, Yeşilyurt ve Yeşilköy'deki noktalar için protokol yapmaya Başkan Ayşegül Özdemir Ovalıoğlu yetkili (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:783c4f9c8f1c",
+   "ozet": "İlçede oturan ve ihtiyaç sahibi olduğu belirlenen emeklilere yılda bir kez 5.000 TL yardım yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:7fa66489628e",
+   "ozet": "Çocuk evlerinin aylık ücretleri Eylül 2024-Ocak 2025 için arttı: Bakırköylü çocuk 1.800 TL'den 2.250 TL'ye, ilçe dışı 3.000 TL'den 4.500 TL'ye, belediye personeli çocuğu 1.312,50 TL'ye, kahvaltı ve yemek 2.000 TL'ye çıktı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:afd17a3f4476",
+   "ozet": "Bakırköy Merkez'de demiryolunun kuzeyi ve güneyi için hazırlanan 1/1000 ölçekli yeni imar planı, plan notlarında bazı eklemelerle kabul edildi; bölgede nerede ne yapılabileceği bu plana göre belirlenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:c9409a19a813",
+   "ozet": "Belediye birimlerine bilgisayar alımı için büro makine ve teçhizat bütçesindeki para Bilgi İşlem birimine aktarıldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:3bd00665e34c",
+   "ozet": "Belediyedeki fazla olan 1 memur kadrosu kaldırıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:4446a4462e3c",
+   "ozet": "İstanbul Büyükşehir Belediyesi ile kardeş şehir ilişkisi kuruldu; Belediye Başkanı protokolü imzalamaya yetkili.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:4bfb150b7540",
+   "ozet": "Giresun'un Bulancak Belediyesi ile kardeş kent ilişkisi kuruldu; Belediye Başkanı protokolü imzalamaya yetkili.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:6c9dd0b8162b",
+   "ozet": "Belediyede yeni bir birim olarak Koordinasyon İşleri Müdürlüğü kuruldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:721923020b90",
+   "ozet": "Belediyenin boş memur kadrolarında ekteki listeye göre değişiklik yapıldı; ayrıntılar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:9ba1eebe2f37",
+   "ozet": "İstanbul Gelişim Üniversitesi ile ilçede yeni doğum yapan kadınlara \"Anne Destek Paketi\" dağıtılacak; ortak proje protokolünü imzalamaya Belediye Başkanı yetkili.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:9e530ab01f91",
+   "ozet": "Belediyede yeni bir birim olarak İklim Değişikliği ve Sıfır Atık Müdürlüğü kuruldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:a57848060c22",
+   "ozet": "Belediyede 1 Teknisyen Yardımcısı kadrosu kaldırılıp yerine 1 Çözümleyici kadrosu açıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:b7e298034e44",
+   "ozet": "Eğitim Yardımı Komisyonu'na Mehmet Cahit Ataş, Temel Polat, Nesrin Sümeyye Özbay ve Efe Kanat seçildi. Öğrencilere verilecek aylık yardım miktarı için henüz karar verilmedi, konu bütçe komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:ec40921b3986",
+   "ozet": "Belediye şirketi Bakırköy Yapı İnşaat Ulaşım Sağlık Hizmetleri A.Ş.'nin 42.810.372,51 TL vergi borcunu taksitlendirebilmesi için teminat göstermeye Başkan Ayşegül Özdemir Ovalıoğlu ve Başkan Yardımcısı Arda Karadağ ayrı ayrı yetkili.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:00cf6138802c",
+   "ozet": "Özel Türkan Saylan Yükseköğretim Kız Öğrenci Yurdu'nun 2024-2025 aylık ücreti, kahvaltı ve barınma dahil 2.400 TL oldu; belediye aşevi kurulursa akşam yemeği de ücrete dahil edilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:2fcd1bff60bc",
+   "ozet": "İstanbul Büyükşehir Belediyesi'nin karşılıksız yardım olarak vereceği 9.012.043,61 TL değerindeki asfalt ve beton malzemenin alınıp kullanılmasına izin verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:692b61b19220",
+   "ozet": "Belediye, Sosyal Demokrat Kamu İşverenleri Sendikası'na üye oldu; sendika, belediye işçilerinin toplu iş sözleşmesi görüşmelerinde belediyeyi temsil edecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:8afa1e65bf9a",
+   "ozet": "İmar ve Şehircilik biriminin görev ve çalışma kuralları yenilendi; kentsel dönüşüm işleri artık ayrı bir Kentsel Dönüşüm Müdürlüğü tarafından yürütülecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:7a0da7b60274",
+   "ozet": "Çöp toplama, yol süpürme ve pazar yeri yıkama gibi temizlik işleri için iş makinesi ve araç kiralama işi 01/10/2024-30/09/2027 arası 36 aylığına ihaleye çıkarılacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:0410a349acad",
+   "ozet": "Belediye Başkanı'na memurlar adına Tüm Bel-Sen sendikasıyla toplu sözleşme imzalama yetkisi verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:0f416eeb868b",
+   "ozet": "Belediyede 4 yeni birim kuruldu: Bilgi İşlem Müdürlüğü, Basın Yayın ve Halkla İlişkiler Müdürlüğü, Kentsel Dönüşüm Müdürlüğü ve Kültür İşleri Müdürlüğü.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:259f58f9d56b",
+   "ozet": "Spor İşleri Müdürlüğü'nün adı Gençlik ve Spor Hizmetleri Müdürlüğü olarak değiştirildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:2a302fc54afa",
+   "ozet": "Belediyedeki boş memur kadrolarının derecelerinde değişiklik yapıldı; ayrıntılar karar ekindeki listede, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:cda9b0bceb07",
+   "ozet": "Belediyedeki dolu memur kadrolarının derecelerinde değişiklik yapıldı; ayrıntılar karar ekindeki listede, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:d713828888ee",
+   "ozet": "Belediyede yeni bir birim olarak Afet İşleri Müdürlüğü kuruldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:47a87e2c9c28",
+   "ozet": "Ulaşım Hizmetleri Şefliği'nin 2024 bütçesi, şefliğin bağlandığı yeni birim olan Destek Hizmetleri'ne, Temizlik İşleri'nden aktarıldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:79e48897ba43",
+   "ozet": "Belediyenin 2023 yılı harcama ve gelir hesabının sonuçları onaylandı; 2023 gider bütçesi ek bütçeyle birlikte 1.220.163.000 TL idi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:c809983fb822",
+   "ozet": "Belediyenin 2023 yılı demirbaş ve malzeme hesabı onaylandı; kayıtlı malların toplam değeri 83.868.932,23 TL (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:e0d0073a5649",
+   "ozet": "2024 bütçesine 450.000.000 TL ek harcama yetkisi eklendi; kaynak, İstanbul Dünya Ticaret Merkezi A.Ş. hisselerinden beklenen 150.000.000 TL ile devletten gelecek 300.000.000 TL ek vergi payı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:2544ccc8a7c8",
+   "ozet": "Başkan Yardımcısı olarak görevlendirilen meclis üyesi Uğur Dündar'a, Belediye Başkanı'nın ödeneğinin üçte ikisi üzerinden maaş ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:5f89a762a048",
+   "ozet": "Başkan Yardımcısı olarak görevlendirilen meclis üyesi Cemalettin Özdemir'e, Belediye Başkanı'nın ödeneğinin üçte ikisi üzerinden maaş ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:63cd08ff7894",
+   "ozet": "Başkan Yardımcısı olarak görevlendirilen meclis üyesi Ali Rıza Akyüz'e, Belediye Başkanı'nın ödeneğinin üçte ikisi üzerinden maaş ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:8adc62f0c416",
+   "ozet": "Belediye şirketi Bakırköy Yapı İnşaat Ulaşım Sağlık Hizmetleri A.Ş.'nin genel kurullarında belediyeyi temsil etmeye ve yönetim kurulunu seçmeye, bir sonraki yerel seçime kadar Başkan Ayşegül Özdemir Ovalıoğlu ya da belirleyeceği kişi yetkili (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:9671d70307d7",
+   "ozet": "Belediye meclisi 2024'ün geri kalanında her ayın ilk haftası 3 yerine 2 gün toplanacak; Ağustos ayı yine tatil (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:bb3c7421b060",
+   "ozet": "Belediye şirketi Bakırköy Personel Hizmetleri Ltd. Şti.'nin genel kurullarında belediyeyi temsil etmeye ve yönetim kurulunu seçmeye, bir sonraki yerel seçime kadar Başkan Ayşegül Özdemir Ovalıoğlu ya da belirleyeceği kişi yetkili (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:174bcf2dbece",
+   "ozet": "Meclis üyesi Margarit Dikme, 2 yıllığına meclis ikinci başkanvekili seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:290436a8eb21",
+   "ozet": "Belediye yönetim kurulu üyeliklerine 1 yıllığına Mustafa Fazlıoğlu, Jale Bakistanlı ve Meltem Bekaroğlu seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:2b5d97735cd1",
+   "ozet": "Meclis üyesi Çiğdem Kırıkoğlu, 2 yıllığına meclis birinci başkanvekili seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:545956a977e2",
+   "ozet": "Meclis divan kâtipliğine 2 yıllığına asil olarak Fatma Selen Kocaoğlu ve Efe Kanat, yedek olarak Gani Açıkel ve Nesrin Sümeyye Özbay seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:94e5e6c8f6e0",
+   "ozet": "Belediye Marmara Belediyeler Birliği'ne üye oldu; birlikte Başkan Ayşegül Özdemir Ovalıoğlu, asil üye olarak Cemalettin Özdemir, yedek üye olarak Pınar Ünsal görev yapacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:ba43d629bf50",
+   "ozet": "İhtiyaç sahibi ailelere yapılacak yardımlara karar veren Sosyal Yardım ve Sosyal Hizmet Komisyonu'na Pınar Ünsal, Meltem Bekaroğlu, Margarit Dikme ve Kenan Şahin seçildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:d8d3b449d3db",
+   "ozet": "Belediyenin 2023 yılında yaptığı işleri anlatan faaliyet raporu kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:fc72e9692bdb",
+   "ozet": "Meclisin 1 yıllık ihtisas komisyonlarına üyeler seçildi; ör. İmar ve Bayındırlık'a Çağhan Bulut, Caner Kılıç, Mustafa Fazlıoğlu, Uğur Dündar ve Özgür Polat; Plan ve Bütçe'ye Uygar Elitoğ, Mahmut Koray Biber, Meltem Dikmen Uncular, Temel Polat ve Özgür Polat (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:5ef12c849f1e",
+   "ozet": "Florya ve Yeşilköy'de konut ve ticaret alanlarında, riskli bulunup yıkılarak yeniden yapılan binalara planda izin verilen kat sayısına 1 kat ek yapma hakkı tanındı; ek kat alan binada çatı arası yapılamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:cd4f9c0171f6",
+   "ozet": "Ahmet Hadi Gazioğlu'nun, Yeşilköy imar planına eski yapı haklarını korumak için eklenen kurallara yaptığı itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:5adb248b0a5e",
+   "ozet": "Belediyedeki boş memur kadrolarının derecelerinde değişiklik yapıldı; ayrıntılar karar ekindeki listede, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:c37976ac6a3c",
+   "ozet": "Belediyedeki dolu memur kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki listede, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:8092051b1389",
+   "ozet": "Belediyedeki dolu memur kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki listede, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:ea13d9473aab",
+   "ozet": "Çocuk evlerinin 2024 aylık ücretleri arttı: belediye ve kamu personeli çocuğu 700 TL'den 1.050 TL'ye, Bakırköylü çocuk 1.200 TL'den 1.800 TL'ye, ilçe dışı 2.000 TL'den 3.000 TL'ye, kahvaltı ve yemek 880 TL'den 1.320 TL'ye çıktı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:ee8a475be017",
+   "ozet": "Belediye Misafirhanesi'nin 2024-2025 aylık barınma ücreti 1.260 TL'den 2.010 TL'ye çıktı; öncelik konuk öğrencilerde.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:8388e5e13bbc",
+   "ozet": "İstiklal Caddesi saldırısında hayatını kaybeden ilçe sakinlerinin adlarını park ve sokaklara verme teklifi şimdilik onaylanmadı; resmi şehitlik belgeleri gelince yeniden ele alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:12e4db3e412d",
+   "ozet": "Belediyedeki boş memur kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki listede, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:48fe155307ef",
+   "ozet": "Zabıta personeline 2024'te ödenecek aylık sabit fazla mesai ücreti, devlet bütçesinde izin verilen en yüksek tutar üzerinden ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:d13d778c7ba2",
+   "ozet": "2024 bütçesine 562.000.000 TL ek harcama yetkisi eklendi; kaynak 292 ada 231 ve 232 parsellerdeki taşınmaz ile yeni hizmet binası C Blok'un satışı ve İstanbul Dünya Ticaret Merkezi A.Ş. hisselerinin satışı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:4f5222b0b181",
+   "ozet": "Başkan Yardımcısı olarak görevlendirilen meclis üyesi Özden Yerlikaya'ya, Belediye Başkanı'nın ödeneğinin üçte ikisi üzerinden maaş ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:5c6488164e4e",
+   "ozet": "Belediyenin bir önceki yıl gelir ve giderlerini inceleyecek Denetim Komisyonu'na Tarkan Ellergezen, Mahir Çelik, Haluk Halilağaoğlu, Recep Sevinç ve Servet Toraman seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:e5ca053e23d3",
+   "ozet": "Belediyede 1 Ayniyat Saymanı kadrosunun derecesi 1'den 4'e değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:0f3233d09d03",
+   "ozet": "Reklam, tabela ve çekim gibi belediye hizmetlerinin 2024 ücretleri arttı; ör. ışıklı reklam totemi yıllık m² başına 2.072 TL'den 3.283 TL'ye, tanıtım standı günlük m² başına 350 TL'den 555 TL'ye çıktı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:1a094b3269df",
+   "ozet": "Belediyedeki dolu memur kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki listede, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:298b64ddac8c",
+   "ozet": "İlçedeki her muhtarlığın elektrik, su, doğalgaz, telefon, internet, kırtasiye ve kira gibi giderleri için 2024'te aylık 5.000 TL'ye kadar belediye bütçesinden ödeme yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:2dd3108d68f7",
+   "ozet": "Spor tesislerinin 2024 ücretleri arttı; ör. ilçe dışından gelenler için ayda 4 seans havuz 190 TL'den 285 TL'ye çıktı. Şehit ve gazi yakınlarıyla birlikte engelliler ve yakınları da Atatürk Spor ve Yaşam Köyü kurslarından ücretsiz yararlanacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:314ea7ad502a",
+   "ozet": "Belediyedeki boş memur kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki listede, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:327c0bab3446",
+   "ozet": "İnşaat ve kazı işlerinde yol ve kaldırımı bozanlardan alınacak onarım ücretleri 2024 için arttı; ör. yol asfalt kaplaması m² başına 578 TL'den 919 TL'ye çıktı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:355e8b0a7307",
+   "ozet": "Yunus Emre Kültür Merkezi, Leyla Gencer Opera ve Sanat Merkezi, İspirtohane Kültür Merkezi, Altan Erbulak Sahnesi ve Tarık Akan Konferans Salonu'nun 2024 kira ücretleri belirlendi; engelli dernekleri ve engelli bireylerden salon ücreti alınmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:4f4e92b54217",
+   "ozet": "Belediyedeki boş memur kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki listede, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:526f2627935b",
+   "ozet": "Meclis üyelerine 2024'te meclis ve ihtisas komisyonu toplantılarına katıldıkları her gün için, Belediye Başkanı'nın aylık brüt ödeneğinin günlük tutarının üçte biri kadar ödeme yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:5eff51107280",
+   "ozet": "İmar planı ve imarla ilgili belediye hizmetlerinin 2024 ücretleri, 2023 ücretlerine göre her kalemde %62 artırıldı; küsuratlı tutarlar 100 ve katlarına yukarı yuvarlanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:6e7981a961cd",
+   "ozet": "İspirtohane Kültür Merkezi'ndeki çok amaçlı salona, belediyenin eski tiyatro müdürü Nilgün Güloğlu Ceyhan'ın adı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:86c2441f96ff",
+   "ozet": "Yunus Emre Kültür Merkezi'ndeki nikâh salonu 2024'te ücretli: ilçede oturan çiftlere hafta içi 600 TL, hafta sonu 1.000 TL; ilçe dışından gelenlere 2.000 TL ve 3.000 TL. Büroda törensiz nikâh ücretsiz; engelli, şehit yakını ve gazilere %75 indirim (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:8ed961568ade",
+   "ozet": "Park ve bahçe işleri için 2024 bütçesine kimyevi madde, kauçuk ve plastik ürün alımı kalemi eklendi; para bütçedeki başka bir kalemden aktarılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:8f62ea6c9923",
+   "ozet": "Vatandaşların isteğiyle yapılan park ve bahçe hizmetlerinin 2024 fiyatları belirlendi; fiyat listesi karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:ba062c616014",
+   "ozet": "Riskli bulunup yıkılan binaların yerine yapılan yeni binalarda, otopark bedelinin oturma izni aşamasında ödenmesi gereken %75'lik kısmı, belediye otopark yeri sağlayana kadar ertelenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:c9830015fb14",
+   "ozet": "Belediyenin vergi, harç ve kamu hizmetleri için kullanılan, haczedilemeyecek banka hesapları ile haczedilebilecek hesaplarının listesi güncellendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:cf76b64fc0b8",
+   "ozet": "İşyeri ruhsatı ve denetimiyle ilgili 2024 ücretleri belirlendi; ör. umuma açık eğlence yerlerinde 0-100 m² arası 709 TL, 201 m² üzeri ile içkili restoran, bar ve pavyonlarda 2.127 TL (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:ec8a90f24e79",
+   "ozet": "Divan kâtiplerinden yalnız biri toplantıya geldiği için, o günkü meclis toplantısında kâtiplik yapmak üzere meclis üyesi Arzu Gezent seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:d359659efb30",
+   "ozet": "2024'teki meclis toplantıları, tutanak ve kararların yazılmasında kullanılmak üzere sesli ve görüntülü olarak kayda alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:e5503546f9b0",
+   "ozet": "Belediye Başkanı'na, memurlar adına Tüm Bel-Sen ile 01/01/2024-31/12/2025 dönemini kapsayan toplu sözleşmeyi imzalama yetkisi verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:0f96acdf33e4",
+   "ozet": "Bakırköy İlçe Milli Eğitim Müdürlüğü ve Bakırköy Kent Konseyi ile iş birliği protokolü imzalanması için Belediye Başkanı'na yetki verilmesi onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:252135366b3e",
+   "ozet": "Vergi ve diğer gelirlerin beklenenden fazla gelmesiyle oluşan 150.000.000 TL, 2023 bütçesine personel giderleri için ek harcama yetkisi olarak eklendi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:428b8969502d",
+   "ozet": "Belediye meclisinin 2024 toplantı takvimi belirlendi: meclis her ay 3 gün toplanacak (ör. 08-10-12 Ocak 2024), Ağustos ayı tatil; seçim sonrası ilk toplantı 31 Mart 2024 seçim sonuçlarına göre yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:8fcc4969d2b2",
+   "ozet": "Belediyenin 2024 yılı hedeflerini ve yapılacak işleri gösteren performans programı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:e4382049045c",
+   "ozet": "Belediyenin 2024 bütçesi gelir ve gider olarak 1.080.000.000 TL kabul edildi; 2025 için gider bütçesi 1.188.000.000 TL öngörüldü (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:0d2adf501a3f",
+   "ozet": "İhtiyaç sahibi vatandaşlara verilen sıcak yemek hizmeti, 31.03.2024 seçimini izleyen altıncı ayın sonu olan 30.09.2024'e kadar ihaleyle dışarıdan alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:25f91d2d7359",
+   "ozet": "Ataköy imar planında bina yüksekliği belirsiz bırakılan okul, park gibi kamu alanlarına kat sınırı getirildi; ör. 1094 ada 1 parselde en çok 5 kat, 1096 ada 1 parselde en çok 1 kat (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:51d7d9563272",
+   "ozet": "Özel Türkan Saylan Yükseköğretim Kız Öğrenci Yurdu'nun 2023-2024 aylık ücreti, kahvaltı ve akşam yemeği dahil 1.000 TL'den 1.780 TL'ye çıktı; depremzede ve engelli öğrenciler ücretsiz kalacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:47428c46f249",
+   "ozet": "Belediyenin ev onarımından çıkan molozu toplama ücreti çuval başına 13 TL'den 23 TL'ye çıktı; müteahhit ve inşaat firmalarının molozu ve hafriyatı alınmayacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:491048ed24c8",
+   "ozet": "Belediyenin Sultangazi'deki 1905 ada 2 parselde, Nurettin Uzun İlk ve Ortaokulu'nun bulunduğu 8.331 m²'lik payı, belediye ve şirketlerinin vergi ve sosyal güvenlik borçlarına karşılık Hazine'ye verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:8b526ca284ae",
+   "ozet": "İcra dairelerinin satış ilanlarının belediye ilan panosunda yayımlanması için 2023 ücreti belirlendi; ücret resmi ilan tarifesini geçmeyecek, fiyat listesi karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:9cc00b12c055",
+   "ozet": "Florya imar planında bina yüksekliği belirsiz kamu alanlarına kat sınırı getirildi: 949 ada 99 parseldeki okul alanı ile 278 ada 97, 45, 155 parsellerdeki laboratuvar alanı en çok 4 kat, 292 ada 228 parseldeki yaşlı bakımevi en çok 3 kat (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:a35e78b38abd",
+   "ozet": "Yardıma muhtaç ailelerin çocuklarına 2023-2024 eğitim yılında 8 ay boyunca aylık eğitim yardımı verilecek: ilkokul ve ortaokula 450 TL, liseye 500 TL. Eğitim Yardımı Komisyonu'na Nebahat Civan, Arzu Gezent, Nagihan Tetik, Nesrin Serindağ ve Suat Karaçorlu seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:d3f8c528e42b",
+   "ozet": "Zabıta biriminin görev ve çalışma kuralları ile örgüt şeması yenilendi; çevre ve iklim değişikliği işleri artık Temizlik İşleri birimine bağlı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:4adb3c84f6e8",
+   "ozet": "Başkan Yardımcısı olarak görevlendirilen meclis üyesi Jale Bakistanlı'ya, Belediye Başkanı'nın ödeneğinin üçte ikisi üzerinden maaş ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:49c50aa6c511",
+   "ozet": "Özel Türkan Saylan Yükseköğretim Kız Öğrenci Yurdu'nun 2023-2024 aylık ücreti, kahvaltı dahil 1.000 TL'den 1.800 TL'ye çıktı; depremzede ve şehit çocuklarından ücret alınmayacak, gazi çocuklarına %50 indirim (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-bakirkoy:7af1fe10aaf7",
+   "ozet": "İstanbul Büyükşehir Belediyesi'nin karşılıksız yardım olarak vereceği 6.454.021,87 TL değerindeki asfaltın alınıp kullanılmasına izin verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:7cb518dc5926",
+   "ozet": "Belediyedeki dolu memur kadrolarının derecelerinde değişiklik yapıldı; ayrıntılar karar ekindeki listede, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:82ec38fdb301",
+   "ozet": "Zabıtaya bağlı Çevre Yönetimi ve İklim Şefliği, Temizlik İşleri Müdürlüğü'ne bağlandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-bakirkoy:9f12e88e9fb9",
+   "ozet": "Depremden sonra Hatay Samandağ'da Samandağ Devlet Hastanesi yanında kurulan belediye aşevi, revir ve kreş tesisleri, protokolle Samandağ Belediyesi'ne devredilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
