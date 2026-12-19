@@ -1,0 +1,819 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-atasehir:847152ebcfdc",
+   "ozet": "Ümraniye'deki Çakmak, Ihlamurkuyu, Yukarı Dudullu ve Yeni Çamlıca mahallelerinin havza dışında kalan kısmının uygulama imar planındaki değişiklik kabul edildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:1d9baea8dc61",
+   "ozet": "Kayışdağı ve İnönü mahallelerinin uygulama imar planı kabul edildi; planın içeriği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Kayışdağı"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:29e314a99ece",
+   "ozet": "Kayışdağı ve İnönü mahallelerinin 1/1000 ölçekli uygulama imar planı kabul edildi; planın içeriği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Kayışdağı"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:6eecb46bf8b6",
+   "ozet": "Esatpaşa Mahallesi Bahçearası Sokak No:21'deki taşınmaz için imar planına yapılan itiraz hakkındaki görüş kabul edildi; itirazın sonucu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Esatpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:8daee6497131",
+   "ozet": "Esatpaşa Mahallesi'nde 2541 ada 2 parselin 687,65 m²'lik kısmı, kreş yapılması için İstanbul Büyükşehir Belediyesi'ne 10 yıllığına bedelsiz kullanıma verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Esatpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:868f0282eb37",
+   "ozet": "Fetih Mahallesi Kayısı Sokak No: 2'deki belediye binasının bir kısmı, 3 yıllığına aylık 300,00 TL'ye PTT tahsilat gişesi olarak kullanıma verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Fetih"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:64f797ffa8ae",
+   "ozet": "İçerenköy Mahallesi'nin 1/1000 ölçekli II. Etap uygulama imar planı kabul edildi; planın içeriği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "İçerenköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:3d605e696dc8",
+   "ozet": "İçerenköy Mahallesi 1299 ada 15 parselde yapılacak kütüphane için 4.800.000,00 TL bağış kabul edildi; kütüphanenin adı “Gönüllü Hizmet Vakfı Atatürk Kütüphanesi”, meydanın “İnal Aydınoğlu Meydanı”, parkın “İnal Aydınoğlu Okuma Parkı” olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "İçerenköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:2e5b1d67a2d7",
+   "ozet": "Barbaros Mahallesi'ndeki 2529 ada 3 ve 1186 ada 30 parsel ile Yenisahra Mahallesi'ndeki 2464 ada 7 parsel, imar hakkı aktarımında kullanılmak üzere şartlı bağışla belediyeye bedelsiz devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Yenisahra"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:5123b6cd3f1d",
+   "ozet": "Yenisahra Mahallesi ve çevresinin 1/1000 ölçekli birinci etap uygulama imar planındaki değişiklik kabul edildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Yenisahra"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:0d365ccb18c9",
+   "ozet": "Yenisahra Mahallesi 2567 ada 2 parseldeki 258,60 m²'lik belediye arsasının ihaleyle satılmasına izin verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Yenisahra"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:eb753b6daf67",
+   "ozet": "İçerenköy'de 1299 ada 15 parseldeki kütüphaneye verilen 4.800.000,00 TL bağış betonarme ve cam cephe işlerinde kullanılacak; kütüphane “Gönüllü Hizmet Vakfı Atatürk Kütüphanesi” adını, meydan ve park İnal Aydınoğlu adını alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "İçerenköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:eafee9661b81",
+   "ozet": "İçerenköy Mahallesi Karslı Ahmet Caddesi'ndeki belediye arsasına yapılacak kültür merkezi bağışı, Mustafa Naim Yağcı'nın teklifi ve İlhami Yılmaz'ın önerisiyle bağışçının üç dileği çıkarılarak kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "İçerenköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:2ad89a8ab6c4",
+   "ozet": "Örnek Mahallesi 1419 ada 4 parselin başka bir taşınmazla takas edilmesine izin verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Örnek"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:6ba6d72f406e",
+   "ozet": "Örnek Mahallesi 2268 ada 1 parselin özel sağlık alanına alınabilmesi için İstanbul İl Sağlık ile protokol imzalamaya Başkan yetkili kılındı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Örnek"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:0e27a64e8115",
+   "ozet": "Örnek Mahallesi 2268 ada 1 parselin satılmasına izin verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Örnek"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:2f2439b9a4cf",
+   "ozet": "Barbaros Mahallesi 2664 ada 27 parseldeki 237,19 m²'lik taşınmaz, belirlenen tahmini bedel üzerinden Esra Yalvaç'a satılacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:c9bac3bee333",
+   "ozet": "Barbaros Mahallesi Kapalı Semt Pazarı'nda cumartesi sebze-meyve, pazar ev tekstili-kumaş, pazartesi tekstil pazarı kurulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:651e5818d6b5",
+   "ozet": "Barbaros Mahallesi Kapalı Semt Pazarı'nda pazartesi günleri “Kumaşçı Pazarı” kurulabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:9b737d6af79a",
+   "ozet": "Barbaros Mahallesi Mor Amber Sokak'taki boş alana kapalı pazar yeri yapılıp işletilmesi için Anadolu Yakası Pazarcı ve Seyyar Esnaf Odası ile protokol yapmaya Başkan yetkili kılındı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:6eaa513f3607",
+   "ozet": "Barbaros Mahallesi Mor Amber Sokak'taki boş alana pazar kurulması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:4b35c024f107",
+   "ozet": "Küçükbakkalköy Mahallesi 1902 ada 1 parseldeki taşınmazla ilgili teklif kabul edildi; ne yapılacağı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Küçükbakkalköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:04045c1489d5",
+   "ozet": "Küçükbakkalköy Mahallesi 2444 ada 4 parseldeki Türk Kızılayı şubesiyle ilgili teklif kabul edildi; ne yapılacağı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Küçükbakkalköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:565a4827b305",
+   "ozet": "Küçükbakkalköy Mahallesi 1955 ada 4 parseldeki binada bulunan 3 numaralı bağımsız bölümün satışı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Küçükbakkalköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:af70bd4d987b",
+   "ozet": "Küçükbakkalköy Mahallesi ve yakın çevresinin uygulama imar planı kabul edildi; planın içeriği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Küçükbakkalköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:f61d62b3f06b",
+   "ozet": "Küçükbakkalköy Mahallesi 3384 ada 1 parseldeki taşınmazın satışı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Küçükbakkalköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:d568a1118660",
+   "ozet": "Küçükbakkalköy Mahallesi Hıfzı Özcan Caddesi'nde 1960 ada 23 parselin batısındaki 7.871 m²'lik park ve spor alanının 10 yıl kullanımı için belediyenin spor kulübü derneğiyle protokol yapmaya Başkan yetkili kılındı.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Küçükbakkalköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:7513354c990f",
+   "ozet": "Küçükbakkalköy Mahallesi 1907 ada 4 parseldeki 232,00 m²'lik belediye arsasının ihaleyle satılmasına izin verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Küçükbakkalköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:91cb9332dac7",
+   "ozet": "Küçükbakkalköy Mahallesi 1971 ada 1 parselin takas karşılığı ihaleye çıkarılmasına izin veren önceki kararda düzeltme yapıldı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Küçükbakkalköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:c9dc493fa189",
+   "ozet": "Küçükbakkalköy Mahallesi 1971 ada 1 parselin takas karşılığı ihaleye çıkarılmasına izin verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Küçükbakkalköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:053435f690e1",
+   "ozet": "Atatürk Mahallesi'nde 3371 ada 1 parsel ve tapusuz bir alanı kapsayan Anatepe uygulama imar planı değişikliği kabul edildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:3bf35e6c7015",
+   "ozet": "Atatürk Mahallesi Fazılpaşa Sokak'taki 1720 ada 9 parselde yapılacak sağlık tesisi için 3.000.000,00 TL bağış kabul edildi; tesise Gönüllü Hizmet Vakfı Mustafa Saffet Tıp Merkezi adı verilecek, Başkan protokol imzalayabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:45d279330a6c",
+   "ozet": "Atatürk Mahallesi Emekevler'de 3374 ada 1 parseldeki C-1, C-2, C-3, C-4 ve C-5 bloklarında belediyeye ait 134 dairenin satışı kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:552fd73aa42a",
+   "ozet": "Atatürk Mahallesi'nde parka ayrılmış 5.025 m²'lik alanın, park ve tesisleri yapıp işletmek üzere 10 yıllığına kiraya verilmesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:be0de7a761a0",
+   "ozet": "Atatürk Mahallesi Emekevler'de 3374 ada 1 parseldeki C-2 blokta belediyeye ait boş 52 bağımsız bölümün kiraya verilmesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:19c3da1a02e8",
+   "ozet": "Atatürk Mahallesi Ataşehir Bulvarı No: 1/7'deki 1743.03 m²'lik binanın sanat galerisi olarak 10 yıllığına kiraya verilmesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:38e21921525a",
+   "ozet": "Atatürk Mahallesi Emekevler'de 3374 ada 1 parseldeki C-1, C-2, C-3, C-4 ve C-5 bloklarında belediyeye ait boş 71 bağımsız bölümün 5 yıllığına kiraya verilmesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:e35efaa28b00",
+   "ozet": "Atatürk Mahallesi 3376 ada 1 parselin Maliye Hazinesi'ne devredilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:d003155fdd20",
+   "ozet": "Atatürk Mahallesi Emekevler'de 3374 ada 1 parseldeki C-1 blokta belediyeye ait boş 134 bağımsız bölümün kiraya verilmesine izin verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:97a48dc2cdfc",
+   "ozet": "Belediye Başkanı'nın 2022 yılı faaliyet raporu 21 kabul, 9 ret oyuyla kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:73ac4f18fb7f",
+   "ozet": "5'er üyeli 10 meclis komisyonu belirlendi: İmar ve Bayındırlık, Plan ve Bütçe, Hukuk, Tarife, Çevre ve Sağlık, Eğitim-Kültür-Gençlik-Spor, Avrupa Birliği, Kadın ve Sosyal Yardımlaşma, Engelliler, Toplumsal Cinsiyet Eşitliği (sonuncusu oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:e5e24d314a27",
+   "ozet": "Belediyenin yürütme kuruluna 1 yıllığına Oğuz Sarul (18 oy), Selami İgrek (20 oy) ve Arif Kuşcu (20 oy) seçildi; Erdem Konak seçilemedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:06e3f29e835e",
+   "ozet": "İklim Değişikliğine Uyum Eylem Planı'nı uygulamak için Belediye Başkanı yetkili kılındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:08febb7ad8ae",
+   "ozet": "Strateji Geliştirme biriminin görev ve çalışma kurallarında değişiklik kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:167e1735f66c",
+   "ozet": "Spor İşleri biriminin görev ve çalışma kuralları kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:419a9cc9f7c3",
+   "ozet": "Kültür ve Eğitim A.Ş. adlı şirketin bağış olarak devralınması ve genel kurullarının yapılması için yetki verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:47db31d5e220",
+   "ozet": "Şartlı bir taşınmaz bağışı kabul edildi; taşınmazın yeri ve bağışçı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:51462b4a0e01",
+   "ozet": "Depreme karşı alınacak önlemler kapsamında teknik üniversitelerden onay alınması işlemleri için belediyenin imar birimine yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:8a116437400e",
+   "ozet": "2023 ücret tarifesine yeni kalemler eklendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:30c7997c6c40",
+   "ozet": "Boş memur kadrolarında değişiklik yapıldı; değişiklik listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:07031c073765",
+   "ozet": "Belediyenin borçlanması kabul edildi; tutarı ve amacı metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:486dd2045eb9",
+   "ozet": "2023 ücret tarifesinde değişiklik yapıldı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:55ebd04a1e8f",
+   "ozet": "2023 ücret tarifesine ilave kalemler eklendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:7e092b22d3f0",
+   "ozet": "10 meclis komisyonuna 1 yıllığına üyeler seçildi: Sadık Semih Kayhan, Cemal Şerifoğlu, Zekeriya Angi, Haluk Sadıkoğlu, Şerafettin Bal, Birkan Birol Yıldız, Vedat Akyol, Ertuğrul Baysal, Fatih Kayacı, Bayram Varol, İnan Bektaş, Sevgi Uluğ, Şeref Uzun, Mustafa Naim Yağcı, Salih Kızılhan, Cengiz Kayayurt, Kurtuluş Özaydın, Abubekir Bozkızıl, Şerafettin Ay, Erdal Kaya, İdris Taşkın, Ekrem Köse, Erdal Özyolu, Tuğba Dönmez, Erdem Konak, Merve Çomoğlu, İsmail Tan, Kemal Korkmaz ve Selami İgrek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:c2816b810e2c",
+   "ozet": "Özyeğin Üniversitesi ile protokol imzalamaya Belediye Başkanı yetkili kılındı; protokolün konusu metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:8efa271842d2",
+   "ozet": "Boş memur kadrolarında değişiklik yapıldı; değişiklik listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:06511eb50d58",
+   "ozet": "Zabıta personelinin aylık sabit fazla mesai ücretleri belirlendi; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:6485c9b2200c",
+   "ozet": "Sokak ve caddelerde kazı izni bedellerinin 2023 tarifesi belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:78bfaa6c1cdd",
+   "ozet": "2023'te çalışacak sözleşmeli personelin sayısı ve ücretleri belirlendi; ayrıntılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:c233de26b649",
+   "ozet": "Ulaşım Hizmetleri biriminin görev ve çalışma kurallarında değişiklik kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:d21e2a99b3d7",
+   "ozet": "Ümit Kani Gürgenoğlu ile sulh ve ödeme protokolü yapmaya Belediye Başkanı yetkili kılındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:11fe969d9701",
+   "ozet": "Monheim am Rhein Belediyesi'nin davetiyle Monheim'da düzenlenecek sanat ve dans projesine meclis üyesi İlhami Yılmaz gönderilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:353df71e40fb",
+   "ozet": "Yeni memur kadroları açıldı; kadro listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:58c0701eb2fd",
+   "ozet": "Meclis üyelerinin toplantı başına alacağı huzur hakkı belirlendi; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:797d664b13a4",
+   "ozet": "Meclisin 2023 yılı toplantı takvimi kabul edildi; takvim metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:a8f755b7e549",
+   "ozet": "Denetim Komisyonu 3 üyeli oldu; İlhami Yılmaz (16 oy), Sevgi Uluğ (16 oy) ve Fatih Kayacı (12 oy) seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:bc8bb1903da6",
+   "ozet": "Boş memur kadrolarında değişiklik yapıldı; değişiklik listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:ff1ed946ea1f",
+   "ozet": "Parklara ad verildi: Örnek'te “Karaçoban Parkı”, Yenisahra Çevik Sokak'ta “Ahmet Hamdi Aydın Parkı”, Barbaros Ersin Sokak'ta “Hekimoğlu Parkı”, İnönü Leylaklar Sokak'ta “Ekrem Bakırhan Parkı”; Örnek'teki kulüp tesisine Hasan Öztürk adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Yenisahra"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "Örnek"
+    },
+    {
+     "ilce": "Ataşehir",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:073d80009fa1",
+   "ozet": "İstanbul Anadolu Cumhuriyet Başsavcılığı'nın kullanımına araç verilmesi ve giderlerinin belediyece karşılanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:2b3ac9fcecde",
+   "ozet": "Yol ve kaldırım bozma ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:3696b5e7cd18",
+   "ozet": "Amatör spor kulüplerine yardım yapılması kabul edildi; hangi kulübe ne kadar verileceği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:461cdf3c7534",
+   "ozet": "Şartlı bir araç bağışı kabul edildi; araç ve bağışçı metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:bba114b9f4ec",
+   "ozet": "Çalıştırılacak sözleşmeli personelin sayısı ve ücretleri belirlendi; ayrıntılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:c21c4e3533e7",
+   "ozet": "2023 yılı ücret tarifeleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:e62e24ba6b61",
+   "ozet": "Boş memur kadrolarında değişiklik yapıldı; değişiklik listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:48c012d0f7b5",
+   "ozet": "GOSB (Gebze Organize Sanayi Bölgesi) Teknopark A.Ş. ile protokol imzalamaya Belediye Başkanı yetkili kılındı; protokolün konusu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:62f8ec50e0aa",
+   "ozet": "Mali Hizmetler biriminin görev ve çalışma kurallarında değişiklik kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:73a059a6422f",
+   "ozet": "Şartlı bir araç bağışı kabul edildi; araç ve bağışçı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:8afe124d09b3",
+   "ozet": "Barbaros Kapalı Pazarı, pazar günleri kumaş-antika pazarı olarak kurulacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:9c0945576682",
+   "ozet": "Sokak hayvanları bakımevi yapımı için iş birliği ve protokol imzalamaya Belediye Başkanı yetkili kılındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:a4633fcaa684",
+   "ozet": "İnsan Kaynakları ve Eğitim biriminin görev ve çalışma kurallarında değişiklik kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:c1483f9fdf2f",
+   "ozet": "Şartlı bir hibe yardımı kabul edildi; ayrıntısı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:e347020d7fe7",
+   "ozet": "Şartlı bir araç bağışı daha kabul edildi; araç ve bağışçı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:f2fe5323f35e",
+   "ozet": "Şartlı bir bağış kabul edildi; bağışın konusu ve bağışçı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:f491447fc36d",
+   "ozet": "Şartlı bir araç bağışı kabul edildi; araç ve bağışçı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:f968030ce016",
+   "ozet": "Kent Parkı'nın düzenlenmesi ve işletilmesi işindeki anlaşmazlık için sulh protokolü imzalamaya Belediye Başkanı yetkili kılındı; İlhami Yılmaz'ın önerisiyle golf kulübü şirketinin tazminat süresi, idarenin belirleyeceği başlangıçtan işin bitişine kadar olarak düzeltildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:fc6191b92cc5",
+   "ozet": "2022'de çalıştırılacak sözleşmeli personelin sayısı ve ücretleri belirlendi; ayrıntılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:fdfe03dd7711",
+   "ozet": "Bir şirkete para dışında malla sermaye konulması (ayni sermaye artışı) kabul edildi; şirket ve tutar metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:fe857955fab6",
+   "ozet": "ABD'nin New Jersey eyaletindeki Morris County ile kardeş kent ilişkisi kuruldu (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:92f42a6e43e1",
+   "ozet": "Boş ve dolu memur kadrolarında değişiklik yapıldı; değişiklik listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:043d51454cc5",
+   "ozet": "Kardeş belediye Malatya Arapgir Belediyesi'nin konkasör tesisi için 1 adet 36'lık kilit taş makinesi alınması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-atasehir:518db7f3e0d5",
+   "ozet": "Fenerbahçe Üniversitesi ile protokol imzalamaya Belediye Başkanı yetkili kılındı; protokolün konusu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:5b79ff028963",
+   "ozet": "Belediye şirketlerinden ATAPER'in işleri İnsan Kaynakları ve Eğitim, ATABEL'in işleri Mali Hizmetler birimi bünyesinde yürütülecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:b46330fdeba7",
+   "ozet": "Vakumlu yol süpürme aracının şartlı bağış olarak alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:e26f71243e40",
+   "ozet": "İstanbul Anadolu Cumhuriyet Başsavcılığı'nın kullanımına araç verilmesi ve giderlerinin belediyece karşılanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:3dcec1904c2f",
+   "ozet": "Boş memur kadrolarının bir kısmı kaldırıldı; kadro listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:1337791b6e1a",
+   "ozet": "Kültür ve Sosyal İşler biriminin görev ve çalışma kurallarında değişiklik kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:3ff26c8082b9",
+   "ozet": "2022'de çalıştırılacak sözleşmeli personelin sayısı ve ücretlerinde yeni düzenleme kabul edildi; ayrıntılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-atasehir:f90b12b5bd1a",
+   "ozet": "Kardeş şehir Monheim am Rhein'ın 2023 projeleri ve kültürel etkinliklerini değerlendirmek için 23-27 Kasım 2022'de meclis üyeleri geçici görevle yurtdışına gidecek; İlhami Yılmaz'ın önerisiyle listeye Ekrem Köse, Veli Arslan ve İlhami Yılmaz da eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  }
+ ]
+}
