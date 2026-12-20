@@ -1,0 +1,696 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-kadikoy:e06cbfc28276",
+   "ozet": "400 m² ve üzeri parsellerdeki yeni binalara yağmur suyu toplama tankı (parsel büyüklüğüne göre en az 12-25 m³), 2000 m² ve üzerindekilere gri su toplama tankı yapma zorunluluğu imar planlarına eklendi; sular tuvalet ve bahçe sulamada kullanılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:879fc050026a",
+   "ozet": "Acıbadem Mahallesi 630 ada 13 ve 18 parseller, Devlet Su İşleri'nin isale hattı nedeniyle imar planında isale hattı alanı yapıldı; 18 parselin komşu 17 parselle birleştirilme şartı kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Acıbadem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:8ca3bcb34f0c",
+   "ozet": "Deprem güvenliği yetersiz Mevhibe İnönü Çocuk Yuvası'nda ücretsiz eğitim gören personel çocukları, Hasanpaşa Mahallesi Yeni Duygu Sokak'taki (482 ada 41 parsel) Müjdat Gezen Çocuk Yuvası'na taşınacak ve orada da ücretsiz yararlanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:9b20ceaf3464",
+   "ozet": "Hasanpaşa Mahallesi'ndeki ana hizmet binasının yıkılıp yerinde yeniden yapılmasının projesini ve yapımını İstanbul Büyükşehir Belediyesi üstlenecek; bu konuda Belediye Başkanı Mesut Kösedağı tam yetkili kılındı.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:824029b4fd74",
+   "ozet": "İkbaliye (Hasanpaşa) Mahallesi 482 ada 41 parselde yapımı süren çocuk yuvasının adı Kadıköy Belediyesi Müjdat Gezen Çocuk Yuvası oldu (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:9bd14050695a",
+   "ozet": "Hasanpaşa Mahallesi 556 ada 2, 3, 6 ve 558 ada 1, 2, 5 parsellerdeki Evlendirme Dairesi Otoparkı'nın 5 yıllık kira gelirinin belediye şirketi KASDAŞ'a sermaye artışı olarak verilmesi için Başkana yetki verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:79bceecc2f63",
+   "ozet": "Aysel - Abdullah Öğücü Kız Öğrenci Yurdu'nda kalan dar gelirli 125 kız öğrenci ile Hasanpaşa Polis Merkezi dahil 140 emniyet personeli 2023'te belediye ana binası yemekhanesinden ücretsiz yemek alacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:83b93e7306b1",
+   "ozet": "Hasanpaşa Mahallesi 1337 ada 27 ve 492 ada 6 parsellerdeki yıkık tescilli eski eser binalar, kazı yapılamadığı için metruk eski eserlerin rölöve ve restorasyon projesi ihalesinin kapsamından çıkarıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:c192862561c3",
+   "ozet": "Tapuda İkbaliye olarak geçen bölgedeki 616 ada 3 parselde (427 m²) korunacak yapı işareti kaldırıldı ve arsa konut alanından 4 katlı ticaret alanına alındı; başvuranlar Erdem Mıştır ve Ömer Kaan Kara (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:d07feeba2435",
+   "ozet": "Aysel - Abdullah Öğücü Kız Öğrenci Yurdu'nda kalan dar gelirli 125 kız öğrenci ile Hasanpaşa Polis Merkezi dahil 130 emniyet personeli 2022'de belediye ana binası yemekhanesinden ücretsiz yemek alacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:dd31cea7e7f1",
+   "ozet": "Hasanpaşa-Kurbağalıdere Kentsel Sit Alanı için hazırlanan koruma amaçlı imar planı kabul edildi; sit alanındaki parsellerde koruma kurulu görüşü alınmadan yapı yapılamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:7cd1fe13d895",
+   "ozet": "Covid-19 nedeniyle lokantalar kapalı olduğu için Hasanpaşa Polis Merkezi, Çocuk Büro Amirliği ve belediye çevresinde görevli 130 emniyet personeli belediye yemekhanesinden yararlanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:67b2bf05a522",
+   "ozet": "Hasanpaşa Mahallesi'nde kentsel dönüşüm kapsamında 1853 ada 16 parselde belediyeye ait 4 m²'lik pay için Şahin İnşaat ile kat karşılığı sözleşme yapması için Başkana yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:741c77a7bfab",
+   "ozet": "Hasanpaşa Mahallesi'nde Kadıköy Gençlik Sanat Merkezi'ne hizmet için 1177 ada 30 ve 151 parseller arasındaki parkta AYEDAŞ'a 25 yıllığına verilen trafo yerinin kullanım izni iptal edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:21cd066ac671",
+   "ozet": "Belediye yemekhanesinden Alzheimer Merkezi hastalarına günde 20, Aysel - Abdullah Öğücü Kız Öğrenci Yurdu'ndaki öğrencilere 125 ve emniyet personeline 50 olmak üzere günde 195 öğün ücretsiz öğle yemeği verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:a2f63e002d07",
+   "ozet": "Hasanpaşa Mahallesi 450 ada 61 parselde yapılacak binanın Nabizade Sokak cephesinde dükkan yapılabilmesi için ön proje uygun bulundu (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:06a700c2e375",
+   "ozet": "Koşuyolu Mahallesi 841 ada 29 parselde yapılacak 1 dükkan ve 2 konutlu binanın zemin katında dükkan yapılmasına izin verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Koşuyolu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:addf4d6edca4",
+   "ozet": "Hasanpaşa Mahallesi 3392 ada 2 parselde 4 bodrum, zemin ve 3 normal katlı yurt binası projesinin onayı, kurallardaki değişiklik nedeniyle onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Hasanpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:522223f91c2a",
+   "ozet": "Ziya Yapı'nın Koşuyolu Mahallesi 840 ada 43 parselde yapacağı binanın zemin katında dükkan yapılmasına, arsa sahiplerinin arsa payına göre %50+1 onayını sunması şartıyla izin verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Koşuyolu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:0827517365d5",
+   "ozet": "Koşuyolu Mahallesi 840 ada 45 parselde yapılacak 1 dükkan ve 3 konutlu binanın zemin katında dükkan yapılmasına izin verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Koşuyolu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:f8a9b3eeec00",
+   "ozet": "Koşuyolu Mahallesi 249 ada 24 parselde yapılacak 1 dükkan ve 3 konutlu binanın zemin katında dükkan yapılmasına izin verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Koşuyolu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:bc012b3ef9e2",
+   "ozet": "Koşuyolu Mahallesi 843 ada 34 parselde yapılacak binanın 1. bodrum katında dükkan yapılmasına izin verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Koşuyolu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:24df73c1903e",
+   "ozet": "Metin Süloğlu'nun itirazı üzerine İbrahimağa Kentsel Sit Alanı planına, yola çıkışı olmayan tescilli eski eserlere parklar üzerinden 3 m'lik geçiş hakkı verilmesi notu eklendi; 384 ada 5 parselin kullanımı kurul kararına göre belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Koşuyolu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:ddddcfe76bda",
+   "ozet": "Milli Emlak'ın İbrahimağa Kentsel Sit Alanı planında Hazine'ye ait 1067 ada 2 parselin (286 m²) park kısmının konut ya da ticaret alanı yapılması için itirazı onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Koşuyolu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:46f88734b708",
+   "ozet": "Koşuyolu Mahallesi 1068 ada 120 parselde zemin ve bodrum katta dükkan, üst katta konut olmak üzere 2 bağımsız bölümlü bina yapılması isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kadıköy",
+     "mahalle": "Koşuyolu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:5b4bf015ad2b",
+   "ozet": "Sosyal Yaşam Evleri ve Çocuk Yuvaları Sosyal Hizmetler'e, Santral Birimi Kurumsal İletişim'e bağlandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:66e61072b9ab",
+   "ozet": "Dünya Sağlık Örgütü Avrupa Sağlıklı Şehirler Ağı'nın 2026-2030 dönemine üyelik başvurusu, koordinatör ataması ve aidat ödemesi için Belediye Başkanına yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:035c4beb31de",
+   "ozet": "2026 bütçesi 14.200.000.000 TL gider olarak kabul edildi; 2027 için 19.880.000.000, 2028 için 25.844.000.000 TL öngörüldü (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:f6f3937daaab",
+   "ozet": "Kadıköy Merkez E-5 (D-100) Otoyolu Ara Bölgesi imar planına, konut parsellerinde çatı katına iskânlı çatı dairesi yapılabilmesine ve çatı biçimine (mahya en çok 4.50 m) ilişkin notlar eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:6b0aca97ab15",
+   "ozet": "Belediyenin Beton ve Zemin Laboratuvarı'nın 2025 ücret listesine yeni inşaatlarda silindir numune basınç dayanım testi ücreti eklendi; fiyatlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:d767a16446af",
+   "ozet": "Kadıköy Merkez ile E-5 Otoyolu Ara Bölgesi imar planında, imar affıyla kazanılan kısımların hesaba katılmamasına ilişkin notun kaldırılması kararı, yeni mahkeme kararına rağmen aynen korundu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:44843e29a519",
+   "ozet": "Kardeş şehir Friedrichshain-Kreuzberg'in Berlin'de 18-26 Ekim 2025'te düzenleyeceği Zelle 12 müzik etkinliğine Ömür Kurt, Çiğdem Halis, Suzan Topkaya ve Nebahat Arslan Alkan görevli olarak gönderilecek; masraflar belediyeden.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:67793199ce85",
+   "ozet": "Başkan yardımcıları Ediz Zeyrek ve Rasim Emre Fırıncı, 21-23 Mayıs 2025'te Polonya'nın Lódz şehrindeki Urban Future Global Conference'a görevli olarak katılacak; yol ve harcırah giderleri belediyeden.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:897fd094ac3f",
+   "ozet": "Can Nurkan Akbal ve Mert Yaman, AB destekli RISE-IN iklim projesinin 21-23 Mayıs 2025'te Milano'daki açılış toplantısına görevli olarak katılacak; giderler sonra proje bütçesinden karşılanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:0c17dbe3c1d6",
+   "ozet": "Belediyenin 2024 yılı faaliyet raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:bf762774aeca",
+   "ozet": "Belediye, Avrupa Komisyonu'nun sürdürülebilir ve akıllı ulaşım ağı CIVITAS'a üye olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:f170c3bab6bb",
+   "ozet": "Özel arsalarda izinsiz kesilen ağaçların ve iskânda parselde dikilemeyen ağaçların yerine, aynı katkıyı sağlayacak ağaç, bitki ve tohumun belediyeye teslim edilip park ve sokaklara dikilmesi kuralı güncellendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:946fa4813c81",
+   "ozet": "Belediye şirketi KASDAŞ'ın genel kurullarına katılma ve yönetim kurulunda belediyeyi temsil edecek kişiyi belirleme yetkisi Belediye Başkanına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:9f92ff371ccd",
+   "ozet": "Meclisin İmar, Plan ve Bütçe, Hukuk, Sağlık, Eğitim, Çocuk Hakları, Hayvan Hakları ve diğer ihtisas komisyonları bir yıllığına kuruldu ve üyeleri seçildi; üye listesi karar metninde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:ec49552e85ad",
+   "ozet": "Belediyenin yürütme kuruluna bir yıl görev yapmak üzere meclis üyeleri Sami Can Okakın, Meryem Gülsen Atlıhan ve Süleyman Şahin seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:33512cacd65e",
+   "ozet": "Aysel - Abdullah Öğücü Kız Öğrenci Yurdu'nda kalan dar gelirli ailelerden 125 kız öğrenci, 2025'te belediye ana binası yemekhanesinden ücretsiz yemek alacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:5719c8d5914a",
+   "ozet": "2025 izinsiz ağaç kesimi cezaları, yeni hazırlanan ceza hesaplama yöntemine göre yeniden belirlendi; fiyatlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:5651eecbf38a",
+   "ozet": "Marmara Üniversitesi Atatürk Eğitim Fakültesi Okul Öncesi Eğitim Anabilim Dalı ile araştırma ve iş birliği protokolü, yapılan değişikliklerle kabul edildi; imza için Başkana yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:82c793e0cdaf",
+   "ozet": "Türkiye Spastik Çocuklar Vakfı ile 0-3 yaş arası riskli bebek ve çocuklarda erken tanı ve erken müdahale çalışmaları için protokol imzalanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:997eb20259d2",
+   "ozet": "Sivas'ın Divriği Belediyesi ile kardeş kent ilişkisi kuruldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:b30c3a5663de",
+   "ozet": "Yeditepe Üniversitesi Sağlık Bilimleri Fakültesi ile araştırma ve iş birliği protokolü, yapılan değişikliklerle kabul edildi; imza için Başkana yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:a1a6078e793b",
+   "ozet": "Bina cepheleri, çatılar, saçaklar ve kent mobilyalarında estetik kurallar belirleyecek Mimari Estetik Komisyonu kurulması önerisi onaylanmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:eca57bbb3967",
+   "ozet": "Başkan yardımcıları Ediz Zeyrek, Taylan Apaydın, Sevnur Yıldırım Doğan ve Mert Yaman, Smart Zone Enforcement projesinin 12-14 Mart 2025'te Bükreş'teki açılışına gidecek; giderler proje hesabından ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:2a3303b06553",
+   "ozet": "İstanbul Büyükşehir Belediyesi ile kadına yönelik koruyucu ve önleyici hizmetlerin yaygınlaştırılması iş birliği protokolü, gözden geçirilmiş haliyle kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:9cf127ab6153",
+   "ozet": "2025 ücret listesine, proje değişince yeniden sunulan zemin etüt raporlarının kontrol ücreti eklendi; fiyatlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:d371dfba87ae",
+   "ozet": "Haberleşme kabloları için geçiş hakkı ücreti 2025'te 9,84 TL'den 12,64 TL'ye çıktı; saha dolabı yer ücretleri de belirlendi, bu fiyatların listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:021f8d95df8c",
+   "ozet": "Kadıköy Belediyesi Çocuk Meclisi'nin kurulmasına ve çalışmasına ilişkin kurallar kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:9dffecc9940a",
+   "ozet": "Belediyede ihtiyaç duyulan memur kadrolarının unvan ve dereceleri değiştirildi; değişiklik listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:e938139b993c",
+   "ozet": "Belediyeye bağlı çocuk yuvaları ve kreşlerin görev ve çalışma kuralları güncellenerek, yapılan değişikliklerle kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:842bb90f78e8",
+   "ozet": "İstanbul Anadolu Cumhuriyet Başsavcılığı'na 3 binek araç verilecek; kasko, sigorta, bakım, yakıt ve HGS gibi tüm giderleri belediye karşılayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:cbdd15486b32",
+   "ozet": "Türk Psikologlar Derneği ile afet çalışmalarına yönelik iş birliği protokolü, yapılan düzenlemelerle kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:3495b4fbea50",
+   "ozet": "1 Ocak 2025'ten itibaren uygulanacak evsel katı atık (çöp) toplama ücret tarifesi kabul edildi; fiyatlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:687eb59c7448",
+   "ozet": "Tam zamanlı sözleşmeli çalışan 5 kadro unvanının ücretlerine 2025'te devlet memurlarına yapılacak zam oranı uygulanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:6de31fe27d25",
+   "ozet": "Zabıta personeline 2025'te ödenecek aylık sabit fazla çalışma ücreti, bütçede izin verilen en üst tutardan ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:7af6eb624f79",
+   "ozet": "Hafriyat toprağı ve inşaat/yıkıntı atıkları taşıma ve kabul belgesinin ücreti 1 Ocak 2025'ten itibaren 1 adet (4 nüsha) için 480,00 TL oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:dc92f64ba658",
+   "ozet": "2025'te posta evrak gönderim ücreti 250,00 TL oldu; yapı aplikasyon proje onay ücreti, önceki kararda yanlış yazıldığı için 6.075,00 TL olarak düzeltildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:005c2d14f7ed",
+   "ozet": "TMMOB Mimarlar Odası İstanbul Büyükkent Şubesi ile ortak mesleki denetim ve teknik iş birliği protokolü, bazı maddeleri düzeltilerek kabul edildi; imza için Başkana yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:1134c37859b2",
+   "ozet": "İstanbul Büyükşehir Belediyesi ile kültürel mirasın korunması için iş birliği protokolü imzalanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:b04d55233ed7",
+   "ozet": "AB destekli RISE-IN iklim dayanıklılığı projesinde 98,250 Euro hibe alınacak; proje sözleşmesi ve belgelerini imzalamak için Belediye Başkanı Mesut Kösedağı yetkili kılındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:c2c34661c25a",
+   "ozet": "Koç Üniversitesi Hemşirelik Fakültesi ile araştırma ve iş birliği protokolü, yapılan değişikliklerle kabul edildi; imza için Başkana yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:f28ece200a82",
+   "ozet": "Kadıköy Tarihi Çarşı ve çevresindeki indirme-boşaltma ceplerinin denetimi için 49,171.00 Euro hibeli Akıllı Lojistik Cepleri projesinde imza yetkisi Belediye Başkanı Mesut Kösedağı'na verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:09e6612eea4d",
+   "ozet": "Cari harcamalar için İller Bankası teminat mektubuyla ya da bankalardan 150.000.000 TL artı faiz borç alınması için Belediye Başkanına yetki verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:87cc2ead101a",
+   "ozet": "Meclisin Denetim Komisyonu'na gizli oylamayla Ayhan Çakas, Meryem Gülsen Atlıhan, Selma Kanbak, Emir Kaya ve Nesrin Kılıç seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:fe8da3b0d3cc",
+   "ozet": "Meclis 2025'te her ayın ilk haftası pazartesi toplanacak (ilk toplantı 06 Ocak, son toplantı 01 Aralık 2025); Ağustos ayı tatil.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:774a70b0e367",
+   "ozet": "Enflasyon ve personel ücret artışları nedeniyle 2024 bütçesinde birimler arasında para aktarıldı; aktarma tablosu karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:79252fd698f9",
+   "ozet": "Kadıköy Cadde 10K-21K Maratonu'nun 2025 katılım ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:93c189b3d12c",
+   "ozet": "İstanbul Kent Üniversitesi ile eğitim ve bilimsel iş birliği protokolü, eksikleri giderilmiş haliyle kabul edildi; imza için Başkana yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:364e6ff800d5",
+   "ozet": "Yeni kurulan Etüt Proje biriminin adı, önceki kararlardaki hata düzeltilerek Etüt ve Proje olarak değiştirildi; birimin görev ve çalışma kuralları da buna göre düzenlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:cea4d6c96afd",
+   "ozet": "Süreyya Operası'nın yeni ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:00f7b9dac2c5",
+   "ozet": "Belediyenin isteğe bağlı hizmetleri için 2025'te alınacak ücretler belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:0493d77e7c6d",
+   "ozet": "Kentsel Tasarım Bürosu'nun görevleri yeni kurulan Etüt Proje birimine devredildiği için Fen İşleri biriminin görev ve çalışma kuralları güncellendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:cd83e3cb3a6a",
+   "ozet": "2025 bütçesi 7.750.000.000 TL olarak kabul edildi; 2026 için 9.687.592.000, 2027 için 12.109.567.000 TL öngörüldü (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:efb285d0ba67",
+   "ozet": "Belediyenin 2025 yılı performans programı kabul edildi; programın içeriği karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:8dfae9cc332a",
+   "ozet": "Park ve Bahçeler biriminin görev ve çalışma kuralları, yazım yanlışları düzeltilerek kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:d52faa4cd0bf",
+   "ozet": "Belediyenin 2025-2029 stratejik planı kabul edildi; planın içeriği karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:49d498e2968c",
+   "ozet": "Saadet Öğretmen Çocuk İstismarı ile Mücadele Derneği ile iş birliği protokolü, gözden geçirilmiş haliyle kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:672e58c8d0ac",
+   "ozet": "Park ve Bahçeler biriminin 2024 ücretleri enflasyon nedeniyle güncellendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:008297472510",
+   "ozet": "Kamusal ve özel alanlarda izinsiz ağaç kesimine ceza tarifesi getirildi; özel mülkte 2025 için önerilen 45.000,00 TL'lik tutar 60.000,00 TL'ye çıkarıldı, diğer tutarlar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:37505d5303f8",
+   "ozet": "Depremde yıkılma ya da ağır hasar riski taşıyan binaların hızlı tarama yöntemiyle tespiti için İstanbul Büyükşehir Belediyesi ile ortak hizmet protokolü yapılması için Başkana yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:d1812f69ce8c",
+   "ozet": "AB destekli Gençİst projesine ortak olundu; 12 ay boyunca adli sisteme girmiş ya da girme riski olan 12-18 yaş gençlere eğitim ve atölye desteği verilecek, gençlik meclisi kurulması için çalışılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:075af0a149ff",
+   "ozet": "Yeni kurulan Etüt Proje biriminin görev tanımları ve çalışma kuralları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:a5505d5fe964",
+   "ozet": "Zabıta biriminin 2024 ücretleri yeniden değerlendirilerek artırıldı; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:f1577d3efae5",
+   "ozet": "Belediyede boş memur kadrolarının unvanları değiştirildi; değişiklik listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:0472e62d6808",
+   "ozet": "Giresun'un Bulancak Belediyesi ile kardeş kent ilişkisi kuruldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:0e3fa66ac290",
+   "ozet": "Zonguldak'ın Alaplı Belediyesi ile kardeş kent ilişkisi kuruldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:1601370e6203",
+   "ozet": "İspanya'nın Fuenlabrada kenti ile kardeş kent ilişkisi kuruldu; protokol gözden geçirilmiş haliyle kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:224c579340bc",
+   "ozet": "Yalova'nın Kadıköy Belediyesi ile kardeş kent ilişkisi kuruldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:70e5c67493c6",
+   "ozet": "Mahmut Dal ve Eren Çuhadar, AB destekli WeGenerate projesinin 23-25 Ekim 2024'te İtalya Cesena'daki toplantısına görevli olarak gidecek; 2000 Avro'ya kadar giderler proje tarafından geri ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:791f489b77c1",
+   "ozet": "Yalova'nın Çiftlikköy Belediyesi ile kardeş kent ilişkisi kuruldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:9d267c44c325",
+   "ozet": "Erdem Çağlar Kocabey, AB destekli SUPERSHINE projesinin 14-15 Kasım 2024'te Kopenhag'daki toplantısına görevli olarak gidecek; yol ve harcırah giderleri proje bütçesinden karşılanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:d7e5d06d11a4",
+   "ozet": "Yeni kurulan Etüd Proje ve Kentsel Tasarım biriminin adı, devlet kayıt sisteminde kod açılabilmesi için Etüt Proje olarak değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:fc21c83d413b",
+   "ozet": "Etkinliklere yeterli katılım sağlanamadığı ve aidatlar yüksek olduğu için Avrupa İnşaat Teknolojisi Platformu (ECTP) üyeliğinden ayrılındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:46fcebf60ed1",
+   "ozet": "Kültür ve Sosyal İşler'e bağlı birimlerin ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:8c8ae0a963dd",
+   "ozet": "Rana Beşe Sağlık Polikliniği hizmetlerinin 2024 fiyatları belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:b5395bb45586",
+   "ozet": "Veteriner hizmetlerinde ilaçlama, dezenfeksiyon ve sahipli evcil hayvanların bakımına alınma (yediemin) ücretleri 2024 için güncellendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  }
+ ]
+}

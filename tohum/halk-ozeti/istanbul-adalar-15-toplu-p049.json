@@ -1,0 +1,594 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-adalar:a17561d3d513",
+   "ozet": "İstanbul Büyükşehir Belediyesinden şartlı bağış istenmesi görüşüldü; bağışın konusu ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:a56df6ae2cc7",
+   "ozet": "Kaymakamlık binasının projesi için kültür katkı payı alınması görüşüldü; tutar ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:c1c00e959853",
+   "ozet": "Kamu hizmet binasının projesi için kültür katkı payı alınması görüşüldü; tutar ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:05818a0cb52d",
+   "ozet": "Belediye çalışanlarının disiplin amirlerini belirleyen kurallar görüşüldü; içeriği ve sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:077a6dde520d",
+   "ozet": "Adalar ile İsveç'in Nacka kenti arasındaki anlaşmanın uzatılması görüşüldü; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:3cfe3c9fa429",
+   "ozet": "Çıkarma gemisi ücret tarifesi görüşüldü; ücretler ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:4a63e327234a",
+   "ozet": "Çıkarma gemisi protokol ücreti görüşüldü; ücret ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:e5fb3f14dcab",
+   "ozet": "Geçici işçilerin kalıcı kadroya alınması görüşüldü; kaç kişi olduğu ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:f72ba2c711d1",
+   "ozet": "Belediye çalışanlarının sicil amirlerini belirleyen kurallar görüşüldü; içeriği ve sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:f870a00c2405",
+   "ozet": "Atlara takılacak mikroçip ücreti görüşüldü; ücret ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:3ff28e703ef4",
+   "ozet": "Meclisin Plan Bütçe ve Tarife Komisyonu kuruldu ve üyeleri seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:431740559df7",
+   "ozet": "Başkan yardımcılığı yapan meclis üyesine ödenecek ödenek görüşüldü; tutar ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:4883bbcf26a4",
+   "ozet": "Meclisin Trafik ve Ulaştırma Komisyonu kuruldu ve üyeleri seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:5a7b0e96305c",
+   "ozet": "Meclisin Gençlik ve Spor Komisyonu kuruldu ve üyeleri seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:126112079113",
+   "ozet": "Meclisin imar, çevre ve sağlık işlerine bakan komisyonu kuruldu ve üyeleri seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:75873bdce001",
+   "ozet": "Ruhsat harçları görüşüldü; harç tutarları ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:7908ca66c02a",
+   "ozet": "Belediyenin daimi karar kurulu üyeleri seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:7af2d73dae58",
+   "ozet": "Meclisin tatil ayı belirlendi; hangi ay olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:98bf3260b887",
+   "ozet": "Meclisin Denetim Komisyonu kuruldu ve üyeleri seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:a5c0f4437dbf",
+   "ozet": "İçkili yerlerin açılabileceği bölge görüşüldü; bölgenin sınırları ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:c2ce83adbe90",
+   "ozet": "Meclis üyelerinin 2008 yılı huzur hakkı (toplantı başına ödeme) görüşüldü; tutar ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:dbbba3b6d3b6",
+   "ozet": "Meclisin Hukuk Komisyonu kuruldu ve üyeleri seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:32b0944e1b41",
+   "ozet": "Yetkili sendikayla toplu sözleşme yapabilmesi için Belediye Başkanına yetki verilmesi görüşüldü; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:97e8186ebad6",
+   "ozet": "Sürücü belgesi basım ücreti görüşüldü; ücret ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:9d17cd3d338a",
+   "ozet": "Belediyenin 2008 yılı birim fiyatları belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:b702183419bd",
+   "ozet": "Bisiklet kullanım kuralları görüşüldü; içeriği ve sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:5451c5ce3c16",
+   "ozet": "Belediyenin 2008-2010 bütçe taslağı görüşüldü; bütçe rakamları ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:7e80666cac97",
+   "ozet": "Büyükada'da bir sokağa \"Yasemin Sokak\" adı verilmesi önerisi görüşüldü; sokağın yeri ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:a23fe3a57ab5",
+   "ozet": "Heybeliada'da bir caddeye \"Şehit Albay Atilla Altıkat Caddesi\" adı verilmesi görüşüldü; caddenin yeri ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:bea7bdd12c14",
+   "ozet": "Büyükşehir Belediyesinden parasal yardım istenmesi görüşüldü; tutar ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:00b43b823fe0",
+   "ozet": "Belediyenin kadro değişiklik listeleri görüşüldü; hangi kadrolar olduğu ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:43ac3ff6365e",
+   "ozet": "Maçka Belediyesine kent mobilyası (bank, oturma grubu gibi) bağışlanması görüşüldü; neler verileceği ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:b777525bfad0",
+   "ozet": "Belediyenin 2008 yılında uygulayacağı ücretler görüşüldü; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:9a36f51ac029",
+   "ozet": "Seyyar satıcı belgesinin 2007 yılı ücreti görüşüldü; ücret ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:a1e4a7b8eb4e",
+   "ozet": "Belediyenin 2008 yılı yatırım programı görüşüldü; hangi yatırımların yapılacağı ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:dbe1cf477a59",
+   "ozet": "Yükçü bölüğünün çalışma kuralları görüşüldü; içeriği ve sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:ecc184fe086b",
+   "ozet": "Belediyenin standart kadro listeleri görüşüldü; kadroların ayrıntısı ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:04280d34d639",
+   "ozet": "Meclis 2. başkan vekili seçildi; seçilenin adı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:40de8c37af55",
+   "ozet": "Meclis 1. başkan vekili seçildi; seçilenin adı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:97ec56853849",
+   "ozet": "Meclis kâtip üyeleri seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:d58626625ad3",
+   "ozet": "Fen İşleri biriminin bütçesinden başka kalemlere para aktarılması görüşüldü; tutar ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:4788181dc1db",
+   "ozet": "Belediyenin 2006 yılı kesin hesabı (yıl sonu gelir-gider dökümü) görüşüldü; rakamlar ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:619393073731",
+   "ozet": "Büyükada'da 237 ada 1 ve 2 numaralı parseller için 1/1000 ölçekli uygulama planı görüşüldü; planın içeriği ve sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:7c60ec37a996",
+   "ozet": "İmar ve Şehircilik biriminin görev ve çalışma kuralları görüşüldü; içeriği ve sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:ff4e3a4b4d86",
+   "ozet": "Atlara takılacak mikroçip ücreti görüşüldü; ücret ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:53ac79828b23",
+   "ozet": "Maltepe-Adalar vapur iskelesiyle ilgili bir önerge görüşüldü; önergenin içeriği ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:46d1a9a0bb6f",
+   "ozet": "Nikâh işlemleri için alınacak ücret görüşüldü; ücret ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:721e0cfba455",
+   "ozet": "Belediyenin 2006 yılı faaliyet raporu görüşüldü; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:7b37e312dfe0",
+   "ozet": "Mali Hizmetler biriminin görev ve çalışma kuralları görüşüldü; içeriği ve sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:56b8b0eff33d",
+   "ozet": "Temizlik hizmeti satın alınması görüşüldü; kapsamı, tutarı ve sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:9cdbdfe01ed2",
+   "ozet": "Fen İşleri biriminin görev ve çalışma kuralları görüşüldü; içeriği ve sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:19e365f78368",
+   "ozet": "İstanbul Büyükşehir Belediyesinden toplam 1.000.000 YTL'lik asfalt, beton ve fidan alımı görüşüldü; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:3c44237b0538",
+   "ozet": "Müfettiş kadrosunun kaldırılması ve Hesap İşleri yöneticisi kadrosunun adının Mali Hizmetler yöneticisi olarak değiştirilmesi görüşüldü; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:5b0d1be52e90",
+   "ozet": "Dondurulmuş avukat kadrosunun yeniden kadro listesine eklenmesi görüşüldü; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:6d974122d151",
+   "ozet": "Sağlık İşleri biriminin ücret tarifesi görüşüldü; ücretler ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:0eef3a9597be",
+   "ozet": "Fazla mesai ücreti görüşüldü; tutar ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:10ca2cbd09c0",
+   "ozet": "2007 yılı ücret tarifesine ek madde eklenmesi görüşüldü; eklenen maddenin içeriği ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:4b17fdb4dfb8",
+   "ozet": "Fazla mesai ücreti görüşüldü; tutar ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:6d32bea83f34",
+   "ozet": "At ahırları konusunda belediyenin görüş ve önerilerinin Büyükşehir Belediyesine bildirilmesi görüşüldü; görüşlerin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:c5827fdedc85",
+   "ozet": "Trafo binalarının görünümünün güzelleştirilmesi görüşüldü; ne yapılacağı ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:f2592dfea222",
+   "ozet": "Sedef Adası'ndaki adsız sokaklara ad verilmesi görüşüldü; verilen adlar ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:146be1d4780a",
+   "ozet": "Büyükşehir Belediyesinden parasal yardım istenmesi görüşüldü; tutar ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:2397692605a9",
+   "ozet": "Meclisin denetim komisyonu kuruldu ve üyeleri seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:2fc043a31d1b",
+   "ozet": "Meclisin imar ve çevre komisyonu kuruldu ve üyeleri seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:5187fa80e6dc",
+   "ozet": "Meclisin hukuk komisyonu kuruldu ve üyeleri seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:5be23f9e0058",
+   "ozet": "Başkan yardımcılığı yapan meclis üyesine ödenecek ödenek görüşüldü; tutar ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:65debe0af88b",
+   "ozet": "Büyükada'daki at ahırlarının yönetimi konusunda belediyenin görüşünün İstanbul Büyükşehir Belediyesine iletilmesi görüşüldü; görüşün içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:794048b2104e",
+   "ozet": "Meclisin gençlik ve spor komisyonu kuruldu ve üyeleri seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:7c90014ffdc7",
+   "ozet": "Meclisin plan, bütçe ve tarife komisyonu kuruldu ve üyeleri seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:8e653791d35a",
+   "ozet": "Meclisin trafik ve ulaştırma komisyonu kuruldu ve üyeleri seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:976e4db20c8f",
+   "ozet": "Kent Konseyi'ne meclisten üye seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:a143f580dab3",
+   "ozet": "Meclis üyelerinin 2007 yılı huzur hakkı (toplantı başına ödeme) görüşüldü; tutar ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:c3b1dd00937a",
+   "ozet": "Meclisin tatil ayı belirlendi; hangi ay olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:e6f4bdc77475",
+   "ozet": "Belediyenin daimi karar kurulu üyeleri seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:3b7c286899bd",
+   "ozet": "2007 yılında geçici işçi çalıştırılması için onay (vize) verilmesi görüşüldü; kaç işçi olduğu ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:71e43f4ac954",
+   "ozet": "Bilgi edinme başvurularında alınacak ücretler görüşüldü; ücretler ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:82e8ab56e6f3",
+   "ozet": "Memurların kadro ilerlemesi için dolu kadrolarda değişiklik görüşüldü; ayrıntısı ve sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:80fb24e65928",
+   "ozet": "2006 yılı çıkarma gemisi ücret tarifesinde değişiklik görüşüldü; yeni ücretler ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:06e76f362212",
+   "ozet": "2007 yılı ücret tarifesinin film çekim ücretleri bölümüne ekleme yapılması görüşüldü; eklenen ücretler ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:1bf9aed2b822",
+   "ozet": "Belediyenin standart kadro sayısını aşan kadroları görüşüldü; ne yapıldığı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:8f745204c884",
+   "ozet": "Belediyenin 2007-2009 bütçe taslağı görüşüldü; bütçe rakamları ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:e8f8949b5ec0",
+   "ozet": "İmar ve Şehircilik biriminin çalışma kuralları görüşüldü; içeriği ve sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:f0ca4c0defe7",
+   "ozet": "Hesap İşleri biriminin görev ve çalışma kuralları görüşüldü; içeriği ve sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:236417851dbe",
+   "ozet": "Belediyenin 2007 yılında uygulayacağı ücretler belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:e539a15c5a56",
+   "ozet": "Hafriyat toprağı ile inşaat ve yıkıntı atıklarının ada dışına taşınması görüşüldü; nasıl yapılacağı ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:2980011a9be5",
+   "ozet": "Semt pazarı kurallarında değişiklik görüşüldü; değişikliğin içeriği ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:8b79676403e2",
+   "ozet": "Büyükşehir Belediyesinden 1.000.000 YTL parasal yardım istenmesi görüşüldü; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:e45f9b6dc5fb",
+   "ozet": "Belediyenin standart kadroları belirlendi; kadroların ayrıntısı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:117628396bed",
+   "ozet": "Dışarıdan hizmet satın alınması görüşüldü; hizmetin konusu, tutarı ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:962cf385514b",
+   "ozet": "Belediyenin 2007 yılı yatırımları görüşüldü; hangi yatırımların yapılacağı ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:b72b681ec1b4",
+   "ozet": "KUDEB kurulması görüşüldü; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:41cab8402f32",
+   "ozet": "Büyükada'da 1 ada 1 parseldeki kütüphanenin kullanımı için protokol yapması amacıyla Belediye Başkanına yetki verilmesi görüşüldü; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:e9de4006b3f2",
+   "ozet": "Türk Dünyası Belediyeler Birliği'ne üye seçildi; seçilenlerin adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:56d11631418a",
+   "ozet": "İmar işlemleri için ek ücret belirlenmesi görüşüldü; ücretler ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:5dda733760c3",
+   "ozet": "Büyükada'da 79 ada 26 parseldeki yerin ibadet yeri (dini tesis) alanı yapılması görüşüldü; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:7cd0c8b9e162",
+   "ozet": "İmar harçları belirlendi; harç tutarları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:cf1689f5e21a",
+   "ozet": "Belediyenin 2005 yılı kesin hesabı (yıl sonu gelir-gider dökümü) görüşüldü; rakamlar ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:92a2d518f532",
+   "ozet": "Mezarlık alanlarıyla ilgili protokol yapması için Belediye Başkanına yetki verilmesi görüşüldü; protokolün içeriği ve sonuç metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  }
+ ]
+}
