@@ -1,0 +1,872 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-adalar:13b646fdb449",
+   "ozet": "Tapu kadastro çalışmalarında görev yapacak bilirkişiler seçildi; listede eksik olan Maden ve Nizam mahalleleri için üyelerin önerdiği isimler de eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Maden"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Nizam"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:41966af6392e",
+   "ozet": "Muhtarlar Rafet Garip, Şerifali Coşkuner, Hüseyin Yay, Mustafa Biçer ve Erdal Aydın'ın isteği üzerine muhtarlıklara elektrik, su, telefon, internet ve doğalgaz masrafları için ayda 750 TL yardım yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Kınalıada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Maden"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:6b0eee78ac77",
+   "ozet": "Kınalıada'da 110 ada önü ile 167 ada 1 parsele ilişkin teklif kabul edildi; teklifin içeriği metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Kınalıada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:e3ac5e4538bf",
+   "ozet": "Kınalıada'daki 4 ada 34 parsel, sağlık hizmetlerinde kullanılmak üzere Vakıflar'dan kiralanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Kınalıada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:b39ae4b4baca",
+   "ozet": "Kınalıada'daki 1 ada 1 parseldeki parkın adı \"Şehit Gazeteci Hrant Dink Parkı\" yerine \"Gazeteci Hrant Dink Çocuk Parkı\" oldu; öneriyi meclis üyesi Raffi Hermon Araks verdi.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Kınalıada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:376bcd00dd4a",
+   "ozet": "Büyükada 64 ada 2 parsel, Heybeliada 85 ada 28-29-30 parsel, Burgazada 79 ada 4 parsel ve Kınalıada 104 ada 1 parseldeki krokide gösterilen alanların belediyenin kullanımına verilmesi istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Kınalıada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:a172dc118f9b",
+   "ozet": "Kınalıada'daki 20 ada 6 parselin belediyenin kullanımına verilmesi istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Kınalıada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:01d66bf9df52",
+   "ozet": "Kınalıada'da 24 ada 5 parsel ve önü ile 24 ada 4 parsel önünün plaj ve kıyı alanı olarak kullanılmak üzere belediyeye verilmesi istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Kınalıada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:9e7032422056",
+   "ozet": "Kınalıada'daki 74 ada 7 parsele ilişkin rapor kabul edildi; ne karar verildiği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Kınalıada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:4b517a7276d9",
+   "ozet": "Hazineye ait Burgazada 87 ada 1 parselin belediye hizmetlerinde kullanılmak üzere belediyeye verilmesi istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:e3534b6b000b",
+   "ozet": "Hazineye ait Burgazada 24 ada 11 parseldeki bahçeli kâgir binanın belediye hizmet binası olarak kullanılmak üzere belediyeye verilmesi istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:234e11b24f44",
+   "ozet": "Burgazada 14 ada 2 ve 27 ada 9 parsel, Heybeliada'da 9, 63, 65, 73, 79 ve 94 adalardaki parseller ile Büyükada 244 ada 23-24 parseldeki projeler için İl Özel İdaresi'nden ödenek istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:58ecd26d3563",
+   "ozet": "Hazineye ait Heybeliada'da 9, 34, 63, 65, 73, 79, 81 ve 94 adalardaki, Burgazada'da 1, 14, 27 ve 34 adalardaki parsellerin belediyeye verilmesi istenecek; Oktay Altın'ın önerisiyle Burgazada 17 ada 2 ve 3 parseller mülkiyet nedeniyle çıkarıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:afd3965a9a34",
+   "ozet": "Burgazada 17 ada 3 parsel, Heybeliada Turgut Reis Sokak'taki 36 ada 6 parsel, Abdülhamithan Çeşmesi, Hamidiye Cami Derneği binası ve Büyükada Alpaslan Sokak 222 ada 7 parseldeki projeler için İl Özel İdaresi'nden ödenek istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    },
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:7a27d38daa8d",
+   "ozet": "Burgazada'daki 98 ada 1 parsele ilişkin rapor kabul edildi; ne karar verildiği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:d84ad210f354",
+   "ozet": "Burgazada'daki 49 ada 2 ve 1-2 parsellere ilişkin rapor kabul edildi; ne karar verildiği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:74d8fc136e64",
+   "ozet": "Burgazada'daki 24 ada 11 parselin belediyenin kullanımına verilmesi istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:860c9f3b434c",
+   "ozet": "Burgazada'daki 87 ada 1 parselin belediyenin kullanımına verilmesi istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:9c75ea88995e",
+   "ozet": "Vakıflara ait Burgazada 79 ada 6 parselin gelir getirecek şekilde değerlendirilmek üzere kullanımına ilişkin rapor kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:f2bab8f2358f",
+   "ozet": "Burgazada'daki spor tesislerine Ümit Oğuzoğlu'nun adının verilmesi görüşüldü; metinde yalnız konu var, sonucu yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Burgazada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:3dae3addb700",
+   "ozet": "Levent Durmuşoğlu'nun Heybeliada Ayyıldız Caddesi 96 ada 72 parseldeki inşaatına yaklaşık 300 m³ hazır beton taşıması için sefer başı ücret 5.000 TL oldu; yılda 100 m³ taşıma taahhüt edenlere de aynı fiyat uygulanacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:6af084b2fc2e",
+   "ozet": "Heybeliada'daki Düzayak Sokak'ın adı, Heybeliada'da doğup yaşayan eski Galatasaray ve Milli Takım kaptanı futbolcu Uğur Köken'in adıyla değiştirildi.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:01014d7264b2",
+   "ozet": "Heybeliada'da 63 ada 1 ve 2 parsellerin önüne ilişkin rapor kabul edildi; ne karar verildiği metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:11f66d8b9a33",
+   "ozet": "Heybeliada'daki 95 ada 3 ve 4 parsellerin kullanımına verilmesine ilişkin rapor kabul edildi; kime verildiği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:47a33becb9f4",
+   "ozet": "Hazineye ait Heybeliada 73 ada 3 parselin sosyal ve kültürel tesis alanı olarak belediyeye verilmesi istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:49a3be5d0764",
+   "ozet": "Hazineye ait Heybeliada 65 ada 23 parselin sosyal ve kültürel tesis alanı olarak belediyeye verilmesi istenecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:72169dcfaaff",
+   "ozet": "Hazineye ait Heybeliada 79 ada 7 parselin sosyal ve kültürel tesis alanı olarak belediyeye verilmesi istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:e352f335f867",
+   "ozet": "Hazineye ait Heybeliada 73 ada 11 parselin sosyal ve kültürel tesis alanı olarak belediyeye verilmesi istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:2118317212e4",
+   "ozet": "Heybeliada 56 ada 1 parseldeki çeşmenin adı \"Bahriye Nazırı Çeşmesi\" yerine \"Bahriye Çeşmesi\" oldu; öneriyi meclis üyeleri Oktay Altın ve Dursun Özdemir verdi.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:7616126d1990",
+   "ozet": "Heybeliada 56 ada 1 parseldeki Meydan Çeşmesi'nin adı \"Bahriye Nazırı Çeşmesi\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:0f1e51896059",
+   "ozet": "Heybeliada'daki 23 ada 6 parsel için İl Özel İdaresi'nden ödenek istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:d46bac42c313",
+   "ozet": "Heybeliada'daki 104 ada 3 parsel için İl Özel İdaresi'nden ödenek istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:04d0b55a8f04",
+   "ozet": "Heybeliada'daki 19 ada 3 parseldeki parkın adı \"Şehit Albay Atilla Altıkat Parkı\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:67d3cb14e696",
+   "ozet": "Önceki karardaki hata düzeltildi: Hazineye ait Heybeliada 63 ada 4 parselin belediyenin kullanımına verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:4521b8fd619e",
+   "ozet": "Heybeliada'daki 104 ada 1 parsele ilişkin rapor kabul edildi; ne karar verildiği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:73f11260b3d1",
+   "ozet": "Heybeliada Mahallesi'nde Başkürekçi Sokak sonu ile Zeybek Sokak sonunun kesiştiği sokağın adı \"Yeni Liman Sokak\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:9f6f51726792",
+   "ozet": "Hazineye ait Heybeliada 95 ada 3 ve 4 parseldeki alanın halka açık spor alanı olarak kullanılmak üzere belediyeye verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:a5a2f4923458",
+   "ozet": "Heybeliada 50 ada 1 parseldeki Halk Kütüphanesi'nin yapımı için İl Özel İdaresi'nden kültür katkı payı alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:ca0b19d707a9",
+   "ozet": "Heybeliada 47 ada 5 parseldeki tescilli eski eser yapının restorasyonu için İl Özel İdaresi'nden kültür katkı payı alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:8ed759fef50f",
+   "ozet": "Büyükada 105 ada 1 parsel ve Heybeliada 50 ada 2 parselde inşaat yasağı uygulanmayacak; İmar Komisyonu üyesi Müslüm Şahin karşı oy verdi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:25761ee3fff8",
+   "ozet": "Heybeliada 41 ada 13 parsel için kültür katkı payı alınması görüşüldü; metinde yalnız konu var, sonucu yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:af4793c7184e",
+   "ozet": "Heybeliada 50 ada 2 parsel için kültür katkı payı alınması görüşüldü; metinde yalnız konu var, sonucu yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:e391a5c60129",
+   "ozet": "Heybeliada 73 ada 6 parsel için kültür katkı payı alınması görüşüldü; metinde yalnız konu var, sonucu yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:a88b6a91df40",
+   "ozet": "Heybeliada 22 ada 10 parselin kamu hizmetine ayrılması görüşüldü; metinde yalnız konu var, sonucu yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:f627130fcee9",
+   "ozet": "Heybeliada 50 ada 2 parseldeki binanın yapımı için kültür katkı payı alınması görüşüldü; metinde yalnız konu var, sonucu yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:491428eb103a",
+   "ozet": "Heybeliada 22 ada 2 ve 3 parsellerdeki sağlık ocağı alanı görüşüldü; metinde yalnız konu var, ne karar verildiği yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Adalar",
+     "mahalle": "Heybeliada"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:cccc3661394b",
+   "ozet": "Belediyenin Heybeliada ve Şehit Nadir Güneş araba vapurları ile Horoz Reis ve Hızır Reis teknelerinin yıllık bakım-onarımı ve yakıtı için Başkan, İstanbul Büyükşehir Belediyesi ile protokol imzalayabilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:03f258c4005c",
+   "ozet": "1 yıl görev yapacak 3 kişilik Plan ve Bütçe Komisyonu'na M. Fahri Refiğ, Kazım Şakar ve Hüseyin Çülban seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:106be449cd4d",
+   "ozet": "1 yıl görev yapacak 3 kişilik Hukuk Komisyonu'na M. Fahri Refiğ, Mürvet Çidam ve Kemal Kil seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:4b02e5fc434f",
+   "ozet": "1 yıl görev yapacak 3 kişilik İmar Çevre ve Sağlık Komisyonu'na M. Fahri Refiğ, Kazım Şakar ve Ramazan Dokuzkardeş seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:7774ebe0999f",
+   "ozet": "Belediyenin günlük işlerine bakan kurula 1 yıllığına Mürvet Çidam ve İsmail Gül seçildi; ikisi de 11 oy aldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:109facc977f1",
+   "ozet": "Büyükada Çınar Caddesi No:30'daki Besim Üstünel ve Günel Üstünel Gündüz Bakımevi'nin aylık ücreti 2017 için Adalarda oturan her çocuk için 750 TL, belediye ve kamu personelinin çocukları için 550 TL oldu (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:2d18a62a480e",
+   "ozet": "Başkan, cari harcamalarda kullanmak üzere özel ya da kamu bankalarından 3.000.000 TL borç alabilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:3170dac0067d",
+   "ozet": "Besim Üstünel ve Günel Üstünel Gündüz Bakımevi'nin işleyiş kuralları bazı değişikliklerle kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:5344c9032288",
+   "ozet": "Büyükada'daki Hanımeli Sokak'a, meclis üyesiyken genç yaşta vefat eden Sencer Demirel'in adının verilmesi önerildi ve uygun görüldü; meclisin son kararı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:886e130cfcf4",
+   "ozet": "Büyükada Çınar Caddesi No:30'daki binada Besim Üstünel ve Günel Üstünel Gündüz Bakımevi açılacak; açılış işlemleri ve kurucu temsilci belirleme yetkisi verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:bf2a539fca5e",
+   "ozet": "Burgazada'daki Çakıltaşı Sokak'ın adı, burada yaşayan eski İstanbul milletvekili ve TBMM Başkanvekili Metin Tüzün'ün adıyla değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:08c721032bbc",
+   "ozet": "Belediyenin araba vapuruyla Maltepe İskelesi ile Adalar iskeleleri arasında, Adalar'da hizmet veren hastane ve Kaymakamlığa bağlı kurumların araçları ücretsiz taşınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:4ff8e9c4a813",
+   "ozet": "İSKİ'nin yüklenicisi TARSAN-ASTİ İnşaat'ın araçları, belediyenin araba vapuruyla Maltepe-Adalar arasında 20.10.2017'ye kadar aylık sabit 1.000 TL ücretle taşınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:6966bdf3d88e",
+   "ozet": "İş makinesi kullanımı için ek ücretler belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:bbc7fbaa79d5",
+   "ozet": "Büyükada Çankaya Caddesi No:21'deki adliye binasının yaklaşık 6 aylık onarımı süresince 34 JF 8537 plakalı malzeme aracının araba vapurundan ücretsiz geçmesi uygun görüldü; meclisin son kararı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:d47d4ef172c8",
+   "ozet": "Türkiye Belediyeler Birliği'nin belediyeye bağışladığı hasta nakil aracı kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:31ee70065485",
+   "ozet": "2017'de çalışacak 1 sözleşmeli personele, Maliye Bakanlığı genelgesindeki taban ücret ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:3f655e8ce095",
+   "ozet": "Meclis ve meclis komisyonu üyelerine 2017'de toplantı başına ödenecek ücret belirlendi; tutar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:45d883cb9a65",
+   "ozet": "Başkan yardımcılarına 2017'de ödenecek aylık ücret belirlendi; tutar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:86acff975eda",
+   "ozet": "Konut ve işyerlerinden alınacak çöp toplama ve taşıma ücreti belirlendi, su faturasıyla birlikte alınacak; fiyat listesi karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:aa170440aee8",
+   "ozet": "Adalar'da faaliyet gösteren federe amatör spor kulüplerine, istekleri üzerine nakdi yardım yapılacak; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:38d3dc1c3065",
+   "ozet": "Meclis 2017'de Ağustos ayında bir ay tatil yapacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:bfab56b7c92c",
+   "ozet": "Belediyenin geçen yılki gelir ve giderlerini denetleyecek 3 kişilik kurula Ramazan Dokuzkardeş (11 oy), Mürvet Çidam (12 oy) ve İsmail Gül (12 oy) seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:4af20c4d442b",
+   "ozet": "Zabıtaya bağışlanan 2 adet Lenova marka C40-30 model masaüstü bilgisayar kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:67d154bf0f96",
+   "ozet": "Belediyenin özel güvenlik görevlilerine de zabıta gibi aylık brüt 602 TL fazla çalışma ücreti ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:693c4efee16c",
+   "ozet": "İlçede ekmeğin paketlenerek satılması uygulaması başlatılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:723e5cdb516b",
+   "ozet": "Boş duran 1 jeoloji mühendisi kadrosu mimar kadrosuna çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:84ffe4e54543",
+   "ozet": "Heybeliada Spor Kulübü Derneği'ne nakdi yardım yapılması onaylanmadı; teklifin ilçedeki tüm federe amatör kulüpleri kapsayacak şekilde yeniden hazırlanması istendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:b56911a4d94b",
+   "ozet": "Zabıta personeline 2017'de aylık brüt 602 TL sabit fazla çalışma ücreti ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:db2a050f02c7",
+   "ozet": "Yeni kurulan Bilgi İşlem biriminin görev ve çalışma kuralları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:e1e0a226ded5",
+   "ozet": "Bütçede yol yapımı için ayrılan paranın bir kısmı temizlik hizmetlerine, 350.000 TL'si de müteahhitlik hizmetlerine aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:359eb4c98953",
+   "ozet": "Vefat eden Sencer Demirel'in yerine İmar Çevre ve Sağlık Komisyonu'na Mustafa Fahri Refiğ seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:a1874cca5f0d",
+   "ozet": "Adalarda hasta taşımak için geçici bir hasta nakil aracı alınması ve aracın tamir, bakım, yakıt, sigorta ve vergi giderlerinin belediyece karşılanması için Başkan Atilla Aytaç sağlık kurumlarıyla protokol imzalayabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:aef712415d69",
+   "ozet": "Vefat eden Sencer Demirel'in yerine Plan ve Bütçe Komisyonu'na Kazım Şakar seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:b4ecce0ce7c7",
+   "ozet": "Başkana bağlı yeni bir Bilgi İşlem birimi kuruldu; bilgi işlemle ilgili bütçe kalemleri bu birime aktarılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:d1c22d3bb90d",
+   "ozet": "Kazım Şakar'ın istifasıyla boşalan Hukuk Komisyonu üyeliğine Mustafa Fahri Refiğ seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:0e508135b41a",
+   "ozet": "2017 bütçesi 40.800.000 TL gider ve aynı tutarda gelir tahminiyle kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:365f5a14705b",
+   "ozet": "Sözleşmeli personele 2016'da ödenecek ücret ve ek ödeme oranları belirlendi; tutarlar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:ff25729ad778",
+   "ozet": "Geri dönüşüm atıklarını adalardan araba vapuruyla taşıyan Hakan Karsan (Büyükada), Kerim Kayadibi (Heybeliada) ve Erdal İnce'nin (Burgazadası ve Kınalıada) araçlarına her ada için ayrı aylık sabit ücret uygulanacak; fiyatlar metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:114f36c52d01",
+   "ozet": "Boş duran 1 mühendis kadrosu bilgisayar programcısı kadrosuna çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:6365057ba471",
+   "ozet": "Belediyenin Horoz Reis ve Hızır Reis tekneleriyle Adalar spor kulüplerinin sporcuları, acil olmayan hastalar ve yakınları ile cenazeler ve yakınları anakaraya ücretsiz taşınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:af45cf590223",
+   "ozet": "Büyükada Çınar Caddesi'ndeki 90 ada 29 parselde, 30 numaralı belediye binası kreş olarak kullanılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:c6eb60862dfa",
+   "ozet": "2017'de uygulanacak belediye hizmet ücretleri ile vergi, resim ve harçlar belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:cdaedb621c2f",
+   "ozet": "Büyükçekmece Belediyesi'nin geçici olarak verdiği ve zabıtanın kullandığı 34 ZL 8588 plakalı Renault marka araç satın alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:d908896974d5",
+   "ozet": "İnsan Kaynakları ve Eğitim biriminin görev kurallarına, kendisine bağlanan Bilgi İşlem biriminin görev ve sorumlulukları eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:56ea754a8f4e",
+   "ozet": "Gülen Üstünel'in kreş ve anaokulu olarak kullanılması şartıyla bağışladığı Büyükada 90 ada 29 parseldeki 3 katlı binayı Başkan Atilla Aytaç, işletmesi için 10 yıllığına bu alanda çalışan bir kuruma verebilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:a5139f33b3b1",
+   "ozet": "2017 yatırım planı ve programı kabul edildi; yapılacak işler karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:e3a8e7420f68",
+   "ozet": "Büyükçekmece Belediyesi'nin geçici olarak verdiği ve zabıtanın kullandığı 34 ZL 8588 plakalı 2010 model Renault araç, belediyeye bağış olarak kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:eb4a079097d1",
+   "ozet": "Gülen Üstünel'in Büyükada 90 ada 29 parseldeki 3 katlı binayı kreş ve anaokulu olarak kullanılması şartıyla belediyeye bağışı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:5b0733685934",
+   "ozet": "İstanbul Büyükşehir Belediyesi'nin en az %80'i asfalt olmak üzere yol yapım-onarım ve yeşil alan malzemesi için verdiği 1.061,039,97 TL'yi aşmayan yardım kabul edildi; Başkan ilgili protokolleri imzalayabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:89dd6f8db65d",
+   "ozet": "Turnuva sırasında trafik kazasında hayatını kaybeden lise öğrencisi Yusuf Alkan anısına, her yıl Nisan-Mayıs'ta yapılacak futbol turnuvasının adı \"Adalar Belediyesi Yusuf Alkan Futbol Turnuvası\" oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:d6b4a9521908",
+   "ozet": "Heybeliada Çam Limanı, Burgazada 6 numara ve Çamakya Koyu ile Kınalıada'daki halk plajları için alınan özel güvenlik izinleri, plajlar hazine arazisi olduğu için iptal edilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:21ea8316d199",
+   "ozet": "Büyükada Ayanikola mevkiindeki belediye büfelerinde satılacak ürünlerin fiyatları belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:41e67680c31d",
+   "ozet": "Dilburnu Tabiat Parkı'na yapılacak yürüyüş ve koşu parkuru için malzeme taşıyan kamyonlardan araba vapurunda sefer başına 2.500 TL alınacak; tek tek geçişlerde tarifeden %20 indirim yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

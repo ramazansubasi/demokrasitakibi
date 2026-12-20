@@ -1,0 +1,594 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-adalar:c6bb2696964f",
+   "ozet": "Büyükada 19 ada 28 parseldeki yer için İl Özel İdaresi'nden para istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:ca1541e1cf4e",
+   "ozet": "Büyükada 191 ada 9 parseldeki yer için İl Özel İdaresi'nden para istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:cf686a8d6e85",
+   "ozet": "Büyükada 85 ada 116 parseldeki yer için İl Özel İdaresi'nden para istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:e6375f527e51",
+   "ozet": "Büyükada 232 ada 1 parseldeki yer için İl Özel İdaresi'nden para istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:ec5a51a03b42",
+   "ozet": "Belediyeye ait deniz taşıtlarının belediye işletmelerine devredilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:efab9c8b4d06",
+   "ozet": "Plajların kullanımına ilişkin kurallar kabul edildi; ayrıntılar metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:fa1251d2b94e",
+   "ozet": "Belediye işletmeler biriminin kuruluş, görev ve çalışma kuralları kabul edildi; ayrıntılar metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:0e74237e8696",
+   "ozet": "Büyükada Çınar Meydanı'nda belediyenin düzenlediği parkın adı \"Mimar Mehmet Bölük Kültür Sanat Parkı\" oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:2ef07deacd48",
+   "ozet": "Hıdır Uvaçin'in önergesi üzerine, Oktay Altın'ın önerisiyle Conpaşa Köşkü'nün tamiri kabul edildi; çalışmalar resmi tatil ve mesai saatlerinde yapılmayacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:3683afa2f56b",
+   "ozet": "Yıldız Teknik Üniversitesi Mimarlık Fakültesi ile hazırlanan işbirliği protokolü kabul edildi; protokolün konusu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:7da2a47a0333",
+   "ozet": "Belediyedeki boş kadrolarda değişiklik yapılması, Raffi Hermon Araks'ın önerdiği yazım düzeltmesiyle kabul edildi; değişen kadrolar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:9bb16cdd15a7",
+   "ozet": "Büyükada 76 ada 7 parseldeki yerin 6 ay süreyle şartlı bağış olarak kullanılması kabul edildi; Raffi Hermon Araks'ın önerisiyle yer kültür, sanat ve sosyal etkinliklerde kullanılacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:beb7712da540",
+   "ozet": "Belediyenin Vakıflar Bankası Osmanbey Şubesi'ndeki hesaplarına haciz konulamayacağı kararlaştırıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:c6ef5837a0c5",
+   "ozet": "Belediyenin Vakıflar Bankası Bostancı Şubesi'ndeki hesaplarına haciz konulamayacağı kararlaştırıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:d5b942340046",
+   "ozet": "Kınalıada'da 1 ada 1 parseldeki parkın adı \"Şehit Gazeteci Hrant Dink Parkı\" oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:f93672d23273",
+   "ozet": "Belediyenin Ziraat Bankası Büyükada Şubesi'ndeki hesaplarına haciz konulamayacağı kararlaştırıldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:0c3b0823d094",
+   "ozet": "Belediyenin 2009 yılı kesin hesabı 6 kabul 2 çekimser oyla onaylandı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:8f503c2d0fc9",
+   "ozet": "Tezgâh kurma belgesine ilişkin düzenleme kabul edildi; belgenin şartları ve ücreti metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:de0f8e0550ec",
+   "ozet": "Belediye bünyesinde işletmeler biriminin kurulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:1fcef44b86a8",
+   "ozet": "Belediye çalışanlarının öğle arası, Hıdır Uvaçin'in önerisiyle 12.00-13.00 saatleri olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:d3a22963805e",
+   "ozet": "Görsel kimlik ve logo kararını yeniden görüşülmesi için meclise geri gönderen Belediye Başkanı Mustafa Farsakoğlu'nun önerisiyle konu gündemden çıkarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:ff22f0563cc1",
+   "ozet": "St. Petersburg'daki inceleme programına katılım için yurtdışı izni verildi; kimlerin gideceği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:172096b369bc",
+   "ozet": "Çıkarma gemisinin ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:a57ae71501c7",
+   "ozet": "Belediye için önerilen görsel kimlik ve logo 7 ret oyuyla onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:cdc417b5c476",
+   "ozet": "Genel idari hizmetler sınıfındaki 3 personelin teknik personel sınıfına geçirilmesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:e15ae8ac16f4",
+   "ozet": "Temizlik işinin 3 yıllık tek ihaleyle verilmesine izin verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:5e6899c7453d",
+   "ozet": "Kırgızistan'daki Çolpon-Ata Belediyesi ile kardeş belediye ilişkisi kurulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:653744756519",
+   "ozet": "Belediyenin 2009 yılı faaliyet raporu 6 kabul 4 ret oyla kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:8a7859b663c4",
+   "ozet": "Çıkarma gemisinin palamar ücreti ile gemiyle karaya çıkan kamyonların ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:c0d75c8c8515",
+   "ozet": "Mali hizmetler biriminin görev, yetki ve çalışma kuralları kabul edildi; ayrıntılar metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:e1548e1a4402",
+   "ozet": "Burgazada'da fayton meydanı yanındaki parka \"Dilek Dinç (Güngörmez)\" adının verilmesi, meydanın zaten bir adı olduğu için onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:2372a3b2a4f5",
+   "ozet": "Tarihi Kentler Birliği temsilciliğinden istifa eden Oktay Altın'ın yerine Raffi Hermon Araks seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:650be1cc1310",
+   "ozet": "Belediyenin bir yıl görev yapacak daimi kurul üyeliklerine Dursun Özdemir ve Ali Tokdemir seçildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:66a2a53d5ac3",
+   "ozet": "Divan kâtipliğinden istifa eden Oktay Altın'ın yerine 5 oy alan Ali Tokdemir seçildi; diğer aday Raffi Hermon Araks 3 oy aldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:6e474ba1e1ff",
+   "ozet": "Bir yıl görev yapacak İmar Komisyonu'na Hıdır Uvaçin, Dursun Özdemir ve Mehmet Aykut Mutlu seçildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:83b0962141a3",
+   "ozet": "Bir yıl görev yapacak Hukuk Komisyonu'na Ali Tokdemir, Hıdır Uvaçin ve Raffi Hermon Araks seçildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:8f987ef30d3e",
+   "ozet": "Türk Dünyası Belediyeler Birliği temsilciliğinden istifa eden Oktay Altın'ın yerine Kaya Sönmez seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:cb44b982b9e2",
+   "ozet": "Kentsel tasarım, cephe ve tabela rehberi onaylanmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:eac5e2ccccd9",
+   "ozet": "Bir yıl görev yapacak Plan ve Bütçe Komisyonu'na Dursun Özdemir, Ali Tokdemir ve Ali Ercan Akpolat seçildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:0fe772300640",
+   "ozet": "112 acil yardım istasyonunun kullanımına ilişkin protokolü imzalaması için belediye başkanına yetki verildi; yetki Mustafa Farsakoğlu'nun şahsına değil başkanlık makamına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:484d09056654",
+   "ozet": "Belediye personel kadrolarında değişiklik kabul edildi; değişen kadrolar metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:55bf3ab94667",
+   "ozet": "Heybeliada Sağlık Merkezi'nin yapım ve işletme süresine ilişkin protokol, merkezde 112 acil yardım için bir oda ayrılması eklenerek kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:5ae51265537e",
+   "ozet": "Sözleşmeli personele ödenecek ücretler belirlendi; tutarlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:9af7b42105eb",
+   "ozet": "Film ve fotoğraf çekimi ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:18fd0b64e892",
+   "ozet": "Su püskürtmeli Nilfiks temizlik aracının belediyeye şartlı bağış olarak alınması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:ded4d7f63363",
+   "ozet": "Mali hizmetler çalışanlarına fazla mesai ücreti ödenmesi kabul edildi; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:0ccae0f2aeb0",
+   "ozet": "Adalı Kart bağış sözleşmesini imzalaması için belediye başkanına yetki verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:7b0edeb82325",
+   "ozet": "Belediyeye ait yerlerin kamu hizmeti için tapuya kaydedilmesi önerisi onaylanmadı; yeniden incelenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:7435f55e024b",
+   "ozet": "Hazineye ait Büyükada 98 ada 15 parsel, 112 ada 5 parsel ve 85 ada 116 parselin belediyenin kullanımına verilmesinin istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:8a787270621f",
+   "ozet": "İlçe Satış Komisyonu'na asil üye olarak Hıdır Uvaçin, yedek üye olarak Ali Tokdemir seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:a10cd834694e",
+   "ozet": "Heybeliada Rum İlkokulu binasıyla ilgili öneri kabul edildi; bina için ne yapılacağı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:65334bc21750",
+   "ozet": "Zabıta personeline fazla mesai ücreti ödenmesi kabul edildi; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:6910ee35ffdd",
+   "ozet": "Meclis Temmuz ayında tatile girecek, o ay toplantı yapılmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:86122aba6150",
+   "ozet": "3 kişilik Denetim Komisyonu'na Akif Şekerci, Ali Tokdemir ve Dursun Özdemir'in seçilmesi kararlaştırıldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:88254658784c",
+   "ozet": "Belediye başkan yardımcısına ödenecek aylık belirlendi; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:c52cb994ef43",
+   "ozet": "Meclis üyelerine toplantı başına ödenecek huzur hakkı belirlendi; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:02daced57d6f",
+   "ozet": "Zabıta bütçesinden belediyenin diğer birimlerine para aktarılması kabul edildi; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:25b605407c58",
+   "ozet": "Belediyeye bağlı bir işletme kurulması kabul edildi; işletmenin ne iş yapacağı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:43fdf9f58532",
+   "ozet": "Büyükada 179 ada 10 parseldeki yerin açık-kapalı spor tesisi ve plaj olarak kullanılmak üzere belediyeye verilmesinin istenmesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:6e8b503f531a",
+   "ozet": "Belediyeye ait mülklerin kamu hizmetinde kullanılmak üzere tapuya kaydedilmesi kabul edildi; hangi mülkler olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:b7b230bd5a48",
+   "ozet": "Belediye araçlarının resmi kayda alınması kabul edildi; araçların listesi metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:da3a3f4e095f",
+   "ozet": "Basın, yayın ve halkla ilişkiler biriminin görev ve çalışma kuralları kabul edildi; ayrıntılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:f09f5de8e014",
+   "ozet": "Fen İşleri bütçesinden Mali Hizmetler bütçesine para aktarılması kabul edildi; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:f6debadffb63",
+   "ozet": "Büyükada 80 ada 2 parseldeki yerin, Adalar halkı için spor kompleksi yapılmak üzere belediyenin kullanımına verilmesinin istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:860b727d85be",
+   "ozet": "Büyükada 237 ada 1 ve 2 parsellerle ilgili öneri kabul edildi; ne yapılacağı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:be8038df1144",
+   "ozet": "İlçedeki küçük hayvanlara mikroçip takılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:125958e81022",
+   "ozet": "Bisiklet kurallarında değişiklik kabul edildi; değişikliklerin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:75ce37ee60fe",
+   "ozet": "Belediyenin kredi çekerek borçlanması kabul edildi; tutar ve kaynak metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:bc0713eae18e",
+   "ozet": "İçkili yer haritasında Recep Koç Caddesi için belirlenen mesafe yeniden düzenlendi; yeni mesafe metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:c30f76509c14",
+   "ozet": "Molozun mükellef tarafından geçici depolama alanına taşınma ücreti değiştirildi; yeni fiyat karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:037e3292b941",
+   "ozet": "Belediyenin 2010-2012 bütçesi 6 kabul 4 ret oyla kabul edildi; tutarlar metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:49ba59335469",
+   "ozet": "Belediyenin Ulusal Ahşap Birliği'ne üye olması ve temsilci seçilmesi kabul edildi; temsilcinin adı metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:708b38655a79",
+   "ozet": "Büyükada 85 ada 13 parseldeki yerin 5 yıllığına belediye serası olarak kullanılmak üzere şartlı bağış olarak alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:78e6349dad04",
+   "ozet": "Kent Bilgi Sistemi ihalesi için bütçeden para aktarılması kabul edildi; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:8a1133b6bc0f",
+   "ozet": "Yunanistan'daki Paleo Faliro ile kardeş kent ilişkisini geliştirmek için protokolün yenilenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:908da97740ec",
+   "ozet": "Belediyenin olması gereken personel kadro sayıları belirlendi; sayılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:c7756aad125b",
+   "ozet": "Belediye hizmetlerinin 2010 ücretleri belirlendi; Akif Şekerci'nin önerisiyle fotokopi ücretsiz oldu, diğer fiyatlar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:002bc724a805",
+   "ozet": "İnsan kaynakları ve eğitim biriminin görev ve çalışma kuralları kabul edildi; ayrıntılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:58a0b4f01056",
+   "ozet": "Büyükada 126 ada 23 parseldeki tarihi Kaymakamlık Binası Lojmanı'nın yapımı için İl Özel İdaresi'nden para istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:f37210cee9be",
+   "ozet": "Belediye başkanına, memurların üye olduğu TÜM-BEL-SEN sendikasıyla toplu sözleşme yapma yetkisi verildi; öneri Ali Ercan Akpolat, Hıdır Uvaçin, Ali Tokdemir, Dursun Özdemir ve Oktay Altın'dan geldi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:094c9c5e2d39",
+   "ozet": "Büyükada İskelesi'nden 222 ada önündeki kıyı dolgu alanına kadar olan alanın belediyenin kullanımına verilmesinin istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:5afee15e4a4d",
+   "ozet": "Belediyeye ait bir şirket kurulması kabul edildi; şirketin ne iş yapacağı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:6be00bdcc064",
+   "ozet": "Büyükada 182 ada 35 parseldeki yerin belediyenin kullanımına verilmesinin istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:74739846a4c8",
+   "ozet": "Belediye işlerinde gönüllü katılımın kurallarını belirleyen Gönüllü Katılım Yönergesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:7dd56cf00e10",
+   "ozet": "İSPARK'ın işlettiği Bostancı otoparkının, adalıların yararlanması ve belediyeye gelir sağlaması için belediyeye ücretsiz verilmesinin istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:851ecb8dd5ca",
+   "ozet": "Büyükada 85 ada 53 parseldeki yerin açık pazar olarak kullanılmak üzere belediyeye verilmesinin istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:8cfe615a655d",
+   "ozet": "Fen İşleri bütçesinden başka kalemlere para aktarılması kabul edildi; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:a15fe687a87d",
+   "ozet": "Büyükada 189 ada 2 parseldeki yerin belediyenin kullanımına verilmesinin istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:a5c73079e1aa",
+   "ozet": "Büyükada 85 ada 65 parseldeki yerin belediye hizmet binası olarak kullanılmak üzere belediyeye verilmesinin istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:d1f4966234d2",
+   "ozet": "Büyükada Ayanikola mevkiinde 53 ve 64 adalardaki 4 ve 7 parseller ile önlerindeki alanın belediyenin kullanımına verilmesinin istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:dd0fe13a9c44",
+   "ozet": "Büyükada 169 ada 10, 11, 16 ve 18 parsellerin halka açık plaj olarak kullanılmak üzere belediyeye verilmesinin istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:deac7f7a5049",
+   "ozet": "Temizlik hizmetinin birden fazla yılı kapsayan tek ihaleyle alınmasına 2 yıl süreyle izin verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:ec48b524e4c0",
+   "ozet": "Büyükada 179 ada 10 parselin halka açık plaj olarak kullanılmak üzere belediyeye verilmesinin istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:3f2482cafe90",
+   "ozet": "İmar ve şehircilik biriminin görev ve çalışma kuralları kabul edildi; ayrıntılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:65188d8db69f",
+   "ozet": "Büyükada 205 ada 4, 5, 6 parsellerin önündeki 850 m² denizden doldurulmuş Yörükali alanının hazineden, bu parsellerin de Büyükşehir'den ücretli ve süreli olarak belediyeye verilmesinin istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-adalar:660c08cd67de",
+   "ozet": "Mali hizmetler biriminin görev ve çalışma kuralları kabul edildi; ayrıntılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:7eff12ba59ad",
+   "ozet": "Plan ve proje biriminin görev ve çalışma kuralları kabul edildi; ayrıntılar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-adalar:a407a3e07027",
+   "ozet": "Maltepe ilçesinde 288 ada önündeki Maltepe İskelesi alanının belediyeye ücretsiz verilmesinin istenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
