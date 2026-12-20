@@ -1,0 +1,720 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-kartal:97d7d0c5a516",
+   "ozet": "Yukarı Mahallesi'ndeki 606 ada 1 parselin plandaki kullanımına yapılan itiraz, parsel riskli alanda kaldığı için onaylanmadı; yeni plan gelince yeniden ele alınacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:e5adda5fbcc1",
+   "ozet": "Yukarı Mahallesi'ndeki 5588 ada 359 parsel, komşu binaların sahiplerinin isteğiyle planda yeniden park alanı yapıldı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:6469ee48dea2",
+   "ozet": "5765 ada 317 parselde binanın ön bahçe mesafesinin 5 metre olacak şekilde yeniden düzenlenmesi, meclis üyesi Osman Güdü'nün önerisiyle onaylanmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:698d3660a7af",
+   "ozet": "2274 ada 495-496, 7870 ada 1, 7871 ada 1 ve 7872 ada 2-3 parsellerde planda 24.50 metre yüksekliğe kadar izin verilen bina kütlesi kaldırıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:45d10e8ae3a2",
+   "ozet": "2581 ada 14 parselde yapılabilecekler, hazırlanan yeni plan paftasındaki şekliyle değiştirildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:84f255553e40",
+   "ozet": "Yukarı Mahallesi'ndeki 1321 ada 9 ve 10 parsellerin önündeki mevcut yolun kapatılması isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:037fc1fdb664",
+   "ozet": "Yukarı Mahallesi'ndeki 7942 ada 30 parselden geçen planlı yolun kaldırılması isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:2b36d541648b",
+   "ozet": "Yukarı Mahallesi'ndeki 5588 ada 359 parselin yeniden park alanı yapılması isteği şimdilik onaylanmadı; parselin hazineden satışıyla ilgili bilgi istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:2b97d2c4e103",
+   "ozet": "Yukarı Mahallesi'ndeki 3548 ada 1 parsel, üzerinde 2 katlı bina olduğu için park alanından çıkarılıp yeniden konut ve ticaret alanı yapıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:6026d8dd7ea0",
+   "ozet": "Yukarı Mahallesi'ndeki 1823 ada 33 parselin park alanından çıkarılması için yer sahibi Suriye Keleşoğlu'nun isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:da8a4d5971fe",
+   "ozet": "Yukarı Mahallesi'ndeki 1317 ada 28 parselin büyük kısmı planda yolda kalıyordu; parseldeki ruhsatlı ve iskanlı bina dikkate alınarak plan yeniden düzenlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:0b5de616f2be",
+   "ozet": "Yukarı Mahallesi'ndeki 2853 ada 7-8 parsellerde yapılabilecekler, hazırlanan yeni plan paftasındaki şekliyle değiştirildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:24a939252d34",
+   "ozet": "Yukarı Mahallesi'ndeki 5765 ada 331 parselin plana itirazı onaylanmadı; parsel, yola ve parka bırakılan alan %40'ı aşsa da yapılaşmayı parselin %60'ı üzerinden hesaplama hakkından yararlanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:2f81a4491522",
+   "ozet": "Yukarı Mahallesi'ndeki 2274 ada 36 parselde okul, park gibi kamu alanlarına ayrılan kısımların konut alanına çevrilmesi isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:392fbd179a35",
+   "ozet": "Yukarı Mahallesi'ndeki 2581 ada 14 parselin yanındaki planlı yolun kapatılması isteği onaylanmadı; mevcut binaların yola taştığı belirtildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:18bc5cf893e0",
+   "ozet": "Yukarı Mahallesi'ndeki 2199 ada 170 ve 171 parsellerde yola bırakılan alanların iptali ve güneydeki yolun kaldırılması isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:40a67f8a38f6",
+   "ozet": "Yukarı Mahallesi'ndeki 3295 ada 12 parsel sahibinin yeni plana itirazı onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:ddc3ccd600fe",
+   "ozet": "Yukarı Mahallesi'nde Cuma günleri Cumhuriyet Caddesi ve çevre sokaklarda kurulan Kartal Merkez Semt Pazarı'nın kaldırılması ya da taşınması için bir kurul oluşturulup rapor hazırlanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:03a68215e8fa",
+   "ozet": "2013 yılı yatırım programı kabul edildi; yatırım listesi karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:8dd174ac2070",
+   "ozet": "Yukarı Mahallesi'ndeki 2663 ada 584 parsel ile 2357 ada 6 parselde, parsel sahibinin hazırlattığı plan değişikliği kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:c16fe50ed0ee",
+   "ozet": "2855 ada 265 parsele 13x21 metre ölçülerinde, 5 kat yüksekliğinde bina yapılabilmesi için plan değişikliği kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:64a26d06e83e",
+   "ozet": "Yukarı Mahallesi'ndeki 262 ada 4 parselin sahibi Milli Emlak'ın plan değişikliğine itirazı onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:8e546317eabc",
+   "ozet": "Yukarı Mahallesi'ndeki 1969 ada 212-216, 1970 ada 217 ve 1971 ada 218 parsellerde, büyük ölçekli plana uygun hazırlanan plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:97ab2a5a6314",
+   "ozet": "Yukarı Mahallesi'ndeki 1969 ada 212-216, 1970 ada 217 ve 1971 ada 218 parsellerin yeşil alan ve sosyal-kültürel tesis alanı yapılmasına ilişkin plan değişikliği, Osman Güdü'nün önerisiyle onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:ba8e89305503",
+   "ozet": "Yukarı Mahallesi'ndeki 5714 ada 53 parsel (3107 m²) ile Soğanlık'taki 5704 ada 31 parsele (6789 m²) kat karşılığı konut yaptırması için Başkana yetki verildi; birer daire gecekondu hak sahiplerine verilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:b0c62d64e532",
+   "ozet": "2855 ada 265 parsele 13x21 metre ölçülerinde, 5 kat yüksekliğinde bina yapılabilmesi için plan değişikliği kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:4dd4048446b2",
+   "ozet": "Yukarı Mahallesi'ndeki 5765 ada 317 parsel için sahibinin istediği plan değişikliği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:7d466be37ada",
+   "ozet": "Yukarı Mahallesi'ndeki 2183 ada 331 ve 332 parsellerde, sahibinin istediği plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:8690b20cd8c6",
+   "ozet": "Yukarı Mahallesi'ndeki 2400 ada 19-24 parseller arasındaki yolun ticaret ve konut alanına çevrilmesi isteği, İbrahim Doğan'ın önerisiyle onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:a20f37651e61",
+   "ozet": "Yukarı Mahallesi'ndeki 2400 ada 19,20,21,22,23,24 parsellerde, sahibiyle görüşülerek hazırlanan plan paftasındaki düzenleme kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:4c643aeb2dff",
+   "ozet": "5583 ada 193 parselde Şehit Dursun Kaya Sokağı'nın böldüğü okul alanının doğusuna 7 metrelik yol açılarak plan yeniden düzenlendi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:6141577d831d",
+   "ozet": "2274 ada 408, 2846 ada 1 ve 2847 ada 1 parsellerde, AYEDAŞ'ın isteği üzerine gündeme gelen değişiklik yapılmadı; yapı ve yol hattı mevcut plandaki gibi kalacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:682ca8457ee5",
+   "ozet": "Park ve bahçe hizmet alımlarından 2.800.000 TL, yol yapım giderlerinden 3.000.000 TL araç kiralama giderlerine aktarıldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:6e41bfae0860",
+   "ozet": "2370 ada 788 parseldeki park alanına sahiplerin itirazı onaylanmadı; park, mahkeme kararıyla parası ödenen eski 116 parselin yola bırakılan kısmı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:71f8ef8dc655",
+   "ozet": "Cemevleri ibadethane sayılacak ve ibadethanelere tanınan belediye hizmetlerinden yararlanacak; Nihal Korkmaz'ın önerisiyle elektrik, su ve doğalgaz faturaları da belediyece ödenecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:8109552e965d",
+   "ozet": "Geçici kış bahçesi izni için aranacak şartlar belirlendi; iki belge ücretinde 10'ar TL indirim yapıldı, fiyat listesi karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:af18c0dbe5e8",
+   "ozet": "1995'te satın alınan 2248 ada 60 parsel park alanından çıkarılıp konut alanı yapıldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:b3917677db16",
+   "ozet": "4341 ada 77 parsel sahibinin plana itirazı kabul edildi; plan paftasında düzeltme yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:b7bd2f6161ad",
+   "ozet": "Elektrik hattı koruma şeridi altında kalan parseller için yapılan plan değişikliğindeki yanlışlık düzeltildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:c7d8396a8ddf",
+   "ozet": "Tapuda Yakacık olarak geçen bölgedeki 5853, 5867 ve 2636 adalardaki parsellerde nüfus ve bina yoğunluğunu artıracak plan değişikliği onaylanmadı; mevcut plan korunacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:e390c996bf54",
+   "ozet": "1088 ada 5 parselde yapılaşma hakkı (emsal) 1.25'ten 1.50'ye çıkarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:85d4def49456",
+   "ozet": "Evsel çöp ücret tarifesi, Nihal Korkmaz'ın önerisiyle onaylanmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:a2b2290ed2cb",
+   "ozet": "Cuma Ergünç'ün vefatıyla boşalan İmar Komisyonu üyeliğine Hüseyin Tozkoparan seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:2c63f7860ff6",
+   "ozet": "Binaların görünümünü değerlendirecek bir Estetik Kurulu kurulması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:64726ee2152a",
+   "ozet": "Başkan Altınok Öz'e, İstanbul Kalkınma Ajansı'na sunulacak madde ve davranış bağımlılığıyla mücadele amaçlı Özgürlük Buluşmaları Projesi için belediye adına imza yetkisi verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:78676bc8a833",
+   "ozet": "E-5 Kuzeyi planında hisseli ve kamu parsellerinde başlamış eski usul düzenlemeler tamamlanacak, ancak bundan sonra bu usulle yeni düzenleme yapılamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:8efb0841ee5d",
+   "ozet": "Tapuda Yakacık olarak geçen bölgedeki 945 ada 4 ve 13 parsellerin plan değişikliği için henüz karar verilmedi; sahibinin hazırladığı ağaç ölçüm çiziminin doğruluğu kontrol edilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:eccbf4162ee3",
+   "ozet": "Tapuda Yakacık olarak geçen bölgedeki 2677 ada 63 parselin plan değişikliği için henüz karar verilmedi; ilk parselden bu yana yola ve kamuya bırakılan alanların oranı hesaplanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:0682d4568a3b",
+   "ozet": "Belediyedeki boş kadrolarda değişiklik yapıldı; değişen kadroların listesi karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:6c9900d9ae60",
+   "ozet": "Başkan Altınok Öz'e, İstanbul Kalkınma Ajansı'na sunulacak İş'te Kadın İmzası Projesi için belediye adına imza yetkisi verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:72bbb3aa6f01",
+   "ozet": "Edirne'nin Havsa Belediyesi ile kardeş kent ilişkisi kuruldu (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:bdac8f95e4cf",
+   "ozet": "Belediye çalışanlarının disiplin amirlerini belirleyen kurallar kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:3d2fa9d7d546",
+   "ozet": "Meclis başkanı ve üyelerine toplantı başına ödenen ücretin hesaplandığı gösterge rakamı 135.000'den 137.280'e düzeltildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:1312e5c76282",
+   "ozet": "2015 yılında belediyede geçici işçi çalıştırılması, Perihan Sevim'in düzeltmesiyle kabul edildi; işçi sayısı metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:4e74a716ac83",
+   "ozet": "5. derecedeki 1 mühendis ve 2 bilgisayar işletmeni kadrosu kaldırılıp yerine 3. dereceden aynı sayıda kadro açıldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:5831a0c318d8",
+   "ozet": "Tapuda Soğanlık olarak geçen bölgedeki 1079 ada 3 parsel için istenen plan değişikliği onaylanmadı; sahibi gerekli belgeleri tamamlarsa yeniden ele alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:7564fe14948a",
+   "ozet": "Belediyedeki sözleşmeli personelin 2015 ücretleri belirlendi; ücretler karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:9e6138d0aa9c",
+   "ozet": "7882 ada 1 parseldeki düzenlemeye yapılan itirazlar onaylanmadı; 10 metrelik yol daraltılmayacak, 1.75 olan yapılaşma hakkı artırılmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:677430046375",
+   "ozet": "A4 boyutunda jeoloji haritası ve yerleşime uygunluk haritası 75.00 TL artı KDV'ye verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:d808748d52c8",
+   "ozet": "Günün 24 saati görev yapan zabıta memurlarına, yasanın izin verdiği en yüksek tutarda aylık sabit fazla mesai ücreti ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:f1835d0d5863",
+   "ozet": "Esnafın kullandığı terazi ve ölçü aletlerinin kontrolü için 2015 ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:80302d6163c8",
+   "ozet": "Meclis başkanı ve üyelerine meclis ve komisyon toplantılarına katıldıkları her gün için ödenecek ücret belirlendi; tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:d20cbcf6f4ea",
+   "ozet": "Belediyedeki dolu kadrolarda değişiklik yapıldı; değişen kadroların listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:9bf21eed4174",
+   "ozet": "Meclis 2015 yılında Ağustos ayında 1 ay tatile girecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:ead90e31bce3",
+   "ozet": "2015 yılı hesaplarını inceleyecek 5 kişilik Denetim Komisyonu'na gizli oylamayla Yusuf Altay, Perihan Sevim, Önder Turmuş, Yunus Fırat Aydın ve Metin Bektaş seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:136472a4d2df",
+   "ozet": "E-5 Kuzeyi'nde derelere binaların ne kadar yaklaşabileceğini belirleyen sınırlar ve dere alanları için plan değişikliği kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:6bdcf3fb3ae6",
+   "ozet": "2587 ada 285 parsel için plan notlarındaki değişikliğe yapılan itiraz onaylanmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:8fc89fc71b2f",
+   "ozet": "Yalova'nın Çınarcık ilçesindeki Koru Belediyesi ile kardeş kent ilişkisi kuruldu (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:ac2434494547",
+   "ozet": "Belediyedeki dolu kadrolarda değişiklik yapıldı; değişen kadroların listesi karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:e0c4555ac909",
+   "ozet": "Mali hizmetlerin çalışma usullerini belirleyen kurallarda yapılan düzeltmeler kabul edildi; düzeltmelerin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:3039c3d87b7d",
+   "ozet": "2290 ada 110 ve 7669 ada 1-2-5-6 parsellerin itirazı için henüz karar verilmedi; Çanakkale Caddesi'nin tamamının mevcut durumu plana uydurulacak şekilde yeni çalışma hazırlanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:315924fe9102",
+   "ozet": "Kıbrıs'taki Esentepe Belediyesi'nin davetinin kabulü onaylandı; davetin içeriği metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:4309435cfaae",
+   "ozet": "Belediyedeki dolu kadrolarda değişiklik yapıldı; değişen kadroların listesi karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:7db3046b8515",
+   "ozet": "Belediyedeki dolu kadrolarda değişiklik yapıldı; değişen kadroların listesi karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:9a456916eb34",
+   "ozet": "Belediyedeki boş kadrolarda değişiklik yapıldı; değişen kadroların listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:dba7021fa834",
+   "ozet": "2274 ada 408, 2846 ada 1 ve 2847 ada 1 parseller için henüz karar verilmedi; AYEDAŞ'ın yazısı dosyada olmadığı için eklenmesi istendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:855852d65b13",
+   "ozet": "Destek hizmetleri için dışarıdan hizmet alımı ihalesi yapılması kabul edildi; işin kapsamı ve süresi metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:87fbc80ba01c",
+   "ozet": "Bütçe kalemleri arasında 3.878.000 TL aktarma yapılması kabul edildi; hangi kalemlerden aktarılacağı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:a09114b181e9",
+   "ozet": "Park ve bahçe işleri için ihaleyle personel çalıştırılması kabul edildi; personel sayısı ve süre metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:f771d538f0f1",
+   "ozet": "Çocuk Ağız ve Diş Sağlığı Merkezi'nde çalışacak personel için hizmet alımı ihalesi yapılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:a68827fff47b",
+   "ozet": "2015 bütçesi 320.000.000 TL olarak kabul edildi; en büyük kalemler mal ve hizmet alımı 122.405.468,55 TL, yatırım (sermaye) giderleri 102.300.000 TL ve personel 51.980.742,25 TL.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:3dd07da2aa0f",
+   "ozet": "Belediyenin 2015 yılı performans programı kabul edildi; programın içeriği karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:4dd66b17dce1",
+   "ozet": "Belediyenin 2015-2019 stratejik planı, 8 sayfalık düzeltmelerle kabul edildi; planın içeriği karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:d404851404c6",
+   "ozet": "2694 ada 187-188 parsellerde nüfus ve bina yoğunluğunu artıracak plan değişikliği onaylanmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:fb22a04d811c",
+   "ozet": "Tapuda Soğanlık olarak geçen bölgedeki 1120 ada 3 parselin ortasından geçen yolun park tarafına kaydırılması isteği onaylanmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:3d615371439d",
+   "ozet": "Çevre temizliği işi için 01.01.2015-31.12.2017 arasını kapsayan 3 yıllık ihaleye çıkılmasına yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:3d7062c805c0",
+   "ozet": "Zabıtaya yardımcı personel için 01.01.2015-31.12.2017 arasını kapsayan 3 yıllık hizmet alımı ihalesi yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:950321fa3211",
+   "ozet": "Belediyenin 2587 ada 704 parsel ile 8397 ada 5 parseldeki hisselerinin satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:29bdaa5f5a5d",
+   "ozet": "4341 ada 77 parselin itirazı için henüz karar verilmedi; yola çıkışı olan 4341 ada 155 ve 159 parsellerdeki mevcut binaların ve ruhsatların bilgisi istenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:2df72008c9e3",
+   "ozet": "Avrupa Birliği ve Dış İlişkiler Komisyonu'na Gülcemal Fidan, Ali Ekber Şahin, Yücel Süslü, Fatma Genç Ünay ve Yunus Fırat Aydın seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:4063effc2fa1",
+   "ozet": "Taner Özdemir'in istifasıyla boşalan Kültür ve Sanat Komisyonu üyeliğine Halil Şener seçildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:6091914368cc",
+   "ozet": "Başkan Yardımcısı Gülcemal Fidan, Belçika'da yapılacak ICLEI Avrupa Üyeler Meclisi toplantısına katılmakla görevlendirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:7404dae22e56",
+   "ozet": "Yakacık Vergi Dairesi'ndeki taşınmaz değer belirleme ve satış kuruluna Hüseyin Tozkoparan asıl, Mehmet Tirgil yedek üye olarak seçildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:7a2bfddc5fd9",
+   "ozet": "Eğitim Komisyonu'na Tuncay Şahan, Mehmet Tirgil, Medet Kıskanç, Fatma Filiz Elibol ve Nimet Çelik seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:8149734bc900",
+   "ozet": "Tapuda Soğanlık olarak geçen bölgedeki 4485 ada 38, 164, 165, 183, 191, 193 ve 305 parseller için, üst plan ve dere kenarı yapılaşma sınırlarına uygun yeni plan kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:fa1cef77525a",
+   "ozet": "Demiryolu kenarındaki parsellerde binaların demiryoluna ne kadar yaklaşabileceği, Marmaray proje sınırı ve Devlet Demiryolları mülkiyet sınırına göre yeniden belirlendi; eski 15 metrelik kural kaldırıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:09c20391b0e9",
+   "ozet": "616 ada 6 parseldeki tescilli tarihi yapının belediyece satın alınıp onarılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:3aeda8de4faf",
+   "ozet": "Fatma Genç Ünay'ın önerisiyle mecliste Avrupa Birliği ve Dış İlişkiler Komisyonu kuruldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kartal:201cbe54e2c1",
+   "ozet": "Deprem dönüşümü biriminin görevlerine, ev sahiplerinin dönüşüm için istediği imar haklarına yönelik plan önerileri hazırlamak eklendi; yıkım bildirimi ve elektrik kesme kuralları yenilendi, ücretler karar ekinde, metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  }
+ ]
+}
