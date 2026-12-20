@@ -11,5 +11,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -e ".[dev]"
-      - run: pytest -q
+      - run: pip install -e ".[dev,tarayici]"
+      # Harita/Uydu düğmeleri gerçek tarayıcıda denenir (tests/test_harita_dugmeleri.py)
+      - run: python -m playwright install --with-deps chromium
+      - run: pytest -q -rs
