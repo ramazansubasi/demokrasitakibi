@@ -1,0 +1,606 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-5",
+ "kararlar": [
+  {
+   "id": "istanbul-kadikoy:b304113e5d93",
+   "ozet": "Belediye, kentiçi ulaşım üzerine çalışan Avrupa ağı EIT Urban Mobility'ye üye olacak; 10.000 avroluk aidat TÜBİTAK desteğiyle karşılanacak, 2023'te ücret alınmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:80afecce52ac",
+   "ozet": "Belediyede müzelerin işlerini yürütecek yeni bir Müze Müdürlüğü kuruldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:5f1773ed1156",
+   "ozet": "Damla Muhcu Yılmaz ve Erdem Çağlar Kocabey, AB destekli SUPERSHINE projesinin 17-18 Kasım 2022'deki Roma açılış toplantısına görevli gönderilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:74d70ffb30e0",
+   "ozet": "Rana Beşe Sağlık Polikliniği için bir bağışçının alacağı cihaz, kullanılacağı odaya bağışçının adının yazılması şartıyla bağış olarak kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:77e08d22b2eb",
+   "ozet": "Belediye Başkanı Şerdil Dara Odabaşı, 22-24 Kasım 2022'de Kopenhag'daki DSÖ Avrupa Sağlıklı Şehirler toplantı ve konferansına görevli gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:c8f0b6a29847",
+   "ozet": "Şerdil Dara Odabaşı, Aynur Şule Sümer ve Ozan Neli, 15-17 Kasım 2022'de Barselona'daki Akıllı Şehir Fuarı ve Kongresi'ne Making City projesi kapsamında görevli gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:f30b74247936",
+   "ozet": "Mert Yaman, 23-25 Kasım 2022'de Fransa'nın Grenoble kentindeki 10th Informed Cities Forum'a görevli gidecek; 750 avroya kadar seyahat desteği masraflardan düşülecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:92d1a27c5426",
+   "ozet": "Belediyenin 2023 yılı Performans Programı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:e4aa22a50b2e",
+   "ozet": "Belediyenin 2023 bütçesi 2.450.000.000 TL olarak kabul edildi; 2024 için 3.185.000.000 TL, 2025 için 3.822.000.000 TL öngörülüyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:04c8f0398e2e",
+   "ozet": "Tam zamanlı sözleşmeli çalıştırılacak 15 personelin 31.12.2022'ye kadar alacağı ücret ve ek ödeme belirlendi; tutarlar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:14b8f03dc9a8",
+   "ozet": "Belediyede yardımcı hizmetler sınıfındaki 1 boş kadro, teknik hizmetler sınıfına aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:3911ab67829c",
+   "ozet": "Makine İkmal Bakım ve Onarım Hizmetleri biriminin görevlerine yeni işler eklendi; birimin çalışma kuralları buna göre yenilendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:72a34043e58b",
+   "ozet": "Belediye ile Türkiye Aile Sağlığı Planlaması Vakfı arasında cinsel sağlık ve üreme sağlığı bilgilendirme ve danışmanlık merkezi için iş birliği protokolü onaylandı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:a4c5014e88d8",
+   "ozet": "2023 ücret tarifesi kabul edildi; Kadıköy cadde ve sokaklarında uzun metrajlı film/dizi çekimi günlüğü gündüz 10.500,00 TL, gece 12.000,00 TL oldu. Diğer fiyatlar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:e29ce560df4e",
+   "ozet": "Mert Yaman ve Taylan Apaydın, 15-16 Kasım 2022'de Lisbon'daki TRA 2022 Konferansı'na konuşmacı olarak görevli gidecek; Mert Yaman'a verilen 750 avroluk destek masraflardan düşülecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:d13faafb9d96",
+   "ozet": "Şehit yakınları ve gazilere hizmet verecek bir Şehit Aileleri ve Gazi Hizmetleri Şefliği kurulması için sosyal destek biriminin çalışma kuralları değiştirildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:68fddbaf8ebb",
+   "ozet": "Kültür ve Sosyal İşler Müdürü Alişan Çapan, 20-23 Ekim 2022'de Lizbon'daki Womax Dünya Müzik Fuarı'na görevli gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:0429e5895b9c",
+   "ozet": "İstanbul Anadolu Cumhuriyet Başsavcılığına çakar, lamba ve siren takılı 1 makam aracı verilecek; aracın kasko, sigorta, bakım, yakıt ve geçiş giderlerini belediye karşılayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:276d298739fd",
+   "ozet": "Fen İşleri Müdürü Taylan Apaydın ve Nedim Yusuf Balcı, 24-30 Ekim 2022'de Münih'teki BAUMA MUNİCH 2022 İnşaat Makineleri Fuarı'na görevli gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:8ae0eae5c58c",
+   "ozet": "YDA Sağlık Yatırım ve İşletme Sanayi Ticaret A.Ş.'nin şartsız bağışladığı 2 adet 400 ZE elektrikli mini yol süpürme aracı kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:aa20ef64249c",
+   "ozet": "Belediyeye ait hizmet araçlarının plakaları, hangi birimde ve ne amaçla kullanılacakları onaylandı; araç listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:fe305b68eab6",
+   "ozet": "Belediyenin 34 EM 3630 plakalı 2007 model Mercedes Sprinter minibüsü, 1.000,00 TL'ye Yayla Dere Belediyesine satılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:2c881e69e8f1",
+   "ozet": "Yardımcı hizmetler sınıfındaki 23 boş kadronun 12'si teknik hizmetler sınıfına aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:4a85707df8a3",
+   "ozet": "Yüksek enflasyon nedeniyle 2022 bütçesine 392.772.000,00 TL ek ödenek eklendi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:bcf7b9513e84",
+   "ozet": "Kültür ve sosyal işler birimine bağlı yerlerin ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:d63e611f028b",
+   "ozet": "Altyapı kazı izinlerinde kullanılacak 2022 yılı kazı (tranşe) birim fiyatları ve malzeme kayıp bedelleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:0046e4561bf2",
+   "ozet": "Mert Yaman, 11-12 Ekim 2022'de ULaaDS projesinin Groningen çalışma ziyaretine görevli gidecek; 800 avroya kadar yol ve konaklama desteğini Eurocities karşılayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:216204d309ea",
+   "ozet": "Elif Duygu Adıgüzel ve Can Nurkan Akbal, 27-29 Eylül 2022'de Amman'daki Sürdürülebilir Belediye Ortaklıkları Konferansı'na görevli gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:59c40011b275",
+   "ozet": "Belediye hizmetlerinde kullanılmak üzere 01.01.2023-30.09.2024 arasında 21 ay süreyle farklı tür ve kapasitede sürücüsüz araç açık ihaleyle kiralanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:b774fc7c3d60",
+   "ozet": "KSH Kayseri Sağlık şirketinin şartsız bağışladığı 2 Goupil G1 elektrikli hizmet aracı ve 2 adet 400 ZE elektrikli mini yol süpürme aracı kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:16676e8efcf5",
+   "ozet": "Depremde riskli bulunan binaların yıkım ruhsatı işlerini Kentsel Yenileme Bürosu, riskli olmayan binalarınkini Yapı Denetim Bürosu yürütecek şekilde yapı kontrol biriminin çalışma kuralları değişti.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:a13c81ea4481",
+   "ozet": "İnşaat firmalarına 10:00-16:00 arasında verilen günlük yol daraltma izni için günlük 1000 TL ücret alınacak; güvenlik önlemi, yön tabelası ve alternatif yol şartı aranacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:edd6fd1c79f5",
+   "ozet": "Tam zamanlı sözleşmeli çalıştırılacak 3 kadro unvanı için 31.12.2022'ye kadar ödenecek ücret ve ek ödeme belirlendi; tutarlar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:f0610d0e7f4a",
+   "ozet": "Belediyenin kadrolu işçilerine toplu sözleşme gereği 29.02.2024'e kadar günlük net 55,00 TL yemek kartı verilmesi için açık ihaleye çıkılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:30286bc5a3f3",
+   "ozet": "Tam zamanlı sözleşmeli çalıştırılacak 1 avukatın 31.12.2022'ye kadar alacağı ücret ve ek ödeme belirlendi; tutarlar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:3e58e841be00",
+   "ozet": "İstanbul Büyükşehir Belediyesinin ilçe belediyelerine şartlı bağış olarak vereceği para ve malzeme yardımının kabul edilmesine karar verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:99032329aca5",
+   "ozet": "Duygu Kahraman, AB destekli CONSIDER endüstriyel miras projesi için 29 Temmuz-4 Ekim 2022 arasında Almanya'daki Ruhr Üniversitesi'ne görevli gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:016a8b2c5590",
+   "ozet": "İlçede yenilenecek tüm binalara ruhsat verilirken enerji kimlik belgesinde en az B sınıfı enerji performansı şartı aranacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:4827faf1775f",
+   "ozet": "Selamiçeşme Özgürlük Parkı'nın 2022 fiyatları belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:64978d1e57a0",
+   "ozet": "Belediyede çalışan memurların kadro derecelerinde değişiklik yapıldı; değişiklik listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:eb86732850df",
+   "ozet": "2022 Yaz Spor Okulu ücretleri belirlendi: Özgürlük Spor Merkezi dönem başına 100 TL, Koşuyolu Spor Merkezi 200 TL, Kalamış Spor Merkezi kay kay dersi 50 TL.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:4a7f8b94a261",
+   "ozet": "Meclis üyesi Ayfer Yazkan Kubal, 4-9 Temmuz 2022'de İtalya'nın Pollica kentindeki ırkçılıkla mücadele gençlik eğitim kampına görevli gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:5fb8af769421",
+   "ozet": "D-100 ile Marmara Denizi arasındaki bölgenin imar planı notları değişti: özel ilköğretim alanlarına anaokulu ve kreş yapılabilecek, en yüksek bina boyu 12.50 m'den 14.50 m'ye, 15.50 m'den 18.00 m'ye çıktı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:a09fa96f5f68",
+   "ozet": "Mert Yaman, 20-23 Haziran 2022'de Antwerp'teki FastTrack Kapasite Geliştirme Haftası'na görevli gidecek; MOBIEL21'in verdiği 750 avroya kadar destek masraflardan düşülecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:48242c48607c",
+   "ozet": "Tapuda 'Tuğlacıbaşı' olarak geçen bölgede 3105 ada 247 parselin yanındaki belediyeye ait 152,01 m²'lik yol fazlası alanın, karşılığında bina katı alınarak inşaat yaptırılması için Başkana yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:137628fdae28",
+   "ozet": "Belediye halı sahalarını özel okullar ayda en çok sekiz gün için 4000 TL'ye kullanabilecek; plaj voleybolu sahası gündüz 60 TL, 19:00'dan sonra 80 TL oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:3420851142bb",
+   "ozet": "Belediyenin çocuk yuvaları ve kreşlerinin kuralları, veli sözleşmesi ve ücretleri yenilendi; yeni fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:492c0a4f25f5",
+   "ozet": "2022 yılı ağaç tespit ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:847771cfbd4c",
+   "ozet": "Belediyedeki memurlar ve sözleşmeli personel için sendikayla hazırlanan toplu sözleşme onaylandı; sosyal denge tazminatı 31.12.2023'e kadar uzatıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:8eecbc933260",
+   "ozet": "Belediyenin 2021 kesin hesabı kabul edildi: 980.000.000,00 TL'lik bütçeden 887.789.263,27 TL harcandı, 783.804.496,96 TL net gelir elde edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:b457e6cfa41a",
+   "ozet": "Belediyedeki Çevre Koruma ve Kontrol Müdürü kadrosunun adı İklim Değişikliği ve Sıfır Atık Müdürü olarak değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:ccceb5e78516",
+   "ozet": "Amatör spor kulüplerine 2021 sezonu için yapılacak para yardımı ve ödüller enflasyona göre güncellendi; tutarlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:0854f6ecf97a",
+   "ozet": "İETT'nin ömrünü tamamlamış otobüslerinden biri, 4.000,00 TL+KDV bedelle belediye hizmetlerinde kullanılmak üzere satın alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:0c16346033de",
+   "ozet": "Belediye Başkanı Şerdil Dara Odabaşı, AB destekli sürdürülebilir ulaşım projesi FastTrack'in sözleşme ve evraklarını imzalamaya yetkili kılındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:0f73baeb223d",
+   "ozet": "Can Nurkan Akbal ve Mahmut Dal, 30-31 Mayıs 2022'de Berlin'deki Alman-Türk Kentsel Diplomasi Forumu'na görevli gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:356ff8e557cb",
+   "ozet": "Murat Arıkaya'nın bağışladığı 1 gezici aşevi treyleri, adının 'Türkan Sabancı - Sakıp Sabancı Gezici Aşevi' olması şartıyla kabul edildi; ihtiyaç sahiplerine ve afetzedelere yemek dağıtacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:4eabc923395c",
+   "ozet": "Belediye Başkanı Şerdil Dara Odabaşı, 30 Mayıs 2022'de Berlin'deki Alman-Türk Kentsel Diplomasi Forumu'na görevli gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:682e8824d3c2",
+   "ozet": "Çevre Yönetimi ve İklim Değişikliği biriminin adı İklim Değişikliği ve Sıfır Atık Müdürlüğü oldu; birimin çalışma kuralları da bu adla güncellendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:6f4bd528a306",
+   "ozet": "Belediye Başkanı Şerdil Dara Odabaşı, enerji yoksulluğu yaşayanların binalarını iyileştirmeyi hedefleyen AB destekli SUPERSHINE projesinin sözleşme ve evraklarını imzalamaya yetkili kılındı; belediyenin payı 30,000 Euro.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:ad5be33c1433",
+   "ozet": "Çevre Yönetimi ve İklim Değişikliği biriminin adı İklim Değişikliği ve Sıfır Atık Müdürlüğü olarak değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:1b3c1368775a",
+   "ozet": "İlçede 400 m² ve üzerindeki arsalara yapılacak binalarda en az 12 m³'lük yağmur suyu toplama tankı, 2000 m² ve üzerindekilerde ayrıca gri su toplama tankı zorunlu olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:50a3e4f0ef75",
+   "ozet": "Belediyenin 2021 yılı faaliyet raporu kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:f132ece5dfb1",
+   "ozet": "Depremde riskli bulunan, ruhsatlı olduğu halde sonraki imar planları nedeniyle yenilenemeyen binaların, ruhsattaki inşaat alanı esas alınarak yıkılıp yeniden yapılabilmesi için imar planlarına not eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:044db9978ffc",
+   "ozet": "Müfettiş yardımcısı alımı yapılabilmesi için belediyenin teftiş kurulunun çalışma kuralları bakanlığın istediği düzeltmelerle yenilendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:1f667b3742e0",
+   "ozet": "Belediye çalışanları için hangi amirin disiplin cezası vereceğini gösteren disiplin amirleri listesi ve kuralları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:c34c6d7ce589",
+   "ozet": "Tam zamanlı sözleşmeli çalıştırılacak 1 avukatın 31.12.2022'ye kadar alacağı ücret ve ek ödeme belirlendi; tutarlar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:0658204eee22",
+   "ozet": "Belediyenin karar kurulu üyeliklerine 1 yıl için Yener Kazak, Sami Can Okakın ve Zeki İbişhükçü seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:27fa383b1e85",
+   "ozet": "Belediye Başkanı Şerdil Dara Odabaşı, Temizlik İşleri Müdürü Bülent Özay ve Sıtkı Dinç Çoban, 30 Mayıs-2 Haziran 2022'de Münih'teki IFAT atık yönetimi fuarına görevli gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:76ef94c09ba5",
+   "ozet": "Belediye Başkanı Şerdil Dara Odabaşı ve Mert Yaman, 11-13 Mayıs 2022'de İsveç'in Malmö kentindeki ICLEI Dünya Konferansı'na görevli gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:e9242ade0cf4",
+   "ozet": "İstanbul Anadolu Cumhuriyet Başsavcılığına tepe lambası ve siren takılı bir makam aracı verilecek; aracın kasko, sigorta, bakım, yakıt ve geçiş giderlerini belediye karşılayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:f5a098d7a317",
+   "ozet": "Belediyenin dava yükü nedeniyle dışarıdan avukatlık hizmeti alması ve sözleşme yapması için Başkana yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:22f3eed9bae0",
+   "ozet": "Haberleşme kablolarının yollardan geçiş ücreti 2022 için 3,45 TL, sokaklara konan haberleşme dolabı yer ücreti 14.301 TL oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:906c2eb9ae4e",
+   "ozet": "Meclisin bir yıl görev yapacak 5'er kişilik çalışma grupları kuruldu ve üyeleri seçildi; Tarife ve Ekonomi grubuna Turanay Gelirli, Nuray Aşcı, İpek Demirtaş, Fahri Tekeşin ve Ö.Neptün Algan seçildi. Diğer üyelerin listesi metinde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:1ad60e18b496",
+   "ozet": "Temizlik hizmetlerinin 2022 ücretleri güncellendi; bina onarımı atık torbalarının ölçüleri 100*100*110 cm ve 90*90*100 cm olarak düzeltildi. Fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:2b119353bb87",
+   "ozet": "İmar ve şehircilik hizmetlerinin 2022 ücretleri yenilendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:3adc89b31561",
+   "ozet": "Türk Eğitim Vakfı ile 'Okutan Kadıköy Projesi' protokolü onaylandı; ilçedeki üniversitelerde okuyan ya da ailesiyle ilçede oturan, durumu kısıtlı başarılı öğrencilere Ekim-Haziran 9 ay karşılıksız burs verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:9e20e080fee5",
+   "ozet": "Rana Beşe Sağlık Polikliniği'nde ilçe dışında oturanlar için laboratuvar hizmetlerinin 2022 ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:a37aacddfb0c",
+   "ozet": "Yapı kontrol hizmetlerinin 2022 ücretleri güncellendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:ac89d3f9fa13",
+   "ozet": "Plan ve proje hizmetlerinin 2022 ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:cb498e065729",
+   "ozet": "Ruhsat ve denetim hizmetlerinin 2022 ücretleri değiştirildi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:e5b432cf4a1e",
+   "ozet": "Çevre biriminin eğitim, ölçüm ve raporlama hizmetlerinin 2022 ücretleri güncellendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:52021cf0ae53",
+   "ozet": "Belediyedeki boş 1. derece iç denetçi kadrosu, 3. derece iç denetçi kadrosuna çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:53c654d97321",
+   "ozet": "Uluslararası nikah cüzdanı fiyatları arttığı için nikah salonu ücretleri güncellendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:e6388d4cc65a",
+   "ozet": "İmar biriminin Durum Bürosu hizmetleri için 2022 ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:3932e03e7baf",
+   "ozet": "Kartı yemekhane turnikesine tanımlı olmayan personel, Ana Hizmet Binası yemekhanesinden günlük KDV dahil 25 TL ödeyerek yemek yiyebilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:aa4540028be5",
+   "ozet": "Batuhan Akkaya, AB destekli CONSIDER endüstriyel miras projesi için 9 Mart-11 Mayıs 2022 arasında Avusturya'daki Central European Üniversitesi'ne görevli gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:0735ddba2d0a",
+   "ozet": "01.01.2022'den geçerli evsel çöp toplama ve bertaraf ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:40e427648bb7",
+   "ozet": "Hafriyat toprağı ve inşaat/yıkıntı atıkları taşıma ve kabul belgesi 01.01.2022'den itibaren 1 adet (4 nüsha) 120,00 TL olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:92158ca675e6",
+   "ozet": "Tam zamanlı sözleşmeli 55 kadro unvanının ücretlerine 2022'de devlet memurlarına yapılacak zam oranında artış yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:bb1dd371ba26",
+   "ozet": "Gazete Kadıköy'ün internet sitesindeki ölçü değişikliği nedeniyle 2022 reklam ücretleri güncellendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:0f64f6018c27",
+   "ozet": "Belediyenin hesaplarını denetleyecek gruba İrfan Gümrah, Nesrin Tibet, Burcu Kara ve Cemile Berrak Sular Emiroğlu seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:228bb150b729",
+   "ozet": "Meclis 2022'de her ayın ilk haftası pazartesi toplanacak; ilk toplantı 03 Ocak 2022, son toplantı 05 Aralık 2022'de, Ağustos ayı tatil.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:8bb97493940f",
+   "ozet": "Dükkan önlerine pergola (sundurma) yapımı kuralları değişti: sokak ve yan duvarlardan 1m. geri çekilecek, katlanır camla kapatılabilecek, ücret pergola alanı x rayiç bedel x % 50 olacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:0486a872e4f7",
+   "ozet": "İmar birimindeki KUDEP bürosuna tam zamanlı sözleşmeli 1 arkeolog alınacak; 31.12.2021'e kadarki ücreti ve ek ödemesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:3e7f94a3e4c3",
+   "ozet": "Belediye ile İlçe Milli Eğitim Müdürlüğü arasında 'Hayat Boyu Öğrenme' kapsamında genel, mesleki ve teknik kurslar düzenlenmesi için iş birliği protokolü onaylandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:63454e258539",
+   "ozet": "Mühendis ihtiyacı nedeniyle belediyedeki boş bir kadronun unvanı mühendis olarak değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:b1560239f71b",
+   "ozet": "Acıbadem Yüzme Havuzu ve Spor Merkezi'nin 2022 ücretleri güncellendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kadikoy:6844f5eed0a7",
+   "ozet": "2022 yılı otopark ve vale hizmetleri için işyeri açma, denetim ve kontrol ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:88bc2a0f4ffd",
+   "ozet": "Belediye ile Sabancı Üniversitesi arasında kadına yönelik ev içi şiddetle ilgili kurum politikası ve uygulama rehberi hazırlanması protokolü onaylandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kadikoy:977357e611d9",
+   "ozet": "Alan Kadıköy'ün ücretleri belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
