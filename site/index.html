@@ -622,11 +622,15 @@ function ciz(h,sigdir=true){
     h.z0=m.getZoom();if(h.lvl==='c')m.setZoom(h.z0-3,{animate:false})}
   durum(h);
 }
+// Düğmeler ve köşedeki yazı her zaman h.src/h.lvl'yi gösterir (harita henüz kurulmamış olsa da)
+function gosterge(kok,src,lvl){
+  kok.querySelectorAll('.seg').forEach(sg=>sg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.v===(sg.dataset.k==='lvl'?lvl:src)))));
+  const hm=kok.querySelector('.hm');if(hm)hm.setAttribute('aria-label',`Kararın yeri, ${src==='osm'?'harita':'uydu görüntüsü'}`);
+  const et=kok.querySelector('.ket');if(et)et.textContent=src==='osm'?'Harita':'Uydu görüntüsü';
+}
 function durum(h){
-  h.kok.querySelectorAll('.seg').forEach(sg=>sg.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.v===(sg.dataset.k==='lvl'?h.lvl:h.src)))));
-  const z=h.kok.querySelectorAll('.zm button');if(z.length){z[0].disabled=h.map.getZoom()>=19;z[1].disabled=h.map.getZoom()<=5}
-  const hm=h.kok.querySelector('.hm');if(hm)hm.setAttribute('aria-label',`Kararın yeri, ${h.src==='osm'?'harita':'uydu görüntüsü'}`);
-  const et=h.kok.querySelector('.ket');if(et)et.textContent=h.src==='osm'?'Harita':'Uydu görüntüsü';
+  gosterge(h.kok,h.src,h.lvl);
+  const z=h.kok.querySelectorAll('.zm button');if(z.length&&h.map){z[0].disabled=h.map.getZoom()>=19;z[1].disabled=h.map.getZoom()<=5}
 }
 function yeniHarita(kok,el,g,etkilesim,src='uydu',lvl='y'){
   const o=etkilesim?{zoomControl:false}:{zoomControl:false,dragging:false,scrollWheelZoom:false,touchZoom:false,doubleClickZoom:false,boxZoom:false,keyboard:false,tap:false};
@@ -641,7 +645,8 @@ async function kartHarita(kok){
   if(kart&&g)ekBilgi(kart,k,g);
   if(!g||(!g.halka.length&&!g.nokta))return;
   try{await leaflet()}catch(e){kok.querySelector('.hm').textContent='Harita yüklenemedi.';return}
-  const h=kok._h=yeniHarita(kok,kok.querySelector('.hm'),g,false);ciz(h);
+  // Harita yüklenirken basılan Harita/Uydu, Yakın/Çevre seçimi kaybolmaz: kurulunca o seçimle açılır
+  const s=kok._h||{};const h=kok._h=yeniHarita(kok,kok.querySelector('.hm'),g,false,s.src||'uydu',s.lvl||'y');ciz(h);
   if(h.c){const c=L.latLng(h.c);kok.querySelector('.gm').href=`https://www.google.com/maps/search/?api=1&query=${c.lat.toFixed(6)},${c.lng.toFixed(6)}`}
   h.map.on('click',()=>buyut(kok));
 }
@@ -676,7 +681,8 @@ function ayar(h,b){
 }
 $('tl').addEventListener('click',e=>{
   const b=e.target.closest('.hr .seg button,.hr .zm button');if(!b)return;
-  const kok=b.closest('.hr'),h=kok._h;if(!h||!h.map)return;
+  const kok=b.closest('.hr'),h=kok._h;if(!h)return;
+  if(!h.map){const k=b.parentElement.dataset.k;if(k){h[k]=b.dataset.v;gosterge(kok,h.src||'uydu',h.lvl||'y')}return}
   if(b.dataset.z==='b')return buyut(kok);ayar(h,b);
 });
 function route(){
