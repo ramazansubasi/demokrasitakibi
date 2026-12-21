@@ -1,0 +1,23 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "istanbul-kartal:29c7bb6972db",
+   "ozet": "Yakacık 2666 ada 58-59 parseller ile yanındaki yeşil alan ve yol için hazırlanan imar planı değişikliği kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kartal:903cd1ffa4b3",
+   "ozet": "Soğanlık Yeni Mahalle Muş Sokak No:2'deki 2045 m² halı sahanın (2373 ada 11 parsel) kullanım hakkı, kira sözleşmesinin biteceği 21.06.2014'e kadar Soğanlık Spor Kulübü'ne verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kartal",
+     "mahalle": "Soğanlık Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
