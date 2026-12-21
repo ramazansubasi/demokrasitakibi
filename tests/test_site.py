@@ -60,7 +60,7 @@ def test_disa_aktar(tmp_path):
     assert i["toplam_karar"] == 3 and i["mahalleli_karar"] == 2
     tuzla = next(x for x in i["ilceler"] if x["kod"] == "istanbul-tuzla")
     aydinli = next(m for m in tuzla["mahalleler"] if m["ad"] == "Aydınlı")
-    assert (aydinli["sayi"], aydinli["ilk"], aydinli["son"]) == (2, 2024, 2026)
+    assert (aydinli["sayi"], aydinli["ibb"], aydinli["ilk"], aydinli["son"]) == (2, 0, 2024, 2026)
     assert len(i["ilceler"]) == 39
     ks = json.loads((tmp_path / "site/veri/mahalle/tuzla/aydinli.json").read_text("utf-8"))
     assert [k["tarih"] for k in ks] == ["2026-01-10", "2024-05-02"]
