@@ -23,6 +23,10 @@ kararları (855 karar, tam metinle; `kaynak_id` = `<oturum tarihi>/<karar no>`, 
 aynı). e-Devlet karar başına ~8 sn sürdüğü için ilk tarama 17.12.2026'da tek oturumla yapıldı.
 16/10/2026, 17/10/2025 ve 13/05/2022 oturumlarının listesi e-Devlet'te açılmıyor ("FAILED").
 
+Gaziosmanpaşa (`istanbul-gaziosmanpasa.json.gz`): belediye karar listesi yayımlamıyor; sitesindeki
+tek karar belgesi (2026/9) ile plan askı ilanları ve duyurularda numarasıyla geçen 4 karar
+(`kaynak_id` = `<yıl>/<karar no>`; metin, `ham.kaynak`ta yazan belgenin metnidir).
+
 Bayrampaşa (`istanbul-bayrampasa.json.gz`): "Meclis Karar Özetleri" sayfasındaki 185 Word belgesinin
 tamamı, 2017 – Kasım 2026 (1.045 karar; `kaynak_id` = `<belge adresi>#<karar no>`, adaptörünkiyle aynı).
 Site runner'daki otomatik tarayıcıya veri vermediği için 21.12.2026'da normal tarayıcıda okundu.
