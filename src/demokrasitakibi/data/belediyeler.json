@@ -308,12 +308,12 @@
       "tur": "ilçe",
       "ad": "Gaziosmanpaşa Belediyesi",
       "site": "https://www.gaziosmanpasa.bel.tr",
-      "durum": "yayımlamıyor",
+      "durum": "tohum",
       "adaptor": null,
-      "kaynak": "https://www.gaziosmanpasa.bel.tr/2026-kasim-ayi-meclis-gundemi",
-      "bicim": "yalnızca aylık meclis gündemi",
+      "kaynak": "https://gaziosmanpasa.bel.tr/guncel/duyurular",
+      "bicim": "aylık meclis gündemleri; tek tük karar PDF'i ve karar numarası anan plan askı ilanları",
       "platform": null,
-      "not": "3 Aralık 2026'da Türkiye IP'sinden (İstanbul, TurkNet) incelendi. Sitede yalnızca aylık meclis gündemleri var, karar ya da karar özeti yayımlanmıyor. Yalnızca Türkiye'den açılıyor."
+      "not": "Düzenli karar listesi yok; Duyurular'da 2021'e kadar aylık gündemler var. 21.12.2026'da Türkiye'den bütün site haritası tarandı: karar numarasıyla geçen beş karar (2026/9, 23, 24, 52, 93) tohum/istanbul-gaziosmanpasa.json.gz'de. Yalnızca 9'un kendi belgesi yayımlanmış; diğerlerinin metni askı ilanı ya da duyurudan. Yalnızca Türkiye'den açılıyor."
     },
     {
       "kod": "istanbul-gungoren",
