@@ -1,5 +1,5 @@
 from demokrasitakibi.adapters import ADAPTORLER
-from demokrasitakibi.adapters.bayrampasa import BayrampasaAdaptor, belgeler
+from demokrasitakibi.adapters.bayrampasa import BayrampasaAdaptor, belgeler, konu_basligi
 from demokrasitakibi.kayit import belediyeler
 from demokrasitakibi.models import Karar
 
@@ -40,3 +40,20 @@ def test_yil_sayfalarindan_belgeler():
 def test_kayit_defterinde_turkiye_kaynagi():
     b = belediyeler()["istanbul-bayrampasa"]
     assert b["erisim"] == "türkiye" and ADAPTORLER[b["adaptor"]] is BayrampasaAdaptor
+
+
+def test_numarasi_unutulmus_baslik_onceki_karara_karismaz():
+    metin = "22 NOLU KARAR ÖZETİ:\nA Müdürlüğünün, X ile ilgili teklifi.\nNOLU KARAR ÖZETİ:\nB Müdürlüğünün, Y ile ilgili teklifi.\n"
+    p = BayrampasaAdaptor("istanbul-bayrampasa").bol(Karar(belediye="istanbul-bayrampasa", kaynak_id="u"), metin)
+    assert [(k.kaynak_id, k.karar_no, k.baslik) for k in p] == [("u#22", 22, "X"), ("u#23", 23, "Y")]
+
+
+def test_konu_basligi():
+    for ozet, konu in [
+        ("Emlak ve İstimlak Müdürlüğünün 28.09.2022 tarih ve E.71318 sayılı, 246 pafta, 330 Ada, 23 Parselin satışı ile "
+         "ilgili Hukuk Komisyonunun 115 Nolu Raporunun kabulüne", "246 pafta, 330 Ada, 23 Parselin satışı"),
+        ("İmar ve Şehircilik Müdürlüğü, Planlama İşleri Biriminin 23.11.2020 tarih ve E.34013 sayılı, Yenidoğan "
+         "Mahallesi, 122 parsele ilişkin plan tadilatı ile ilgili", "Yenidoğan Mahallesi, 122 parsele ilişkin plan tadilatı"),
+        ("Mali Hizmetler Müdürlüğünün, 2027 Yılı ücret Tarifesi; İLAN REKLAM Açıklama Ölçü", "2027 Yılı ücret Tarifesi"),
+    ]:
+        assert konu_basligi(ozet) == konu
