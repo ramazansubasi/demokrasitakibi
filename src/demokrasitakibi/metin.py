@@ -134,7 +134,9 @@ def word97_metni(veri: bytes) -> str:
             r = subprocess.run(["antiword", "-m", "UTF-8.txt", "-w", "0", yol], capture_output=True, timeout=120)
             if r.returncode == 0 and r.stdout.strip():
                 return r.stdout.decode("utf-8", "replace")
-        ofis = shutil.which("soffice") or shutil.which("libreoffice")
+        ofis = shutil.which("soffice") or shutil.which("libreoffice") or next(
+            (y for y in (r"C:\Program Files\LibreOffice\program\soffice.exe",
+                         r"C:\Program Files (x86)\LibreOffice\program\soffice.exe") if os.path.exists(y)), None)
         if ofis:
             subprocess.run([ofis, "--headless", "--convert-to", "txt:Text (encoded):UTF8", "--outdir", d, yol],
                            capture_output=True, timeout=300)
