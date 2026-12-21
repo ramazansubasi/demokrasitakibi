@@ -1,0 +1,52 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "istanbul-cekmekoy:9515c4fd08f8",
+   "ozet": "İlçedeki her mahalle muhtarına, muhtarlık binasının elektrik, su, doğalgaz, telefon ve internet giderleri için ayda net 500,00 TL yardım yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:22121eb6dc3a",
+   "ozet": "Ömerli batı bölgesi imar planında 112 ada 16 parselin spor, park, kültürel tesis ve yol alanından çıkarılıp konut alanına alınması talebi kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:ea11a6fd6fd8",
+   "ozet": "Ömerli batı bölgesi imar planında, iki yola cepheli 672 parselin cephelerinden birinin kaldırılması talebi kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Çekmeköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:c31e78573164",
+   "ozet": "Belediyenin 2011 yılı kesin hesabı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:9bbe7034797e",
+   "ozet": "Alemdağ merkez ve çevresinde 262 ada 19 parselin İSKİ rekreasyon ve dere koruma alanından çıkarılıp konut alanına alınması talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-cekmekoy:b0165728509e",
+   "ozet": "Belediyede Emlak ve İstimlak Müdürlüğü kadrosu açıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
