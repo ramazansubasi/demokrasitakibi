@@ -6,7 +6,8 @@ Sayfa kendi JSON servisinden okunuyor:
     /sunucu/genel/icerikler/meclis-karar-ozetleri   → {"veri": {"alt_sayfalar": [{"id": 299, "baslik": "... 2026"}, ...]}}
     /sunucu/genel/icerikler/299                     → {"veri": {"belgeler": [{"ad": "05.01.2026", "url": ".../is_1394.docx"}]}}
 
-16 Aralık 2026'da 6 yıl sayfasında 185 belge vardı (2019 sonundan bugüne). Her belgede
+21 Aralık 2026'da 6 yıl sayfasında 185 belge, 1.045 karar vardı (Ocak 2017'den bugüne;
+"2021 ve Öncesi" sayfası 2017'ye iner). Her belgede
 kararlar "01 NOLU KARAR ÖZETİ:" başlıklarıyla art arda durur; belge adı oturum tarihidir.
 
 Site Cloudflare arkasında: veri merkezi ağlarını (Google, Microsoft) ve tarayıcı olmayan
@@ -27,7 +28,14 @@ from .base import Adaptor
 TABAN = "https://www.bayrampasa.bel.tr"
 SAYFA = f"{TABAN}/kurumsal/meclis-karar-ozetleri"
 SERVIS = f"{TABAN}/sunucu/genel/icerikler/"
-BASLIK = re.compile(r"(?m)^[ \t]*(?P<no>\d{1,3})[ \t]*NOLU[ \t]+KARAR[ \t]+ÖZET[İI][ \t]*:?", re.I)
+BASLIK = re.compile(r"(?m)^[ \t]*(?P<no>\d{1,3})?[ \t]*NOLU[ \t]+KARAR[ \t]+ÖZET[İI][ \t]*:?", re.I)
+
+# Kararın konusu: müdürlük yazısının künyesinden ("... Müdürlüğünün 28.09.2022 tarih ve E.71318 sayılı,")
+# sonra, ilk "ile ilgili"ye kadar. Bazı belgelerde tarih ve sayı hiç yok ya da "sayılı" unutulmuş.
+KUNYE = re.compile(r"^.{0,90}?Müdürlüğü(?:['’]?nün|nü|\s*,[^,]{3,60}?Birimi['’]?nin)\s*,?\s*"
+                   r"(?:[\d.]+\s+tarih(?:li)?\s*(?:ve\s+)?[\w.\-]+\s*(?:sayılı)?\s*,?\s*)?", re.I)
+ILE_ILGILI = re.compile(r",?\s*(?:\s(?:ile|le)|ile)\s+ilgili", re.I)
+HAVALE = re.compile(r"^(?:Meclise\s+havale\s*)?(?:Başkanlık\s+Onaylı\s*,?\s*)?", re.I)
 
 _HAZIR_JS = """u => fetch(u, {credentials: 'same-origin'})
   .then(r => r.ok && (r.headers.get('content-type') || '').includes('json')).catch(() => false)"""
@@ -81,6 +89,19 @@ class BayrampasaTarayici:
         self._o.kapat()
 
 
+def konu_basligi(ozet: str) -> str:
+    """"... Müdürlüğünün 28.09.2022 tarih ve E.71318 sayılı, 330 Ada, 23 Parselin satışı ile ilgili Hukuk
+    Komisyonunun 115 Nolu Raporu" → "330 Ada, 23 Parselin satışı"."""
+    govde = HAVALE.sub("", KUNYE.sub("", bosluk(ozet), count=1))
+    baslik = ILE_ILGILI.split(govde, maxsplit=1)[0]
+    # Ücret tarifelerinde başlıktan sonra "; 5393 sayılı Kanunun..." ya da tablonun kendisi gelir
+    baslik = re.split(r"(?<=tarifesi);|(?<=tarifeleri);|(?<=ücreti);|(?<=tablosu);|(?<=belirlenmesi);|(?<=\));", baslik, maxsplit=1, flags=re.I)[0]
+    baslik = baslik.strip(" ,;:.'\"“”") or bosluk(ozet)
+    if len(baslik) > 250:
+        baslik = baslik[:250].rsplit(" ", 1)[0] + "…"
+    return ("İ" if baslik[0] == "i" else baslik[0].upper()) + baslik[1:]
+
+
 def belgeler(ana: dict, json) -> list[tuple[str, str]]:
     """[(oturum tarihi YYYY-AA-GG, docx adresi)], yeniden eskiye."""
     sonuc = []
@@ -123,10 +144,10 @@ class BayrampasaAdaptor(Adaptor):
         for i, m in enumerate(eslesmeler):
             son = eslesmeler[i + 1].start() if i + 1 < len(eslesmeler) else len(metin)
             govde = metin[m.end():son].strip()
-            no = int(m.group("no"))
+            # 2017'nin iki belgesinde başlıktaki sayı unutulmuş ("NOLU KARAR ÖZETİ:"): öncekinden sonraki sayı
+            no = int(m.group("no")) if m.group("no") else (parcalar[-1].karar_no + 1 if parcalar else None)
             ozet = re.split(r"(?m)^\s*KARAR\s*:", govde, maxsplit=1)[0]
-            konu = re.search(r",?\s*([^,]{3,200}?)\s+ile\s+ilgili\s+(?:teklifi|önergesi|raporu)", ozet, re.I)
-            baslik = bosluk(konu.group(1)) if konu else bosluk(ozet)[:200]
+            baslik = konu_basligi(ozet)
             kid = f"{karar.kaynak_id}#{no}"
             if any(p.kaynak_id == kid for p in parcalar):
                 kid = f"{kid}-{i}"
