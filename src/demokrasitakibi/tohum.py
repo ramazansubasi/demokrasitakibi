@@ -27,6 +27,10 @@ Gaziosmanpaşa (`istanbul-gaziosmanpasa.json.gz`): belediye karar listesi yayım
 tek karar belgesi (2026/9) ile plan askı ilanları ve duyurularda numarasıyla geçen 4 karar
 (`kaynak_id` = `<yıl>/<karar no>`; metin, `ham.kaynak`ta yazan belgenin metnidir).
 
+Bayrampaşa (`istanbul-bayrampasa.json.gz`): "Meclis Karar Özetleri" sayfasındaki 185 Word belgesinin
+tamamı, 2017 – Kasım 2026 (1.045 karar; `kaynak_id` = `<belge adresi>#<karar no>`, adaptörünkiyle aynı).
+Site runner'daki otomatik tarayıcıya veri vermediği için 21.12.2026'da normal tarayıcıda okundu.
+
 Aralık 2026 eksik karar taraması (kaynak listesi havuzla karşılaştırıldı):
 - Kartal: 2009–2015'in 1.005 kararı; belgeleri PDF değil Word/RTF/HTM olduğundan okunamıyordu.
 - Ataşehir: 2018–2023'ün 364 kararı; listede açılmayan (404) tek bir sayfa her gece toplamayı durduruyordu.
