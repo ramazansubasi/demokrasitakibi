@@ -343,7 +343,7 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
         for m in sorted(adlar, key=kucuk):
             ks = sorted(gruplar.get((kod, m), []), key=lambda r: r["tarih"] or "", reverse=True)
             yillar = [int(r["tarih"][:4]) for r in ks if r["tarih"]]
-            liste.append({"ad": m, "slug": slug(m), "sayi": len(ks),
+            liste.append({"ad": m, "slug": slug(m), "sayi": len(ks), "ibb": sum(1 for r in ks if r["belediye"] != kod),
                           "ilk": min(yillar) if yillar else None, "son": max(yillar) if yillar else None})
             if ks:
                 _yaz(mdir / slug(b["ilce"]) / f"{slug(m)}.json", [_hafif(r) for r in ks])
