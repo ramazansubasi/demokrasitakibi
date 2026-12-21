@@ -25,6 +25,21 @@ def bosluk(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
+def _tc_gecerli(s: str) -> bool:
+    d = [int(c) for c in s]
+    return (d[0] != 0 and (sum(d[0:9:2]) * 7 - sum(d[1:8:2])) % 10 == d[9]
+            and sum(d[:10]) % 10 == d[10])
+
+
+def tc_gizle(s: str) -> str:
+    """Kararlarda açık yazılmış T.C. kimlik numaralarını yıldızlar.
+
+    Yalnız sağlama basamakları tutan 11 haneli sayılara dokunur; evrak, telefon ve
+    parsel numaraları olduğu gibi kalır.
+    """
+    return re.sub(r"(?<!\d)\d{11}(?!\d)", lambda m: "*" * 11 if _tc_gecerli(m[0]) else m[0], s)
+
+
 def ocr_var() -> bool:
     import shutil
     return shutil.which("tesseract") is not None
