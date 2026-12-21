@@ -139,7 +139,7 @@
       "kaynak": "https://www.bayrampasa.bel.tr/kurumsal/meclis-karar-ozetleri",
       "bicim": "JSON API (/sunucu/genel/icerikler/{id}) + oturum başına Word (.docx) karar özeti",
       "platform": null,
-      "not": "Cloudflare veri merkezi ağlarını ve tarayıcı olmayan istemcileri geri çeviriyor; Türkiye runner'ında gerçek tarayıcıyla, sayfanın kendi JSON servisi ve Word belgeleriyle okunur (16 Aralık 2026: 185 belge, 2019 sonundan bugüne).",
+      "not": "Cloudflare veri merkezi ağlarını ve tarayıcı olmayan istemcileri geri çeviriyor; Türkiye runner'ında gerçek tarayıcıyla, sayfanın kendi JSON servisi ve Word belgeleriyle okunur (21 Aralık 2026: 185 belge, 1.045 karar, Ocak 2017'den bugüne). Runner'daki otomatik tarayıcıya JSON yerine HTML dönüyor; 2017–Kasım 2026 kararları tohum/istanbul-bayrampasa.json.gz dosyasında.",
       "erisim": "türkiye"
     },
     {
