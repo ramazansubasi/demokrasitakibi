@@ -118,12 +118,13 @@ def _dogru(p, katman, olcek):
 def test_dugmeler_gosterilen_katmanla_ayni(site, tarayici):
     c, p = _sayfa(tarayici, site)
     kart = p.locator(".hr.md")
-    _dogru(p, "uydu", "Yakın")  # açılış: Uydu + Yakın
-    kart.locator("button[data-v=osm]").tap()
+    # açılış: Harita + Yakın (Ramazan, 21.12.2026); düğmeler sayfa ilk geldiğinde de böyle
+    assert kart.locator("button[aria-pressed=true]").all_text_contents() == ["Harita", "Yakın"]
     _dogru(p, "harita", "Yakın")
     kart.locator("button[data-v=uydu]").tap()
     _dogru(p, "uydu", "Yakın")
     kart.locator("button[data-v=osm]").tap()
+    _dogru(p, "harita", "Yakın")
     kart.locator("button[data-v=c]").tap()
     _dogru(p, "harita", "Çevre")
     kart.locator("button[data-z='1']").tap()
@@ -135,8 +136,10 @@ def test_dugmeler_gosterilen_katmanla_ayni(site, tarayici):
     # Büyük harita: aynı düğmeler, kapatınca seçim karta geçer
     kart.locator("button[data-z=b]").tap()
     d = p.locator("#hd")
+    p.wait_for_function("() => { const i = [...document.querySelectorAll('#hdm .leaflet-tile-pane img')]; return i.length && i.every(x => x.src.includes('arcgisonline')) }")
+    assert d.locator("button[aria-pressed=true]").all_text_contents() == ["Uydu", "Yakın"]  # karttaki seçimle açılır
     d.locator("button[data-v=osm]").tap()
-    p.wait_for_function("() => [...document.querySelectorAll('#hdm .leaflet-tile-pane img')].every(i => i.src.includes('openstreetmap'))")
+    p.wait_for_function("() => { const i = [...document.querySelectorAll('#hdm .leaflet-tile-pane img')]; return i.length && i.every(x => x.src.includes('openstreetmap')) }")
     assert d.locator("button[aria-pressed=true]").all_text_contents() == ["Harita", "Yakın"]
     assert d.locator(".ket").text_content() == "Harita"
     d.locator(".kapat").tap()
@@ -145,14 +148,14 @@ def test_dugmeler_gosterilen_katmanla_ayni(site, tarayici):
 
 
 def test_harita_yuklenirken_basilan_dugme_kaybolmaz(site, tarayici):
-    """Telefonda harita geç yüklenir. O sırada Harita'ya basılırsa harita, uydu değil sokak haritasıyla açılmalı."""
+    """Telefonda harita geç yüklenir. O sırada basılan düğme yok sayılmamalı: harita o seçimle açılmalı."""
     c, p = _sayfa(tarayici, site, konum_gecikme=3)
     kart = p.locator(".hr.md")
     assert kart.locator(".leaflet-container").count() == 0  # henüz kurulmadı
-    kart.locator("button[data-v=osm]").tap()
-    assert kart.locator("button[aria-pressed=true]").all_text_contents() == ["Harita", "Yakın"]
-    assert kart.locator(".ket").text_content() == "Harita"
-    _dogru(p, "harita", "Yakın")
     kart.locator("button[data-v=uydu]").tap()
+    assert kart.locator("button[aria-pressed=true]").all_text_contents() == ["Uydu", "Yakın"]
+    assert kart.locator(".ket").text_content() == "Uydu görüntüsü"
     _dogru(p, "uydu", "Yakın")
+    kart.locator("button[data-v=osm]").tap()
+    _dogru(p, "harita", "Yakın")
     c.close()
