@@ -1,0 +1,3180 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "istanbul-arnavutkoy:58d2c15b44da",
+   "ozet": "Belediyede Strateji Geliştirme birimi kuruldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:5abe5bad2702",
+   "ozet": "Belediyenin eğitim merkezlerindeki eğitim ve etkinlikler için İlçe Müftülüğü ile iş birliği protokolü yapılacak; Belediye Başkanı Ahmet Haşimi Baltacı'ya yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:5d3f5cfd4cec",
+   "ozet": "Hadımköy'de 5101 parselin yanındaki 84,06 m²'lik açık otopark alanının kullanım hakkı 1 TL sembolik bedelle 25 yıllığına elektrik dağıtım şirketi TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:d5807d3d1a8f",
+   "ozet": "Yavuz Selim'de yapılıp belediyeye bağışlanan Aile Sağlığı Merkezi binası, 10 yıl süreyle İlçe Sağlık'ın kullanımına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:0569f0f363c4",
+   "ozet": "Belediyenin hizmet aracı kiralama işi 20 ay sürecek şekilde gelecek yıllara yayılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:1c1b66e6867e",
+   "ozet": "Belediyede çalışan işçilerin performansının 360 derece yöntemiyle nasıl değerlendirileceğini belirleyen kurallar kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:2f3117ebd441",
+   "ozet": "Çevre ve Şehircilik Bakanlığı'nın çevre kirliliğini gidermek için belediyeye verdiği 1 kazıcı yükleyici kamu hizmetine ayrıldı; araç haczedilemeyecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:338f0d4fe9bb",
+   "ozet": "Belediyedeki sözleşmeli personelin performansının 360 derece yöntemiyle nasıl değerlendirileceğini belirleyen kurallar kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:34e192298d71",
+   "ozet": "Belediyenin 2020 yılı gelir ve giderlerinin gerçekleşen sonuçlarını gösteren kesin hesabı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:4b5553b2666e",
+   "ozet": "Hadımköy ve Hastane mahallelerindeki orman kadastrosu çalışmasında görev yapacak bilirkişiler seçildi: asil Güray Önver, yedek Bahattin Kosacı.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hastane"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:adfd09d30e05",
+   "ozet": "Belediyedeki memurların performansının 360 derece yöntemiyle nasıl değerlendirileceğini belirleyen kurallar kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:edd4ca72cd94",
+   "ozet": "Belediyeye 75.000.000,00 TL ek bütçe yapıldı; bunun 70.000.000,00 TL'si yol yapımına ayrıldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:03f8cd2c9e12",
+   "ozet": "Belediyenin 2020 yılında yaptığı işleri anlatan faaliyet raporu kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:106bafdc40a7",
+   "ozet": "Bekirhan Belediyesi'nin kardeş şehir olma talebi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:591f76561cac",
+   "ozet": "İslambey Mahallesi'nde 20762 parseldeki 8.552,19 m² okul arsasının Milli Eğitim Bakanlığı'na verilen kullanım süresi 2 yıl uzatıldı; arsaya ilkokul ve ortaokul yapılması planlanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İslambey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:7d7a2c348946",
+   "ozet": "Eski Edirne Asfaltı Caddesi No:1415'teki 200,27 m² alana acil sağlık istasyonu konteyneri konulması talebi, alan yol düzenleme projesinin içinde kaldığı için onaylanmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:aa5006192519",
+   "ozet": "Arnavutköy Kaymakamlığı'nın 4. katında kurulacak Afet Yönetim Merkezi'nin bölme, cam, sıva ve boya işlerini belediye yapacak; yardım 90.000,00 TL'yi aşmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:54b0f9703bde",
+   "ozet": "Belediye meclisinde bir yıl görev yapacak on komisyonun üyeleri seçildi. İmar Komisyonu'nda Osman Demir, Hamdi Demirhan, Ufuk Kahraman ve Hikmet Daş; Plan ve Bütçe Komisyonu'nda Mustafa İşin, Gökhan Özten, Nurettin Genç ve Murat Öztürk görev yapacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:831a25e12bbf",
+   "ozet": "Belediye meclisinin kâtip üyeleri için seçim yapıldı; seçilen kişiler karar metninde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:b7ad56c1f60c",
+   "ozet": "Emre Atav, Ahmet Güllük ve Hayati Güneş, belediyenin karar kurulunda bir yıl görev yapmak üzere seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:ce5d6a41d103",
+   "ozet": "Turgut Baran meclis birinci başkan vekilliğine, Ahmet Uzun ikinci başkan vekilliğine seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:1762fc231074",
+   "ozet": "Belediyenin dolu kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki cetvelde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:3ef6e31e67ba",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 15303 parsel ve yanındaki tapuya kayıtlı olmayan alanın bir kısmı için hazırlanan yeni imar planı kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:68ffefb56efa",
+   "ozet": "İmrahor Mahallesi Sevban Mehmet Caddesi No:171'deki İmrahor Sosyal Tesisi ve Yaşam Merkezi'nin giriş katında 267,57 m² alan, Aile Sağlığı Merkezi olması için 3 yıl bedelsiz verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:b0be911eadc9",
+   "ozet": "Ömerli Mahallesi 253 ada 9 parseldeki 14.832,19 m² arsada İstanbul Beton Elemanları ve Hazır Beton Fabrikaları şirketine ait hisseyi belediye satın alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:fff39a178817",
+   "ozet": "Çevre ve Şehircilik Bakanlığı'nın çevre kirliliğini gidermek için belediyeye verdiği 1 ekskavatör kamu hizmetine ayrıldı; araç haczedilemeyecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:653d2c04df0c",
+   "ozet": "Belediyenin 2021 yılında 102 kadroda sözleşmeli personel çalıştırabilmesi kabul edildi; aylık ücretler karar ekindeki cetvelde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:9a0f092c8d52",
+   "ozet": "SMA hastası Sare Siyajin Aras'ın tedavi kampanyasına belediyenin destek vermesi teklifi, konusuz kaldığı için kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:b643584e5bbd",
+   "ozet": "İlçe Emniyet'in kullandığı 8 binek aracın kullanım süresi 1 yıl uzatıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:d60d68dadb4c",
+   "ozet": "Belediyeden yer kiralayanlara Covid-19 salgını bitene kadar kira artışı uygulanmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:603d6ae37af2",
+   "ozet": "Arnavutköy Kaymakamlığı İlçe Yazı İşleri'nin kullandığı 1 binek aracın kullanım süresi 1 yıl uzatıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:9753e686f0a7",
+   "ozet": "Boğazköy 4661 ada 13, 559 ve 4676 ada 1 parseller ile tapuda \"Arnavutköy\" olarak geçen bölgedeki 422 parseli kapsayan imar planı değişikliğine yapılan itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:9990256b3fa3",
+   "ozet": "Hadımköy Merkez Bölgesi'nde yol alanlarına ilişkin imar planı değişikliği düzeltilerek kabul edildi; yola bırakılan alanlar da inşaat hakkı hesabına katılacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:c5ab13c9b383",
+   "ozet": "Memurlarla toplu iş sözleşmesi yapması için Belediye Başkanı Ahmet Haşimi Baltacı'ya yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:e61198212bd7",
+   "ozet": "Zabıta memurlarına 2021 yılında aylık 790,00 TL fazla mesai ücreti ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:ebbaf78916f4",
+   "ozet": "Ömerli Mahallesi'nde Palandöken Caddesi ile Hadımköy-Ömerli Caddesi'nin kesişimindeki 530,24 m² park alanı, acil sağlık istasyonu konteyneri için 3 yıl İl Sağlık'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:36ea58fb5d58",
+   "ozet": "Osman Demir, Gökhan Özten ve Fatih Yılmaz belediyenin hesaplarını inceleyecek denetim komisyonuna seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:55629bc8b98c",
+   "ozet": "İslambey Mahallesi'nde 20762 parseldeki 8.552,19 m² arsa, ilkokul ve ortaokul yapılması için 2 yıl süreyle Milli Eğitim Bakanlığı'na verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İslambey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:76e14d2b128d",
+   "ozet": "Belediyenin 2020 yılında uygulayacağı harçlar, hizmet fiyatları ile muayene ve denetleme bedelleri belirlendi; fiyat listesi kararın içinde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:8f4b7a4f3e5c",
+   "ozet": "Belediye meclisinin 2020 toplantı takvimi belirlendi: toplantılar 06 Ocak'ta başlayacak, Ağustos ayı tatil olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:df93151d1f40",
+   "ozet": "Sosyal yardım bütçesinden 2.200.000,00 TL, çevre koruma işlerine aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:2c7e8e1dd677",
+   "ozet": "Yassıören Mahallesi 162 ada 10 parselin batısındaki parkın 42,50 m² bölümü trafo yeri olarak ayrıldı; kullanım hakkı 1 TL sembolik bedelle 25 yıllığına TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yassıören"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:5dea830b5fc5",
+   "ozet": "Belediyenin 16 taşınmazının satılması kabul edildi; Ömerli 253 ada 9, Balaban 136 ada 26 ve Sazlıbosna 6128 parsel satış listesinden çıkarıldı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Balaban"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Sazlıbosna"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:80c06016b31f",
+   "ozet": "Belediye bankalardan 36 aya kadar vadeyle 27.500.000,00 TL kredi alabilecek; işlemler için Belediye Başkanı Ahmet Haşimi Baltacı'ya yetki verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:a32738894826",
+   "ozet": "Fen işleri bütçesinden 1.500.000,00 TL, park ve bahçe işlerine aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:b749475c2b2f",
+   "ozet": "Boğazköy 4661 ada 13, 559 ve 4676 ada 1 parseller ile tapuda \"Arnavutköy\" olarak geçen bölgedeki 422 parselin bir kısmını kapsayan imar planı değişikliği kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:f5733b672047",
+   "ozet": "Fen işleri bütçesinden 2.000.000,00 TL, gençlik ve spor hizmetlerine aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:57f386dc7f9c",
+   "ozet": "Çeksil Sosyal Hizmetler firmasının belediyeyle davalık 278.926,41 TL alacağının 50.000,00 TL ödenerek anlaşmayla kapatılması teklifi kabul edilmedi; dosya yeniden incelenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:dfd4b5c596e1",
+   "ozet": "Belediyenin 2020 yılı bütçesi kabul edildi; tutar karar metninde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:576e5087ae2a",
+   "ozet": "Belediyenin 2020-2024 yıllarını kapsayan stratejik planı ile 2020 yılı çalışma programı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:a12878949f4e",
+   "ozet": "Derbent Bölgesi'nde Hava Kuvvetleri'ne ait 2'inci HAWK Filo Komutanlığı'nın askeri güvenlik bölgesi imar planına işlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:e1e0b4868c21",
+   "ozet": "Gaziosmanpaşa Cumhuriyet Başsavcılığı'nın kullandığı 2 belediye aracının süresi 1 yıl uzatıldı; ayrıca bir yıllığına 1 hizmet aracı daha verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:b30836d8dce0",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki imar planında konut ve ticaret alanlarına, inşaat hakkı artmadan turizm tesisi de yapılabilmesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:01fe6e339bb1",
+   "ozet": "Hadımköy Mahallesi'ndeki belediye hisseli arsa, okul yapılması için 2 yıl süreyle İl Milli Eğitim'in kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:061d1f16dce2",
+   "ozet": "İmrahor Mahallesi 1133 parseldeki belediye arsası, okul yapılması için 2 yıl süreyle İl Milli Eğitim'in kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:0ee1bd6cd549",
+   "ozet": "Belediyenin işçi çalıştıracağı şirketin kurulması, adı ve faaliyet konusundaki eksikler giderilerek yeniden kabul edildi; belediye şirkete kurucu ortak olacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:11426d5d5985",
+   "ozet": "Mehmet Akif Ersoy Mahallesi Egemen Caddesi No:68'deki semt konağı ve ek hizmet binasını İlçe Emniyet bir yıl daha bedelsiz kullanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mehmet Akif Ersoy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:1c3e8b836657",
+   "ozet": "Hadımköy imar planına yüksek gerilim hatlarının koruma şeritleri ve direk yerleri işlendi; bu şeritte TEİAŞ görüşü alınmadan uygulama yapılamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:2f180a13eaaa",
+   "ozet": "Belediyenin afet ve sivil savunma biriminin görevlerini ve çalışma düzenini belirleyen kurallar kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:453c8bc1d6d1",
+   "ozet": "Yavuz Selim'de Alapınar Sokak No:2'deki Yavuz Selim Camii'nin yeri 25 yıl süreyle Diyanet İşleri Başkanlığı'na verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:4a934273b8b5",
+   "ozet": "Belediyenin ulaşım hizmetleri biriminin görevlerini ve çalışma düzenini belirleyen kurallar kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:4b7b3e2a233c",
+   "ozet": "Derbent Bölgesi imar planının notlarında yapılan değişiklik kabul edildi; karara göre değişiklik yapılaşma yoğunluğunu artırmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:77b9e10cf8e6",
+   "ozet": "On sekiz mahalledeki isimsiz parklara Şehit Er Muammer Kavis, Bilge Kağan, Evliya Çelebi, Kâtip Çelebi ve Şehit Polis Fatih Havuz gibi adlar verildi; işlevini yitiren Mimoza, Mevlana ve Manolya gibi parkların adları iptal edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:bf64e500ca8f",
+   "ozet": "Meclisteki Çevre, Sağlık ve Sosyal Hizmetler Komisyonu'nun adına \"Bağımlılıkla Mücadele\" eklendi. Öneriyi Kemal Aygenli, Zekeriya Koç ve Hamdi Demirhan verdi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:249f970562c4",
+   "ozet": "Haraççı Mahallesi Göçmenkent Caddesi No:45'teki Lalezar Parkı'nın adı Naim Süleymanoğlu Parkı oldu; değişikliği İlyas Mutlu istemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:2595c69e8aec",
+   "ozet": "Belediyenin bir işveren sendikasına üye olması ve aidatının bütçeden ödenmesi için Belediye Başkanı Ahmet Haşimi Baltacı'ya yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:42704f6c7367",
+   "ozet": "Deliklikaya Mahallesi 217 ada 1 parselde 50,38 m² trafo yerinin kullanım hakkı 1 TL sembolik bedelle 25 yıllığına elektrik dağıtım şirketi TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Deliklikaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:6f3e9570882c",
+   "ozet": "Belediyenin dolu kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki cetvelde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:7bb1cb9865c1",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 21479 parselin cami alanına çevrilmesine Avrupa Yakası Milli Emlak'ın yaptığı itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:830f5e197f47",
+   "ozet": "Dursunköy Mahallesi 117 ada 4 parselde TEDAŞ'a kullanım hakkı verilen 21.00 m² alan 77.94 m²'ye çıkarıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Dursunköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:a99ba72eaa3b",
+   "ozet": "Hadımköy Semt Polikliniği'nin bilgisayar, yazıcı, monitör, kesintisiz güç kaynağı ve güvenlik kamerası ihtiyacını belediye karşılayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:e52d8f28e3f3",
+   "ozet": "Hadımköy Semt Polikliniği'nin tansiyon aleti, stetoskop, muayene masası ve ateş ölçer gibi tıbbi malzemelerini belediye karşılayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:34d293d054e9",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 10662 parselin batısındaki 31.05 m² alan belediye adına kaydedilip kullanım hakkı 1 TL sembolik bedelle 25 yıllığına elektrik dağıtım şirketi TEDAŞ'a verilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:39fb523d32b5",
+   "ozet": "İmrahor Mahallesi ve Bolluca Deresi çevresindeki imar planına İGDAŞ'ın itirazı kabul edildi; doğalgaz ana hattının geçtiği konut imarlı kısımlar yeşil alan ve yol olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:412085c129e3",
+   "ozet": "Belediyenin 2018 yılı gelir ve giderlerinin gerçekleşen sonuçlarını gösteren kesin hesabı kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:7d77d02be346",
+   "ozet": "Belediyenin hizmet aracı kiralama ile otobüs kiralama ve personel taşıma işleri gelecek yıllara yayılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:aeec47a28f23",
+   "ozet": "Taşoluk 6671 ada 8 ve 13 parsellerin bir kısmındaki imar planı değişikliğine Avrupa Yakası Milli Emlak'ın yaptığı itiraz kabul edilmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:b3757e73b4bf",
+   "ozet": "Belediyenin temizlik hizmeti alımı gelecek yıllara yayılacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:d0311227f8fc",
+   "ozet": "Belediyenin artık ihtiyaç duymadığı 1 Kırıkkale marka tabanca, Emniyet Genel Müdürlüğü'ne karşılıksız verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:3b259369920a",
+   "ozet": "Belediyenin boş kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki cetvelde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:40f13eedbc86",
+   "ozet": "2019 pazar yeri fiyatları belirlendi: Haraççı Pazartesi Pazarı'nda 1,5 m² için 1500,00 TL, Mustafa Kemal Paşa'daki kapalı pazarda tezgah başına 205,00 TL, Hadımköy'dekinde 170,00 TL (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mustafa Kemal Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:85c1632decc4",
+   "ozet": "Meclis başkanı ve üyelerine, toplantılara katıldıkları her gün için belediye başkanının günlük ödeneğinin üçte biri kadar huzur hakkı ödenecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:8eed6356d79d",
+   "ozet": "Haraççı Mahallesi Hazal Sokak'ta pazartesi günleri kurulması planlanan semt pazarının yer fiyatı ile yeni spor kompleksinin kullanım fiyatları belirlendi; fiyat listesi kararın içinde (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:95798facd61a",
+   "ozet": "Anadolu Mahallesi'nin afet risk analizi ve afet planı için İstanbul Aydın Üniversitesi ve Yıldız Teknik Üniversitesi ile anlaşma imzalanacak; projenin tüm maliyetini AFAD karşılayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Anadolu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:96598b53c417",
+   "ozet": "Belediyenin sosyal yardım biriminin çalışma kurallarında değişiklik yapıldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:cde06ed09d69",
+   "ozet": "Belediyenin 2018 yılında yaptığı işleri anlatan faaliyet raporu kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:d4bcf1aece9d",
+   "ozet": "Mustafa Kemal Paşa, Hadımköy ve Anadolu mahallelerindeki semt pazarları kapalı alanlara, İslambey, Deliklikaya ve Adnan Menderes'tekiler başka sokaklara taşınacak; Haraççı Hazal Sokak'ta yeni pazar kurulacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Adnan Menderes"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Anadolu"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Deliklikaya"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mustafa Kemal Paşa"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İslambey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:db72974cafdf",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 633 parselin bir kısmının konut alanı olması için Avrupa Yakası Milli Emlak'ın yaptığı itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:ee2e6b718520",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 2428 parselin güneydoğusundaki trafo yerinin kullanım hakkı 1 TL sembolik bedelle 25 yıllığına elektrik dağıtım şirketi TEDAŞ'a verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:f5a62fde9f85",
+   "ozet": "Meclis üyeleri arasından görevlendirilecek başkan yardımcılarına, belediye başkanı ödeneğinin 2/3'ü kadar aylık ödenek verilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:faa414d679fc",
+   "ozet": "Memurlarla toplu iş sözleşmesi yapması için Belediye Başkanı Ahmet Haşimi Baltacı'ya yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:ff08a3e84597",
+   "ozet": "Belediye bankalardan 5.000.000,00 TL'ye kadar teminat mektubu alabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:2fb957b81314",
+   "ozet": "Türk Dünyası Belediyeler Birliği'nde Arnavutköy'ü asil üye olarak Emre Topuk, yedek üye olarak Hikmet Daş temsil edecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:50ca6253a2b8",
+   "ozet": "Meclisin on komisyonunun üyeleri bir yıllığına seçildi. İmar Komisyonu'nda Hamdi Demirhan, Osman Demir, Ahmet Güllük ve Hikmet Daş; Plan ve Bütçe Komisyonu'nda Mustafa Işın, Gökhan Özten, Hayati Güneş ve Murat Öztürk görev yapacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:5253762a6393",
+   "ozet": "Marmara Belediyeler Birliği Meclisi'nde Arnavutköy'ü asil üye olarak Turgut Baran, yedek üye olarak Zekeriya Koç temsil edecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:b91b385f4db7",
+   "ozet": "Emre Atav, Yavuz Oruç ve Ayşe Baydar, belediyenin karar kurulunda görev yapmak üzere seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:cddfd7ff18cf",
+   "ozet": "Turgut Baran meclis birinci başkan vekilliğine, Ahmet Uzun ikinci başkan vekilliğine seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:ffb4ad28cfc1",
+   "ozet": "Gökhan Özten, Ufuk Kahraman, Hüseyin Bektaş ve Reis Çelik meclis kâtip üyeliklerine seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:03764d243c4c",
+   "ozet": "Hadımköy Mahallesi'ndeki belediye deposuna kaldırılan konteynerler için sahiplerinden metrekare başına günde 2,50 TL alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:1fb3ece3bcc2",
+   "ozet": "İslambey Mahallesi'nde 21023 parselin yanındaki yoldan 3,14 m² trafo yeri ayrıldı; kullanım hakkı 1 TL sembolik bedelle 25 yıllığına elektrik dağıtım şirketi TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İslambey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:35c4c9c9a4a0",
+   "ozet": "Yeni Yönetim Merkezi'ndeki kültür merkezine \"Nuri Pakdil Kültür ve Sanat Merkezi\" adı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:54db0ba4ec66",
+   "ozet": "Kat mülkiyeti ve asansör, yürüyen merdiven gibi yapıların yıllık muayenesi için 2019 fiyatları belirlendi; kat mülkiyeti harcı bağımsız bölüm başına 50.00 ile 70.00 TL arasında.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:5c1db421da97",
+   "ozet": "Belediye kreşinin 2019 yılı aylık ücreti 600,00 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:9989190094e0",
+   "ozet": "İlçe Emniyet'in kullandığı 6 araç ile Gaziosmanpaşa Cumhuriyet Başsavcılığı'nın kullandığı 1 belediye aracının süresi 1 yıl uzatıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:d8fd4a140ee6",
+   "ozet": "Haraççı Mahallesi'nde Hazine'ye ait 1284 parsel, 5066 ada 2, 3, 4 ve 5 parseller ile 5067, 5068, 5069, 5071 ve 5072 adalardaki parselleri belediye satın alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:f76d9909d5e1",
+   "ozet": "Belediyeye ait 21158 parseldeki 546 m² cami ve Kuran kursu alanı, 25 yıl süreyle Diyanet İşleri Başkanlığı'na verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:00204e1a5b3b",
+   "ozet": "Belediye meclisinin 2019 Nisan ayı toplantısı 08 Nisan 2019'da yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:012629bd38cf",
+   "ozet": "Belediyenin dolu kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki cetvelde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:3bfe375dd1f7",
+   "ozet": "Belediyenin 2019 yılında 67 kadroda sözleşmeli personel çalıştırabilmesi kabul edildi; aylık ücretler karar ekindeki cetvelde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:5a7e77458476",
+   "ozet": "Hadımköy'deki Eşkinoz Deresi'nin iki yanında bırakılacak işletme şeridinin toplam 20 metreden 50 metreye çıkarılması için imar planına yapılan itiraz kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:5d577568c631",
+   "ozet": "Gaziosmanpaşa Cumhuriyet Başsavcılığı'nın kullandığı 1 belediye aracının süresi uzatıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:798a64f7e411",
+   "ozet": "Taşoluk 5790 ada 5 parselin parkta kalan kısmının konut alanına alınması için yapılan itiraz kabul edilmedi; Taşoluk Han Deresi için yeni kurum görüşü alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:827905cfdf50",
+   "ozet": "Hadımköy 230 ada 2, 3, 4 ve 5 parsellerin malikinin imar planındaki taşkın sınırına itirazı kabul edilmedi; mevcut plan korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:8742c668ee52",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 21797 parseldeki 2.158,24 m² sağlık tesisi arsasında belediyeye ait hisse, Hazine'ye bedelsiz devredilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:8f66fb2c5891",
+   "ozet": "Hadımköy 306 ada 2 parseldeki imar planı değişikliği düzeltilerek kabul edildi; cami alanı net 1500 m² olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:9270ef04bcf4",
+   "ozet": "Taşoluk 6671 ada 3 ve 4 parsellerdeki imar planı itirazı kabul edildi; 4 parselin inşaat hakkı, imar uygulamasından sonra kalan kısma göre hesaplanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:98db8330845a",
+   "ozet": "Yapı izninde alınan 2019 altyapı ve yol harçları düzeltildi; asfalt yol için 85,00 TL, beton kaldırım için 63,00 TL uygulanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:cba43e8664ea",
+   "ozet": "Zabıta memurlarına 2019 yılında aylık 700,00 TL fazla mesai ücreti ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:c5262fa6fb9e",
+   "ozet": "Osman Demir, Mustafa Dilbaz ve Remzi Aydoğdu belediyenin hesaplarını inceleyecek denetim komisyonuna seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:28849cc5e11f",
+   "ozet": "Belediyenin 2019 yılında uygulayacağı harçlar, hizmet fiyatları ile muayene ve denetleme bedelleri belirlendi; fiyat listesi kararın içinde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:3ec6dcd64817",
+   "ozet": "Hadımköy 714 ada 1 parseldeki Hz. Osman Camii Kütüphane ve Okuma Evi'nin 50 m² alanı, 10 yıllığına bedelsiz Diyanet İşleri Başkanlığı'na verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:55c9bab6c790",
+   "ozet": "Taşoluk 6671 ada 7 parsel için üst kullanım hakkı teklifi, bu konuda daha önce karar alındığı için kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:56ca0c914df8",
+   "ozet": "Belediye meclisinin 2019 toplantı takvimi belirlendi: toplantılar 07 Ocak'ta başlayacak, Ağustos ayı tatil olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:635c3f2335ce",
+   "ozet": "İmrahor 103 ada 1, 4, 5, 6, 7, 21 ve 47 parsellerin kültürel tesis alanında kalmasına yapılan imar planı itirazı kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:81208260a5bf",
+   "ozet": "Yavuz Selim'de 16123 parselin yanındaki 653,39 m² alan, Aile Sağlığı Merkezi yapılması için İl Sağlık'ın kullanımına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:8671f18a2676",
+   "ozet": "İlçe Emniyet'e ait 3 aracın arızalarını belediye bir defaya mahsus yaptıracak; masraf 35.000,00 TL'yi geçmeyecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:8ae2a4724e0f",
+   "ozet": "Yeşilbayır 125 ada 3, 4 ve 7, 126 ada 2, 156 ada 1 ve 5 parseller ile 780 parseldeki imar planı değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yeşilbayır"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:979014556ab8",
+   "ozet": "Belediyenin Arnavutköy Devlet Hastanesi'ne, İlçe Seçim Kurulu'na ve İlçe Emniyet'e verdiği binek araçların kullanım süresi uzatıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:a16ace76c38e",
+   "ozet": "Hadımköy Merkez Bölgesi 2. etap imar planının notları, zemin ve doğal risk raporlarındaki önlemlere göre değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:b9457789d30c",
+   "ozet": "İstanbul Emniyeti Narkotik Suçlarla Mücadele birimine belediyenin 2 binek aracı kullanıma verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:e3479c190535",
+   "ozet": "Belediyenin beş biriminin bütçesinden toplam 3.326.000,00 TL, park ve bahçe işlerine aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:91a8151db313",
+   "ozet": "Turgut Baran, Plan ve Bütçe Komisyonu ile Kadın-Erkek Fırsat Eşitliği Komisyonu üyeliklerine seçildi; öneriyi AK Parti Grup Başkanı Yusuf Ziya Hızır verdi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:16d2c4220940",
+   "ozet": "Metro hattı için Ulaştırma ve Altyapı Bakanlığı'na verilen yerlerle ilgili karar düzeltildi: çalışma sahaları inşaat süresince geçici, S-13 şaftının yeri 25 yıl bedelsiz kullanılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:1ba65bc81ee7",
+   "ozet": "Fen işleri bütçesinden 3.000.000,00 TL, park ve bahçe işlerine aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:464cdd91c819",
+   "ozet": "Taşoluk 5458 ada 5 parselin dere koruma şeridinde kalması nedeniyle yapılan itiraz incelendi; parselin tamamı 0,95 yapılaşma oranıyla değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:7240a8ae76d1",
+   "ozet": "İstanbul Emniyeti Narkotik Suçlarla Mücadele birimine belediyenin 2 binek aracı kullanıma verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:795ea5cadaa8",
+   "ozet": "Emlak ve yapı kontrol bütçelerinden toplam 4.000.000,00 TL, çevre koruma işlerine aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:8a1b9b7b74b1",
+   "ozet": "Taşoluk'ta Yeni Havalimanı-Halkalı metro hattının üç şaft inşaat alanı için önceki karar düzeltildi; yerler 25 yıllığına değil geçici olarak kullanılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:8c3debc58fbe",
+   "ozet": "İmrahor Mahallesi ve Bolluca Deresi çevresindeki imar planında Boğazköy 1185 parsele \"İSKİ\" ibaresi eklenecek; İSKİ'nin diğer itirazları kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:98f84f30eb40",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 546,00 m² büyüklüğündeki 21158 parselde Kur'an kursu yapılabilmesi için imar planı değişikliği kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:aec0f8f62c9a",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 3999 parselin 250 m² cami alanı olarak kalması için imar planı değişikliğine yapılan itiraz kabul edilmedi",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:c54515459d02",
+   "ozet": "Hadımköy Merkez Bölgesi 1. etap imar planının notları, zemin ve doğal risk raporlarındaki önlemlere göre değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:d6cf95f640ff",
+   "ozet": "Valilik makam aracı verene kadar kullanılmak üzere Arnavutköy Kaymakamlığı'na belediyenin 1 binek aracı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:f97e08edf822",
+   "ozet": "Belediyede net 3.901,36 TL ücretle 1 sözleşmeli avukat çalıştırılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:fb54fd615a59",
+   "ozet": "Afet projesi için İstanbul Teknik Üniversitesi, İstanbul Aydın Üniversitesi ve İstanbul Yeni Havalimanı İşletmesi ile anlaşma imzalaması için Belediye Başkanı Ahmet Haşimi Baltacı'ya yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:29f4249b9054",
+   "ozet": "Belediyenin 2019 yılı çalışma programı kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:322a794d4684",
+   "ozet": "İmrahor ve Bolluca'daki imar planında yol, park, cami ve çocuk bahçesi alanları yeniden düzenlendi; Ulubatlı Hasan Caddesi mevcut haline göre plana işlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Bolluca"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:46d3e59de07a",
+   "ozet": "İmrahor Mahallesi ve Bolluca Deresi çevresindeki imar planına, bir imar adasında birden fazla parsel olamaması ve arsa kesintisi oranları nedeniyle yapılan itirazlar kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:4d721debe15e",
+   "ozet": "İmrahor Mahallesi ve Bolluca Deresi çevresindeki imar planında park, cami, okul, meydan ve yol alanında kalan parsellerin sahiplerinin itirazları kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:5c6d9f025873",
+   "ozet": "İmrahor Mahallesi ve Bolluca Deresi çevresindeki imar planına mevcut yolların işlenmesi için yapılan itirazlar kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:802e3f820916",
+   "ozet": "İmrahor Mahallesi ve Bolluca Deresi çevresindeki imar planında park alanında kalan parsellere çevredeki kadar inşaat hakkı verilmesi için yapılan itirazlar kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:98a4760ee296",
+   "ozet": "İmrahor Mahallesi ve Bolluca Deresi çevresindeki imar planında yolda kalan parsellerin sahiplerinin itirazları kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:a71ebcef59d9",
+   "ozet": "İmrahor Mahallesi ve Bolluca Deresi çevresindeki imar planında kat sayısı ve inşaat hakkının artırılması için yapılan itirazlar kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:d14de7595123",
+   "ozet": "Belediyenin 2019 yılı bütçesi kabul edildi; tutar karar metninde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:f080fbc89927",
+   "ozet": "Gaziosmanpaşa Cumhuriyet Başsavcılığı'na belediyenin 1 binek aracı kullanıma verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:1840914967dc",
+   "ozet": "Boğazköy İstiklal Mahallesi Gülsema Sokak 36, 38, 40, 42, 44, 65 ve 65/A numaralı binaların sosyal tesis alanından çıkarılması için yapılan itiraz kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boğazköy İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:1a4a75d0d1ea",
+   "ozet": "Boğazköy İstiklal Mahallesi Gülsema Sokak No:28'deki binanın yeşil alandan çıkarılması için yapılan itiraz, bina zaten konut alanında olduğu için kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boğazköy İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:1f5a6b8a87cf",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 14941 parselin parkta kalan kısmı için 0.75 olan inşaat hakkı aktarım oranının 0.95'e çıkarılması talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:2cae362ea72a",
+   "ozet": "Boğazköy İstiklal Mahallesi Ecenur Sokak 28 ve 30 numaralı binalar ile komşularının yeşil alandan çıkarılması için yapılan itiraz kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boğazköy İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:371822d2fa85",
+   "ozet": "Boğazköy İstiklal Mahallesi Mor Karanfil Sokak 16, 35, 40 ve 42 numaralı binaların yol alanında kalmasına yapılan itiraz kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boğazköy İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:6368c9ba73c9",
+   "ozet": "Boğazköy İstiklal Mahallesi Gülsema Sokak'taki binaların 15.00 metrelik yolda kalması nedeniyle istenen yol iptali kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boğazköy İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:722ac236bf7a",
+   "ozet": "Boğazköy 1018 parselin kamu alanından çıkarılıp imarlı arsa yapılması için malikin yaptığı itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:8304c52b0c2b",
+   "ozet": "Boğazköy 1018 parselin kamu alanından çıkarılıp en fazla %40 kesintiyle imarlı arsa yapılması talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:8aa80f7daf9f",
+   "ozet": "Boğazköy İstiklal Mahallesi Ecenur Sokak 25 ve 27 numaralı binaların yol alanında kalmasına yapılan itiraz kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boğazköy İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:91a7bc9deaee",
+   "ozet": "Boğazköy İstiklal Mahallesi Gülsema Sokak'ta 12, 14, 14/A, 16, 29, 35 ve 37 numaralı binaların yol alanında kalmasına yapılan itiraz kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boğazköy İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:a2f41ebbb357",
+   "ozet": "İmrahor 105 ada 20 parselin günübirlik turizm alanından turizm alanına çevrilmesi talebi kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:a464de5c0abc",
+   "ozet": "Boğazköy İstiklal Mahallesi Ecenur Sokak No:23/A'daki yapının yeşil alandan çıkarılması için yapılan itiraz, yapı zaten 3 kat imarlı alanda olduğu için kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boğazköy İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:e36e019e5bb8",
+   "ozet": "Boğazköy İstiklal Mahallesi Gülsema Sokak 30 ve 32 numaralı binaların yeşil alandan çıkarılması için yapılan itiraz kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boğazköy İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:179a12ccbbc2",
+   "ozet": "Taşoluk 4285 ada 12 parselin yüksek gerilim hattı koruma şeridinden çıkarılması talebi, hattın yapılaşmaya engel olmadığı gerekçesiyle kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:2863d7ae6051",
+   "ozet": "Boğazköy 4891 ada 2 parselin ekolojik park alanında kalması nedeniyle imar hakkının başka yere aktarılması talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:3bea5605bb2b",
+   "ozet": "Boğazköy 4703 ada 1 parselin 0.75 olan inşaat hakkı aktarım oranının 1.10'a çıkarılması talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:3ce11065969d",
+   "ozet": "Deliklikaya Mahallesi 221 parsele bitişik parktan 220,00 m² trafo yeri ayrıldı; kullanım hakkı 1 TL sembolik bedelle 25 yıllığına elektrik dağıtım şirketi TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Deliklikaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:4a232f71089b",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 4484 parselin park alanından çıkarılması için yapılan itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:534f4e13fb5a",
+   "ozet": "İSKİ'nin su hatlarının geçtiği yerlerin yol veya yeşil alan olması için tapuda \"Arnavutköy\" olarak geçen bölgedeki imar planı değişikliğine yaptığı itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:732217de5882",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 3573 ve 3593 parsellerin konut alanındaki kısmı için de imar hakkı aktarımı isteyen itiraz, konu önceki kararla çözüldüğü için kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:a0a9980a2b2b",
+   "ozet": "İmrahor imar planında Hazine'ye ait parsellerin de imar hakkı aktarımından yararlanması için Milli Emlak'ın yaptığı itiraz kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:a70ce4f4eab0",
+   "ozet": "Taşoluk 5781 ada 11 parselin park alanından çıkarılıp konut alanına alınması talebi kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:a725ba7793dc",
+   "ozet": "Boğazköy 4664 ada 10 parselin park alanında kalmasına yapılan itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:bb979a33849a",
+   "ozet": "Taşoluk'ta Yeni Havalimanı-Halkalı metro hattının makas inşaatı için gereken yerler, 25 yıl süreyle bedelsiz Ulaştırma ve Altyapı Bakanlığı'na verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:c65e5f685ddd",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 4472 parselin yeniden imar uygulamasına girmesine yapılan itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:c7b3f6f6411d",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki Hazine arsalarının da imar hakkı aktarımından yararlanması için Milli Emlak'ın yaptığı itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:d003833f9f38",
+   "ozet": "Yeni Havalimanı-Halkalı metro hattının inşaatı için gereken belediye yerleri 25 yıl süreyle bedelsiz Ulaştırma ve Altyapı Bakanlığı'na verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:d9dbf1da845f",
+   "ozet": "Ömerli Mahallesi'nde Hadımköy Sanayi Bölgesi planındaki parktan 211,17 m² trafo yeri ayrıldı; kullanım hakkı 25 yıllığına elektrik dağıtım şirketi TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:e498711ec65f",
+   "ozet": "Taşoluk 5486 ada 3 parselde bir hissedarın payı için ayrı tapu istemesiyle ilgili itiraz kabul edilmedi; mevcut plan korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:f6eccce07d62",
+   "ozet": "Boğazköy 4664 ada 11 parselin konut alanındaki kısmı için de imar hakkı aktarımı isteyen itiraz, konu önceki kararla çözüldüğü için kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:00a84d7c02fa",
+   "ozet": "Dursunköy Mahallesi 117 ada 4 parselde 21,00 m² trafo yerinin kullanım hakkı 1 TL sembolik bedelle 25 yıllığına Türkiye Elektrik Dağıtım şirketi'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Dursunköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:0fad831960c1",
+   "ozet": "İmrahor Mahallesi 269 parselde 63,50 m² trafo yerinin kullanım hakkı 1 TL sembolik bedelle 25 yıllığına Türkiye Elektrik Dağıtım şirketi'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:2f6ff2c23245",
+   "ozet": "Haraççı 664, 665, 668 parseller ve 4569 ada 4 parselin bir kısmında imar planı değişti; Harika Sokak'taki binaların altyapı sorunu için sokağın plana yol olarak işlenmesi istenmişti.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:3a5e5bbcbc3e",
+   "ozet": "Arnavutköy Kaymakamlığı İlçe Yazı İşleri'nin kullandığı 1 belediye aracının süresi 1 yıl uzatıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:3d2d45d4b3f9",
+   "ozet": "Bolluca 122 ada 4 parseldeki belediye arsasının satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Bolluca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:42271387fd9a",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki dere koruma şeridinde kalan parsellerle ilgili imar planının notlarına ekleme yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:49769d1b566a",
+   "ozet": "Boğazköy 5711 ada 17 parselde bina bahçelerinden geçen 10 metrelik yolun 7 metreye indirilmesi talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:5a5f42d2a90c",
+   "ozet": "Mehmet Akif Ersoy Mahallesi Egemen Caddesi No:68'deki semt konağı ve ek hizmet binasını İlçe Emniyet bir yıl daha bedelsiz kullanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mehmet Akif Ersoy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:6169f508654f",
+   "ozet": "Taşoluk 5730 ada 4 ve 46 parsellerin bir kısmında, yağmur suyu hattı ve yol çalışmaları için imar planı değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:b05e04908505",
+   "ozet": "Belediyenin 2018 harç ve hizmet fiyatlarında istenen değişiklik kabul edilmedi; teklif yeniden değerlendirilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:b609afd886ee",
+   "ozet": "Fatih Mahallesi'nde Güvenç Sokak için imar planı değişikliği kabul edildi. Rüya Sokak No:15'teki binaya doğalgaz gelmesi için yolun açılması istenmişti.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:c2f228e7e2ba",
+   "ozet": "Taşoluk Mahallesi'nde Yeni Havalimanı-Halkalı metrosunun Arnavutköy-1 İstasyonu giriş çıkışı için gereken yer 25 yıl süreyle bedelsiz verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:c803fa77ee10",
+   "ozet": "Balaban 132 ada 18 parselin spor ve günübirlik tesis alanından çıkarılıp konut veya ticaret alanı yapılması talebi kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Balaban"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:02ce1c21da7d",
+   "ozet": "Anadolu Mahallesi'ndeki Yakınsu Sokak'ın yağmur suyu tahliyesi ve yol devamlılığı için Gelibolu Caddesi'ne bağlanmasına yönelik imar planı değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Anadolu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:0cf7739b8023",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 993 parselin parktan çıkarılıp konut alanı yapılmasını isteyen itiraz üzerine plana \"İmar Hakkı Transferi 993 nolu parsel için uygulanmaz\" notu eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:0d38a15d7559",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 7055 parsele 035 oranında verilen imar hakkı aktarımı yerine arsanın kendisine imar verilmesi talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:12dc672132ef",
+   "ozet": "Boğazköy 4553 ada 1 parselin park, yol ve cami alanından çıkarılıp ticaret alanı yapılması talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:2064bb658055",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 16123 parselin yanındaki park alanına ilişkin imar planı değişikliği kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:216323bc496b",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 578 parsele verilen imar hakkı aktarım oranının düşük olduğu gerekçesiyle yapılan itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:2650a12d3614",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 993 parselin aktarım oranına yapılan itiraz üzerine plana \"İmar Transfer Hakkı 993 nolu parsel için uygulanmaz\" notu eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:266197450a0a",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 663 parsele verilen imar hakkı aktarım oranının düşük olduğu gerekçesiyle yapılan itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:280b37188f68",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 651 parsele verilen imar hakkı aktarım oranının yükseltilmesi talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:2816ea4edd21",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 659 parsele verilen imar hakkı aktarım oranının düşük olduğu gerekçesiyle yapılan itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:313356f0d175",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 602 parsele verilen imar hakkı aktarım oranının düşük olduğu gerekçesiyle yapılan itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:32f2a85f305a",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 646 parsele verilen imar hakkı aktarım oranının düşük olduğu gerekçesiyle yapılan itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:400d6f2f655a",
+   "ozet": "Genç Osman Caddesi çevresinde yürüme mesafesinde cami olmadığı için, tapuda \"Arnavutköy\" olarak geçen bölgedeki 21479 parselde cami alanı ayrılmasına yönelik imar planı değişikliği kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:40caafd2834c",
+   "ozet": "Boğazköy 4552 ada 4 parselin idari hizmet alanı olmasına yapılan itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:4e5ea1100d2c",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 665 parsele verilen imar hakkı aktarım oranının düşük olduğu gerekçesiyle yapılan itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:4f12c3d54b0d",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 653 parsele verilen imar hakkı aktarım oranının düşük olduğu gerekçesiyle yapılan itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:5ea2a167caa5",
+   "ozet": "Ömerli Mahallesi'nde 91.06 m² alanın kullanım hakkının elektrik dağıtım şirketi TEDAŞ'a verilmesi teklifi kabul edilmedi; konu yeniden değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:6be7996f0ee0",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 993 parselin parkta kalmasına yapılan itiraz üzerine plana \"İmar Hakkı Transferi 993 nolu parsel için uygulanmaz\" notu eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:750e1cccac49",
+   "ozet": "Boğazköy 961 parselin park ve yol olarak ayrılan kısmının ticaret alanı yapılması talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:794cd57aba97",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 993 parselin parktan çıkarılıp konut alanı yapılmasını isteyen itiraz üzerine plana \"İmar Hakkı Transferi 993 nolu parsel için uygulanmaz\" notu eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:805e2fd39264",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 602 parsele verilen imar hakkı aktarım oranının artırılması talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:874662c69f11",
+   "ozet": "Belediyenin dolu kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki cetvelde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:8dcdc70073f5",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 655 parsele verilen imar hakkı aktarım oranının düşük olduğu gerekçesiyle yapılan itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:aa1b96d9fdd1",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 580 parsele verilen imar hakkı aktarım oranının düşük olduğu gerekçesiyle yapılan itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:ae52cbcb5a62",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 5291 parselin önündeki parkın kaldırılması kabul edilmedi; parkın bir bölümü, parselin yola çıkabilmesi için pasif yeşil alana çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:b0458b356240",
+   "ozet": "Derbent Bölgesi 4555 ada 20 parseldeki akaryakıt istasyonunun yanından geçen 12 metrelik yolun ve parkın istasyon alanına katılması talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:b38540ffc0b4",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 994 parsele verilen imar hakkı aktarım oranının düşük olduğu gerekçesiyle yapılan itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:bbb88fd07a0e",
+   "ozet": "Anadolu Mahallesi'ndeki Yakınsu Sokak'ın Gelibolu Caddesi'ne bağlanmasına yönelik imar planı değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Anadolu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:be2c0b697ab5",
+   "ozet": "Boğazköy 4552 ada 23 parselin park ve yol olarak ayrılan kısmının ticaret alanı yapılması talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:bf5d4e7c8a1a",
+   "ozet": "Boğazköy 4552 ada 24 parselin park ve yol olarak ayrılan kısmının ticaret alanı yapılması talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:ea5fc66a5b89",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 663 parsele verilen imar hakkı aktarım oranının 0.95'e çıkarılması talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:f00251a686e3",
+   "ozet": "Boğazköy 4555 ada 22 parsele ana yoldan giriş verilmesi ve yapı yüksekliğinin 15.50 metre olması talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:fa92c3321aa5",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki Hazine'ye ait parsellerin imar planında kamu alanına ayrılmaması için Milli Emlak'ın yaptığı itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:031047714217",
+   "ozet": "İlçe Milli Eğitim'in kullandığı 1 belediye aracının süresi 1 yıl uzatıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:150afba2f606",
+   "ozet": "Haraççı 5985 ada 1 parselin yanındaki alanın bir kısmı imar planında cami alanı oldu; talep, Ondört Masum Toplumsal Değerleri Yaşatma Derneği'nden geldi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:16d019226888",
+   "ozet": "İstanbul Büyükşehir Belediyesi'nin yol yapımı, bakımı ve onarımı için vereceği şartlı yardım kabul edildi; bunun için ortak hizmet anlaşması imzalanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:541f30554e2c",
+   "ozet": "Deliklikaya Mahallesi 260 ada 15 parselin idari hizmet alanı olmasına yönelik imar planı değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Deliklikaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:722a7e9c6dcb",
+   "ozet": "Hadımköy Merkez Bölgesi 2. etap imar planına Eşkinoz Deresi'nin taşkın sınırlarının işlenmesi için İSKİ'nin yaptığı itiraz kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:a0e3eab3c801",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki kamuya ait parsellerin de imar hakkı aktarımından yararlanması için Milli Emlak'ın yaptığı itiraz kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:c04038a9efd4",
+   "ozet": "Boğazköy 4554 ada 33 parsel için ticaret alanı ve daha yüksek inşaat hakkı talebi kabul edilmedi; ana yoldan giriş düzenlemesi için ayrı plan değişikliği hazırlanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:fe286d02f801",
+   "ozet": "Boğazköy 4557 ada 1 parselin park ve dere koruma alanından çıkarılıp ticaret alanı yapılması talebi kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:0b9c57db4f74",
+   "ozet": "Durusupark, Deliyunus mevkiindeki imar planının notlarında değişiklik kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:1a5270e66ed4",
+   "ozet": "Haraççı 1284 parselin bir kısmı ile çevresindeki parselleri kapsayan imar planı değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:1a6ed0dc68e3",
+   "ozet": "Hadımköy 303 parselde 0,8 olan inşaat hakkının sanayi tesisi için 1,5'e çıkarılması talebi kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:278bdab57253",
+   "ozet": "Kirazlık Deresi ile Fatih, Sevban Mehmet, Mustafa Kemal, Selçuklu ve Gaziosmanpaşa caddelerine ilişkin imar planı düzeltmeleri kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:55b3e95b981c",
+   "ozet": "Ömerli 187 ada 1, 2, 3 ve 4 parsellerin bir kısmındaki imar planı değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:56cfa95a090e",
+   "ozet": "Hadımköy 231 ada 7 parselin imar durumuna yapılan itiraz şimdilik kabul edilmedi; askeri alan sınırındaki parseller için İstanbul Büyükşehir Belediyesi'nin plan kararı beklenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:58907516874a",
+   "ozet": "Hadımköy 447 ada 2 parselde 0,8 olan inşaat hakkının 1.5'e çıkarılması talebi kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:698a530c17d1",
+   "ozet": "Hadımköy 447 ada 1 parselde komşu parsellerdeki gibi 1.50 inşaat hakkı verilmesi talebi kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:85fd66c7749e",
+   "ozet": "Hadımköy 231 ada 6 parselin imar durumuna yapılan itiraz şimdilik kabul edilmedi; askeri alan sınırındaki parseller için İstanbul Büyükşehir Belediyesi'nin plan kararı beklenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:8caef7cfd1f2",
+   "ozet": "Hadımköy 72 ve 73 parsellerin arasından 10 metrelik yol geçirilmesi talebi, sahibi itirazını geri aldığı için görüşülmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:9185ac5453c7",
+   "ozet": "Hadımköy 231 ada 7 parselin imar durumuna yapılan itiraz şimdilik kabul edilmedi; askeri alan sınırındaki parseller için İstanbul Büyükşehir Belediyesi'nin plan kararı beklenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:95b6b92a51df",
+   "ozet": "Hadımköy 306 ve 425 parsellerde 0.80 olan inşaat hakkının 1.5'e çıkarılması talebi kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:a7ddd391b75e",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 6671 ada 8 ve 13 parsellerin bir kısmının cami alanı olmasına yönelik imar planı değişikliği kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:b5883dc5a6e6",
+   "ozet": "Hadımköy 231 ada 6 parselin imar durumuna yapılan itiraz şimdilik kabul edilmedi; askeri alan sınırındaki parseller için İstanbul Büyükşehir Belediyesi'nin plan kararı beklenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:c0f00c7e9572",
+   "ozet": "Hadımköy 432 ada 3 parselin 2 kat imarına ve yola bırakılacak alana yapılan itiraz kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:c1401c9a808e",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 931 parsele okul yapılmasıyla ilgili anlaşmayı imzalaması için Belediye Başkanı A. Haşimi Baltacı'ya yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:f506761568d2",
+   "ozet": "İlçeye öğretmenevi yapılmasıyla ilgili anlaşma için belediye başkanına yetki verildi; kapasitenin %10'u belediyenin bildireceği kişilerce kullanılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:f7a682f3b85c",
+   "ozet": "Hadımköy 231 ada 9 parselin imar durumuna yapılan itiraz şimdilik kabul edilmedi; askeri alan sınırındaki parseller için İstanbul Büyükşehir Belediyesi'nin plan kararı beklenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:fd5a768e47ca",
+   "ozet": "Belediyenin 2017 yılı gelir ve giderlerinin gerçekleşen sonuçlarını gösteren kesin hesabı kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:feef930093fe",
+   "ozet": "Hadımköy 231 ada 5 parselin imar durumuna yapılan itiraz şimdilik kabul edilmedi; askeri alan sınırındaki parseller için İstanbul Büyükşehir Belediyesi'nin plan kararı beklenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:45b2afb1f1cf",
+   "ozet": "Boğazköy 4678 ada 13 parsel imar planında dini tesis alanı oldu; Şirindere Camii'nin minaresi ve taziye evi bu parselde bulunuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:4fd8bfb78d52",
+   "ozet": "Destek hizmetleri ile park ve bahçe bütçelerinden toplam 730.000,00 TL, işletme ve iştirakler birimine aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:570722b44ec7",
+   "ozet": "Arnavutköy Kültür ve Yaşam Merkezi'ndeki sinema ve fuaye alanı 10 yıla kadar kiraya verilebilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:c11226c53fc4",
+   "ozet": "Belediyenin 2017 yılında yaptığı işleri anlatan faaliyet raporu kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:d7c9518a46a3",
+   "ozet": "Yassıören Mahallesi Hadımköy Caddesi No:180'deki jandarma karakoluna belediye 1 kurşun geçirmez nöbet kulübesi ve 400 metre çim çit yaptıracak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yassıören"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:f29fa043b3ea",
+   "ozet": "Belediyenin arşiv biriminin çalışma kuralları kabul edildi; arşivin işleyiş yöntemini anlatan belge ise yeniden hazırlanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:6afb24de207d",
+   "ozet": "Meclisin sekiz komisyonunun üyeleri bir yıllığına seçildi. İmar Komisyonu'nda Yusuf Ziya Hızır, Osman Demir, Emrah Çeçen, Ahmet Güllük ve Mehmet Akman; Plan ve Bütçe Komisyonu'nda Ebubekir Taşyürek, Kenan Erci, Mesut Yavuz, Fatoş Deniz ve Remzi Aydoğdu görev yapacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:c18557ded94f",
+   "ozet": "Becet Aksoy, Selçuk Albayrak ve Emrah Çeçen, belediyenin karar kurulunda bir yıl görev yapmak üzere seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:2b80090196fb",
+   "ozet": "Yapı kontrol hizmetleri için belediyenin fiyat listesine yeni kalemler eklendi; tutarlar karar metninde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:2b8c5c3d26a9",
+   "ozet": "Ömerli ve Deliklikaya mahallelerindeki Askoop bölgesi için TOKİ'nin hazırladığı imar planı kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Deliklikaya"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:397d13d9aee3",
+   "ozet": "Arnavutköy Devlet Hastanesi yakınında, 6430 ve 20023 parsellerin yanındaki alana helikopter pisti, otopark ve çevre düzenlemesini belediye yaptıracak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:69dd0d170854",
+   "ozet": "İstanbul Kalkınma Ajansı'nın destek programına proje sunulması için Belediye Başkanı Ahmet Haşimi Baltacı'ya yetki verildi; işleri Sosyal Yardım İşleri Müdürü İbrahim Ulaş takip edecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:73121a89c611",
+   "ozet": "Gökçeada Belediyesi'ne satılan 1995 model Dodge kamyonun plakası, evrakları kaybolduğu için kararda 34 LR 8009 olarak düzeltildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:87277d4685e6",
+   "ozet": "Kamu kurumları, dernekler ve meslek odalarıyla kültür, eğitim, sağlık ve spor projeleri yapılabilecek; belediye başkanı 500.000,00 TL'ye kadar harcama yapabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:c28dc1fe18f7",
+   "ozet": "Arnavutköy Devlet Hastanesi'ne yenidoğan yoğun bakım solunum cihazını belediye alacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:cccfd063b99f",
+   "ozet": "Bolluca 147 ada A parseldeki parktan 48.78 m² trafo yeri ayrıldı; kullanım hakkı 1 TL sembolik bedelle 25 yıllığına elektrik dağıtım şirketi TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Bolluca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:f3bb9560a253",
+   "ozet": "Hadımköy Merkez Bölgesi 1. etap imar planının notları değişti; konut alanlarında en küçük parselin 1000 m2 olması istenmişti.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:0311e1791c1f",
+   "ozet": "Tayakadın Mahallesi 2113 parselde 150,44 m² alanın kullanım hakkı 1 TL sembolik bedelle 25 yıllığına elektrik dağıtım şirketi TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Tayakadın"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:301f839b74b6",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 2 kat yapılabilen düşük yoğunluklu konut alanlarında binanın arsaya oturacağı alan %25 olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:4226003e26a9",
+   "ozet": "Belediyeye geçmiş dönemden kira borcu olanlarla anlaşma yapılması teklifi kabul edilmedi; konu yeniden değerlendirilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:5696e9751f4e",
+   "ozet": "Park ve yeşil alanların bakım, onarım ve sulama işi gelecek yıllara yayılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:952b1d3c000d",
+   "ozet": "Bolluca 405 ada 10 parseldeki belediye hissesi, okul yapılması için 3 yıl süreyle ücretsiz Milli Eğitim Bakanlığı'na verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Bolluca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:9c320bc84999",
+   "ozet": "Tayakadın Mahallesi 1012 parsel ile bitişiğindeki 555 m2 belediye arsası, Aile Sağlığı Merkezi yapılması için İl Sağlık'ın kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Tayakadın"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:b01f67adb173",
+   "ozet": "Haraççı Mahallesi'ndeki parktan 32,00 m2 trafo yeri ayrıldı; kullanım hakkı 1 TL sembolik bedelle 25 yıllığına elektrik dağıtım şirketi TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:f6219aea4998",
+   "ozet": "İlçe Emniyet'in kullandığı 6 araç ile Gaziosmanpaşa Cumhuriyet Başsavcılığı'nın kullandığı 1 belediye aracının süresi 1 yıl uzatıldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:fbd5c4e21f71",
+   "ozet": "İmrahor Mahallesi 939 parselde 13,75 m2 trafo yerinin kullanım hakkı 1 TL sembolik bedelle 25 yıllığına elektrik dağıtım şirketi TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:0ccc9bc1bb63",
+   "ozet": "Belediyenin sosyal tesislerinde memurlara uygulanan indirimli fiyatlardan mahalle muhtarları da yararlanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:0fe7ee75207a",
+   "ozet": "Belediyenin dolu kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki cetvelde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:2ba733e086e7",
+   "ozet": "Haraççı'da belediyenin hissedar olduğu taşınmazın satılması teklifi kabul edilmedi; konu yeniden değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:34c643598eab",
+   "ozet": "Belediyenin 2018 yılında 61 kadroda sözleşmeli personel çalıştırabilmesi kabul edildi; aylık ücretler karar ekindeki cetvelde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:77ba9cd915c8",
+   "ozet": "Zabıta memurlarına 2018 yılında aylık 648,00 TL fazla mesai ücreti ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:9521e2bcc9c0",
+   "ozet": "Hicret Mahallesi Abdullah Gül Caddesi No:11'deki belediye binasının bodrum katı, Sosyal Hizmet Merkezi olarak bedelsiz kullanılacak; anlaşma için Belediye Başkanı Ahmet Haşimi Baltacı'ya yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hicret"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:bf106f603f5a",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki dere koruma şeridinde kalan parseller için imar planı değişikliği kabul edildi. İmar hakkı aktarımı, hiç uygulama görmemiş parsellerde alanın %60'ı üzerinden hesaplanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:ed9f6e93628b",
+   "ozet": "İmrahor Mahallesi ve Bolluca Deresi çevresinin yenilenen imar planı düzeltilerek kabul edildi; otoparkını parsel içinde yapanların bina çıkmaları inşaat hakkından sayılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "İmrahor"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:f3b179855165",
+   "ozet": "Taşoluk 6671 ada 3 parsel ile 4 parselin bir kısmındaki imar planı değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:f881b44b0c8b",
+   "ozet": "Kültür merkezleri ve çok amaçlı salonların 2018 kullanım fiyatları belirlendi; yeni kültür merkezindeki salon ilçe sakinlerine hafta içi 2 saate kadar 500,00 TL olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:2d97d80f5af4",
+   "ozet": "Ebubekir Taşyürek, Mustafa Dilbaz ve Ahmet Güllük belediyenin hesaplarını inceleyecek denetim komisyonuna seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:0a6bd727548a",
+   "ozet": "Belediyenin 2016 yılı yatırım ve çalışma programı kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:69fa6513b84b",
+   "ozet": "Belediyenin 2016 yılında uygulayacağı harçlar, hizmet fiyatları ile muayene ve denetleme bedelleri belirlendi; fiyat listesi kararın içinde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:83b84c4e157e",
+   "ozet": "Hadımköy 524 ada 5 parselin konut ve ticaret alanına alınması kabul edildi; karara göre mevcut inşaat hakkı değişmiyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:933580962257",
+   "ozet": "İstanbul Büyükşehir Belediyesi ile toplu ulaşım hizmetleri konusunda anlaşma imzalaması için Belediye Başkanı Ahmet Haşimi Baltacı'ya yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:b3be0e5932b8",
+   "ozet": "Yassıören 149 ada 10 parseldeki 3.064,50 m² arsa, üzerinde atıksu arıtma tesisi bulunduğu için bedelsiz olarak İSKİ'ye devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yassıören"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:da5e0596682b",
+   "ozet": "Belediyeye ait 443 taşınmazın satılabilmesi, takas edilebilmesi veya kamu kurumlarıyla değiştirilebilmesi kabul edildi; taşınmazların listesi karar ekinde (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:e5cb675577c0",
+   "ozet": "Belediye meclisinin 2016 toplantı takvimi belirlendi: toplantılar 04 Ocak'ta başlayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:14bb99f81147",
+   "ozet": "Boyalık'ta Deliyunus 1220 parseldeki imar planı değişikliği kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:19a448c01aa2",
+   "ozet": "Hadımköy imar planına Unimar-İkitelli yüksek gerilim hattının yeni direk yerleri ve koruma şeridi işlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:2fcc820fc1d9",
+   "ozet": "Haraççı Mahallesi'nde mezarlık olarak kullanılan eski 567 ve 1577 parseller İstanbul Büyükşehir Belediyesi'ne devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:3a2dc677d8e8",
+   "ozet": "Ardeşen Belediyesi'nin kardeş şehir olma talebi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:e54183e2a040",
+   "ozet": "Arnavutköy Devlet Hastanesi ile İlçe Seçim Kurulu'nun kullandığı birer belediye aracının süresi uzatıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:58f0744907ea",
+   "ozet": "Deliklikaya'daki park alanından 50,00 m2 trafo yeri ayrıldı; kullanım hakkı 25 yıllığına Türkiye Elektrik Dağıtım şirketine verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Deliklikaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:87d538ef1c1d",
+   "ozet": "Taşoluk 6671 ada 2, 4 ve 7 parsellerdeki imar planı değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:acf1fffc01dc",
+   "ozet": "İmrahor ve Sazlıbosna'daki binaların Türk Telekom'a eski parayla yıllığı 1.000 TL'ye 49 yıllığına kiralandığı sözleşmelerin iptali kabul edilmedi; konu yeniden değerlendirilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:aee544ceddfe",
+   "ozet": "Deliklikaya'daki katlı otopark alanından 64,07 m2 trafo yeri ayrıldı; kullanım hakkı 25 yıllığına Türkiye Elektrik Dağıtım şirketine verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:bcf814ab4150",
+   "ozet": "Deliklikaya'daki park alanından 49,90 m2 trafo yeri ayrıldı; kullanım hakkı 25 yıllığına Türkiye Elektrik Dağıtım şirketine verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:cfa2ed2aac6d",
+   "ozet": "Deliklikaya'daki çocuk bahçesi alanından 48,91 m2 trafo yeri ayrıldı; kullanım hakkı 25 yıllığına Türkiye Elektrik Dağıtım şirketine verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:dc685e2c3fd7",
+   "ozet": "Deliklikaya'daki park alanından 49,94 m2 trafo yeri ayrıldı; kullanım hakkı 25 yıllığına Türkiye Elektrik Dağıtım şirketine verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:ec7f1f650671",
+   "ozet": "Deliklikaya'daki park alanından 50,00 m2 trafo yeri ayrıldı; kullanım hakkı 25 yıllığına Türkiye Elektrik Dağıtım şirketine verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:f67462663a51",
+   "ozet": "Edirne'nin Meriç ilçesinde Büyük Doğanca'daki Hasan Özden, Can, Göztepe ve Çiçek sokaklarının yol kaplaması için anlaşma imzalaması amacıyla Belediye Başkanı Ahmet Haşimi Baltacı'ya yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:25293f2761d6",
+   "ozet": "Haraççı Mahallesi 5043 ada 2 parselde TOGEM-DER 8 derslikli özel eğitim anaokulu yaptıracak; anlaşma için Belediye Başkanı Ahmet Haşimi Baltacı'ya yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:26e7458dc56a",
+   "ozet": "Mehmet Akif Ersoy Mahallesi Tugay Sokak'ın giriş ve çıkışına, İlçe Emniyet binasının güvenliği için açılır kapanır bariyer takılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mehmet Akif Ersoy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:9e44d2771c05",
+   "ozet": "Bolluca 405 ada 10 parseldeki belediye hissesi, okul yapılması için 2 yıl süreyle İl Milli Eğitim'in kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Bolluca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:04f1241ed2b1",
+   "ozet": "Ömerli 516 parselin mezarlık alanından çıkarılması için Milli Emlak'ın yaptığı itiraz kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:572e20738130",
+   "ozet": "Mehmet Akif Ersoy Mahallesi Egemen Caddesi No:68'deki semt konağı ve ek hizmet binasını İlçe Emniyet bir yıl daha bedelsiz kullanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mehmet Akif Ersoy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:5c8f5ac0b7ad",
+   "ozet": "Belediyenin 2016 yılı bütçesi kabul edildi; tutar karar metninde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:c1aa04bf421e",
+   "ozet": "Belediyenin 2016 yılı çalışma programı kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:2659fc519890",
+   "ozet": "Arnavutköy Polis Meslek Eğitim Merkezi'ndeki 10 Nisan Atış Poligonu'nun ses yalıtımının 100.000,00 TL'lik kısmını belediye karşılayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:42220fe138b2",
+   "ozet": "Sentez Harita Şehircilik firmasının belediyeden olan 67.483,16 TL davalık alacağı, 55.000,00 TL ödenerek anlaşmayla kapatılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:708a77db476d",
+   "ozet": "Gönül Özcan, İhsan Özcan ve Tülay Özcan'ın belediyeden olan 317.013,05 TL davalık alacağı, 285.000,00 TL ödenerek anlaşmayla kapatılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:717b2f3d8816",
+   "ozet": "Belediyede çalışacak 2 sözleşmeli mimar ve 2 mühendise net 2.993,00 TL aylık ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:74cbd2c215c2",
+   "ozet": "Belediyenin kültür biriminin görevlerini ve çalışma düzenini belirleyen kurallar kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:94940e534aed",
+   "ozet": "Hadımköy, Mehmet Akif Ersoy ve Taşoluk'taki belediye binalarında açılacak aile sağlığı merkezlerinin temel malzemelerini belediye karşılayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mehmet Akif Ersoy"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:982fd8b71127",
+   "ozet": "Taşoluk 6671 ada 7, 12 ve 13 parsellerin TOKİ'den belediyeye devredilmesi ve bunun için anlaşma yapılması konusunda Belediye Başkanı Ahmet Haşimi Baltacı'ya yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:d094700e379f",
+   "ozet": "Belediyenin 57 taşınmazının satılması kabul edildi; taşınmazların listesi karar ekinde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:f76b2ea6b45e",
+   "ozet": "Belediye bankalardan 3.400.000,00 TL'ye kadar teminat mektubu veya nakit kredi alabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:0159a99ed28b",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki yüksek gerilim hattı altında kalan parsellerin sahipleri, imar haklarını başka konut alanlarına aktarabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:6052521b7625",
+   "ozet": "Belediyenin dolu kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki cetvelde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:6b6277afcb65",
+   "ozet": "Hadımköy 629 ada 3 parsel, İmam Hatip Ortaokulu yapılması için 2 yıl süreyle İl Milli Eğitim'in kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:a3d12597f93e",
+   "ozet": "Maddi durumu yetersiz nikâhsız çiftler için toplu nikâh töreni yapılacak; nikâh cüzdanı ve sağlık raporu gibi masrafları belediye karşılayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:a929eb33e338",
+   "ozet": "Deliklikaya 200 ada 3 parselin %67'sinden fazlasının kesintiye uğradığı ve belediye hizmet alanına ayrıldığı gerekçesiyle yapılan itiraz kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Deliklikaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:ae1e7198bc30",
+   "ozet": "Hadımköy Sanayi Bölgesi'nde 483 ada 1 parseldeki imar planı değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:be057d4ca44c",
+   "ozet": "Yeşilbayır'da 1289, 1290, 1299 ve 1300 parsellerin bir kısmı parktan çıkarılıp 7 metrelik yol yapıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:fd93751649ac",
+   "ozet": "Hadımköy Sanayi Bölgesi'nde 483 ada 1 parseldeki imar planı değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:06349be70bd2",
+   "ozet": "Başkan Yardımcısı Yavuz Fırat ve belediye müdürlerinin 17-21 Eylül 2015'te Bosna Hersek, Karadağ, Arnavutluk ve Makedonya'ya yapacağı inceleme gezisinin masrafını belediye karşılayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:13682ac41860",
+   "ozet": "Boyalık Mahallesi'ndeki kadastro çalışmaları için Hüseyin Erbay, Metin Göksu, Salih Yılmaz, Behcet Turan ve Semih Baysal'ın da olduğu 6 bilirkişi seçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Boyalık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:39dfc9ffd325",
+   "ozet": "Dursunköy Mahallesi'ndeki kadastro çalışmaları için Sureyya Tuncel, Mehmet Köse, Ercan Develi, Erdoğan Demirel, Aziz Alkan ve Güngör Özer bilirkişi seçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Dursunköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:3fcfb99ec010",
+   "ozet": "Balaban Mahallesi'ndeki kadastro çalışmaları için Davut Avcı, Recai Yalçın, Mehmet Çıtak, Metin Tükenmez, Nizamettin Serbes ve Bahattin Kurt bilirkişi seçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Balaban"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:50336bc687eb",
+   "ozet": "Belediyenin gençlik ve spor hizmetleri biriminin görevlerini ve çalışma düzenini belirleyen kurallar kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:536fb6934062",
+   "ozet": "Yeniköy Mahallesi'ndeki kadastro çalışmaları için Sezai Çevik, Mazhar Soyel, Muharrem Bozkurt, Yaşar Dayılar, Salim Yavuzkal ve Kaya Kolçetin bilirkişi seçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yeniköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:a6f16ab483da",
+   "ozet": "Hadımköy 277 ada 10 parselin imar planı itirazı, mahkeme süreci kesinleşene kadar görüşülmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:ac2646028f5b",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 279 parselde konut alanı ile park alanının yerlerini değiştiren imar planı değişikliği kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:b16a457a3302",
+   "ozet": "Yassıören Mahallesi'ndeki kadastro çalışmaları için Fikret Ören, Tevfik Dursun, Şevket Çevik, Ömer Düker, Suat Yılmaz ve Mehmet Yılmaz Baysal bilirkişi seçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Yassıören"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:b3c0730cf3f5",
+   "ozet": "Baklalı Mahallesi'ndeki kadastro çalışmaları için Serdar Erdönmez, Muharrem Üner, Ali Ercan, Ali Güngör, Remzi Demirkol ve Fetih Çevik bilirkişi seçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Baklalı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:7320828c9153",
+   "ozet": "Belediye Başkanı A. Haşimi Baltacı ve meclis üyeleri, Mehmet Hakan Şişman ve Abdulmenaf Batur'un 20-28 Temmuz 2015'te Danimarka, Norveç, İsveç ve Finlandiya'ya yapacağı gezinin masrafını belediye karşılayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:192a0ec9b5d2",
+   "ozet": "Bolluca ve Haraççı mahallelerindeki semt pazarları yeni yapılan kapalı pazar alanına taşınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Bolluca"
+    },
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:5b0e281496c1",
+   "ozet": "Belediyenin spor işleri biriminin adı \"Gençlik ve Spor Hizmetleri\" olarak değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:cde51585f2fe",
+   "ozet": "İlçedeki asfalt kaplama işleri için İller Bankası'ndan 14.000.000,00 TL artı KDV kredi alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:56ad4d4deaec",
+   "ozet": "Hadımköy 4909 parselin okul alanından çıkarılıp konut ve ticaret alanı yapılması, Milli Eğitim Bakanlığı'nın görüşü olumsuz olduğu için kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:9e071a3a594a",
+   "ozet": "Belediyenin boş kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki cetvelde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:c28aca23f1ef",
+   "ozet": "Deliklikaya Mahallesi 316 ada 1 ile 10 arasındaki parseller imar planında \"Enerji Depolama Alanı\" oldu; TEİAŞ burada Hadımköy trafo merkezini kuracak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Deliklikaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:e1a864f0b77f",
+   "ozet": "Belediyenin dolu kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki cetvelde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:fa755791d050",
+   "ozet": "Hadımköy imar planına Unimar-İkitelli yüksek gerilim hattının yeni güzergâhı işlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:40f7c01f4189",
+   "ozet": "Deliklikaya'da toplam 4736,41 m² alana trafo tesisi kurulması için kullanım hakkı 25 yıllığına Türkiye Elektrik Dağıtım şirketine verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Deliklikaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:95e815d1541b",
+   "ozet": "Belediyenin numara değişikliği nedeniyle adresi değişen işyerlerinden ruhsat yenileme ücreti alınmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:008451a05e1e",
+   "ozet": "Belediyenin 2014 yılı gelir ve giderlerinin gerçekleşen sonuçlarını gösteren kesin hesabı kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:2a7541babb57",
+   "ozet": "Taşoluk 6501 ada 14 parsel, 3 katlı konut alanından çıkarılıp dini tesis alanı yapıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:8b7471f4ae0b",
+   "ozet": "Belediyenin boş kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki cetvelde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:91dfde1d6e00",
+   "ozet": "İlçe Milli Eğitim'in kullanımına 1 yıl süreyle 1 belediye aracı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:b4182bff4b3c",
+   "ozet": "Belediyenin dolu kadrolarında değişiklik yapıldı; ayrıntılar karar ekindeki cetvelde.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:bb3612a0cf3e",
+   "ozet": "İstanbul Büyükşehir Belediyesi'nin ilçe belediyesine yapacağı yardım kabul edildi; tutar karar metninde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:e794a80eb109",
+   "ozet": "Hadımköy Mahallesi 763 ada A parselin yanındaki parktan 68,02 m² trafo yeri ayrıldı; kullanım hakkı 1 TL sembolik bedelle 25 yıllığına elektrik dağıtım şirketi TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:636fd04ebe81",
+   "ozet": "Belediyenin 2014 yılında yaptığı işleri anlatan faaliyet raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:7d5e6660e54f",
+   "ozet": "7 Haziran 2015 milletvekili seçimleri süresince İlçe Seçim Kurulu'na verilen hizmet aracının yakıtını belediye karşılayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:aa2dcf3d29d0",
+   "ozet": "Ömerli 975 parselin girişini kapatan katlı otopark alanının imar planından kaldırılması talebi kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Ömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:ab71032b4641",
+   "ozet": "Servet Beşkardeş'in bağışladığı Mehmet Akif Ersoy Mahallesi Egemen Caddesi No:12'deki 330 m² Aile Sağlığı Merkezi, İstanbul Halk Sağlığı'nın kullanımına verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Mehmet Akif Ersoy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:b3bf2140cfa2",
+   "ozet": "Taşoluk 6671 ada 7, 12 ve 13 parsellerin belediyeye geçmesi için belediyeye ait 46 taşınmaz TOKİ'ye devredilecek; anlaşma için Belediye Başkanı Ahmet Haşimi Baltacı'ya yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:bdf59a109a30",
+   "ozet": "Afet ve acil durum yönetimi konusunda işbirliği anlaşması yapması için Belediye Başkanı Ahmet Haşimi Baltacı'ya yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:f03ac2044498",
+   "ozet": "Nazmi Akpınar Proje ve İnşaat'ın bağışladığı Hadımköy Mahallesi Müşerref Sokak No:18'deki 298 m² Aile Sağlığı Merkezi, İstanbul Halk Sağlığı'nın kullanımına verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Hadımköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:1f37ad2bad2f",
+   "ozet": "Belediyede hangi amirin disiplin cezası verebileceğini belirleyen kurallar kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:4b1a62d54f5d",
+   "ozet": "Belediyede 31 yeni işçi kadrosu açıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:5af8ec20d4b1",
+   "ozet": "Makedonya'daki Studeniçan Belediyesi'nin kardeş şehir olma talebi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:89c48c47268e",
+   "ozet": "Belediyede 63 yeni memur kadrosu açıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:3464dc11507c",
+   "ozet": "Meclisin sekiz komisyonunun üyeleri bir yıllığına seçildi. İmar Komisyonu'nda Yusuf Ziya Hızır, Osman Demir, Emrah Çeçen, Ahmet Güllük ve Mehmet Akman; Plan ve Bütçe Komisyonu'nda Abubekir Taşyürek, Kenan Erci, Mesut Yavuz, Fatoş Deniz ve Remzi Aydoğdu görev yapacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:3aed9b0313f9",
+   "ozet": "Ahmet Güllük, Selaattin Uğur ve Yaşar Eşit, belediyenin karar kurulunda bir yıl görev yapmak üzere seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:f38cfe2e2fac",
+   "ozet": "Belediyenin ulaşım hizmetleri biriminin görevlerini ve çalışma düzenini belirleyen kurallar kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:05a8ea5382b9",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 9022 ve 11473 parsellerin de olduğu parseller ile Haraççı 5061 ada 3 ve 5 parselleri kapsayan imar planı değişikliği kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:0ca9277f91e4",
+   "ozet": "İlçe Emniyet'in kullandığı 5 belediye aracının süresi 1 yıl uzatıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:114d4eefde1d",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 20553 parselin konut ve ticaret karışık bölümü, inşaat alanı artmadan 4 katlı konut alanına alındı; sahibi 5 kat istemişti.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:40bd00156308",
+   "ozet": "Haraççı 4455 ada 3 ve Boğazköy 4828 ada 1 parseldeki belediye arsalarının satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Haraççı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:8bd7954c40c1",
+   "ozet": "Aile ve Sosyal Politikalar İl Müdürlüğü ile ortak hizmet projeleri yapılması için Belediye Başkanı Ahmet Haşimi Baltacı'ya yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:a4fc566c789c",
+   "ozet": "Bolluca 1. etaptaki imar uygulamasının yeniden yapılması işinin 30 aya kadar ihale edilmesi teklifi kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Bolluca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:a2e33d344f27",
+   "ozet": "Belediye Başkanı A. Haşimi Baltacı, Kemal Aygenli, İlkay Sarı ve Oğuz Yiğit'in Almanya'nın Hannover kentindeki 2015 bilişim fuarına katılma masrafı belediye bütçesinden ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:683e725c03a8",
+   "ozet": "Gaziosmanpaşa Cumhuriyet Başsavcılığı'nın kullanımına 1 yıl süreyle 1 belediye aracı verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:d0e2dbb0bac1",
+   "ozet": "Deliklikaya 217 ada 1 parsel, Endüstri Meslek Lisesi yapılması için 1 yıl süreyle İl Milli Eğitim'in kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Deliklikaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:ecb7937db58e",
+   "ozet": "Taşoluk 6671 ada 8 parselde yapılacak Hükümet Konağı ve İlçe Emniyet binalarının projelerini belediye yaptıracak.",
+   "mahalleler": [
+    {
+     "ilce": "Arnavutköy",
+     "mahalle": "Taşoluk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:efa6e44dfa01",
+   "ozet": "Belediyede çalışacak 6 sözleşmeli mimar, 6 mühendis ve 1 şehir plancısına net 2.857,00 TL aylık ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:5e796e48332a",
+   "ozet": "Edirne'nin Meriç Belediyesi'nin kardeş şehir olma talebi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:601ca99d55f0",
+   "ozet": "Belediyenin personel destek ve temizlik hizmeti alımı gelecek yıllara yayılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:6216f8a75fd5",
+   "ozet": "Belediyenin özel güvenlik hizmeti alımı gelecek yıllara yayılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-arnavutkoy:e993215bfdaa",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 659 parselin konut alanında kalan kısmı 0,95 yapılaşma oranıyla 2 katlı konut alanı olarak düzenlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:17503a6b2326",
+   "ozet": "Tapuda \"Arnavutköy\" olarak geçen bölgedeki 4800 parsel ve yanındaki tapuya kayıtlı olmayan alanda, sahibinin mağduriyetini gidermek için imar planı değişikliği kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-arnavutkoy:7224f997fc14",
+   "ozet": "Belediyenin kültür ve sosyal işler biriminin çalışma kurallarında değişiklik yapıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  }
+ ]
+}
