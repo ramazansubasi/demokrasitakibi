@@ -39,7 +39,7 @@ from pathlib import Path
 
 from . import konum as _konum
 from .kayit import _yukle, belediyeler, mahalleler
-from .metin import kucuk
+from .metin import kucuk, tc_gizle
 from .ilgili import atiflar, ilgili_kararlar
 from .parsel import parseller
 
@@ -139,7 +139,7 @@ def oylama(metin: str) -> str | None:
 
 
 def _kayit(k: dict, ad: dict[str, str]) -> dict:
-    metin = k.get("metin") or ""
+    metin = tc_gizle(k.get("metin") or "")
     return {
         "id": k["id"],
         "belediye": k["belediye"],
