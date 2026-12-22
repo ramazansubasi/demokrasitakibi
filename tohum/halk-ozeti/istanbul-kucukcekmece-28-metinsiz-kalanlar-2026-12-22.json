@@ -1,0 +1,52 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "istanbul-kucukcekmece:5a71cb785367",
+   "ozet": "Tevfikbey Mahallesi'nde Beşir Kemal Caddesi ve Şehit Recep Sokak'ta çarşamba günleri kurulan semt pazarı, mahallede yeni yapılan kapalı pazar yerine taşındı; pazar yine çarşamba günü kurulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Tevfikbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kucukcekmece:66586e70824d",
+   "ozet": "Mutlu Yuva Derneği ile protokol yapılması ve Belediye Başkanı'na bunun için yetki verilmesi kabul edildi; protokolün içeriği metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kucukcekmece:db46f04bd5f4",
+   "ozet": "2019 Küçükçekmece Veteranlar Turnuvası'nda verilecek ödüller kabul edildi; ödüllerin tutarı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kucukcekmece:3c273df4fe9d",
+   "ozet": "Yeni Mahalle'deki 8675 parselde yapılan kentsel yenileme projesinden 2 konut, Küçükçekmece Müftülüğü'nün kullanımına verilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Küçükçekmece",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-kucukcekmece:9f719b93a536",
+   "ozet": "5261, 5262, 5263, 5290, 5291, 6694 ve 6695 numaralı parsellerle yanlarındaki tapusuz alanda imar planının değiştirilmesi kabul edildi; neyin değiştiği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-kucukcekmece:f2492319fb7d",
+   "ozet": "Halkalı Caddesi ve çevresinde imar planının değiştirilmesi kabul edildi; neyin değiştiği metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
