@@ -1,4 +1,5 @@
 """Toplu belgeleri (aylık PDF, yıl sayfası, özet tablosu) kararlara bölme."""
+import pytest
 from demokrasitakibi.adapters.base import Adaptor
 from demokrasitakibi.adapters.ortak import BASLIK_KARAR_NO, SATIR_OZET, baglantilar, bol_kararlar, html_metin
 from demokrasitakibi.adapters.ozet_pdf import TopluPdfAdaptor, yil_ay
@@ -157,3 +158,17 @@ def test_sultanbeyli_ozetli_birlesimin_tam_pdfi_atlanir(monkeypatch):
     monkeypatch.setattr(a, "getir_metin", lambda url: sayfa, raising=False)
     adlar = [u.rsplit("/", 1)[1] for u, _ in a.pdfler()]
     assert adlar == ["4_Mayis_2026_Karar_Ozeti_1.pdf", "07-ocak-karar-ozeti.docx", "09-ocak-2026.pdf"]
+
+
+@pytest.mark.skipif(not (__import__("shutil").which("soffice")), reason="LibreOffice yok")
+def test_eski_word_tablosu_okunur(tmp_path):
+    import subprocess
+
+    from demokrasitakibi.metin import word97_metni
+    html = tmp_path / "b.html"
+    html.write_text("<table><tr><td>05/11/2015</td><td>82</td><td>Takas ile ilgili rapor kabul edildi.</td></tr></table>",
+                    encoding="utf-8")
+    subprocess.run(["soffice", "--headless", "--convert-to", "doc:MS Word 97", "--outdir", str(tmp_path), str(html)],
+                   capture_output=True, timeout=120, check=True)
+    metin = word97_metni((tmp_path / "b.doc").read_bytes())
+    assert "82" in metin and "Takas ile ilgili" in metin
