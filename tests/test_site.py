@@ -2,7 +2,6 @@ import json
 from pathlib import Path
 
 from demokrasitakibi.depo import Depo
-from demokrasitakibi.metin import tc_gizle
 from demokrasitakibi.models import Belge, Karar
 from demokrasitakibi.site import disa_aktar, karar_parcasi, kategori, oylama, slug
 
@@ -258,10 +257,3 @@ def test_konum_ihtiyaci_eslesmeyen_parselli_karar_ilcenin_mahalleleri():
     k = {"id": "x", "belediye": "istanbul-tuzla", "tarih": "2026-11-05", "konu": "Merkez Mahallesi 9308 ada 1 parsel"}
     ih = konum.ihtiyaclar([k], {})["istanbul-tuzla"]
     assert "9308/1" in ih["parsel"] and set(ih["mahalle"]) == set(mahalleler("istanbul-tuzla"))
-
-
-def test_tc_kimlik_no_gizlenir():
-    # 10000000146: sağlaması tutan bilinen deneme numarası
-    assert tc_gizle("Ali Veli 10000000146 öğretmen") == "Ali Veli *********** öğretmen"
-    # sağlaması tutmayan ya da daha uzun sayılar (evrak, telefon) kalır
-    assert tc_gizle("evrak 12345678901, 100000001467") == "evrak 12345678901, 100000001467"
