@@ -16,6 +16,8 @@ from __future__ import annotations
 
 import re
 
+from .telefon import telefon_sil
+
 _IZ = "\x00"  # silinen yerin işareti; boşluk ve noktalama yalnız burada toparlanır
 
 _TC = r"(?<![^\W\d_])T\s?\.?\s?C(?:\s?[.,])?"
@@ -130,6 +132,11 @@ def _listede(s: str, m: re.Match) -> bool:
     return bool(re.search(r"[A-ZÇĞİÖŞÜ]{2,}\s*[-:(]?\s*$", once) or re.match(r"\s*\(?0?\s?5\d\d[ -]", sonra))
 
 
+def kisisel_sil(s: str) -> str:
+    """Metindeki T.C. kimlik ve cep telefonu numaralarını siler."""
+    return telefon_sil(tc_sil(s))
+
+
 _ATLA = {"id", "kaynak_id", "url", "kaynak_url", "kaynak", "dosya_adi"}
 
 
@@ -138,7 +145,7 @@ def karari_temizle(k) -> bool:
     degisti = False
     for alan in ("baslik", "konu", "metin", "halk_ozeti", "ham", "ozet_bilgi"):
         eski = getattr(k, alan)
-        yeni = tc_sil(eski) if isinstance(eski, str) else tc_temizle(eski)
+        yeni = kisisel_sil(eski) if isinstance(eski, str) else tc_temizle(eski)
         if yeni != eski:
             setattr(k, alan, yeni)
             degisti = True
@@ -148,7 +155,7 @@ def karari_temizle(k) -> bool:
 def tc_temizle(o):
     """dict/list/str içindeki bütün metinleri temizler; kimlik ve adres alanlarına dokunmaz."""
     if isinstance(o, str):
-        return tc_sil(o) if re.search(r"\s", o) else o
+        return kisisel_sil(o) if re.search(r"\s", o) else o
     if isinstance(o, dict):
         return {k: v if k in _ATLA else tc_temizle(v) for k, v in o.items()}
     if isinstance(o, list):

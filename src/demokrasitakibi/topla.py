@@ -210,18 +210,18 @@ def _surum() -> str:
     return ESLESTIRME_SURUMU + ":" + hashlib.sha1(veri).hexdigest()[:12]
 
 
-TC_SURUMU = "1"  # tckn.py'deki kurallar genişleyince artırılır: havuz bir kez yeniden taranır
+TC_SURUMU = "2"  # tckn.py ve telefon.py'deki kurallar genişleyince artırılır: havuz bir kez yeniden taranır
 
 
 def tc_temizligi(depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK) -> int:
-    """Önceden toplanmış kararlardan T.C. kimlik numaralarını (kural sürümü değiştiyse) siler."""
+    """Önceden toplanmış kararlardan T.C. kimlik ve cep telefonu numaralarını (kural sürümü değiştiyse) siler."""
     if depo.ayar("tc_temizligi") == TC_SURUMU:
         return 0
     degisen = depo.tc_temizle()
     for k in degisen:
         belgeleri_sil(k, onbellek)
     depo.ayarla("tc_temizligi", TC_SURUMU)
-    log.info("%d karardan T.C. kimlik numarası silindi", len(degisen))
+    log.info("%d karardan T.C. kimlik ya da cep telefonu numarası silindi", len(degisen))
     return len(degisen)
 
 
