@@ -163,12 +163,12 @@
       "tur": "ilçe",
       "ad": "Beykoz Belediyesi",
       "site": "https://www.beykoz.bel.tr",
-      "durum": "yayımlamıyor",
+      "yayimlamiyor": {"denetim": "2026-12-22"}, "durum": "yayımlamıyor",
       "adaptor": null,
       "kaynak": "https://www.beykoz.bel.tr/kurumsal/meclis/meclis-gundemi",
       "bicim": "yalnızca meclis gündemleri",
       "platform": "Next.js + WordPress",
-      "not": "Karar sayfası yok."
+      "not": "Karar sayfası yok. Sayfadaki toplantı gündemleri (Haziran 2025'ten beri, Word) `gundem` komutuyla tohum/gundem/istanbul-beykoz.json'a okunur, sitede kararlardan ayrı gösterilir. 22.12.2026: e-Devlet'te karar sorgulama hizmeti yok."
     },
     {
       "kod": "istanbul-beylikduzu",
@@ -194,12 +194,12 @@
       "tur": "ilçe",
       "ad": "Beyoğlu Belediyesi",
       "site": "https://www.beyoglu.bel.tr",
-      "durum": "çalışıyor",
+      "yayimlamiyor": {"denetim": "2026-12-22", "duzensiz": true}, "durum": "çalışıyor",
       "adaptor": "beyoglu_form",
       "kaynak": "https://ebelediye.beyoglu.bel.tr/MeclisEncumenKararlari/Index/",
       "bicim": "e-Belediye (Universal Yazılım) Meclis Encümen Kararları formu: yıl → dönem → tablo (no, tarih, konu)",
       "platform": "WordPress",
-      "not": "Ana sitede düzenli liste yok; e-Belediye'deki Meclis Encümen Kararları formunda 16 Aralık 2026'da yalnız 2026 dönemi vardı (6 karar, metin sütunu boş). Yurt dışından bağlantı kesiliyor: Türkiye runner'ında toplanır.",
+      "not": "Ana sitede düzenli liste yok; e-Belediye'deki Meclis Encümen Kararları formunda 16 Aralık 2026'da yalnız 2026 dönemi vardı (6 karar, metin sütunu boş). Yurt dışından bağlantı kesiliyor: Türkiye runner'ında toplanır. 22.12.2026'da da aynı 6 karar vardı (2026/2 ve 49–53), 2019–2025, 2015 ve 2010 boştu. Meclis gündemleri (Mayıs 2022'den beri) Duyurular'daki toplantı çağrılarından `gundem` komutuyla tohum/gundem/istanbul-beyoglu.json'a okunur.",
       "erisim": "türkiye"
     },
     {
@@ -266,7 +266,7 @@
       "tur": "ilçe",
       "ad": "Esenyurt Belediyesi",
       "site": "https://www.esenyurt.bel.tr",
-      "durum": "çalışıyor",
+      "yayimlamiyor": {"denetim": "2026-12-22", "duzensiz": true, "eski": true}, "durum": "çalışıyor",
       "adaptor": "esenyurt_form",
       "kaynak": "https://ebelediye.esenyurt.bel.tr/MeclisEncumenKararlari/Index/",
       "bicim": "ASP.NET form: yıl → dönem → tablo (no, tarih, konu, kısa karar metni)",
@@ -308,12 +308,12 @@
       "tur": "ilçe",
       "ad": "Gaziosmanpaşa Belediyesi",
       "site": "https://www.gaziosmanpasa.bel.tr",
-      "durum": "tohum",
+      "yayimlamiyor": {"denetim": "2026-12-21", "duzensiz": true}, "durum": "tohum",
       "adaptor": null,
       "kaynak": "https://gaziosmanpasa.bel.tr/guncel/duyurular",
       "bicim": "aylık meclis gündemleri; tek tük karar PDF'i ve karar numarası anan plan askı ilanları",
       "platform": null,
-      "not": "Düzenli karar listesi yok; Duyurular'da 2021'e kadar aylık gündemler var. 21.12.2026'da Türkiye'den bütün site haritası tarandı: karar numarasıyla geçen beş karar (2026/9, 23, 24, 52, 93) tohum/istanbul-gaziosmanpasa.json.gz'de. Yalnızca 9'un kendi belgesi yayımlanmış; diğerlerinin metni askı ilanı ya da duyurudan. Yalnızca Türkiye'den açılıyor."
+      "not": "Düzenli karar listesi yok; Duyurular'daki 38 toplantı gündemi (Ekim 2021 – Aralık 2026) tohum/gundem/istanbul-gaziosmanpasa.json'da, sitede kararlardan ayrı gösterilir; Aralık 2021 – Eylül 2022, Kasım 2022 – Temmuz 2023, Ekim 2023 ve Şubat – Mart 2024 gündemleri yok ya da okunamıyor. 21.12.2026'da Türkiye'den bütün site haritası tarandı: karar numarasıyla geçen beş karar (2026/9, 23, 24, 52, 93) tohum/istanbul-gaziosmanpasa.json.gz'de. Yalnızca 9'un kendi belgesi yayımlanmış; diğerlerinin metni askı ilanı ya da duyurudan. Yalnızca Türkiye'den açılıyor."
     },
     {
       "kod": "istanbul-gungoren",

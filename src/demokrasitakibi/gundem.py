@@ -16,9 +16,11 @@ görüşülmüş olmalı: komisyona havale edilen teklif bir sonraki ayın topla
 """
 from __future__ import annotations
 
+import json
 import re
 from dataclasses import dataclass, field
 from datetime import date
+from pathlib import Path
 
 from .metin import bosluk, kucuk, tarih_cevir
 
@@ -153,3 +155,28 @@ def ekle(karar, madde: GundemMaddesi, skor: float | None = None) -> None:
     karar.ham = {**(karar.ham or {}), "gundem": {
         "tarih": madde.tarih, "sira": madde.sira, "bolum": madde.bolum, "metin": madde.metin,
         "kaynak": madde.kaynak_url, **({"skor": round(skor, 2)} if skor is not None else {})}}
+
+
+def dosya_guncelle(kod: str, klasor: str | Path = "tohum/gundem") -> tuple[int, int]:
+    """Belediyenin gündemlerini kaynaktan okuyup tohum/gundem/<kod>.json'a yazar: (yeni, toplam) toplantı.
+
+    Kaynaktan kaldırılmış toplantılar dosyada kalır; aynı tarihli toplantı yenisiyle değişir.
+    Elle eklenen `karar` ve `sonuc` alanları, konusu aynı kalan maddede korunur.
+    """
+    from .adapters import beykoz, beyoglu
+    from .tckn import tc_temizle
+
+    okuyucu = {"istanbul-beykoz": beykoz.gundemler, "istanbul-beyoglu": beyoglu.gundemler}[kod]
+    yol = Path(klasor) / f"{kod}.json"
+    eski = {t["tarih"]: t for t in json.loads(yol.read_text("utf-8"))} if yol.exists() else {}
+    okunan = {t["tarih"]: t for t in okuyucu()}
+    if not okunan:
+        raise RuntimeError(f"{kod}: kaynakta hiç gündem bulunamadı")
+    for tarih, t in okunan.items():
+        elle = {m["konu"]: {a: m[a] for a in ("karar", "sonuc") if a in m} for m in eski.get(tarih, {}).get("maddeler", ())}
+        for m in t["maddeler"]:
+            m.update(elle.get(m["konu"], {}))
+    hepsi = sorted({**eski, **okunan}.values(), key=lambda t: t["tarih"], reverse=True)
+    yol.parent.mkdir(parents=True, exist_ok=True)
+    yol.write_text(json.dumps(tc_temizle(hepsi), ensure_ascii=False, indent=1) + "\n", "utf-8")
+    return len(okunan.keys() - eski.keys()), len(hepsi)
