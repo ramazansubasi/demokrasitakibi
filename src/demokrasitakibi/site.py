@@ -45,7 +45,7 @@ from .kayit import _yukle, belediyeler, mahalleler
 from .metin import kucuk
 from .ilgili import atiflar, ilgili_kararlar
 from .parsel import parseller
-from .tckn import tc_sil, tc_temizle
+from .tckn import kisisel_sil, tc_temizle
 
 # Sıra önemli: ilk eşleşen kategori seçilir ("parka isim verilmesi" → İsim verme).
 KATEGORILER: list[tuple[str, str]] = [
@@ -269,7 +269,7 @@ def _gundem_yaz(cikti: Path, kod: str, b: dict, klasor: Path, hepsi) -> tuple[di
     mahalle: Counter = Counter()
     for t in toplantilar:
         for m in t["maddeler"]:
-            m["konu"] = tc_sil(m["konu"])
+            m["konu"] = kisisel_sil(m["konu"])
             m["kategori"] = kategori({"konu": m["konu"]})
             if m.get("karar") not in hepsi:
                 m.pop("karar", None)
