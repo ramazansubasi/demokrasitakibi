@@ -8,7 +8,8 @@ ASP.NET formu: önce sayfa açılıp çerez ve __RequestVerificationToken alın�
 sonra yıl → dönem (JSON) → GetirMeclisEncumenKararlari (HTML tablo) POST edilir.
 Tabloda Karar No, Karar Tarihi, Konu ve kararın kısa metni var; ayrı belge yok,
 metin doğrudan bu tablodan alınır.
-3 Aralık 2026'da yalnızca 2026 dönemi vardı (Kasım 2026 toplantısı, 134–139).
+22 Aralık 2026'da yalnızca 2026 dönemi vardı (Kasım ve Aralık toplantıları, 134–171).
+Daha eskilerden belediyenin metinlerinde geçenler tohum/istanbul-esenyurt.json.gz'de.
 """
 from __future__ import annotations
 
