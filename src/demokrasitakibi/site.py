@@ -13,6 +13,8 @@
     veri/karar/<parca>.json                  {id: karar} — resmî metniyle birlikte her karar bir kez;
                                              <parca> = karar_parcasi(id). Karara özel link (#karar/<id>)
                                              ve kartlardaki "Resmî metin" buradan yüklenir.
+    veri/gundem/<ilce-slug>.json             kararlarını yayımlamayan belediyenin meclis gündemleri
+                                             (tohum/gundem/<kod>.json); karar sayılarına girmez
 
 Listelerde (mahalle ve kapsam dosyaları) resmî metin yoktur: aynı metin onlarca
 mahallede tekrarlanınca site GitHub Pages'in 1 GB sınırına dayanıyordu.
@@ -34,15 +36,16 @@ import json
 import re
 import sqlite3
 from collections import Counter, defaultdict
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 from . import konum as _konum
+from .gundem import benzerlik
 from .kayit import _yukle, belediyeler, mahalleler
 from .metin import kucuk
 from .ilgili import atiflar, ilgili_kararlar
 from .parsel import parseller
-from .tckn import tc_temizle
+from .tckn import tc_sil, tc_temizle
 
 # Sıra önemli: ilk eşleşen kategori seçilir ("parka isim verilmesi" → İsim verme).
 KATEGORILER: list[tuple[str, str]] = [
@@ -74,6 +77,7 @@ _KOMISYON = re.compile(r"(?:plan ve bütçe|imar ve bayındırlık|imar|hukuk|sa
                        r"|engelliler|kadın|çevre|ulaşım|kentsel dönüşüm|tarife)[\w ,]{0,40}?\s+komisyon\w*")
 _MAKAM = re.compile(r"başkanlık makamına\s*(.{20,400})")
 METIN_SINIRI = 20000
+GUNDEM_KLASORU = Path("tohum/gundem")
 _PARCA = re.compile(r":([0-9a-f]{3})")
 
 
@@ -227,6 +231,54 @@ def _kapsam_yaz(kdir: Path, ks: list[dict], ilce_kodlari) -> dict:
             "yillar_il": _yillar([r for r in ks if r["belediye"] not in ilce_kodlari])}
 
 
+def _gundem_karar_bagla(toplantilar: list[dict], kararlar: list[dict], gun: int = 35) -> None:
+    """Kararı sonradan yayımlanan gündem maddesine `karar` (id) yazar.
+
+    Karar toplantı günü ya da en çok `gun` gün sonra alınmış olmalı, maddenin konu sözcüklerinin
+    neredeyse tamamı ve bütün sayıları kararın konusunda geçmeli. Kısa konular ("Huzur Hakkı")
+    ayırt edici olmadığından bağlanmaz; bir karar tek maddeye, en benzerine verilir."""
+    bagli = {m["karar"] for t in toplantilar for m in t["maddeler"] if m.get("karar")}
+    adaylar = []
+    for k in kararlar:
+        if k["id"] in bagli or not k["tarih"]:
+            continue
+        for t in toplantilar:
+            fark = (date.fromisoformat(k["tarih"]) - date.fromisoformat(t["tarih"])).days
+            if not 0 <= fark <= gun:
+                continue
+            for m in t["maddeler"]:
+                if "karar" not in m and "sonuc" not in m and len(m["konu"].split()) >= 6:
+                    if (s := benzerlik(m["konu"], f"{k['konu']} {k['baslik']}")) >= 0.9:
+                        adaylar.append((s, -fark, k["id"], m))
+    for _, _, kid, m in sorted(adaylar, key=lambda x: x[:3], reverse=True):
+        if kid not in bagli and "karar" not in m:
+            m["karar"] = kid
+            bagli.add(kid)
+
+
+def _gundem_yaz(cikti: Path, kod: str, b: dict, klasor: Path, hepsi) -> tuple[dict | None, Counter]:
+    """Belediyenin gündem dosyasını veri/gundem/ altına yazar; (özet sayılar, mahalle → madde sayısı) döndürür.
+
+    Gündem maddesi karar değildir: yalnız sonucu yayımlanmış maddede `karar` (karar id) ya da
+    `sonuc` ({metin, kaynak}) bulunur. Havuzda olmayan karara bağlantı verilmez."""
+    yol = klasor / f"{kod}.json"
+    if not yol.exists():
+        return None, Counter()
+    toplantilar = json.loads(yol.read_text("utf-8"))
+    _gundem_karar_bagla(toplantilar, [k for k in hepsi.values() if k["belediye"] == kod])
+    mahalle: Counter = Counter()
+    for t in toplantilar:
+        for m in t["maddeler"]:
+            m["konu"] = tc_sil(m["konu"])
+            m["kategori"] = kategori({"konu": m["konu"]})
+            if m.get("karar") not in hepsi:
+                m.pop("karar", None)
+            mahalle.update(m.get("mahalleler", ()))
+    toplantilar.sort(key=lambda t: t["tarih"], reverse=True)
+    _yaz(cikti / "gundem" / f"{slug(b['ilce'])}.json", toplantilar)
+    return {"toplanti": len(toplantilar), "madde": sum(len(t["maddeler"]) for t in toplantilar)}, mahalle
+
+
 def _konum_yaz(cikti: Path, hepsi: dict[str, dict], yerler: dict[str, tuple], ilceler: dict,
                onbellek: Path, tohum: Path) -> None:
     """veri/konum/<ilçe>.json dosyalarını yazar ve kararlara `konum` alanını ekler.
@@ -275,7 +327,7 @@ def _ilgili_ekle(hepsi: dict[str, dict], yerler: dict[str, tuple], atif: dict[st
 
 
 def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str | Path = _konum.ONBELLEK,
-               konum_tohumu: str | Path = _konum.TOHUM) -> dict:
+               konum_tohumu: str | Path = _konum.TOHUM, gundem_klasoru: str | Path = GUNDEM_KLASORU) -> dict:
     """Havuzu siteye uygun JSON dosyalarına yazar, index içeriğini döndürür."""
     cikti = Path(cikti) / "veri"
     kayit = belediyeler()
@@ -340,22 +392,27 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
     mdir = cikti / "mahalle"
     index_ilceler = []
     for kod, b in sorted(ilceler.items(), key=lambda x: kucuk(x[1]["ilce"])):
+        gundem, gundem_mahalle = _gundem_yaz(cikti, kod, b, Path(gundem_klasoru), hepsi)
         adlar = set(mahalleler(kod)) | {m for (bk, m) in gruplar if bk == kod}
         liste = []
         for m in sorted(adlar, key=kucuk):
             ks = sorted(gruplar.get((kod, m), []), key=lambda r: r["tarih"] or "", reverse=True)
             yillar = [int(r["tarih"][:4]) for r in ks if r["tarih"]]
             liste.append({"ad": m, "slug": slug(m), "sayi": len(ks), "ibb": sum(1 for r in ks if r["belediye"] != kod),
-                          "ilk": min(yillar) if yillar else None, "son": max(yillar) if yillar else None})
+                          "ilk": min(yillar) if yillar else None, "son": max(yillar) if yillar else None,
+                          **({"gundem": gundem_mahalle[m]} if gundem_mahalle[m] else {})})
             if ks:
                 _yaz(mdir / slug(b["ilce"]) / f"{slug(m)}.json", [_hafif(r) for r in ks])
         iks = list(ilce_kararlari[kod].values())
         kapsam = _kapsam_yaz(cikti / "kapsam" / slug(b["ilce"]), iks, ilceler)
         index_ilceler.append({"kod": kod, "ad": b["ilce"], "slug": slug(b["ilce"]), "belediye_ad": b["ad"],
                               "durum": b.get("durum"), "kaynak": _kaynak_sayfa(b),
+                              # Kararlarına ulaşılamayan belediye: {"denetim": tarih, "duzensiz": birkaç karar varsa true,
+                              # "eski": yalnız eski kararlar eksikse true}
+                              "yayimlamiyor": b.get("yayimlamiyor"),
                               "ilce_geneli": sum(1 for r in iks if r.get("ilce_geneli")),
                               "ibb": sum(1 for r in iks if r["belediye"] != kod),
-                              **kapsam, "mahalleler": liste})
+                              **({"gundem": gundem} if gundem else {}), **kapsam, "mahalleler": liste})
 
     parcalar: dict[str, dict[str, dict]] = defaultdict(dict)
     for r in hepsi.values():
