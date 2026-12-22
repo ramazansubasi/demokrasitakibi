@@ -51,8 +51,17 @@ a{color:var(--lnk)}
 .yerl .ust{font-weight:600}.yerl .bos{padding:12px 8px;color:var(--mut);font-size:14px}
 @media(max-width:700px){.yer{order:3;flex-basis:100%}.yerb{max-width:100%;width:100%}.yerb .ok{margin-left:auto}.yerp{left:0;right:auto;width:100%;max-height:calc(100dvh - 150px)}}
 
+/* Gündem maddesi kartı: karar kartıyla aynı düzen; kesik çizgi ve etiketle karardan ayrılır */
+.kart.gm{border:1.5px dashed var(--mut);border-top:5px dashed var(--c);box-shadow:none}
+.gmr{font-size:12px;font-weight:700;color:var(--ink);border:1.5px dashed var(--mut);border-radius:99px;padding:0 9px;white-space:nowrap}
+
 .ilce{margin:28px 0 0;color:#cfd8ff;font-weight:500}
 h1{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em;margin:4px 0 14px}
+.yayin{display:flex;gap:12px;align-items:flex-start;background:#fff;color:#121a33;border-left:7px solid #d9361e;border-radius:12px;padding:14px 18px;margin:0 0 20px;max-width:760px;font-size:15px;line-height:1.5}
+.yayin svg{flex:none;color:#d9361e;margin-top:1px}
+.yayin b{display:block;font-size:18px;line-height:1.3}
+.yayin p{margin:4px 0 0}.yayin a{color:#1f3fae;font-weight:600}.yayin small{display:block;color:#566079;font-size:13px;margin-top:4px}
+.yerl small.yok{color:var(--tom);font-weight:600}
 .kpis{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:22px}
 .kpis div{font-size:14px;color:#cfd8ff}
 .kpis b{display:block;font-family:Fraunces,Georgia,serif;font-size:32px;line-height:1.1;color:#fff}
@@ -207,6 +216,7 @@ dialog.hd::backdrop{background:rgb(8 12 30/.7)}
       </div></div></div>
   <p class="ilce" id="ilce"></p>
   <h1 id="ad">Mahallem</h1>
+  <div id="yayin"></div>
   <div class="kpis" id="kpis"></div>
   <div id="seritkutu" hidden>
     <div class="strip" id="strip" aria-label="Yıllara göre bu mahalleyi anan kararlar"></div>
@@ -263,18 +273,30 @@ const yorder=o=>Object.keys(o).sort((a,b)=>a==='tarihsiz'?1:b==='tarihsiz'?-1:b-
 const sy=n=>n?n.toLocaleString('tr-TR'):'–';
 const sade=t=>t.toLocaleLowerCase('tr').replace(/[çğıöşüâîû]/g,c=>({ç:'c',ğ:'g',ı:'i',ö:'o',ş:'s',ü:'u',â:'a',î:'i',û:'u'})[c]);
 let pv='';  // listede gezilen ilçe ('' = ilçeler)
-const satir=(r,ad,n,il,on,alt,ust)=>`<li><button type="button" data-r="${esc(r)}" class="${on?'on':''}${ust?' ust':''}"><span>${esc(ad)}${alt?`<small>${esc(alt)}</small>`:''}</span><span class="c">${n?sy(il):''}</span><span class="c">${n?sy(n-il):''}</span></button></li>`;
+// Meclis kararlarını yayımlamayan belediyeler (belediyeler.json `yayimlamiyor`)
+const yokNot=i=>i.yayimlamiyor?`<small class="yok">Kararlarını ${i.yayimlamiyor.duzensiz?'düzenli ':''}yayımlamıyor</small>`:'';
+const UNLEM='<svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path fill="currentColor" d="M12 2 1 21h22zm-1 7h2v6h-2zm0 8h2v2h-2z"/></svg>';
+const saySoz=n=>['','Bir','İki','Üç','Dört','Beş','Altı','Yedi','Sekiz','Dokuz'][n]||n;
+function yayinNotu(c){
+  if(c.kind==='tum'){
+    const l=IDX.ilceler.filter(i=>i.yayimlamiyor);if(!l.length)return '';
+    return `<div class="yayin" role="note">${UNLEM}<div><b>${saySoz(l.length)} ilçe belediyesi meclis kararlarını düzenli yayımlamıyor</b><p>${l.map(i=>{const n=i.sayi-(i.ibb||0);return `<a href="#${esc(i.slug)}">${esc(i.ad)}</a> (${n?`yalnızca ${n} karar`:'hiç karar yok'})`}).join(', ')}. Bu ilçelerde meclis gündemini gösteriyoruz, sonuçlar yayımlanmadığı için yazamıyoruz.</p></div></div>`;
+  }
+  const y=(c.kind==='ilce'||c.kind==='mahalle')&&c.i.yayimlamiyor;if(!y)return '';
+  return `<div class="yayin" role="note">${UNLEM}<div><b>${esc(c.i.belediye_ad)} meclis kararlarını ${y.duzensiz?'düzenli ':''}yayımlamıyor</b><p>${esc(y.aciklama)}</p><small>${c.i.kaynak?`<a href="${esc(c.i.kaynak)}" rel="noopener">Belediyenin sayfası</a> · `:''}Son kontrol: ${fmt(y.denetim)}</small></div></div>`;
+}
+const satir=(r,ad,n,il,on,alt,ust,ek='')=>`<li><button type="button" data-r="${esc(r)}" class="${on?'on':''}${ust?' ust':''}"><span>${esc(ad)}${alt?`<small>${esc(alt)}</small>`:''}${ek}</span><span class="c">${n?sy(il):''}</span><span class="c">${n?sy(n-il):''}</span></button></li>`;
 const ilSay=()=>{const k=IDX.istanbul||{};return [k.sayi||0,ysum(Object.values(k.yillar_il||{}).map(ysum))]};
 function yerListe(){
   const q=sade($('yera').value.trim()),l=$('yerl'),ci=cur&&cur.i,cm=cur&&cur.m;let h='';
   $('yerg').hidden=!!q||!pv;
   if(q){
-    IDX.ilceler.filter(i=>sade(i.ad).includes(q)).forEach(i=>h+=satir(i.slug,i.ad,i.sayi,i.ibb||0,ci===i&&!cm,'ilçe'));
+    IDX.ilceler.filter(i=>sade(i.ad).includes(q)).forEach(i=>h+=satir(i.slug,i.ad,i.sayi,i.ibb||0,ci===i&&!cm,'ilçe',0,yokNot(i)));
     let n=0;for(const i of IDX.ilceler)for(const m of i.mahalleler)if(n<80&&sade(m.ad).includes(q)){n++;h+=satir(i.slug+'/'+m.slug,m.ad,m.sayi,m.ibb||0,cm===m,i.ad)}
     l.innerHTML=h||'<li class="bos">Bu adla ilçe ya da mahalle yok.</li>';return;
   }
   const i=IDX.ilceler.find(x=>x.slug===pv);
-  if(!i){const [n,il]=ilSay();h=satir('istanbul','Tüm İstanbul',n,il,cur&&cur.kind==='tum',null,1)+IDX.ilceler.map(x=>satir(x.slug,x.ad,x.sayi,x.ibb||0,ci===x)).join('')}
+  if(!i){const [n,il]=ilSay();h=satir('istanbul','Tüm İstanbul',n,il,cur&&cur.kind==='tum',null,1)+IDX.ilceler.map(x=>satir(x.slug,x.ad,x.sayi,x.ibb||0,ci===x,null,0,yokNot(x))).join('')}
   else h=satir(i.slug,`${i.ad} ilçesinin tümü`,i.sayi,i.ibb||0,ci===i&&!cm,null,1)+i.mahalleler.map(m=>satir(i.slug+'/'+m.slug,m.ad,m.sayi,m.ibb||0,cm===m)).join('');
   l.innerHTML=h;
 }
@@ -286,7 +308,7 @@ function yerYaz(c){$('yert').textContent=c.m?`${c.i.ad} › ${c.m.ad}`:c.i?`İst
 function remember(r){try{localStorage.setItem('mahallem',r)}catch(e){}}
 function begin(c){
   cur=c;st.year=null;st.kat=null;st.lim=10;st.mec=null;st.ay=null;data=[];
-  yerYaz(c);
+  yerYaz(c);$('yayin').innerHTML=yayinNotu(c);
 }
 async function open(ilceSlug,mahSlug){
   const i=IDX.ilceler.find(x=>x.slug===ilceSlug),m=i&&i.mahalleler.find(x=>x.slug===mahSlug);
@@ -298,18 +320,21 @@ async function open(ilceSlug,mahSlug){
   let d=[];
   if(m.sayi){try{const r=await fetch(url);d=r.ok?await r.json():[]}catch(e){d=[]}}
   if(my!==seq)return;
-  data=d;cur.yillar={};d.forEach(k=>{const c=cur.yillar[ykey(k)]??={};c[k.kategori]=(c[k.kategori]||0)+1});
+  const g=await gundemKartlari(i,m);
+  if(my!==seq)return;
+  data=d;cur.gundem=g;cur.yillar={};d.forEach(k=>{const c=cur.yillar[ykey(k)]??={};c[k.kategori]=(c[k.kategori]||0)+1});
   remember(ilceSlug+'/'+mahSlug);
   render();
 }
 // "Tüm ilçeler" (i=null) ya da bir ilçenin "Tüm mahalleler" görünümü: kararlar yıl yıl yüklenir
-function openScope(i){
-  const k=i||IDX.istanbul||{sayi:0,yillar:{}};
+async function openScope(i){
+  const my=++seq,k=i||IDX.istanbul||{sayi:0,yillar:{}};
   begin({kind:i?'ilce':'tum',i,m:null,slug:i?i.slug:'istanbul',yillar:k.yillar||{},yillar_il:k.yillar_il||{},sayi:k.sayi||0,cache:{}});
   $('ilce').textContent=i?'Tüm mahalleler':'Tüm ilçeler';$('ad').textContent=i?i.ad+' ilçesi':'İstanbul';
   document.title=(i?i.ad+' · ':'')+'Demokrasi Takibi';
   const y0=yorder(cur.yillar)[0];cur.json=y0?`veri/kapsam/${cur.slug}/${y0}.json`:'veri/index.json';
   remember(i?i.slug:'istanbul');
+  if(i&&i.gundem){const g=await gundemKartlari(i);if(my!==seq)return;cur.gundem=g}
   render();
 }
 async function loadYear(y){
@@ -333,7 +358,7 @@ function eff(c,m=st.mec){
   const o={};for(const [y,h] of Object.entries(c.yillar)){const r={};for(const [k,v] of Object.entries(h)){const n=v-((il[y]||{})[k]||0);if(n>0)r[k]=n}if(Object.keys(r).length)o[y]=r}
   return o;
 }
-async function listItems(){
+async function kararListe(){
   const Y=eff(cur);
   if(cur.kind==='mahalle'){const l=data.filter(k=>ok(k)&&(!st.year||yr(k)===st.year));return{items:l.slice(0,st.lim),total:l.length,yil:st.year?data.filter(k=>yr(k)===st.year):null}}
   if(st.year){const all=await loadYear(String(st.year)),d=all.filter(ok);return{items:d.slice(0,st.lim),total:d.length,yil:all}}
@@ -341,6 +366,12 @@ async function listItems(){
   const ys=yorder(Y).filter(y=>ycount(Y[y])>0),out=[];
   for(const y of ys){if(out.length>=st.lim)break;out.push(...(await loadYear(y)).filter(ok))}
   return{items:out.slice(0,st.lim),total:ys.reduce((a,y)=>a+ycount(Y[y]),0),yil:null};
+}
+// Kararlar ve gündem maddeleri tarihe göre tek listede; aynı günde önce kararlar. Sayıları ayrı tutulur
+async function listItems(){
+  const g=(cur.gundem||[]).filter(k=>ok(k)&&(!st.year||yr(k)===st.year)),l=await kararListe();
+  const items=g.length?[...l.items,...g.slice(0,st.lim)].sort((a,b)=>(b.tarih||'').localeCompare(a.tarih||'')).slice(0,st.lim):l.items;
+  return{...l,items,g};
 }
 function mtag(x){
   const i=IDX.ilceler.find(z=>z.ad===x.ilce),m=i&&i.mahalleler.find(z=>z.ad===x.ad);
@@ -370,11 +401,13 @@ async function render(){
   const ys=Object.keys(Y_).filter(y=>y!=='tarihsiz').map(Number),Y1=new Date().getFullYear(),Y0=ys.length?Math.min(...ys):Y1;
   const YRS=[];for(let y=Y0;y<=Y1;y++)YRS.push(y);
   const buyil=ysum(Y_[Y1]);
+  const G=c.gundem||[],yaz=(n,g,ad='karar')=>[(n||!g)&&`${tr(n)} ${ad}`,g&&`${tr(g)} gündem maddesi`].filter(Boolean).join(' · ');
   let kp;
   if(!total)kp=[[0,'karar bulundu']];
   else if(c.kind==='mahalle'){const ibb=data.filter(k=>k.belediye==='istanbul-ibb').length;kp=[[total,`karar (${Y0}–${Y1})`],[buyil,'bu yıl'],[total-ibb,ilce+' meclisinden'],[ibb,'İBB meclisinden']]}
   else if(c.kind==='ilce')kp=[[total,`karar (${Y0}–${Y1})`],[buyil,'bu yıl'],[c.i.mahalleler.filter(m=>m.sayi).length,'mahalle adıyla anıldı'],[c.i.mahalleler.length,'mahalle']];
   else kp=[[total,`karar (${Y0}–${Y1})`],[buyil,'bu yıl'],[IDX.ilceler.filter(i=>i.sayi).length,'ilçeden karar var'],[IDX.mahalleli_karar,'mahalleyle eşleşti']];
+  if(G.length)kp.push([G.length,'gündem maddesi (karar sayılmaz)']);
   side();
   $('kpis').innerHTML=kp.map(x=>`<div><b>${esc(typeof x[0]==='number'?x[0].toLocaleString('tr-TR'):x[0])}</b>${esc(x[1])}</div>`).join('');
   $('seritkutu').hidden=!ys.length;
@@ -394,8 +427,9 @@ async function render(){
     const ktop=Object.values(say).reduce((a,b)=>a+b,0),pay=n=>{if(!ktop||!n)return '%0';const p=n/ktop*100;return p<1?'%<1':'%'+Math.round(p)};
     // Meclis: il (İBB) ya da ilçe meclisi; sayılar seçili yıl ve konuya göre
     const msay=m=>{const E=eff(c,m);return st.year?ycount(E[st.year]):Object.values(E).reduce((a,h)=>a+ycount(h),0)};
+    const gsay=G.filter(k=>okat(k)&&(!st.year||yr(k)===st.year)).length;
     const ilceAd=c.kind==='tum'?'İlçe meclisleri':`${ilce} meclisi`;
-    $('mec').innerHTML=[[null,'Hepsi'],['il','İl meclisi (İBB)'],['ilce',ilceAd]].map(([m,t])=>`<button type="button" data-m="${m||''}" class="${st.mec===m?'on':''}" aria-pressed="${st.mec===m}">${esc(t)}<small>(${msay(m).toLocaleString('tr-TR')})</small></button>`).join('');
+    $('mec').innerHTML=[[null,'Hepsi'],['il','İl meclisi (İBB)'],['ilce',ilceAd]].map(([m,t])=>`<button type="button" data-m="${m||''}" class="${st.mec===m?'on':''}" aria-pressed="${st.mec===m}">${esc(t)}<small>(${msay(m).toLocaleString('tr-TR')}${m==='ilce'&&gsay?` karar, ${tr(gsay)} gündem`:''})</small></button>`).join('');
     $('keys').innerHTML=used.map(k=>`<button type="button" data-k="${esc(k)}" class="${st.kat===k?'on':st.kat?'dim':''}" aria-pressed="${st.kat===k}" title="${esc(k)} konusundaki kararları listele"><i style="background:${CAT[k]||CAT['Diğer']}"></i>${esc(k)}<small>(${say[k].toLocaleString('tr-TR')} · ${pay(say[k])})</small></button>`).join('');
   }
   const kim=c.kind==='mahalle'?`${ilce} Belediyesi ve İBB meclislerinin ${name} Mahallesi'ni adıyla anan`:c.kind==='ilce'?`${c.i.belediye_ad} meclisinin ve İBB meclisinin ${ilce} mahallelerini anan`:`İstanbul'daki ilçe belediyeleri ve İBB meclislerinin`;
@@ -403,7 +437,7 @@ async function render(){
   const konu=st.kat?`“${st.kat}” konulu `:'';
   const zaman=st.ay?`${AYTAM[+st.ay-1]} ${st.year} ayında`:`${st.year} yılında`;
   const mecT=st.mec?` Yalnız ${st.mec==='il'?'il meclisinin (İBB)':c.kind==='tum'?'ilçe meclislerinin':ilce+' meclisinin'} kararları gösteriliyor.`:'';
-  $('lede').textContent=!total?bos:(st.year?`${zaman} ${kim} ${konu}kararları.`:`${kim} ${st.kat?konu+'bütün':'tüm'} kararları, kaynakta ulaşılabilen en eski yıla kadar.`+(c.kind==='mahalle'?'':' Daraltmak için yukarıdan ilçe ya da mahalle seç.'))+(total?mecT:'');
+  $('lede').textContent=!total?bos:(st.year?`${zaman} ${kim} ${konu}kararları.`:`${kim} ${st.kat?konu+'bütün':'tüm'} kararları, kaynakta ulaşılabilen en eski yıla kadar.`+(c.kind==='mahalle'?'':' Daraltmak için yukarıdan ilçe ya da mahalle seç.'))+(total?mecT:'')+(G.length&&st.mec!=='il'?` Kesik çizgili kartlar karar değil, gündem maddesidir: ${c.i.belediye_ad} kararlarını ${c.i.yayimlamiyor&&!c.i.yayimlamiyor.duzensiz?'':'düzenli '}yayımlamadığı için gündemlerini gösteriyoruz.`:'');
   $('yfx').innerHTML=(st.mec?'<button class="yb" id="mall">Tüm meclisler</button> ':'')+(st.kat?'<button class="yb" id="kall">Tüm konular</button> ':'')+(st.ay?'<button class="yb" id="aall">Bütün aylar</button> ':'')+(st.year?'<button class="yb" id="yall">Tüm yıllar</button>':'');
   if(st.year)$('yall').onclick=()=>{st.year=null;st.ay=null;st.lim=10;render()};
   if(st.ay)$('aall').onclick=()=>{st.ay=null;st.lim=10;render()};
@@ -415,23 +449,56 @@ async function render(){
   const sec=[st.kat,st.mec&&(st.mec==='il'?'İl meclisi':c.kind==='tum'?'İlçe meclisleri':ilce+' meclisi')].filter(Boolean);
   $('suzo').innerHTML=sec.map(x=>`<b>${esc(x)}</b>`).join('');
   if(!st.year)$('aylar').hidden=true;
-  const {items,total:n,yil}=await listItems();
+  const {items,total:n,yil,g}=await listItems();
   if(my!==seq||c!==cur)return;
   // Aylar: seçili yılın kararları, konu ve meclis seçimine göre
   if(st.year&&yil){
+    const ag={};G.filter(k=>yr(k)===st.year&&okat(k)&&omec(k)).forEach(k=>{const a=k.tarih.slice(5,7);ag[a]=(ag[a]||0)+1});
     const as={};yil.filter(k=>okat(k)&&omec(k)).forEach(k=>{const a=(k.tarih||'').slice(5,7);if(a)as[a]=(as[a]||0)+1});
-    $('aylar').innerHTML=AYTAM.map((t,n)=>{const a=String(n+1).padStart(2,'0'),v=as[a]||0;return v||st.ay===a?`<button type="button" data-a="${a}" class="${st.ay===a?'on':st.ay?'dim':''}" aria-pressed="${st.ay===a}">${t}<small>(${v.toLocaleString('tr-TR')})</small></button>`:''}).join('');
+    $('aylar').innerHTML=AYTAM.map((t,n)=>{const a=String(n+1).padStart(2,'0'),v=as[a]||0,w=ag[a]||0;return v||w||st.ay===a?`<button type="button" data-a="${a}" class="${st.ay===a?'on':st.ay?'dim':''}" aria-pressed="${st.ay===a}">${t}<small>(${w?yaz(v,w).replace(' maddesi',''):tr(v)})</small></button>`:''}).join('');
     $('aylar').hidden=false;
   }
   const pool=c.kind==='mahalle'?data:items;
   $('alert').innerHTML=pool.filter(k=>k.aski_bitis&&days(k.aski_bitis)>=0).map(k=>`<div class="alert"><span class="n">${days(k.aski_bitis)} gün</span><p><b>İtiraz süresi işliyor.</b> “${esc(k.baslik)}” askıda. ${fmt(k.aski_bitis)} tarihine kadar belediyeye dilekçeyle itiraz edebilirsin.</p></div>`).join('');
   let html='',last=-1;
-  items.forEach(k=>{const y=yr(k);if(y!==last){last=y;html+=`<li class="yh"><span>${st.ay?AYTAM[+st.ay-1]+' ':''}${y||'Tarihsiz'}</span><small>${(st.ay?n:ycount(Y[ykey(k)])).toLocaleString('tr-TR')} ${st.kat?esc(st.kat)+' kararı':'karar'}</small></li>`}html+=card(k)});
+  items.forEach(k=>{const y=yr(k);if(y!==last){last=y;html+=`<li class="yh"><span>${st.ay?AYTAM[+st.ay-1]+' ':''}${y||'Tarihsiz'}</span><small>${yaz(st.ay?n:ycount(Y[ykey(k)]),g.filter(x=>yr(x)===y).length,st.kat?esc(st.kat)+' kararı':'karar')}</small></li>`}html+=k.gm?gundemKarti(k):card(k)});
   $('tl').innerHTML=html;
-  const lastK=items[items.length-1];
-  if(!items.length&&total)$('tl').innerHTML=`<li class="bos">Bu seçimde karar yok.</li>`;
-  $('more').innerHTML=n>st.lim?`<button class="yb" id="mb">Daha eski kararları göster (${(n-st.lim).toLocaleString('tr-TR')} karar daha)</button>`:lastK&&lastK.tarih?`<p class="lede">Kaynakta ${esc(name||ilce||'İstanbul')} için ulaşılabilen en eski ${st.kat?'“'+esc(st.kat)+'” konulu ':''}karar: ${fmt(lastK.tarih)}.</p>`:'';
-  if(n>st.lim)$('mb').onclick=()=>{st.lim+=10;$('mb').disabled=true;render()};
+  const lastK=items.filter(k=>!k.gm).at(-1),kalan=n+g.length-items.length,kg=g.length-items.filter(k=>k.gm).length;
+  if(!items.length&&(total||G.length))$('tl').innerHTML=`<li class="bos">Bu seçimde karar yok.</li>`;
+  $('more').innerHTML=kalan>0?`<button class="yb" id="mb">Daha eski ${g.length?'kartları':'kararları'} göster (${yaz(kalan-kg,kg)} daha)</button>`:lastK&&lastK.tarih?`<p class="lede">Kaynakta ${esc(name||ilce||'İstanbul')} için ulaşılabilen en eski ${st.kat?'“'+esc(st.kat)+'” konulu ':''}karar: ${fmt(lastK.tarih)}.</p>`:'';
+  if(kalan>0)$('mb').onclick=()=>{st.lim+=10;$('mb').disabled=true;render()};
+}
+// Meclis gündemleri: kararlarını yayımlamayan belediyelerde her madde karar listesinde bir karttır,
+// ama karar değildir: karar sayılarına, grafiğe ve konu paylarına girmez
+const GND={};
+async function gundemYukle(sl){
+  if(GND[sl])return GND[sl];
+  try{const r=await fetch(`veri/gundem/${sl}.json`);if(r.ok)return GND[sl]=await r.json()}catch(e){}
+  return [];
+}
+// Kararı yayımlanan maddenin yerini o kararın kendi kartı tutar
+async function gundemKartlari(i,m){
+  if(!(m?m.gundem:i.gundem))return [];
+  return (await gundemYukle(i.slug)).flatMap(t=>t.maddeler.filter(x=>!x.karar&&(!m||(x.mahalleler||[]).includes(m.ad))).map(x=>(
+    {...x,gm:1,tarih:t.tarih,kaynak_url:t.kaynak_url,belge:t.belge,belediye:i.kod,belediye_ad:i.belediye_ad,mahalleler:(x.mahalleler||[]).map(ad=>({ad,ilce:i.ad}))})));
+}
+function gundemNotu(k){
+  const g=`${fmt(k.tarih)} toplantısının gündemine alındı.`;
+  if(k.sonuc)return `${g} Belediyenin sitesine göre sonuç: <a href="${esc(k.sonuc.kaynak)}" rel="noopener">${esc(k.sonuc.metin)}</a>. Karar metni yayımlanmadığı için özeti yok.`;
+  if(k.tur==='bilgilendirme')return `${g} Meclise bilgi vermek için gündeme alınan bir madde olduğundan özeti yok.`;
+  if(days(k.tarih)>=0)return `${fmt(k.tarih)} toplantısının gündeminde. Henüz görüşülmediği için özeti yok.`;
+  return `${g} ${esc(k.belediye_ad)} bu maddenin kararını yayımlamadığı için özeti yok.`;
+}
+const kisalt=t=>t.length>170?t.slice(0,160).replace(/\s+\S*$/,'')+'…':t;
+function gundemKarti(k){
+  const ms=k.mahalleler.filter(x=>!(cur.m&&x.ad===cur.m.ad));
+  return `<li style="--c:${col(k.kategori)}"><article class="kart gm">
+    <div class="when"><b>${fmt(k.tarih)}</b><span>${esc(k.belediye_ad)} · <span class="gmr">Gündem maddesi</span></span></div>
+    <h3>${esc(kisalt(k.konu))}</h3>
+    <div class="ic iki"><div><div class="oz bos"><b>Halk Özeti</b><p>${gundemNotu(k)}</p></div></div>${ikonGorsel(k)}</div>
+    <div class="tags"><span class="tag"><i style="background:${col(k.kategori)}"></i>${esc(k.kategori)}</span>${ms.slice(0,6).map(x=>(cur.m?'+ ':'')+mtag(x)).join('')}${ms.length>6?`<span class="tag">+${ms.length-6} mahalle</span>`:''}</div>
+    <details><summary>Gündem metni ve kaynak</summary><p><a href="${esc(k.kaynak_url)}" rel="noopener">Kaynak sayfa</a> · <a href="${esc(k.belge)}" rel="noopener">Gündem belgesi</a></p><div class="metin">${esc(k.konu)}${k.birim?`\n\nGündeme getiren: ${esc(k.birim)}`:''}</div></details>
+  </article></li>`;
 }
 const tr=n=>n.toLocaleString('tr-TR');
 const yuzde=(a,b)=>b?'%'+Math.round(a/b*100):'–';
@@ -454,7 +521,7 @@ const fakt=rows=>`<ul class="fakt">${rows.filter(Boolean).map(([a,b])=>`<li><spa
 const mlink=(i,m,on)=>`<li${on?' class="on"':''}><a href="#${esc(i.slug)}/${esc(m.slug)}">${esc(m.ad)}</a><span>${tr(m.sayi)} karar</span></li>`;
 const ust=i=>i.mahalleler.filter(m=>m.sayi).sort((a,b)=>b.sayi-a.sayi||a.ad.localeCompare(b.ad,'tr'));
 function kaynaklar(i){
-  return `<p class="kyn">${[i&&i.kaynak&&`<a href="${esc(i.kaynak)}" rel="noopener">${esc(i.belediye_ad)} meclis kararları</a>`,IDX.ibb_kaynak&&`<a href="${esc(IDX.ibb_kaynak)}" rel="noopener">İBB</a>`,`<a href="${esc(cur.json||'veri/index.json')}">Bu sayfanın verisi (JSON)</a>`].filter(Boolean).join(' · ')}</p>`;
+  return `<p class="kyn">${[i&&i.kaynak&&`<a href="${esc(i.kaynak)}" rel="noopener">${esc(i.belediye_ad)} meclis ${i.yayimlamiyor?'gündemleri':'kararları'}</a>`,IDX.ibb_kaynak&&`<a href="${esc(IDX.ibb_kaynak)}" rel="noopener">İBB</a>`,`<a href="${esc(cur.json||'veri/index.json')}">Bu sayfanın verisi (JSON)</a>`].filter(Boolean).join(' · ')}</p>`;
 }
 const acik=()=>box('Açık veri',`<p class="lede">Havuzda ${tr(IDX.toplam_karar)} karar var; ${tr(IDX.mahalleli_karar)} tanesi bir mahalleyle eşleşti. Tüm veriler ve kod MIT lisansıyla açık.</p><p class="kyn"><a href="https://github.com/ramazansubasi/demokrasitakibi">GitHub'da proje</a> · <a href="${esc(cur.json||'veri/index.json')}">Bu sayfanın verisi (JSON)</a></p>`);
 function sideTum(){
@@ -517,7 +584,7 @@ async function karAl(id){
 }
 async function openKarar(id){
   const my=++seq;$('hero').classList.add('kucuk');
-  $('ilce').textContent='';$('ad').textContent='Karar';$('kpis').innerHTML='';$('seritkutu').hidden=true;
+  $('ilce').textContent='';$('ad').textContent='Karar';$('yayin').innerHTML='';$('kpis').innerHTML='';$('seritkutu').hidden=true;
   $('h2').textContent='Karar';$('yfx').innerHTML='';$('alert').innerHTML='';$('more').innerHTML='';
   $('lede').textContent='Karar yükleniyor…';$('tl').innerHTML='';
   const k=await karAl(id);

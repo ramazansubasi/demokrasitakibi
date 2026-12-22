@@ -93,6 +93,8 @@ def main(argv: list[str] | None = None) -> int:
     dn.add_argument("--turkiye", action="store_true",
                     help="yalnızca Türkiye IP'sinden açılan kaynaklar (Türkiye runner'ında)")
     dn.add_argument("--sure", type=float, metavar="DAKIKA", help="bir kaynağın listesine en fazla bu kadar dakika")
+    g = alt.add_parser("gundem", help="kararlarını yayımlamayan belediyenin meclis gündemlerini tohum/gundem/'e yazar")
+    g.add_argument("belediye", nargs="*", default=["istanbul-beykoz", "istanbul-beyoglu"])
     s = alt.add_parser("site")
     s.add_argument("--cikti", default="site")
     s.add_argument("--adres", default=os.environ.get("DT_SITE_ADRESI", ""),
@@ -103,6 +105,12 @@ def main(argv: list[str] | None = None) -> int:
     if a.komut == "belediyeler":
         for b in belediyeler().values():
             print(f"{b['kod']:28} {b['adaptor'] or '-':10} {b['durum']}")
+        return 0
+    if a.komut == "gundem":
+        from .gundem import dosya_guncelle
+        for kod in a.belediye:
+            yeni, toplam = dosya_guncelle(kod)
+            print(f"{kod}: {yeni} yeni, toplam {toplam} toplantı gündemi")
         return 0
     if a.komut == "site":
         from .site import disa_aktar

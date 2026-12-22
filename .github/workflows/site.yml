@@ -51,6 +51,12 @@ jobs:
       - run: python -m demokrasitakibi ice-aktar
       # Eşleştirme/tarih kuralları değiştiyse havuzdaki kararlar gece toplamasını beklemeden düzelsin
       - run: python -m demokrasitakibi eslestir --gerekirse
+      # Beykoz ve Beyoğlu'nun yeni meclis gündemleri (depoya yazılmaz; kaynak açılmazsa depodaki dosya kullanılır)
+      - run: |
+          python -m demokrasitakibi gundem istanbul-beykoz || true
+          python -m demokrasitakibi gundem istanbul-beyoglu || true
+        continue-on-error: true
+        timeout-minutes: 6
       # Pages'in o anki adresi (özel alan adı tanımlanınca kendiliğinden o olur). İstenirse SITE_ADRESI
       # depo değişkeniyle elle verilebilir. Sayfa göreli yollarla çalışır; adres yalnız paylaşım önizlemesi,
       # kanonik link, robots.txt ve sitemap.xml için kullanılır.
