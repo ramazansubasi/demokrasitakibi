@@ -52,6 +52,9 @@ _PARANTEZLI = re.compile(  # "(T.C. 10000000146) numaralı Ali Veli"
 _NO_ETIKETLI = re.compile(  # "No" açıkça yazıyorsa bir-iki hanesi eksik/fazla okunanlar da
     rf"(?i)(?:{_TC}\s*:?\s*(?:{_KIMLIK}\s*{_NO}|{_NO})|(?<!\w)TCKN)\s*[:;.]?\s*(?:_+\s*)?\d{{9,13}}(?!\w)")
 _CIPLAK = re.compile(rf"(?<!\d){_ON_BIR}")
+# Üçer üçer ayrılmış yazım: "100 000 001 46" (Arnavutköy bilirkişi listeleri)
+_ARALIKLI = re.compile(r"(?<![\d.,/-])(?<!\d )[1-9]\d\d \d{3} \d{3} \d\d(?![\d/-]|[.,]\d)")
+_TC_KIMLIK = re.compile(rf"(?i){_TC}\s*{_KIMLIK}")
 _BELGE_ONCE = re.compile(r"(?i)(?:(?<![^\W\d_]{3})\w[-./_]|[\d_]\w*|\b(?:tarih|gün)(?:li|lü)?(?:\s+ve)?\s*|\bsayı(?:sı)?\s*:?\s*|"
                          r"[:/][^\s]*|\be[-.]\s*)$")
 _BELGE_SONRA = re.compile(r"(?i)\s*(?:-?\s*say[ıi]|[/.][\w]|-\w|[^\W\d_]|(?:nolu|numaralı)?\s*(?:hesap|evrak|IBAN)|TL\b|₺)")
@@ -66,7 +69,7 @@ _TANITIM = re.compile(rf"(?i)\s+ve\s+{_TC}\s*kimlik\s*(?:bilgileri|numaraları)(
 
 
 # Bunlardan hiçbiri yoksa metin olduğu gibi döner (kararların çoğu; hız için)
-_ON_ELEME = re.compile(rf"(?<!\d){_ON_BIR}|[*•]{{4}}|\*\* \*\*|[xX]{{4}}|TCK|[Tt]\s?\.?\s?[CcGg]\s?[.,]?\s*:?\s*(?:[Kk][iİıI][mM]|[Kk]\s?\.|[nN][oO0uU]|[(\d…])")
+_ON_ELEME = re.compile(rf"(?<!\d){_ON_BIR}|(?<!\d)[1-9]\d\d \d{{3}} \d{{3}} \d\d(?!\d)|[*•]{{4}}|\*\* \*\*|[xX]{{4}}|TCK|[Tt]\s?\.?\s?[CcGg]\s?[.,]?\s*:?\s*(?:[Kk][iİıI][mM]|[Kk]\s?\.|[nN][oO0uU]|[(\d…])")
 
 
 def gecerli(s: str) -> bool:
@@ -113,6 +116,9 @@ def tc_sil(s: str) -> str:
         sil = gecerli(m[0]) and not _belge_mi(s, m)
         return _IZ if sil else m[0]
 
+    # Aralıklı yazılmış numara: sağlaması tutuyorsa ya da metin T.C. kimlik listesi içeriyorsa
+    listeli = bool(_TC_KIMLIK.search(s))
+    s = _ARALIKLI.sub(lambda m: _IZ if listeli or gecerli(m[0].replace(" ", "")) else m[0], s)
     s = _CIPLAK.sub(ciplak, s)
     if s == ilk:
         return ilk

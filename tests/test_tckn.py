@@ -34,6 +34,9 @@ N, M = "10000000146", "11111111110"
     (f"1- Ali VELİ -{N}- Tel 532", "1- Ali VELİ - Tel 532"),
     (f"1. Ali VELİ T.C.: {N} 2. Ayşe CAN T.C.: {M} FATİH", "1. Ali VELİ 2. Ayşe CAN FATİH"),
     (f"Adı- Soyadı T.C. Kimlik No İrtibat Telefon No 1. Ali VELİ {N} 0532-000-00-00", "Adı- Soyadı İrtibat Telefon No 1. Ali VELİ 0532-000-00-00"),
+    # üçer üçer ayrılmış numara
+    ("Sıra N. Adı- Soyadı T.C. Kimlik No 1. Ali VELİ 100 000 001 46 2. Ayşe CAN", "Sıra N. Adı- Soyadı 1. Ali VELİ 2. Ayşe CAN"),
+    ("1. Ali VELİ 100 000 001 46 2. Ayşe CAN", "1. Ali VELİ 2. Ayşe CAN"),
     # OCR'ın bir hanesini bozduğu numara: yalnız kimlik numarası listelenen metinde
     (f"1 Ali VELİ {N} 2 Ayşe CAN 12345678901 3", "1 Ali VELİ 2 Ayşe CAN 3"),
 ])
@@ -46,6 +49,7 @@ def test_numara_ve_ibaresi_silinir(once, sonra):
     f"08.03.2021 tarihli ve E.{N} sayılı görüş yazısı",           # sağlaması rastlantıyla tutan evrak sayısı
     f"31.01.2023 tarih ve {N} sayılı yazı",
     f"11255029-310.01-{N} sayılı görüşü",
+    "gelir 123 456 789 01 ve 100 000 001 46,50 TL",
     "evrak 12345678901, 100000001467 ve 0532 000 00 00",
     "1234567890 vergi kimlik numaralı ABC Limited Şirketi",
     "190805 yapı kimlik numarası ile “Riskli Yapı”",

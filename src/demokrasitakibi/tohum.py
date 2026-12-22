@@ -51,6 +51,10 @@ Aralık 2026 eksik karar taraması (kaynak listesi havuzla karşılaştırıldı
 karar ayrıldı, Sultanbeyli'nin Temmuz 2026'da bir satır kaymış 13 kararı PDF'ten düzeltildi; Arnavutköy'ün
 27 belgesi kaynakta da boş olduğundan metin yerine karar konusu yazıldı.
 
+Arnavutköy (`istanbul-arnavutkoy.json.gz`): aynı gün 2010'un 1–103 numaralı kararları ile 2012, 2013, 2016,
+2017 ve 2020 eklendi (724 karar; tarih, karar metnindeki oturum tarihidir). Belediyenin listesinde 2008 ve 2009
+için kayıt yok.
+
 Bir kayıtta `"duzeltme": true` varsa ve havuzdaki metin/karar no farklıysa,
 havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için).
 `"kaldir": true` olan kayıt havuzdan silinir: metni okunamadığı için bölünemeyen toplu
