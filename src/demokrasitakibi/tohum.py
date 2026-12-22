@@ -53,7 +53,7 @@ karar ayrıldı, Sultanbeyli'nin Temmuz 2026'da bir satır kaymış 13 kararı P
 
 Arnavutköy (`istanbul-arnavutkoy.json.gz`): aynı gün 2010'un 1–103 numaralı kararları ile 2012, 2013, 2016,
 2017 ve 2020 eklendi (724 karar; tarih, karar metnindeki oturum tarihidir). Belediyenin listesinde 2008 ve 2009
-için kayıt yok. Belediyenin listesindeki tarih saat dilimi yüzünden çoğu kararda bir gün erken geliyordu; önceki
+için kayıt yok. Belediyenin listesindeki tarih (büyük olasılıkla saat dilimi yüzünden) çoğu kararda bir gün erken geliyordu; önceki
 kayıtlardan 2.139'unun tarihi karar metnindeki oturum tarihine (yoksa "Karar Tarihi" alanına) göre düzeltildi.
 Belgesi boş 27 kararın tarihi doğrulanamadığı için listedeki gibi duruyor.
 
