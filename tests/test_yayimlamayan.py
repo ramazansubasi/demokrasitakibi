@@ -83,9 +83,11 @@ def test_sonradan_yayimlanan_karar_maddeye_baglanir():
 
 def test_kayit_defteri():
     y = {k: b["yayimlamiyor"] for k, b in belediyeler().items() if b.get("yayimlamiyor")}
-    assert set(y) == {"istanbul-beykoz", "istanbul-gaziosmanpasa", "istanbul-beyoglu"}
+    assert set(y) == {"istanbul-beykoz", "istanbul-gaziosmanpasa", "istanbul-beyoglu", "istanbul-esenyurt"}
     for k, v in y.items():
-        assert v["denetim"] and (KOK / f"tohum/gundem/{k}.json").exists()
+        assert v["denetim"]
+        # Esenyurt gündem yayımlamıyor
+        assert (KOK / f"tohum/gundem/{k}.json").exists() == (k != "istanbul-esenyurt")
 
 
 def test_guncelleme_elle_eklenen_sonucu_korur(tmp_path, monkeypatch):
@@ -120,15 +122,17 @@ def test_uyari_sitede(tmp_path):
             u = p.locator("#yayin .yayin")
             p.goto(kok + "#istanbul")
             u.wait_for()
-            assert "kararlarının çoğuna ulaşamadık" in u.inner_text() and u.locator("a").count() == 3
+            assert "kararlarının çoğuna ulaşamadık" in u.inner_text() and u.locator("a").count() == 4
             assert p.evaluate("document.documentElement.scrollWidth<=innerWidth")
             p.click("#yerb")
-            assert p.locator("#yerl small.yok").count() == 3
+            assert p.locator("#yerl small.yok").count() == 4
             p.goto(kok + "#beykoz")
             p.wait_for_function("document.querySelector('#yayin').textContent.includes('nin meclis kararlarına ulaşamadık')")
             p.locator("article.gm").first.wait_for()
             p.goto(kok + "#beyoglu/sutluce")
             p.wait_for_function("document.querySelector('#yayin').textContent.includes('kararlarının çoğuna ulaşamadık')")
+            p.goto(kok + "#esenyurt")
+            p.wait_for_function("document.querySelector('#yayin').textContent.includes('eski meclis kararlarının çoğuna ulaşamadık')")
             p.goto(kok + "#tuzla")
             p.wait_for_function("document.querySelector('#ad').textContent.startsWith('Tuzla')")
             assert u.count() == 0
