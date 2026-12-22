@@ -41,7 +41,7 @@
       "kaynak": "https://e-hizmetler.arnavutkoy.bel.tr/meclisencumenkararlari",
       "bicim": "e-hizmetler formu (yıl, ay) → API; her sorgu reCAPTCHA doğrulaması istiyor",
       "platform": null,
-      "not": "Coğrafi engel değil: Almanya, Hollanda, İngiltere, ABD sunucularından ve GitHub Actions'tan açılıyor, yalnızca Google Cloud ağını engelliyor. Karar listesi reCAPTCHA arkasında olduğu için otomatik toplanamıyor (CAPTCHA aşılmaz); 1990'lara kadar arşiv var. 17.12.2026: Türkiye'deki bilgisayardan elle (tarayıcıyla) indirilen 2.366 karar (2010–2026) tohum/istanbul-arnavutkoy.json.gz'de; eksik yıllar: 2008, 2009, 2010'un 1–103'ü, 2012, 2013, 2016, 2017, 2020. Yeni kararlar da tohum dosyasına eklenerek geliyor."
+      "not": "Coğrafi engel değil: Almanya, Hollanda, İngiltere, ABD sunucularından ve GitHub Actions'tan açılıyor, yalnızca Google Cloud ağını engelliyor. Karar listesi reCAPTCHA arkasında olduğu için otomatik toplanamıyor (CAPTCHA aşılmaz); 1990'lara kadar arşiv var. 17.12.2026: Türkiye'deki bilgisayardan elle (tarayıcıyla) indirilen 2.366 karar tohum/istanbul-arnavutkoy.json.gz'de; 22.12.2026'da 2010'un 1–103'ü ile 2012, 2013, 2016, 2017 ve 2020'den 724 karar daha eklendi (toplam 3.090, 2010–2026). Belediyenin listesinde 2008 ve 2009 için kayıt, 2016/14 ve 2017/29 için karar yok. Yeni kararlar da tohum dosyasına eklenerek geliyor."
     },
     {
       "kod": "istanbul-atasehir",
