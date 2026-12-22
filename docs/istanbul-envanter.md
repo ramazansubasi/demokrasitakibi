@@ -68,8 +68,8 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 | Sultanbeyli | [meclis-kararlari](https://www.sultanbeyli.bel.tr/meclis-kararlari/) | birleşim başına karar özeti (PDF ya da Word, "SIRA NO" maddeleri, "(K:101)"); yalnız komisyona havaleler alınmaz | 2026 (sayfada yalnız bu yıl ve bir 2022 belgesi) | çalışıyor (`sultanbeyli_pdf`) |
 | Ümraniye | [meclis-kararlari](https://umraniye.bel.tr/kurumsal/meclis-kararlari/) | 518 birleşim PDF'i (`YYYYAAGG-ilkNo-sonNo.pdf`) | 2007–2026 | çalışıyor (`umraniye_pdf`) |
 | Üsküdar | [e-belediye](https://ebelediye.uskudar.bel.tr/bilgilendirme/meclisOturumlari/list) | e-belediye JSON API: dönem → oturum → karar (`uskapi…/api/YiMeclisKarar/select`), tam metin RTF | 2004–2026 | çalışıyor (`uskudar_api`) |
-| Beyoğlu | [e-Belediye](https://ebelediye.beyoglu.bel.tr/MeclisEncumenKararlari/Index/) | Universal Yazılım formu (Esenyurt ile aynı), metin yok | yalnız 2026 (6 karar) | çalışıyor (`beyoglu_form`, Türkiye runner'ı) |
-| Beykoz | [meclis-gundemi](https://www.beykoz.bel.tr/kurumsal/meclis/meclis-gundemi) | yalnızca gündemler | yayımlamıyor |
+| Beyoğlu | [e-Belediye](https://ebelediye.beyoglu.bel.tr/MeclisEncumenKararlari/Index/) | Universal Yazılım formu (Esenyurt ile aynı), metin yok | yalnız 2026 (6 karar) | çalışıyor (`beyoglu_form`, Türkiye runner'ı); düzenli karar yayını yok, [duyurulardaki](https://beyoglu.bel.tr/kategori/duyurular/) gündemler `gundem` komutuyla alınıyor |
+| Beykoz | [meclis-gundemi](https://www.beykoz.bel.tr/kurumsal/meclis/meclis-gundemi) | yalnızca gündemler (.docx, Haziran 2025'ten beri) | yayımlamıyor; gündemler `gundem` komutuyla alınıyor |
 | Büyükçekmece | [meclis-kararlari](https://www.bcekmece.bel.tr/kurumsal/liste/meclis-kararlari) | tek HTML tablo + karar başına PDF | 1.827 karar, 2009–2026 | çalışıyor (`buyukcekmece_html`) |
 | Kağıthane | [2026 kararları](https://www.kagithane.istanbul/kagithane_belediyesi/meclis-2026/2026-Meclis-Kararlari/672/0/0) | yıl başına HTML (tarih, no, özet) + karar başına taranmış JPEG/PNG ya da PDF (OCR) | 725 karar, 2019–2026 | çalışıyor (`kagithane_html`) |
 | Esenyurt | [e-belediye](https://ebelediye.esenyurt.bel.tr/MeclisEncumenKararlari/Index/) | ASP.NET form → tablo (no, tarih, konu, kısa metin) | yalnızca Kasım ve Aralık 2026; eskilerden 17 karar tohumda | çalışıyor (`esenyurt_form`) |
@@ -80,7 +80,7 @@ Durum değerleri: **çalışıyor** (adaptör canlı denendi), **incelendi** (ka
 | Esenler | [meclis-karar-ve-ozetleri](https://esenler.bel.tr/e-belediye/meclis-karar-ve-ozetleri/) | oturum ya da karar başına sayfa + gömülü PDF; oturumlarda kısa özet tablosu | ~960 sayfa, 2014–2026 | çalışıyor (`esenler_html`, Türkiye IP) |
 | Bayrampaşa | [meclis-karar-ozetleri](https://www.bayrampasa.bel.tr/kurumsal/meclis-karar-ozetleri) | JSON API + oturum başına Word (.docx) karar özeti | 2021 öncesi–2026 | incelendi (Cloudflare Python istemcisine 403 veriyor) |
 | Sancaktepe | [Duyurular (arama)](https://www.sancaktepe.bel.tr/search/results/?query=meclis+karar) | aylık "Meclis Karar Özeti ve Raporu" PDF'i + komisyon raporları; gündemle eşleştirilir | Ekim 2024– | çalışıyor (`sancaktepe_duyuru`, Türkiye runner'ı) |
-| Gaziosmanpaşa | [Duyurular](https://gaziosmanpasa.bel.tr/guncel/duyurular) | aylık gündemler; tek karar PDF'i (2026/9) ve karar numarası anan plan ilanları | kararlar 2026, gündemler 2021– | tohum (5 karar) |
+| Gaziosmanpaşa | [Duyurular](https://gaziosmanpasa.bel.tr/guncel/duyurular) | aylık gündemler; tek karar PDF'i (2026/9) ve karar numarası anan plan ilanları | kararlar 2026, gündemler 2021– | tohum (5 karar, 38 toplantı gündemi: `tohum/gundem/`) |
 
 ## Önemli notlar
 

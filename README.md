@@ -32,6 +32,7 @@ python -m demokrasitakibi topla istanbul-ibb --tam  # bilinen kararlarda durmada
 python -m demokrasitakibi ozet                   # havuzdaki karar ve özet sayıları
 python -m demokrasitakibi ozetle                 # özeti olmayan kararlara Halk Özeti yaz (Ollama gerekir)
 python -m demokrasitakibi topla istanbul-tuzla --halk-ozeti   # toplarken özet de yaz
+python -m demokrasitakibi gundem                  # Beykoz ve Beyoğlu meclis gündemleri (tohum/gundem/)
 python -m demokrasitakibi site --cikti site      # site için JSON üretir (site/veri/)
 ```
 
@@ -44,6 +45,7 @@ Havuz `veri/kararlar.sqlite` dosyasıdır; indirilen belgeler `cache/` altında 
 | Dosya | İçerik |
 |---|---|
 | `veri/index.json` | ilçeler, mahalleler ve karar sayıları, konu dağılımı, en çok karar çıkan mahalleler |
+| `veri/gundem/<ilçe>.json` | kararlarını yayımlamayan belediyenin meclis gündemleri, listede ayrı görünümlü kart (`tohum/gundem/<kod>.json`); karar sayılmaz |
 | `veri/mahalle/<ilçe>/<mahalle>.json` | o mahalleyi anan kararlar, yeniden eskiye |
 
 Yerelde denemek için: `python -m demokrasitakibi site --cikti site && python -m http.server -d site`. `.github/workflows/site.yml` siteyi her `main` güncellemesinden ve her gece toplamadan sonra GitHub Pages'e yayınlar. Kendi alan adına taşıma: [docs/alan-adi.md](docs/alan-adi.md). Halk Özeti yazım kuralları: [docs/halk-ozeti-yazim-kilavuzu.md](docs/halk-ozeti-yazim-kilavuzu.md).
