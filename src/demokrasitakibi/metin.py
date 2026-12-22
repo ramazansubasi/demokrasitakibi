@@ -135,7 +135,12 @@ def html_belge_metni(veri: bytes) -> str:
 
 
 def word97_metni(veri: bytes) -> str:
-    """Eski Word (.doc, OLE) belgesi: kuruluysa `antiword`, yoksa LibreOffice ile metne çevrilir."""
+    """Eski Word (.doc, OLE) belgesi: kuruluysa LibreOffice ile .docx'e, yoksa `antiword` ile metne çevrilir.
+
+    LibreOffice'in düz metne çevirisi metin çerçevesindeki tabloları sessizce atlıyor (Aralık 2026,
+    Esenler'in 05.11.2015 özetinde 82–88 numaralı kararlar kayboldu); .docx'e çevirip okumak
+    çerçeveleri de alır.
+    """
     import os
     import shutil
     import subprocess
@@ -145,20 +150,22 @@ def word97_metni(veri: bytes) -> str:
         yol = os.path.join(d, "belge.doc")
         with open(yol, "wb") as f:
             f.write(veri)
-        if shutil.which("antiword"):
-            r = subprocess.run(["antiword", "-m", "UTF-8.txt", "-w", "0", yol], capture_output=True, timeout=120)
-            if r.returncode == 0 and r.stdout.strip():
-                return r.stdout.decode("utf-8", "replace")
         ofis = shutil.which("soffice") or shutil.which("libreoffice") or next(
             (y for y in (r"C:\Program Files\LibreOffice\program\soffice.exe",
                          r"C:\Program Files (x86)\LibreOffice\program\soffice.exe") if os.path.exists(y)), None)
         if ofis:
-            subprocess.run([ofis, "--headless", "--convert-to", "txt:Text (encoded):UTF8", "--outdir", d, yol],
+            subprocess.run([ofis, "--headless", "--convert-to", "docx", "--outdir", d, yol],
                            capture_output=True, timeout=300)
-            txt = os.path.join(d, "belge.txt")
-            if os.path.exists(txt):
-                with open(txt, encoding="utf-8", errors="replace") as f:
-                    return f.read()
+            docx = os.path.join(d, "belge.docx")
+            if os.path.exists(docx):
+                with open(docx, "rb") as f:
+                    metin = docx_metni(f.read())
+                if metin.strip():
+                    return metin
+        if shutil.which("antiword"):
+            r = subprocess.run(["antiword", "-m", "UTF-8.txt", "-w", "0", yol], capture_output=True, timeout=120)
+            if r.returncode == 0 and r.stdout.strip():
+                return r.stdout.decode("utf-8", "replace")
     raise RuntimeError("eski Word belgesi okunamadı (antiword ya da LibreOffice gerekli)")
 
 
