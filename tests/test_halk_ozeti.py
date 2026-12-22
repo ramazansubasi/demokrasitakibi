@@ -447,6 +447,10 @@ def test_istem_tbmm_belediye_meclisi_ayrimi():
     assert "HANGİ MECLİS" in istem.SISTEM and 'her zaman "TBMM" yaz' in istem.SISTEM
 
 
+def test_istem_karar_aniyla_yazilir():
+    assert "KARAR ANIYLA YAZ" in istem.SISTEM
+
+
 # --- gerçek Tuzla kararlarında katılımcı / kararda adı geçen ayrımı -----------
 
 def _tuzla_tohumu():

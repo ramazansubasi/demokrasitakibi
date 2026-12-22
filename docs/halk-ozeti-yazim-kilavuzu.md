@@ -28,6 +28,7 @@ Kararın resmî metninde geçen **adları, yerleri ve sayıları** özete taşı
 3. Günlük Türkçe; hukuk dili, kanun/madde atfı, belediye adı, karar no ve tarih yok; aynı bilgi iki kez yazılmaz.
 4. İmar planı askıdaysa itiraz süresinin son gününü yaz.
 5. "Meclis" tek başına belediye meclisi diye anlaşılır. Türkiye Büyük Millet Meclisi kastediliyorsa "TBMM" yaz. Sonuç TBMM'nin ya da başka bir kurumun işlemine bağlıysa önce belediye meclisinin kararını (kabul / ret), sonra neyin beklendiğini söyle; tasarıdaki tutarı kesinleşmiş gibi verme.
+6. Özet karar anıyla özdeştir: kararın alındığı gün bilinenlerle yazılır, sonraki gelişmeler (yasanın çıkması, planın onaylanması, işin bitmesi) eklenmez. O gün belli olmayan şey "henüz görüşülmedi", "kabul edilince kesinleşecek" diye anlatılır.
 
 ## Sınırlar
 

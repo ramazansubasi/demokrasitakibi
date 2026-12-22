@@ -8,7 +8,7 @@ from __future__ import annotations
 
 from ..models import Karar
 
-ISTEM_SURUMU = "9"
+ISTEM_SURUMU = "10"
 
 # Modele verilecek en uzun karar metni (karakter). Uzun metinlerde başı ve
 # sonu korunur: konu başta, meclisin verdiği karar sonda yazılır.
@@ -49,6 +49,7 @@ YAZIM KURALLARI
    - HANGİ MECLİS: Okur "Meclis" sözünü belediye meclisi sanır. Türkiye Büyük Millet Meclisi kastediliyorsa her zaman "TBMM" yaz. Sonuç TBMM'nin ya da başka bir kurumun işlemine bağlıysa önce belediye meclisinin ne karar verdiğini (kabul mü ret mi), sonra neyin beklendiğini yaz. Tasarıdaki ya da taslaktaki tutarı kesinleşmiş gibi verme.
    Yazma: "Taslakta ücret 500 TL; Meclis'te kesinleşince ödenecek."
    Yaz: "Belediye meclisi ücretin ödenmesini kabul etti; tutarı TBMM'nin bütçesi belirleyecek, tasarıda 500 TL yazıyor."
+   - KARAR ANIYLA YAZ: Özet, kararın alındığı gün bilinenleri anlatır. Karar tarihinden sonra olanları (yasanın çıkması, planın onaylanması, işin bitmesi) bilsen bile ekleme; o gün belli olmayan şeyi "henüz ... görüşülmedi", "... kabul edilince kesinleşecek" diye yaz.
 10. MAHALLE ADLARI: Özette "X Mahallesi" ya da "X'te/da" diye yalnızca "Bu ilçenin mahalleleri" listesindeki resmî adları kullan. Metinde listede olmayan bir bölge adı geçiyorsa (ör. tapu kaydındaki "Tuzla Merkez Mah.", eski köy ya da mevki adı) onu mahalle gibi yazma: metin parantez içinde resmî mahalleyi veriyorsa onu kullan, vermiyorsa "tapuda 'Merkez' olarak geçen bölgedeki" diye yaz. Hangi mahalle olduğunu tahmin etme.
 8. SIRADAN BİR VATANDAŞIN DİLİ: Belediye ve imar terimlerini kullanma; günlük karşılığını yaz. Örnekler:
    tahsis → kullanımına verilmesi; iade → onaylanmadı; müdürlük, encümen, komisyon → yazma;
