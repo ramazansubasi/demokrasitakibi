@@ -182,6 +182,61 @@ def test_tohum_duzeltme_havuzdakinin_ustune_yazar(tmp_path):
     assert ice_aktar(depo, yol) == {"yeni": 0, "atlandi": 1}
 
 
+def test_tohum_tarih_duzeltme_yalniz_tarihi_yazar(tmp_path):
+    import gzip
+    import json
+    from demokrasitakibi.tohum import ice_aktar
+    yol = tmp_path / "istanbul-tuzla.json.gz"
+    depo = Depo(tmp_path / "db.sqlite")
+    kayit = {"kaynak_id": "x", "baslik": "Karar 1.07.2018-66", "tarih": "2018-07-01", "karar_no": 66, "metin": "bütçe"}
+
+    def yaz(**ek):
+        with gzip.open(yol, "wt", encoding="utf-8") as f:
+            json.dump([{**kayit, **ek}], f)
+
+    yaz()
+    ice_aktar(depo, yol)
+    k = depo.getir(Karar(belediye="istanbul-tuzla", kaynak_id="x").id)
+    k.halk_ozeti = "Bütçe kabul edildi."
+    depo.kaydet(k)
+    yaz(baslik="Karar 6.07.2018-66", tarih="2018-07-06", tarih_duzeltme=True)
+    assert ice_aktar(depo, yol) == {"yeni": 0, "atlandi": 0, "tarihi_duzeltildi": 1}
+    k = depo.getir(k.id)
+    assert (k.tarih, k.baslik, k.halk_ozeti) == ("2018-07-06", "Karar 6.07.2018-66", "Bütçe kabul edildi.")
+    assert ice_aktar(depo, yol) == {"yeni": 0, "atlandi": 1}
+
+
+def test_arnavutkoy_tohumunda_tarih_metinle_ayni():
+    """Belediyenin listesi tarihi bir gün erken veriyor: tohumdaki tarih karar metnindekiyle aynı olmalı."""
+    import re
+    from datetime import date
+    from pathlib import Path
+    from demokrasitakibi.metin import kucuk, tarih_bul
+    from demokrasitakibi.tohum import _oku
+    aylar = "ocak şubat mart nisan mayıs haziran temmuz ağustos eylül ekim kasım aralık".split()
+    gunler = "pazartesi salı çarşamba perşembe cuma cumartesi pazar".split()
+
+    def oturum_tarihi(metin):
+        # "… 06 Temmuz 2018 Cuma 4 / 4 günü yapılan 2. Birleşimi": gün adı tutmuyorsa yazım hatasıdır
+        metin = re.sub(r"\s+", " ", re.sub(r"(?<=\s)\d{1,2} ?/ ?\d{1,2}(?=\s)", "", metin))
+        bulunan = re.findall(r"(\d\d?) (\w+) (20\d\d) (\w+) g[üu]n[üu] ?yap[ıi]lan", metin)
+        if not bulunan or kucuk(bulunan[-1][1]) not in aylar:
+            return None
+        gun, ay, yil, ad = bulunan[-1]
+        t = date(int(yil), aylar.index(kucuk(ay)) + 1, int(gun))
+        return t.isoformat() if gunler[t.weekday()] == kucuk(ad) else None
+
+    kayitlar = _oku(Path(__file__).parent.parent / "tohum" / "istanbul-arnavutkoy.json.gz")
+    yanlis, tarihsiz = [], 0
+    for r in kayitlar:
+        beklenen = oturum_tarihi(r["metin"]) or tarih_bul(r["metin"])
+        tarihsiz += beklenen is None
+        if beklenen and beklenen != r["tarih"]:
+            yanlis.append((r["kaynak_id"], r["tarih"], beklenen))
+    assert not yanlis
+    assert tarihsiz <= 27  # belgesi belediyenin sitesinde boş olan kararlar
+
+
 def test_tohum_kaldir_kaydi_siler(tmp_path):
     import gzip
     import json
