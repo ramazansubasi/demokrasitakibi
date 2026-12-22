@@ -12,6 +12,7 @@ from pathlib import Path
 
 from .metin import kucuk, metin_parmak_izi
 from .models import Karar
+from .tckn import karari_temizle, tc_sil
 
 KARAR_MAHALLE = """
 CREATE TABLE IF NOT EXISTS karar_mahalle (
@@ -73,6 +74,7 @@ class Depo:
         Path(yol).parent.mkdir(parents=True, exist_ok=True)
         self.db = sqlite3.connect(yol)
         self.db.execute("PRAGMA foreign_keys = ON")
+        self.db.execute("PRAGMA secure_delete = ON")  # silinen kişisel veri dosyada da kalmasın
         self.db.create_function("iz", 1, metin_parmak_izi, deterministic=True)
         self.db.executescript(SEMA)
 
@@ -179,6 +181,7 @@ class Depo:
                 self.sil(p)
 
     def _kaydet(self, k: Karar) -> None:
+        karari_temizle(k)  # T.C. kimlik numarası havuza hiç girmez
         with self.db:
             self.db.execute(
                 """INSERT INTO karar (id, belediye, kaynak_id, tarih, karar_no, baslik, konu, kaynak_url, metin, halk_ozeti, veri)
@@ -267,9 +270,31 @@ class Depo:
                 if ifade.strip():
                     self.db.execute(ifade)
             for k in kararlar:
+                karari_temizle(k)  # konu metinden yeniden doldurulmuş olabilir
                 self.db.execute("UPDATE karar SET veri = ?, konu = ?, karar_no = ?, tarih = ? WHERE id = ?",
                                 (json.dumps(k.to_dict(), ensure_ascii=False), k.konu, k.karar_no, k.tarih, k.id))
                 self.db.executemany("INSERT OR IGNORE INTO karar_mahalle VALUES (?,?,?)", k.mahalle_satirlari())
+
+    def tc_temizle(self) -> list[Karar]:
+        """Havuzdaki eski kayıtlardan T.C. kimlik numaralarını siler; değişen kararları döndürür.
+
+        VACUUM, SQLite dosyasının boş sayfalarında kalan eski metinleri de yok eder.
+        """
+        degisen = []
+        with self.db:
+            for (v,) in self.db.execute("SELECT veri FROM karar").fetchall():
+                k = Karar.from_dict(json.loads(v))
+                if karari_temizle(k):
+                    self.db.execute("UPDATE karar SET baslik = ?, konu = ?, metin = ?, halk_ozeti = ?, veri = ? WHERE id = ?",
+                                    (k.baslik, k.konu, k.metin, k.halk_ozeti,
+                                     json.dumps(k.to_dict(), ensure_ascii=False), k.id))
+                    degisen.append(k)
+            for kid, ozet, uyarilar in self.db.execute("SELECT karar_id, ozet, uyarilar FROM halk_ozeti").fetchall():
+                yeni = tc_sil(ozet or ""), tc_sil(uyarilar or "")
+                if yeni != (ozet or "", uyarilar or ""):
+                    self.db.execute("UPDATE halk_ozeti SET ozet = ?, uyarilar = ? WHERE karar_id = ?", (*yeni, kid))
+        self.db.execute("VACUUM")
+        return degisen
 
     def sayim(self) -> dict[str, int]:
         return dict(self.db.execute("SELECT belediye, COUNT(*) FROM karar GROUP BY belediye"))
