@@ -89,7 +89,7 @@ def test_gundem_kartlari(cikti):
             assert "gündem maddesi (karar sayılmaz)" in p.locator("#kpis").inner_text()
             p.click("#mb")
             p.wait_for_function("document.querySelectorAll('#tl article').length===20")
-            assert "Belediyesi bu maddenin kararını yayımlamadığı için özeti yok" in p.locator("#tl").inner_text()
+            assert "Belediyenin bu konudaki kararına ulaşamadığımız için özeti yok" in p.locator("#tl").inner_text()
             # Kararı yayımlanan maddeye ikinci kart çıkmaz; kararın kendi kartı görünür
             p.goto(kok + "#gaziosmanpasa/yildiztabya")
             p.wait_for_function("document.querySelector('#ad').textContent.startsWith('Yıldıztabya')&&document.querySelector('article.kart:not(.gm)')")
