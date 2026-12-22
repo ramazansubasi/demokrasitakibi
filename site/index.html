@@ -59,7 +59,7 @@ a{color:var(--lnk)}
 h1{font-family:Fraunces,Georgia,serif;font-weight:800;font-size:clamp(40px,7vw,76px);line-height:1;letter-spacing:-.02em;margin:4px 0 14px}
 .yayin{display:flex;gap:12px;align-items:center;background:#ffe08a;color:#2b2000;border-left:7px solid #e08a00;border-radius:10px;padding:12px 18px 12px 14px;margin:0 0 20px;width:fit-content;max-width:760px;font-size:16px;font-weight:500;line-height:1.45}
 .yayin svg{flex:none;color:#a34a00}
-.yayin p{margin:0}.yayin a{color:#2b2000;font-weight:700}
+.yayin p{margin:0}
 .kpis{display:flex;gap:28px;flex-wrap:wrap;margin-bottom:22px}
 .kpis div{font-size:14px;color:#cfd8ff}
 .kpis b{display:block;font-family:Fraunces,Georgia,serif;font-size:32px;line-height:1.1;color:#fff}
@@ -274,14 +274,10 @@ let pv='';  // listede gezilen ilçe ('' = ilçeler)
 // Meclis kararlarına (ya da çoğuna) ulaşamadığımız belediyeler (belediyeler.json `yayimlamiyor`)
 const yokNot=i=>i.yayimlamiyor?`<small class="yok">${i.yayimlamiyor.eski?'Eski kararların çoğuna':i.yayimlamiyor.duzensiz?'Kararların çoğuna':'Kararlara'} ulaşamadık</small>`:'';
 const UNLEM='<svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path fill="currentColor" d="M12 2 1 21h22zm-1 7h2v6h-2zm0 8h2v2h-2z"/></svg>';
+// Uyarı yalnız ilçe ve mahalle sayfalarında çıkar, ana sayfada çıkmaz
 function yayinNotu(c){
-  const kutu=t=>`<div class="yayin" role="note">${UNLEM}<p>${t}</p></div>`;
-  if(c.kind==='tum'){
-    const l=IDX.ilceler.filter(i=>i.yayimlamiyor).map(i=>`<a href="#${esc(i.slug)}">${esc(i.ad)}</a>`);if(!l.length)return '';
-    return kutu(`${l.length>1?`${l.slice(0,-1).join(', ')} ve ${l.at(-1)} belediyelerinin`:`${l[0]} Belediyesi'nin`} meclis kararlarının çoğuna ulaşamadık; açık şekilde yayımlanmıyor olabilir.`);
-  }
   const y=(c.kind==='ilce'||c.kind==='mahalle')&&c.i.yayimlamiyor;if(!y)return '';
-  return kutu(`${esc(c.i.belediye_ad)}'nin ${y.eski?'eski ':''}meclis ${y.duzensiz?'kararlarının çoğuna':'kararlarına'} ulaşamadık; belediye açık şekilde yayımlamıyor olabilir.`);
+  return `<div class="yayin" role="note">${UNLEM}<p>${esc(c.i.belediye_ad)}'nin ${y.eski?'eski ':''}meclis ${y.duzensiz?'kararlarının çoğuna':'kararlarına'} ulaşamadık; belediye açık şekilde yayımlamıyor olabilir.</p></div>`;
 }
 const satir=(r,ad,n,il,on,alt,ust,ek='')=>`<li><button type="button" data-r="${esc(r)}" class="${on?'on':''}${ust?' ust':''}"><span>${esc(ad)}${alt?`<small>${esc(alt)}</small>`:''}${ek}</span><span class="c">${n?sy(il):''}</span><span class="c">${n?sy(n-il):''}</span></button></li>`;
 const ilSay=()=>{const k=IDX.istanbul||{};return [k.sayi||0,ysum(Object.values(k.yillar_il||{}).map(ysum))]};

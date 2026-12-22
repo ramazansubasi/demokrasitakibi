@@ -121,14 +121,14 @@ def test_uyari_sitede(tmp_path):
             p = b.new_context(**pw.devices["Galaxy S9+"]).new_page()
             u = p.locator("#yayin .yayin")
             p.goto(kok + "#istanbul")
-            u.wait_for()
-            assert "kararlarının çoğuna ulaşamadık" in u.inner_text() and u.locator("a").count() == 4
-            assert p.evaluate("document.documentElement.scrollWidth<=innerWidth")
+            p.wait_for_function("document.querySelector('#ad').textContent==='İstanbul'")
+            assert u.count() == 0  # ana sayfada uyarı yok
             p.click("#yerb")
             assert p.locator("#yerl small.yok").count() == 4
             p.goto(kok + "#beykoz")
             p.wait_for_function("document.querySelector('#yayin').textContent.includes('nin meclis kararlarına ulaşamadık')")
             p.locator("article.gm").first.wait_for()
+            assert p.evaluate("document.documentElement.scrollWidth<=innerWidth")
             p.goto(kok + "#beyoglu/sutluce")
             p.wait_for_function("document.querySelector('#yayin').textContent.includes('kararlarının çoğuna ulaşamadık')")
             p.goto(kok + "#esenyurt")
