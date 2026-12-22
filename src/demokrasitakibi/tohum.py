@@ -42,6 +42,10 @@ Aralık 2026 eksik karar taraması (kaynak listesi havuzla karşılaştırıldı
 - Kadıköy (859, 2019–2026), Beylikdüzü (88), Maltepe (18): CityPlus listesi yavaş yüklenince erken
   bitiyor, büyük karar formları da JSON hatasıyla sessizce atlanıyordu.
 
+22.12.2026'da özetsiz kalan kararlar elden geçti: Şişli'nin 2025 "Meclis Sıfatlı Encümen" listeleri karar
+karar ayrıldı, Sultanbeyli'nin Temmuz 2026'da bir satır kaymış 13 kararı PDF'ten düzeltildi; Arnavutköy'ün
+27 belgesi kaynakta da boş olduğundan metin yerine karar konusu yazıldı.
+
 Bir kayıtta `"duzeltme": true` varsa ve havuzdaki metin/karar no farklıysa,
 havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için).
 `"kaldir": true` olan kayıt havuzdan silinir: metni okunamadığı için bölünemeyen toplu
