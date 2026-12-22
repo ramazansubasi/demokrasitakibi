@@ -53,10 +53,13 @@ karar ayrıldı, Sultanbeyli'nin Temmuz 2026'da bir satır kaymış 13 kararı P
 
 Arnavutköy (`istanbul-arnavutkoy.json.gz`): aynı gün 2010'un 1–103 numaralı kararları ile 2012, 2013, 2016,
 2017 ve 2020 eklendi (724 karar; tarih, karar metnindeki oturum tarihidir). Belediyenin listesinde 2008 ve 2009
-için kayıt yok.
+için kayıt yok. Belediyenin listesindeki tarih saat dilimi yüzünden çoğu kararda bir gün erken geliyordu; önceki
+kayıtlardan 2.139'unun tarihi karar metnindeki oturum tarihine (yoksa "Karar Tarihi" alanına) göre düzeltildi.
+Belgesi boş 27 kararın tarihi doğrulanamadığı için listedeki gibi duruyor.
 
 Bir kayıtta `"duzeltme": true` varsa ve havuzdaki metin/karar no farklıysa,
 havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için).
+`"tarih_duzeltme": true` olan kayıtta yalnızca tarih ve başlık havuza yazılır; metin ve Halk Özeti'ne dokunulmaz.
 `"kaldir": true` olan kayıt havuzdan silinir: metni okunamadığı için bölünemeyen toplu
 belgeler (ör. taranmış aylık karar PDF'i) sonradan OCR ile bölününce, belgenin metinsiz
 tek kaydı yerine karar karar kayıtlar gelir.
@@ -131,6 +134,11 @@ def ice_aktar(depo: Depo, yol: str | Path) -> dict:
             continue
         if depo.var_mi(k.id):
             eski = depo.getir(k.id)
+            if r.get("tarih_duzeltme") and eski and k.tarih and eski.tarih != k.tarih:
+                eski.tarih, eski.baslik = k.tarih, k.baslik or eski.baslik
+                depo.kaydet(eski)
+                sonuc["tarihi_duzeltildi"] = sonuc.get("tarihi_duzeltildi", 0) + 1
+                continue
             if not r.get("duzeltme") or (eski and eski.metin == k.metin):
                 sonuc["atlandi"] += 1
                 continue
