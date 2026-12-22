@@ -173,3 +173,11 @@ geçiriliyor (openssl ile sitenin kendi sertifikası görüldü), yani sertifika
 - **Beykoz, Gaziosmanpaşa**: düzenli yayın yalnız gündem belgeleri (Gaziosmanpaşa'nın duyuru ve ilanlarından 5 karar tohuma eklendi); e-Belediye'de karar modülü yok, e-Devlet'te hizmet yok.
 - **Sancaktepe**: e-Belediye'deki karar modülü giriş istiyor, ama kararlar Ekim 2024'ten beri Duyurular'da aylık özet + komisyon raporu PDF'i olarak yayımlanıyor (17 Aralık 2026). Meclis gündemleri de Duyurular'da; `gundem.py` maddeleri kararlarla eşleştirir.
 - Bu ilçeler için gerçekçi yol: 5393 sayılı Kanun md. 23 (kesinleşen karar özetlerinin halka duyurulması) ve 4982 sayılı Bilgi Edinme Kanunu ile belediyeden karar özetlerini istemek.
+
+## Kişisel veri: T.C. kimlik numaraları
+
+Bazı belediyeler kararlarda kişileri T.C. kimlik numarasıyla tanımlıyor. Numara ve çevresindeki ibare
+("… T.C. kimlik numaralı") havuza, siteye ve tohum dosyalarına girmez (`src/demokrasitakibi/tckn.py`);
+kişinin adı ve kararın geri kalanı kalır. Numara içeren belge toplama önbelleğinde de saklanmaz.
+Yeni tohum dosyası ekledikten sonra `python -m demokrasitakibi tohum-temizle` çalıştırın; testler
+numara içeren tohum dosyasını reddeder.

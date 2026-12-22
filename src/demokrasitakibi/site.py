@@ -39,9 +39,10 @@ from pathlib import Path
 
 from . import konum as _konum
 from .kayit import _yukle, belediyeler, mahalleler
-from .metin import kucuk, tc_gizle
+from .metin import kucuk
 from .ilgili import atiflar, ilgili_kararlar
 from .parsel import parseller
+from .tckn import tc_temizle
 
 # Sıra önemli: ilk eşleşen kategori seçilir ("parka isim verilmesi" → İsim verme).
 KATEGORILER: list[tuple[str, str]] = [
@@ -139,7 +140,8 @@ def oylama(metin: str) -> str | None:
 
 
 def _kayit(k: dict, ad: dict[str, str]) -> dict:
-    metin = tc_gizle(k.get("metin") or "")
+    k = tc_temizle(k)  # havuz zaten temiz; eski bir havuzla üretilen site de temiz çıksın
+    metin = k.get("metin") or ""
     return {
         "id": k["id"],
         "belediye": k["belediye"],
