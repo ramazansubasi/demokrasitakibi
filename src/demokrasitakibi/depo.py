@@ -12,7 +12,7 @@ from pathlib import Path
 
 from .metin import kucuk, metin_parmak_izi
 from .models import Karar
-from .tckn import karari_temizle, tc_sil
+from .tckn import karari_temizle, kisisel_sil
 
 KARAR_MAHALLE = """
 CREATE TABLE IF NOT EXISTS karar_mahalle (
@@ -181,7 +181,7 @@ class Depo:
                 self.sil(p)
 
     def _kaydet(self, k: Karar) -> None:
-        karari_temizle(k)  # T.C. kimlik numarası havuza hiç girmez
+        karari_temizle(k)  # T.C. kimlik ve cep telefonu numarası havuza hiç girmez
         with self.db:
             self.db.execute(
                 """INSERT INTO karar (id, belediye, kaynak_id, tarih, karar_no, baslik, konu, kaynak_url, metin, halk_ozeti, veri)
@@ -276,7 +276,7 @@ class Depo:
                 self.db.executemany("INSERT OR IGNORE INTO karar_mahalle VALUES (?,?,?)", k.mahalle_satirlari())
 
     def tc_temizle(self) -> list[Karar]:
-        """Havuzdaki eski kayıtlardan T.C. kimlik numaralarını siler; değişen kararları döndürür.
+        """Havuzdaki eski kayıtlardan T.C. kimlik ve cep telefonu numaralarını siler; değişen kararları döndürür.
 
         VACUUM, SQLite dosyasının boş sayfalarında kalan eski metinleri de yok eder.
         """
@@ -290,7 +290,7 @@ class Depo:
                                      json.dumps(k.to_dict(), ensure_ascii=False), k.id))
                     degisen.append(k)
             for kid, ozet, uyarilar in self.db.execute("SELECT karar_id, ozet, uyarilar FROM halk_ozeti").fetchall():
-                yeni = tc_sil(ozet or ""), tc_sil(uyarilar or "")
+                yeni = kisisel_sil(ozet or ""), kisisel_sil(uyarilar or "")
                 if yeni != (ozet or "", uyarilar or ""):
                     self.db.execute("UPDATE halk_ozeti SET ozet = ?, uyarilar = ? WHERE karar_id = ?", (*yeni, kid))
         self.db.execute("VACUUM")

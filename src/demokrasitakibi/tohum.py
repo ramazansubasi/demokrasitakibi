@@ -82,7 +82,7 @@ def _oku(yol: Path) -> list[dict]:
 
 
 def tohumlari_temizle(klasor: Path = TOHUM_KLASORU) -> list[Path]:
-    """Tohum dosyalarındaki T.C. kimlik numaralarını siler; değişen dosyaları döndürür."""
+    """Tohum dosyalarındaki T.C. kimlik ve cep telefonu numaralarını siler; değişen dosyaları döndürür."""
     degisen = []
     for yol in sorted(klasor.glob("**/*.json*")):
         ham = gzip.decompress(yol.read_bytes()) if yol.suffix == ".gz" else yol.read_bytes()
