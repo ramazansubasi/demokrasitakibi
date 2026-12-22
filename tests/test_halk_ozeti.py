@@ -443,6 +443,10 @@ def test_istem_kisi_adi_kurali():
         assert len(denetim.cumleler(ozet)) <= 2 and "oybirliğiyle" not in ozet
 
 
+def test_istem_tbmm_belediye_meclisi_ayrimi():
+    assert "HANGİ MECLİS" in istem.SISTEM and 'her zaman "TBMM" yaz' in istem.SISTEM
+
+
 # --- gerçek Tuzla kararlarında katılımcı / kararda adı geçen ayrımı -----------
 
 def _tuzla_tohumu():
