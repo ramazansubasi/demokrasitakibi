@@ -266,7 +266,7 @@
       "tur": "ilçe",
       "ad": "Esenyurt Belediyesi",
       "site": "https://www.esenyurt.bel.tr",
-      "durum": "çalışıyor",
+      "yayimlamiyor": {"denetim": "2026-12-22", "duzensiz": true, "eski": true}, "durum": "çalışıyor",
       "adaptor": "esenyurt_form",
       "kaynak": "https://ebelediye.esenyurt.bel.tr/MeclisEncumenKararlari/Index/",
       "bicim": "ASP.NET form: yıl → dönem → tablo (no, tarih, konu, kısa karar metni)",

@@ -272,7 +272,7 @@ const sy=n=>n?n.toLocaleString('tr-TR'):'–';
 const sade=t=>t.toLocaleLowerCase('tr').replace(/[çğıöşüâîû]/g,c=>({ç:'c',ğ:'g',ı:'i',ö:'o',ş:'s',ü:'u',â:'a',î:'i',û:'u'})[c]);
 let pv='';  // listede gezilen ilçe ('' = ilçeler)
 // Meclis kararlarına (ya da çoğuna) ulaşamadığımız belediyeler (belediyeler.json `yayimlamiyor`)
-const yokNot=i=>i.yayimlamiyor?`<small class="yok">${i.yayimlamiyor.duzensiz?'Kararların çoğuna':'Kararlara'} ulaşamadık</small>`:'';
+const yokNot=i=>i.yayimlamiyor?`<small class="yok">${i.yayimlamiyor.eski?'Eski kararların çoğuna':i.yayimlamiyor.duzensiz?'Kararların çoğuna':'Kararlara'} ulaşamadık</small>`:'';
 const BILGI='<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5v.1"/></svg>';
 function yayinNotu(c){
   const kutu=t=>`<div class="yayin" role="note">${BILGI}<p>${t}</p></div>`;
@@ -281,7 +281,7 @@ function yayinNotu(c){
     return kutu(`${l.length>1?`${l.slice(0,-1).join(', ')} ve ${l.at(-1)} belediyelerinin`:`${l[0]} Belediyesi'nin`} meclis kararlarının çoğuna ulaşamadık; açık şekilde yayımlanmıyor olabilir.`);
   }
   const y=(c.kind==='ilce'||c.kind==='mahalle')&&c.i.yayimlamiyor;if(!y)return '';
-  return kutu(`${esc(c.i.belediye_ad)}'nin meclis ${y.duzensiz?'kararlarının çoğuna':'kararlarına'} ulaşamadık; belediye açık şekilde yayımlamıyor olabilir.`);
+  return kutu(`${esc(c.i.belediye_ad)}'nin ${y.eski?'eski ':''}meclis ${y.duzensiz?'kararlarının çoğuna':'kararlarına'} ulaşamadık; belediye açık şekilde yayımlamıyor olabilir.`);
 }
 const satir=(r,ad,n,il,on,alt,ust,ek='')=>`<li><button type="button" data-r="${esc(r)}" class="${on?'on':''}${ust?' ust':''}"><span>${esc(ad)}${alt?`<small>${esc(alt)}</small>`:''}${ek}</span><span class="c">${n?sy(il):''}</span><span class="c">${n?sy(n-il):''}</span></button></li>`;
 const ilSay=()=>{const k=IDX.istanbul||{};return [k.sayi||0,ysum(Object.values(k.yillar_il||{}).map(ysum))]};
@@ -519,7 +519,7 @@ const fakt=rows=>`<ul class="fakt">${rows.filter(Boolean).map(([a,b])=>`<li><spa
 const mlink=(i,m,on)=>`<li${on?' class="on"':''}><a href="#${esc(i.slug)}/${esc(m.slug)}">${esc(m.ad)}</a><span>${tr(m.sayi)} karar</span></li>`;
 const ust=i=>i.mahalleler.filter(m=>m.sayi).sort((a,b)=>b.sayi-a.sayi||a.ad.localeCompare(b.ad,'tr'));
 function kaynaklar(i){
-  return `<p class="kyn">${[i&&i.kaynak&&`<a href="${esc(i.kaynak)}" rel="noopener">${esc(i.belediye_ad)} meclis ${i.yayimlamiyor?'gündemleri':'kararları'}</a>`,IDX.ibb_kaynak&&`<a href="${esc(IDX.ibb_kaynak)}" rel="noopener">İBB</a>`,`<a href="${esc(cur.json||'veri/index.json')}">Bu sayfanın verisi (JSON)</a>`].filter(Boolean).join(' · ')}</p>`;
+  return `<p class="kyn">${[i&&i.kaynak&&`<a href="${esc(i.kaynak)}" rel="noopener">${esc(i.belediye_ad)} meclis ${i.yayimlamiyor&&i.gundem?'gündemleri':'kararları'}</a>`,IDX.ibb_kaynak&&`<a href="${esc(IDX.ibb_kaynak)}" rel="noopener">İBB</a>`,`<a href="${esc(cur.json||'veri/index.json')}">Bu sayfanın verisi (JSON)</a>`].filter(Boolean).join(' · ')}</p>`;
 }
 const acik=()=>box('Açık veri',`<p class="lede">Havuzda ${tr(IDX.toplam_karar)} karar var; ${tr(IDX.mahalleli_karar)} tanesi bir mahalleyle eşleşti. Tüm veriler ve kod MIT lisansıyla açık.</p><p class="kyn"><a href="https://github.com/ramazansubasi/demokrasitakibi">GitHub'da proje</a> · <a href="${esc(cur.json||'veri/index.json')}">Bu sayfanın verisi (JSON)</a></p>`);
 function sideTum(){

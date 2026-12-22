@@ -407,7 +407,8 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
         kapsam = _kapsam_yaz(cikti / "kapsam" / slug(b["ilce"]), iks, ilceler)
         index_ilceler.append({"kod": kod, "ad": b["ilce"], "slug": slug(b["ilce"]), "belediye_ad": b["ad"],
                               "durum": b.get("durum"), "kaynak": _kaynak_sayfa(b),
-                              # Kararlarına ulaşılamayan belediye: {"denetim": tarih, "duzensiz": birkaç karar varsa true}
+                              # Kararlarına ulaşılamayan belediye: {"denetim": tarih, "duzensiz": birkaç karar varsa true,
+                              # "eski": yalnız eski kararlar eksikse true}
                               "yayimlamiyor": b.get("yayimlamiyor"),
                               "ilce_geneli": sum(1 for r in iks if r.get("ilce_geneli")),
                               "ibb": sum(1 for r in iks if r["belediye"] != kod),
