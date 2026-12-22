@@ -20,12 +20,23 @@ from .kayit import belediyeler, ilceler, mahalleler, tarih_duzeltmeleri
 from .mahalle import ilce_mahalle_bul, mahalle_bul
 from .models import Karar
 from .metin import bosluk, karar_no_bul, konu_bul, norm, pdf_metni, tarih_bul
+from .tckn import karari_temizle
 
 log = logging.getLogger(__name__)
 
 
+def _belge_yolu(url: str, onbellek: Path) -> Path:
+    return onbellek / (hashlib.sha1(url.encode()).hexdigest() + ".pdf")
+
+
+def belgeleri_sil(k: Karar, onbellek: Path) -> None:
+    """Kararın belgelerini önbellekten siler (T.C. kimlik numarası içeren belge saklanmaz)."""
+    for b in k.belgeler:
+        _belge_yolu(b.url, onbellek / k.belediye).unlink(missing_ok=True)
+
+
 def belge_indir(url: str, onbellek: Path, getir=None) -> bytes:
-    yol = onbellek / (hashlib.sha1(url.encode()).hexdigest() + ".pdf")
+    yol = _belge_yolu(url, onbellek)
     if yol.exists() and yol.stat().st_size > 1000:
         return yol.read_bytes()
     veri = (getir or http.get)(url)
@@ -128,6 +139,9 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
             if p is not k and depo.var_mi(p.id):
                 continue  # güncellenen toplu sayfada önceden alınmış karar
             p.metin = bosluk(p.metin)
+            if karari_temizle(p):  # özet yazılmadan önce: numara modele de gitmesin
+                belgeleri_sil(p, onbellek)
+                belgeleri_sil(k, onbellek)
             # Listede konu/tarih vermeyen kaynaklar için belgenin kendisinden
             p.konu = p.konu or konu_bul(p.metin)
             if p.karar_no is None:
@@ -196,6 +210,21 @@ def _surum() -> str:
     return ESLESTIRME_SURUMU + ":" + hashlib.sha1(veri).hexdigest()[:12]
 
 
+TC_SURUMU = "1"  # tckn.py'deki kurallar genişleyince artırılır: havuz bir kez yeniden taranır
+
+
+def tc_temizligi(depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK) -> int:
+    """Önceden toplanmış kararlardan T.C. kimlik numaralarını (kural sürümü değiştiyse) siler."""
+    if depo.ayar("tc_temizligi") == TC_SURUMU:
+        return 0
+    degisen = depo.tc_temizle()
+    for k in degisen:
+        belgeleri_sil(k, onbellek)
+    depo.ayarla("tc_temizligi", TC_SURUMU)
+    log.info("%d karardan T.C. kimlik numarası silindi", len(degisen))
+    return len(degisen)
+
+
 def eslestir(depo: Depo, zorla: bool = False) -> int:
     """Havuzdaki kararların mahallelerini yeniden bulur; boş konu ve karar numarasını metinden doldurur,
     tarihleri kaynağa özgü kurallarla ve data/tarih_duzeltme.json'la düzeltir.
@@ -204,6 +233,7 @@ def eslestir(depo: Depo, zorla: bool = False) -> int:
     çalışır; önceden toplanmış kararlar yeniden indirilmeden güncellenir.
     Dönen değer: yeniden eşleştirilen karar sayısı.
     """
+    tc_temizligi(depo)
     surum = _surum()
     if not zorla and depo.ayar("eslestirme_surumu") == surum:
         return 0

@@ -58,6 +58,7 @@ from pathlib import Path
 from .depo import Depo
 from .metin import bosluk, karar_no_bul, konu_bul, norm, tarih_bul
 from .models import Belge, Karar
+from .tckn import karari_temizle, tc_temizle
 from .topla import _mahalle_kaynagi, mahalleleri_ata
 
 log = logging.getLogger(__name__)
@@ -69,6 +70,21 @@ def _oku(yol: Path) -> list[dict]:
     acici = gzip.open if yol.suffix == ".gz" else open
     with acici(yol, "rt", encoding="utf-8") as f:
         return json.load(f)
+
+
+def tohumlari_temizle(klasor: Path = TOHUM_KLASORU) -> list[Path]:
+    """Tohum dosyalarındaki T.C. kimlik numaralarını siler; değişen dosyaları döndürür."""
+    degisen = []
+    for yol in sorted(klasor.glob("**/*.json*")):
+        ham = gzip.decompress(yol.read_bytes()) if yol.suffix == ".gz" else yol.read_bytes()
+        veri = json.loads(ham)
+        yeni = tc_temizle(veri)
+        if yeni == veri:
+            continue
+        cikti = json.dumps(yeni, ensure_ascii=False, indent=None if yol.suffix == ".gz" else 1).encode()
+        yol.write_bytes(gzip.compress(cikti, 9, mtime=0) if yol.suffix == ".gz" else cikti)
+        degisen.append(yol)
+    return degisen
 
 
 def belediye_kodu(yol: Path) -> str:
@@ -94,6 +110,7 @@ def ice_aktar(depo: Depo, yol: str | Path) -> dict:
             metin=bosluk(norm(r.get("metin") or "")),
             ham=r.get("ham") or {},
         )
+        karari_temizle(k)
         if r.get("kaldir"):
             depo.islendi(k.belediye, k.kaynak_id)  # topla aynı belgeyi yeniden indirmesin
             if depo.sil(k.id):

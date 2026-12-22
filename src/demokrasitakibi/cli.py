@@ -57,6 +57,7 @@ def main(argv: list[str] | None = None) -> int:
     es = alt.add_parser("eslestir", help="mahalle listeleri değişmese de tüm kararları yeniden eşleştir")
     es.add_argument("--gerekirse", action="store_true",
                     help="yalnızca eşleştirme kuralları ya da mahalle/tarih düzeltme dosyaları değiştiyse")
+    alt.add_parser("tohum-temizle", help="tohum/ dosyalarından T.C. kimlik numaralarını sil (yerinde yazar)")
     alt.add_parser("ozet")
     o = alt.add_parser("ozetle", help="havuzdaki kararlara Halk Özeti yaz")
     o.add_argument("belediye", nargs="*", help="yalnızca bu belediyeler (boş: hepsi)")
@@ -128,6 +129,11 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if a.komut == "konum":
         return main_konum(a)
+    if a.komut == "tohum-temizle":
+        from .tohum import tohumlari_temizle
+        for yol in tohumlari_temizle():
+            print("temizlendi:", yol)
+        return 0
     depo = Depo(a.veritabani)
     if a.komut == "ozetle":
         return ozetle(depo, a)
