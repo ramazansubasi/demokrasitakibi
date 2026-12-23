@@ -75,6 +75,8 @@ def yukle(kod: str, onbellek: Path = ONBELLEK, tohum: Path = TOHUM) -> dict:
         for k, v in o[tur].items():
             if "g" in v or k not in out[tur]:
                 out[tur][k] = v
+    if no := (t.get("tkgm") or {}).get("mahalleler"):
+        out["tkgm"] = no   # tapu mahallesi → TKGM Parsel Sorgu numarası (sayfa bağlantısı için)
     return out
 
 

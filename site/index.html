@@ -163,6 +163,7 @@ summary{cursor:pointer;color:var(--lnk);font-weight:600}
 @container kart (max-width:619px){.ic>.ik{aspect-ratio:auto;height:104px}.ic>.ik svg{width:52px;height:52px}}
 .tapu{display:grid;grid-template-columns:auto minmax(0,1fr);gap:2px 12px;font-size:14px;margin:0 0 10px}
 .tapu:empty{display:none}
+.tkgm{margin:0 0 10px;font-size:14px;line-height:1.5}.tkgm:empty{display:none}.tkgm a{font-weight:600;white-space:nowrap}.tkgm small{display:block;color:var(--mut)}
 .tapu dt{color:var(--mut)}.tapu dd{margin:0;font-weight:600}
 .hr{position:relative}
 .hm{width:100%;aspect-ratio:16/10;border-radius:12px;overflow:hidden;background:var(--soft);box-shadow:0 0 0 1px var(--line);cursor:zoom-in}
@@ -382,7 +383,7 @@ function card(k){
   return `<li style="--c:${col(k.kategori)}"><article class="kart">
     <div class="when"><b>${fmt(k.tarih)}</b><span>${esc(k.belediye_ad)}${k.karar_no?' · Karar '+esc(k.karar_no):''}</span></div>
     <h3><a href="#karar/${esc(k.id)}" title="Bu kararın kalıcı linki">${esc(k.baslik)}</a></h3>
-    <div class="ic iki"><div>${oz}${k.konum?'<dl class="tapu"></dl>':''}</div>${gorsel(k)}</div>
+    <div class="ic iki"><div>${oz}${k.konum?'<dl class="tapu"></dl>':''}${k.parsel?`<p class="tkgm">${k.konum&&k.konum.p?'':tkgmAra(k.parsel)}</p>`:''}</div>${gorsel(k)}</div>
     <div class="tags"><span class="tag"><i style="background:${col(k.kategori)}"></i>${esc(k.kategori)}</span>${k.oylama?`<span class="tag oy">${esc(k.oylama)} ile kabul</span>`:''}${k.aski_bitis&&days(k.aski_bitis)>=0?`<span class="tag ask">Askıda · ${days(k.aski_bitis)} gün</span>`:''}${k.ilce_geneli?`<span class="tag" title="Belirli bir mahalleyi anmıyor; bütün ilçeyi ilgilendiriyor">İlçe geneli</span>`:''}${others.slice(0,cur.kind==='karar'?60:6).map(x=>(cur.m?'+ ':'')+mtag(x)).join('')}${others.length>(cur.kind==='karar'?60:6)?`<span class="tag">+${others.length-(cur.kind==='karar'?60:6)} mahalle</span>`:''}<button type="button" class="pay" data-pay="${esc(k.id)}" title="Bu kararın linkini paylaş ya da kopyala">Linki paylaş</button></div>
     ${ilgiliKutu(k)}
     <details data-id="${esc(k.id)}"${cur.kind==='karar'?' open':''}><summary>Resmî metin ve kaynak</summary>${src?`<p>${src}</p>`:''}${metin}</details>
@@ -712,11 +713,17 @@ $('tl').addEventListener('toggle',async e=>{
   if(k&&k.ilgili)u.innerHTML=k.ilgili.map(ilgiliLi).join('');else{u.innerHTML='<li>Yüklenemedi.</li>';u.setAttribute('data-yukle','')}
 },true);
 function gorsel(k){return k.konum?haritaKutu(k):sayfaGorsel(k)}
+// TKGM Parsel Sorgu bağlantıları. Doğrudan parsele giden adres tapu mahallesinin TKGM numarasını ister; numarası
+// bilinmeyen parselde sorgu sayfası açılır, ada/parsel elle yazılır. Sayfa e-Devlet girişi istiyor.
+const TKGM='https://parselsorgu.tkgm.gov.tr/',tkgmA=(yol,ad)=>`<a href="${TKGM}${yol}" target="_blank" rel="noopener">${esc(ad)}</a>`;
+const EDEV='<small>TKGM sayfası e-Devlet girişi ister.</small>';
+const tkgmAra=l=>`Ada/parsel: <b>${esc(l.slice(0,4).join(', '))}${l.length>4?` +${l.length-4}`:''}</b> · ${tkgmA('',"TKGM'de sorgula")}${EDEV}`;
+const tkgmAc=l=>l.length?`TKGM'de aç: ${l.slice(0,4).map(([a,n])=>tkgmA(`ara/idari/${n}/${a}`,a)).join(', ')}${l.length>4?` +${l.length-4}`:''}${EDEV}`:'';
 // Kararın geometrisi: veri/konum/<ilçe>.json'dan
 async function geo(k){
-  const z=k.konum||{},out={tur:z.p?'p':z.y?'y':z.i?'i':'m',halka:[],nokta:null,parsel:[],ad:''};
+  const z=k.konum||{},out={tur:z.p?'p':z.y?'y':z.i?'i':'m',halka:[],nokta:null,parsel:[],tkgm:[],ad:''};
   if(z.p){for(const x of z.p){const [s,a]=ayir(x),d=await konumAl(s),e=(d.p||{})[a];if(!e)continue;
-      if(e.g){out.halka.push(...e.g);out.parsel.push([a,e])}}}
+      if(e.g){out.halka.push(...e.g);out.parsel.push([a,e]);const n=(d.t||{})[e.m];if(n)out.tkgm.push([a,n])}}}
   else if(z.y){const [s,a]=ayir(z.y),e=((await konumAl(s)).y||{})[a];out.ad=a;if(e){out.halka=e.g||[];out.nokta=e.c||null}}
   else if(z.i){const es=await Promise.all(z.i.map(s=>konumAl('ilce-'+s)));if(es.every(e=>e.g)){out.ad=es.map(e=>e.ad).join(', ');es.forEach(e=>out.halka.push(...e.g))}}
   else{const ms=[].concat(z.m||[]).map(ayir);out.ad=ms.map(x=>x[1]).join(', ');for(const [s,a] of ms){const e=((await konumAl(s)).m||{})[a];if(e)out.halka.push(...(e.g||[]))}}
@@ -775,6 +782,7 @@ async function kartHarita(kok){
   h.map.on('click',()=>buyut(kok));
 }
 function ekBilgi(kart,k,g){
+  const tk=kart.querySelector('.tkgm');if(tk&&g.tur==='p')tk.innerHTML=g.tkgm.length?tkgmAc(g.tkgm):tkgmAra(k.parsel);
   const dl=kart.querySelector('.tapu'),fmtA=a=>a?a.replace(/,00$/,'')+' m²':'';
   if(dl){let r=[];
     if(g.tur==='p'){r=g.parsel.length===1?[['Ada/parsel',g.parsel[0][0]],['Tapu mahallesi',g.parsel[0][1].m],['Yüzölçümü',fmtA(g.parsel[0][1].a)],['Nitelik',g.parsel[0][1].n]]
