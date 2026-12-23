@@ -256,7 +256,7 @@ def test_konum_ihtiyaci_eslesmeyen_parselli_karar_ilcenin_mahalleleri():
     from demokrasitakibi.kayit import mahalleler
     k = {"id": "x", "belediye": "istanbul-tuzla", "tarih": "2026-11-05", "konu": "Merkez Mahallesi 9308 ada 1 parsel"}
     ih = konum.ihtiyaclar([k], {})["istanbul-tuzla"]
-    assert "9308/1" in ih["parsel"] and set(ih["mahalle"]) == set(mahalleler("istanbul-tuzla"))
+    assert set(ih["mahalle"]) == set(mahalleler("istanbul-tuzla"))
 
 
 def test_cok_mahalleli_karar_butun_sinirlari_gosterir(tmp_path):

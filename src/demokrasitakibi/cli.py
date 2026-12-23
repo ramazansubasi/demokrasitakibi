@@ -13,7 +13,7 @@
     demokrasitakibi ozetle --karar ID --kuru # tek kararı dene, kaydetme
     demokrasitakibi api-ozet --tahmin        # Claude API ile kalan özetlerin maliyet tahmini
     demokrasitakibi api-ozet --sirayla 1     # başlanmamış en küçük ilçeyi Claude API ile özetle
-    demokrasitakibi konum --sure 15          # kararlardaki ada/parsel, park ve mahallelerin haritası (TKGM, OSM)
+    demokrasitakibi konum --sure 15          # kararlardaki park ve mahallelerin sınırları (OpenStreetMap)
     demokrasitakibi site --cikti site        # statik site için JSON üretir
     demokrasitakibi denetle --hepsi          # kaynak listesini havuzla karşılaştırır (eksik kararlar)
     demokrasitakibi denetle --turkiye        # aynısı, Türkiye IP'si gereken kaynaklar için
@@ -82,11 +82,10 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--sure", type=float, metavar="DAKIKA", help="toplu isteklerin bitmesini en fazla bu kadar bekle")
     ap.add_argument("--devam", action="append", metavar="MSGBATCH",
                     help="önceki çalıştırmanın toplu isteğinin sonuçlarını topla (yeni istek göndermeden)")
-    kn = alt.add_parser("konum", help="kararlardaki ada/parsel, yer adı ve mahalle sınırlarını sorgula (TKGM, OSM)")
+    kn = alt.add_parser("konum", help="kararlardaki yer adı ve mahalle sınırlarını sorgula (OpenStreetMap)")
     kn.add_argument("--sure", type=float, metavar="DAKIKA", help="en fazla bu kadar sorgula")
     kn.add_argument("--ilce", action="append", metavar="KOD", help="yalnız bu ilçe(ler); ör. istanbul-tuzla")
     kn.add_argument("--dizin", default="veri/konum", help="sonuçların yazılacağı klasör")
-    kn.add_argument("--es-zamanli", type=int, default=3, help="aynı anda kaç TKGM isteği")
     dn = alt.add_parser("denetle", help="kaynak listesini havuzla yıl yıl karşılaştır (belge indirmez)")
     dn.add_argument("belediye", nargs="*")
     dn.add_argument("--hepsi", action="store_true", help="adaptörü olan tüm belediyeler (Türkiye IP'si gerekenler hariç)")
@@ -211,7 +210,7 @@ def main_konum(a) -> int:
     if a.ilce:
         ihtiyac = {k: v for k, v in ihtiyac.items() if k in a.ilce}
     for kod, n in konum_topla(ihtiyac, sure=a.sure * 60 if a.sure else None, ilceler=a.ilce,
-                              es_zamanli=a.es_zamanli, onbellek=Path(a.dizin)).items():
+                              onbellek=Path(a.dizin)).items():
         print(f"{kod:28} {n} yeni konum")
     return 0
 

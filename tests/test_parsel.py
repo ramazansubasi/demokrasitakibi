@@ -41,30 +41,6 @@ def test_halkalar_ve_sadelestirme():
     assert konum.halkalar({"type": "Point", "coordinates": [29, 40]}) == []
 
 
-def test_parsel_sorgula_ipucu_ve_belirsizlik(monkeypatch):
-    tkgm = {"ilce": 532, "mahalleler": {"Akfırat": 1, "Aydınlı": 2, "Orhanlı": 3}}
-    var = {(2, "8068", "1"), (3, "154", "1"), (1, "154", "1")}
-    sorgu = []
-
-    def sahte(url, tries=3):
-        mid, ada, parsel = url.rsplit("/", 3)[1:]
-        sorgu.append(int(mid))
-        if (int(mid), ada, parsel) in var:
-            return {"geometry": {"type": "Polygon", "coordinates": [[[29, 40], [29, 41], [30, 41], [29, 40]]]},
-                    "properties": {"mahalleAd": {1: "Akfırat", 2: "Aydınlı", 3: "Orhanlı"}[int(mid)], "alan": "118,00",
-                                   "nitelik": "Arsa"}}
-        return None
-
-    monkeypatch.setattr(konum, "_json", sahte)
-    # İpucundaki tapu mahallesi önce denenir ve bulununca başkası sorulmaz
-    assert konum.parsel_sorgula(tkgm, "154", "1", "tuzla orhanlı ")["m"] == "Orhanlı" and sorgu == [3]
-    # İpucu yoksa iki mahallede çıkan parsel belirsiz: harita gösterilmez
-    assert "belirsiz" in konum.parsel_sorgula(tkgm, "154", "1")
-    # Tek mahallede çıkan parsel kabul edilir
-    assert konum.parsel_sorgula(tkgm, "8068", "1", "mimar sinan mahallesi")["a"] == "118,00"
-    assert "yok" in konum.parsel_sorgula(tkgm, "1", "1")
-
-
 def test_yukle_tohum_ve_onbellegi_birlestirir(tmp_path):
     t, o = tmp_path / "t", tmp_path / "o"
     konum.yaz("istanbul-tuzla", {**konum.bos(), "parsel": {"1/1": {"g": [[[1, 2]]]}, "2/2": {"yok": "2026-01-01"}}}, t)
@@ -74,25 +50,23 @@ def test_yukle_tohum_ve_onbellegi_birlestirir(tmp_path):
     assert json.loads((o / "istanbul-tuzla.json").read_text("utf-8"))["parsel"]["1/1"]["yok"] == "2026-12-01"
 
 
-def test_topla_once_sinirlar_tkgm_reddedince_birakir(tmp_path, monkeypatch):
-    sira = []
-    monkeypatch.setattr(konum, "_nominatim", lambda q: sira.append(q) or [])
-    monkeypatch.setattr(konum, "tkgm_ilce", lambda kod, veri: {"mahalleler": {"X": 1}})
-
-    def red(*a, **k):
-        sira.append("tkgm")
-        raise OSError("403")
-    monkeypatch.setattr(konum, "_json", red)
-    ihtiyac = {"istanbul-fatih": {"parsel": {f"{i}/1": ("2026", "", []) for i in range(200)}, "mahalle": {}, "yer": {}},
-               "istanbul-eyupsultan": {"parsel": {"1/1": ("2026", "", [])}, "mahalle": {"Odayeri": "2026"}, "yer": {}}}
-    s = konum.topla(ihtiyac, onbellek=tmp_path)
-    assert sira[0].startswith("Odayeri Mahallesi") and s == {"istanbul-fatih": 0, "istanbul-eyupsultan": 1}
-    assert konum.TKGM_HATA_SINIRI <= sira.count("tkgm") <= konum.TKGM_HATA_SINIRI + 3
+def test_topla_yalniz_osm_sorgular_parselleri_korur(tmp_path, monkeypatch):
+    sorgu = []
+    monkeypatch.setattr(konum, "_get", lambda url, **kw: sorgu.append(url) or b"[]")
+    eski = {"g": [[[29, 40], [29, 41], [30, 41], [29, 40]]]}
+    konum.yaz("istanbul-tuzla", {**konum.bos(), "parsel": {"8068/1": eski}}, tmp_path)
+    k = {"id": "a", "belediye": "istanbul-tuzla", "tarih": "2026-12-01", "konu": "Aydınlı Mahallesi 154 ada 1 parsel"}
+    ihtiyac = konum.ihtiyaclar([k], {"a": [("istanbul-tuzla", "Aydınlı")]})
+    assert konum.topla(ihtiyac, onbellek=tmp_path) == {"istanbul-tuzla": 0}   # Tuzla sınırları depoda hazır
+    assert konum.topla({"istanbul-eyupsultan": {"mahalle": {"Olmayan": "2026"}, "yer": {}}}, onbellek=tmp_path) \
+        == {"istanbul-eyupsultan": 1}
+    assert len(sorgu) == 1 and sorgu[0].startswith(konum.NOMINATIM)
+    assert konum.yukle("istanbul-tuzla", tmp_path, tmp_path)["parsel"] == {"8068/1": eski}
 
 
 def test_ag_hatasi_bulunamadi_sayilmaz(tmp_path, monkeypatch):
     monkeypatch.setattr(konum, "_nominatim", lambda q: None)
-    konum.topla({"istanbul-eyupsultan": {"parsel": {}, "mahalle": {"Odayeri": "2026"}, "yer": {}}}, onbellek=tmp_path)
+    konum.topla({"istanbul-eyupsultan": {"mahalle": {"Odayeri": "2026"}, "yer": {}}}, onbellek=tmp_path)
     assert konum.yukle("istanbul-eyupsultan", tmp_path, tmp_path)["mahalle"] == {}
 
 
