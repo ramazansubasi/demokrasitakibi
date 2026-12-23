@@ -85,6 +85,8 @@ def main(argv: list[str] | None = None) -> int:
     kn = alt.add_parser("konum", help="kararlardaki yer adı ve mahalle sınırlarını sorgula (OpenStreetMap)")
     kn.add_argument("--sure", type=float, metavar="DAKIKA", help="en fazla bu kadar sorgula")
     kn.add_argument("--ilce", action="append", metavar="KOD", help="yalnız bu ilçe(ler); ör. istanbul-tuzla")
+    kn.add_argument("--ilce-sinirlari", action="store_true",
+                    help="yalnız ilçe sınırlarını yenile (tohum/konum/ilceler.json)")
     kn.add_argument("--dizin", default="veri/konum", help="sonuçların yazılacağı klasör")
     dn = alt.add_parser("denetle", help="kaynak listesini havuzla yıl yıl karşılaştır (belge indirmez)")
     dn.add_argument("belediye", nargs="*")
@@ -199,7 +201,11 @@ def main_konum(a) -> int:
     from collections import defaultdict
     from pathlib import Path
 
-    from .konum import ihtiyaclar, topla as konum_topla
+    from .konum import ihtiyaclar, ilce_sinirlari_topla, topla as konum_topla
+    if a.ilce_sinirlari:
+        eksik = ilce_sinirlari_topla()
+        print("ilçe sınırları yenilendi" + (f"; eksik: {', '.join(eksik)}" if eksik else ""))
+        return 0
     db = sqlite3.connect(a.veritabani)
     eslesme: dict[str, list] = defaultdict(list)
     for kid, bel, mah in db.execute("SELECT karar_id, belediye, mahalle FROM karar_mahalle ORDER BY rowid"):
