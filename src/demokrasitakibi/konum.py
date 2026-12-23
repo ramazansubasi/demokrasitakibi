@@ -181,11 +181,16 @@ def _nominatim(q: str) -> list | None:
         return None
 
 
+def _sade(ad: str) -> str:
+    """Karşılaştırma için: küçük harf, şapkasız (OSM "Kâğıthane" yazıyor)."""
+    return kucuk(ad).translate(str.maketrans("âîû", "aiu"))
+
+
 def mahalle_sorgula(mahalle: str, ilce: str, il: str) -> dict | None:
     if (sonuc := _nominatim(f"{mahalle} Mahallesi, {ilce}, {il}")) is None:
         return None
     for r in sonuc:
-        if r.get("category") in ("boundary", "place") and kucuk(ilce) in kucuk(r.get("display_name", "")):
+        if r.get("category") in ("boundary", "place") and _sade(ilce) in _sade(r.get("display_name", "")):
             g = halkalar(r.get("geojson") or {}, tol=0.00008)
             if g:
                 return {"g": g}
@@ -196,7 +201,7 @@ def yer_sorgula(ad: str, ilce: str, il: str) -> dict | None:
     if (sonuc := _nominatim(f"{ad}, {ilce}, {il}")) is None:
         return None
     for r in sonuc:
-        if r.get("category") in ("leisure", "landuse", "amenity") and kucuk(ilce) in kucuk(r.get("display_name", "")):
+        if r.get("category") in ("leisure", "landuse", "amenity") and _sade(ilce) in _sade(r.get("display_name", "")):
             g = halkalar(r.get("geojson") or {}, tol=0.00001)
             return {"g": g, "c": [round(float(r["lon"]), 6), round(float(r["lat"]), 6)]} if g else \
                 {"c": [round(float(r["lon"]), 6), round(float(r["lat"]), 6)]}

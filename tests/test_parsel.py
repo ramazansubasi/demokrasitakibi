@@ -66,10 +66,17 @@ def test_topla_yalniz_osm_sorgular_parselleri_korur(tmp_path, monkeypatch):
 
 def test_ag_hatasi_bulunamadi_sayilmaz(tmp_path, monkeypatch):
     monkeypatch.setattr(konum, "_nominatim", lambda q: None)
-    konum.topla({"istanbul-eyupsultan": {"mahalle": {"Odayeri": "2026"}, "yer": {}}}, onbellek=tmp_path)
+    konum.topla({"istanbul-eyupsultan": {"mahalle": {"Deneme": "2026"}, "yer": {}}}, onbellek=tmp_path)
     assert konum.yukle("istanbul-eyupsultan", tmp_path, tmp_path)["mahalle"] == {}
 
 
 def test_taranmis_metinde_bir_yerine_l():
     k = {"belediye": "istanbul-bakirkoy", "metin": "938 ada, 30 parsel, l39 ada, 72 ve 102 parseller"}
     assert [p.anahtar for p in parseller(k)] == ["938/30", "139/72", "139/102"]
+
+
+def test_kagithane_sapkali_yazim(monkeypatch):
+    r = {"category": "boundary", "display_name": "Çağlayan Mahallesi, Kâğıthane, İstanbul",
+         "geojson": {"type": "Polygon", "coordinates": [[[28.9, 41], [29, 41], [29, 41.1], [28.9, 41]]]}}
+    monkeypatch.setattr(konum, "_nominatim", lambda q: [r])
+    assert konum.mahalle_sorgula("Çağlayan", "Kağıthane", "İstanbul")["g"]
