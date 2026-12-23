@@ -11,6 +11,7 @@ alınmış parseller dosyalarda durur ve gösterilir; yeni parsel ancak TKGM izn
 Sonuçlar ilçe başına küçük JSON dosyalarında birikir:
 
     tohum/konum/<ilçe kodu>.json   depoda duran hazır konumlar (ör. Tuzla)
+    tohum/konum/ilceler.json       ilçe sınırları: {"istanbul-fatih": {"g": [...]}} (`konum --ilce-sinirlari`)
     veri/konum/<ilçe kodu>.json    toplama iş akışının önbelleği (havuzla birlikte saklanır)
 
 Dosya biçimi:
@@ -23,7 +24,8 @@ Dosya biçimi:
 `g` bir ya da daha çok halkadan (dış sınır) oluşur; koordinatlar 6 haneye yuvarlanır,
 mahalle sınırları sadeleştirilir. Sitede yalnız kararı olan yerler yayımlanır.
 
-Geometri sırası (site.py _konum_yaz): parsel → yer adı → mahalle sınırları (en çok EN_COK_SINIR mahalle).
+Geometri sırası (site.py _konum_yaz): parsel → yer adı → mahalle sınırları (en çok EN_COK_SINIR mahalle)
+→ mahalle anmayan il kararında adıyla sayılan ilçelerin sınırları (ilce.py).
 """
 from __future__ import annotations
 
@@ -43,6 +45,7 @@ log = logging.getLogger(__name__)
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
 TOHUM = Path(__file__).resolve().parents[2] / "tohum" / "konum"
 ONBELLEK = Path("veri/konum")
+ILCE_DOSYASI = "ilceler.json"
 YENIDEN_DENE = timedelta(days=180)   # bulunamayanlar bu kadar sonra yeniden sorgulanır
 EN_COK_SINIR = 15                    # bundan çok mahalle anan kararda sınırlar çizilmez (ilçenin tümüne yakın)
 
@@ -79,6 +82,14 @@ def yaz(kod: str, veri: dict, dizin: Path = ONBELLEK) -> None:
     dizin.mkdir(parents=True, exist_ok=True)
     (dizin / f"{kod}.json").write_text(
         json.dumps(veri, ensure_ascii=False, separators=(",", ":"), sort_keys=True), "utf-8")
+
+
+def ilce_sinirlari(tohum: Path = TOHUM) -> dict[str, dict]:
+    """İlçe kodu → {"g": halkalar}."""
+    try:
+        return json.loads((tohum / ILCE_DOSYASI).read_text("utf-8"))
+    except (OSError, ValueError):
+        return {}
 
 
 def yer_adlari(k: dict) -> list[str]:
@@ -195,6 +206,27 @@ def mahalle_sorgula(mahalle: str, ilce: str, il: str) -> dict | None:
             if g:
                 return {"g": g}
     return {"yok": date.today().isoformat()}
+
+
+def ilce_sorgula(ilce: str, il: str) -> dict | None:
+    for r in _nominatim(f"{ilce}, {il}") or []:
+        if r.get("category") == "boundary" and _sade(r.get("name", "")) == _sade(ilce):
+            # İlçe mahalleden çok büyük: daha kaba sadeleştirme (yaklaşık 20 m) ekranda fark edilmez
+            # Bu ölçekte çizgiye dönüşen küçük kayalıklar atılır
+            if g := [h for h in halkalar(r.get("geojson") or {}, tol=0.0002) if len(h) >= 4]:
+                return {"g": g}
+    return None
+
+
+def ilce_sinirlari_topla(dizin: Path = TOHUM) -> list[str]:
+    """Bütün ilçelerin sınırlarını yeniden sorgular; bulunamayanın eldeki sınırı korunur. Dönen: eksikler."""
+    veri = ilce_sinirlari(dizin)
+    for kod, b in belediyeler().items():
+        if b.get("ilce") and (r := ilce_sorgula(b["ilce"], b["il"])):
+            veri[kod] = r
+    (dizin / ILCE_DOSYASI).write_text(
+        json.dumps(veri, ensure_ascii=False, separators=(",", ":"), sort_keys=True), "utf-8")
+    return [k for k, b in belediyeler().items() if b.get("ilce") and k not in veri]
 
 
 def yer_sorgula(ad: str, ilce: str, il: str) -> dict | None:

@@ -41,6 +41,7 @@ from pathlib import Path
 
 from . import konum as _konum
 from .gundem import benzerlik
+from .ilce import anilan_ilceler
 from .kayit import _yukle, belediyeler, mahalleler
 from .metin import kucuk
 from .ilgili import atiflar, ilgili_kararlar
@@ -280,12 +281,14 @@ def _gundem_yaz(cikti: Path, kod: str, b: dict, klasor: Path, hepsi) -> tuple[di
 
 
 def _konum_yaz(cikti: Path, hepsi: dict[str, dict], yerler: dict[str, tuple], ilceler: dict,
-               onbellek: Path, tohum: Path, sinir: dict[str, list[tuple[str, str]]]) -> None:
+               onbellek: Path, tohum: Path, sinir: dict[str, list[tuple[str, str]]],
+               ilce_sinir: dict[str, list[str]]) -> None:
     """veri/konum/<ilçe>.json dosyalarını yazar ve kararlara `konum` alanını ekler.
 
     `yerler`: karar id → ("p", [(ilçe kodu, "ada/parsel"), ...]) | ("y", ilçe kodu, [yer adları]).
     `sinir`: karar id → [(ilçe kodu, mahalle), ...]; parseli ya da yeri bulunamayan kararda bu
-    mahallelerin sınırları çizilir. Yalnız geometrisi bilinen yerler yayımlanır."""
+    mahallelerin sınırları çizilir. `ilce_sinir`: mahalle anmayan karar id → adıyla sayılan ilçelerin
+    kodları; sınırları veri/konum/ilce-<ilçe>.json dosyalarındadır. Yalnız geometrisi bilinen yerler yayımlanır."""
     parsel_kararlari: dict[tuple[str, str], list[str]] = defaultdict(list)
     for kid, y in yerler.items():
         if y[0] == "p":
@@ -325,6 +328,14 @@ def _konum_yaz(cikti: Path, hepsi: dict[str, dict], yerler: dict[str, tuple], il
             dosyalar[b]["m"][m] = {"g": mahalle_g[b][m]["g"]}
         if cizilen:
             hepsi[kid]["konum"] = {"m": [f"{slug(ilceler[b]['ilce'])}:{m}" for b, m in cizilen]}
+    ilce_g = _konum.ilce_sinirlari(tohum) if ilce_sinir else {}
+    cizilen_ilceler: set[str] = set()
+    for kid, kods in ilce_sinir.items():
+        if "konum" not in hepsi[kid] and all((ilce_g.get(b) or {}).get("g") for b in kods):
+            hepsi[kid]["konum"] = {"i": [slug(ilceler[b]["ilce"]) for b in kods]}
+            cizilen_ilceler.update(kods)
+    for b in cizilen_ilceler:
+        _yaz(cikti / "konum" / f"ilce-{slug(ilceler[b]['ilce'])}.json", {"ad": ilceler[b]["ilce"], "g": ilce_g[b]["g"]})
     for kod, out in dosyalar.items():
         if out["p"] or out["y"] or out["m"]:
             _yaz(cikti / "konum" / f"{slug(ilceler[kod]['ilce'])}.json", out)
@@ -349,6 +360,7 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
     fotolar = uye_fotolari()
     yerler: dict[str, tuple] = {}
     sinir: dict[str, list[tuple[str, str]]] = {}
+    ilce_sinir: dict[str, list[str]] = {}
     atif: dict[str, list] = {}
 
     gruplar: dict[tuple[str, str], list[dict]] = defaultdict(list)
@@ -395,11 +407,14 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
                 r["uyeler"] = uy
             elif es and len(es) <= _konum.EN_COK_SINIR:
                 sinir[r["id"]] = es
+            # Bütçe kararı ilçe belediyesinin parasıdır, bir yer göstermez: tutar görseli kalır
+            elif not es and r["kategori"] != "Bütçe" and (ai := anilan_ilceler(k)):
+                ilce_sinir[r["id"]] = ai
         toplam = len(hepsi)
         db.close()
     else:
         toplam = 0
-    _konum_yaz(cikti, hepsi, yerler, ilceler, Path(konum_onbellegi), Path(konum_tohumu), sinir)
+    _konum_yaz(cikti, hepsi, yerler, ilceler, Path(konum_onbellegi), Path(konum_tohumu), sinir, ilce_sinir)
     _ilgili_ekle(hepsi, yerler, atif)
     konular_tum = Counter(r["kategori"] for r in hepsi.values())
 
