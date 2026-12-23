@@ -1,4 +1,9 @@
-"""Kararlardaki yerlerin geometrisi: ada/parsel (TKGM), yer adı ve mahalle sınırı (OpenStreetMap).
+"""Kararlardaki yerlerin geometrisi: yer adı ve mahalle sınırı (OpenStreetMap), eldeki ada/parseller.
+
+Parsel sınırları artık sorgulanmaz. TKGM Aralık 2026'da Parsel Sorgu'yu yeniledi: eski servis
+(megsiswebapi.v3) parsel sorgusuna 403 "Uygulamayı güncelleyiniz!!!" dönüyor, yenisi e-Devlet girişi
+istiyor. Kullanım koşulları da (md. 3) web servislerine TKGM izni olmadan erişimi yasaklıyor. Daha önce
+alınmış parseller dosyalarda durur ve gösterilir; yeni parsel ancak TKGM izniyle eklenebilir.
 
     python -m demokrasitakibi konum --sure 15            # havuzdaki kararlar için eksik konumları sorgula
     python -m demokrasitakibi konum --ilce istanbul-tuzla
@@ -10,10 +15,9 @@ Sonuçlar ilçe başına küçük JSON dosyalarında birikir:
 
 Dosya biçimi:
 
-    {"tkgm": {"ilce": 532, "mahalleler": {"Aydınlı": 166661, ...}},
-     "parsel":  {"8068/1": {"m": "Aydınlı", "a": "118,00", "n": "Arsa", "g": [[[lon, lat], ...]]}
-                 "9999/1": {"yok": "2026-12-16"}},          # bulunamadı (bir süre sonra yeniden denenir)
-     "mahalle": {"Aydınlı": {"g": [...]}},
+    {"parsel":  {"8068/1": {"m": "Aydınlı", "a": "118,00", "n": "Arsa", "g": [[[lon, lat], ...]]}
+                 "9999/1": {"yok": "2026-12-16"}},          # bulunamadı
+     "mahalle": {"Aydınlı": {"g": [...]}},          # bulunamayan ("yok") bir süre sonra yeniden denenir
      "yer":     {"Kömürcü Sokak Parkı": {"g": [...], "c": [lon, lat]}}}
 
 `g` bir ya da daha çok halkadan (dış sınır) oluşur; koordinatlar 6 haneye yuvarlanır,
@@ -27,26 +31,20 @@ import json
 import logging
 import re
 import time
-import urllib.error
 import urllib.parse
-import urllib.request
-from concurrent.futures import ThreadPoolExecutor
 from datetime import date, timedelta
 from pathlib import Path
 
-from .http import USER_AGENT, get as _get, ssl_baglami
+from .http import get as _get
 from .kayit import belediyeler, mahalleler
 from .metin import kucuk
 
 log = logging.getLogger(__name__)
-TKGM = "https://cbsapi.tkgm.gov.tr/megsiswebapi.v3/api"
 NOMINATIM = "https://nominatim.openstreetmap.org/search"
 TOHUM = Path(__file__).resolve().parents[2] / "tohum" / "konum"
 ONBELLEK = Path("veri/konum")
 YENIDEN_DENE = timedelta(days=180)   # bulunamayanlar bu kadar sonra yeniden sorgulanır
 EN_COK_SINIR = 15                    # bundan çok mahalle anan kararda sınırlar çizilmez (ilçenin tümüne yakın)
-TKGM_HATA_SINIRI = 10                # TKGM art arda bu kadar reddederse o gece parsel sorgusu bırakılır
-EN_COK_MAHALLE = 15                  # ipucu yoksa bir parsel için denenecek en çok tapu mahallesi
 
 # "Kömürcü Sokak Parkı", "Şehit Ahmet Yılmaz Parkı'nın" (büyük harfle başlayan 1-4 sözcük + Parkı)
 _YER = re.compile(r"((?:[A-ZÇĞİÖŞÜ][\wçğıöşü.'’]*\s+){1,4}Park)[ıi](?:n[ae]|n[ıi]n|nda|ndaki)?(?![\wçğıöşü])")
@@ -55,7 +53,7 @@ _YER = re.compile(r"((?:[A-ZÇĞİÖŞÜ][\wçğıöşü.'’]*\s+){1,4}Park)[ı
 # ---------------------------------------------------------------- dosyalar
 
 def bos() -> dict:
-    return {"tkgm": {}, "parsel": {}, "mahalle": {}, "yer": {}}
+    return {"parsel": {}, "mahalle": {}, "yer": {}}
 
 
 def _oku(yol: Path) -> dict:
@@ -69,7 +67,6 @@ def yukle(kod: str, onbellek: Path = ONBELLEK, tohum: Path = TOHUM) -> dict:
     """Bir ilçenin konumları: depodaki hazır dosya + önbellek (geometrisi olan kayıt üstün)."""
     t, o = _oku(tohum / f"{kod}.json"), _oku(onbellek / f"{kod}.json")
     out = bos()
-    out["tkgm"] = o["tkgm"] or t["tkgm"]
     for tur in ("parsel", "mahalle", "yer"):
         out[tur] = dict(t[tur])
         for k, v in o[tur].items():
@@ -163,73 +160,6 @@ def parsel_mahalleleri(veri: dict, anahtarlar) -> list[str]:
     return sorted(out)
 
 
-# ---------------------------------------------------------------- TKGM
-
-def _json(url: str, tries: int = 3):
-    """TKGM yanıtı; 404 ("Parsel Bulunamadı") None döner, ağ hataları yeniden denenir."""
-    for i in range(tries):
-        try:
-            req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-            return json.loads(urllib.request.urlopen(req, timeout=40, context=ssl_baglami()).read())
-        except urllib.error.HTTPError as e:
-            if e.code == 404:
-                return None
-            if i == tries - 1:
-                raise
-        except (OSError, ValueError):
-            if i == tries - 1:
-                raise
-        time.sleep(2 * (i + 1))
-
-
-def tkgm_ilce(kod: str, veri: dict) -> dict:
-    """İlçenin TKGM kimliği ve tapu mahalleleri (önbellekte yoksa sorgulanır)."""
-    if veri["tkgm"].get("mahalleler"):
-        return veri["tkgm"]
-    b = belediyeler()[kod]
-    il = next(f for f in _json(f"{TKGM}/idariYapi/ilListe")["features"]
-              if kucuk(f["properties"]["text"]) == kucuk(b["il"]))
-    ilce = next(f for f in _json(f"{TKGM}/idariYapi/ilceListe/{il['properties']['id']}")["features"]
-                if kucuk(f["properties"]["text"]) == kucuk(b["ilce"]))
-    mah = _json(f"{TKGM}/idariYapi/mahalleListe/{ilce['properties']['id']}")["features"]
-    veri["tkgm"] = {"ilce": ilce["properties"]["id"],
-                    "mahalleler": {f["properties"]["text"]: f["properties"]["id"] for f in mah}}
-    return veri["tkgm"]
-
-
-def _sira(mahalleler: dict[str, int], ipucu: str, karar_mahalleleri: list[str]) -> tuple[list, int]:
-    """Denenecek tapu mahalleleri: ipucunda geçenler önce. Dönen ikinci değer: ipuçlu olanların sayısı."""
-    ip = kucuk(ipucu)
-    km = {kucuk(m) for m in karar_mahalleleri}
-    def ad(m):
-        return re.sub(r"\s+(?:mahallesi|mah\.?|köyü)$", "", kucuk(m)).strip()
-    once = [m for m in mahalleler if ad(m) and re.search(r"(?<![\wçğıöşü])" + re.escape(ad(m)) + r"(?![\wçğıöşü])", ip)]
-    once += [m for m in mahalleler if m not in once and ad(m) in km]
-    kalan = [m for m in mahalleler if m not in once]
-    return once + kalan, len(once)
-
-
-def parsel_sorgula(tkgm: dict, ada: str, parsel: str, ipucu: str = "", karar_mahalleleri=()) -> dict:
-    """Parseli tapu mahallelerinde arar. İpucundaki mahallede bulunursa hemen döner; ipucu
-    yoksa birden çok mahallede çıkan parsel belirsiz sayılır (yanlış yeri göstermemek için)."""
-    sira, ipuclu = _sira(tkgm["mahalleler"], ipucu, list(karar_mahalleleri))
-    bulunan = []
-    for n, m in enumerate(sira[:max(EN_COK_MAHALLE, ipuclu)]):
-        f = _json(f"{TKGM}/parsel/{tkgm['mahalleler'][m]}/{ada}/{parsel}")
-        if f and f.get("geometry"):
-            p = f.get("properties") or {}
-            k = {"m": p.get("mahalleAd") or m, "a": p.get("alan"), "n": p.get("nitelik"),
-                 "g": halkalar(f["geometry"])}
-            if n < ipuclu:
-                return k
-            bulunan.append(k)
-            if len(bulunan) > 1:
-                return {"yok": date.today().isoformat(), "belirsiz": [b["m"] for b in bulunan]}
-    if len(bulunan) == 1:
-        return bulunan[0]
-    return {"yok": date.today().isoformat()}
-
-
 # ---------------------------------------------------------------- OpenStreetMap
 
 _SON_NOMINATIM = [0.0]
@@ -295,7 +225,7 @@ def ihtiyaclar(kararlar, eslesme: dict[str, list[tuple[str, str]]]):
     """Havuzdaki kararlardan sorgulanacak yerler, yeni kararlar önce.
 
     `kararlar`: karar sözlükleri; `eslesme`: karar id → [(ilçe kodu, mahalle)].
-    Dönen: {ilçe kodu: {"parsel": {anahtar: (tarih, ipucu, mahalleler)}, "mahalle": {ad: tarih}, "yer": {ad: tarih}}}"""
+    Dönen: {ilçe kodu: {"mahalle": {ad: tarih}, "yer": {ad: tarih}}}"""
     from .parsel import parseller
     out: dict[str, dict] = {}
     for k in kararlar:
@@ -303,39 +233,33 @@ def ihtiyaclar(kararlar, eslesme: dict[str, list[tuple[str, str]]]):
         ps = parseller(k, [b for b, _ in es])
         t = k.get("tarih") or ""
         for p in ps:
-            d = out.setdefault(p.ilce, {"parsel": {}, "mahalle": {}, "yer": {}})
-            eski = d["parsel"].get(p.anahtar)
-            if not eski or t > eski[0]:
-                d["parsel"][p.anahtar] = (t, p.ipucu, [m for b, m in es if b == p.ilce])
             if not es and p.ilce == k["belediye"]:
                 # Mahalle anmayan (ya da tapu mahallesiyle anan) karar: mahallesi parselin konumundan
                 # bulunur (parsel_mahalleleri), bunun için ilçenin bütün mahalle sınırları gerekir
+                d = out.setdefault(p.ilce, {"mahalle": {}, "yer": {}})
                 for m in mahalleler(p.ilce):
                     d["mahalle"][m] = max(t, d["mahalle"].get(m, ""))
         if len(es) <= EN_COK_SINIR:   # parseli/yeri bulunamayan kararda da mahalle sınırları çizilir
             for b, m in es:
-                d = out.setdefault(b, {"parsel": {}, "mahalle": {}, "yer": {}})
+                d = out.setdefault(b, {"mahalle": {}, "yer": {}})
                 d["mahalle"][m] = max(t, d["mahalle"].get(m, ""))
         if ps:
             continue
         ilce = k["belediye"] if belediyeler().get(k["belediye"], {}).get("ilce") else (es[0][0] if es else None)
         if ilce and (yerler := yer_adlari(k)):
-            d = out.setdefault(ilce, {"parsel": {}, "mahalle": {}, "yer": {}})
+            d = out.setdefault(ilce, {"mahalle": {}, "yer": {}})
             for y in yerler:
                 d["yer"][y] = max(t, d["yer"].get(y, ""))
     return out
 
 
 def topla(ihtiyac: dict, sure: float | None = None, ilceler: list[str] | None = None,
-          es_zamanli: int = 3, onbellek: Path = ONBELLEK) -> dict[str, int]:
-    """Eksik konumları sorgular ve ilçe dosyalarına yazar. `sure` saniye dolunca durur.
-
-    Önce bütün ilçelerin yer ve mahalle sınırları (OSM), sonra parseller (TKGM): on binlerce parsel
-    süreyi tek başına bitirdiği için sınırlara hiç sıra gelmiyordu."""
+          onbellek: Path = ONBELLEK) -> dict[str, int]:
+    """Eksik yer ve mahalle sınırlarını sorgular, ilçe dosyalarına yazar. `sure` saniye dolunca durur."""
     bitis = time.monotonic() + sure if sure else None
     bel = belediyeler()
     sayac: dict[str, int] = {}
-    kodlar = [k for k in ilceler or sorted(ihtiyac, key=lambda k: -len(ihtiyac[k]["parsel"]))
+    kodlar = [k for k in ilceler or sorted(ihtiyac, key=lambda k: -len(ihtiyac[k]["mahalle"]))
               if k in ihtiyac and k in bel]
 
     def doldu():
@@ -354,48 +278,4 @@ def topla(ihtiyac: dict, sure: float | None = None, ilceler: list[str] | None = 
         if n:
             yaz(kod, veri, onbellek)
         sayac[kod] = n
-
-    ret = 0   # art arda başarısız TKGM sorgusu
-    for kod in kodlar:
-        if doldu() or ret >= TKGM_HATA_SINIRI:
-            break
-        if not ihtiyac[kod]["parsel"]:
-            continue
-        veri, hazir = _oku(onbellek / f"{kod}.json"), yukle(kod, onbellek)
-        try:
-            tkgm = tkgm_ilce(kod, veri)
-        except Exception as e:
-            log.warning("%s: TKGM ilçe bilgisi alınamadı: %s", kod, e)
-            ret += 1
-            continue
-        isler = sorted(((a, v) for a, v in ihtiyac[kod]["parsel"].items() if _eskimis(hazir["parsel"].get(a))),
-                       key=lambda x: x[1][0], reverse=True)
-
-        def bir(is_):
-            nonlocal ret
-            a, (_, ipucu, mah) = is_
-            if doldu() or ret >= TKGM_HATA_SINIRI:
-                return a, None
-            ada, parsel = a.split("/")
-            try:
-                r = parsel_sorgula(tkgm, ada, parsel, ipucu, mah)
-                ret = 0
-                return a, r
-            except Exception as e:
-                ret += 1
-                log.warning("%s %s: %s", kod, a, e)
-                return a, None
-
-        n = 0
-        with ThreadPoolExecutor(es_zamanli) as ex:
-            for a, sonuc in ex.map(bir, isler):
-                if sonuc is not None:
-                    veri["parsel"][a] = sonuc
-                    n += 1
-                    if n % 50 == 0:
-                        yaz(kod, veri, onbellek)
-        yaz(kod, veri, onbellek)
-        sayac[kod] = sayac.get(kod, 0) + n
-    if ret >= TKGM_HATA_SINIRI:
-        log.warning("TKGM art arda %d sorguyu reddetti; parseller sonraki geceye kaldı", ret)
     return sayac

@@ -39,8 +39,8 @@ jobs:
       - run: python -m demokrasitakibi ice-aktar
       - name: Topla
         run: timeout 300m python -m demokrasitakibi topla --hepsi --kaynak-suresi 20 || [ $? -eq 124 ]
-      # Kararlardaki ada/parsel (TKGM), park ve mahalle sınırları (OpenStreetMap): her gece en çok 15
-      # dakika, yeni kararlar önce. Sonuçlar veri/konum/ altında havuzla birlikte önbelleğe kaydedilir.
+      # Kararlardaki park ve mahalle sınırları (OpenStreetMap): her gece en çok 15 dakika, yeni
+      # kararlar önce. Sonuçlar veri/konum/ altında havuzla birlikte önbelleğe kaydedilir.
       - name: Konumlar
         run: timeout 20m python -m demokrasitakibi konum --sure 15 || true
       - run: python -m demokrasitakibi ozet
