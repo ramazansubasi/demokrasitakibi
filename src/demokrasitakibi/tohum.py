@@ -57,6 +57,13 @@ için kayıt yok. Belediyenin listesindeki tarih (büyük olasılıkla saat dili
 kayıtlardan 2.139'unun tarihi karar metnindeki oturum tarihine (yoksa "Karar Tarihi" alanına) göre düzeltildi.
 Belgesi boş 27 kararın tarihi doğrulanamadığı için listedeki gibi duruyor.
 
+23.12.2026, kaynağın başka kararın metnini koyduğu kararlar: İBB'nin sitesinde (2010-2022) bazı kararların altında
+çoğunlukla bir önceki kararın metni duruyor (başlık doğru, metin yanlış); Çatalca (2014-2016), Büyükçekmece ve
+Fatih'te de aynı belge birkaç karara bağlanmış. İçeriği başka bir kararda anlatılan 7 İBB kararının metnine o anlatım,
+ötekilere yalnızca konusu ve metnin yayımlanmadığı yazıldı. Çatalca'da karar no yanlış belgeden okunduğundan silindi.
+İki kayıtta (İBB 2016/1638, Çatalca 2015/48) yanlış olan başlıktı. İBB 2013/1409'un altındaki Gaziosmanpaşa metni
+ayrı kayıt oldu (`18442-metin`; karar no bilinmiyor).
+
 Bir kayıtta `"duzeltme": true` varsa ve havuzdaki metin/karar no farklıysa,
 havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için).
 `"tarih_duzeltme": true` olan kayıtta yalnızca tarih ve başlık havuza yazılır; metin ve Halk Özeti'ne dokunulmaz.

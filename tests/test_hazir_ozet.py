@@ -50,3 +50,26 @@ def test_ice_aktar_hazir_ozetleri_de_yazar(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     assert cli.main(["--veritabani", str(tmp_path / "k.sqlite"), "ice-aktar"]) == 0
     assert Depo(tmp_path / "k.sqlite").getir(kid).halk_ozeti == IYI
+
+
+def test_yanlis_metinli_kararlar_duzelir_ve_ozetleri_kabul_edilir(tmp_path):
+    """Kaynağın başka kararın metnini koyduğu kararlar (23.12.2026): düzeltme tohumu yanlış metnin yerine geçer,
+    yeni özet denetimden geçer, eski özet dosyalarında aynı karar kalmaz."""
+    from pathlib import Path
+
+    from demokrasitakibi.tohum import _oku, ice_aktar
+
+    tohum = Path(__file__).parents[1] / "tohum"
+    for yol in sorted((tohum / "halk-ozeti").glob("*-2026-12-23-yanlis-metin.json")):
+        kod = yol.name.split("-2026-")[0]
+        depo = Depo(tmp_path / f"{kod}.sqlite")
+        idler = {r["id"] for r in json.loads(yol.read_text("utf-8"))["kararlar"]}
+        for r in _oku(tohum / f"{kod}.json.gz"):
+            if r.get("duzeltme"):
+                depo.kaydet(Karar(belediye=kod, kaynak_id=str(r["kaynak_id"]), metin="başka kararın metni"))
+        ice_aktar(depo, tohum / f"{kod}.json.gz")
+        assert ozet_dosyasi_uygula(depo, yol) == {"yeni": len(idler), "ayni": 0, "karar_yok": 0, "reddedildi": 0}
+        assert all(depo.getir(i).metin != "başka kararın metni" for i in idler)
+        for eski in (tohum / "halk-ozeti").glob("*.json"):
+            if eski != yol:
+                assert not idler & {r["id"] for r in json.loads(eski.read_text("utf-8"))["kararlar"]}, eski.name
