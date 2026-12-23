@@ -692,7 +692,8 @@ async function geo(k){
   const z=k.konum||{},out={tur:z.p?'p':z.y?'y':'m',halka:[],nokta:null,parsel:[],ad:''};
   if(z.p){for(const x of z.p){const [s,a]=ayir(x),d=await konumAl(s),e=(d.p||{})[a];if(!e)continue;
       if(e.g){out.halka.push(...e.g);out.parsel.push([a,e])}}}
-  else{const [s,a]=ayir(z.y||z.m),d=await konumAl(s),e=((z.y?d.y:d.m)||{})[a];out.ad=a;if(e){out.halka=e.g||[];out.nokta=e.c||null}}
+  else if(z.y){const [s,a]=ayir(z.y),e=((await konumAl(s)).y||{})[a];out.ad=a;if(e){out.halka=e.g||[];out.nokta=e.c||null}}
+  else{const ms=[].concat(z.m||[]).map(ayir);out.ad=ms.map(x=>x[1]).join(', ');for(const [s,a] of ms){const e=((await konumAl(s)).m||{})[a];if(e)out.halka.push(...(e.g||[]))}}
   return out;
 }
 const merkez=g=>{if(g.nokta)return [g.nokta[1],g.nokta[0]];let x=0,y=0,n=0;g.halka.forEach(h=>h.slice(0,-1).forEach(([a,b])=>{x+=a;y+=b;n++}));return n?[y/n,x/n]:null};
@@ -752,7 +753,7 @@ function ekBilgi(kart,k,g){
   if(dl){let r=[];
     if(g.tur==='p'){r=g.parsel.length===1?[['Ada/parsel',g.parsel[0][0]],['Tapu mahallesi',g.parsel[0][1].m],['Yüzölçümü',fmtA(g.parsel[0][1].a)],['Nitelik',g.parsel[0][1].n]]
       :g.parsel.slice(0,4).map(([a,e])=>[a,[e.m,fmtA(e.a),e.n].filter(Boolean).join(' · ')]).concat(g.parsel.length>4?[['',`+${g.parsel.length-4} parsel`]]:[])}
-    else if(g.ad)r=[[g.tur==='y'?'Konum':'Mahalle',g.ad]];
+    else if(g.ad)r=[[g.tur==='y'?'Konum':[].concat(k.konum.m).length>1?'Mahalleler':'Mahalle',g.ad]];
     dl.innerHTML=r.filter(x=>x[1]).map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join('')}
 }
 const GOZ='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){GOZ.unobserve(e.target);kartHarita(e.target)}}),{rootMargin:'300px'}):null;

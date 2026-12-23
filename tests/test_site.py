@@ -172,7 +172,7 @@ def test_konum_ve_diger_kararlar(tmp_path):
     assert list(k["y"]) == ["Kömürcü Sokak Parkı"] and list(k["m"]) == ["Aydınlı"]
     ks = {r["konu"][:12]: r for r in json.loads((tmp_path / "site/veri/kapsam/tuzla/2024.json").read_text("utf-8"))}
     assert ks["Kömürcü Soka"]["konum"] == {"y": "tuzla:Kömürcü Sokak Parkı"}
-    assert ks["49 isimsiz y"]["konum"] == {"m": "tuzla:Aydınlı"}
+    assert ks["49 isimsiz y"]["konum"] == {"m": ["tuzla:Aydınlı"]}
     assert "konum" not in ks["9999 ada 5 p"]
     ibb = json.loads((tmp_path / "site/veri/kapsam/istanbul/2026.json").read_text("utf-8"))
     r = next(r for r in ibb if r["belediye"] == "istanbul-ibb")
@@ -257,3 +257,21 @@ def test_konum_ihtiyaci_eslesmeyen_parselli_karar_ilcenin_mahalleleri():
     k = {"id": "x", "belediye": "istanbul-tuzla", "tarih": "2026-11-05", "konu": "Merkez Mahallesi 9308 ada 1 parsel"}
     ih = konum.ihtiyaclar([k], {})["istanbul-tuzla"]
     assert "9308/1" in ih["parsel"] and set(ih["mahalle"]) == set(mahalleler("istanbul-tuzla"))
+
+
+def test_cok_mahalleli_karar_butun_sinirlari_gosterir(tmp_path):
+    from demokrasitakibi import konum
+    db = tmp_path / "k.sqlite"
+    depo = Depo(db)
+    for kid, ms, konu in (("a", ["Ağaçlı", "Odayeri"], "Kırsal yerleşik alan"), ("b", ["Ağaçlı", "Akpınar"], "Yol çalışması"),
+                          ("c", ["Odayeri"], "Odayeri Mahallesi 5 ada 1 parsel satışı")):
+        depo.kaydet(Karar(belediye="istanbul-eyupsultan", kaynak_id=kid, tarih="2026-12-17", konu=konu, mahalleler=ms))
+    depo.db.close()
+    kare = {"g": [[[28.8, 41.2], [28.9, 41.2], [28.9, 41.3], [28.8, 41.2]]]}
+    kon = tmp_path / "konum"
+    konum.yaz("istanbul-eyupsultan", {**konum.bos(), "mahalle": {"Ağaçlı": kare, "Odayeri": kare, "Akpınar": {"yok": "2026-12-23"}}}, kon)
+    disa_aktar(db, tmp_path / "site", konum_onbellegi=tmp_path / "bos", konum_tohumu=kon)
+    ks = {r["konu"]: r for r in json.loads((tmp_path / "site/veri/kapsam/eyupsultan/2026.json").read_text("utf-8"))}
+    assert ks["Kırsal yerleşik alan"]["konum"] == {"m": ["eyupsultan:Ağaçlı", "eyupsultan:Odayeri"]}
+    assert "konum" not in ks["Yol çalışması"]          # sınırlardan biri bilinmiyor: eksik harita gösterilmez
+    assert ks["Odayeri Mahallesi 5 ada 1 parsel satışı"]["konum"] == {"m": ["eyupsultan:Odayeri"]}  # parsel bulunamadı

@@ -66,6 +66,7 @@ def parseller(k: dict, mahalle_ilceleri: list[str] | None = None, il: str = "İs
     `mahalle_ilceleri`: kararın eşleştiği mahallelerin ilçe kodları (İBB kararları için yedek)."""
     metin = " ".join(x for x in (k.get("baslik"), k.get("konu"), k.get("metin")) if x)
     L = re.sub(r"\s+", " ", kucuk(metin))
+    L = re.sub(r"(?<!\w)l(?=\d{1,4}(?!\w))", "1", L)   # taranmış metinde 1 yerine l: "l39 ada" → 139 ada
     if "ada" not in L or "parsel" not in L:
         return []
     ilce_bel = k.get("belediye") if k.get("belediye") in _ilceler(il) else None

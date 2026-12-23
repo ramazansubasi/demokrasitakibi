@@ -280,20 +280,24 @@ def _gundem_yaz(cikti: Path, kod: str, b: dict, klasor: Path, hepsi) -> tuple[di
 
 
 def _konum_yaz(cikti: Path, hepsi: dict[str, dict], yerler: dict[str, tuple], ilceler: dict,
-               onbellek: Path, tohum: Path) -> None:
+               onbellek: Path, tohum: Path, sinir: dict[str, list[tuple[str, str]]]) -> None:
     """veri/konum/<ilçe>.json dosyalarını yazar ve kararlara `konum` alanını ekler.
 
-    `yerler`: karar id → ("p", [(ilçe kodu, "ada/parsel"), ...]) | ("y", ilçe kodu, [yer adları])
-    | ("m", ilçe kodu, mahalle). Yalnız geometrisi bilinen yerler yayımlanır."""
+    `yerler`: karar id → ("p", [(ilçe kodu, "ada/parsel"), ...]) | ("y", ilçe kodu, [yer adları]).
+    `sinir`: karar id → [(ilçe kodu, mahalle), ...]; parseli ya da yeri bulunamayan kararda bu
+    mahallelerin sınırları çizilir. Yalnız geometrisi bilinen yerler yayımlanır."""
     parsel_kararlari: dict[tuple[str, str], list[str]] = defaultdict(list)
     for kid, y in yerler.items():
         if y[0] == "p":
             for ilce, a in y[1]:
                 parsel_kararlari[(ilce, a)].append(kid)
     kodlar = {i for y in yerler.values() for i in ([i for i, _ in y[1]] if y[0] == "p" else [y[1]])}
+    kodlar |= {i for ms in sinir.values() for i, _ in ms}
+    mahalle_g: dict[str, dict] = {}
     dosyalar: dict[str, dict] = {}
     for kod in sorted(kodlar & set(ilceler)):
         kn = _konum.yukle(kod, onbellek, tohum)
+        mahalle_g[kod] = kn["mahalle"]
         out = dosyalar[kod] = {"p": {}, "y": {}, "m": {}}
         sl = slug(ilceler[kod]["ilce"])
         for (ilce, a), ids in parsel_kararlari.items():
@@ -305,13 +309,22 @@ def _konum_yaz(cikti: Path, hepsi: dict[str, dict], yerler: dict[str, tuple], il
         for kid, y in yerler.items():
             if y[0] == "p" or y[1] != kod:
                 continue
-            tur, kaynak, adlar = ("y", kn["yer"], y[2]) if y[0] == "y" else ("m", kn["mahalle"], [y[2]])
-            for n in adlar:
-                v = kaynak.get(n) or {}
+            for n in y[2]:
+                v = kn["yer"].get(n) or {}
                 if "g" in v or "c" in v:
-                    out[tur][n] = {k: v[k] for k in ("g", "c") if k in v}
-                    hepsi[kid]["konum"] = {tur: f"{sl}:{n}"}
+                    out["y"][n] = {k: v[k] for k in ("g", "c") if k in v}
+                    hepsi[kid]["konum"] = {"y": f"{sl}:{n}"}
                     break
+    for kid, ms in sinir.items():
+        if "konum" in hepsi[kid]:
+            continue
+        cizilen = [(b, m) for b, m in ms if (mahalle_g.get(b, {}).get(m) or {}).get("g")]
+        if len(cizilen) < len(ms):
+            continue  # eksik sınırla çizilen harita kararın kapsamını yanlış gösterir
+        for b, m in cizilen:
+            dosyalar[b]["m"][m] = {"g": mahalle_g[b][m]["g"]}
+        if cizilen:
+            hepsi[kid]["konum"] = {"m": [f"{slug(ilceler[b]['ilce'])}:{m}" for b, m in cizilen]}
     for kod, out in dosyalar.items():
         if out["p"] or out["y"] or out["m"]:
             _yaz(cikti / "konum" / f"{slug(ilceler[kod]['ilce'])}.json", out)
@@ -335,6 +348,7 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
     ilceler = {k: b for k, b in kayit.items() if b.get("ilce")}
     fotolar = uye_fotolari()
     yerler: dict[str, tuple] = {}
+    sinir: dict[str, list[tuple[str, str]]] = {}
     atif: dict[str, list] = {}
 
     gruplar: dict[tuple[str, str], list[dict]] = defaultdict(list)
@@ -377,15 +391,15 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
                 ilce = k["belediye"] if k["belediye"] in ilceler else (es[0][0] if es else None)
                 if ilce and (yer := _konum.yer_adlari(k)):
                     yerler[r["id"]] = ("y", ilce, yer)
-                elif es and len(es) == 1:
-                    yerler[r["id"]] = ("m", *es[0])
             if uy := secilen_uyeler(k, (fotolar.get(k["belediye"]) or {}).get("uyeler")):
                 r["uyeler"] = uy
+            elif es and len(es) <= _konum.EN_COK_SINIR:
+                sinir[r["id"]] = es
         toplam = len(hepsi)
         db.close()
     else:
         toplam = 0
-    _konum_yaz(cikti, hepsi, yerler, ilceler, Path(konum_onbellegi), Path(konum_tohumu))
+    _konum_yaz(cikti, hepsi, yerler, ilceler, Path(konum_onbellegi), Path(konum_tohumu), sinir)
     _ilgili_ekle(hepsi, yerler, atif)
     konular_tum = Counter(r["kategori"] for r in hepsi.values())
 

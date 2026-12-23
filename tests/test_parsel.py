@@ -72,3 +72,37 @@ def test_yukle_tohum_ve_onbellegi_birlestirir(tmp_path):
     v = konum.yukle("istanbul-tuzla", o, t)
     assert v["parsel"]["1/1"] == {"g": [[[1, 2]]]} and v["parsel"]["2/2"] == {"g": [[[3, 4]]]}
     assert json.loads((o / "istanbul-tuzla.json").read_text("utf-8"))["parsel"]["1/1"]["yok"] == "2026-12-01"
+
+
+def test_topla_once_sinirlar_tkgm_reddedince_birakir(tmp_path, monkeypatch):
+    sira = []
+    monkeypatch.setattr(konum, "_nominatim", lambda q: sira.append(q) or [])
+    monkeypatch.setattr(konum, "tkgm_ilce", lambda kod, veri: {"mahalleler": {"X": 1}})
+
+    def red(*a, **k):
+        sira.append("tkgm")
+        raise OSError("403")
+    monkeypatch.setattr(konum, "_json", red)
+    ihtiyac = {"istanbul-fatih": {"parsel": {f"{i}/1": ("2026", "", []) for i in range(200)}, "mahalle": {}, "yer": {}},
+               "istanbul-eyupsultan": {"parsel": {"1/1": ("2026", "", [])}, "mahalle": {"Deneme": "2026"}, "yer": {}}}
+    s = konum.topla(ihtiyac, onbellek=tmp_path)
+    assert sira[0].startswith("Deneme Mahallesi") and s == {"istanbul-fatih": 0, "istanbul-eyupsultan": 1}
+    assert konum.TKGM_HATA_SINIRI <= sira.count("tkgm") <= konum.TKGM_HATA_SINIRI + 3
+
+
+def test_ag_hatasi_bulunamadi_sayilmaz(tmp_path, monkeypatch):
+    monkeypatch.setattr(konum, "_nominatim", lambda q: None)
+    konum.topla({"istanbul-eyupsultan": {"parsel": {}, "mahalle": {"Deneme": "2026"}, "yer": {}}}, onbellek=tmp_path)
+    assert konum.yukle("istanbul-eyupsultan", tmp_path, tmp_path)["mahalle"] == {}
+
+
+def test_taranmis_metinde_bir_yerine_l():
+    k = {"belediye": "istanbul-bakirkoy", "metin": "938 ada, 30 parsel, l39 ada, 72 ve 102 parseller"}
+    assert [p.anahtar for p in parseller(k)] == ["938/30", "139/72", "139/102"]
+
+
+def test_kagithane_sapkali_yazim(monkeypatch):
+    r = {"category": "boundary", "display_name": "Çağlayan Mahallesi, Kâğıthane, İstanbul",
+         "geojson": {"type": "Polygon", "coordinates": [[[28.9, 41], [29, 41], [29, 41.1], [28.9, 41]]]}}
+    monkeypatch.setattr(konum, "_nominatim", lambda q: [r])
+    assert konum.mahalle_sorgula("Çağlayan", "Kağıthane", "İstanbul")["g"]
