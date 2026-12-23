@@ -19,7 +19,7 @@ Dosya biçimi:
 `g` bir ya da daha çok halkadan (dış sınır) oluşur; koordinatlar 6 haneye yuvarlanır,
 mahalle sınırları sadeleştirilir. Sitede yalnız kararı olan yerler yayımlanır.
 
-Geometri sırası (site.py konum_sec): parsel → yer adı → mahalle sınırı.
+Geometri sırası (site.py _konum_yaz): parsel → yer adı → mahalle sınırları (en çok EN_COK_SINIR mahalle).
 """
 from __future__ import annotations
 
@@ -44,6 +44,8 @@ NOMINATIM = "https://nominatim.openstreetmap.org/search"
 TOHUM = Path(__file__).resolve().parents[2] / "tohum" / "konum"
 ONBELLEK = Path("veri/konum")
 YENIDEN_DENE = timedelta(days=180)   # bulunamayanlar bu kadar sonra yeniden sorgulanır
+EN_COK_SINIR = 15                    # bundan çok mahalle anan kararda sınırlar çizilmez (ilçenin tümüne yakın)
+TKGM_HATA_SINIRI = 10                # TKGM art arda bu kadar reddederse o gece parsel sorgusu bırakılır
 EN_COK_MAHALLE = 15                  # ipucu yoksa bir parsel için denenecek en çok tapu mahallesi
 
 # "Kömürcü Sokak Parkı", "Şehit Ahmet Yılmaz Parkı'nın" (büyük harfle başlayan 1-4 sözcük + Parkı)
@@ -233,7 +235,8 @@ def parsel_sorgula(tkgm: dict, ada: str, parsel: str, ipucu: str = "", karar_mah
 _SON_NOMINATIM = [0.0]
 
 
-def _nominatim(q: str) -> list:
+def _nominatim(q: str) -> list | None:
+    """Arama sonuçları; ağ hatasında None (bulunamadı sayılmaz)."""
     bekle = 1.1 - (time.monotonic() - _SON_NOMINATIM[0])   # kullanım koşulu: saniyede en çok 1 istek
     if bekle > 0:
         time.sleep(bekle)
@@ -245,11 +248,13 @@ def _nominatim(q: str) -> list:
         return json.loads(_get(url, tries=2, timeout=40, wait=5))
     except Exception as e:
         log.warning("nominatim %s: %s", q, e)
-        return []
+        return None
 
 
-def mahalle_sorgula(mahalle: str, ilce: str, il: str) -> dict:
-    for r in _nominatim(f"{mahalle} Mahallesi, {ilce}, {il}"):
+def mahalle_sorgula(mahalle: str, ilce: str, il: str) -> dict | None:
+    if (sonuc := _nominatim(f"{mahalle} Mahallesi, {ilce}, {il}")) is None:
+        return None
+    for r in sonuc:
         if r.get("category") in ("boundary", "place") and kucuk(ilce) in kucuk(r.get("display_name", "")):
             g = halkalar(r.get("geojson") or {}, tol=0.00008)
             if g:
@@ -257,8 +262,10 @@ def mahalle_sorgula(mahalle: str, ilce: str, il: str) -> dict:
     return {"yok": date.today().isoformat()}
 
 
-def yer_sorgula(ad: str, ilce: str, il: str) -> dict:
-    for r in _nominatim(f"{ad}, {ilce}, {il}"):
+def yer_sorgula(ad: str, ilce: str, il: str) -> dict | None:
+    if (sonuc := _nominatim(f"{ad}, {ilce}, {il}")) is None:
+        return None
+    for r in sonuc:
         if r.get("category") in ("leisure", "landuse", "amenity") and kucuk(ilce) in kucuk(r.get("display_name", "")):
             g = halkalar(r.get("geojson") or {}, tol=0.00001)
             return {"g": g, "c": [round(float(r["lon"]), 6), round(float(r["lat"]), 6)]} if g else \
@@ -300,6 +307,10 @@ def ihtiyaclar(kararlar, eslesme: dict[str, list[tuple[str, str]]]):
                 # bulunur (parsel_mahalleleri), bunun için ilçenin bütün mahalle sınırları gerekir
                 for m in mahalleler(p.ilce):
                     d["mahalle"][m] = max(t, d["mahalle"].get(m, ""))
+        if len(es) <= EN_COK_SINIR:   # parseli/yeri bulunamayan kararda da mahalle sınırları çizilir
+            for b, m in es:
+                d = out.setdefault(b, {"parsel": {}, "mahalle": {}, "yer": {}})
+                d["mahalle"][m] = max(t, d["mahalle"].get(m, ""))
         if ps:
             continue
         ilce = k["belediye"] if belediyeler().get(k["belediye"], {}).get("ilce") else (es[0][0] if es else None)
@@ -307,63 +318,79 @@ def ihtiyaclar(kararlar, eslesme: dict[str, list[tuple[str, str]]]):
             d = out.setdefault(ilce, {"parsel": {}, "mahalle": {}, "yer": {}})
             for y in yerler:
                 d["yer"][y] = max(t, d["yer"].get(y, ""))
-        if len(es) == 1:
-            b, m = es[0]
-            d = out.setdefault(b, {"parsel": {}, "mahalle": {}, "yer": {}})
-            d["mahalle"][m] = max(t, d["mahalle"].get(m, ""))
     return out
 
 
 def topla(ihtiyac: dict, sure: float | None = None, ilceler: list[str] | None = None,
           es_zamanli: int = 3, onbellek: Path = ONBELLEK) -> dict[str, int]:
-    """Eksik konumları sorgular ve ilçe dosyalarına yazar. `sure` saniye dolunca durur."""
+    """Eksik konumları sorgular ve ilçe dosyalarına yazar. `sure` saniye dolunca durur.
+
+    Önce bütün ilçelerin yer ve mahalle sınırları (OSM), sonra parseller (TKGM): on binlerce parsel
+    süreyi tek başına bitirdiği için sınırlara hiç sıra gelmiyordu."""
     bitis = time.monotonic() + sure if sure else None
     bel = belediyeler()
     sayac: dict[str, int] = {}
-    kodlar = ilceler or sorted(ihtiyac, key=lambda k: -len(ihtiyac[k]["parsel"]))
+    kodlar = [k for k in ilceler or sorted(ihtiyac, key=lambda k: -len(ihtiyac[k]["parsel"]))
+              if k in ihtiyac and k in bel]
+
+    def doldu():
+        return bitis is not None and time.monotonic() > bitis
+
     for kod in kodlar:
-        if kod not in ihtiyac or kod not in bel:
-            continue
-        veri = _oku(onbellek / f"{kod}.json")
-        hazir = yukle(kod, onbellek)
-        il, ilce = bel[kod]["il"], bel[kod]["ilce"]
+        veri, hazir = _oku(onbellek / f"{kod}.json"), yukle(kod, onbellek)
         n = 0
+        for tur, fn in (("mahalle", mahalle_sorgula), ("yer", yer_sorgula)):
+            for ad, _ in sorted(ihtiyac[kod][tur].items(), key=lambda x: x[1], reverse=True):
+                if doldu():
+                    break
+                if _eskimis(hazir[tur].get(ad)) and (r := fn(ad, bel[kod]["ilce"], bel[kod]["il"])) is not None:
+                    veri[tur][ad] = r
+                    n += 1
+        if n:
+            yaz(kod, veri, onbellek)
+        sayac[kod] = n
+
+    ret = 0   # art arda başarısız TKGM sorgusu
+    for kod in kodlar:
+        if doldu() or ret >= TKGM_HATA_SINIRI:
+            break
+        if not ihtiyac[kod]["parsel"]:
+            continue
+        veri, hazir = _oku(onbellek / f"{kod}.json"), yukle(kod, onbellek)
         try:
-            tkgm = tkgm_ilce(kod, veri) if ihtiyac[kod]["parsel"] else None
+            tkgm = tkgm_ilce(kod, veri)
         except Exception as e:
             log.warning("%s: TKGM ilçe bilgisi alınamadı: %s", kod, e)
-            tkgm = None
-        if tkgm:
-            isler = sorted(((a, v) for a, v in ihtiyac[kod]["parsel"].items() if _eskimis(hazir["parsel"].get(a))),
-                           key=lambda x: x[1][0], reverse=True)
+            ret += 1
+            continue
+        isler = sorted(((a, v) for a, v in ihtiyac[kod]["parsel"].items() if _eskimis(hazir["parsel"].get(a))),
+                       key=lambda x: x[1][0], reverse=True)
 
-            def bir(is_):
-                a, (_, ipucu, mah) = is_
-                if bitis and time.monotonic() > bitis:
-                    return a, None
-                ada, parsel = a.split("/")
-                try:
-                    return a, parsel_sorgula(tkgm, ada, parsel, ipucu, mah)
-                except Exception as e:
-                    log.warning("%s %s: %s", kod, a, e)
-                    return a, None
+        def bir(is_):
+            nonlocal ret
+            a, (_, ipucu, mah) = is_
+            if doldu() or ret >= TKGM_HATA_SINIRI:
+                return a, None
+            ada, parsel = a.split("/")
+            try:
+                r = parsel_sorgula(tkgm, ada, parsel, ipucu, mah)
+                ret = 0
+                return a, r
+            except Exception as e:
+                ret += 1
+                log.warning("%s %s: %s", kod, a, e)
+                return a, None
 
-            with ThreadPoolExecutor(es_zamanli) as ex:
-                for i, (a, sonuc) in enumerate(ex.map(bir, isler)):
-                    if sonuc is not None:
-                        veri["parsel"][a] = sonuc
-                        n += 1
-                        if n % 50 == 0:
-                            yaz(kod, veri, onbellek)
-        for tur, fn in (("yer", yer_sorgula), ("mahalle", mahalle_sorgula)):
-            for ad, _ in sorted(ihtiyac[kod][tur].items(), key=lambda x: x[1], reverse=True):
-                if bitis and time.monotonic() > bitis:
-                    break
-                if _eskimis(hazir[tur].get(ad)):
-                    veri[tur][ad] = fn(ad, ilce, il)
+        n = 0
+        with ThreadPoolExecutor(es_zamanli) as ex:
+            for a, sonuc in ex.map(bir, isler):
+                if sonuc is not None:
+                    veri["parsel"][a] = sonuc
                     n += 1
+                    if n % 50 == 0:
+                        yaz(kod, veri, onbellek)
         yaz(kod, veri, onbellek)
-        sayac[kod] = n
-        if bitis and time.monotonic() > bitis:
-            break
+        sayac[kod] = sayac.get(kod, 0) + n
+    if ret >= TKGM_HATA_SINIRI:
+        log.warning("TKGM art arda %d sorguyu reddetti; parseller sonraki geceye kaldı", ret)
     return sayac
