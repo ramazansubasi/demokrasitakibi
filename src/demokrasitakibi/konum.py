@@ -12,6 +12,7 @@ Sonuçlar ilçe başına küçük JSON dosyalarında birikir:
 
     tohum/konum/<ilçe kodu>.json   depoda duran hazır konumlar (ör. Tuzla)
     tohum/konum/ilceler.json       ilçe sınırları: {"istanbul-fatih": {"g": [...]}} (`konum --ilce-sinirlari`)
+    tohum/konum/tkgm-mahalle.json  tapu mahallesi → TKGM Parsel Sorgu numarası (yalnız sayfa bağlantısı için)
     veri/konum/<ilçe kodu>.json    toplama iş akışının önbelleği (havuzla birlikte saklanır)
 
 Dosya biçimi:
@@ -46,11 +47,14 @@ NOMINATIM = "https://nominatim.openstreetmap.org/search"
 TOHUM = Path(__file__).resolve().parents[2] / "tohum" / "konum"
 ONBELLEK = Path("veri/konum")
 ILCE_DOSYASI = "ilceler.json"
+TKGM_DOSYASI = "tkgm-mahalle.json"
 YENIDEN_DENE = timedelta(days=180)   # bulunamayanlar bu kadar sonra yeniden sorgulanır
 EN_COK_SINIR = 15                    # bundan çok mahalle anan kararda sınırlar çizilmez (ilçenin tümüne yakın)
 
 # "Kömürcü Sokak Parkı", "Şehit Ahmet Yılmaz Parkı'nın" (büyük harfle başlayan 1-4 sözcük + Parkı)
 _YER = re.compile(r"((?:[A-ZÇĞİÖŞÜ][\wçğıöşü.'’]*\s+){1,4}Park)[ıi](?:n[ae]|n[ıi]n|nda|ndaki)?(?![\wçğıöşü])")
+
+_MAHALLE_ONCE = re.compile(r"((?:[\wçğıöşüâîû.()'’-]+\s+){1,3})(?:mahalle\w*|mah\.?|mh\.?|köy\w*)(?!\w)")
 
 
 # ---------------------------------------------------------------- dosyalar
@@ -75,8 +79,6 @@ def yukle(kod: str, onbellek: Path = ONBELLEK, tohum: Path = TOHUM) -> dict:
         for k, v in o[tur].items():
             if "g" in v or k not in out[tur]:
                 out[tur][k] = v
-    if no := (t.get("tkgm") or {}).get("mahalleler"):
-        out["tkgm"] = no   # tapu mahallesi → TKGM Parsel Sorgu numarası (sayfa bağlantısı için)
     return out
 
 
@@ -84,6 +86,32 @@ def yaz(kod: str, veri: dict, dizin: Path = ONBELLEK) -> None:
     dizin.mkdir(parents=True, exist_ok=True)
     (dizin / f"{kod}.json").write_text(
         json.dumps(veri, ensure_ascii=False, separators=(",", ":"), sort_keys=True), "utf-8")
+
+
+def _bitisik(s: str) -> str:
+    return re.sub(r"[^a-zçğıöşü0-9]", "", kucuk(s).translate(str.maketrans("âîû", "aiu")))
+
+
+def tkgm_mahalleleri(tohum: Path = TOHUM) -> dict[str, dict[str, int]]:
+    """İlçe kodu → {sadeleştirilmiş tapu mahallesi adı: TKGM Parsel Sorgu numarası}."""
+    try:
+        d = json.loads((tohum / TKGM_DOSYASI).read_text("utf-8"))["ilceler"]
+    except (OSError, ValueError, KeyError):
+        return {}
+    return {ilce: {_bitisik(ad): no for ad, no in m.items()} for ilce, m in d.items()}
+
+
+def tkgm_no(p, numaralar: dict[str, int], tapu: str | None = None) -> int:
+    """Parselin tapu mahallesinin TKGM numarası; güvenle bulunamıyorsa 0.
+
+    Sıra: parselin bilinen tapu mahallesi (`tapu`) → künyenin hemen önünde yazan mahalle. Kararın
+    eşleştiği mahalleden tahmin yapılmaz: 2.461 parselde sınandı, 296'sı yanlış çıktı (Kartal'da üçte biri)."""
+    if tapu:
+        return numaralar.get(_bitisik(tapu), 0)
+    for m in reversed(list(_MAHALLE_ONCE.finditer(p.ipucu))):
+        w = m.group(1).split()
+        return next((no for n in range(len(w)) if (no := numaralar.get(_bitisik(" ".join(w[n:]))))), 0)
+    return 0
 
 
 def ilce_sinirlari(tohum: Path = TOHUM) -> dict[str, dict]:

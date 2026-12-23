@@ -80,3 +80,15 @@ def test_kagithane_sapkali_yazim(monkeypatch):
          "geojson": {"type": "Polygon", "coordinates": [[[28.9, 41], [29, 41], [29, 41.1], [28.9, 41]]]}}
     monkeypatch.setattr(konum, "_nominatim", lambda q: [r])
     assert konum.mahalle_sorgula("Çağlayan", "Kağıthane", "İstanbul")["g"]
+
+
+def test_tkgm_mahalle_numarasi():
+    from demokrasitakibi import konum
+    from demokrasitakibi.parsel import Parsel
+    no = konum.tkgm_mahalleleri()["istanbul-kartal"]
+    p = lambda ipucu: Parsel("istanbul-kartal", "2883", "4", ipucu)  # noqa: E731
+    assert konum.tkgm_no(p("ait olan kartal atalar mahallesi 187 pafta"), no) == 206212
+    assert konum.tkgm_no(p("187 pafta"), no, tapu="Atalar") == 206212
+    assert konum.tkgm_no(p("bilinmeyen mahallesi"), no) == 0
+    assert konum.tkgm_no(p("187 pafta"), no) == 0
+    assert konum.tkgm_no(p("petrol iş mahallesi"), no) == 206211   # listede "Petrol-iş"

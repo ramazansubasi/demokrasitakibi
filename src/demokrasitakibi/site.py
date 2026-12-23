@@ -332,8 +332,6 @@ def _konum_yaz(cikti: Path, hepsi: dict[str, dict], yerler: dict[str, tuple], il
             out["p"][a] = {k: v for k, v in kn["parsel"][a].items() if k in ("g", "m", "a", "n")}
             for i in ids:
                 hepsi[i].setdefault("konum", {"p": []})["p"].append(f"{sl}:{a}")
-        if out["p"] and kn.get("tkgm"):
-            out["t"] = kn["tkgm"]  # TKGM Parsel Sorgu bağlantısı: tapu mahallesi → numara
         for kid, y in yerler.items():
             if y[0] == "p" or y[1] != kod:
                 continue
@@ -399,6 +397,7 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
             if bel in ilceler:  # ilçesi bilinmeyen eşleşme (ör. yalnız İBB kodu): sayfası yok
                 eslesme[kid].append((bel, mah))
         konumlar: dict[str, dict] = {}
+        tkgm = _konum.tkgm_mahalleleri(Path(konum_tohumu))
         for (veri,) in db.execute("SELECT veri FROM karar"):
             k = json.loads(veri)
             r = hepsi[k["id"]] = _kayit(k, ad)
@@ -424,7 +423,16 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
                 atif[r["id"]] = at
             if ps := parseller(k, [bel for bel, _ in es or []]):
                 yerler[r["id"]] = ("p", [(p.ilce, p.anahtar) for p in ps])
-                r["parsel"] = list(dict.fromkeys(p.anahtar for p in ps))
+                nolar: dict[str, int] = {}
+                for p in ps:
+                    tm = tkgm.get(p.ilce)
+                    if tm and p.ilce not in konumlar:
+                        konumlar[p.ilce] = _konum.yukle(p.ilce, Path(konum_onbellegi), Path(konum_tohumu))
+                    no = tm and _konum.tkgm_no(p, tm, (konumlar[p.ilce]["parsel"].get(p.anahtar) or {}).get("m"))
+                    nolar[p.anahtar] = nolar.get(p.anahtar) or no or 0
+                r["parsel"] = list(nolar)
+                if any(nolar.values()):
+                    r["tkgm"] = list(nolar.values())  # parsellerle aynı sırada; 0: numarası bilinmiyor
             else:
                 ilce = k["belediye"] if k["belediye"] in ilceler else (es[0][0] if es else None)
                 if ilce and (yer := _konum.yer_adlari(k)):

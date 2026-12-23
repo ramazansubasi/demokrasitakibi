@@ -163,8 +163,8 @@ def test_konum_ve_diger_kararlar(tmp_path):
                                  "parsel": {"8068/1": {"m": "Aydınlı", "a": "118,00", "n": "Arsa", "g": [[[29.36, 40.83]]]},
                                             "9999/5": {"yok": "2026-12-16"}},
                                  "yer": {"Kömürcü Sokak Parkı": {"g": [[[29.3, 40.8]]], "c": [29.3, 40.8]}},
-                                 "mahalle": {"Aydınlı": {"g": [[[29.1, 40.1]]]}},
-                                 "tkgm": {"ilce": 532, "mahalleler": {"Aydınlı": 166661}}}, kon)
+                                 "mahalle": {"Aydınlı": {"g": [[[29.1, 40.1]]]}}}, kon)
+    (kon / "tkgm-mahalle.json").write_text('{"ilceler": {"istanbul-tuzla": {"Aydınlı": 166661}}}', "utf-8")
     i = disa_aktar(db, tmp_path / "site", konum_onbellegi=tmp_path / "bos", konum_tohumu=kon)
     k = json.loads((tmp_path / "site/veri/konum/tuzla.json").read_text("utf-8"))
     p = k["p"]["8068/1"]
@@ -177,10 +177,12 @@ def test_konum_ve_diger_kararlar(tmp_path):
     assert "konum" not in ks["9999 ada 5 p"]
     assert ks["9999 ada 5 p"]["parsel"] == ["9999/5"]  # geometrisi yok ama TKGM sorgu bağlantısında yazılır
     assert "parsel" not in ks["Kömürcü Soka"]
-    assert k["t"] == {"Aydınlı": 166661}
+    assert "tkgm" not in ks["9999 ada 5 p"]
     ibb = json.loads((tmp_path / "site/veri/kapsam/istanbul/2026.json").read_text("utf-8"))
     r = next(r for r in ibb if r["belediye"] == "istanbul-ibb")
     assert r["konum"] == {"p": ["tuzla:8068/1"]}
+    # Karar "Mimar Sinan" diyor; parselin bilinen tapu mahallesi Aydınlı'nın numarası kullanılır
+    assert (r["parsel"], r["tkgm"]) == (["8068/1"], [166661])
     # İlgili kararlar: aynı parseldeki ilçe kararı
     assert [x[1] for x in r["ilgili"]] == ["p"]
     tam = json.loads((tmp_path / f"site/veri/karar/{karar_parcasi(r['id'])}.json").read_text("utf-8"))[r["id"]]
