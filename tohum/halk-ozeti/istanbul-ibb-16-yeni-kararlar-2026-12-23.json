@@ -1,0 +1,822 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "istanbul-ibb:eb24179d1bc0",
+   "ozet": "Büyük bina ve tesis projelerinde otopark giriş çıkışı için alınan hizmet bedelinin hesap cetveli yenilendi; yeni tutarlar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:849a20c8c6b8",
+   "ozet": "Şehir Tiyatroları'nda 2027'de yazar, uyarlayan, çevirmen, besteci ve şarkı sözü yazarlarına gişe gelirinden ödenecek telif oranları belirlendi; oranlar karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:71dfae5fc61e",
+   "ozet": "Ayda 200 geçiş hakkı veren öğrenci Mavi Kart'ının ücreti 01.01.2027'den itibaren geçiş başına 1 TL olacak; kullanılmayan geçiş hakkı sonraki aya devretmeyecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6507262a9d9f",
+   "ozet": "İmar, yapı, ulaşım ve trafik hizmetlerinin 2027 fiyatları artırılarak belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:7630d7760335",
+   "ozet": "Çevre, enerji, iklim ve kent ekonomisi hizmetlerinin 2027 fiyatları artırılarak belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:52d5f38bd191",
+   "ozet": "Kültür, sanat ve sağlık hizmetlerinin 2027 fiyatları artırılarak belirlendi; fiyat listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:f0a85f96ba77",
+   "ozet": "Eyüpsultan'ın Ağaçlı, Akpınar, Çiftalan, Işıklar, İhsaniye, Odayeri ve Pirinççi mahallelerinde köy yerleşimi sayılan alanların sınırları belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:748a64f14598",
+   "ozet": "Bayrampaşa İsmet Paşa Mahallesi'nde Alp, Babil, Er, Fener, Gül, Oğuz, Tophane, Toros ve Yamaç sokakları adres kaydından silindi; Şehit İsmail Barut Sokağı, Fulya Sokağı ile Kenar Caddesi arasındaki kısımda kısaltıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c1e25326af54",
+   "ozet": "Sancaktepe Safa Mahallesi'nde 620 ada 39 parsel ile 20 ve 23 parseller arasındaki isimsiz yola Cennetpınar Sokağı adı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b0ce7f791df6",
+   "ozet": "Kartal Esentepe Mahallesi'nde isimsiz yolun kullanılan 310 metrelik kısmına Yıldızlar Caddesi adı verildi; Muallim Sedat Bey Sokağı 12711 ada 1 parsele kadar uzatıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:86c9623bfde8",
+   "ozet": "Beykoz'da isimsiz yollara ad verildi: Zerzavatçı'da Sait Taşçıoğlu Sokağı, Dereseki'de Tahir Sokağı ve Kondur Çıkmazı Sokağı, Anadolufeneri'nde Güven Sokağı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:649d7111de31",
+   "ozet": "Gaziosmanpaşa Bağlarbaşı Mahallesi'nde Destegül Sokağı ile Pullu Sokak arasındaki isimsiz yola Demet Sokağı adı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:400732a5e0fd",
+   "ozet": "Gaziosmanpaşa Merkez Mahallesi'nde Peynirci Sokağı ile Çavdar Sokağı arasındaki isimsiz yola Ezgi Sokağı adı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0e41f4397e7b",
+   "ozet": "Kağıthane Belediyesi'nin 2026 bütçesine 400.000.000,00 TL ek ödenek konuldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ac8d6777ac90",
+   "ozet": "Kağıthane Belediyesi'nin 2026 bütçesinde 201.273.000,00 TL birimler arasında aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1e66343ec6b4",
+   "ozet": "Şile Belediyesi'nin 2026 bütçesinde 661.174.000,00 TL birimler arasında aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a3bb76929465",
+   "ozet": "Bağcılar Belediyesi'nin 2026 bütçesine 2.000.000.000,00 TL ek ödenek konuldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:709f5079ccfb",
+   "ozet": "Arnavutköy Belediyesi'nin 2026 bütçesinde 9.000.000,00 TL birimler arasında aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:580d76a46731",
+   "ozet": "Sultanbeyli Belediyesi'nin 2026 bütçesinde 6.099.000,00 TL birimler arasında aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:92b018717cdc",
+   "ozet": "Bayrampaşa Belediyesi'nin bütçesinde barınağın tıbbi cihaz ve malzemesi için 7.680.753,53 TL, yol yapımı için 4.200.000,00 TL aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e3e82ffe4194",
+   "ozet": "Fatih, Zeytinburnu, Bakırköy, Küçükçekmece, Avcılar, Beylikdüzü, Büyükçekmece ve Silivri'de hızlı taramada D ve E sınıfı çıkan riskli binaların yenilenmesine destek verilecek; Yarısı Bizden'den yararlananlar kapsam dışı, tutar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:65c9fbb3fb01",
+   "ozet": "İstinye-Çubuklu arabalı vapur hattını 14.03.2041'e kadar Şehir Hatları işletecek, Beykoz Paşabahçe'deki Çubuklu İskelesi 5 yıl daha kullanılacak. Şirkete 2027'de ayda en çok 10.000.000 TL gelir desteği verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8bf54e85ea98",
+   "ozet": "Zeytinburnu Kazlıçeşme'deki 1625 ada 43 parselin 1.978,25 m²'si Hazine'ye bedelsiz, 544,90 m²'si 64.299.928,00 TL vergi borcuna karşılık verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9d61e6696d98",
+   "ozet": "Hızlı taramada D ve E sınıfı çıkan riskli binalar için 01.01.2027'den itibaren yapılan başvurularda ayda 10.000 TL kira yardımı verilecek: mal sahibine 18 ay, kiracıya 12 ay, sınırlı ayni hak sahibine 5 ay.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9338d8dae18d",
+   "ozet": "Büyükşehir'in hissesi bulunan riskli binalarda, bedel ödememek şartıyla çoğunluğun kararına uyularak kentsel dönüşüme katılınacak; sözleşmeleri imzalama yetkisi başkanlığa verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:5e3dccf82ee9",
+   "ozet": "Metro ve diğer raylı hatlarda Marmaray ve Metrobüs'tekine benzer aktarma düzenine geçmek için gerekli altyapı kurulacak ve geçiş takvime bağlanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7dd92e304d3a",
+   "ozet": "Yolcu taşıyan özel deniz işletmelerine ücretsiz ve indirimli yolcular için 02.01.2027-31.12.2027 arasında ayda en çok 35.500.000,00 TL gelir desteği verilecek; Şehir Hatları kapsam dışı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:92116d73e93a",
+   "ozet": "Zeytinburnu Beştelsiz Mahallesi'nde 2061 ada 5 ve 6 parseller ile 2067 ada 1 ve 13 parseller arasındaki 7 metrelik yol konut alanına alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:18d6acff3e0c",
+   "ozet": "Zeytinburnu Maltepe Mahallesi'nde 2919 ada 2, 3, 10, 11 ve 16 parseller için hazırlanan imar değişikliği onaylanmadı; önce bölgenin 1/5000 ölçekli planı hazırlanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0bc2831e903c",
+   "ozet": "Zeytinburnu Çırpıcı'da 2286 ada 8, 36, 37, 38, 39, 40, 41 ve 42 parsellerde cami ve konut alanlarını belirleyen plana Selvili Çınar Camii ve Talebelere Yardım Vakfı'nın itirazı reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ccc355f072ee",
+   "ozet": "Ümraniye Merkez imar planına yapılan itirazlar için hazırlanan düzenlemelerin çoğu kabul edildi, 8 ve 12 numaralı olanlar reddedildi. Çakmak'ta 692 ada 13 parselin 2009 ruhsatındaki yapı hakkı korunacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b1a39797b363",
+   "ozet": "Ümraniye İnkılap Mahallesi'nde 2079 adanın yanındaki sosyal tesis alanının bir kısmı parka, 2452 ada 51 parselin eğitim alanı olan bir kısmı kültürel tesise ayrıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b8c0028fb15d",
+   "ozet": "Şişli'de Okmeydanı Eğitim ve Araştırma Hastanesi çevresinin 1/1000 ölçekli uygulama planına yapılan itirazlar reddedildi; itirazlar arasında 2079 ada 589 ve 590 parseller de vardı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:de126ee08355",
+   "ozet": "Şişli 19 Mayıs Mahallesi'ndeki 175 m²'lik 1906 ada 78 parsel ticaret ve konut alanından özel yurt alanına çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:217990f55f4e",
+   "ozet": "Şişli'de Okmeydanı Eğitim ve Araştırma Hastanesi çevresinin 1/5000 ölçekli ana planına yapılan itirazlar reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6f2e4f572d83",
+   "ozet": "Şişli'de 1905 ada 211 ve 226 parseller ile aralarındaki yol Adalet Bakanlığı birimleri için kamu hizmet alanı oldu; bu yerler bedelsiz kamuya geçmeden 227 parselde inşaat yapılamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8b10f23c233f",
+   "ozet": "Şişli Belediyesi'nin, Fulya 2. Etap planında eksik kalan yapılaşma kurallarının 2006 tarihli plana göre uygulanması için yaptığı itiraz reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:45914d30a579",
+   "ozet": "Şişli Fulya'da 1040 adanın Nurettin Mazhar Öktel Sokak'a bakan parselleri ticaret alanından ticaret ve konut alanına çevrildi; plana yapılan diğer itirazlar reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:39d9a693bfe9",
+   "ozet": "Sultangazi Cumhuriyet Mahallesi'nde 16659 parselin güneyindeki yaklaşık 400 m²'lik belediye hizmet alanı, kaymakamlık lojmanı yapılmak üzere kamu hizmet alanına çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ccff1bd8245a",
+   "ozet": "Sancaktepe'de imar planında kamu hizmetine ayrılan ama kamuya geçirilemeyen parsellerin plandaki kullanımı değiştirildi; parsellerin yeni kullanımı metinde açık yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:bd6c35d8dd06",
+   "ozet": "Maltepe'de tapuda Atış Okulu olarak geçen yerdeki 2046 ada 113 parselde bulunan Çocuk Etkinlik Merkezi imar planına işlendi; parsel planda İSKİ hizmet alanı görünüyordu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5cc5212eb097",
+   "ozet": "Maltepe Dragos yenileme planında ticaret ve konut alanlarına turizm kullanımı eklendi, parseldeki en yüksek konut oranı %65'ten %75'e çıktı. Konut ile otel aynı parselde olursa ayrı binalarda yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:87c2253b36f5",
+   "ozet": "Maltepe Aydınevler'de 15595 ada 1, 15596 ada 1 ve 16997 ada 22 parsellerin kesişimindeki yaklaşık 540 m²'lik kaldırım alanı belediye hizmet alanına çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3e829aef49b9",
+   "ozet": "Maltepe Merkez ve Meydan planında 16859 ada 1, 2, 3 ve 4 parseller belediye hizmet alanına, 16337 ada 21 parsel aile sağlığı merkezine ayrıldı; ticaret ve konut alanlarında zemin kat ticaret olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:dd12b1079ed8",
+   "ozet": "Fatih Sümbül Efendi Mahallesi'ndeki 1295 ada 2 parselin tamamı, korunması gereken tarihi kalıntı olarak imar planına işlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:48195268879b",
+   "ozet": "Fatih Şehsuvar Bey Mahallesi'ndeki 742 ada 3 parsel tescilli tarihi yapı olarak imar planına işlendi, 9.50 metrelik yükseklik sınırı plandan çıkarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:827f7056f83d",
+   "ozet": "Fatih Seyyid Ömer Mahallesi'nde 1732 ada 8 ve 10 parsellerin park olan kısmı 3 katlı sosyal ve kültürel tesis alanına çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d892095126a4",
+   "ozet": "Fatih Şehremini Mahallesi'nde 1552 ada 15, 16, 17, 18, 21, 22, 23, 24, 25 ve 51 parsellerin park olan kısmı konut alanına çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:087abe747f60",
+   "ozet": "Fatih Seyyid Ömer Mahallesi'nde 1732 ada 10 ve 11 parsellerin park olan kısmı 1/5000 ölçekli ana planda sosyal ve kültürel tesis alanına çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d99f6fbe1a5a",
+   "ozet": "Büyükçekmece Türkoba Mahallesi'nin güneyi için hazırlanan yeni 1/5000 ölçekli imar planı kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:05ede224725c",
+   "ozet": "Beylikdüzü Fener, Gölyaka ve Pekmez planıyla ilgili önceki kararlardaki yazım hataları düzeltildi: Ömer Seyfettin Caddesi'nin genişliği 25 değil 20 metre, \"Anaokulu\" yazan yer ise \"Ortaokul\" olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e2aea1ae1c4e",
+   "ozet": "Beylikdüzü Kavaklı Köyüstü imar planı değişikliklerle kabul edildi: 1500 ada 19 ve 21 parsellerdeki cami alanı 18 metrelik yola kadar büyüyecek, Selam ve Zeynep sokaklarına yol üstü otopark yapılmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:eb2d0993cee6",
+   "ozet": "Bakırköy Merkez planında Kartaltepe'deki 835 ada 79 ve 80 parseller arası park olarak kaldı; parkın en çok %15'ine 2 katlı kreş yapılabilecek. 267 ada 186 parselde kreş, gündüz bakımevi ve etüt merkezi açılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6720e72163d1",
+   "ozet": "Bakırköy Kartaltepe Mahallesi'nde 835 ada 79 ve 80 parseller arasındaki parkın sosyal tesise çevrilmesi reddedildi; parkın en çok %15'ine 2 katlı kreş yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b455973dc4ad",
+   "ozet": "Bakırköy Veliefendi'de Doğa Madencilik Endüstri ve Ticaret A.Ş.'nin itirazı kabul edildi: tamamı park olarak planlanan 7 ada 2 parselde 1997 planındaki konut koşullarına dönüldü.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:caa5f0269baa",
+   "ozet": "Bahçelievler Yenibosna'daki 367 ada 33 parselde bulunan Çocuk Etkinlik Merkezi imar planına işlendi; parsel planda kültürel tesis alanı görünüyordu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:19da2d23e69e",
+   "ozet": "Bahçelievler'de Adnan Kahveci Bulvarı ve Eski Londra Asfaltı'na bakan parsellerin önündeki ağaçlandırılacak alan yola çevrildi. Yola bedelsiz bırakılan alan inşaat hesabına katılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8e250ce3d583",
+   "ozet": "Bahçelievler'de Adnan Kahveci Bulvarı ve Eski Londra Asfaltı'na bakan parsellerin önündeki ağaçlandırılacak alan 1/5000 ölçekli ana planda yola çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:aa6d096ecced",
+   "ozet": "Avcılar'da konut yapılabilen parsellerde çatı dairesi yapılmasının kuralları imar planlarına eklendi: çatı en çok 4.50 metre yükselecek ve çatı dairesine asansör çıkacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5b7e8faad6fc",
+   "ozet": "Ataşehir'de Örnek'teki 49 ada 3 ve 4, 51 ada 1 ile Yenisahra'daki 751 ada 34 dahil özel sağlık tesisi parsellerinde bina yüksekliğini değiştiren teklif onaylanmadı, yeniden değerlendirilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3a6c0cb74837",
+   "ozet": "Ataşehir Ferhatpaşa Mahallesi'nin yenilenen 1/5000 ölçekli imar planı kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:45e57da5429c",
+   "ozet": "Gaziosmanpaşa Sarıgöl'de 1947 ada 8 parselin 798,74 m²'lik kısmı trafo merkezi için 25 yıllığına 1 TL'ye TEDAŞ'a verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:cb6405831e04",
+   "ozet": "Büyükşehir ile Avcılar Belediyesi arasında iş birliği protokolü yapılacak; protokolün konusu karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:8b8bfa9dbc75",
+   "ozet": "İstanbul Dünya Ticaret Merkezi'nin sermaye artışına 358.400.402,04 TL ile katılınacak; 28 Aralık 2026'daki genel kurulda Büyükşehir'i Emre Yeşilördek ve Nuri Aslan temsil edecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:000c678b3a02",
+   "ozet": "Avcılar'da 18115 parselin 70,38 m²'lik kısmı, E-5'teki yer altı otoparkı ve yaya alt geçidinin trafosu için 25 yıllığına 1 TL'ye TEDAŞ'a verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f06deff802fb",
+   "ozet": "Büyükşehir'deki dolu memur kadrolarında değişiklik yapıldı; değişen kadroların listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:928cf7dfa9c9",
+   "ozet": "Göztepe-Ümraniye metrosu (M12) 19 Aralık'ta açılıyor ve 31 Aralık 2026 dahil ücretsiz olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:3a0bff42c28e",
+   "ozet": "Darülaceze'de kalan ve mal varlığı olan sakinlerle ölünceye kadar bakma sözleşmesi yapılabilecek; kişiler ve taşınmazlar karar ekindeki listede.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:991d381a5492",
+   "ozet": "Metro hatları için 272 araç alınacak, ödemesi gelecek yıllara yayılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:212f958521df",
+   "ozet": "Zabıta personeline 2027'de en üst tutardan fazla mesai ücreti ödenecek; tutarı devletin 2027 bütçesi belirleyecek, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:ba4d4f4f109b",
+   "ozet": "İtfaiye personeline 2027'de en üst tutardan fazla mesai ücreti ödenecek; tutarı devletin 2027 bütçesi belirleyecek, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "istanbul-ibb:0a0af58141a2",
+   "ozet": "Başakşehir Belediyesi'nin 2026 bütçesinde 172.619.000,00 TL birimler arasında aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d40a0861a475",
+   "ozet": "Sultanbeyli Belediyesi'nin 2026 bütçesinde 91.750.000,00 TL birimler arasında aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:98cb185d47ef",
+   "ozet": "Bayrampaşa Belediyesi'nin bütçesinde 3.800.100,00 TL, spor kulüplerine nakit ödeme için Basın Yayın'dan Gençlik ve Spor birimine aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ad14c8d2e2ac",
+   "ozet": "Bayrampaşa Belediyesi'nin bütçesinde 7.000.000,00 TL, yazılım giderleri için İmar'dan Bilgi İşlem birimine aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f342eefb9b70",
+   "ozet": "Bayrampaşa Belediyesi'nin bütçesinde 3.000.000,00 TL, Baypaş çalışanlarının maaşları için Park ve Bahçeler'den Sağlık İşleri birimine aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:90c9ded313ce",
+   "ozet": "Bayrampaşa Belediyesi'nin bütçesinde 10.500.000,00 TL, Baypaş çalışanlarının maaşları için Ulaşım'dan Veteriner birimine aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:243665bc4586",
+   "ozet": "Bayrampaşa Belediyesi'nin bütçesinde 14.300.000,00 TL, Baypaş çalışanlarının maaşları için Zabıta'dan Gençlik ve Spor birimine aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ae5b687240a5",
+   "ozet": "Bayrampaşa Belediyesi'nin bütçesinde 43.500.000,00 TL, Baypaş çalışanlarının maaşları için İşletme ve İştirakler'den Temizlik İşleri birimine aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1aafc327f592",
+   "ozet": "Bayrampaşa Belediyesi'nin İnsan Kaynakları bütçesinde 325.000,00 TL kalemler arasında aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:529091219628",
+   "ozet": "Çekmeköy Belediyesi'nin 2026 bütçesinde 158.600.000,00 TL birimler arasında aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:477f3df2c4f8",
+   "ozet": "Kadıköy Belediyesi'nin 2026 bütçesinde 62.549.642,36 TL birimler arasında aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8894e3ff75cd",
+   "ozet": "Sultanbeyli Belediyesi'nin 2026 bütçesinde 6.485.300,00 TL birimler arasında aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:36db8bc3fcb1",
+   "ozet": "Beylikdüzü Belediyesi'nin 2026 bütçesinde 15.000.000,00 TL birimler arasında aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e8f9c375f9ad",
+   "ozet": "Beylikdüzü Belediyesi'nin 2026 bütçesinde 715.000,00 TL birimler arasında aktarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:5e318b6073bd",
+   "ozet": "Zeytinburnu Kazlıçeşme'de 1625 ada 40, 41 ve 42 parseller üniversite alanı, 35 parsel teknoloji geliştirme bölgesi oldu; 1/1000 ölçekli plandaki bazı notlar silindi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c7403be4259d",
+   "ozet": "Zeytinburnu Kazlıçeşme'de 1625 ada 40, 41 ve 42 parseller üniversite alanı, 35 parsel teknoloji geliştirme bölgesi olarak 1/5000 ölçekli ana plana işlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:f6a8a42be280",
+   "ozet": "Üsküdar Çengelköy'deki 971 ada 1 parselde park ile konut alanlarının yeri değiştirildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7e470cfe2478",
+   "ozet": "Üsküdar'da Valide-i Atik Camii ve çevresindeki koruma alanının 1/5000 ölçekli imar planında değişiklik yapıldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:73a06c557e38",
+   "ozet": "Ümraniye'de çatı dairesi ve çatı piyesi yapılmasının kuralları 1/5000 ölçekli imar planlarına eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7f6cc0e93cb1",
+   "ozet": "Tuzla Postane Mahallesi'nde 7295 parselin yolda kalan yaklaşık 30.32 m²'lik kısmı konut alanına alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4a3cf467b5cb",
+   "ozet": "Şişli Dolapdere ve Piyalepaşa planına yapılan itirazlardan 1662 ada 33 parselle ilgili olan kabul, 2065 ada 44 parselle ilgili olan reddedildi. 2065 ada 44'te İSKİ ve koruma kurulu görüşü alınmadan inşaat yapılamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1925b52040e7",
+   "ozet": "Şile Ahmetli, Meşrutiyet, Çavuş ve Balibey mahallelerinin imar planında 5 ve 19 numaralı itirazlar kabul edildi, diğerleri reddedildi. 5 numaralı itirazla konut, park ve 10 metrelik yolun yerleri değişti.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:7ed700001297",
+   "ozet": "Şile Kızılcaköy'de 860 ve 861 parsellere ulaşım için 7 metrelik çıkmaz yol açılmasını öngören plan değişikliği onaylanmadı, ulaşım görüşüne göre yeniden değerlendirilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a340182221e0",
+   "ozet": "Şile Meşrutiyet'teki 328 parsel ile Kumbaba'daki 1236, 1237, 1238 ve 1239 parsellerde atık su arıtma tesisi yapılması için imar planı değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:914f50b370f5",
+   "ozet": "Şile Kumbaba'da 316 ada 1 ile 317 ada 7 ve 8 parsellerdeki İSKİ atık su arıtma tesisi planına yapılan itirazlar reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:37c21cbaadab",
+   "ozet": "Şile'de 2978 ada 21 parsel ve 752 parsel için Ahmetli ve Meşrutiyet planına yapılan itiraz, parseller plan sınırının dışında kaldığından reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:81f966e64df1",
+   "ozet": "Sancaktepe Yenidoğan'da 5 ada 9 parsel ve çevresindeki plan değişikliğine Şehir Plancıları Odası'nın yaptığı itiraz dahil tüm itirazlar reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1f8bf1054a2b",
+   "ozet": "Pendik Güllübağlar'da İstanbul Gedik Üniversitesi'nin 9959 ada 1 parselinin zemin bilgisi imar planında \"Önlemli Alan-5.2\" olarak güncellendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c09732276d91",
+   "ozet": "Pendik Yenişehir'de 9943 ada 3 ve 4012 ada 17 parsellerdeki plan değişikliğine yapılan itiraz için henüz karar verilmedi; önce 4012 ada 17 parselle ilgili son hukuki durum öğrenilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:1e8162b81ae8",
+   "ozet": "Maltepe Başıbüyük'te 1721 ada 1 parselin 17.278 m²'si üniversite ve mezarlık alanına, 16997 ada 19 parselin bir kısmı üniversite alanından mezarlık alanına çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8b6ab2b8d082",
+   "ozet": "Küçükçekmece Atakent'te 421 ada 1 parselin bir kısmı ile yanındaki alandan oluşan yaklaşık 2300 m²'lik yaya yolu park alanına çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:0431832f8c3d",
+   "ozet": "Kadıköy Merdivenköy'de Muammer Sezgin'in dava konusu yaptığı 356 m²'lik 2367 ada 1 parsel için henüz karar verilmedi; önce Kadıköy Belediyesi bölgenin uygulama planını hazırlayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a038da062ea3",
+   "ozet": "Fatih Ayvansaray'da 2650 ada 5 parselin park olan kısmı konutun arka bahçesi yapıldı; bu kısma ek inşaat yapılamayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e000d7227d95",
+   "ozet": "Fatih Ali Kuşçu'da 1918 ada 11 parselin bir kısmındaki tarihi yapı işareti plandan kaldırıldı, bina yüksekliği 6.50 metre olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d623b7aeeafe",
+   "ozet": "Fatih Seyyid Ömer'de 1441 ada 2, 9, 11, 12, 16, 17, 18, 19, 20, 23, 27 ve 28 parsellerin park ve yer altı otoparkı olan kısmı konutların arka bahçesine çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:357a9b7e081e",
+   "ozet": "Fatih Şehsuvar Bey'de 177 ada 9 parsele yanlış işlenen tarihi yapı işareti plandan kaldırıldı, bina yüksekliği 9.50 metre olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:86587efb25d5",
+   "ozet": "Fatih Molla Fenari'deki 297 ada 2 parsel tescilli tarihi yapı olarak imar planına işlendi, parselin yükseklik sınırı plandan çıkarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:fd53a2f033a4",
+   "ozet": "Fatih Hobyar'daki Sultan Mahmut Ağa Vakfı'na ait 406 ada 4 parselin tamamı, korunması gereken tarihi kalıntı olarak imar planına işlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4618ed6f127c",
+   "ozet": "Fatih Molla Fenari'deki 325 ada 145 parsel tescilli tarihi yapı olarak imar planına işlendi, 6.50 metrelik yükseklik sınırı plandan çıkarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:160beba4300b",
+   "ozet": "Fatih Balat'taki 2299 ada 9 parselin tamamı, korunması gereken tarihi kalıntı olarak imar planına işlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ea15a78a097b",
+   "ozet": "Fatih Mimar Hayrettin'deki 195 ada 22 parsel tescilli tarihi yapı olarak imar planına işlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8f0a5b698eed",
+   "ozet": "Fatih Ayvansaray'da 2686 ada 15, 24, 25 ve 26 parsellerin park olan kısmı konutların arka bahçesine çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6cd34bb42ef6",
+   "ozet": "Fatih Sümbül Efendi'de 1303 ada 12 ve 42 parsellerin tamamı ile 20, 21, 23, 24, 25, 31, 32 ve 40 parsellerin bir kısmı parktan konut alanına çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:93d4b319c7e7",
+   "ozet": "Fatih Seyyid Ömer'de lise alanı olan 1733 ada 81 parsel, korunması gereken tarihi kalıntı olarak imar planına işlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a3fb48c82302",
+   "ozet": "Fatih Balat'ta 2282 ada 1, 4, 22, 30, 32 ve 33 parsellerin park olan kısmı konut alanına çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:22a00ef5e57c",
+   "ozet": "Çekmeköy Alemdağ'da 422 ada 13 ve 14 parsellerin, Yener Yakut'un açtığı davayla iptal edilen sosyal ve kültürel tesis kısmı 6 katlı ticaret ve konut alanı oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:6c5466dd765a",
+   "ozet": "Çekmeköy Nişantepe'de 576 ada 3 parselin sosyal ve kültürel tesise, 572 ada 9 parselin özel okula ayrılması için henüz karar verilmedi; önce Çekmeköy Belediyesi'nin son görüşü alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4e4a6980c615",
+   "ozet": "Çatalca Kabakça'da 164 ada 192 parselin sağlık tesisi alanı olan bir kısmı, gönüllü itfaiye istasyonu ve PTT binası için idari hizmet alanına çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4224e1bb29ef",
+   "ozet": "Çatalca Kaleiçi'nde 222 ada 4, 5, 6, 257 ada 3, 4, 5, 6, 7, 9, 12, 13 ve 280 ada 3 parsellerde yapılaşacak alan büyütüldü; ilk iki adada park küçüldü. Plana yapılan diğer itirazların çoğu reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:4d21ed1d4e76",
+   "ozet": "Çatalca Bahşayiş Mahallesi'nin imar planına yapılan itirazlar, plan sınırının dışındaki parsellerle ilgili olduğundan reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:d3ae00c51c8c",
+   "ozet": "Çatalca Kaleiçi'nde 257 ada 10 parsel için yapılan itiraz kabul edildi: tarihi yapı işareti plandan kaldırıldı, bina çizimi düzeltildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:24a02abab5c2",
+   "ozet": "Büyükçekmece Mimarsinan'da mezarlık planı Muzaffer Ekici'nin davasıyla iptal edilen 2 parsel ve 3287 parselin bir kısmı için yeni plana henüz karar verilmedi; önce Büyükçekmece Belediyesi'nin son görüşü alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:13eee3ed9a18",
+   "ozet": "Beykoz Akbaba'da 2543 ada 2 parselin 3.438,96 m²'si Türk-Alman Üniversitesi için üniversite alanına çevrildi, yanına 20 metrelik yol işlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:8000240328eb",
+   "ozet": "Beykoz Akbaba'da 2543 ada 2 parselin 3.438,96 m²'si, Buğra Türkoğlu'nun başvurusuyla Türk-Alman Üniversitesi için 1/5000 ölçekli ana planda üniversite alanına çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b63f71b24cfc",
+   "ozet": "Bayrampaşa Yıldırım Mahallesi'nde 8765, 8766, 8767, 8768 ve 24818 parsellerin Gür Sokak tarafındaki ön bahçe zorunluluğu 2 metreden 0'a indirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:13fbd72fae26",
+   "ozet": "Bayrampaşa'da tapuda Sağmalcılar olarak geçen yerdeki 639,39 m²'lik 21832 parselin sağlık alanından SGK için kamu hizmet alanına çevrilmesi onaylanmadı, yeniden değerlendirilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e1dc908de6fd",
+   "ozet": "Bahçelievler Yenibosna'da Bizans saray kalıntısının bulunduğu 2. derece arkeolojik koruma alanı için hazırlanan imar planı kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a21737514f7b",
+   "ozet": "Bağcılar Kirazlı'da 153.77 m²'lik 2635 ada 1 parsel iş merkezi alanından akaryakıt istasyonu alanına çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:18e9cb81e0cf",
+   "ozet": "Avcılar Merkez Mahallesi'nde E-5 yan yolundaki Belediye Blokları'nın çevresinde park, otopark ve yolların yerleri değiştirildi, 19579 parsel belediye hizmet alanı oldu; plana eklenmek istenen yeni kurallar kabul edilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:a2d5b17aafdc",
+   "ozet": "İmar ve Bayındırlık Komisyonu'nda Muhammet Çakır'ın istifasıyla boşalan üyeliğe Eyüp Dursun seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:b34cd69123e5",
+   "ozet": "Büyükşehir belediye meclisi üyelerine 2027'de katıldıkları her toplantı günü için, başkanın günlük brüt ödeneğinin 1/3'i kadar ödeme yapılacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:ab4df2afb961",
+   "ozet": "Büyükşehir belediye meclisi 2027'de 11 Ocak, 08 Şubat, 15 Mart, 12 Nisan, 10 Mayıs, 14 Haziran, 12 Temmuz, 13 Eylül, 11 Ekim, 08 Kasım ve 13 Aralık'ta toplanacak; Ağustos tatil.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:9f6a7ec9d3c7",
+   "ozet": "Büyükşehir'de \"Dil Hizmetleri ve Kültürel Bellek Şube Müdürlüğü\" adıyla yeni bir birim kurulacak; öneriyi DEM Parti grubu verdi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:c39cb12dd7dd",
+   "ozet": "Gökhan Taneri Vural'dan boşalan Çevre, Enerji ve İklim Komisyonu üyeliğine Barış Antik, Ali Can Yiğit'ten boşalan Altyapı, Mesken ve Emlak Komisyonu üyeliğine Coşkun Çetintaş seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "istanbul-ibb:e1000b7eb02b",
+   "ozet": "Komisyonlara Tan Hüseyin Kıroğlu yerine Filiz Akyol Akar (Tarım), Cansel Armutlu yerine Esin Güneş Erkonak (Kadın, Aile ve Çocuk), Mehmet Keleş yerine Süleyman İşler (Sağlık), Ali Rıza Yakupoğlu yerine Adem Ayverdi (Göç) seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
