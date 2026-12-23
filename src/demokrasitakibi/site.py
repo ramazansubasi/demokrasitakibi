@@ -332,6 +332,8 @@ def _konum_yaz(cikti: Path, hepsi: dict[str, dict], yerler: dict[str, tuple], il
             out["p"][a] = {k: v for k, v in kn["parsel"][a].items() if k in ("g", "m", "a", "n")}
             for i in ids:
                 hepsi[i].setdefault("konum", {"p": []})["p"].append(f"{sl}:{a}")
+        if out["p"] and kn.get("tkgm"):
+            out["t"] = kn["tkgm"]  # TKGM Parsel Sorgu bağlantısı: tapu mahallesi → numara
         for kid, y in yerler.items():
             if y[0] == "p" or y[1] != kod:
                 continue
@@ -422,6 +424,7 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
                 atif[r["id"]] = at
             if ps := parseller(k, [bel for bel, _ in es or []]):
                 yerler[r["id"]] = ("p", [(p.ilce, p.anahtar) for p in ps])
+                r["parsel"] = list(dict.fromkeys(p.anahtar for p in ps))
             else:
                 ilce = k["belediye"] if k["belediye"] in ilceler else (es[0][0] if es else None)
                 if ilce and (yer := _konum.yer_adlari(k)):
