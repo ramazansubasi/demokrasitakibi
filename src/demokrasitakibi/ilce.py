@@ -12,7 +12,7 @@ from __future__ import annotations
 import re
 from functools import lru_cache
 
-from .kayit import belediyeler
+from .kayit import belediyeler, mahalleler
 
 # İlçenin kararlarda geçen başka adları
 TAKMA = {"Eyüpsultan": ("Eyüp Sultan", "Eyüp"), "Kağıthane": ("Kâğıthane",)}
@@ -69,3 +69,47 @@ def anilan_ilceler(k: dict) -> list[str]:
     if baslik and ozet and not set(baslik) & set(ozet):
         return []
     return list(dict.fromkeys(baslik + ozet))
+
+
+# ---------------------------------------------------------------- ilçe belediyesinin mahallesi bulunamayan kararı
+
+# Konusu bir yer olan kategoriler; bunlarda metinde yer sözcüğü de geçiyorsa ilçe sınırı çizilir
+YER_KATEGORILERI = {"İmar", "Kentsel dönüşüm", "Park ve yeşil alan", "İsim verme", "Ulaşım", "Altyapı ve temizlik",
+                    "Taşınmaz"}
+_PARSEL = re.compile(r"\d\s*(?:nolu\s+|numaralı\s+|sayılı\s+)?(?:ada|parsel)(?:de|da|nin|in|ler|lar|\b)")
+_YER = re.compile(r"\bparsel|imar plan|mahalle(?:si|leri)|cadde(?:si|leri)|soka[kğ]|meydanı|parkı|bulvarı|mevkii|köyü", re.I)
+_YER_DISI = re.compile(r"kardeş (?:şehir|kent|belediye)|yurt\s?dışı|görevlendiril|ihtisas komisyon|komisyon\w* üye|seçildi", re.I)
+_BELEDIYE = re.compile(r"([A-ZÇĞİÖŞÜ][\wçğıöşüâîû-]+) Belediye(?:si|lerinin)")
+
+
+def yer_karari(k: dict, kategori: str) -> bool:
+    """Karar ilçedeki bir yer hakkında mı? (kadro, bütçe, yönetmelik, kardeş şehir gibi kararlar değildir)"""
+    metin = f"{k.get('baslik') or ''} {k.get('halk_ozeti') or ''}"
+    if _YER_DISI.search(metin):
+        return False
+    kendi = (belediyeler().get(k["belediye"]) or {}).get("ilce")
+    if kendi and any(ad not in (kendi, "Büyükşehir") for ad in _BELEDIYE.findall(metin)):
+        return False  # başka bir belediyeye yardım, ortak iş: yer bu ilçede olmayabilir
+    return bool(_PARSEL.search(metin) or (kategori in YER_KATEGORILERI and _YER.search(metin)))
+
+
+@lru_cache(maxsize=None)
+def _mahalle_derle(kod: str):
+    ilce = (belediyeler().get(kod) or {}).get("ilce")
+    adlar = [m for m in mahalleler(kod) if m not in ("Merkez", "Yeni", "Nizam", ilce)]
+    if not ilce or not adlar:
+        return None
+    return re.compile(
+        r"(?<![\wçğıöşüÇĞİÖŞÜ'’–-])(" + "|".join(sorted(map(re.escape, adlar), key=len, reverse=True)) + ")"
+        r"(?:['’][dt][ea](?:ki)?(?![\wçğıöşü])|\s+(?:[Mm]erkez\s+)?(?:\d+\s+(?:pafta|ada|parsel)"
+        r"|(?:[Uu]ygulama\s+)?(?:[İi]mar\s+)?[Pp]lan))")
+
+
+def ozetteki_mahalleler(k: dict) -> list[str]:
+    """Başlık ve özette "Mahallesi" denmeden yer olarak geçen mahalleler: "Alibeyköy'deki", "Taşoluk 4144 ada".
+
+    Yalnız harita için; karar o mahallenin listesine eklenmez."""
+    if not (rx := _mahalle_derle(k["belediye"])) or "mahalleler" in (k.get("halk_ozeti") or ""):
+        return []  # "Yeni, Dumlupınar ve Kaynarca mahallelerinde": bir kısmını çizmek kapsamı yanlış gösterir
+    return list(dict.fromkeys(
+        m.group(1) for m in rx.finditer(f"{k.get('halk_ozeti') or ''} . {k.get('baslik') or ''}")))

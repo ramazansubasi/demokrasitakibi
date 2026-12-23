@@ -41,7 +41,7 @@ from pathlib import Path
 
 from . import konum as _konum
 from .gundem import benzerlik
-from .ilce import anilan_ilceler
+from .ilce import anilan_ilceler, ozetteki_mahalleler, yer_karari
 from .kayit import _yukle, belediyeler, mahalleler
 from .metin import kucuk
 from .ilgili import atiflar, ilgili_kararlar
@@ -200,6 +200,29 @@ def secilen_uyeler(k: dict, uyeler: dict[str, str] | None) -> list[str]:
         if tam not in out:
             out.append(tam)
     return out if len(out) >= 1 else []
+
+
+_OZET_KISILER = re.compile(r"Kararda adı geçen kişiler: ([^.]+)\.")
+_KISI = re.compile(r"[A-ZÇĞİÖŞÜ][\wçğıöşüâîû'’-]+(?: [A-ZÇĞİÖŞÜ][\wçğıöşüâîû'’-]*\.?){1,3}")
+
+
+def _ozet_uyeleri(k: dict) -> list[str]:
+    """Üye listesi olmayan belediyede seçim kararıyla seçilenler, özetteki kişi listesinden.
+
+    Listenin yalnız seçilenlerden oluştuğu kesin değilse (yerine seçim, adaylar, özette yazan üye
+    sayısıyla uyuşmama) boş döner."""
+    ozet = k.get("halk_ozeti") or ""
+    if not re.search(r"seçim|seçil", kucuk(k.get("baslik") or "")) and not re.search(r"\b(?:üye|kâtip|vekil)\w*[^.]*seç", ozet):
+        return []
+    if not re.search(r"seç(?:il|ti)", ozet) or re.search(r"yerine|aday|yedek|istifa|boşalan|öner", ozet):
+        return []
+    if not (m := _OZET_KISILER.search(ozet)):
+        return []
+    adlar = [a.strip() for a in re.split(r",| ve ", m.group(1)) if a.strip()]
+    if not all(_KISI.fullmatch(a) for a in adlar):
+        return []
+    sayi = re.search(r"\b(\d+) (?:kişilik|üyeli|meclis üyesi|üye)", ozet[:m.start()])
+    return adlar if not sayi or int(sayi.group(1)) == len(adlar) else []
 
 
 def _yillar(ks: list[dict]) -> dict[str, dict[str, int]]:
@@ -410,6 +433,15 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
             # Bütçe kararı ilçe belediyesinin parasıdır, bir yer göstermez: tutar görseli kalır
             elif not es and r["kategori"] != "Bütçe" and (ai := anilan_ilceler(k)):
                 ilce_sinir[r["id"]] = ai
+            elif not es and bel in ilceler and yer_karari(k, r["kategori"]):
+                if ms := ozetteki_mahalleler(k):
+                    sinir[r["id"]] = [(bel, m) for m in ms]
+                ilce_sinir[r["id"]] = [bel]
+            elif not es and (uy := _ozet_uyeleri(k)):
+                r["uyeler"] = uy
+            if es and "uyeler" not in r and yer_karari(k, r["kategori"]):
+                # Sınırı bilinmeyen ya da çok sayıda mahalle: mahallelerin ilçeleri çizilir
+                ilce_sinir[r["id"]] = list(dict.fromkeys(b for b, _ in es))
         toplam = len(hepsi)
         db.close()
     else:
