@@ -65,6 +65,8 @@ _BOLUNMUS_AD = re.compile(r"(?<=[A-ZÇĞİÖŞÜ]{2})\s*\((?=(?:\s*\d){11}\s*\))
 # "1-10000000146 Ali VELİ": sıra numarasına bitişik; "T.C. No:(10000000146)": iki noktadan sonra parantezli
 _SIRALI = re.compile(rf"(?<![\w./-])(\d{{1,2}}-){_ON_BIR}(?=\s+[^\W\d_]{{2}})")
 _ETIKET_PARANTEZ = re.compile(rf"(?i){_ETIKET}\s*[:;.]?\s*\(\s*{_ON_BIR}\s*\)")
+# Parantez içinde etiketli, bir-iki hanesi eksik ya da fazla: "Ali VELİ (T.C:100000001467)"
+_ETIKET_HATALI = re.compile(rf"(?i){_ETIKET}\s*[:;.]?\s*\d{{9,13}}(?=\s*\))")
 # Bilirkişi ve kimlik listelerinde bir-iki hanesi eksik kalan numara: ardından ad ya da doğum tarihi gelir
 _LISTE = re.compile(r"(?i)bilirkişi|T\.?\s?C\.?\s*kimlik")
 _LISTE_EKSIK = re.compile(r"(?<![\w.,/-])[1-9]\d{8,9}(?!\d)(?=\s*\|?\s*(?:\d{1,2}\s+)?(?:[A-ZÇĞİÖŞÜ]{2}|\d\d[./]\d\d[./]\d{4}))")
@@ -123,7 +125,7 @@ def tc_sil(s: str) -> str:
         return s
     ilk = s
     for desen in (_TC_ARADA, _PARANTEZLI, _ETIKET_PARANTEZ, _ONCE_SIFAT, _ETIKETLI, _NO_ETIKETLI, _ONCE_ETIKET, _KIMLIK_NO, _YALIN_SIFAT,
-                  _YILDIZLI, _K_NO):
+                  _YILDIZLI, _K_NO, _ETIKET_HATALI):
         s = desen.sub(_IZ, s)
 
     def ciplak(m: re.Match) -> str:
@@ -140,6 +142,8 @@ def tc_sil(s: str) -> str:
     if _LISTE.search(s):
         s = _LISTE_EKSIK.sub(_IZ, s)
         s = _SIRALI.sub(lambda m: m[1] + _IZ, s)  # bilirkişi listesinde OCR'ın bir hanesini bozduğu numara
+        # Listede tek başına kalmış, bir hanesi yanlış yazılmış numara: "2 10000000147 Ali VELİ"
+        s = _CIPLAK.sub(lambda m: m[0] if _belge_mi(s, m) or not re.match(r"\s+[A-ZÇĞİÖŞÜ]{2}", s[m.end():]) else _IZ, s)
     s = _CIPLAK.sub(ciplak, s)
     if s == ilk:
         return ilk
