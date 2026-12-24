@@ -163,10 +163,11 @@ def dosya_guncelle(kod: str, klasor: str | Path = "tohum/gundem") -> tuple[int, 
     Kaynaktan kaldırılmış toplantılar dosyada kalır; aynı tarihli toplantı yenisiyle değişir.
     Elle eklenen `karar` ve `sonuc` alanları, konusu aynı kalan maddede korunur.
     """
-    from .adapters import beykoz, beyoglu
+    from .adapters import beykoz, beyoglu, kizilcahamam
     from .tckn import tc_temizle
 
-    okuyucu = {"istanbul-beykoz": beykoz.gundemler, "istanbul-beyoglu": beyoglu.gundemler}[kod]
+    okuyucu = {"istanbul-beykoz": beykoz.gundemler, "istanbul-beyoglu": beyoglu.gundemler,
+                "ankara-kizilcahamam": kizilcahamam.gundemler}[kod]
     yol = Path(klasor) / f"{kod}.json"
     eski = {t["tarih"]: t for t in json.loads(yol.read_text("utf-8"))} if yol.exists() else {}
     okunan = {t["tarih"]: t for t in okuyucu()}

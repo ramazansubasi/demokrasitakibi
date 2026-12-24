@@ -83,11 +83,13 @@ def test_sonradan_yayimlanan_karar_maddeye_baglanir():
 
 def test_kayit_defteri():
     y = {k: b["yayimlamiyor"] for k, b in belediyeler().items() if b.get("yayimlamiyor")}
-    assert set(y) == {"istanbul-beykoz", "istanbul-gaziosmanpasa", "istanbul-beyoglu", "istanbul-esenyurt"}
+    assert set(y) == {"istanbul-beykoz", "istanbul-gaziosmanpasa", "istanbul-beyoglu", "istanbul-esenyurt",
+                      "ankara-evren", "ankara-sereflikochisar", "ankara-kizilcahamam", "ankara-gudul"}
     for k, v in y.items():
         assert v["denetim"]
-        # Esenyurt gündem yayımlamıyor
-        assert (KOK / f"tohum/gundem/{k}.json").exists() == (k != "istanbul-esenyurt")
+        # Bunlar gündem de yayımlamıyor (Güdül'ün sitesi hiç açılmıyor)
+        assert (KOK / f"tohum/gundem/{k}.json").exists() == (k not in (
+            "istanbul-esenyurt", "ankara-evren", "ankara-sereflikochisar", "ankara-gudul"))
 
 
 def test_guncelleme_elle_eklenen_sonucu_korur(tmp_path, monkeypatch):

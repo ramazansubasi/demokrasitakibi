@@ -1,4 +1,5 @@
 """Mahalle anmayan İBB kararlarında ilçe haritası."""
+import gzip
 import json
 import sqlite3
 
@@ -69,7 +70,7 @@ def test_site_ilce_konumu(tmp_path):
     c.close()
     disa_aktar(db, tmp_path / "site", konum_onbellegi=tmp_path / "bos")
     v = tmp_path / "site/veri"
-    ks = {i: k for f in (v / "karar").glob("*.json") for i, k in json.loads(f.read_text("utf-8")).items()}
+    ks = {i: k for f in (v / "karar").glob("*.json.gz") for i, k in json.loads(gzip.decompress(f.read_bytes())).items()}
     assert ks["istanbul-ibb:1"]["konum"] == {"i": ["fatih", "silivri"]}
     assert ks["istanbul-ibb:2"]["konum"] == {"m": ["fatih:Aksaray"]}
     assert "konum" not in ks["istanbul-ibb:3"]
@@ -118,7 +119,7 @@ def test_ilce_belediyesi_yer_karari_haritasi(tmp_path):
     c.commit()
     c.close()
     disa_aktar(db, tmp_path / "site", konum_onbellegi=tmp_path / "bos")
-    ks = {i[-1]: k for f in (tmp_path / "site/veri/karar").glob("*.json") for i, k in json.loads(f.read_text("utf-8")).items()}
+    ks = {i[-1]: k for f in (tmp_path / "site/veri/karar").glob("*.json.gz") for i, k in json.loads(gzip.decompress(f.read_bytes())).items()}
     assert ks["0"]["konum"] == {"i": ["cekmekoy"]}
     assert ks["1"]["konum"] == {"m": ["cekmekoy:Alemdağ"]}
     assert "konum" not in ks["2"]

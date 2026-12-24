@@ -15,6 +15,7 @@ from pathlib import Path
 
 from . import http
 from .adapters import ADAPTORLER
+from .adapters.ortak import konu_cikar
 from .depo import Depo
 from .kayit import belediyeler, ilceler, mahalleler, tarih_duzeltmeleri
 from .mahalle import ilce_mahalle_bul, mahalle_bul
@@ -143,11 +144,12 @@ def topla(belediye_kodu: str, depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK,
                 belgeleri_sil(p, onbellek)
                 belgeleri_sil(k, onbellek)
             # Listede konu/tarih vermeyen kaynaklar için belgenin kendisinden
-            p.konu = p.konu or konu_bul(p.metin)
+            p.konu = p.konu or konu_bul(p.metin) or konu_cikar(p.metin)
             if p.karar_no is None:
                 p.karar_no = karar_no_bul(p.metin)
             # Son çare: kaynağın yayın tarihi (karar tarihinden birkaç gün sonra olabilir)
-            p.tarih = p.tarih or tarih_bul(p.metin) or p.ham.get("yayin_tarihi")
+            if not p.ham.get("tarih_bilinmiyor"):  # Beypazarı 2018–2020: metindeki tarihler başka belgelerin
+                p.tarih = p.tarih or tarih_bul(p.metin) or p.ham.get("yayin_tarihi")
             p.tarih = tarih_duzeltmeleri().get(p.id, p.tarih)  # kaynağın kendi yazım hatası
             mahalleleri_ata(p, mah, ilce_listesi)
             if ozetleyici is not None:
@@ -182,7 +184,7 @@ def siralama(kodlar: list[str], depo: Depo) -> list[str]:
 
 
 # Eşleştirme kuralları değişince artırılır; mahalle listesi değişince de yeniden eşleştirilir
-ESLESTIRME_SURUMU = "7"  # 3: eksik konu ve karar no; 4: "<mahalle> 7747 ada 6 parsel" künyeleri;
+ESLESTIRME_SURUMU = "8"  # 8: mahalle başlıkta (konu) da aranır; 3: eksik konu ve karar no; 4: "<mahalle> 7747 ada 6 parsel" künyeleri;
 # 5: kaynağa özgü tarih düzeltmesi (Büyükçekmece PDF kutusu) ve data/tarih_duzeltme.json
 # 6: data/mahalle_takma.json (mahallelerin kararlarda geçen başka yazımları)
 # 7: "Karar Tarih:" / "Karar Tarihi =" yazımları; Adalar'da tarihi boş kararlar metinden
@@ -196,12 +198,14 @@ def _mahalle_kaynagi(belediye_kodu: str):
 
 
 def mahalleleri_ata(k: Karar, mah: list[str], ilce_listesi=None) -> None:
+    # Mahalle kimi kararda yalnız başlıkta yazar ("AYVAŞIK MAHALLESİ ... PLANI"; metin: "Komisyona havale edildi")
+    metin = f"{k.konu}\n{k.metin}" if k.konu and k.konu not in (k.metin or "") else k.metin
     if ilce_listesi:
-        k.ilce_mahalleler = ilce_mahalle_bul(k.metin, ilce_listesi)
+        k.ilce_mahalleler = ilce_mahalle_bul(metin, ilce_listesi)
         k.mahalleler = sorted({m for ms in k.ilce_mahalleler.values() for m in ms})
     else:
         k.ilce_mahalleler = {}
-        k.mahalleler = mahalle_bul(k.metin, mah)
+        k.mahalleler = mahalle_bul(metin, mah)
 
 
 def _surum() -> str:
@@ -210,7 +214,7 @@ def _surum() -> str:
     return ESLESTIRME_SURUMU + ":" + hashlib.sha1(veri).hexdigest()[:12]
 
 
-TC_SURUMU = "3"  # tckn.py ve telefon.py'deki kurallar genişleyince artırılır: havuz bir kez yeniden taranır
+TC_SURUMU = "4"  # tckn.py ve telefon.py'deki kurallar genişleyince artırılır: havuz bir kez yeniden taranır
 
 
 def tc_temizligi(depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK) -> int:
@@ -248,7 +252,7 @@ def eslestir(depo: Depo, zorla: bool = False) -> int:
                 kaynaklar[k.belediye] = _mahalle_kaynagi(k.belediye) if k.belediye in belediyeler() else ([], None)
             mahalleleri_ata(k, *kaynaklar[k.belediye])
             # Metinden çıkarma kuralları iyileşince boş kalan alanlar yeniden indirmeden dolar
-            k.konu = k.konu or konu_bul(k.metin or "")
+            k.konu = k.konu or konu_bul(k.metin or "") or konu_cikar(k.metin or "")
             if k.karar_no is None:
                 k.karar_no = karar_no_bul(k.metin or "")
             # Tarih kuralı iyileşen kaynaklar (adaptörün tarih_duzelt kancası) ve elle düzeltmeler

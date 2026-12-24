@@ -135,8 +135,13 @@ def tohumdaki_kimlikler(klasor: Path = OZET_KLASORU) -> set[str]:
     return {r["id"] for y in sorted(Path(klasor).glob("*.json*")) for r in _oku(y).get("kararlar", [])}
 
 
-def ilce_kodlari(il: str = "İstanbul") -> list[str]:
-    return [k for k, b in belediyeler().items() if b.get("il") == il and b.get("tur") == "ilçe"]
+def ilce_kodlari(il: str | None = None) -> list[str]:
+    """İlin (verilmezse bütün illerin) ilçe belediyelerinin kodları."""
+    return [k for k, b in belediyeler().items() if (il is None or b.get("il") == il) and b.get("tur") == "ilçe"]
+
+
+def buyuksehirler() -> list[str]:
+    return [k for k, b in belediyeler().items() if b.get("tur") == "büyükşehir"]
 
 
 @dataclass
@@ -164,19 +169,19 @@ def _metinli(depo: Depo, kosul: str, arg: tuple) -> list[str]:
 def ilce_isi(depo: Depo, kod: str, atla: set[str], sinir: int | None = None, kapsam: str = "hepsi") -> IlceIsi:
     """İlçenin bekleyen kararları: mahalleler az karardan çoğa, en sonda ilçe geneli.
 
-    `kod` = istanbul-ibb: hiçbir ilçe mahallesiyle eşleşmeyen İBB kararları.
+    `kod` büyükşehir ise (istanbul-ibb, ankara-abb): hiçbir ilçe mahallesiyle eşleşmeyen kararları.
     `kapsam`: "mahalle" yalnız mahalleye bağlı kararlar, "genel" yalnız ilçe geneli (ve ilçesiz İBB), "hepsi".
     """
-    if kod == IBB and kapsam == "mahalle":
+    if kod in buyuksehirler() and kapsam == "mahalle":
         return IlceIsi(kod)
-    if kod == IBB:
+    if kod in buyuksehirler():
         eslesen = {r[0] for r in depo.db.execute("SELECT DISTINCT karar_id FROM karar_mahalle")}
-        ids = [i for i in _metinli(depo, "belediye = ?", (IBB,)) if i not in eslesen and i not in atla]
+        ids = [i for i in _metinli(depo, "belediye = ?", (kod,)) if i not in eslesen and i not in atla]
         is_ = IlceIsi(kod)
         if sinir:
             ids = ids[:sinir]
         for n in range(0, len(ids), 1000):
-            is_.gruplar.append(("İBB genel", ids[n:n + 1000]))
+            is_.gruplar.append((f"{belediyeler()[kod].get('kisa') or 'Büyükşehir'} genel", ids[n:n + 1000]))
         return is_
     mah: dict[str, list[str]] = {}
     for kid, m in depo.db.execute("SELECT karar_id, mahalle FROM karar_mahalle WHERE belediye = ?", (kod,)):
@@ -212,7 +217,7 @@ def ilce_isi(depo: Depo, kod: str, atla: set[str], sinir: int | None = None, kap
 
 def ilce_sirasi(depo: Depo, atla: set[str], baslanmamis: bool = True, kapsam: str = "hepsi"
                 ) -> list[tuple[str, int]]:
-    """(ilçe kodu, bekleyen karar sayısı) az bekleyenden çoğa; İBB'nin ilçesiz kararları en sonda."""
+    """(ilçe kodu, bekleyen karar sayısı) az bekleyenden çoğa; büyükşehirlerin ilçesiz kararları en sonda."""
     dosyali = {p.name.split("-")[0] + "-" + p.name.split("-")[1] for p in OZET_KLASORU.glob("*.json*")}
     sonuc = []
     for kod in ilce_kodlari():
@@ -222,9 +227,10 @@ def ilce_sirasi(depo: Depo, atla: set[str], baslanmamis: bool = True, kapsam: st
         if n:
             sonuc.append((kod, n))
     sonuc.sort(key=lambda x: (x[1], x[0]))
-    n = len(ilce_isi(depo, IBB, atla, kapsam=kapsam).kimlikler)
-    if n and not (baslanmamis and IBB in dosyali):
-        sonuc.append((IBB, n))
+    for kod in buyuksehirler():
+        n = len(ilce_isi(depo, kod, atla, kapsam=kapsam).kimlikler)
+        if n and not (baslanmamis and kod in dosyali):
+            sonuc.append((kod, n))
     return sonuc
 
 

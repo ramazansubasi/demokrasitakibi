@@ -15,7 +15,7 @@ import re
 from dataclasses import dataclass
 from functools import lru_cache
 
-from .kayit import ilceler as _ilceler
+from .kayit import belediyenin_ili, ilceler as _ilceler
 from .metin import kucuk
 
 _NO = r"(?:\s*(?:no\.?\s*['’]?\s*lu|nolu|numaralı|sayılı))?"
@@ -60,10 +60,11 @@ def _ilce_anmalari(metin: str, il: str) -> list[tuple[int, str]]:
     return [(m.start(), sozluk[re.sub(r"\s+", "", m.group(1))]) for m in rx.finditer(metin)]
 
 
-def parseller(k: dict, mahalle_ilceleri: list[str] | None = None, il: str = "İstanbul") -> list[Parsel]:
+def parseller(k: dict, mahalle_ilceleri: list[str] | None = None, il: str | None = None) -> list[Parsel]:
     """Karardaki ada/parseller (başlık, konu ve resmî metin taranır), tekrarsız, en çok EN_FAZLA.
 
-    `mahalle_ilceleri`: kararın eşleştiği mahallelerin ilçe kodları (İBB kararları için yedek)."""
+    `mahalle_ilceleri`: kararın eşleştiği mahallelerin ilçe kodları (büyükşehir kararları için yedek)."""
+    il = il or belediyenin_ili(k.get("belediye") or "")
     metin = " ".join(x for x in (k.get("baslik"), k.get("konu"), k.get("metin")) if x)
     L = re.sub(r"\s+", " ", kucuk(metin))
     L = re.sub(r"(?<!\w)l(?=\d{1,4}(?!\w))", "1", L)   # taranmış metinde 1 yerine l: "l39 ada" → 139 ada

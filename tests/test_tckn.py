@@ -39,6 +39,19 @@ N, M = "10000000146", "11111111110"
     ("1. Ali VELİ 100 000 001 46 2. Ayşe CAN", "1. Ali VELİ 2. Ayşe CAN"),
     # OCR'ın bir hanesini bozduğu numara: yalnız kimlik numarası listelenen metinde
     (f"1 Ali VELİ {N} 2 Ayşe CAN 12345678901 3", "1 Ali VELİ 2 Ayşe CAN 3"),
+    # dar tablo hücresinde ikiye bölünmüş, sıra numarasının altına ya da bitişiğine yazılmış numara
+    ("ADI\nSOYADI\n1\n1000000014\n6\nALİ\nVELİ", "ADI\nSOYADI\n1\n\nALİ\nVELİ"),
+    ("KÖYÜ\n100000001\n46\nALİ\nVELİ", "KÖYÜ\n\nALİ\nVELİ"),
+    (f"1\n{N}\nALİ\nVELİ", "1\n\nALİ\nVELİ"),
+    (f"1-{N} Ali VELİ OSMAN", "1- Ali VELİ OSMAN"),
+    ("Ayşe CAN ve Ali VELİ (100 00000146)'nin atanması", "Ayşe CAN ve Ali VELİ'nin atanması"),
+    ("Ayşe CAN ve Ali VELİ (100 00000147)'nin atanması", "Ayşe CAN ve Ali VELİ'nin atanması"),
+    (f"Ali VELİ T.C. No:({N}) tarihli dilekçesi", "Ali VELİ tarihli dilekçesi"),
+    # bir hanesi eksik numara: parantezde ya da bilirkişi listesinde
+    ("Ali VELİ (1000000014) Ayşe CAN", "Ali VELİ Ayşe CAN"),
+    ("bilirkişi listesi\n3\n1000000014\nALİ\nVELİ", "bilirkişi listesi\n3\n\nALİ\nVELİ"),
+    # sıra numarasına bitişik, OCR'da sağlaması bozulmuş numara
+    ("bilirkişi listesi\n5-10000000147 Ali VELİ", "bilirkişi listesi\n5- Ali VELİ"),
 ])
 def test_numara_ve_ibaresi_silinir(once, sonra):
     assert tc_sil(once) == sonra

@@ -95,7 +95,7 @@ def main(argv: list[str] | None = None) -> int:
                     help="yalnızca Türkiye IP'sinden açılan kaynaklar (Türkiye runner'ında)")
     dn.add_argument("--sure", type=float, metavar="DAKIKA", help="bir kaynağın listesine en fazla bu kadar dakika")
     g = alt.add_parser("gundem", help="kararlarını yayımlamayan belediyenin meclis gündemlerini tohum/gundem/'e yazar")
-    g.add_argument("belediye", nargs="*", default=["istanbul-beykoz", "istanbul-beyoglu"])
+    g.add_argument("belediye", nargs="*", default=["istanbul-beykoz", "istanbul-beyoglu", "ankara-kizilcahamam"])
     s = alt.add_parser("site")
     s.add_argument("--cikti", default="site")
     s.add_argument("--adres", default=os.environ.get("DT_SITE_ADRESI", ""),
@@ -327,7 +327,7 @@ def api_ozet(depo: Depo, a) -> int:
             ek: dict[str, list[str]] = {}
             for kid in eksik:
                 k = sonuclar[kid][0]
-                kod = k.belediye if k.belediye != api.IBB else (sorted(k.ilce_mahalleler) or [api.IBB])[0]
+                kod = k.belediye if k.belediye not in api.buyuksehirler() else (sorted(k.ilce_mahalleler) or [k.belediye])[0]
                 ek.setdefault(kod, []).append(kid)
             isler += [api.IlceIsi(kod, [("ek", ids)]) for kod, ids in ek.items()]
     yazilan = api.dosyalari_yaz(isler, sonuclar, model)

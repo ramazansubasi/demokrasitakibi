@@ -33,6 +33,16 @@ def takma_adlar() -> dict[str, str]:
 
 
 @cache
+def belediyenin_ili(kod: str) -> str:
+    """Belediyenin ili; kayıtta olmayan kodda (testler, eski havuzlar) İstanbul."""
+    return (belediyeler().get(kod) or {}).get("il") or "İstanbul"
+
+
+def buyuksehir_kodu(il: str) -> str | None:
+    """İlin büyükşehir belediyesinin kodu (İstanbul → istanbul-ibb, Ankara → ankara-abb)."""
+    return next((k for k, b in belediyeler().items() if b.get("il") == il and b.get("tur") == "büyükşehir"), None)
+
+
 def ilceler(il: str) -> dict[str, tuple[list[str], list[str]]]:
     """İldeki ilçe belediyeleri: kod → (ilçenin adları, mahalle listesi)."""
     from .mahalle import ESKI_ILCE_ADLARI
