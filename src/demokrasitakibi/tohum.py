@@ -64,6 +64,10 @@ Fatih'te de aynı belge birkaç karara bağlanmış. İçeriği başka bir karar
 İki kayıtta (İBB 2016/1638, Çatalca 2015/48) yanlış olan başlıktı. İBB 2013/1409'un altındaki Gaziosmanpaşa metni
 ayrı kayıt oldu (`18442-metin`; karar no bilinmiyor).
 
+Ankara (`ankara-*.json.gz`): 24.12.2026'da kaynakların tamamı tarandı. Kayıt defterinde `tohum_tam` olan belediyede
+tohumdaki toplu belgeler (`ham.toplu_kaynak`) işlenmiş, kaynak da sonuna kadar taranmış sayılır; gece işi binlerce
+taranmış sayfayı yeniden okumadan yalnız yeni belgeleri alır.
+
 24.12.2026, birbirine karışan özet tablosu satırları: Küçükçekmece'de (2014-2026) ve Şişli'de (2026/16-17) tarihi
 bozuk ya da konusu tarihle başlayan satırlar bir önceki kararın metnine eklenmişti; 37 karar ayrı kayıt oldu, önceki
 kararların metni düzeltildi. Küçükçekmece 2024'te kaynak iki karara da 55 numarasını vermiş; ikincisi `#55-2`.
@@ -86,7 +90,9 @@ import json
 import logging
 from pathlib import Path
 
+from .adapters.ortak import konu_cikar
 from .depo import Depo
+from .kayit import belediyeler
 from .metin import bosluk, karar_no_bul, konu_bul, norm, tarih_bul
 from .models import Belge, Karar
 from .tckn import karari_temizle, tc_temizle
@@ -128,6 +134,7 @@ def ice_aktar(depo: Depo, yol: str | Path) -> dict:
     kod = belediye_kodu(yol)
     mah, ilce_listesi = _mahalle_kaynagi(kod)
     sonuc = {"yeni": 0, "atlandi": 0}
+    tam = belediyeler().get(kod, {}).get("tohum_tam")
     for r in _oku(yol):
         k = Karar(
             belediye=kod,
@@ -142,6 +149,8 @@ def ice_aktar(depo: Depo, yol: str | Path) -> dict:
             ham=r.get("ham") or {},
         )
         karari_temizle(k)
+        if tam and (toplu := k.ham.get("toplu_kaynak")) and not depo.islendi_mi(kod, toplu):
+            depo.islendi(kod, toplu)
         if r.get("kaldir"):
             depo.islendi(k.belediye, k.kaynak_id)  # topla aynı belgeyi yeniden indirmesin
             if depo.sil(k.id):
@@ -161,11 +170,14 @@ def ice_aktar(depo: Depo, yol: str | Path) -> dict:
             sonuc["duzeltildi"] = sonuc.get("duzeltildi", 0) + 1
         else:
             sonuc["yeni"] += 1
-        k.konu = k.konu or konu_bul(k.metin)
+        k.konu = k.konu or konu_bul(k.metin) or konu_cikar(k.metin)
         k.karar_no = k.karar_no if k.karar_no is not None else karar_no_bul(k.metin)
-        k.tarih = k.tarih or tarih_bul(k.metin)
+        if not k.ham.get("tarih_bilinmiyor"):
+            k.tarih = k.tarih or tarih_bul(k.metin)
         mahalleleri_ata(k, mah, ilce_listesi)
         depo.kaydet(k)
+    if tam and depo.ayar(f"sonuna_kadar_tarandi:{kod}") is None:
+        depo.ayarla(f"sonuna_kadar_tarandi:{kod}", tam)
     return sonuc
 
 

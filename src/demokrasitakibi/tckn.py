@@ -54,9 +54,23 @@ _NO_ETIKETLI = re.compile(  # "No" açıkça yazıyorsa bir-iki hanesi eksik/faz
 _CIPLAK = re.compile(rf"(?<!\d){_ON_BIR}")
 # Üçer üçer ayrılmış yazım: "100 000 001 46" (Arnavutköy bilirkişi listeleri)
 _ARALIKLI = re.compile(r"(?<![\d.,/-])(?<!\d )[1-9]\d\d \d{3} \d{3} \d\d(?![\d/-]|[.,]\d)")
+# Tablo hücresi dar olduğu için ikiye bölünmüş yazım: "1000000014 6", "100000001 46" (Çubuk bilirkişi
+# listeleri); parantez içinde başka yerden de bölünebilir: "(100 00000146)" (Haymana)
+_BOLUNMUS = re.compile(r"(?<![\w.,/-])[1-9](?:\d{9}\s{1,4}\d|\d{8}\s{1,4}\d\d)(?![\d/-]|[.,]\d)"
+                       r"|\(\s*[1-9]\d{2,7}\s\d{3,8}\s*\)")
+# Adın ardında parantez içinde bir hanesi eksik yazılmış numara: "Ali VELİ (1000000014)"
+_EKSIK_PARANTEZ = re.compile(r"(?<=[A-ZÇĞİÖŞÜ]{2})\s*\(\s*[1-9]\d{9}\s*\)")
+# Aynı yerde hem ikiye bölünmüş hem OCR'da bir hanesi bozulmuş numara: "Ali VELİ (100 00000147)" (Haymana)
+_BOLUNMUS_AD = re.compile(r"(?<=[A-ZÇĞİÖŞÜ]{2})\s*\((?=(?:\s*\d){11}\s*\))\s*[1-9]\d{2,7}\s\d{3,8}\s*\)")
+# "1-10000000146 Ali VELİ": sıra numarasına bitişik; "T.C. No:(10000000146)": iki noktadan sonra parantezli
+_SIRALI = re.compile(rf"(?<![\w./-])(\d{{1,2}}-){_ON_BIR}(?=\s+[^\W\d_]{{2}})")
+_ETIKET_PARANTEZ = re.compile(rf"(?i){_ETIKET}\s*[:;.]?\s*\(\s*{_ON_BIR}\s*\)")
+# Bilirkişi ve kimlik listelerinde bir-iki hanesi eksik kalan numara: ardından ad ya da doğum tarihi gelir
+_LISTE = re.compile(r"(?i)bilirkişi|T\.?\s?C\.?\s*kimlik")
+_LISTE_EKSIK = re.compile(r"(?<![\w.,/-])[1-9]\d{8,9}(?!\d)(?=\s*\|?\s*(?:\d{1,2}\s+)?(?:[A-ZÇĞİÖŞÜ]{2}|\d\d[./]\d\d[./]\d{4}))")
 _TC_KIMLIK = re.compile(rf"(?i){_TC}\s*{_KIMLIK}")
 _BELGE_ONCE = re.compile(r"(?i)(?:(?<![^\W\d_]{3})\w[-./_]|[\d_]\w*|\b(?:tarih|gün)(?:li|lü)?(?:\s+ve)?\s*|\bsayı(?:sı)?\s*:?\s*|"
-                         r"[:/][^\s]*|\be[-.]\s*)$")
+                         r"[:/][^\s]*|\be[-.]\s*)\Z")  # \Z: "$" satır sonundan öncesini de kabul eder, listedeki sıra no evrak no sanılır
 _BELGE_SONRA = re.compile(r"(?i)\s*(?:-?\s*say[ıi]|[/.][\w]|-\w|[^\W\d_]|(?:nolu|numaralı)?\s*(?:hesap|evrak|IBAN)|TL\b|₺)")
 _BASLIK = re.compile(rf"(?i)(?:{_TC}\s*(?:{_KIMLIK}\s*|K\s?\.\s?)?N\s?[O0]\b(?:\s?\.?\s?su\b)?|(?<!\w)TCKN\b)(?!\s?[.'’?]?\s?l[uıi]\b)"
                      r"[\s.:]*_*")
@@ -69,7 +83,7 @@ _TANITIM = re.compile(rf"(?i)\s+ve\s+{_TC}\s*kimlik\s*(?:bilgileri|numaraları)(
 
 
 # Bunlardan hiçbiri yoksa metin olduğu gibi döner (kararların çoğu; hız için)
-_ON_ELEME = re.compile(rf"(?<!\d){_ON_BIR}|(?<!\d)[1-9]\d\d \d{{3}} \d{{3}} \d\d(?!\d)|[*•]{{4}}|\*\* \*\*|[xX]{{4}}|TCK|[Tt]\s?\.?\s?[CcGg]\s?[.,]?\s*:?\s*(?:[Kk][iİıI][mM]|[Kk]\s?\.|[nN][oO0uU]|[(\d…])")
+_ON_ELEME = re.compile(rf"(?<!\d){_ON_BIR}|(?<!\d)[1-9]\d\d \d{{3}} \d{{3}} \d\d(?!\d)|(?<!\d)[1-9]\d{{8,9}}(?:\s{{1,4}}\d|\s*\|?\s*(?:[A-ZÇĞİÖŞÜ]{{2}}|\d\d[./]))|\(\s*[1-9]\d{{2,9}}\s?\d{{0,8}}\s*\)|[*•]{{4}}|\*\* \*\*|[xX]{{4}}|TCK|[Tt]\s?\.?\s?[CcGg]\s?[.,]?\s*:?\s*(?:[Kk][iİıI][mM]|[Kk]\s?\.|[nN][oO0uU]|[(\d…])")
 
 
 def gecerli(s: str) -> bool:
@@ -108,7 +122,7 @@ def tc_sil(s: str) -> str:
     if not s or not _ON_ELEME.search(s):
         return s
     ilk = s
-    for desen in (_TC_ARADA, _PARANTEZLI, _ONCE_SIFAT, _ETIKETLI, _NO_ETIKETLI, _ONCE_ETIKET, _KIMLIK_NO, _YALIN_SIFAT,
+    for desen in (_TC_ARADA, _PARANTEZLI, _ETIKET_PARANTEZ, _ONCE_SIFAT, _ETIKETLI, _NO_ETIKETLI, _ONCE_ETIKET, _KIMLIK_NO, _YALIN_SIFAT,
                   _YILDIZLI, _K_NO):
         s = desen.sub(_IZ, s)
 
@@ -119,6 +133,13 @@ def tc_sil(s: str) -> str:
     # Aralıklı yazılmış numara: sağlaması tutuyorsa ya da metin T.C. kimlik listesi içeriyorsa
     listeli = bool(_TC_KIMLIK.search(s))
     s = _ARALIKLI.sub(lambda m: _IZ if listeli or gecerli(m[0].replace(" ", "")) else m[0], s)
+    s = _BOLUNMUS.sub(lambda m: _IZ if gecerli(re.sub(r"\D", "", m[0])) else m[0], s)
+    s = _BOLUNMUS_AD.sub(_IZ, s)
+    s = _EKSIK_PARANTEZ.sub(_IZ, s)
+    s = _SIRALI.sub(lambda m: m[1] + _IZ if gecerli(m[0][len(m[1]):]) else m[0], s)
+    if _LISTE.search(s):
+        s = _LISTE_EKSIK.sub(_IZ, s)
+        s = _SIRALI.sub(lambda m: m[1] + _IZ, s)  # bilirkişi listesinde OCR'ın bir hanesini bozduğu numara
     s = _CIPLAK.sub(ciplak, s)
     if s == ilk:
         return ilk
@@ -135,7 +156,8 @@ def tc_sil(s: str) -> str:
 def _listede(s: str, m: re.Match) -> bool:
     """Kişi listesi satırı mı: solunda büyük harfle biten bir ad ya da sağında telefon/ad."""
     once, sonra = s[max(0, m.start() - 30):m.start()], s[m.end():m.end() + 30]
-    return bool(re.search(r"[A-ZÇĞİÖŞÜ]{2,}\s*[-:(]?\s*$", once) or re.match(r"\s*\(?0?\s?5\d\d[ -]", sonra))
+    return bool(re.search(r"[A-ZÇĞİÖŞÜ]{2,}\s*[-:(]?\s*$", once) or re.match(r"\s*\(?0?\s?5\d\d[ -]", sonra)
+                or (_LISTE.search(s) and re.match(r"\s+[A-ZÇĞİÖŞÜ]{2}", sonra)))
 
 
 def kisisel_sil(s: str) -> str:

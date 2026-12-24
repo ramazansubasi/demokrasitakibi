@@ -40,7 +40,10 @@ def get(url: str, *, tries: int = 3, timeout: int = 60, wait: float = 2.0) -> by
     for i in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
-            return urllib.request.urlopen(req, timeout=timeout, context=ssl_baglami()).read()
+            govde = urllib.request.urlopen(req, timeout=timeout, context=ssl_baglami()).read()
+            if not govde:   # yoğun anda 200 koduyla boş sayfa dönen siteler var; boş sayfa "karar yok" sanılmasın
+                raise ValueError("boş yanıt")
+            return govde
         except Exception as e:  # ağ hataları tek tip ele alınır
             err = e
             time.sleep(wait * (i + 1))

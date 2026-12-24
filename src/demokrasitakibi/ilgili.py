@@ -9,7 +9,7 @@ meclisinin plan teklifi, ardından İBB'nin onayı). Kararlar şu ipuçlarıyla 
     y  başlığında aynı yer adı geçen karar (ör. aynı park)
 
 Atıf, ancak anılan tarih ve sayı tek bir karara denk geliyorsa ve o karar kararın kendi
-belediyesinin, İBB'nin ya da kararda anılan ilçenin kararıysa kabul edilir (başka bir
+belediyesinin, ilin büyükşehir belediyesinin ya da kararda anılan ilçenin kararıysa kabul edilir (başka bir
 belediyenin aynı gün aynı sayılı kararıyla karışmasın).
 """
 from __future__ import annotations
@@ -17,10 +17,10 @@ from __future__ import annotations
 import re
 from collections import defaultdict
 
+from .kayit import belediyenin_ili, buyuksehir_kodu
 from .metin import kucuk
 from .parsel import _ilce_anmalari
 
-IBB = "istanbul-ibb"
 EN_FAZLA = 20
 SIRA = {"a": 0, "d": 1, "p": 2, "y": 3}
 _ATIF = re.compile(
@@ -32,11 +32,13 @@ def _no(x) -> str:
     return str(x).strip().lstrip("0") if x not in (None, "") else ""
 
 
-def atiflar(k: dict, ilceler: list[str], il: str = "İstanbul") -> list[tuple[str, str, frozenset]]:
+def atiflar(k: dict, ilceler: list[str], il: str | None = None) -> list[tuple[str, str, frozenset]]:
     """Kararın metninde anılan kararlar: [(tarih, karar no, olası belediyeler)]."""
     metin = k.get("metin") or ""
     if "sayılı" not in metin and "SAYILI" not in metin and "Sayılı" not in metin:
         return []
+    il = il or belediyenin_ili(k["belediye"])
+    bb = [kod] if (kod := buyuksehir_kodu(il)) else []
     L = re.sub(r"\s+", " ", kucuk(metin))
     bas = {kod for _, kod in _ilce_anmalari(kucuk(f"{k.get('baslik') or ''} {k.get('konu') or ''}"), il)}
     anma = None
@@ -50,7 +52,7 @@ def atiflar(k: dict, ilceler: list[str], il: str = "İstanbul") -> list[tuple[st
         if anma is None:
             anma = _ilce_anmalari(L, il)
         yakin = {kod for yer, kod in anma if m.start() - 200 <= yer < m.start()}
-        out.append((tarih, _no(no), frozenset({k["belediye"], IBB, *ilceler, *bas, *yakin})))
+        out.append((tarih, _no(no), frozenset({k["belediye"], *bb, *ilceler, *bas, *yakin})))
     return out
 
 
