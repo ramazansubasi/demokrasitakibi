@@ -60,6 +60,8 @@ def mahalle_bul(metin: str, adlar: list[str]) -> list[str]:
         return []
     ra, rb, rc, rd, re_, tek, sozluk = _derle(tuple(adlar))
     L = re.sub(r"\s+", " ", kucuk(metin))
+    # "Köyler ve Yeni Mahallelere Hizmet Komisyonu" bir komisyon adıdır, Yeni Mahalle değildir
+    L = re.sub(r"yeni mahalleler\w*(?= hizmet)", " ", L)
     parcalar: list[str] = []
     for m in ra.finditer(L):
         parcalar += [m.group(1), m.group(2) or ""]

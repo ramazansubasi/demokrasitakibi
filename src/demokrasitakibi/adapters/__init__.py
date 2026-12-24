@@ -30,6 +30,12 @@ from .kagithane import KagithaneAdaptor
 from .kartal import KartalAdaptor
 from .ozet_pdf import (BahcelievlerAdaptor, KucukcekmeceAdaptor, SileAdaptor, SisliAdaptor,
                        SultanbeyliAdaptor, UmraniyeAdaptor)
+from .ankara_bb import AnkaraBBAdaptor
+from .ankara_ilceler import (AkyurtAdaptor, BalaAdaptor, CamlidereAdaptor, CankayaAdaptor, CubukAdaptor, EtimesgutAdaptor,
+                             GolbasiAdaptor, KeciorenAdaptor, MamakAdaptor, OzetTablosuAdaptor, PursaklarAdaptor,
+                             YenimahalleAdaptor)
+from .meclis_cms import (AltindagAdaptor, ArsivAdaptor, AyasAdaptor, BeypazariAdaptor, HaymanaAdaptor, KalecikAdaptor,
+                         PolatliAdaptor, SincanAdaptor)
 from .sancaktepe import SancaktepeAdaptor
 from .sariyer import SariyerAdaptor
 from .pendik import PendikAdaptor
@@ -76,6 +82,28 @@ ADAPTORLER: dict[str, type[Adaptor]] = {
     "zeytinburnu_pdf": ZeytinburnuAdaptor,
     "esenler_html": EsenlerAdaptor,
     "sancaktepe_duyuru": SancaktepeAdaptor,
+    # Ankara
+    "ankara_bb_html": AnkaraBBAdaptor,
+    "altindag_pdf": AltindagAdaptor,
+    "bala_ozet": BalaAdaptor,
+    "meclis_cms_arsiv": ArsivAdaptor,
+    "ayas_tablo": AyasAdaptor,
+    "beypazari_html": BeypazariAdaptor,
+    "haymana_belge": HaymanaAdaptor,
+    "kalecik_tarama": KalecikAdaptor,
+    "polatli_pdf": PolatliAdaptor,
+    "sincan_belge": SincanAdaptor,
+    "akyurt_pdf": AkyurtAdaptor,
+    "camlidere_liste": CamlidereAdaptor,
+    "cankaya_pdf": CankayaAdaptor,
+    "cubuk_api": CubukAdaptor,
+    "etimesgut_pdf": EtimesgutAdaptor,
+    "golbasi_ozet": GolbasiAdaptor,
+    "kecioren_ozet": KeciorenAdaptor,
+    "mamak_api": MamakAdaptor,
+    "nallihan_ozet": OzetTablosuAdaptor,
+    "pursaklar_pdf": PursaklarAdaptor,
+    "yenimahalle_api": YenimahalleAdaptor,
 }
 
 __all__ = ["Adaptor", "ADAPTORLER"] + [a.__name__ for a in ADAPTORLER.values()]

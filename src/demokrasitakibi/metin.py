@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import re
 import unicodedata
+from datetime import date
 
 
 def norm(s: str) -> str:
@@ -30,17 +31,44 @@ def ocr_var() -> bool:
     return shutil.which("tesseract") is not None
 
 
-def goruntu_ocr(goruntu: bytes, psm: int = 6) -> str:
+def goruntu_ocr(goruntu: bytes, psm: int = 6, yalniz: str = "") -> str:
     """PNG/JPEG baytlarını Tesseract (Türkçe) ile okur.
 
     psm 6: tek metin bloğu (varsayılan). psm 4: değişken boyutlu sütunlar; tablolu
     sayfalarda (ör. Avcılar'ın karar başlığı tablosu) hücreleri daha iyi okur.
+    yalniz: okunabilecek karakterler (ör. yalnız rakam: "0123456789./-").
     """
     import subprocess
 
-    r = subprocess.run(["tesseract", "stdin", "stdout", "-l", "tur", "--psm", str(psm)],
+    ek = ["-c", f"tessedit_char_whitelist={yalniz}"] if yalniz else []
+    r = subprocess.run(["tesseract", "stdin", "stdout", "-l", "tur", "--psm", str(psm), *ek],
                        input=goruntu, capture_output=True, timeout=300)
     return r.stdout.decode("utf-8", errors="replace")
+
+
+def _buyut(goruntu: bytes, en_az: int = 1200) -> bytes:
+    """Küçük taramayı iki katına çıkarır: A4 sayfası 637 piksel genişse (Haymana, Kalecik) Tesseract
+    "Karar Sayısı : 2022/32" yerine "Karar Sayın inn" okuyor, büyütülünce doğru okuyor."""
+    import pymupdf
+
+    try:
+        pix = pymupdf.Pixmap(goruntu)
+        if pix.width >= en_az:
+            return goruntu
+        tur = "png" if goruntu[:4] == b"\x89PNG" else "jpeg"
+        with pymupdf.open(stream=goruntu, filetype=tur) as d:
+            z = 2 * pix.width / d[0].rect.width
+            return d[0].get_pixmap(matrix=pymupdf.Matrix(z, z), colorspace="gray").tobytes("png")
+    except Exception:  # okunamayan görüntü: Tesseract kendisi denesin
+        return goruntu
+
+
+def bozuk_katman(t: str) -> bool:
+    """Tarayıcının Türkçe bilmeden yazdığı metin katmanı: "BELEDiYE", "MECLiS KARARI", "TEKLiF"
+    ya da uzun metinde hiç "ğ, ı, ş, İ" olmaması ("Belediyc Meclisimizin Aralik ddnemi")."""
+    if len(t) > 400 and len(re.findall("[ğışĞİŞ]", t)) < len(t) / 400 and re.search(r"(?i)mecl[iı1t]", t):
+        return True
+    return len(re.findall(r"\b(?:BELED|BA[ŞS]KANLI[ĞG]|MECL|TEKL|M[ÜU]D[ÜU]RL|HAYMANA BELED)i[A-ZÇĞÖŞÜ]", t)) >= 2
 
 
 def sayfa_ocr(sayfa, dpi: int = 300, psm: int = 6) -> str:
@@ -62,7 +90,7 @@ def pdf_metni(veri: bytes, ocr: bool | None = None, zorla: bool = False, psm: in
         ocr = ocr_var()
     # Bazı belediyeler (ör. Kağıthane) kararı PDF yerine taranmış JPEG/PNG olarak koyar.
     if veri[:3] == b"\xff\xd8\xff" or veri[:8] == b"\x89PNG\r\n\x1a\n":
-        return goruntu_ocr(veri, psm=psm) if ocr else ""
+        return goruntu_ocr(_buyut(veri), psm=psm) if ocr else ""
     # Word belgeleri (Bayrampaşa) ve arşivler (Pendik: ay başına RAR/ZIP, içinde karar başına PDF)
     if veri[:4] == b"PK\x03\x04":
         return zip_metni(veri, ocr)
@@ -80,7 +108,7 @@ def pdf_metni(veri: bytes, ocr: bool | None = None, zorla: bool = False, psm: in
     with pymupdf.open(stream=veri, filetype="pdf") as doc:
         for sayfa in doc:
             t = sayfa.get_text()
-            if ocr and (zorla or len(t.strip()) < 30) and sayfa.get_images():
+            if ocr and (zorla or len(t.strip()) < 30 or bozuk_katman(t)) and sayfa.get_images():
                 t = sayfa_ocr(sayfa, psm=psm)
             parcalar.append(t)
     return "\n".join(parcalar)
@@ -89,7 +117,7 @@ def pdf_metni(veri: bytes, ocr: bool | None = None, zorla: bool = False, psm: in
 # Arşivdeki her dosyanın metni bu başlıkla başlar; adaptörler dosya adından karar no/konu okur.
 DOSYA_BASLIGI = "[[DOSYA: {}]]"
 DOSYA_DESENI = r"\[\[DOSYA: (?P<dosya>[^\]]+)\]\]"
-_BELGE_UZANTILARI = (".pdf", ".docx", ".doc", ".rtf", ".htm", ".html", ".jpg", ".jpeg", ".png", ".zip", ".rar")
+_BELGE_UZANTILARI = (".pdf", ".docx", ".doc", ".xlsx", ".rtf", ".htm", ".html", ".jpg", ".jpeg", ".png", ".zip", ".rar")
 
 
 def docx_metni(veri: bytes) -> str:
@@ -100,9 +128,78 @@ def docx_metni(veri: bytes) -> str:
 
     with zipfile.ZipFile(io.BytesIO(veri)) as z:
         x = z.read("word/document.xml").decode("utf-8", errors="replace")
+    # Metin olmayan içerik: şekillerin konum/boyut sayıları, alan kodları ("DOCVARIABLE KARAR_TARIHI"),
+    # silinmiş (değişiklik izlemede) yazı ve metin kutularının eski Word için tekrarlanan kopyası
+    x = re.sub(r"(?s)<(mc:Fallback|wp:posOffset|wp14:pct\w+|w:instrText|w:delText)\b[^>]*(?<!/)>.*?</\1>", "", x)
     x = re.sub(r"<w:tab/>", "\t", x)
     x = re.sub(r"</w:p>|<w:br/>", "\n", x)
-    return html.unescape(re.sub(r"<[^>]+>", "", x))
+    # "Bi̇rliği̇": büyük harften çevrilirken kalmış, ayrıca yazılı i noktası
+    return html.unescape(re.sub(r"<[^>]+>", "", x)).replace("i\u0307", "i")
+
+
+def emf_metni(veri: bytes) -> str:
+    """Word'e "resim" olarak yapıştırılmış sayfa (Gölbaşı 2023–2024): EMF, yazıları konumlarıyla taşır."""
+    import struct
+
+    satirlar: dict[int, list[tuple[int, str]]] = {}
+    konum = 0
+    while konum + 8 <= len(veri):
+        tur, boy = struct.unpack_from("<II", veri, konum)
+        if boy < 8:
+            break
+        if tur == 84 and konum + 52 <= len(veri):  # EMR_EXTTEXTOUTW
+            x, y, adet, yer = struct.unpack_from("<iiII", veri, konum + 36)
+            yazi = veri[konum + yer:konum + yer + 2 * adet].decode("utf-16le", "replace")
+            satirlar.setdefault(y, []).append((x, yazi))
+        konum += boy
+    return "\n".join("".join(yazi for _, yazi in sorted(satirlar[y], key=lambda t: t[0])) for y in sorted(satirlar))
+
+
+def xlsx_metni(veri: bytes) -> str:
+    """Excel (.xlsx) belgesinin satırlarını, hücreleri sekmeyle ayırarak döndürür (Ayaş'ın aylık karar listeleri).
+
+    Tarih biçimli hücreler Excel'de gün sayısı olarak durur; karar tarihlerinin aralığındaki tam sayılar
+    (1990–2050) yalnız hücrenin biçimi tarihse gg.aa.yyyy'ye çevrilir."""
+    import html
+    import io
+    import zipfile
+    from datetime import date, timedelta
+
+    def yazi(x: str) -> str:
+        x = re.sub(r"(?s)<rPh\b.*?</rPh>", "", x)  # okunuş notları
+        return html.unescape("".join(re.findall(r"(?s)<t(?:\s[^>]*)?>(.*?)</t>", x)))
+
+    with zipfile.ZipFile(io.BytesIO(veri)) as z:
+        adlar = z.namelist()
+        ortak = []
+        if "xl/sharedStrings.xml" in adlar:
+            ortak = [yazi(x) for x in re.findall(r"(?s)<si>(.*?)</si>", z.read("xl/sharedStrings.xml").decode("utf-8"))]
+        tarih_bicimi = set()
+        if "xl/styles.xml" in adlar:
+            stil = z.read("xl/styles.xml").decode("utf-8")
+            ozel = {m[0] for m in re.findall(r'<numFmt\b[^>]*numFmtId="(\d+)"[^>]*formatCode="([^"]*)"', stil)
+                    if re.search(r"[dgy]", re.sub(r"\[[^\]]*\]|&quot;.*?&quot;", "", m[1]), re.I)}
+            blok = re.search(r"(?s)<cellXfs\b.*?</cellXfs>", stil)
+            for i, no in enumerate(re.findall(r'<xf\b[^>]*?numFmtId="(\d+)"', blok.group(0) if blok else "")):
+                if no in ozel or 14 <= int(no) <= 17 or no == "22":
+                    tarih_bicimi.add(str(i))
+        satirlar = []
+        for ad in sorted((a for a in adlar if re.fullmatch(r"xl/worksheets/sheet\d+\.xml", a)), key=_dogal_sira):
+            for satir in re.findall(r"(?s)<row\b[^>]*>(.*?)</row>", z.read(ad).decode("utf-8")):
+                hucreler = []
+                for oz, ic in re.findall(r"(?s)<c\b([^>]*?)(?:/>|>(.*?)</c>)", satir):
+                    v = re.search(r"(?s)<v>(.*?)</v>", ic)
+                    deger = html.unescape(v.group(1)) if v else yazi(ic)
+                    if v and 't="s"' in oz:
+                        deger = ortak[int(deger)]
+                    elif v and (s := re.search(r'\bs="(\d+)"', oz)) and s.group(1) in tarih_bicimi \
+                            and re.fullmatch(r"\d{5}(?:\.\d+)?", deger) and 32874 <= float(deger) <= 54788:
+                        deger = (date(1899, 12, 30) + timedelta(days=int(float(deger)))).strftime("%d.%m.%Y")
+                    if deger.strip():
+                        hucreler.append(deger.strip())
+                if hucreler:
+                    satirlar.append("\t".join(hucreler))
+    return "\n".join(satirlar)
 
 
 def html_belge_metni(veri: bytes) -> str:
@@ -188,7 +285,16 @@ def zip_metni(veri: bytes, ocr: bool) -> str:
 
     with zipfile.ZipFile(io.BytesIO(veri)) as z:
         if "word/document.xml" in z.namelist():
-            return docx_metni(veri)
+            t = docx_metni(veri)
+            if ocr and len(t.strip()) < 30:  # Word belgesine yapıştırılmış tarama (Gölbaşı 2023–2024 özetleri)
+                r = "\n".join(goruntu_ocr(z.read(a)) for a in sorted(z.namelist(), key=_dogal_sira)
+                              if re.fullmatch(r"word/media/[^/]+\.(?:png|jpe?g)", a, re.I) and z.getinfo(a).file_size > 20000)
+                r = r or "\n".join(emf_metni(z.read(a)) for a in sorted(z.namelist(), key=_dogal_sira)
+                                   if re.fullmatch(r"word/media/[^/]+\.emf", a, re.I))
+                t = r if len(r.strip()) > len(t.strip()) else t
+            return t
+        if "xl/workbook.xml" in z.namelist():
+            return xlsx_metni(veri)
         dosyalar = [(_zip_adi(i), z.read(i)) for i in z.infolist() if not i.is_dir()]
     return _arsiv_dosyalari(dosyalar, ocr)
 
@@ -262,9 +368,16 @@ _AYLAR = {"ocak": 1, "şubat": 2, "mart": 3, "nisan": 4, "mayıs": 5, "haziran":
 
 
 def tarih_cevir(s: str | None) -> str | None:
-    """'05.11.2026', '05/11/2026', '2026-11-05' ya da '5 Kasım 2026' / '05 Kasım, 2026' → '2026-11-05'."""
-    if not s:
+    """'05.11.2026', '05/11/2026', '2026-11-05' ya da '5 Kasım 2026' / '05 Kasım, 2026' → '2026-11-05'.
+    Takvimde olmayan gün (OCR'ın "48.04.2024" okuduğu) tarih sayılmaz."""
+    t = _tarih_oku(s) if s else None
+    try:
+        return t and date.fromisoformat(t).isoformat()
+    except ValueError:
         return None
+
+
+def _tarih_oku(s: str) -> str | None:
     m = re.search(r"(\d{4})-(\d{2})-(\d{2})", s)
     if m:
         return m.group(0)

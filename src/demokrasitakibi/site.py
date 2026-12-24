@@ -5,12 +5,12 @@
 `site/` klasöründeki sayfa (index.html) bu dosyaları okur:
 
     veri/index.json                          ilçeler, mahalleler, sayılar, konu dağılımları
-                                             (`konular`: mahalleyle eşleşenler, `konular_tum`: tüm havuz)
+                                             (`iller[].konular`: mahalleyle eşleşenler, `konular_tum`: ilin tamamı)
     veri/mahalle/<ilce-slug>/<mahalle-slug>.json   o mahalleyi anan kararlar (yeniden eskiye)
-    veri/kapsam/istanbul/<yil>.json          o yılın bütün kararları ("Tüm ilçeler")
+    veri/kapsam/<il-slug>/<yil>.json         ildeki bütün kararlar, yıl yıl ("Tüm ilçeler"; istanbul, ankara)
     veri/kapsam/<ilce-slug>/<yil>.json       ilçe belediyesinin ve ilçenin mahallelerini anan
-                                             İBB kararları ("Tüm mahalleler"); tarihsizler <yil>=tarihsiz
-    veri/karar/<parca>.json                  {id: karar} — resmî metniyle birlikte her karar bir kez;
+                                             büyükşehir kararları ("Tüm mahalleler"); tarihsizler <yil>=tarihsiz
+    veri/karar/<parca>.json.gz               {id: karar} — resmî metniyle birlikte her karar bir kez;
                                              <parca> = karar_parcasi(id). Karara özel link (#karar/<id>)
                                              ve kartlardaki "Resmî metin" buradan yüklenir.
     veri/gundem/<ilce-slug>.json             kararlarını yayımlamayan belediyenin meclis gündemleri
@@ -32,6 +32,7 @@ belirler: satırdaki `belediye`, mahallenin bağlı olduğu ilçe belediyesinin 
 """
 from __future__ import annotations
 
+import gzip
 import json
 import re
 import sqlite3
@@ -42,7 +43,7 @@ from pathlib import Path
 from . import konum as _konum
 from .gundem import benzerlik
 from .ilce import anilan_ilceler, ozetteki_mahalleler, yer_karari
-from .kayit import _yukle, belediyeler, mahalleler
+from .kayit import _yukle, belediyeler, belediyenin_ili, buyuksehir_kodu, mahalleler
 from .metin import kucuk
 from .ilgili import atiflar, ilgili_kararlar
 from .parsel import parseller
@@ -101,7 +102,12 @@ def _hafif(r: dict) -> dict:
 
 def _yaz(yol: Path, veri) -> None:
     yol.parent.mkdir(parents=True, exist_ok=True)
-    yol.write_text(json.dumps(veri, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    metin = json.dumps(veri, ensure_ascii=False, separators=(",", ":"))
+    if yol.suffix == ".gz":  # GitHub Pages sitesi en fazla 1 GB olabiliyor; resmî metinler sıkıştırılır, sayfa açar
+        yol.write_bytes(gzip.compress(metin.encode("utf-8"), 6, mtime=0))
+    else:
+        yol.write_text(metin, "utf-8")
+
 
 _TR = str.maketrans("çğıöşüâîû", "cgiosuaiu")
 
@@ -144,14 +150,27 @@ def oylama(metin: str) -> str | None:
     return None
 
 
+def _donem(ham: dict) -> str | None:
+    """Günü yayımlanmamış kararın bilinen ayı ya da yılı: "2023-02", "2019"."""
+    m = re.fullmatch(r"20\d\d(?:-(?:0[1-9]|1[0-2]))?", str(ham.get("ay") or ham.get("yil") or ""))
+    return m and m.group(0)
+
+
+def _yil(r: dict) -> str:
+    """Kararın yılı; tarihi yoksa bilinen döneminin yılı, o da yoksa "tarihsiz"."""
+    return (r["tarih"] or "")[:4] or r.get("donem", "")[:4] or "tarihsiz"
+
+
 def _kayit(k: dict, ad: dict[str, str]) -> dict:
     k = tc_temizle(k)  # havuz zaten temiz; eski bir havuzla üretilen site de temiz çıksın
     metin = k.get("metin") or ""
+    donem = None if k.get("tarih") else _donem(k.get("ham") or {})
     return {
         "id": k["id"],
         "belediye": k["belediye"],
         "belediye_ad": ad.get(k["belediye"], k["belediye"]),
         "tarih": k.get("tarih"),
+        **({"donem": donem} if donem else {}),
         "karar_no": k.get("karar_no"),
         "baslik": k.get("baslik") or k.get("konu") or "",
         "konu": k.get("konu") or "",
@@ -229,7 +248,7 @@ def _yillar(ks: list[dict]) -> dict[str, dict[str, int]]:
     """{yıl: {kategori: sayı}}; tarihsiz kararlar "tarihsiz" anahtarında."""
     d: dict[str, Counter] = defaultdict(Counter)
     for r in ks:
-        d[(r["tarih"] or "")[:4] or "tarihsiz"][r["kategori"]] += 1
+        d[_yil(r)][r["kategori"]] += 1
     return {y: dict(c.most_common()) for y, c in sorted(d.items(), reverse=True)}
 
 
@@ -242,14 +261,14 @@ def _kaynak_sayfa(b: dict) -> str | None:
 
 
 def _kapsam_yaz(kdir: Path, ks: list[dict], ilce_kodlari) -> dict:
-    """Bir kapsamın (İstanbul ya da ilçe) kararlarını yıl yıl, metinsiz dosyalara yazar.
+    """Bir kapsamın (il ya da ilçe) kararlarını yıl yıl, metinsiz dosyalara yazar.
 
     ``yillar_il``: yalnız il (büyükşehir) meclisi kararlarının yıllık sayıları; sitedeki
     "İl / İlçe meclisi" süzgeci ilçe sayısını ``yillar - yillar_il`` diye bulur."""
     yillar = _yillar(ks)
     for y in yillar:
-        parca = [r for r in ks if ((r["tarih"] or "")[:4] or "tarihsiz") == y]
-        parca.sort(key=lambda r: (r["tarih"] or "", r["id"]), reverse=True)
+        parca = [r for r in ks if _yil(r) == y]
+        parca.sort(key=lambda r: (r["tarih"] or r.get("donem", ""), r["id"]), reverse=True)
         _yaz(kdir / f"{y}.json", [_hafif(r) for r in parca])
     return {"sayi": len(ks), "ozetli": sum(1 for r in ks if r["halk_ozeti"]), "yillar": yillar,
             "yillar_il": _yillar([r for r in ks if r["belediye"] not in ilce_kodlari])}
@@ -380,6 +399,8 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
     kayit = belediyeler()
     ad = {k: b["ad"] for k, b in kayit.items()}
     ilceler = {k: b for k, b in kayit.items() if b.get("ilce")}
+    if len({slug(b["ilce"]) for b in ilceler.values()}) < len(ilceler):
+        raise ValueError("Aynı adlı iki ilçe var: dosya yolları ve bağlantılar ilçe adından üretiliyor, il eklenmeli")
     fotolar = uye_fotolari()
     yerler: dict[str, tuple] = {}
     sinir: dict[str, list[tuple[str, str]]] = {}
@@ -459,7 +480,6 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
         toplam = 0
     _konum_yaz(cikti, hepsi, yerler, ilceler, Path(konum_onbellegi), Path(konum_tohumu), sinir, ilce_sinir)
     _ilgili_ekle(hepsi, yerler, atif)
-    konular_tum = Counter(r["kategori"] for r in hepsi.values())
 
     mdir = cikti / "mahalle"
     index_ilceler = []
@@ -468,8 +488,8 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
         adlar = set(mahalleler(kod)) | {m for (bk, m) in gruplar if bk == kod}
         liste = []
         for m in sorted(adlar, key=kucuk):
-            ks = sorted(gruplar.get((kod, m), []), key=lambda r: r["tarih"] or "", reverse=True)
-            yillar = [int(r["tarih"][:4]) for r in ks if r["tarih"]]
+            ks = sorted(gruplar.get((kod, m), []), key=lambda r: r["tarih"] or r.get("donem", ""), reverse=True)
+            yillar = [int(_yil(r)) for r in ks if _yil(r) != "tarihsiz"]
             liste.append({"ad": m, "slug": slug(m), "sayi": len(ks), "ibb": sum(1 for r in ks if r["belediye"] != kod),
                           "ilk": min(yillar) if yillar else None, "son": max(yillar) if yillar else None,
                           **({"gundem": gundem_mahalle[m]} if gundem_mahalle[m] else {})})
@@ -477,7 +497,7 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
                 _yaz(mdir / slug(b["ilce"]) / f"{slug(m)}.json", [_hafif(r) for r in ks])
         iks = list(ilce_kararlari[kod].values())
         kapsam = _kapsam_yaz(cikti / "kapsam" / slug(b["ilce"]), iks, ilceler)
-        index_ilceler.append({"kod": kod, "ad": b["ilce"], "slug": slug(b["ilce"]), "belediye_ad": b["ad"],
+        index_ilceler.append({"kod": kod, "ad": b["ilce"], "slug": slug(b["ilce"]), "il": slug(b["il"]), "belediye_ad": b["ad"],
                               "durum": b.get("durum"), "kaynak": _kaynak_sayfa(b),
                               # Kararlarına ulaşılamayan belediye: {"denetim": tarih, "duzensiz": birkaç karar varsa true,
                               # "eski": yalnız eski kararlar eksikse true}
@@ -490,26 +510,34 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
     for r in hepsi.values():
         parcalar[karar_parcasi(r["id"])][r["id"]] = r
     for p, ks in parcalar.items():
-        _yaz(cikti / "karar" / f"{p}.json", ks)
+        _yaz(cikti / "karar" / f"{p}.json.gz", ks)
 
-    konular = Counter(r["kategori"] for r in tum.values())
     gerekli: dict[str, set] = defaultdict(set)
     for r in hepsi.values():
         gerekli[r["belediye"]].update(r.get("uyeler", ()))
-    en_cok = sorted(((len(v), ilceler[k[0]]["ilce"], k[1]) for k, v in gruplar.items()), reverse=True)[:8]
+    iller = []
+    for il in sorted({b["il"] for b in kayit.values()}, key=kucuk):
+        kararlar = [r for r in hepsi.values() if belediyenin_ili(r["belediye"]) == il]
+        en_cok = sorted(((len(v), ilceler[k[0]]["ilce"], k[1]) for k, v in gruplar.items()
+                         if ilceler[k[0]]["il"] == il), reverse=True)[:8]
+        bb = kayit.get(buyuksehir_kodu(il) or "")
+        iller.append({
+            "slug": slug(il), "ad": il,
+            "bb": {"kod": bb["kod"], "ad": bb["ad"], "kisa": bb.get("kisa") or bb["ad"], "kaynak": _kaynak_sayfa(bb)} if bb else None,
+            **_kapsam_yaz(cikti / "kapsam" / slug(il), kararlar, ilceler),
+            "mahalleli": sum(1 for r in kararlar if r["id"] in tum),
+            "konular": dict(Counter(r["kategori"] for r in kararlar if r["id"] in tum).most_common()),
+            "konular_tum": dict(Counter(r["kategori"] for r in kararlar).most_common()),
+            "en_cok": [{"ilce": i, "ad": m, "slug": slug(m), "ilce_slug": slug(i), "sayi": n} for n, i, m in en_cok]})
     index = {
         "guncellendi": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "toplam_karar": toplam,
         "mahalleli_karar": len(tum),
-        "istanbul": _kapsam_yaz(cikti / "kapsam" / "istanbul", list(hepsi.values()), ilceler),
+        "iller": iller,
         "ilceler": index_ilceler,
-        "konular": dict(konular.most_common()),
-        "konular_tum": dict(konular_tum.most_common()),
-        "ibb_kaynak": _kaynak_sayfa(kayit["istanbul-ibb"]) if "istanbul-ibb" in kayit else None,
         # Üye seçimi kararlarındaki fotoğraflar: resmî sayfadan bağlantı, kaynak kartta yazılır
         "uyeler": {kod: {"kaynak": f["kaynak"], "foto": {u: f["uyeler"][u] for u in sorted(gerekli[kod]) if u in f["uyeler"]}}
                    for kod, f in fotolar.items() if gerekli.get(kod)},
-        "en_cok": [{"ilce": i, "ad": m, "slug": slug(m), "ilce_slug": slug(i), "sayi": n} for n, i, m in en_cok],
     }
     cikti.mkdir(parents=True, exist_ok=True)
     (cikti / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), "utf-8")
