@@ -1,5 +1,7 @@
 name: Siteyi yayınla
 # Havuzdan (topla.yml'in önbelleğindeki SQLite) JSON üretir ve site/ klasörünü GitHub Pages'e yükler.
+# Yalnız sayfa (site/index.html) değiştiyse kararlar yeniden işlenmez: son üretilen veri yeni sayfayla
+# birkaç dakikada yayınlanır. Hangi yolun seçileceği ve güvenlik kuralları: araclar/yayin.py
 on:
   push:
     branches: [main]
@@ -9,22 +11,75 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read  # önceki koşuların veri paketleri
   pages: write
   id-token: write
-concurrency:
-  group: pages
-  cancel-in-progress: false  # uzun ilk toplama yeni bir push yüzünden yarıda kalmasın
 jobs:
-  build:
+  # Önceki veri kullanılabiliyor mu? Süren uzun bir üretimi beklemez.
+  karar:
     runs-on: ubuntu-latest
+    outputs:
+      kip: ${{ steps.karar.outputs.kip }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      # Yeni karar toplanınca ve elle başlatınca her zaman yeniden üretilir
+      - id: karar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = push ]; then
+            python3 araclar/yayin.py karar || echo "kip=tam" >> "$GITHUB_OUTPUT"
+          else
+            echo "kip=tam" >> "$GITHUB_OUTPUT"
+          fi
+
+  veri:
+    needs: karar
+    if: needs.karar.outputs.kip != 'yayin'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: site-veri
+      cancel-in-progress: false  # uzun ilk toplama yeni bir push yüzünden yarıda kalmasın
+    outputs:
+      uretti: ${{ steps.kunye.outputs.uretti }}
+    steps:
+      - uses: actions/checkout@v4
+      # Sıra beklerken aynı girdilerle veri üretilmiş olabilir; havuz da değişmediyse o kullanılır
+      - id: son-havuz
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            veri
+            cache
+          key: havuz-site-${{ github.run_id }}
+          restore-keys: havuz-
+          lookup-only: true
+      - id: karar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          HAVUZ: ${{ steps.son-havuz.outputs.cache-matched-key }}
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = workflow_dispatch ] || [ -z "$HAVUZ" ]; then
+            echo "kip=tam" >> "$GITHUB_OUTPUT"
+          else
+            python3 araclar/yayin.py karar --havuz "$HAVUZ" || echo "kip=tam" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.karar.outputs.kip != 'yayin'
+        uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install -e .
+      - if: steps.karar.outputs.kip != 'yayin'
+        run: pip install -e .
+      - if: steps.karar.outputs.kip == 'site'
+        uses: actions/download-artifact@v4
+        with:
+          name: site-havuz
+          path: veri
+          run-id: ${{ steps.karar.outputs.havuz_kosusu }}
+          github-token: ${{ github.token }}
       # topla.yml ile aynı yollar ve anahtar öneki: en son havuz geri yüklenir
       - id: havuz
+        if: steps.karar.outputs.kip == 'tam'
         uses: actions/cache/restore@v4
         with:
           path: |
@@ -34,13 +89,14 @@ jobs:
           restore-keys: havuz-
       # Henüz hiç toplama yapılmadıysa sitenin boş açılmaması için kısa bir ilk toplama
       - name: İlk toplama (havuz yoksa)
+        if: steps.karar.outputs.kip == 'tam'
         run: |
           if [ ! -f veri/kararlar.sqlite ]; then
             # En fazla 20 dakika: site gecikmesin, kalanını gece toplaması tamamlar
             timeout 1200 python -m demokrasitakibi topla --hepsi --sinir 300 || true
           fi
       # İlk toplamayı önbelleğe yaz: sonraki yayınlar ve gece toplaması baştan başlamasın
-      - if: steps.havuz.outputs.cache-matched-key == '' && hashFiles('veri/kararlar.sqlite') != ''
+      - if: steps.karar.outputs.kip == 'tam' && steps.havuz.outputs.cache-matched-key == '' && hashFiles('veri/kararlar.sqlite') != ''
         uses: actions/cache/save@v4
         with:
           path: |
@@ -48,33 +104,106 @@ jobs:
             cache
           key: havuz-${{ github.run_id }}
       # tohum/ kararları gece toplamasını beklemeden sitede görünsün (havuz önbelleğine burada yazılmaz)
-      - run: python -m demokrasitakibi ice-aktar
+      - if: steps.karar.outputs.kip == 'tam'
+        run: python -m demokrasitakibi ice-aktar
       # Eşleştirme/tarih kuralları değiştiyse havuzdaki kararlar gece toplamasını beklemeden düzelsin
-      - run: python -m demokrasitakibi eslestir --gerekirse
+      - if: steps.karar.outputs.kip == 'tam'
+        run: python -m demokrasitakibi eslestir --gerekirse
+      # Hazır havuz saklanır: yalnız gösterim kodu değişirse yukarıdaki adımlar atlanır
+      - if: steps.karar.outputs.kip == 'tam'
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-havuz
+          path: |
+            veri/kararlar.sqlite
+            veri/konum
+          retention-days: 2
+          compression-level: 3
+          overwrite: true
       # Beykoz, Beyoğlu ve Kızılcahamam'ın yeni meclis gündemleri (depoya yazılmaz; kaynak açılmazsa depodaki dosya kullanılır)
-      - run: |
+      - if: steps.karar.outputs.kip != 'yayin'
+        run: |
           python -m demokrasitakibi gundem istanbul-beykoz || true
           python -m demokrasitakibi gundem istanbul-beyoglu || true
           python -m demokrasitakibi gundem ankara-kizilcahamam || true
         continue-on-error: true
         timeout-minutes: 6
-      # Pages'in o anki adresi (özel alan adı tanımlanınca kendiliğinden o olur). İstenirse SITE_ADRESI
-      # depo değişkeniyle elle verilebilir. Sayfa göreli yollarla çalışır; adres yalnız paylaşım önizlemesi,
-      # kanonik link, robots.txt ve sitemap.xml için kullanılır.
-      - id: pages
-        uses: actions/configure-pages@v5
+      - if: steps.karar.outputs.kip != 'yayin'
+        run: python -m demokrasitakibi site --cikti site
+      - if: steps.karar.outputs.kip != 'yayin'
+        uses: actions/upload-artifact@v4
         with:
-          enablement: true
-      - run: python -m demokrasitakibi site --cikti site --adres "${{ vars.SITE_ADRESI || steps.pages.outputs.base_url }}"
-      - uses: actions/upload-pages-artifact@v3
+          name: site-veri
+          path: site/veri
+          retention-days: 2  # her gece yenilenir; eski veri uzun süre durmasın
+          compression-level: 3
+          overwrite: true
+      # Künye en son yazılır: yarım kalan bir üretim "son veri" sayılmaz
+      - id: kunye
+        if: steps.karar.outputs.kip != 'yayin'
+        env:
+          HAVUZ: ${{ steps.karar.outputs.kip == 'site' && steps.son-havuz.outputs.cache-matched-key || steps.havuz.outputs.cache-matched-key }}
+          HAVUZ_KOSUSU: ${{ steps.karar.outputs.kip == 'site' && steps.karar.outputs.havuz_kosusu || github.run_id }}
+        run: |
+          python araclar/yayin.py surum --havuz "$HAVUZ" --havuz-kosusu "$HAVUZ_KOSUSU" --cikti surum.json
+          echo "uretti=true" >> "$GITHUB_OUTPUT"
+      - if: steps.karar.outputs.kip != 'yayin'
+        uses: actions/upload-artifact@v4
         with:
-          path: site
-  deploy:
-    needs: build
+          name: site-surum
+          path: surum.json
+          retention-days: 2
+          overwrite: true
+
+  yayinla:
+    needs: [karar, veri]
+    if: ${{ !cancelled() && needs.karar.result == 'success' && (needs.veri.result == 'success' || needs.veri.result == 'skipped') }}
     runs-on: ubuntu-latest
+    # Seçim ve yayın aynı sırada yapılır: sıradaki her koşu en son veriyi en yeni uyumlu sayfayla yayınlar
+    concurrency:
+      group: site-yayin
+      queue: max  # bekleyen yayın, sonradan gelen yüzünden iptal edilmesin
     environment:
       name: github-pages
       url: ${{ steps.yayin.outputs.page_url }}
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 100
+      - id: sec
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 araclar/yayin.py sec ${{ needs.veri.outputs.uretti == 'true' && '--uretti' || '' }}
+      - if: steps.sec.outputs.commit != ''
+        env:
+          COMMIT: ${{ steps.sec.outputs.commit }}
+        run: git checkout --detach "$COMMIT"
+      - if: steps.sec.outputs.commit != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: site-veri
+          path: site/veri
+          run-id: ${{ steps.sec.outputs.kosu }}
+          github-token: ${{ github.token }}
+      # Pages'in o anki adresi (özel alan adı tanımlanınca kendiliğinden o olur). İstenirse SITE_ADRESI
+      # depo değişkeniyle elle verilebilir. Sayfa göreli yollarla çalışır; adres yalnız paylaşım önizlemesi,
+      # kanonik link, robots.txt ve sitemap.xml için kullanılır.
+      - id: pages
+        if: steps.sec.outputs.commit != ''
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - if: steps.sec.outputs.commit != ''
+        env:
+          ADRES: ${{ vars.SITE_ADRESI || steps.pages.outputs.base_url }}
+        run: |
+          test -s site/veri/index.json
+          PYTHONPATH=src python3 -c 'import os; from demokrasitakibi.adres import adres_yaz; print(adres_yaz("site", os.environ["ADRES"]))'
+      - if: steps.sec.outputs.commit != ''
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
       - id: yayin
+        if: steps.sec.outputs.commit != ''
         uses: actions/deploy-pages@v4
