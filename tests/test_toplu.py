@@ -172,3 +172,20 @@ def test_eski_word_tablosu_okunur(tmp_path):
                    capture_output=True, timeout=120, check=True)
     metin = word97_metni((tmp_path / "b.doc").read_bytes())
     assert "82" in metin and "Takas ile ilgili" in metin
+
+
+def test_bozuk_tarihli_satir_onceki_karara_karismaz():
+    class Ozet(TopluPdfAdaptor):
+        DESEN = SATIR_OZET
+        OZET = True
+    metin = ("11.12.2026 111 Dükkanın derneğe verilmesi, 11312 parsel, kabul edildi.\n"
+             "11.12.226 112 Resmi kurumlara araç verilmesi, kabul edildi.\n"
+             "11.12.2026 113 18.11.2025 tasdik tarihli plan 246 ve 507 parsel, kabul edildi.\n"
+             "11-.12.2026 o 114 Ücretler, 87 sayılı yazı, kabul edildi.\n"
+             "12.12.2026 115 Bütçe, kabul edildi.")
+    p = Ozet("istanbul-kucukcekmece", getir=None, getir_metin=None).bol(k(), metin)
+    assert [(x.karar_no, x.tarih) for x in p] == [
+        (111, "2026-12-11"), (112, "2026-12-11"), (113, "2026-12-11"), (114, "2026-12-11"), (115, "2026-12-12")]
+    assert p[1].metin == p[1].konu == "Resmi kurumlara araç verilmesi, kabul edildi."
+    assert p[0].metin.endswith("kabul edildi.") and p[1].kaynak_id == "belge.pdf#112"
+    assert p[2].metin.startswith("18.11.2025 tasdik") and "87 sayılı yazı" in p[3].metin

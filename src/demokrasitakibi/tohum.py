@@ -64,6 +64,10 @@ Fatih'te de aynı belge birkaç karara bağlanmış. İçeriği başka bir karar
 İki kayıtta (İBB 2016/1638, Çatalca 2015/48) yanlış olan başlıktı. İBB 2013/1409'un altındaki Gaziosmanpaşa metni
 ayrı kayıt oldu (`18442-metin`; karar no bilinmiyor).
 
+24.12.2026, birbirine karışan özet tablosu satırları: Küçükçekmece'de (2014-2026) ve Şişli'de (2026/16-17) tarihi
+bozuk ya da konusu tarihle başlayan satırlar bir önceki kararın metnine eklenmişti; 37 karar ayrı kayıt oldu, önceki
+kararların metni düzeltildi. Küçükçekmece 2024'te kaynak iki karara da 55 numarasını vermiş; ikincisi `#55-2`.
+
 Bir kayıtta `"duzeltme": true` varsa ve havuzdaki metin/karar no farklıysa,
 havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için).
 `"tarih_duzeltme": true` olan kayıtta yalnızca tarih ve başlık havuza yazılır; metin ve Halk Özeti'ne dokunulmaz.
