@@ -52,6 +52,10 @@ N, M = "10000000146", "11111111110"
     ("bilirkişi listesi\n3\n1000000014\nALİ\nVELİ", "bilirkişi listesi\n3\n\nALİ\nVELİ"),
     # sıra numarasına bitişik, OCR'da sağlaması bozulmuş numara
     ("bilirkişi listesi\n5-10000000147 Ali VELİ", "bilirkişi listesi\n5- Ali VELİ"),
+    # listede tek başına, bir hanesi yanlış numara; parantezde etiketli, bir hanesi fazla ya da eksik numara
+    ("Bilirkişi listesi 1 AYŞE CAN 2 10000000147 ALİ VELİ 3 CAN", "Bilirkişi listesi 1 AYŞE CAN 2 ALİ VELİ 3 CAN"),
+    ("3-Ayşe CAN 4-Ali VELİ (T.C:100000001467) 5-Can", "3-Ayşe CAN 4-Ali VELİ 5-Can"),
+    ("yer alan (Ruhsat No 541, T.C. 1000000014) Lokanta", "yer alan (Ruhsat No 541) Lokanta"),
 ])
 def test_numara_ve_ibaresi_silinir(once, sonra):
     assert tc_sil(once) == sonra
