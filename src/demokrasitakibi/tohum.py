@@ -67,6 +67,10 @@ ayrı kayıt oldu (`18442-metin`; karar no bilinmiyor).
 24.12.2026, birbirine karışan özet tablosu satırları: Küçükçekmece'de (2014-2026) ve Şişli'de (2026/16-17) tarihi
 bozuk ya da konusu tarihle başlayan satırlar bir önceki kararın metnine eklenmişti; 37 karar ayrı kayıt oldu, önceki
 kararların metni düzeltildi. Küçükçekmece 2024'te kaynak iki karara da 55 numarasını vermiş; ikincisi `#55-2`.
+Bahçelievler (`istanbul-bahcelievler.json.gz`): karar özeti PDF'lerinin metin katmanı bozuk olduğundan kararlar
+karışıyor, bir kısmı hiç görünmüyordu. Şubat 2025 – Kasım 2026 belgeleri (Şubat 2025 görüntü, Aralık 2025 ayrı sayfada)
+sayfa görüntüsünden okundu: 143 karar, bunların 99'u yeni; karışık 8 kayıt `kaldir` ile siliniyor. 2026/47
+ve 2025/6 numaralı kararlar yayımlanan belgelerin hiçbirinde yok.
 
 Bir kayıtta `"duzeltme": true` varsa ve havuzdaki metin/karar no farklıysa,
 havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için).
