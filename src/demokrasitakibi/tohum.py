@@ -84,7 +84,7 @@ başlık ya da konu farklıysa ikisi güncellenir, Halk Özeti'ne dokunulmaz.
 belgeler (ör. taranmış aylık karar PDF'i) sonradan OCR ile bölününce, belgenin metinsiz
 tek kaydı yerine karar karar kayıtlar gelir.
 
-25.12.2026, Ankara'da kişilerin özel bilgileri: yardım, engelli, taziye ve bilirkişi kararlarının metninde
+25.12.2026, Ankara ve İstanbul'da kişilerin özel bilgileri: yardım, engelli, taziye, bilirkişi ve itiraz kararlarının metninde
 geçen sağlık durumu, ev adresi (mahalle adı kalır) ve baba adları silindi; değişen kayıtlar `duzeltme` işaretli.
 """
 from __future__ import annotations
