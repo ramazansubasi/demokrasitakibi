@@ -77,11 +77,15 @@ sayfa görüntüsünden okundu: 143 karar, bunların 99'u yeni; karışık 8 kay
 ve 2025/6 numaralı kararlar yayımlanan belgelerin hiçbirinde yok.
 
 Bir kayıtta `"duzeltme": true` varsa ve havuzdaki metin/karar no farklıysa,
-havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için).
+havuzdaki kayıt tohumdakiyle değiştirilir (sitedeki yanlış PDF gibi durumlar için). Metin aynı, yalnız
+başlık ya da konu farklıysa ikisi güncellenir, Halk Özeti'ne dokunulmaz.
 `"tarih_duzeltme": true` olan kayıtta yalnızca tarih ve başlık havuza yazılır; metin ve Halk Özeti'ne dokunulmaz.
 `"kaldir": true` olan kayıt havuzdan silinir: metni okunamadığı için bölünemeyen toplu
 belgeler (ör. taranmış aylık karar PDF'i) sonradan OCR ile bölününce, belgenin metinsiz
 tek kaydı yerine karar karar kayıtlar gelir.
+
+25.12.2026, Ankara'da kişilerin özel bilgileri: yardım, engelli, taziye ve bilirkişi kararlarının metninde
+geçen sağlık durumu, ev adresi (mahalle adı kalır) ve baba adları silindi; değişen kayıtlar `duzeltme` işaretli.
 """
 from __future__ import annotations
 
@@ -162,6 +166,13 @@ def ice_aktar(depo: Depo, yol: str | Path) -> dict:
                 eski.tarih, eski.baslik = k.tarih, k.baslik or eski.baslik
                 depo.kaydet(eski)
                 sonuc["tarihi_duzeltildi"] = sonuc.get("tarihi_duzeltildi", 0) + 1
+                continue
+            if (r.get("duzeltme") and eski and eski.metin == k.metin
+                    and (eski.baslik != k.baslik or (k.konu and eski.konu != k.konu))):
+                # yalnız başlığı ya da konusu düzeltilmiş; özet ve eşleşme aynen kalır
+                eski.baslik, eski.konu = k.baslik, k.konu or eski.konu
+                depo.kaydet(eski)
+                sonuc["basligi_duzeltildi"] = sonuc.get("basligi_duzeltildi", 0) + 1
                 continue
             if not r.get("duzeltme") or (eski and eski.metin == k.metin):
                 sonuc["atlandi"] += 1

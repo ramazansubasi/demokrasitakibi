@@ -27,6 +27,9 @@ from demokrasitakibi.telefon import telefon_sil
     # Listede sabit hat kaldıysa sütun başlığı da kalır
     ("Adı Soyadı Telefon No 1. Ali VELİ 0532-000-00-00 2. Ayşe CAN 0212-000-00-00",
      "Adı Soyadı Telefon No 1. Ali VELİ 2. Ayşe CAN 0212-000-00-00"),
+    # Etiketi yalnız sütun başlığında olan, 0'sız yazılmış liste
+    ("ADI ADRES TELEFON Ali VELİ Gül Cad. No:7 5320000000 Ayşe CAN Lale Sok. 5/3 5330000000 Can ER Köy 5420000000",
+     "ADI ADRES TELEFON Ali VELİ Gül Cad. No:7 Ayşe CAN Lale Sok. 5/3 Can ER Köy"),
 ])
 def test_cep_telefonu_silinir(once, sonra):
     assert telefon_sil(once) == sonra
@@ -46,6 +49,8 @@ def test_cep_telefonu_silinir(once, sonra):
     "(adres no:5184303310) nolu taşınmaz",
     "500 500 550 550 2001 - 3000 m² arasında",
     "500-750-1000-2000-3000 m2 alanlı parseller",
+    "Telefon arızası: Adres No: 5440340775 park, Adres No: 5440340776 bahçe, vergi no 5440340777 olan",
+    "Yazıda 5320000000 vergi numaralı mükellefin telefon borcu",
     "68.276.5070.F554.34114.08.05.03.05.50.02",
 ])
 def test_baska_sayilara_dokunulmaz(metin):

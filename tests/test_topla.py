@@ -180,6 +180,15 @@ def test_tohum_duzeltme_havuzdakinin_ustune_yazar(tmp_path):
     assert k.karar_no == 170 and k.tarih == "2025-11-03" and "komisyon" in k.metin
     # aynı düzeltme ikinci kez uygulanmaz
     assert ice_aktar(depo, yol) == {"yeni": 0, "atlandi": 1}
+    # yalnız başlığı ve konusu düzeltilen kayıtta özet kalır
+    k.halk_ozeti = "Komisyonun adı değişti."
+    depo.kaydet(k)
+    yaz({"kaynak_id": "x", "tarih": "2025-11-03", "karar_no": 170, "metin": "KARAR NO 170 komisyon adı",
+         "baslik": "Yeni başlık", "konu": "Yeni konu", "duzeltme": True})
+    assert ice_aktar(depo, yol) == {"yeni": 0, "atlandi": 0, "basligi_duzeltildi": 1}
+    k = depo.getir(k.id)
+    assert (k.baslik, k.konu, k.halk_ozeti) == ("Yeni başlık", "Yeni konu", "Komisyonun adı değişti.")
+    assert ice_aktar(depo, yol) == {"yeni": 0, "atlandi": 1}
 
 
 def test_tohum_tarih_duzeltme_yalniz_tarihi_yazar(tmp_path):

@@ -7,7 +7,9 @@ Bilirkişi, muhtarlık ve komisyon listelerinde kişilerin cep telefonu yazabili
     "1- Ali VELİ - Tel 532 000 00 00"        → "1- Ali VELİ"
 
 Sabit hatlara, belediyelerin kendi hatlarına ve evrak, adres, bütçe numaralarına dokunulmaz. Bu
-yüzden başında 0 ya da +90 olmayan sayı ancak telefon etiketi taşıyorsa cep telefonu sayılır.
+yüzden başında 0 ya da +90 olmayan sayı ancak telefon etiketi taşıyorsa cep telefonu sayılır. Telefon
+sütunlu isim listelerinde etiket yalnız başlıktadır; orada, ardından bir ad gelen bitişik 10 haneli
+sayılar da (metinde en az üç taneyse) silinir.
 """
 from __future__ import annotations
 
@@ -29,6 +31,9 @@ _ON_ELEME = re.compile(_GOVDE)  # kararların çoğunda yok; pahalı desen onlar
 _BASLIK = re.compile(r"(?i)(?<=soyad[ıi])\s+(?:[iİıI]rt[iİıI]bat\s+)?telefon\s*(?:no|numaras[ıi])(?![^\W\d_])")
 _SABIT = re.compile(r"(?<!\d)\(?0\s?\(?[234]\d\d\)?[\s-]?\d{3}[\s-]?\d\d[\s-]?\d\d(?!\d)")
 
+_SUTUN = re.compile(r"(?i)(?<![^\W\d_])(?:telefon|gsm)")
+_LISTEDE = re.compile(r"(?<![\w.,/:(-])(?<!no )(?<!No )(?<!NO )(?<!: )5[0345]\d{8}(?=\s+[^\W\d_]{2}|\s*$)")
+
 
 def telefon_sil(s: str) -> str:
     """Metindeki cep telefonu numaralarını siler; numara yoksa metni aynen döndürür."""
@@ -39,6 +44,8 @@ def telefon_sil(s: str) -> str:
         return m[0] if re.sub(r"\D", "", m["a"] or m["b"] or m["c"]) in _KURUM else _IZ
 
     yeni = _CEP.sub(sil, _CEP_SABIT.sub(r"\1", s))
+    if _SUTUN.search(s) and len(_LISTEDE.findall(yeni)) >= 3:
+        yeni = _LISTEDE.sub(_IZ, yeni)
     if yeni == s:
         return s
     if not _SABIT.search(yeni):
