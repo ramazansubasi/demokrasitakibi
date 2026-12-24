@@ -7,7 +7,8 @@
     veri/index.json                          ilçeler, mahalleler, sayılar, konu dağılımları
                                              (`iller[].konular`: mahalleyle eşleşenler, `konular_tum`: ilin tamamı)
     veri/mahalle/<ilce-slug>/<mahalle-slug>.json   o mahalleyi anan kararlar (yeniden eskiye)
-    veri/kapsam/<il-slug>/<yil>.json         ildeki bütün kararlar, yıl yıl ("Tüm ilçeler"; istanbul, ankara)
+    veri/kapsam/<il-slug>/<yil>.json         ildeki bütün kararlar, yıl yıl ("Tüm ilçeler"; istanbul, ankara);
+                                             "Tüm iller" görünümü il dosyalarını tarayıcıda birleştirir
     veri/kapsam/<ilce-slug>/<yil>.json       ilçe belediyesinin ve ilçenin mahallelerini anan
                                              büyükşehir kararları ("Tüm mahalleler"); tarihsizler <yil>=tarihsiz
     veri/karar/<parca>.json.gz               {id: karar} — resmî metniyle birlikte her karar bir kez;
