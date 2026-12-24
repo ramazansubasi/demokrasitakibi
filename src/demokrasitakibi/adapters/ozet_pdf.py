@@ -22,7 +22,7 @@ from typing import Iterator
 from ..metin import bosluk, kucuk, tarih_cevir
 from ..models import Belge, Karar
 from .base import Adaptor
-from .ortak import BASLIK_KARAR_NO, SATIR_OZET, baglantilar, bol_kararlar, html_metin
+from .ortak import _OCR_RAKAM, BASLIK_KARAR_NO, SATIR_OZET, baglantilar, bol_kararlar, html_metin
 
 _AY = {"ocak": 1, "subat": 2, "şubat": 2, "mart": 3, "nisan": 4, "mayis": 5, "mayıs": 5, "haziran": 6,
        "temmuz": 7, "agustos": 8, "ağustos": 8, "eylul": 9, "eylül": 9, "ekim": 10, "kasim": 11,
@@ -35,6 +35,37 @@ def yil_ay(s: str) -> tuple[int, int]:
     y = re.search(r"(?<!\d)(20\d\d|19\d\d)(?!\d)", t)
     a = next((n for ad, n in _AY.items() if ad in t), 0)
     return (int(y.group(1)) if y else 0, a)
+
+
+# SATIR_OZET'in kaçırdığı tablo satırı: tarihi bozuk ("11.12.226 112 Resmi...", "14-.03.2022 28 ...") ya da
+# konusu tarihle başlayan ("07.03.2014 46 13.12.2013 tasdik tarihli..."). Konu içindeki sayılarla karışmasın
+# diye yalnızca biten cümlenin ardında aranır ve numaranın bir önceki kararı izlemesi beklenir.
+_GEVSEK_SATIR = re.compile(r"(?<=[.|])\s+(?P<tarih>\d{1,2}[.,:/\- ]{1,3}\d{2,3}[.,:/\- ]{1,3}\d{2,4})(?!\d)"
+                           r"[^\w.]{1,4}(?:[oO]\s?)?(?P<no>[\dlI|]{1,4})\s+(?=\S)")
+
+
+def karisan_satirlari_ayir(parcalar: list[Karar]) -> list[Karar]:
+    """Özet tablosunda bir önceki kararın metnine yapışmış satırları ayrı karar yapar."""
+    numaralar = {p.karar_no for p in parcalar}
+    sonuc = []
+    for p in parcalar:
+        sonuc.append(p)
+        if p.karar_no is None or "#" not in p.kaynak_id:
+            continue
+        taban = p.kaynak_id.rsplit("#", 1)[0]
+        while True:
+            son = sonuc[-1]
+            m = next((m for m in _GEVSEK_SATIR.finditer(son.metin)
+                      if m.group("no").translate(_OCR_RAKAM) == str(son.karar_no + 1)), None)
+            if not m or son.karar_no + 1 in numaralar:
+                break
+            no = son.karar_no + 1
+            metin = son.metin[m.end():].strip()
+            son.metin = son.metin[:m.start()].strip()
+            sonuc.append(replace(son, kaynak_id=f"{taban}#{no}", karar_no=no, metin=metin,
+                                 tarih=tarih_cevir(m.group("tarih")) or son.tarih, ham=dict(son.ham)))
+            numaralar.add(no)
+    return sonuc
 
 
 class TopluPdfAdaptor(Adaptor):
@@ -63,9 +94,13 @@ class TopluPdfAdaptor(Adaptor):
             if self.OZET:
                 # Özet satırı: tarih ve numaradan sonrası kararın konusu
                 p.metin = re.sub(self.DESEN, "", p.metin, count=1, flags=re.I | re.M).strip()
-                p.konu = p.baslik = bosluk(p.metin)[:300]
             else:
                 p.baslik = f"{p.ham.get('yil') or ''} {karar.baslik} karar {p.karar_no}".strip()
+        if self.OZET and parcalar[0] is not karar:
+            if self.DESEN == SATIR_OZET:
+                parcalar = karisan_satirlari_ayir(parcalar)
+            for p in parcalar:
+                p.konu = p.baslik = bosluk(p.metin)[:300]
         return parcalar
 
 
