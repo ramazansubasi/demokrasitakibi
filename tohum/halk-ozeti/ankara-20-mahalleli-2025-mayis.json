@@ -1,0 +1,966 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "ankara-camlidere:a37dcb4236e7",
+   "ozet": "Kayabaşı ve Beyler mahallelerinin Dikilitaş mevkisinde imar planı yapılması görüşüldü; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-camlidere:64ae03eaebfc",
+   "ozet": "Kayabaşı Mahallesi'ndeki sosyal tesis, restoran, düğün salonu ve çay bahçesinin belediyenin Çamlıdere Termal Turizm şirketiyle ilgili durumu görüşüldü; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-abb:f1403093d9f4",
+   "ozet": "Yenimahalle Gazi Mahallesi Hipodrom Caddesi'ndeki soğuk hava deposu ve Toptancı Hal sosyal tesislerinin, onarımı yapacak işletmeciye yap-işlet-devret yöntemiyle verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:184c73101cce",
+   "ozet": "Kızılcahamam Başağaç Mahallesi'ne 600 metre uzaktaki Önecek Bölgesi Küme Evleri'nde suyu olmayan 7 haneye su hattı çekilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:e67107d3148e",
+   "ozet": "Şereflikoçhisar Boğaziçi Mahallesi'nde çıkarılan linyit kömürünün kalitesinin ve kapasitesinin araştırılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:e4f888c4a706",
+   "ozet": "Ayaş'ın Çanıllı Çiğdemci ve Çanıllı Uluyol mahallelerinde eskiyen cadde ve sokak levhaları ile \"Hoş Geldiniz\" levhasının yenilenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:5179df765f2d",
+   "ozet": "Sincan Malıköy Mahallesi'nde Ankara Çayı kenarındaki hafriyat döküm alanı, çiftçilerin sulama yapmasını engellediği için Ekim 2025'e kadar döküme kapatılacak veya başka çözüm bulunacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:7cfbdbf5a1ea",
+   "ozet": "Kızılcahamam merkezinde Yenice, İsmetpaşa, Kemalpaşa, Karşıyaka ve Akçay mahalleleri ile Toki Konutları arasında toplu taşıma başlatılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:6075b1701502",
+   "ozet": "Çankaya Oran Mahallesi Kudüs Caddesi'ndeki ağaçlandırma alanına, Kartalkaya'daki otel yangınında başkalarını kurtarmaya çalışırken ölen doktorların anısına \"Yiğit Gençbay ve Alp Mercan Parkı\" adı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:95035d6fc05f",
+   "ozet": "Etimesgut Yapracık ile Çankaya Yaşamkent mahalleleri sınırındaki 3294 numaralı caddenin adı \"Sarıkamış Şehitleri Caddesi\" oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:315df40fe765",
+   "ozet": "Çankaya Çiğdem Mahallesi'ndeki 1588 numaralı sokağın adı \"Şehit Mehmet Rasih Necef Sokak\" oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:be41d9ba2027",
+   "ozet": "Pursaklar'da Saray Osmangazi ve Saray Cumhuriyet mahalleleri sınırında, Özal Bulvarı üzerindeki yaya üst geçidine \"Şehit Muhammet Oğuz Kılınç\" adı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:bb604ae48052",
+   "ozet": "Bala Kartaltepe Mahallesi'nde su deposunun yanındaki isimsiz parka \"Şehitler Parkı\" adı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:eeec19986f6d",
+   "ozet": "Bala İsmetpaşa Mahallesi'nde düğün salonunun yanındaki isimsiz parka, eski Ankara Büyükşehir Belediye Başkanı Vedat Aydın'ın adı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:456b43ba4266",
+   "ozet": "Çankaya Mustafa Kemal Mahallesi'ndeki belediye müzik stüdyosuna \"Volkan Konak Müzik Stüdyosu\" adı verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:836a293e8058",
+   "ozet": "Kız Teknik Öğretmenler Derneği'nin Ayaş Hacıveli Mahallesi'ndeki 25.503,00 m²'lik arsası, derneğin adını taşıyacak bir yaşlı bakımevi yapılması şartıyla bağış olarak kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:84cf00135d80",
+   "ozet": "Keçiören Atapark Mahallesi 31642 ada 7 ve 8 parseller için istenen imar planı değişikliğinin reddi onaylandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:e4e03e77bb20",
+   "ozet": "Yenimahalle Yuva Mahallesi'nde 63455 adanın batısındaki parkta 50 m²'lik trafo yeri ayrılması onaylandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:7a26e354422e",
+   "ozet": "Yenimahalle Yakacık (Kuzey Yıldızı) Mahallesi 60330 ada 3 parsel yakınında parkta ve yolda kalan direk yerlerine ilişkin imar planı değişikliğine yapılan itirazın reddi onaylandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:c04d6aa5b853",
+   "ozet": "Pursaklar Mimar Sinan Mahallesi'nde 95007 adanın güneybatısındaki parkta trafo yeri ayrılması, bir plan notu çıkarılarak onaylandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:7709d1b8c004",
+   "ozet": "Pursaklar Fatih Mahallesi 95033 ada 11 parselde 20 katlı konut alanında yapının yola ve komşuya bırakacağı mesafeleri değiştirecek imar planı teklifi reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:9bc74fd72b89",
+   "ozet": "Mamak Cengizhan Mahallesi 36587 ada 9 parselde yeni polis merkezi için en çok 5 katlı yapı izni, zemin etüdü onaylanmadan ruhsat verilmemesi şartıyla değiştirilerek onaylandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:f8ec76f2a41c",
+   "ozet": "Gölbaşı Koparan Mahallesi'nde 123788, 123789 ve çevredeki adalar için sunulan yeni imar planı teklifi reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:3bc268da8f33",
+   "ozet": "Etimesgut Eryaman Mahallesi 49152 ada 1 parselin ve çevresinin imar planı değişikliğine yapılan itirazın reddi onaylandı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:d635b8b2f57a",
+   "ozet": "Etimesgut Şeker Mahallesi 46637 ada 1 parselde Yüksek İhtisas Üniversitesi'nin istediği imar planı değişikliği kabul edildi; 10 kat sınırı aynı kalırken özel sağlık tesisinin inşaat hakkı artırıldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:5045cfdc781c",
+   "ozet": "Çankaya Beytepe Mahallesi'nde 286 ile 303 arasındaki adalarda, yola göre çukurda kalan evler için istenen imar planı notunun reddi onaylandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:5e9e05ff15eb",
+   "ozet": "Ayaş Yağmurdede Mahallesi 182 ada ve çevresinde kırsal konut, turizm ve kamp alanları kuracak imar planı, değiştirilerek onaylandı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:05fa305af7ed",
+   "ozet": "Etimesgut Fevziye Mahallesi'nde 85281 numaralı parselasyon planı sınırlarında, üst ölçekli nazım imar planı daha önce onaylanan plana uygun hâle getirildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:938e50bd51ff",
+   "ozet": "Sincan Çoğlu Mahallesi'nde 102, 115, 116 ve 478 adalar ve çevresi için hazırlanan imar planı değişikliği teklifi geri gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:ccf70bffc334",
+   "ozet": "Polatlı Sinanlı Mahallesi'nde itiraz üzerine güneş enerjisi santrali planı, 102 ada 238 parsel de katılarak yaklaşık 18,6 hektar santral ve 6,3 hektar yol ve yeşil alan olacak şekilde değiştirilerek onaylandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:dc23d2542eb4",
+   "ozet": "Şereflikoçhisar'ın Hacıenbiya ve Tuzlu mahallelerinde duvarları yıkılıp tarlaları su altında bırakan sulama kanallarının onarımı için Şereflikoçhisar Belediyesi ile ortak proje yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:6373181beea4",
+   "ozet": "Çubuk Yazır Mahallesi 190794 ada 9 parseldeki 50 m²'lik alan, Ürün İşleme Tesisi'nin elektriği için 29 yıllığına 1,00 TL sembolik bedelle TEDAŞ'ın kullanımına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-abb:b7b6c7c18abe",
+   "ozet": "Etimesgut Yukarıyurtçu (Atayurt) Mahallesi 62784 ada 7 parsel, Etimesgut Sosyal Yaşam Merkezi'nin elektriği için 29 yıllığına 1,00 TL sembolik bedelle TEDAŞ'ın kullanımına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:e1d75aa85813",
+   "ozet": "Fevziye Mahallesi'nde 874.891,71 m² ve 1.018.092,57 m²'lik iki meranın konut için kullanılabilmesi amacıyla, bölgede imar planı yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:e008ecf0e64f",
+   "ozet": "Süvari Mahallesi 130217 ada 1 parseldeki 46.101,00 m²'lik kentsel dönüşüm alanının kat karşılığı inşaat için ihaleye çıkarılmasına yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:56264cd9ff23",
+   "ozet": "Yavuz Selim Mahallesi 47461 ada 1 parselin yanındaki ağaçlandırma alanına isim verilmesi teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:08f31a5f07f8",
+   "ozet": "Saray Mahallesi'nde 220425, 220426, 220428 ve 220431 adalarda sanayi ve depolama alanlarının büyüklüğü değiştirilmeden daha kullanışlı bir yere taşınması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:b5ecb508c963",
+   "ozet": "Saray Mahallesi'nde 3407 adanın batısındaki parkta 50 m²'lik trafo yeri ayrıldı; çevresi tel kafesle kapatılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-sincan:03857af9a915",
+   "ozet": "Törekent Mahallesi'nden geçen Sincan-Ankara Sanayi 2 elektrik hattının 6 ve 7 numaralı direkleri arasındaki bölümün yeri değiştirilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-sincan:b695451300dc",
+   "ozet": "Fatih Mahallesi'ndeki Sincan Fuar ve Kongre Merkezi, etkinlikler için iç alanı günlük 115.000 TL + KDV, dış alandaki stantları m² başına günlük 500 TL + KDV ile kiralanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cankaya:873f2d6467a7",
+   "ozet": "Çankaya'nın kırsal mahallelerine doğal gaz getirilmesi için, Yakupabdal, Orta İmrahor, Aşağı İmrahor ve Karataş muhtarlarının istemi üzerine gerekli işlemlerin yürütülmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cubuk:fb83147e14bd",
+   "ozet": "Sığırlıhacı, Tuğla ve Kutuören arasındaki bağlantı yolunun asfaltlanması için ilgili kurumlarla yazışma başlatılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cubuk:4cf8faccfcdf",
+   "ozet": "Sığırlıhacı Mahallesi'nde mevsim koşulları yüzünden kullanılamayan arazi yolları, belediye imkânları ölçüsünde temizlenip düzeltilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:fc2f75fa81f6",
+   "ozet": "Kurban Bayramı'nda 2025 yılı kurban satış yeri, 49319 ada 1 parsel ile çevresindeki yeşil alan ve yollara kurulacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:7767284debba",
+   "ozet": "Eryaman Mahallesi 45886 ada 2 parselde yeni trafo yapılması için 50,00 m²'lik alan 25 yıllığına TEDAŞ'a verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:563660301641",
+   "ozet": "Fevziye Mahallesi'nde 874.891,71 m² ve 1.018.092,57 m²'lik iki meranın kullanım amacının değiştirilebilmesi için bölgede imar planı yapılması teklifi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:d0c5708f3a7f",
+   "ozet": "Süvari Mahallesi 130217 ada 1 parseldeki 46.101,00 m²'lik kentsel dönüşüm alanının kat karşılığı inşaat için ihaleye çıkarılması teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:ab5eb7ca36cf",
+   "ozet": "Orhaniye Mahallesi'nde 220408 adanın doğusundaki parkta 50 m²'lik trafo yeri ayrıldı; çevresi tel kafesle kapatılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:f04b1a6fcce5",
+   "ozet": "Yıldırım Beyazıt Mahallesi'nde Erenköy Sokak ile Kanaviçe, Millet, Sakarya, Vatan ve Preveze caddelerine asfalt dökülecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:42c05a779a46",
+   "ozet": "Alpagut Mahallesi'nin sorunlarının araştırılıp eksiklerinin giderilmesi için Fen İşleri görevlendirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:5da742afb52c",
+   "ozet": "Ufuktepe Mahallesi'nde 2019-2024 yılları arasında yapılan belediye yatırımlarını araştıran komisyon raporu kabul edildi; bulguları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kecioren:3cdab0f10d1a",
+   "ozet": "Sancaktepe Mahallesi'ndeki parklarda yapılan belediye çalışmalarını araştıran komisyon raporu kabul edildi; bulguları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kecioren:43fc7f85b4bf",
+   "ozet": "19 Mayıs Mahallesi'nde yapılan asfalt, kaldırım, merdiven ve yol bakımı işlerini araştıran komisyon raporu kabul edildi; bulguları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-mamak:fd770d722347",
+   "ozet": "Durali Alıç Mahallesi 36663 ada 1 parseldeki Sosyal Tesis ve Pazar Alanı'nda belediyeye ait 1.395,09 m²'lik depolu dükkân satılacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-nallihan:ae429cedaf81",
+   "ozet": "Çamalan (Gerede) Mahallesi'nde 150021 ile 150036 arasındaki adalarda bulunan birçok parselin satılması kabul edildi; 150035 ada 1, 2 ve 3 parseller için komisyona ek süre verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-polatli:7e32a0e0f9b5",
+   "ozet": "Zafer Mahallesi'ndeki Soğancılar Borsası'nın imar planı, dere yataklarını boşaltmak ve yolları yeniden düzenlemek için değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-polatli:346acf231176",
+   "ozet": "İstiklal Mahallesi'nde 1751, 1752 ve 1753 adalardaki yaklaşık 5 metrelik yol imar planında 7 metreye çıkarıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-pursaklar:402ceaa1190b",
+   "ozet": "Tevfik İleri Mahallesi'nde 95733 ada 2 parselin batısındaki parkta trafo yeri ayrıldı; çevresi koruyucu tel çitle çevrilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-akyurt:724f352ee8f1",
+   "ozet": "Güzelhisar Mahallesi'nde imar planında okul için ayrılmış 5 alanın listesi uygun bulundu; bunlardan 1874 ada 1 parselde Güzelhisar İlkokulu var.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cubuk:61ae886233d4",
+   "ozet": "Yıldırım Beyazıt Mahallesi Şeyh Şamil Bulvarı'nda esnafın yakındığı çift taraflı park ve silik yaya geçidi çizgileri için Emniyet ve Büyükşehir ile yazışma yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:d917278c958e",
+   "ozet": "Etimesgut Belediyesi Kent Tiyatrosu'nun oyuncuları ve teknik personeli için disiplin kuralları ve hizmet sözleşmesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:0ea9e34966e5",
+   "ozet": "Süvari Mahallesi 45234 ada 1 parselde yapımı tamamlanan kreş ve gündüz bakımevine \"Türkan Saylan\" adı verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:81d8ff1d1173",
+   "ozet": "İstasyon Mahallesi'ndeki 15 Temmuz Şehitleri Anıtı'nın Tunahan Mahallesi'ndeki hatıra ormanına taşınmasına ilişkin rapor, yeniden incelenmek üzere komisyona geri gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-golbasi:365579d25ad5",
+   "ozet": "Gölbek Mahallesi'nin altyapı sorunları görüşüldü; sonucu bilinmiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-golbasi:327417afab60",
+   "ozet": "Gölbek Mahallesi'nde cami ve lojmanın çevresinin düzenlenmesi görüşüldü; sonucu bilinmiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-golbasi:65d663f575a7",
+   "ozet": "Yağlıpınar Mahallesi'nin kültürel geçmişi görüşüldü; sonucu bilinmiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kahramankazan:306a2d18b243",
+   "ozet": "D-750-06 karayoluna cephesi olan parsellerde yapıların yola bırakacağı mesafenin 45 metreden 25 metreye indirilmesi teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-mamak:7615504c2477",
+   "ozet": "Mamak'ta Ramazan ayında Başak, Akdere ve Derbent mahallelerine kurulan üç iftar çadırında 40.900 kişiye yemek verildiğini bildiren rapor kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-altindag:53115a32e659",
+   "ozet": "Baraj Mahallesi sakinlerinin ring servisi istemine ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-cubuk:bc820d800755",
+   "ozet": "Cumhuriyet Mahallesi'nde Şehit Emre Tunca İlkokulu'nun yetersiz kalan bahçesini büyütmek için bitişiğindeki park, eğitim alanına katıldı; onay için Büyükşehir'e gönderilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cubuk:3a290605a975",
+   "ozet": "Karaman Mahallesi 101 ada 1 parseldeki tarım ve hayvancılık tesis alanının inşaat hakkını iki katına çıkaracak imar planı değişikliği, yeniden incelenmek üzere geri gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cubuk:8c1e1ef0990a",
+   "ozet": "Mutlu Mahallesi'nin kırsal yerleşik alan sınırlarının belirlenmesi teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:e03fa29c6470",
+   "ozet": "Tatlıca Mahallesi 210010 ada 1 parseldeki Gençlik Merkezi'nin doğusunda bulunan parkta, yeni İlçe Emniyet Müdürlüğü binası için yer ayrıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:dfdfae9fed65",
+   "ozet": "Fatih Sultan Mahallesi'nde Başkent Üniversitesi ile Eskişehir Yolu arasındaki alanın imar planı değişikliğine yapılan 3 itiraz reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:b4ce5f5b10af",
+   "ozet": "Süvari Mahallesi 45234 ada 1 parselde yapımı tamamlanan kreş ve gündüz bakımevine isim verilmesi teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-golbasi:ed0f81b53f52",
+   "ozet": "Günalan (Holos) Mahallesi 2 ada 1 parseldeki 3.838,00 m²'lik yerin köy konağı yapılması için Büyükşehir'e verilmesi görüşüldü; sonucu bilinmiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:22f81a8043f6",
+   "ozet": "Türkşerefli Mahallesi 111 ada 1 parseldeki 595,00 m²'lik yer, taziye evi ve sosyal tesis yapılması için 25 yıllığına bedelsiz olarak Ankara Büyükşehir Belediyesi'ne verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:0085a559e998",
+   "ozet": "Yükseltepe Mahallesi'nde belediyeye ait taşınmazları araştıran komisyon raporu kabul edildi; bulguları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-mamak:4e7fd56dd4a6",
+   "ozet": "Mamak'taki gecekondu dönüşümü raporu kabul edildi: 5157 riskli yapı ve 1678 metruk yapı yıkıldı, Diriliş ve Altıağaç-Karaağaç-Hüseyingazi projelerinde biten etapların konutları teslim edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-mamak:994f1a11ea80",
+   "ozet": "Mamak'ta 2025'in ilk üç ayındaki yatırımların raporu kabul edildi: Gülveren Gençlik Merkezi'nin yapımı, Çağlayan'da yol bakımı ve Hidayet Türkoğlu Spor Salonu çatısına güneş santrali sürüyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-sincan:d775c2ad2eda",
+   "ozet": "Törekent Mahallesi 308 numaralı sokakta 2066 ve 2067 adalardaki 5202 m²'lik parka \"Arda Güler\" adı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-sincan:797648c6aeef",
+   "ozet": "Fevzi Çakmak Mahallesi'nde 1284 adanın kuzeyindeki parkta trafo yeri ayrıldı; yer, kuzeydeki yola paralel olacak şekilde düzeltildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-sincan:a81bb838092b",
+   "ozet": "Sincan'da çoğu konut ve sanayi arsası olan, toplam 103.763,44 m²'lik 105 belediye taşınmazının satılması için yetki verildi; Anayurt, Cumhuriyet ve Osmaniye mahallelerindeki arsalar da listede (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-yenimahalle:ea5be0c48ab9",
+   "ozet": "Susuz Mahallesi'nde 63354 adanın güneyindeki parkta 10x5 metrelik trafo yeri ayrıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-yenimahalle:5578061aacfa",
+   "ozet": "Susuz Mahallesi'nde itiraz kabul edildi: 1515 m²'lik belediye hizmet alanı 62667 ile 62669 adalar arasındaki parka taşınacak, trafonun bulunduğu eski yeri yeniden park olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-yenimahalle:402297bd5917",
+   "ozet": "Kentkoop Mahallesi'nin eksiklerine ilişkin rapor kabul edildi: saha çalışmaları yapıldı, talepler doğrultusunda gerekli işlemler başlatılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-altindag:0e0a03ca2425",
+   "ozet": "Karapürçek Mahallesi 21243 ada 5 parselin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-altindag:f34c0fde436e",
+   "ozet": "Karapürçek Mahallesi 22617 ada 2 parselin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-altindag:c3c65c68ad08",
+   "ozet": "Karapürçek Mahallesi 24056 ada 5 ve 9 parsellerin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-altindag:a3f05964c4cd",
+   "ozet": "Ulubey Mahallesi 24605 ada 2 parselin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-altindag:949d3af1c79e",
+   "ozet": "Ulubey Mahallesi 24249 ada 1 parselin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-altindag:f6397703ee80",
+   "ozet": "Ulubey Mahallesi 23398 ada 2 parselin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-altindag:579be405cfd1",
+   "ozet": "Battalgazi Mahallesi 24337 ada 2 parselin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-altindag:ec138502b050",
+   "ozet": "Feridun Çelik Mahallesi 24117 ve 24118 adaların imar planı değişikliğine ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-altindag:a51a31c05df1",
+   "ozet": "Güneşevler Mahallesi 24262 ada 1 ve 2 parsellerin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-altindag:a56415ec6635",
+   "ozet": "Hacettepe Mahallesi 4742 ada 8 ve 10 parsellerin imar planı değişikliği teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:af728501ee26",
+   "ozet": "Başağaç Mahallesi 446 ada 32 ve 34 parseller için hazırlanan imar planına ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:76642f83a6ed",
+   "ozet": "Ayvaşık Mahallesi 2110 ada 1 parseldeki eğitim alanının kat yüksekliğini değiştiren imar planına ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:d6037056a072",
+   "ozet": "Hacıkara Mahallesi 2092 adanın imar planına ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:777b808d3d0c",
+   "ozet": "Kurtuluş Mahallesi 1714 ada 1 parselin imar planına ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:b89cb4efd474",
+   "ozet": "Ayvaşık Mahallesi 963 ada 1, 2, 3, 5 ve 6 parsellerin imar planına ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:aa69de420b31",
+   "ozet": "Ayvaşık Mahallesi 950 ada 17 ve 18 parsellerin, eşi vefat etmiş kadınlara konut desteği projesi için 25 yıllığına Beypazarı Kaymakamlığı'na verilmesi kararı iptal edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:25d2ffb1ccdb",
+   "ozet": "Dibecik Mahallesi 129 ada 1 parseldeki 10.529,99 m²'lik belediye arsasının satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:e406ba716fca",
+   "ozet": "Kurtuluş Mahallesi 1711 ada 1 parseldeki 141,00 m²'lik belediye hissesi, arsanın diğer hissedarlarına satılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:ffb03239886a",
+   "ozet": "Belediye, Kızılcasöğüt Mahallesi 118 ada 1 parseldeki 13.466,99 m²'lik hazine arazisinin kullanım hakkı ihalesine katılacak; burada eğitim, sağlık, tarım ve sosyal tesis gibi yapılar düşünülüyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:b93d314f4d13",
+   "ozet": "Ayvaşık Mahallesi Akyazı mevkisindeki yukarı sanayi alanının kat yüksekliğini değiştiren imar planı teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:71759102d351",
+   "ozet": "Ayvaşık Mahallesi 155011 ada 1 parselin imar planı değişikliği teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:2aaa04173fde",
+   "ozet": "Kırbaşı Mahallesi Akdemir mevkisi ile Mahmutlar kavşağı arasındaki yolu yaklaşık 15 km'den 6 km'ye düşüren ara yolun asfaltlanması istemi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cankaya:85aad7ed0cda",
+   "ozet": "Birlik Mahallesi 28452 ada 6 ve 7 parsellerde Ordu Yardımlaşma Kurumu'nun istediği imar planı değişikliği, üst ölçekli plana uymadığı için reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cankaya:4c997b2f9ab9",
+   "ozet": "İlkbahar Mahallesi 28069 ada 4 ve 5 parsellerin birleştirilmesine yönelik imar planı değişikliği kabul edildi; 2 kat sınırı değişmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cankaya:74f695c6eb1e",
+   "ozet": "Oran Mahallesi'nde 7860 ve 27016 adalardaki parsellere en çok 2 kat, 9998 ada 1 parsele en çok 8 kat yapı izni tanımlayan imar planı değişikliği kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cankaya:2b90ed8a7ee5",
+   "ozet": "Birlik Mahallesi 13616 ada 3 parselde Aile Sağlığı Merkezi ve 112 istasyonu için yapılan imar planı değişikliğine gelen itiraz, gerekçesi anlaşılmadığı için reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cankaya:5416c68e754d",
+   "ozet": "Dodurga ve Alacaatlı mahallelerinde konut sayısının ortalama 150 metrekarelik daireye göre hesaplanmasına yapılan itirazlar reddedildi; plan notunun başka bir maddesine yapılan itiraz kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cubuk:cc52d5de6e85",
+   "ozet": "Yukarı Çavundur'da yapılabilecek çalışmalar ile İkipınar Mahallesi'nin altyapı sorunlarının ve kurban hazırlıklarının araştırılması gibi öneriler komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:873e08dcb7f9",
+   "ozet": "Eryaman Mahallesi 45886 ada 2 parselde yeni trafo için 50,00 m²'lik alanın 25 yıllığına TEDAŞ'a verilmesi teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:4054402e5175",
+   "ozet": "İstasyon Mahallesi'ndeki 15 Temmuz Şehitleri Anıtı'nın Tunahan Mahallesi'ndeki hatıra ormanına taşınması teklifi komisyona gönderildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-golbasi:98b797855b0a",
+   "ozet": "Koparan Mahallesi'ndeki kadastro çalışmalarında görev yapacak bilirkişilerin belirlenmesi görüşüldü; sonucu bilinmiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:3209813e9f2c",
+   "ozet": "Yurtbeyli Mahallesi için kırsal yerleşim ve gelişim imar planı yapılması, plan sınırında mera varsa kullanım amacının değiştirilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:edb311c2fddd",
+   "ozet": "Atatürk Mahallesi 221285 ada 2 parseldeki 2.103,00 m²'lik belediye arsasının ihaleyle satılması için yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:e9f64747a114",
+   "ozet": "Örencik Göleti'nden verilecek sulama suyunun m³ fiyatı 4.00 lira, kart ücreti 200.00 lira olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:7698210d04a2",
+   "ozet": "Atatürk Mahallesi Ören Sokak'ın aşırı bozulan asfaltının onarılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:d58bc0bafaec",
+   "ozet": "Akçaören Mahallesi'nin sorunlarının araştırılması önerisi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kalecik:2130f57a186d",
+   "ozet": "Şenyurt Mahallesi 205190 ada 1 parseldeki 10089,24 m²'lik otogar alanı ticaret alanına çevrildi; bitişikteki diğer otogar alanı yeterli görüldü.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:45ed56c8c266",
+   "ozet": "Kavacık Subayevleri Mahallesi 31970 ada 2 parsel ile 33850 ada 1 parselin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kecioren:a244082968f2",
+   "ozet": "Şehit Kubilay Mahallesi 30490 ada 18 parselin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kecioren:eaa5545398f8",
+   "ozet": "Kalaba Mahallesi 16251 ve 16252 adalar için hazırlanan kentsel dönüşüm imar planı teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:4b44b993f1c8",
+   "ozet": "Hasköy Mahallesi'nde 2024-2025 yılları arasında yapılan belediye yatırımlarının araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:63379213e77b",
+   "ozet": "Bağlarbaşı Mahallesi'ndeki parklarda yapılan belediye çalışmalarının araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:0d24d3e077c0",
+   "ozet": "Çaldıran Mahallesi'nde 2024-2025 yılları arasında yapılan asfalt, kaldırım, merdiven ve yol bakımı işlerinin araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:1203e5a6a36d",
+   "ozet": "Yayla Mahallesi'nde engelli rampası ve iz yol gibi düzenlemelerin bulunup bulunmadığının araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:a9fd1c78fe21",
+   "ozet": "Uyanış Mahallesi'nde belediyeye ait taşınmazların araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-pursaklar:58302e53c5bf",
+   "ozet": "Tevfik İleri Mahallesi Serap Sokak'ta çöp konteynerinin yanında çöken asfaltın, bütçe elverdiğince onarılması uygun görüldü.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:51b4b6e588b4",
+   "ozet": "Tepeköy Mahallesi için kırsal yerleşim ve gelişim imar planı yapılması, plan sınırında mera varsa kullanım amacının değiştirilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-akyurt:7dd43167b806",
+   "ozet": "Timurhan Mahallesi 907 ada 19 parselin imar planı değişikliği, çiftçilerin yeni teknolojilere teşviki ve Babalar Günü programı gibi konular komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-altindag:8fd0755288bb",
+   "ozet": "Örnek Mahallesi 7023 ada 22 parselde kişiye ait 93 m²'lik hissenin satın alınması ve Karacaören Mahallesi'ndeki belediye hisselerinin ihaleyle satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-altindag:ee9c5566298f",
+   "ozet": "Zübeyde Hanım, Önder, Ulubey ve Örnek mahallelerinin de olduğu yerlerde kentsel dönüşüm çalışmalarının yürütülmesi kabul edildi; ekipler ailelerle tek tek görüşecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-altindag:4dff2de75e2e",
+   "ozet": "Baraj Mahallesi'ne pazar yeri yapılacak; yeri TOKİ'den alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-altindag:28dc8eb80ce6",
+   "ozet": "Zübeyde Hanım Mahallesi'ne kreş yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-altindag:45d9b84953b1",
+   "ozet": "Karacaören Mahallesi'ne kreş yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-altindag:35d2716dae8e",
+   "ozet": "Karacaören Mahallesi'ne taziyelerde ve emeklilerin günlük kullanımında yararlanılacak bir sosyal tesis yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-altindag:1276d895e1c3",
+   "ozet": "Zübeyde Hanım Mahallesi'nde askeriyeden alınan yere kültür merkezi yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-altindag:cb6e47e54667",
+   "ozet": "Karacaören Mahallesi'ne düşük ücretle hizmet verecek bir düğün salonu yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-altindag:6f472471d951",
+   "ozet": "Karacaören Mahallesi'ne yeni pazar yeri yapılacak; mahalleli eski yerin uzaklığından yakınıyordu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-altindag:3f4ada9ad5b0",
+   "ozet": "Baraj Mahallesi'ne kültür merkezi yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-altindag:0c37e028b1f0",
+   "ozet": "Baraj Mahallesi'nde TOKİ'ye ait bir arsaya kütüphane yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-altindag:8c94ac11a9d5",
+   "ozet": "Karacaören Mahallesi'nde yaklaşık 15-20 dönümlük alana park ve bisiklet parkı yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-camlidere:f57c37fb379e",
+   "ozet": "Çamköy Mahallesi'ndeki yangında evi yanan veya hasar gören vatandaşlara malzeme yardımı yapılması görüşüldü; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-camlidere:9b0730a5eb86",
+   "ozet": "Elmalı Mahallesi'nde üzerinde su deposu bulunan 114 ada 8 ve 131 ada 17 parsellerin ASKİ'ye verilmesi görüşüldü; sonucu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-elmadag:fd09936c2c28",
+   "ozet": "Deliler, Süleymanlı, Aşağı ve Yukarı Kamışlı ile Taburlar mahallelerinin Balaban Çayı'na akan kanalizasyonu için arıtma tesisi kurulması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:edcbfa3d0109",
+   "ozet": "Karacahasan Mahallesi'ndeki bozuk yolların ve çukurların onarılıp asfaltlanması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:1c9b3e2cb8bd",
+   "ozet": "Tatlıca Mahallesi 210010 ada 1 parseldeki Gençlik Merkezi'nin doğusunda bulunan parkta yeni İlçe Emniyet Müdürlüğü binası için yer ayrılması teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:baaa9d7d74c7",
+   "ozet": "Lalabel Mahallesi'nde 461 adanın batısındaki parkta trafo yeri ayrılması teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:901f30b55310",
+   "ozet": "Tatlıca Mahallesi 856 ada 2 parselde yapılacak konutun zemin katının dükkân olarak kullanılması istemi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:a8cc15dfd298",
+   "ozet": "Kurtuluş Mahallesi 1215 ada 1 parseldeki küçük sanayi sitesinde yapıların yola bırakacağı mesafe 10 metreden 5 metreye indirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:22a604b86c71",
+   "ozet": "Hasanoğlan Havuzbaşı Mahallesi'nde evi yanan bir kişiye 25.000 TL yardım yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:4a0b4ffe5ef4",
+   "ozet": "İsmetpaşa ve Yenice mahallelerinin birleştiği Tepebaşı ışıklarda, otobüs beklemek ve dinlenmek için kullanılan ATM'lerin yanındaki alan kapatılıp daha konforlu hâle getirilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:bc796e574dfd",
+   "ozet": "Kemalpaşa Mahallesi Cumhuriyet Meydanı'ndaki otopark yeniden düzenlenecek, uzun süre park eden araçlar kaldırılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-mamak:717de6b9f051",
+   "ozet": "Başak Mahallesi 38812 ada 14 parselde 120 m²'lik dükkânın belediyeye ait 60 m²'lik payı satılacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-polatli:062bac373b9e",
+   "ozet": "Babayakup Mahallesi 102 ada 204, 221 ve 223 parsellerdeki klinker ve çimento tesisi alanı, yapılaşma koşulları değişmeden tek parsel hâline getirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3a8331461eca",
+   "ozet": "Haymana'da kasap denetimlerinin sıklaştırılması kabul edildi; Kayabaşı ve Medrese mahallelerini kapsayan ilçe merkezi imar planı değişikliğinin sonucu ise metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  }
+ ]
+}

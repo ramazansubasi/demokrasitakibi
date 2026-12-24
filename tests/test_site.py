@@ -1,3 +1,4 @@
+import gzip
 import json
 from pathlib import Path
 
@@ -61,21 +62,23 @@ def test_disa_aktar(tmp_path):
     tuzla = next(x for x in i["ilceler"] if x["kod"] == "istanbul-tuzla")
     aydinli = next(m for m in tuzla["mahalleler"] if m["ad"] == "Aydınlı")
     assert (aydinli["sayi"], aydinli["ibb"], aydinli["ilk"], aydinli["son"]) == (2, 0, 2024, 2026)
-    assert len(i["ilceler"]) == 39
+    assert [x["slug"] for x in i["iller"]] == ["ankara", "istanbul"]
+    ist_ = next(x for x in i["iller"] if x["slug"] == "istanbul")
+    assert sum(x["il"] == "istanbul" for x in i["ilceler"]) == 39 and sum(x["il"] == "ankara" for x in i["ilceler"]) == 25
     ks = json.loads((tmp_path / "site/veri/mahalle/tuzla/aydinli.json").read_text("utf-8"))
     assert [k["tarih"] for k in ks] == ["2026-01-10", "2024-05-02"]
     assert ks[1]["kategori"] == "Park ve yeşil alan" and ks[1]["oylama"] == "Oybirliği"
     assert ks[1]["belgeler"] == ["https://x/a.pdf"]
     assert {m["ad"] for m in ks[0]["mahalleler"]} == {"Aydınlı", "Şifa"}
-    assert i["en_cok"][0]["ad"] == "Aydınlı"
+    assert ist_["en_cok"][0]["ad"] == "Aydınlı"
     # Mahalle grafiği yalnız eşleşenleri, tüm-havuz grafiği İBB kararı dahil hepsini sayar.
-    assert sum(i["konular"].values()) == 2
-    assert i["konular_tum"] == {"Park ve yeşil alan": 1, "Bütçe": 1, "Diğer": 1}
+    assert sum(ist_["konular"].values()) == ist_["mahalleli"] == 2
+    assert ist_["konular_tum"] == {"Park ve yeşil alan": 1, "Bütçe": 1, "Diğer": 1}
     # "Tüm ilçeler" ve "Tüm mahalleler" görünümleri için yıl yıl dosyalar
-    assert i["istanbul"]["sayi"] == 3 and list(i["istanbul"]["yillar"]) == ["2026", "2025", "2024"]
-    assert i["istanbul"]["yillar"]["2024"] == {"Park ve yeşil alan": 1}
+    assert ist_["sayi"] == 3 and list(ist_["yillar"]) == ["2026", "2025", "2024"]
+    assert ist_["yillar"]["2024"] == {"Park ve yeşil alan": 1}
     # İl / İlçe meclisi süzgeci için yalnız il (İBB) kararlarının yıllık sayıları
-    assert i["istanbul"]["yillar_il"] == {"2025": {"Diğer": 1}}
+    assert ist_["yillar_il"] == {"2025": {"Diğer": 1}}
     assert (tuzla["sayi"], list(tuzla["yillar"])) == (2, ["2026", "2024"])
     ist = json.loads((tmp_path / "site/veri/kapsam/istanbul/2025.json").read_text("utf-8"))
     assert [k["belediye"] for k in ist] == ["istanbul-ibb"]
@@ -85,7 +88,8 @@ def test_disa_aktar(tmp_path):
     # Sağ sütundaki ilçe kutusu için: kaynak sayfası, ilçe geneli / İBB / özetli sayıları
     assert tuzla["kaynak"].startswith("http") and "api" not in tuzla["kaynak"]
     assert (tuzla["ilce_geneli"], tuzla["ibb"], tuzla["ozetli"]) == (0, 0, 0)
-    assert i["ibb_kaynak"] == "https://www.ibb.istanbul"
+    assert ist_["bb"] == {"kod": "istanbul-ibb", "ad": "İstanbul Büyükşehir Belediyesi", "kisa": "İBB",
+                          "kaynak": "https://www.ibb.istanbul"}
 
 
 def test_ilce_geneli(tmp_path):
@@ -121,13 +125,13 @@ def test_kapsam_ibb_ve_uzun_metin(tmp_path):
     ks = json.loads((tmp_path / "site/veri/kapsam/tuzla/2025.json").read_text("utf-8"))
     m = json.loads((tmp_path / "site/veri/mahalle/tuzla/aydinli.json").read_text("utf-8"))
     assert "metin" not in ks[0] and "metin" not in m[0] and m[0]["id"] == kid
-    p = json.loads((tmp_path / f"site/veri/karar/{karar_parcasi(kid)}.json").read_text("utf-8"))
+    p = json.loads(gzip.decompress((tmp_path / f"site/veri/karar/{karar_parcasi(kid)}.json.gz").read_bytes()))
     assert len(p[kid]["metin"]) == 5000 and not p[kid]["metin_kisaltildi"]
     assert p[kid]["mahalleler"] == [{"ilce": "Tuzla", "ad": "Aydınlı"}]
     # Her karar tam bir parçada
     hepsi = {}
-    for f in (tmp_path / "site/veri/karar").glob("*.json"):
-        hepsi.update(json.loads(f.read_text("utf-8")))
+    for f in (tmp_path / "site/veri/karar").glob("*.json.gz"):
+        hepsi.update(json.loads(gzip.decompress(f.read_bytes())))
     assert len(hepsi) == 2
 
 
@@ -139,7 +143,7 @@ def test_karar_parcasi():
 def test_bos_havuz(tmp_path):
     i = disa_aktar(tmp_path / "yok.sqlite", tmp_path / "site")
     assert i["toplam_karar"] == 0 and (tmp_path / "site/veri/index.json").exists()
-    assert i["konular_tum"] == {}
+    assert all(x["sayi"] == 0 and x["konular_tum"] == {} for x in i["iller"])
 
 
 def test_konum_ve_diger_kararlar(tmp_path):
@@ -185,7 +189,7 @@ def test_konum_ve_diger_kararlar(tmp_path):
     assert (r["parsel"], r["tkgm"]) == (["8068/1"], [166661])
     # İlgili kararlar: aynı parseldeki ilçe kararı
     assert [x[1] for x in r["ilgili"]] == ["p"]
-    tam = json.loads((tmp_path / f"site/veri/karar/{karar_parcasi(r['id'])}.json").read_text("utf-8"))[r["id"]]
+    tam = json.loads(gzip.decompress((tmp_path / f"site/veri/karar/{karar_parcasi(r['id'])}.json.gz").read_bytes()))[r["id"]]
     assert tam["ilgili"][0][2] == "2025-11-06"
     # Üye seçimi: listedeki ad (evlilikle eklenen soyadıyla), listede olmayan üye adıyla
     secim = next(r for r in ibb if r["konu"].startswith("Hukuk"))
@@ -281,3 +285,23 @@ def test_cok_mahalleli_karar_butun_sinirlari_gosterir(tmp_path):
     assert ks["Kırsal yerleşik alan"]["konum"] == {"m": ["eyupsultan:Ağaçlı", "eyupsultan:Odayeri"]}
     assert "konum" not in ks["Yol çalışması"]          # sınırlardan biri bilinmiyor: eksik harita gösterilmez
     assert ks["Odayeri Mahallesi 5 ada 1 parsel satışı"]["konum"] == {"m": ["eyupsultan:Odayeri"]}  # parsel bulunamadı
+
+
+def test_ankara_ayri_il(tmp_path):
+    """Her ilin kararları, büyükşehri ve konuları kendi kapsamında; günü bilinmeyen karar ayıyla gösterilir."""
+    db = tmp_path / "k.sqlite"
+    depo = Depo(db)
+    depo.kaydet(Karar(belediye="istanbul-tuzla", kaynak_id="a", tarih="2024-05-02", konu="Bütçe", mahalleler=["Aydınlı"]))
+    depo.kaydet(Karar(belediye="ankara-abb", kaynak_id="b", tarih="2024-06-01", konu="Park yapımı",
+                      ilce_mahalleler={"ankara-cankaya": ["Kızılay"]}))
+    depo.kaydet(Karar(belediye="ankara-bala", kaynak_id="c", konu="Araç alımı", ham={"ay": "2023-02", "tarih_bilinmiyor": True}))
+    depo.db.close()
+    i = disa_aktar(db, tmp_path / "site")
+    ank, ist = i["iller"]
+    assert (ank["sayi"], ank["mahalleli"], ist["sayi"]) == (2, 1, 1)
+    assert ank["bb"]["kod"] == "ankara-abb" and ank["bb"]["kisa"] == "ABB"
+    assert ank["yillar_il"] == {"2024": {"Park ve yeşil alan": 1}} and list(ank["yillar"]) == ["2024", "2023"]
+    bala = json.loads((tmp_path / "site/veri/kapsam/bala/2023.json").read_text("utf-8"))
+    assert (bala[0]["tarih"], bala[0]["donem"]) == (None, "2023-02")
+    cankaya = next(x for x in i["ilceler"] if x["slug"] == "cankaya")
+    assert (cankaya["il"], cankaya["sayi"], cankaya["ibb"]) == ("ankara", 1, 1)

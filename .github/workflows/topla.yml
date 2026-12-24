@@ -19,7 +19,8 @@ jobs:
         with:
           python-version: "3.12"
       # Taranmış PDF'ler için OCR
-      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr tesseract-ocr-tur
+      # Ankara: ABB'nin eski Word (.doc) belgeleri için LibreOffice, aylık RAR'lar için bsdtar
+      - run: sudo apt-get update && sudo apt-get install -y --no-install-recommends tesseract-ocr tesseract-ocr-tur libreoffice-writer libarchive-tools
       - run: pip install -e .[tarayici]
       # CityPlus (Kadıköy, Maltepe, Beylikdüzü), Sarıyer, Kartal ve Çekmeköy gerçek tarayıcıyla okunur
       - run: python -m playwright install --with-deps chromium

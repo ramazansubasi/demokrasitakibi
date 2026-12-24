@@ -81,3 +81,64 @@ def bol_kararlar(karar: Karar, metin: str, desen: str) -> list[Karar]:
             ham={**karar.ham, "toplu_kaynak": karar.kaynak_id},
         ))
     return parcalar
+
+
+def bol_belgeler(karar: Karar, metin: str, no: str, bas: str, *, uzaklik: int = 500,
+                 tarih: str = r"\d{1,2}\s*[./]\s*\d{1,2}\s*[./]\s*\d{4}") -> list[Karar]:
+    """Art arda duran karar belgelerini, her belgenin başlığının (`bas`, ör. "HAYMANA BELEDİYE BAŞKANLIĞI")
+    başından böler; karar no'su (`no` deseni, `no` ve isteğe bağlı `yil` grubu) başlıktan sonra gelir.
+
+    `bol_kararlar`dan farkı: karar no'dan önce yazan tarih bir önceki karara kaymaz ve metnin içinde anılan
+    başka kararların "Karar No" ifadeleri (önünde belge başlığı olmadığı için) bölme noktası sayılmaz.
+    Aynı numaralı ardışık sayfalar birleşir. Belge başlığı hiç yoksa boş liste döner."""
+    baslar = [m.start() for m in re.finditer(bas, metin, re.I | re.M)]
+    parcalar: list[dict] = []
+    for i, b in enumerate(baslar):
+        son = baslar[i + 1] if i + 1 < len(baslar) else len(metin)
+        m = re.compile(no, re.I | re.M).search(metin, b, min(son, b + uzaklik))
+        n = m.group("no").translate(_OCR_RAKAM) if m else ""
+        if not n.isdigit():
+            if parcalar:   # numarası okunamayan ya da devam sayfası: önceki karara eklenir
+                parcalar[-1]["son"] = son
+            continue
+        if parcalar and parcalar[-1]["no"] == int(n):
+            parcalar[-1]["son"] = son
+            continue
+        ust = metin[b:max(m.end() + 200, b + uzaklik)][:son - b]
+        t = next((x for d in re.finditer(tarih, ust) if (x := tarih_cevir(re.sub(r"\s", "", d.group(0))))), None)
+        yil = m.groupdict().get("yil")
+        parcalar.append({"no": int(n), "bas": b, "son": son, "tarih": t, "yil": int(yil) if yil else None})
+    sonuc, gorulen = [], set()
+    for p in parcalar:
+        kid = f"{karar.kaynak_id}#{p['no']}"
+        while kid in gorulen:
+            kid += "-2"
+        gorulen.add(kid)
+        sonuc.append(replace(karar, kaynak_id=kid, karar_no=p["no"], tarih=p["tarih"] or karar.tarih,
+                             # sonraki belgenin "T.C." satırı bu kararda kalmasın
+                             metin=re.sub(r"\s*T\.?\s?C\.?\s*$", "", metin[p["bas"]:p["son"]]).strip(), konu="",
+                             ham={**karar.ham, "toplu_kaynak": karar.kaynak_id, **({"belge_yil": p["yil"]} if p["yil"] else {})}))
+    return sonuc
+
+
+_KONU_BAS = re.compile(
+    r"^(?:Gündemin\s+[\w. ]{1,30}\s+maddesi(?:nde)?\s*(?:bulunan|olan)?[,;:]?\s*"
+    r"|(?:Belediye(?:miz)?\s+)?Meclis(?:i(?:miz)?)?(?:in|nin)\s+[\d./ ]+\s*tarih(?:li)?\s*(?:ve)?\s*[\d/ ]*\s*(?:sayılı|nolu)?"
+    r"(?:\s+(?:meclis\s+)?karar\w*(?:\s+ile)?|\s+(?:birleşim|toplantı|oturum)\w*)[^.;]{0,160}?(?:havale\s+(?:olunan|edilen)|gönderilen)\s*;?\s*)+",
+    re.I)
+
+
+def konu_cikar(metin: str, sinir: int = 300) -> str:
+    """Belgede konu satırı yoksa karar gövdesinin ilk cümlesinden konu: "Gündemin beşinci maddesinde bulunan ..."
+    ve havale geçmişi atlanır, "... ilişkin konunun görüşülmesine geçildi"ye kadar alınır."""
+    m = re.search(r"(?m)^\s*(?:MECLİS\s+)?K\s*A\s*R\s*A\s*R\s*[:;.\-–—]*\s*$", metin)
+    g = re.sub(r"\s+", " ", metin[m.end():] if m else metin).strip()
+    g = _KONU_BAS.sub("", g)
+    g = re.sub(r"^(?:konu)?nun\s+(?:görüşülmesine|müzakeresine)\s+geçildi\W*", "", g).strip()
+    m = re.match(r"(.{20,450}?)\s*(?:,?\s*konu(?:nun|sunun)\s+(?:görüşül|müzakere)|(?<=ilişkin)\s|(?<=hakkında)\s"
+                 r"|\s+(?:okundu|görüşül(?:dü|erek|mesine)|okunmasına|müzakeresine)\b)", g, re.I) \
+        or re.match(r"(.{20,450}?[a-zçğıöşü’'”\")])\.\s", g)
+    k = m.group(1) if m else g
+    if len(k) > sinir:
+        k = k[:sinir].rsplit(" ", 1)[0] + "…"
+    return k.strip(" ,;:.")

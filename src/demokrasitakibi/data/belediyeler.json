@@ -13,7 +13,8 @@
       "kaynak": "https://webapi.ibb.istanbul/api/meclis-kararlari",
       "bicim": "json-api, tam metin HTML",
       "platform": "Strapi v4",
-      "not": "31.489 karar (2010–12.11.2026). 02.12.2026: 200 karar canlı alındı. 16 kayıtta yer tutucu tarih (1970-01-01 / 2000-01-01) boş sayılıyor."
+      "not": "31.489 karar (2010–12.11.2026). 02.12.2026: 200 karar canlı alındı. 16 kayıtta yer tutucu tarih (1970-01-01 / 2000-01-01) boş sayılıyor.",
+      "kisa": "İBB"
     },
     {
       "kod": "istanbul-adalar",
@@ -163,7 +164,10 @@
       "tur": "ilçe",
       "ad": "Beykoz Belediyesi",
       "site": "https://www.beykoz.bel.tr",
-      "yayimlamiyor": {"denetim": "2026-12-22"}, "durum": "yayımlamıyor",
+      "yayimlamiyor": {
+        "denetim": "2026-12-22"
+      },
+      "durum": "yayımlamıyor",
       "adaptor": null,
       "kaynak": "https://www.beykoz.bel.tr/kurumsal/meclis/meclis-gundemi",
       "bicim": "yalnızca meclis gündemleri",
@@ -194,7 +198,11 @@
       "tur": "ilçe",
       "ad": "Beyoğlu Belediyesi",
       "site": "https://www.beyoglu.bel.tr",
-      "yayimlamiyor": {"denetim": "2026-12-22", "duzensiz": true}, "durum": "çalışıyor",
+      "yayimlamiyor": {
+        "denetim": "2026-12-22",
+        "duzensiz": true
+      },
+      "durum": "çalışıyor",
       "adaptor": "beyoglu_form",
       "kaynak": "https://ebelediye.beyoglu.bel.tr/MeclisEncumenKararlari/Index/",
       "bicim": "e-Belediye (Universal Yazılım) Meclis Encümen Kararları formu: yıl → dönem → tablo (no, tarih, konu)",
@@ -266,7 +274,12 @@
       "tur": "ilçe",
       "ad": "Esenyurt Belediyesi",
       "site": "https://www.esenyurt.bel.tr",
-      "yayimlamiyor": {"denetim": "2026-12-22", "duzensiz": true, "eski": true}, "durum": "çalışıyor",
+      "yayimlamiyor": {
+        "denetim": "2026-12-22",
+        "duzensiz": true,
+        "eski": true
+      },
+      "durum": "çalışıyor",
       "adaptor": "esenyurt_form",
       "kaynak": "https://ebelediye.esenyurt.bel.tr/MeclisEncumenKararlari/Index/",
       "bicim": "ASP.NET form: yıl → dönem → tablo (no, tarih, konu, kısa karar metni)",
@@ -308,7 +321,11 @@
       "tur": "ilçe",
       "ad": "Gaziosmanpaşa Belediyesi",
       "site": "https://www.gaziosmanpasa.bel.tr",
-      "yayimlamiyor": {"denetim": "2026-12-21", "duzensiz": true}, "durum": "tohum",
+      "yayimlamiyor": {
+        "denetim": "2026-12-21",
+        "duzensiz": true
+      },
+      "durum": "tohum",
       "adaptor": null,
       "kaynak": "https://gaziosmanpasa.bel.tr/guncel/duyurular",
       "bicim": "aylık meclis gündemleri; tek tük karar PDF'i ve karar numarası anan plan askı ilanları",
@@ -458,7 +475,10 @@
       "site": "https://www.silivri.bel.tr",
       "durum": "çalışıyor",
       "adaptor": "edevlet_sorgu",
-      "ayarlar": {"hizmet": "silivri-belediyesi-meclis-karari-sorgulama", "bekleme": 3},
+      "ayarlar": {
+        "hizmet": "silivri-belediyesi-meclis-karari-sorgulama",
+        "bekleme": 3
+      },
       "kaynak": "https://www.turkiye.gov.tr/silivri-belediyesi-meclis-karari-sorgulama",
       "bicim": "e-Devlet karar sorgulama: oturum tarihi → karar listesi → karar başına tam metin (Detay)",
       "platform": "e-Devlet Kapısı belediye karar sorgulama hizmeti",
@@ -577,6 +597,434 @@
       "platform": null,
       "not": "3 Aralık 2026'da Türkiye IP'sinden (İstanbul, TurkNet) incelendi. Tek sayfada ~1.400 PDF, 2006–2026; 2019–2021 arası bir kısmı taranmış (OCR). Yalnızca Türkiye'den açılıyor.",
       "erisim": "türkiye"
+    },
+    {
+      "kod": "ankara-abb",
+      "il": "Ankara",
+      "ilce": null,
+      "tur": "büyükşehir",
+      "ad": "Ankara Büyükşehir Belediyesi",
+      "site": "https://www.ankara.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "ankara_bb_html",
+      "kaynak": "https://www.ankara.bel.tr/meclis/kararlar",
+      "bicim": "HTML liste + karar başına Word",
+      "platform": null,
+      "not": "24.12.2026: 24.351 satır (Aralık 2011 – Kasım 2026). 2012–2019 arasında yılda yaklaşık 1.000 karar numarası belediyenin listesinde yok. 32 kararın belgesi 404, 12 satırda belge bağlantısı yok; bunlarda özet kullanılır.",
+      "tohum_tam": "2026-12-24",
+      "kisa": "ABB"
+    },
+    {
+      "kod": "ankara-akyurt",
+      "il": "Ankara",
+      "ilce": "Akyurt",
+      "tur": "ilçe",
+      "ad": "Akyurt Belediyesi",
+      "site": "https://www.akyurt.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "akyurt_pdf",
+      "kaynak": "https://www.akyurt.bel.tr/karar/2026-yili-meclis-kararlari",
+      "bicim": "yıllık PDF, 2025'ten beri aylık Word/PDF",
+      "platform": null,
+      "not": "24.12.2026: 2019–2023 ve 2025–2026. 2024 sayfası yok.",
+      "tohum_tam": "2026-12-24"
+    },
+    {
+      "kod": "ankara-altindag",
+      "il": "Ankara",
+      "ilce": "Altındağ",
+      "tur": "ilçe",
+      "ad": "Altındağ Belediyesi",
+      "site": "https://www.altindag.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "altindag_pdf",
+      "kaynak": "https://www.altindag.bel.tr/tr/meclis-kararlari",
+      "bicim": "ay başına PDF",
+      "platform": "ortak belediye sitesi (/mecliskararlari)",
+      "not": "24.12.2026: robots.txt otomatik toplamaya kapalı; proje sahibinin kararıyla toplanıyor, istekler seyrek tutulur.",
+      "tohum_tam": "2026-12-24",
+      "ayarlar": {
+        "site": "https://www.altindag.bel.tr"
+      }
+    },
+    {
+      "kod": "ankara-ayas",
+      "il": "Ankara",
+      "ilce": "Ayaş",
+      "tur": "ilçe",
+      "ad": "Ayaş Belediyesi",
+      "site": "https://ayas.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "ayas_tablo",
+      "kaynak": "https://ayas.bel.tr/mecliskararlari",
+      "bicim": "ay başına Excel/PDF tablosu",
+      "platform": "ortak belediye sitesi (/mecliskararlari)",
+      "not": "24.12.2026: Nisan 2024'ten beri.",
+      "tohum_tam": "2026-12-24",
+      "ayarlar": {
+        "site": "https://ayas.bel.tr"
+      }
+    },
+    {
+      "kod": "ankara-bala",
+      "il": "Ankara",
+      "ilce": "Bala",
+      "tur": "ilçe",
+      "ad": "Bala Belediyesi",
+      "site": "https://www.bala.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "bala_ozet",
+      "kaynak": "https://www.bala.bel.tr/meclis-kararlari",
+      "bicim": "ay başına Word (karar özetleri)",
+      "platform": null,
+      "not": "24.12.2026: yalnız dokuz aylık özet dosyası var. robots.txt belge klasörünü kapatıyor; proje sahibinin kararıyla toplanıyor.",
+      "tohum_tam": "2026-12-24"
+    },
+    {
+      "kod": "ankara-beypazari",
+      "il": "Ankara",
+      "ilce": "Beypazarı",
+      "tur": "ilçe",
+      "ad": "Beypazarı Belediyesi",
+      "site": "https://beypazari.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "beypazari_html",
+      "kaynak": "https://beypazari.bel.tr/mecliskararlari",
+      "bicim": "karar metni sayfada",
+      "platform": "ortak belediye sitesi (/mecliskararlari)",
+      "not": "24.12.2026: 2009'dan beri. Kasım 2018 – Haziran 2020 arasında girilen kararların tarihi yayımlanmamış (sitedeki tarih giriş tarihi).",
+      "tohum_tam": "2026-12-24",
+      "ayarlar": {
+        "site": "https://beypazari.bel.tr"
+      }
+    },
+    {
+      "kod": "ankara-camlidere",
+      "il": "Ankara",
+      "ilce": "Çamlıdere",
+      "tur": "ilçe",
+      "ad": "Çamlıdere Belediyesi",
+      "site": "https://www.camlidere.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "camlidere_liste",
+      "kaynak": "https://www.camlidere.bel.tr/kurumsal/belgeler/meclis-kararlari",
+      "bicim": "liste (tarih, sayı, başlık)",
+      "platform": null,
+      "not": "24.12.2026: 150 kararın bağlı PDF'lerinin tümü 404 veriyor; yalnız başlıklar alınıyor.",
+      "tohum_tam": "2026-12-24"
+    },
+    {
+      "kod": "ankara-cankaya",
+      "il": "Ankara",
+      "ilce": "Çankaya",
+      "tur": "ilçe",
+      "ad": "Çankaya Belediyesi",
+      "site": "https://www.cankaya.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "cankaya_pdf",
+      "kaynak": "https://www.cankaya.bel.tr/arsivler/meclis-kararlari",
+      "bicim": "ay başına PDF, çoğu taranmış",
+      "platform": null,
+      "not": "24.12.2026: 2024'ten beri.",
+      "tohum_tam": "2026-12-24"
+    },
+    {
+      "kod": "ankara-cubuk",
+      "il": "Ankara",
+      "ilce": "Çubuk",
+      "tur": "ilçe",
+      "ad": "Çubuk Belediyesi",
+      "site": "https://www.cubuk.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "cubuk_api",
+      "kaynak": "https://ebelediyem.cubuk.bel.tr/#/meclis-kararlari",
+      "bicim": "json-api + karar başına PDF",
+      "platform": "e-belediye arama servisi",
+      "not": "24.12.2026: 2010 – Haziran 2012 ve 2018'den beri; arası serviste yok.",
+      "tohum_tam": "2026-12-24"
+    },
+    {
+      "kod": "ankara-elmadag",
+      "il": "Ankara",
+      "ilce": "Elmadağ",
+      "tur": "ilçe",
+      "ad": "Elmadağ Belediyesi",
+      "site": "https://elmadag.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "meclis_cms_arsiv",
+      "kaynak": "https://elmadag.bel.tr/mecliskararlari",
+      "bicim": "ay başına RAR, karar başına Word",
+      "platform": "ortak belediye sitesi (/mecliskararlari)",
+      "not": "24.12.2026: 2009'dan beri. Listedeki tarihler güvenilmez, belgeden okunur.",
+      "tohum_tam": "2026-12-24",
+      "ayarlar": {
+        "site": "https://elmadag.bel.tr",
+        "liste_tarihi": false
+      }
+    },
+    {
+      "kod": "ankara-etimesgut",
+      "il": "Ankara",
+      "ilce": "Etimesgut",
+      "tur": "ilçe",
+      "ad": "Etimesgut Belediyesi",
+      "site": "https://www.etimesgut.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "etimesgut_pdf",
+      "kaynak": "https://www.etimesgut.bel.tr/meclis-kararlari",
+      "bicim": "ay başına PDF",
+      "platform": null,
+      "not": "24.12.2026: 2006'dan beri 251 dosya.",
+      "tohum_tam": "2026-12-24"
+    },
+    {
+      "kod": "ankara-evren",
+      "il": "Ankara",
+      "ilce": "Evren",
+      "tur": "ilçe",
+      "ad": "Evren Belediyesi",
+      "site": "https://www.evren.bel.tr",
+      "durum": "yayımlamıyor",
+      "adaptor": null,
+      "kaynak": "https://www.evren.bel.tr",
+      "bicim": "yok",
+      "platform": null,
+      "not": "24.12.2026: sitede karar ya da gündem yok.",
+      "yayimlamiyor": {
+        "denetim": "2026-12-24"
+      }
+    },
+    {
+      "kod": "ankara-golbasi",
+      "il": "Ankara",
+      "ilce": "Gölbaşı",
+      "tur": "ilçe",
+      "ad": "Gölbaşı Belediyesi",
+      "site": "https://www.ankaragolbasi.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "golbasi_ozet",
+      "kaynak": "https://www.ankaragolbasi.bel.tr/komisyon-kararlari",
+      "bicim": "ay başına PDF/Word (kesinleşen karar özetleri)",
+      "platform": null,
+      "not": "24.12.2026: 2020'den beri; yalnız kesinleşen kararların kısa özeti yayımlanıyor.",
+      "tohum_tam": "2026-12-24"
+    },
+    {
+      "kod": "ankara-gudul",
+      "il": "Ankara",
+      "ilce": "Güdül",
+      "tur": "ilçe",
+      "ad": "Güdül Belediyesi",
+      "site": "https://www.gudul.bel.tr",
+      "durum": "erişilemedi",
+      "adaptor": null,
+      "kaynak": "https://www.gudul.bel.tr",
+      "bicim": "bilinmiyor",
+      "platform": null,
+      "not": "24.12.2026: site ne buluttan ne Türkiye'deki bir bağlantıdan açıldı.",
+      "yayimlamiyor": {
+        "denetim": "2026-12-24",
+        "kapali": true
+      }
+    },
+    {
+      "kod": "ankara-haymana",
+      "il": "Ankara",
+      "ilce": "Haymana",
+      "tur": "ilçe",
+      "ad": "Haymana Belediyesi",
+      "site": "https://www.haymana.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "haymana_belge",
+      "kaynak": "https://www.haymana.bel.tr/mecliskararlari",
+      "bicim": "karar başına Word ya da tarama",
+      "platform": "ortak belediye sitesi (/mecliskararlari)",
+      "not": "24.12.2026: 2021'den beri 321 dosya; ay ay eksikler var.",
+      "tohum_tam": "2026-12-24",
+      "ayarlar": {
+        "site": "https://www.haymana.bel.tr"
+      }
+    },
+    {
+      "kod": "ankara-kahramankazan",
+      "il": "Ankara",
+      "ilce": "Kahramankazan",
+      "tur": "ilçe",
+      "ad": "Kahramankazan Belediyesi",
+      "site": "https://kahramankazan.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "meclis_cms_arsiv",
+      "kaynak": "https://kahramankazan.bel.tr/mecliskararlari",
+      "bicim": "ay başına RAR, karar başına Word",
+      "platform": "ortak belediye sitesi (/mecliskararlari)",
+      "not": "24.12.2026: 2006'dan beri 247 dosya.",
+      "tohum_tam": "2026-12-24",
+      "ayarlar": {
+        "site": "https://kahramankazan.bel.tr"
+      }
+    },
+    {
+      "kod": "ankara-kalecik",
+      "il": "Ankara",
+      "ilce": "Kalecik",
+      "tur": "ilçe",
+      "ad": "Kalecik Belediyesi",
+      "site": "https://www.kalecik.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "kalecik_tarama",
+      "kaynak": "https://www.kalecik.bel.tr/mecliskararlari",
+      "bicim": "karar başına taranmış sayfa",
+      "platform": "ortak belediye sitesi (/mecliskararlari)",
+      "not": "24.12.2026: 2025'ten beri düzenli; 2023–2024'ten 18 karar.",
+      "tohum_tam": "2026-12-24",
+      "ayarlar": {
+        "site": "https://www.kalecik.bel.tr"
+      }
+    },
+    {
+      "kod": "ankara-kecioren",
+      "il": "Ankara",
+      "ilce": "Keçiören",
+      "tur": "ilçe",
+      "ad": "Keçiören Belediyesi",
+      "site": "https://www.kecioren.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "kecioren_ozet",
+      "kaynak": "https://www.kecioren.bel.tr/meclis-karar-ozetleri.html",
+      "bicim": "ay başına HTML (karar özetleri)",
+      "platform": null,
+      "not": "24.12.2026: Nisan 2022'den beri.",
+      "tohum_tam": "2026-12-24"
+    },
+    {
+      "kod": "ankara-kizilcahamam",
+      "il": "Ankara",
+      "ilce": "Kızılcahamam",
+      "tur": "ilçe",
+      "ad": "Kızılcahamam Belediyesi",
+      "site": "https://www.kizilcahamam.bel.tr",
+      "durum": "yayımlamıyor",
+      "adaptor": null,
+      "kaynak": "https://www.kizilcahamam.bel.tr",
+      "bicim": "yalnızca meclis gündemleri",
+      "platform": null,
+      "not": "24.12.2026: karar yayımlanmıyor, yalnız toplantı gündemi var.",
+      "yayimlamiyor": {
+        "denetim": "2026-12-24"
+      }
+    },
+    {
+      "kod": "ankara-mamak",
+      "il": "Ankara",
+      "ilce": "Mamak",
+      "tur": "ilçe",
+      "ad": "Mamak Belediyesi",
+      "site": "https://www.mamak.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "mamak_api",
+      "kaynak": "https://www.mamak.bel.tr/gundem/kararlar",
+      "bicim": "json-api + karar başına PDF",
+      "platform": null,
+      "not": "24.12.2026: 2020'den beri 2.072 karar.",
+      "tohum_tam": "2026-12-24"
+    },
+    {
+      "kod": "ankara-nallihan",
+      "il": "Ankara",
+      "ilce": "Nallıhan",
+      "tur": "ilçe",
+      "ad": "Nallıhan Belediyesi",
+      "site": "https://www.nallihan.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "nallihan_ozet",
+      "kaynak": "https://www.nallihan.bel.tr/belediye/meclis-kararlari",
+      "bicim": "ay başına PDF (karar özetleri)",
+      "platform": null,
+      "not": "24.12.2026: Nisan 2024'ten beri.",
+      "tohum_tam": "2026-12-24"
+    },
+    {
+      "kod": "ankara-polatli",
+      "il": "Ankara",
+      "ilce": "Polatlı",
+      "tur": "ilçe",
+      "ad": "Polatlı Belediyesi",
+      "site": "https://www.polatli.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "polatli_pdf",
+      "kaynak": "https://www.polatli.bel.tr/mecliskararlari",
+      "bicim": "birleşim ya da karar başına PDF",
+      "platform": "ortak belediye sitesi (/mecliskararlari)",
+      "not": "24.12.2026: Ağustos 2017'den beri 687 dosya; 12 bağlantı boş dosyaya gidiyor.",
+      "tohum_tam": "2026-12-24",
+      "ayarlar": {
+        "site": "https://www.polatli.bel.tr"
+      }
+    },
+    {
+      "kod": "ankara-pursaklar",
+      "il": "Ankara",
+      "ilce": "Pursaklar",
+      "tur": "ilçe",
+      "ad": "Pursaklar Belediyesi",
+      "site": "https://www.pursaklar.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "pursaklar_pdf",
+      "kaynak": "https://www.pursaklar.bel.tr/kurumsal/meclis",
+      "bicim": "yıllık/aylık taranmış PDF",
+      "platform": null,
+      "not": "24.12.2026: 2019'dan beri.",
+      "tohum_tam": "2026-12-24"
+    },
+    {
+      "kod": "ankara-sincan",
+      "il": "Ankara",
+      "ilce": "Sincan",
+      "tur": "ilçe",
+      "ad": "Sincan Belediyesi",
+      "site": "https://www.sincan.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "sincan_belge",
+      "kaynak": "https://www.sincan.bel.tr/mecliskararlari",
+      "bicim": "karar başına Word",
+      "platform": "ortak belediye sitesi (/mecliskararlari)",
+      "not": "24.12.2026: 2021 Kasım'dan beri 1.184 kayıt. Karar arama formunda robot doğrulaması yok (yalnız iletişim formlarında var). robots.txt otomatik toplamaya kapalı; proje sahibinin kararıyla toplanıyor.",
+      "tohum_tam": "2026-12-24",
+      "ayarlar": {
+        "site": "https://www.sincan.bel.tr"
+      }
+    },
+    {
+      "kod": "ankara-sereflikochisar",
+      "il": "Ankara",
+      "ilce": "Şereflikoçhisar",
+      "tur": "ilçe",
+      "ad": "Şereflikoçhisar Belediyesi",
+      "site": "https://www.sereflikochisar.bel.tr",
+      "durum": "yayımlamıyor",
+      "adaptor": null,
+      "kaynak": "https://www.sereflikochisar.bel.tr",
+      "bicim": "yok",
+      "platform": null,
+      "not": "24.12.2026: sitede karar yok.",
+      "yayimlamiyor": {
+        "denetim": "2026-12-24"
+      }
+    },
+    {
+      "kod": "ankara-yenimahalle",
+      "il": "Ankara",
+      "ilce": "Yenimahalle",
+      "tur": "ilçe",
+      "ad": "Yenimahalle Belediyesi",
+      "site": "https://www.yenimahalle.bel.tr",
+      "durum": "çalışıyor",
+      "adaptor": "yenimahalle_api",
+      "kaynak": "https://www.yenimahalle.bel.tr",
+      "bicim": "ay başına taranmış PDF",
+      "platform": null,
+      "not": "24.12.2026: 2022'den beri 52 dosya.",
+      "tohum_tam": "2026-12-24"
     }
   ]
 }

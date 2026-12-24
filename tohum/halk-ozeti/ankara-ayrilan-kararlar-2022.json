@@ -1,0 +1,18 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "ankara-pursaklar:9fb3d9a483fa",
+   "ozet": "Fatih Mahallesi Kadıoğlu Sokak'ta evi yanan kişiye tamirat işleri için yardım yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-yenimahalle:aa3b7148cb5f",
+   "ozet": "Şehit Piyade Teğmen Kaan Kanlıkuyu'nun adı yapılmış veya yapılacak bir parka verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

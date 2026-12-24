@@ -90,3 +90,8 @@ def test_baska_yazimlar():
     assert mahalle_bul("Büyükçekmece İlçesi, Muratçeşme Mahallesi", mahalleler("istanbul-buyukcekmece")) == ["Murat Çeşme"]
     # Başka yazım yalnız resmî adı listede olan ilçede aranır
     assert mahalle_bul("Y.Dudullu Mahallesi", mahalleler("istanbul-tuzla")) == []
+
+
+def test_komisyon_adi_mahalle_sayilmaz():
+    assert mahalle_bul("Köyler ve Yeni Mahallelere Hizmet Komisyonu Raporu", ["Yeni"]) == []
+    assert mahalle_bul("Cumhuriyet ve Yeni Mahallelerinde yol yapımı", ["Yeni", "Cumhuriyet"]) == ["Cumhuriyet", "Yeni"]

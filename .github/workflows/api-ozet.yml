@@ -94,7 +94,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           n=$(git diff --cached --name-only | wc -l)
-          ilceler=$(git diff --cached --name-only | sed -E 's#.*/istanbul-([a-z]+)-[0-9]+-.*#\1#' | sort -u | tr '\n' ' ')
+          ilceler=$(git diff --cached --name-only | sed -E 's#.*/([a-z]+-[a-z]+)-[0-9]+-.*#\1#' | sort -u | tr '\n' ' ')
           git commit -q -m "Halk Özeti (Claude API, ${{ inputs.model }}): ${ilceler}(${n} dosya)"
           if [ "$YAYIN" = "main" ]; then
             git pull -q --rebase origin main && git push -q origin HEAD:main
