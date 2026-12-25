@@ -49,3 +49,4 @@ jobs:
         with:
           name: kararlar-sqlite
           path: veri/kararlar.sqlite
+          retention-days: 2  # eski metinler herkese açık depoda uzun süre durmasın
