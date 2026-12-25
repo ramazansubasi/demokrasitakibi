@@ -17,7 +17,7 @@ jobs:
       PYTHONUTF8: "1"
     steps:
       - uses: actions/checkout@v4
-      - run: python belge-indir/indir.py "${{ github.event.inputs.liste }}" belgeler
+      - run: python belge-indir/izmir.py belgeler
       - uses: actions/upload-artifact@v4
         with:
           name: belgeler
