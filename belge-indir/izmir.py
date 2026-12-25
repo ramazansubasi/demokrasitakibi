@@ -80,6 +80,40 @@ def innosa(taban, z):
     print(ad, "detay", sum(bool(x and x.get("D")) for x in sonuc), "/", len(liste), flush=True)
 
 
+def innosa_eksik(taban, t, toplam, z):
+    """Sunucunun 100'lük sayfada hata verdiği gün: küçük sayfalarla, hata veren kaydı atlayarak"""
+    s = taban + "/api/SorgulamaIslemleri/"
+    m = json.dumps({"KararTarihi": t, "KararNo": -1, "TurId": 2})
+    var, hatali = {}, []
+
+    def al(atla, adet):
+        d = http.post_json(s + "KararBilgileri", {"Skip": atla, "Take": adet, "RequireTotalCount": True, "CustomModel": m})
+        if d["Data"] is None:
+            raise ValueError(d["Mesaj"])
+        return d["Data"]
+
+    def parca(atla, adet):
+        try:
+            var.update({x["Id"]: x for x in don(lambda: al(atla, adet), 2)})
+        except RuntimeError as e:
+            if adet == 1:
+                hatali.append([atla, str(e)])
+            elif len(hatali) < 40:
+                parca(atla, adet // 2)
+                parca(atla + adet // 2, adet - adet // 2)
+    for atla in range(0, toplam, 16):
+        parca(atla, 16)
+    kararlar = []
+    for x in var.values():
+        try:
+            kararlar.append({**x, "D": don(lambda: http.get_json(s + f"KararBilgileriDetay?Id={int(x['Id'])}"))["Data"]})
+        except Exception as e:  # noqa: BLE001
+            kararlar.append({**x, "hata": str(e)})
+    ad = urllib.parse.urlparse(taban).hostname
+    z(ad + "-eksik.json", json.dumps({"hatali": hatali, "kararlar": kararlar}, ensure_ascii=False).encode())
+    print(ad, t, len(var), "/", toplam, "hatalı", len(hatali), hatali[:3], flush=True)
+
+
 def tire(z):
     satirlar = []
     for tur in ("MeclisKararlari", "MeclisKararOzetleri"):
@@ -146,6 +180,9 @@ with zipfile.ZipFile(gecici, "w", zipfile.ZIP_DEFLATED) as arsiv:
     isler = [lambda: innosa("https://ebelediye.konak.bel.tr/ebelediye", yaz),
              lambda: innosa("https://kbweb2.karabaglar.bel.tr/ebelediye", yaz), lambda: tire(yaz),
              *[lambda h=h, v=v: belgeler(v, yaz, h) for h, v in gruplar.items()]]
+    if sys.argv[2:] == ["eksik"]:
+        isler = [lambda: innosa_eksik("https://ebelediye.konak.bel.tr/ebelediye", "0001-01-01", 329, yaz),
+                 lambda: innosa_eksik("https://kbweb2.karabaglar.bel.tr/ebelediye", "2023-01-03", 7, yaz)]
     with cf.ThreadPoolExecutor(8) as p:
         for f in [p.submit(i) for i in isler]:
             try:
