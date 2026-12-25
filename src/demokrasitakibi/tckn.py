@@ -67,6 +67,8 @@ _SIRALI = re.compile(rf"(?<![\w./-])(\d{{1,2}}-){_ON_BIR}(?=\s+[^\W\d_]{{2}})")
 _ETIKET_PARANTEZ = re.compile(rf"(?i){_ETIKET}\s*[:;.]?\s*\(\s*{_ON_BIR}\s*\)")
 # Parantez içinde etiketli, bir-iki hanesi eksik ya da fazla: "Ali VELİ (T.C:100000001467)"
 _ETIKET_HATALI = re.compile(rf"(?i){_ETIKET}\s*[:;.]?\s*\d{{9,13}}(?=\s*\))")
+# Hesap tablosunun üslü yazıma çevirdiği numara: "4 Ali VELİ 1,00001E+10" (Elmadağ bilirkişi listeleri)
+_USLU = re.compile(r"(?<![\w.,])[1-9][.,]\d{2,10}\s?E\+1[01](?!\w)")
 # Bilirkişi ve kimlik listelerinde bir-iki hanesi eksik kalan numara: ardından ad ya da doğum tarihi gelir
 _LISTE = re.compile(r"(?i)bilirkişi|T\.?\s?C\.?\s*kimlik")
 _LISTE_EKSIK = re.compile(r"(?<![\w.,/-])[1-9]\d{8,9}(?!\d)(?=\s*\|?\s*(?:\d{1,2}\s+)?(?:[A-ZÇĞİÖŞÜ]{2}|\d\d[./]\d\d[./]\d{4}))")
@@ -85,7 +87,7 @@ _TANITIM = re.compile(rf"(?i)\s+ve\s+{_TC}\s*kimlik\s*(?:bilgileri|numaraları)(
 
 
 # Bunlardan hiçbiri yoksa metin olduğu gibi döner (kararların çoğu; hız için)
-_ON_ELEME = re.compile(rf"(?<!\d){_ON_BIR}|(?<!\d)[1-9]\d\d \d{{3}} \d{{3}} \d\d(?!\d)|(?<!\d)[1-9]\d{{8,9}}(?:\s{{1,4}}\d|\s*\|?\s*(?:[A-ZÇĞİÖŞÜ]{{2}}|\d\d[./]))|\(\s*[1-9]\d{{2,9}}\s?\d{{0,8}}\s*\)|[*•]{{4}}|\*\* \*\*|[xX]{{4}}|TCK|[Tt]\s?\.?\s?[CcGg]\s?[.,]?\s*:?\s*(?:[Kk][iİıI][mM]|[Kk]\s?\.|[nN][oO0uU]|[(\d…])")
+_ON_ELEME = re.compile(rf"\dE\+1[01]|(?<!\d){_ON_BIR}|(?<!\d)[1-9]\d\d \d{{3}} \d{{3}} \d\d(?!\d)|(?<!\d)[1-9]\d{{8,9}}(?:\s{{1,4}}\d|\s*\|?\s*(?:[A-ZÇĞİÖŞÜ]{{2}}|\d\d[./]))|\(\s*[1-9]\d{{2,9}}\s?\d{{0,8}}\s*\)|[*•]{{4}}|\*\* \*\*|[xX]{{4}}|TCK|[Tt]\s?\.?\s?[CcGg]\s?[.,]?\s*:?\s*(?:[Kk][iİıI][mM]|[Kk]\s?\.|[nN][oO0uU]|[(\d…])")
 
 
 def gecerli(s: str) -> bool:
@@ -140,6 +142,7 @@ def tc_sil(s: str) -> str:
     s = _EKSIK_PARANTEZ.sub(_IZ, s)
     s = _SIRALI.sub(lambda m: m[1] + _IZ if gecerli(m[0][len(m[1]):]) else m[0], s)
     if _LISTE.search(s):
+        s = _USLU.sub(_IZ, s)
         s = _LISTE_EKSIK.sub(_IZ, s)
         s = _SIRALI.sub(lambda m: m[1] + _IZ, s)  # bilirkişi listesinde OCR'ın bir hanesini bozduğu numara
         # Listede tek başına kalmış, bir hanesi yanlış yazılmış numara: "2 10000000147 Ali VELİ"
