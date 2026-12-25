@@ -80,38 +80,65 @@ def innosa(taban, z):
     print(ad, "detay", sum(bool(x and x.get("D")) for x in sonuc), "/", len(liste), flush=True)
 
 
-def innosa_eksik(taban, t, toplam, z):
-    """Sunucunun 100'lük sayfada hata verdiği gün: küçük sayfalarla, hata veren kaydı atlayarak"""
+def innosa_eksik(taban, z):
+    """Tarihi bozuk karar, listenin bütün sayfasını hataya düşürüyor. "HEPSİ" listesi numaraya göre sıralı okunur, hata
+    veren satırlar ikiye bölünerek bulunur; o satırların kararı, iki komşusunun arasındaki numaralardan ayrıntısıyla alınır."""
     s = taban + "/api/SorgulamaIslemleri/"
-    m = json.dumps({"KararTarihi": t, "KararNo": -1, "TurId": 2})
-    var, hatali = {}, []
+    m = json.dumps({"KararTarihi": "HEPSİ", "KararNo": -1, "TurId": 2})
+    sira = json.dumps([{"selector": "Id", "desc": False}])
+    toplam = [0]
 
     def al(atla, adet):
-        d = http.post_json(s + "KararBilgileri", {"Skip": atla, "Take": adet, "RequireTotalCount": True, "CustomModel": m})
+        d = http.post_json(s + "KararBilgileri", {"Skip": atla, "Take": adet, "RequireTotalCount": True, "CustomModel": m, "Sort": sira})
         if d["Data"] is None:
             raise ValueError(d["Mesaj"])
-        return d["Data"]
+        toplam[0] = max(toplam[0], d.get("TotalCount") or 0)
+        return [int(x["Id"]) for x in d["Data"]]
+
+    satir, istek = {}, [0]
 
     def parca(atla, adet):
+        istek[0] += 1
+        if time.time() > SINIR or istek[0] > 4000:
+            return
         try:
-            var.update({x["Id"]: x for x in don(lambda: al(atla, adet), 2)})
-        except RuntimeError as e:
-            if adet == 1:
-                hatali.append([atla, str(e)])
-            elif len(hatali) < 40:
-                parca(atla, adet // 2)
-                parca(atla + adet // 2, adet - adet // 2)
-    for atla in range(0, toplam, 16):
-        parca(atla, 16)
-    kararlar = []
-    for x in var.values():
-        try:
-            kararlar.append({**x, "D": don(lambda: http.get_json(s + f"KararBilgileriDetay?Id={int(x['Id'])}"))["Data"]})
+            v = al(atla, adet)
+            satir.update(dict(enumerate(v, atla)))
         except Exception as e:  # noqa: BLE001
-            kararlar.append({**x, "hata": str(e)})
+            if adet == 1:
+                satir[atla] = str(e)[:80]
+                return
+            time.sleep(0.2)
+            parca(atla, adet // 2)
+            parca(atla + adet // 2, adet - adet // 2)
+    son = sum(g["ToplamKararSayisi"] for g in don(lambda: http.get_json(s + "KararTarihBilgileri?TurId=2"))["Data"])
+    for atla in range(0, son, 128):
+        parca(atla, 128 if atla + 128 <= son else son - atla)
+    iyi = sorted((k, v) for k, v in satir.items() if isinstance(v, int))
+    kotu = [k for k, v in satir.items() if not isinstance(v, int)]
     ad = urllib.parse.urlparse(taban).hostname
-    z(ad + "-eksik.json", json.dumps({"hatali": hatali, "kararlar": kararlar}, ensure_ascii=False).encode())
-    print(ad, t, len(var), "/", toplam, "hatalı", len(hatali), hatali[:3], flush=True)
+    print(ad, "toplam", son, toplam, "iyi", len(iyi), "hatalı", len(kotu), "istek", istek, flush=True)
+    ara = {}
+    for k in kotu:
+        a = max((v for i, v in iyi if i < k), default=0)
+        b = min((v for i, v in iyi if i > k), default=0)
+        ara.setdefault((a, b), []).append(k)
+    print("aralık", len(ara), [(a, b, len(v)) for (a, b), v in ara.items()][:60], flush=True)
+    kararlar = []
+    for (a, b), v in ara.items():
+        if not a or not b or b - a > 12000:
+            continue
+        for n in range(a + 1, b):
+            if time.time() > SINIR:
+                break
+            try:
+                d = don(lambda: http.get_json(s + f"KararBilgileriDetay?Id={n}"), 2)["Data"]
+            except Exception:  # noqa: BLE001
+                continue
+            if d and (d.get("KararNoTumu") or d.get("Karar") or d.get("KararinOzu")):
+                kararlar.append({"Id": n, "ara": [a, b, len(v)], "D": d})
+    z(ad + "-eksik.json", json.dumps({"hatali": kotu, "satir": iyi, "kararlar": kararlar}, ensure_ascii=False).encode())
+    print(ad, "ayrıntı", len(kararlar), flush=True)
 
 
 def tire(z):
@@ -181,8 +208,8 @@ with zipfile.ZipFile(gecici, "w", zipfile.ZIP_DEFLATED) as arsiv:
              lambda: innosa("https://kbweb2.karabaglar.bel.tr/ebelediye", yaz), lambda: tire(yaz),
              *[lambda h=h, v=v: belgeler(v, yaz, h) for h, v in gruplar.items()]]
     if sys.argv[2:] == ["eksik"]:
-        isler = [lambda: innosa_eksik("https://ebelediye.konak.bel.tr/ebelediye", "0001-01-01", 329, yaz),
-                 lambda: innosa_eksik("https://kbweb2.karabaglar.bel.tr/ebelediye", "2023-01-03", 7, yaz)]
+        isler = [lambda: innosa_eksik("https://ebelediye.konak.bel.tr/ebelediye", yaz),
+                 lambda: innosa_eksik("https://kbweb2.karabaglar.bel.tr/ebelediye", yaz)]
     with cf.ThreadPoolExecutor(8) as p:
         for f in [p.submit(i) for i in isler]:
             try:
