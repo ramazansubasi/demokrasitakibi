@@ -55,6 +55,8 @@ N, M = "10000000146", "11111111110"
     # listede tek başına, bir hanesi yanlış numara; parantezde etiketli, bir hanesi fazla ya da eksik numara
     ("Bilirkişi listesi 1 AYŞE CAN 2 10000000147 ALİ VELİ 3 CAN", "Bilirkişi listesi 1 AYŞE CAN 2 ALİ VELİ 3 CAN"),
     ("3-Ayşe CAN 4-Ali VELİ (T.C:100000001467) 5-Can", "3-Ayşe CAN 4-Ali VELİ 5-Can"),
+    # hesap tablosunun üslü yazıma çevirdiği numara, bilirkişi listesinde
+    ("bilirkişi listesi 4 ALİ VELİ 1,00001E+10 5 AYŞE CAN", "bilirkişi listesi 4 ALİ VELİ 5 AYŞE CAN"),
     ("yer alan (Ruhsat No 541, T.C. 1000000014) Lokanta", "yer alan (Ruhsat No 541) Lokanta"),
 ])
 def test_numara_ve_ibaresi_silinir(once, sonra):
