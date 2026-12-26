@@ -34,6 +34,9 @@ from .ankara_bb import AnkaraBBAdaptor
 from .ankara_ilceler import (AkyurtAdaptor, BalaAdaptor, CamlidereAdaptor, CankayaAdaptor, CubukAdaptor, EtimesgutAdaptor,
                              GolbasiAdaptor, KeciorenAdaptor, MamakAdaptor, OzetTablosuAdaptor, PursaklarAdaptor,
                              YenimahalleAdaptor)
+from .innosa import InnosaAdaptor
+from .izmir_bb import IzmirBBAdaptor
+from .izmir_ilceler import IzmirAdaptor
 from .meclis_cms import (AltindagAdaptor, ArsivAdaptor, AyasAdaptor, BeypazariAdaptor, HaymanaAdaptor, KalecikAdaptor,
                          PolatliAdaptor, SincanAdaptor)
 from .sancaktepe import SancaktepeAdaptor
@@ -104,6 +107,10 @@ ADAPTORLER: dict[str, type[Adaptor]] = {
     "nallihan_ozet": OzetTablosuAdaptor,
     "pursaklar_pdf": PursaklarAdaptor,
     "yenimahalle_api": YenimahalleAdaptor,
+    # İzmir
+    "izmir_bb_json": IzmirBBAdaptor,
+    "innosa_api": InnosaAdaptor,
+    **{f"izmir_{a.__name__.removesuffix('Adaptor').lower()}": a for a in IzmirAdaptor.__subclasses__()},
 }
 
 __all__ = ["Adaptor", "ADAPTORLER"] + [a.__name__ for a in ADAPTORLER.values()]

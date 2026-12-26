@@ -26,7 +26,9 @@ _ON_SECIMLI = rf"\(?\s?(?:{_ON})?"
 # "İletişim: 0532 … & 0216 …": yalnız cep silinir, etiket sabit hatta kalır
 _CEP_SABIT = re.compile(rf"(?i)({_ETIKET}){_ON_SECIMLI}{_GOVDE}\s*[&,/;-]\s*(?=\(?0\s?\(?[234])")
 _CEP = re.compile(rf"(?i)\(\s*(?:{_ETIKET})?(?:{_ON})(?P<c>{_GOVDE})\s*\)|(?:[-–,/]\s*)?{_ETIKET}\(?\s?(?:{_ON})?(?P<a>{_GOVDE})"
-                  rf"|(?<![\w.,/])(?<!\d-)(?:{_ON})(?P<b>{_GOVDE})")
+                  rf"|(?<![\w.,/])(?<!\d-)(?:{_ON})(?P<b>{_GOVDE})"
+                  # "(539) 000 00 00": alan kodu ayraç içinde, başında 0 yok, etiket üst satırlarda (Urla)
+                  r"|(?<![\w.,/])\((?P<d>5[0345]\d\)\s?\d{3}[\s.-]?\d{2}[\s.-]?\d{2})(?!\d)")
 _ON_ELEME = re.compile(_GOVDE)  # kararların çoğunda yok; pahalı desen onlarda hiç çalışmaz
 _BASLIK = re.compile(r"(?i)(?<=soyad[ıi])\s+(?:[iİıI]rt[iİıI]bat\s+)?telefon\s*(?:no|numaras[ıi])(?![^\W\d_])")
 _SABIT = re.compile(r"(?<!\d)\(?0\s?\(?[234]\d\d\)?[\s-]?\d{3}[\s-]?\d\d[\s-]?\d\d(?!\d)")
@@ -41,7 +43,7 @@ def telefon_sil(s: str) -> str:
         return s
 
     def sil(m: re.Match) -> str:
-        return m[0] if re.sub(r"\D", "", m["a"] or m["b"] or m["c"]) in _KURUM else _IZ
+        return m[0] if re.sub(r"\D", "", m["a"] or m["b"] or m["c"] or m["d"]) in _KURUM else _IZ
 
     yeni = _CEP.sub(sil, _CEP_SABIT.sub(r"\1", s))
     if _SUTUN.search(s) and len(_LISTEDE.findall(yeni)) >= 3:
