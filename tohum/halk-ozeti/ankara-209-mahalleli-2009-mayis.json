@@ -1,0 +1,534 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "ankara-kahramankazan:6fc8eaaae6b8",
+   "ozet": "Çimşit Mahallesi'nde 364, 366, 367 numaralı parseller ve çevresindeki bağ-bahçe alanının imar planı, incelenmek üzere imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:8ad4d264811d",
+   "ozet": "Dağyaka Mahallesi'nde 25 ada 1 ile 2742 ada 2 numaralı parseller için istenen imar planı değişikliği imar komisyonuna gönderildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:092343f419e4",
+   "ozet": "Piyade Mahallesi'nde eski 424, yeni 1964 numaralı sokağın altyapı ve kaldırımının yeniden yapılmasını isteyen önerge, ASKİ ile görüşülmesi eklenerek çevre komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:c73beff08886",
+   "ozet": "Kumpınar Kültür Merkezi'nin adının değiştirilmesi ve kiralanacak bölümlerin bedelinin yeniden belirlenmesi önerisi, tarife ve imar komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:e263200c55b3",
+   "ozet": "Saray Mahallesi'nde belediyeye ait toplam 5222 m2 arsanın değeri belirlenip, belediyenin Toplu Konut İdaresi'ne olan arsa borcuna karşılık satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:12af0993f65b",
+   "ozet": "Satıkadın Mahallesi'nde 1008 ada 1 numaralı parseldeki belediyeye ait 1314 m2 arsa, itfaiye binası yapılması şartıyla Büyükşehir'in kullanımına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:50e4976e5a30",
+   "ozet": "Piyade Mahallesi'nde belediyeye ait 586 m2 büyüklüğündeki 45309 ada 6 numaralı parsel, cami yapılması için Diyanet İşleri Başkanlığı'nın kullanımına bedelsiz verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:93537f104ede",
+   "ozet": "İstasyon Mahallesi'ndeki yarı olimpik yüzme havuzunda seans yetişkine hafta içi 7,00 TL, hafta sonu 10,00 TL; öğrenciye 5,00 TL ve 7,00 TL oldu. Şehit aileleri ve gazilere üyelikte % 20 indirim yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:b91220ef4b6a",
+   "ozet": "Piyade Mahallesi'nde 45309 ada 6 numaralı parselin cami yapılması için Diyanet İşleri Başkanlığı'nın kullanımına verilmesi teklifi emlak komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:22b35a592edd",
+   "ozet": "Çalta ve Peçenek mahallelerinde çöplerin zamanında toplanması, bozuk yolların onarılması ve kapalı imar yollarının bütçe elverdiğince açılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:9f155b7f5714",
+   "ozet": "Dağyaka Mahallesi'nde 25 ada 1 ile 2742 ada 2 numaralı parseller için istenen imar planı değişikliği imar komisyonuna gönderildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:bdfdcf99d6fd",
+   "ozet": "Çimşit Mahallesi'nde 364, 366, 367 numaralı parseller ve çevresindeki bağ-bahçe alanının imar planı, incelenmek üzere imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:66f33dda80b2",
+   "ozet": "Pazar yerinin Salı günleri dışında otopark olması uygun bulundu. Yazıbeyli ve Fethiye'den Ayaş'a çıkan yola ağır araçlar için uyarı tabelası konacak; Ankara Caddesi'ndeki kavşağa ışık talebi yetkili kuruma yazılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:8a5183655ee1",
+   "ozet": "Kumpınar Mahallesi'nde yol kenarının ağaçlandırılması, çöplerin zamanında toplanması, bozuk yolların onarılması ve imkanlar elverdiğince park, oyun alanı ve imar yollarının yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:8213a00833b0",
+   "ozet": "Kurtuluş Mahallesi'nde 300 ve 341 numaralı adalar arasındaki parkta kiraya verilen unlu mamuller satış yerinin (tirit evi) kira süresi, yapım maliyeti yüksek olduğu için 15 yıl oldu (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:56a2352d04a4",
+   "ozet": "Yenidoğan Mahallesi'nde 739 ada 4 numaralı parselde yapılacak oto yıkama yerinin kira süresi, maliyeti yüksek olduğu için 15 yıl oldu (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:1fe7f9a1798b",
+   "ozet": "Kemalpaşa Mahallesi'nde 197 adanın güneyindeki park alanına yapılacak oto yıkama yerinin kira süresi, maliyeti yüksek olduğu için 15 yıl oldu (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:1aac0a8d942d",
+   "ozet": "Kemalpaşa Mahallesi'nde belediyeye ait 4603 m2 büyüklüğündeki 10808 numaralı parsel, mesleki ve teknik eğitim merkezi yapılması koşuluyla 1 TL bedelle Maliye Hazinesi'ne devredilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:05c86c532042",
+   "ozet": "Erler Mahallesi'ndeki 16 numaralı parselin 4500m²'lik kısmı için istenen imar planı değişikliği kabul edildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kahramankazan:b017d7c80607",
+   "ozet": "Satıkadın Mahallesi'ndeki pazar yerinde esnafa kiralanan et reyonlarının kira sözleşmeleri, buzdolabı gibi araçların sığmaması üzerine eksikler giderilene kadar askıya alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:d16db8a60cc5",
+   "ozet": "İmrendi Mahallesi'ndeki köy konağının muhtarlık ve köy derneğince kullanımı, kendi istekleri üzerine sona erdirildi; konağı 25 yıllığına kiraya verme yetkisi belediyenin yürütme kuruluna verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:589eef28e939",
+   "ozet": "İmrendi Mahallesi'nde 2013 ve 2014 numaralı parsellerin, yeşil alan ve park yapılmak üzere kamulaştırılmasında kamu yararı olduğu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:eef287be94e5",
+   "ozet": "Çalta ve Peçenek mahallelerinin sorunlarının araştırılıp giderilmesini isteyen önerge araştırma komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:926b51ce631f",
+   "ozet": "İçme suyu projesinin 335.000,00 TL'lik bedelinin 83.750,00 TL'si için İller Bankası'ndan kredi alınacak. İnözü Vadisi'ndeki sit alanında yapılara ek inşaat yasağı sürecek; Başağaç'taki plan talepleri sonraya kaldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:b6f3b1d7332d",
+   "ozet": "Hacıkara'da 95 ada 79 numaralı parsele akaryakıt istasyonu ve konut dışı çalışma alanı planı onaylandı. Ayvaşık'ta belediyenin 1844 ada 4 ve 5 numaralı parselleri konut alanı oldu; Başağaç'taki talep sonraya kaldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:3afd7251d38a",
+   "ozet": "Erler Mahallesi'nde 16 numaralı parselin bir kısmının imar planı imar komisyonuna gönderildi; planın içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:e01c00b9adb7",
+   "ozet": "Fethiye Mahallesi'ndeki Kazan Lojistik Üssü Tır Parkı'na yaklaşık 75.000 m2 sanayi ve depolama alanı ekleyen imar planı kabul edildi; plan Büyükşehir'e sunulacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:2fe17d75da7f",
+   "ozet": "Karalar ve Aydın mahallelerinde çöplerin zamanında toplanması, bozuk yolların onarılması ve oyuncak gruplarının kurulup bakılması, Aydın'da kanalizasyonun dereye kadar uzatılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:b0f82728fd4c",
+   "ozet": "Kent konseyinin pazar yerinin otopark olması, Ankara Caddesi'ndeki kavşağa ışık konması ve Yazıbeyli ile Fethiye'den Ayaş'a çıkan yolun ağır araçlardan korunması gibi talepleri komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:4fbc54c05952",
+   "ozet": "Elvan Mahallesi'nde 46168, 46169 ve 46170 adaların yanındaki 15 metrelik taşıt yolu için istenen imar planı değişikliği kabul edildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-elmadag:9d37c29268d4",
+   "ozet": "Kemalpaşa Mahallesi'nde belediyeye ait 4603 m2 büyüklüğündeki 10808 numaralı parsel, mesleki ve teknik eğitim merkezi yapılması koşuluyla 1 TL bedelle İlçe Milli Eğitim'e devredilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:ea625d925de9",
+   "ozet": "Gümüşpala Mahallesi'nde Hazine'ye ait 2525 m2 büyüklüğündeki 122 ada 3 numaralı parselin bulunduğu alan, imar planında park ve rekreasyon alanı yapıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:b2d0021c9e45",
+   "ozet": "Fethiye Mahallesi'ndeki Kazan Lojistik Üssü Tır Parkı ve Genel Tesisleri için hazırlanan ek imar planları, incelenmek üzere imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:ccf55a9fa403",
+   "ozet": "Kumpınar Mahallesi'nin sorunlarının araştırılıp giderilmesini isteyen önerge araştırma ve imar komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:12b43e1cc4de",
+   "ozet": "Ayvaşık Mahallesi'nde 1844 ada, 1661 ada ve 96 ada 76 numaralı parsel arasındaki yeşil alan konut alanı yapıldı, karşılığında 1844 adada yeşil alan ayrıldı. TEDAŞ'ın sattığı araçlardan alınması da kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:19f4f2fcb68e",
+   "ozet": "Otogarın işletme kuralları kabul edildi. Ayvaşık Mahallesi'nde 21 ada 10 ile 946 ada 10 ve 11 numaralı parsellerin plan talepleri imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:8c0f8a795714",
+   "ozet": "Ayvaşık'ta 21 ada 10 numaralı parsel konut, 946 ada 10 ve 11 numaralı parseller okul alanı oldu. Ayvaşık, Başağaç ve Hacıkara dönüşüm alanlarında Bakanlar Kurulu kararına kadar eski imar planları geçerli olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:cfdcb724b64b",
+   "ozet": "İçme suyu için sondaj kuyuları açılmasına İller Bankası'ndan kredi almak üzere başkana yetki verildi. Belediye işyerleri 5 yıla kadar kiralanabilecek; Zafer Mahallesi'ndeki 198 ada 10 numaralı parselin planı komisyona gitti.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:e11c8a77fc94",
+   "ozet": "Belediyenin 2011 bütçesi 19.664.000 TL gelir ve 18.824.000 TL giderle kabul edildi. Zafer Mahallesi'nde 198 ada 10 numaralı parsel belediye hizmet alanı oldu; tuvaletlerde suyun tonu 0,40 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:e9276db97d4f",
+   "ozet": "Hacıkara'da 10.54 hektarlık alan kentsel dönüşüm ve gelişim proje alanı ilan edildi. Ayvaşık'ta 68.4, Başağaç'ta 91.7 hektarlık alanların imar planları imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:ce3624ab7484",
+   "ozet": "Fethiye Mahallesi'ndeki Kazan Lojistik Üssü'nün imar planı yenilendi; tır parkı olan bazı parseller sanayi depolama alanına, 2793 ada 10 ve 11 numaralı parseller tamir, bakım ve akaryakıt satış alanına çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:2a5236a6982a",
+   "ozet": "Kumpınar'daki kültür merkezinin alt katının kirası 1.200,00 ile 1.800,00 YTL arasında, genel kurul için 750,00 YTL oldu; mahalleli mevlit, nikah ve cenaze için ücretsiz yararlanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:7d70d1b577c5",
+   "ozet": "Sancar ve Dağyaka mahallelerinde çöplerin zamanında toplanması, bozuk yolların onarılması ve kapalı imar yollarının bütçe elverdiğince açılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:d18770b8e5ba",
+   "ozet": "Yıldırımbeyazıt Mahallesi'nde 2020 adadaki 2564 m2 büyüklüğündeki bakım ve akaryakıt istasyonu parseli, yapılaşma koşulları değişmeden akaryakıt ve LPG satış istasyonuna çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:79db8a2b4d34",
+   "ozet": "Fethiye Mahallesi'ndeki Kazan Lojistik Üssü'nün, Büyükşehir'in istediği değişikliklere göre yenilenen imar planı imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:6af7394a4e13",
+   "ozet": "Elvan Mahallesi'nde 15 metrelik taşıt yolu için istenen imar planı değişikliği imar komisyonuna gönderildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:7d8978e107bf",
+   "ozet": "Karalar ve Aydın mahallelerinin sorunlarının araştırılıp giderilmesini isteyen önerge araştırma komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:2fc8240be5cf",
+   "ozet": "İstasyon Mahallesi'ndeki 8638 ada 1 numaralı parsel için istenen imar planı değişikliği kabul edildi; değişikliğin içeriği metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kahramankazan:5c6d84c290c7",
+   "ozet": "İçören Mahallesi'nde belediyenin uygun göreceği yerlere, bütçe elverdiğince halı saha ve basketbol sahaları yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:5049cf5f7cea",
+   "ozet": "İmrendi Mahallesi'nde 203 hektarlık alanın toplu konut, ticaret, turizm, okul ve sağlık alanları içeren imar planı onaylandı; konut alanlarında yapılaşma katsayısı 1.50, yükseklik serbest olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:6f2d17faf659",
+   "ozet": "Kayı Mahallesi'nde 6538 m2 büyüklüğündeki 1081 ada 10 numaralı parsel, yapılaşma koşulları değişmeden bakım ve akaryakıt istasyonundan akaryakıt ve LPG satış istasyonuna çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:9c75ecaee872",
+   "ozet": "Atatürk Mahallesi'nde belediyeye ait 1750 m2 büyüklüğündeki 1709 ada 1 numaralı parselde kat karşılığı konut yaptırılması için ihaleye çıkılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:e178e6b114c5",
+   "ozet": "Satıkadın Mahallesi'ndeki Fatih İş Merkezi'nde 71 ve 72 numaralı belediye bürolarının Esnaf ve Sanatkarlar Odası'nın kullanımına verilmesi talebi tarife komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:e1e122eaae9f",
+   "ozet": "Satıkadın Mahallesi'ndeki kapalı pazar yeri yanında 18 işyerinin kasap, manav gibi meslek gruplarına dağılımını yeniden belirleme yetkisi belediyenin yürütme kuruluna verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:28aaf2014fdf",
+   "ozet": "İstasyon Mahallesi'ndeki 8638 ada 1 numaralı parsel için istenen imar planı değişikliği imar komisyonuna gönderildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:4c2a399b4840",
+   "ozet": "Kayı Mahallesi'ndeki 1328 ada 1 numaralı parsel için istenen imar planı değişikliği imar komisyonuna gönderildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:a126081b66ab",
+   "ozet": "Kanuni Sultan Süleyman Mahallesi için çarpık yapılaşmayı önlemek amacıyla kentsel dönüşüm projesi hazırlanmasını isteyen önerge imar ve tarife komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:4723a34c33c5",
+   "ozet": "Yavuz Sultan Selim Mahallesi'nde mahalle içi kaldırımların yapılmasını isteyen önerge imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:95d440358fda",
+   "ozet": "Satıkadın Mahallesi için çarpık yapılaşmayı önlemek amacıyla kentsel dönüşüm projesi hazırlanmasını isteyen önerge imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:ea37eaf00ae1",
+   "ozet": "Orhaniye ve Bitik mahallelerinin sorunlarının araştırılıp çözülmesini isteyen önerge imar ve araştırma komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:6343e3111cf7",
+   "ozet": "Piyade Mahallesi'ndeki 45309 ada 6 ve 7 numaralı parseller için istenen imar planı değişikliği kabul edildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kahramankazan:8726890a4882",
+   "ozet": "Emirgazi ve Bala Çimşit mahallelerinde çöplerin zamanında toplanması, park yapılması, yolların onarılması, Emirgazi'deki tarihi çeşme ile Beylik Mezarlığı'nın korunması için çalışma yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:61fdabbde78c",
+   "ozet": "İmrendi Mahallesi'nde TOKİ'ye ait alanın imar planı karara bağlanmadı; plandaki eksikler tam giderilmediği için yeniden imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:4aa882841ed1",
+   "ozet": "Kayı Mahallesi'ndeki 1081 ada 10 numaralı parsel için istenen imar planı değişikliği imar komisyonuna gönderildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:f8bf04ab9e6a",
+   "ozet": "Süvari Mahallesi'nde evi yanan bir vatandaşa barınma ve eşya yardımı yapılması ile evinin onarılması önergesi, gereği için belediyenin fen işleri birimine gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:9001f13cd9f3",
+   "ozet": "Bağlıca Mahallesi'ndeki 29 ada 1 ve 32 ada 1 numaralı parseller için istenen imar planı değişikliği kabul edildi; değişikliğin içeriği metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-etimesgut:46fc5e37dd9c",
+   "ozet": "İstasyon Mahallesi'nde okul alanı olan 45456 ada 1 numaralı parsel için İl Milli Eğitim'in istediği imar planı değişikliği kabul edildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-etimesgut:0f9974c89c04",
+   "ozet": "Piyade Mahallesi'ndeki 45309 ada 6 ve 7 numaralı parseller için istenen imar planı değişikliği imar komisyonuna gönderildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:a145af63ab17",
+   "ozet": "Fethiye Mahallesi'ndeki 2786, 2787, 2793 ve 2794 adalar için istenen imar planı değişikliği imar komisyonuna gönderildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:a94712ee39c1",
+   "ozet": "Satıkadın Mahallesi'nde 1124 ada 1 numaralı parseldeki belediye binasının yaklaşık 50 m2 büyüklüğündeki 13 numaralı bölümü de Sosyal Güvenlik Merkezi için kuruma bedelsiz verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:0a4dcf8e6266",
+   "ozet": "İçören Mahallesi'ne halı saha ve basketbol sahaları yapılmasını isteyen önerge imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:ba8934a3906c",
+   "ozet": "Atatürk Mahallesi'ndeki TOKİ arsalarında 33215 m2 ve 4599 m2 büyüklüğünde konut alanları ile 4184 m2 ticaret alanı oluşturan imar planı değişikliği kabul edildi; Mihraçe Sokak kaldırılıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:e3d79517979d",
+   "ozet": "İmrendi Mahallesi'nde TOKİ'ye ait 204 hektarlık alanın imar planı karara bağlanmadı; sosyal donatı alanının yapılaşma koşulları belirtilmediği için yeniden imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:00c1cff33c84",
+   "ozet": "Uçarı ve Alpagut mahallelerinde çöplerin zamanında toplanması, park yapılması, yolların onarılması ve Uçarı'daki tarihi çeşmenin suyunun yeniden akıtılması için çalışma yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:3622e2f314f7",
+   "ozet": "Fatih Mahallesi'nde belediyeye ait 2156 adadaki sosyal tesisleri parselleri, aile yaşam merkezi ve gençlik merkezi yapılması için Büyükşehir'in kullanımına bedelsiz verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:d74e0a6cecff",
+   "ozet": "Elvan Mahallesi'ndeki 46038 ada 2, 3 ve 4 numaralı parseller için istenen imar planı değişikliği kabul edildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kahramankazan:b4fe4bf23c4f",
+   "ozet": "Atatürk Mahallesi'ndeki Kent Meydanı Projesi için Tarım Kredi Kooperatifi'ne ait 1709 ada 1 numaralı parsel kamulaştırılacak; bedeli İller Bankası'ndan alınacak krediyle ödenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:0d42b656bee7",
+   "ozet": "Bala Çimşit ve Emirgazi mahallelerinin sorunlarının araştırılmasını isteyen önerge araştırma komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:bbeb2ab7a533",
+   "ozet": "Orhaniye Mahallesi'nde 3354 numaralı parseldeki belediyeye ait 27 m2 arsanın satılması kabul edildi; satış yetkisi belediyenin yürütme kuruluna verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:25cedec89219",
+   "ozet": "Kumpınar Mahallesi'nde 38 ada 1 ve 2 numaralı parsellerdeki eski köy konağının kültür merkezi olarak, Ankara Caddesi'nin orta refüj aydınlatmalarının da arsa karşılığı yaptırılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:297bee3caa70",
+   "ozet": "Atatürk Mahallesi'nde 1709 ve 1710 adalarda planlanan Kent Meydanı Projesi'ni, Saray, Dağyaka ve Orhaniye'deki belediye arsaları karşılığında yaptırma yetkisi belediyenin yürütme kuruluna verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:d7b1dd81eedf",
+   "ozet": "Satıkadın Mahallesi'nde 1124 ada 1 numaralı parseldeki asma katlı dükkanın, 750,00 YTL'den aşağı olmamak üzere Sosyal Güvenlik Merkezi için kuruma kiralanması yetkisi belediyenin yürütme kuruluna verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:bbd22d622ad2",
+   "ozet": "Satıkadın Mahallesi'ndeki kapalı pazar yerinde yapılan 18 işyerinin 7 kasap, 4 balıkçı, 2 manav, 2 şişçi, birer şarküteri, çay ocağı ve sakatatçı olarak kiraya verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:7fc57aefb71e",
+   "ozet": "Atatürk Mahallesi'nde 408 m2 büyüklüğündeki 1744 ada 10 numaralı parsel, üzerine bina yapılabilmesi için konuttan ticaret ve konut kullanımına çevrildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:d93cae45d5af",
+   "ozet": "Günbaşı ve İmrendi mahallelerinde çöplerin zamanında toplanması, bozuk yolların onarılması ve kapalı imar yollarının bütçe elverdiğince açılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:e6e8317df784",
+   "ozet": "Atatürk Mahallesi'nde 1709 ve 1710 adalarda cami, belediye binası ve ticaret merkezinden oluşan Kent Meydanı Projesi'nin ihaleye çıkarılması önerisi imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:b2a46ea0ad5f",
+   "ozet": "Atatürk Mahallesi'nde TOKİ'nin konut ve ticaret yapıları yapacağı 2681, 2682 ve 2683 adaların imar planı değişikliği imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kahramankazan:cc130d73f97e",
+   "ozet": "İmrendi Mahallesi'nde TOKİ'ye ait alanın imar planı, incelenmek üzere imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
