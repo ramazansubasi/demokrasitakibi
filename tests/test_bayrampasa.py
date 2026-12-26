@@ -54,6 +54,8 @@ def test_konu_basligi():
          "ilgili Hukuk Komisyonunun 115 Nolu Raporunun kabulüne", "246 pafta, 330 Ada, 23 Parselin satışı"),
         ("İmar ve Şehircilik Müdürlüğü, Planlama İşleri Biriminin 23.11.2020 tarih ve E.34013 sayılı, Yenidoğan "
          "Mahallesi, 122 parsele ilişkin plan tadilatı ile ilgili", "Yenidoğan Mahallesi, 122 parsele ilişkin plan tadilatı"),
+        ("Emlak ve İstimlak Müdürlüğünün 04.12.2026 tarih ve E. 289561 sayılı, Belediye Encümenine Yetki Verilmesi ile "
+         "ilgili Hukuk Komisyonunun 193 nolu raporunun kabulüne", "Belediye Encümenine Yetki Verilmesi"),
         ("Mali Hizmetler Müdürlüğünün, 2027 Yılı ücret Tarifesi; İLAN REKLAM Açıklama Ölçü", "2027 Yılı ücret Tarifesi"),
     ]:
         assert konu_basligi(ozet) == konu

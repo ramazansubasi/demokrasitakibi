@@ -32,8 +32,8 @@ müdürlük sayfalarında, faaliyet raporlarında ve yeni kararlarında tarihi v
 (2007 – Nisan 2026; `kaynak_id` = `alinti-<yıl>-<karar no>`; metin kararın kendisi değil, onu anan metindir,
 belgenin adı `ham.kaynak`ta).
 
-Bayrampaşa (`istanbul-bayrampasa.json.gz`): "Meclis Karar Özetleri" sayfasındaki 185 Word belgesinin
-tamamı, 2017 – Kasım 2026 (1.045 karar; `kaynak_id` = `<belge adresi>#<karar no>`, adaptörünkiyle aynı).
+Bayrampaşa (`istanbul-bayrampasa.json.gz`): "Meclis Karar Özetleri" sayfasındaki 187 Word belgesinin
+tamamı, 2017 – Aralık 2026 (1.064 karar; `kaynak_id` = `<belge adresi>#<karar no>`, adaptörünkiyle aynı).
 Site runner'daki otomatik tarayıcıya veri vermediği için 21.12.2026'da normal tarayıcıda okundu.
 
 Aralık 2026 eksik karar taraması (kaynak listesi havuzla karşılaştırıldı):
