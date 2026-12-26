@@ -62,9 +62,10 @@ def test_disa_aktar(tmp_path):
     tuzla = next(x for x in i["ilceler"] if x["kod"] == "istanbul-tuzla")
     aydinli = next(m for m in tuzla["mahalleler"] if m["ad"] == "Aydınlı")
     assert (aydinli["sayi"], aydinli["ibb"], aydinli["ilk"], aydinli["son"]) == (2, 0, 2024, 2026)
-    assert [x["slug"] for x in i["iller"]] == ["ankara", "istanbul"]
+    assert [x["slug"] for x in i["iller"]] == ["ankara", "istanbul", "izmir"]
     ist_ = next(x for x in i["iller"] if x["slug"] == "istanbul")
     assert sum(x["il"] == "istanbul" for x in i["ilceler"]) == 39 and sum(x["il"] == "ankara" for x in i["ilceler"]) == 25
+    assert sum(x["il"] == "izmir" for x in i["ilceler"]) == 30
     ks = json.loads((tmp_path / "site/veri/mahalle/tuzla/aydinli.json").read_text("utf-8"))
     assert [k["tarih"] for k in ks] == ["2026-01-10", "2024-05-02"]
     assert ks[1]["kategori"] == "Park ve yeşil alan" and ks[1]["oylama"] == "Oybirliği"
@@ -297,7 +298,8 @@ def test_ankara_ayri_il(tmp_path):
     depo.kaydet(Karar(belediye="ankara-bala", kaynak_id="c", konu="Araç alımı", ham={"ay": "2023-02", "tarih_bilinmiyor": True}))
     depo.db.close()
     i = disa_aktar(db, tmp_path / "site")
-    ank, ist = i["iller"]
+    ank, ist, izm = i["iller"]
+    assert izm["bb"]["kod"] == "izmir-bb" and izm["sayi"] == 0
     assert (ank["sayi"], ank["mahalleli"], ist["sayi"]) == (2, 1, 1)
     assert ank["bb"]["kod"] == "ankara-abb" and ank["bb"]["kisa"] == "ABB"
     assert ank["yillar_il"] == {"2024": {"Park ve yeşil alan": 1}} and list(ank["yillar"]) == ["2024", "2023"]

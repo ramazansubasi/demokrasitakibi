@@ -120,12 +120,13 @@ jobs:
           retention-days: 2
           compression-level: 3
           overwrite: true
-      # Beykoz, Beyoğlu ve Kızılcahamam'ın yeni meclis gündemleri (depoya yazılmaz; kaynak açılmazsa depodaki dosya kullanılır)
+      # Beykoz, Beyoğlu, Kızılcahamam ve Balçova'nın yeni meclis gündemleri (depoya yazılmaz; kaynak açılmazsa depodaki dosya kullanılır)
       - if: steps.karar.outputs.kip != 'yayin'
         run: |
           python -m demokrasitakibi gundem istanbul-beykoz || true
           python -m demokrasitakibi gundem istanbul-beyoglu || true
           python -m demokrasitakibi gundem ankara-kizilcahamam || true
+          python -m demokrasitakibi gundem izmir-balcova || true
         continue-on-error: true
         timeout-minutes: 6
       - if: steps.karar.outputs.kip != 'yayin'

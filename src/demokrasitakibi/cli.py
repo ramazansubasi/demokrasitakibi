@@ -95,7 +95,7 @@ def main(argv: list[str] | None = None) -> int:
                     help="yalnızca Türkiye IP'sinden açılan kaynaklar (Türkiye runner'ında)")
     dn.add_argument("--sure", type=float, metavar="DAKIKA", help="bir kaynağın listesine en fazla bu kadar dakika")
     g = alt.add_parser("gundem", help="kararlarını yayımlamayan belediyenin meclis gündemlerini tohum/gundem/'e yazar")
-    g.add_argument("belediye", nargs="*", default=["istanbul-beykoz", "istanbul-beyoglu", "ankara-kizilcahamam"])
+    g.add_argument("belediye", nargs="*", default=["istanbul-beykoz", "istanbul-beyoglu", "ankara-kizilcahamam", "izmir-balcova"])
     s = alt.add_parser("site")
     s.add_argument("--cikti", default="site")
     s.add_argument("--adres", default=os.environ.get("DT_SITE_ADRESI", ""),
