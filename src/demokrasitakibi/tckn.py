@@ -67,6 +67,8 @@ _SIRALI = re.compile(rf"(?<![\w./-])(\d{{1,2}}-){_ON_BIR}(?=\s+[^\W\d_]{{2}})")
 _ETIKET_PARANTEZ = re.compile(rf"(?i){_ETIKET}\s*[:;.]?\s*\(\s*{_ON_BIR}\s*\)")
 # Parantez içinde etiketli, bir-iki hanesi eksik ya da fazla: "Ali VELİ (T.C:100000001467)"
 _ETIKET_HATALI = re.compile(rf"(?i){_ETIKET}\s*[:;.]?\s*\d{{9,13}}(?=\s*\))")
+# Etiketli ama rakamları herhangi bir yerden bölünmüş numara: "Ali VELİ'ye (TC: 10000 000146)" (Kınık)
+_ETIKET_BOLUNMUS = re.compile(rf"(?i){_ETIKET}\s*[:;.]?\s*[1-9](?:[ \t]?\d){{10}}(?![ \t]?\d)")
 # Hesap tablosunun üslü yazıma çevirdiği numara: "4 Ali VELİ 1,00001E+10" (Elmadağ bilirkişi listeleri)
 _USLU = re.compile(r"(?<![\w.,])[1-9][.,]\d{2,10}\s?E\+1[01](?!\w)")
 # Bilirkişi ve kimlik listelerinde bir-iki hanesi eksik kalan numara: ardından ad ya da doğum tarihi gelir
@@ -127,7 +129,7 @@ def tc_sil(s: str) -> str:
         return s
     ilk = s
     for desen in (_TC_ARADA, _PARANTEZLI, _ETIKET_PARANTEZ, _ONCE_SIFAT, _ETIKETLI, _NO_ETIKETLI, _ONCE_ETIKET, _KIMLIK_NO, _YALIN_SIFAT,
-                  _YILDIZLI, _K_NO, _ETIKET_HATALI):
+                  _YILDIZLI, _K_NO, _ETIKET_HATALI, _ETIKET_BOLUNMUS):
         s = desen.sub(_IZ, s)
 
     def ciplak(m: re.Match) -> str:

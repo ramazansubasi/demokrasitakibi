@@ -214,7 +214,7 @@ def _surum() -> str:
     return ESLESTIRME_SURUMU + ":" + hashlib.sha1(veri).hexdigest()[:12]
 
 
-TC_SURUMU = "7"  # tckn.py ve telefon.py'deki kurallar genişleyince artırılır: havuz bir kez yeniden taranır
+TC_SURUMU = "8"  # tckn.py ve telefon.py'deki kurallar genişleyince artırılır: havuz bir kez yeniden taranır
 
 
 def tc_temizligi(depo: Depo, onbellek: Path = VARSAYILAN_ONBELLEK) -> int:

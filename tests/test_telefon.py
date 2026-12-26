@@ -30,6 +30,8 @@ from demokrasitakibi.telefon import telefon_sil
     # Etiketi yalnız sütun başlığında olan, 0'sız yazılmış liste
     ("ADI ADRES TELEFON Ali VELİ Gül Cad. No:7 5320000000 Ayşe CAN Lale Sok. 5/3 5330000000 Can ER Köy 5420000000",
      "ADI ADRES TELEFON Ali VELİ Gül Cad. No:7 Ayşe CAN Lale Sok. 5/3 Can ER Köy"),
+    # Alan kodu ayraç içinde, 0'sız; etiketi üst satırda
+    ("İletişim Bilgileri\n(532) 000 00 00\n(0232) 000 00 00", "İletişim Bilgileri\n\n(0232) 000 00 00"),
 ])
 def test_cep_telefonu_silinir(once, sonra):
     assert telefon_sil(once) == sonra

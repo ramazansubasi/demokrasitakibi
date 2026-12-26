@@ -86,6 +86,10 @@ tek kaydı yerine karar karar kayıtlar gelir.
 
 25.12.2026, Ankara ve İstanbul'da kişilerin özel bilgileri: yardım, engelli, taziye, bilirkişi ve itiraz kararlarının metninde
 geçen sağlık durumu, ev adresi (mahalle adı kalır) ve baba adları silindi; değişen kayıtlar `duzeltme` işaretli.
+
+İzmir (`izmir-*.json.gz`): 25-26.12.2026'da kaynakların tamamı tarandı (`tohum_tam`); aynı özel bilgiler metinden önceden
+çıkarıldı. Metni olmayan `kaldir` kayıtları, içindeki kararların hepsi başka belgeden alınmış ya da kaynaktan silinmiş
+belgelerdir; gece işi onları yeniden istemez. Tohumu yeniden üretirken metinleri kaynaktaki hâliyle ezmeyin.
 """
 from __future__ import annotations
 

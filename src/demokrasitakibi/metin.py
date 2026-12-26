@@ -71,6 +71,11 @@ def bozuk_katman(t: str) -> bool:
     return len(re.findall(r"\b(?:BELED|BA[ŞS]KANLI[ĞG]|MECL|TEKL|M[ÜU]D[ÜU]RL|HAYMANA BELED)i[A-ZÇĞÖŞÜ]", t)) >= 2
 
 
+def cizili(sayfa, metin: str) -> bool:
+    """Yazıları harf değil çizgi olarak taşıyan sayfa (İzmir Büyükşehir, Ağustos 2026): ne metni ne görüntüsü var."""
+    return not metin.strip() and len(sayfa.get_cdrawings()) > 200
+
+
 def sayfa_ocr(sayfa, dpi: int = 300, psm: int = 6) -> str:
     """Bir PDF sayfasını görüntüye çevirip OCR ile okur."""
     return goruntu_ocr(sayfa.get_pixmap(dpi=dpi, colorspace="gray").tobytes("png"), psm=psm)
@@ -108,7 +113,7 @@ def pdf_metni(veri: bytes, ocr: bool | None = None, zorla: bool = False, psm: in
     with pymupdf.open(stream=veri, filetype="pdf") as doc:
         for sayfa in doc:
             t = sayfa.get_text()
-            if ocr and (zorla or len(t.strip()) < 30 or bozuk_katman(t)) and sayfa.get_images():
+            if ocr and (zorla or len(t.strip()) < 30 or bozuk_katman(t)) and (sayfa.get_images() or cizili(sayfa, t)):
                 t = sayfa_ocr(sayfa, psm=psm)
             parcalar.append(t)
     return "\n".join(parcalar)

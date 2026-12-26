@@ -46,6 +46,7 @@ N, M = "10000000146", "11111111110"
     (f"1-{N} Ali VELİ OSMAN", "1- Ali VELİ OSMAN"),
     ("Ayşe CAN ve Ali VELİ (100 00000146)'nin atanması", "Ayşe CAN ve Ali VELİ'nin atanması"),
     ("Ayşe CAN ve Ali VELİ (100 00000147)'nin atanması", "Ayşe CAN ve Ali VELİ'nin atanması"),
+    ("Müdürü Ali VELİ'ye (TC: 10000 000146) bankalarda", "Müdürü Ali VELİ'ye bankalarda"),
     (f"Ali VELİ T.C. No:({N}) tarihli dilekçesi", "Ali VELİ tarihli dilekçesi"),
     # bir hanesi eksik numara: parantezde ya da bilirkişi listesinde
     ("Ali VELİ (1000000014) Ayşe CAN", "Ali VELİ Ayşe CAN"),
