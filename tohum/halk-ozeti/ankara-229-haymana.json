@@ -1,0 +1,2556 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "ankara-haymana:182576233010",
+   "ozet": "Ankara Caddesi ve Polatlı Caddesi'ndeki bina ve iş yerlerinin dış cepheleri belediyenin belirleyeceği tasarımla yenilenecek; giderler belediyeden karşılanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:36fd77fd15cb",
+   "ozet": "Vatandaşlara ve gençlere müzik kültürü kazandıracak etkinlikler düzenlenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:446a0bfc0254",
+   "ozet": "Arıcıların bilinçlendirilmesi ve ürünlerin üreticiden tüketiciye ulaşması için çalışma yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:5e691a496988",
+   "ozet": "Sinek ve böceklere karşı ilaçlama yapılması, öncesinde muhtarların ve vatandaşların bilgilendirilmesi, arıcıların mağdur edilmemesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8da8e989527a",
+   "ozet": "Çiğ köfte tezgâhlarının zabıtaca daha sık denetlenmesi, kaldırım işgaline uyarı ve ceza uygulanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:d335da1cbcdd",
+   "ozet": "Turizmin bölge kalkınmasına ve sosyal hayata katkısı için belediyenin yapabileceklerinin belirlenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:1dca7180aa1b",
+   "ozet": "Belediyede boş bir memur kadrosunun iptal edilmesi, emlak biriminin bütçesinin gelirler birimine aktarılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:52c9cf0fea31",
+   "ozet": "ASKİ'nin verdiği hazır muayene bacası halkalarının kırsal mahallelerde ücretsiz dağıtılması ve belediyece kurulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:af0b22b6c51c",
+   "ozet": "Meclisin imar, turizm, bütçe, hukuk, esnaf, eğitim, ulaşım ile engelli ve kimsesizler komisyonları bir yıllığına kuruldu ve üyeleri seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:4dbbd7aa020b",
+   "ozet": "Ali Demir ve Ahmet Saraç bir yıllığına belediyenin yürütme kuruluna seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c48c015ebf12",
+   "ozet": "Nikâh ücretleri yeniden belirlendi; salon nikâhı 2.500,00 TL ve 3.500,00 TL, yabancı evliliği 18.000,00 TL ve 20.000,00 TL oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:736b0b8bbcb4",
+   "ozet": "Belediyenin gelirler, afet işleri ile kültür, sanat ve sosyal işler birimlerinin görev ve çalışma kuralları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:059c84083021",
+   "ozet": "Türkiye Çevre Ajansı desteğiyle yapılacak yürüyüş ve bisiklet yolu projesinin protokol ve işlemleri için Başkan Levent Koç'a yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3569c1d51ed3",
+   "ozet": "2026 evsel katı atık tarife raporu karara bağlandı; tutarlar metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:73c5feadbdab",
+   "ozet": "Engelli bireylerin eğitime katılımı için uzaktan eğitim etkinlikleri gibi çalışmalar yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:acb88783b795",
+   "ozet": "Gençlerin ve ailelerinin bilinçlendirilmesi için okullar, üniversiteler ve sivil toplumla eğitim seminerleri ve konferanslar düzenlenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ef52d221fdbd",
+   "ozet": "Bakanlık hibesiyle büyük çöp toplama aracı, çöp konteyneri ve kazıcı yükleyici alınması, protokol için Başkan Levent Koç'a yetki verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:fa4b061bd983",
+   "ozet": "Belediyede yarı zamanlı avukat çalıştırılması ve 2026'da aylık net 20.320,10 TL ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b2d83cb272bd",
+   "ozet": "Sezai Keskin, Aydeniz Yıldız, Gökhan Kaplan, Savaş Kara ve Bekir Hakbilir yeni kurulan Engelli ve Kimsesizler Komisyonu'na dört aylığına seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b4361c17baf2",
+   "ozet": "Ahmet Saraç, Hasan Demir, Ömer Osman Karakoca, Ayten Bağcı ve Erdal Özer belediyenin 2025 hesaplarını inceleyecek denetim komisyonuna seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:187f49ea6893",
+   "ozet": "Yeni termal su kuyularının ihale bedelinin ilçedeki otel işletmelerinden alınması, karşılığında otellere indirimli termal su verilmesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:392bfd787a23",
+   "ozet": "Cimcime Sultan Oteli'nin güçlendirme ve büyük onarımı için İller Bankası'ndan kredi kullanılması, belediye başkanına yetki verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:471a0db30e63",
+   "ozet": "Haşere ve böceklere karşı yeşil alanlarda ve bataklıklarda yapılan ilaçlamanın sürdürülmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:789399118bff",
+   "ozet": "Belediyenin 2026 ücret tarifesi belirlendi; tutarlar metinde okunmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8800a3c66a7e",
+   "ozet": "Belediyeye 4 öğrencinin staj başvurusu yaptığını ve dördünün de stajını tamamladığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:9f0ea4d13da2",
+   "ozet": "İlçedeki kapalı semt pazarında 65 pazarcı esnafının tezgâh işlettiğini ve bakımın düzenli yapıldığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:94642640492f",
+   "ozet": "Bir vatandaşın koşulsuz bağışladığı yarı römorkun belediyeye alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ac3c28dc3fbd",
+   "ozet": "2025'in ilk 8 ayında 109 evlenme yapıldığını, 11'inde 18 yaş altı birey bulunduğunu bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:bb35f53eddc1",
+   "ozet": "İlçede 1 kapalı semt pazarı bulunduğunu, yenisinin planlanmadığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:14d00d45eb8f",
+   "ozet": "Orman yangınlarıyla mücadelede vatandaşlar için seminer, konferans ve bilgilendirme yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:f0339cc14917",
+   "ozet": "Kenelere karşı yapılan ilaçlama ve bilgilendirme çalışmalarını anlatan komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7f7426d79e71",
+   "ozet": "2026 evsel katı atık tarife raporu karara bağlandı; tutarlar metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7ef7df62ad8c",
+   "ozet": "Belediyenin 2025 bütçesinde birimler arasında ödenek aktarılması kabul edildi; tutarlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c17d40f0b4ff",
+   "ozet": "Belediyenin kadrolarında değişiklik yapılması kabul edildi; hangi kadrolar olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:55e6b4a321ac",
+   "ozet": "Belediyenin 2026 performans programı kabul edildi; hedefler metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a54c04e820fb",
+   "ozet": "Belediyenin 2026 bütçesi 610.063.000,00 TL olarak kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:9c748ab427ca",
+   "ozet": "Merkez ve kırsal mahallelerdeki yapım işleri için Büyükşehir'le iş birliği protokolü yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e8043e64c2ff",
+   "ozet": "İlçede ruhsatsız çalışan 12 esnaf bulunduğunu, sekizinin ruhsat aldığını, dördünün kapatıldığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:1350d622cbb5",
+   "ozet": "Başdeğirmen Mesire Alanı'nda, park ve meydanlarda bisiklet yolları planlanması ve doğanın korunması için bilgilendirme yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:18ffef77b2bf",
+   "ozet": "Belediyenin 2024 bütçesinde giderin 257.751.742,85 TL, gelirin 230.298.622,47 TL olduğunu bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:27fb3675db06",
+   "ozet": "Ürofiz Termal Sağlık Turizm şirketinin tüm hisseleriyle bedelsiz olarak belediyeye devri (oy çokluğuyla) ve Haymana Kaymakamlığı'na araç alımı için para desteği kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8ef224c1e1e5",
+   "ozet": "Hava kirliliğini önlemek için gençlere ve vatandaşlara yönelik seminer, konferans ve bilgilendirmenin sürdürülmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:62b003a89f2d",
+   "ozet": "Uyuşturucunun zararlarını ve danışma hattını tanıtan görsellerin belediyenin sosyal medya hesaplarında paylaşılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:cd5230024741",
+   "ozet": "Sürücü kurslarının pist gibi sorunlarının çözümü için esnafla belediyenin karşılıklı görüşmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:fc1eb7ef1765",
+   "ozet": "Turizmin toplum üzerindeki etkileri konusunda vatandaşların bilinçlendirilmesi için çalışma yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:5a9c2bfe5489",
+   "ozet": "2025'in ilk 6 ayında pazar esnafına ceza kesilmediğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:928d079ff5c2",
+   "ozet": "2025'in ilk 6 ayında 4.993.615,33 TL emlak vergisi toplandığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a14e61e4dfae",
+   "ozet": "Tesislere verilen kaplıca suyunun metreküp ücretinin 30,00 TL'ye çıkarılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:1e824ea2d3d3",
+   "ozet": "2024 evsel katı atık tarife raporu karara bağlandı; tutarlar metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:21b7230332a5",
+   "ozet": "2025 evsel katı atık tarife raporu karara bağlandı, belediye işlerinde kullanılmak üzere 1 adet lowbed dorse alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c2190dfc6f5a",
+   "ozet": "Böcek ve sineklere karşı çevreye duyarlı ürünlerle, sabah erken veya akşam saatlerinde ilaçlama yapılması, muhtarların önceden bilgilendirilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:89776076ba5b",
+   "ozet": "İlçedeki okulların program ve anma etkinliklerinde belediyenin kültür merkezinden yarı fiyatına yararlanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:db69faec61b4",
+   "ozet": "Yerli ürünleri tanıtan “yerli üretim bilinçli tüketim” temalı programlar düzenlenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:1c3c7bf2441c",
+   "ozet": "Belediyeye ait taşınmazların satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3e9d80befa5d",
+   "ozet": "Karaömerli'de kırsal yerleşim amaçlı imar planı yapılması ve plan sınırındaki meraların kullanım amacının değiştirilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8a34cd7d27d9",
+   "ozet": "Belediyeye 6 binek araç, 5 çift kabin ve 2 kapalı kabin transit ile 2 pick-up arazi aracı alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:402aef2dc374",
+   "ozet": "Öğrencilerin spora teşviki için spor kulüpleri kurulması ve belediyenin spor etkinliklerinin sürdürülmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b3b822f74143",
+   "ozet": "Cimcime Sultan Kaplıcası'nın web sayfası, sosyal medya, broşür, billboard ve kaplıca festivaliyle tanıtılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:38eeb70c751f",
+   "ozet": "2025 zemin tahrip (altyapı kazı ruhsatı) ücretleri belirlendi; tutarlar metinde okunmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:59dc778420bb",
+   "ozet": "Cimcime Sultan Kaplıcası'nın ücretleri belirlendi; hamam kişi başı 300,00 TL, iki kişilik özel termal oda 900,00 TL oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:f98c7b3dbc2e",
+   "ozet": "Şehir merkezinde ücretsiz şehir içi yolcu taşımacılığı yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:0aba3f5ba707",
+   "ozet": "Belediyenin 2024 kesin hesabı kabul edildi; gider 257.751.742,85 TL, gelir 230.298.622,47 TL oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:63211b3bc9fb",
+   "ozet": "Kadınlar lokalinin yalnız kadınların etkinlikleri için günlük 10.000,00 TL'ye kiraya verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:4c8f7bd18aca",
+   "ozet": "Belediyenin veterinerlik işleri biriminin görev ve çalışma kuralları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:09181c2ab862",
+   "ozet": "Belediyenin kültür ve sosyal işler biriminin çalışma kurallarında değişiklik yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:529ba1318a9e",
+   "ozet": "İlçe merkezindeki billboardların kira ücreti haftalık 1.000,00 TL, 15 günlük 1.500,00 TL, aylık 3.000,00 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:818b865e843b",
+   "ozet": "Fransa'nın Luxeuil Les Bains Belediyesi ile kardeş kent ilişkisi kurulması kabul edildi, protokol yetkisi belediye başkanına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b8b849f112da",
+   "ozet": "Belediyede yarı zamanlı avukat çalıştırılması ve 2025'te aylık net 14.528,62 TL ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:6c81fa3a7f5b",
+   "ozet": "Gençlere okuma kültürü kazandıracak etkinlikler düzenlenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:cdf19921d454",
+   "ozet": "Tarım turizmi konusunda üreticilerin bilinçlendirilmesi için çalışma yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a4633c76255a",
+   "ozet": "2024'te kapalı pazar yerinden 37.000,00 lira işgaliye harcı toplandığını ve tutarın düşük kaldığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:da4d4e5b3b08",
+   "ozet": "2024'te kapalı pazar yerinden 37.000,00 lira işgaliye harcı toplandığını ve tutarın düşük kaldığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:fc7cd3e72307",
+   "ozet": "2024'te sokakların daha sık süpürüldüğünü, çöp konteynerlerinin daha sık yıkanıp ilaçlandığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:df70713fa2fb",
+   "ozet": "Meclis başkan ve üyelerine katıldıkları her toplantı günü için başkanın günlük ödeneğinin üçte biri oranında huzur hakkı ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:faa44a98d510",
+   "ozet": "Necati Deniz ve Aydeniz Yıldız bir yıllığına belediyenin yürütme kuruluna seçildi, ihtisas komisyonlarının üyeleri belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:f464ee7063e1",
+   "ozet": "Belediyenin 2024 faaliyet raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:1e41d9c7856d",
+   "ozet": "2024'te pazar esnafına 9 tutanakla 5.508,00 TL para cezası kesildiğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8af38631d6e4",
+   "ozet": "2024'ün ikinci 6 ayında 1.505.647,33 TL emlak vergisi toplandığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:dd329523bc29",
+   "ozet": "Çöp konteyneri ihtiyacının bölge kontrolleri ve vatandaş taleplerine göre karşılandığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:06277202659e",
+   "ozet": "Belediyeye ait taşınmazların satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:4a092d1ccc73",
+   "ozet": "Sakarya Zaferi'nin 104. yılı için bayraklı yürüyüş, uçurtma şenliği ve konser gibi anma etkinliklerini anlatan komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:f6861e2422b9",
+   "ozet": "Belediyenin insan kaynakları ve eğitim biriminin görev ve çalışma kuralları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:1f60967e8fe7",
+   "ozet": "2025 evsel katı atık tarife raporu karara bağlandı; tutarlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:2695c94a9b2f",
+   "ozet": "Kamu kurumları, Büyükşehir ve diğer belediyelerle protokol yapma, hibe alma ve proje yürütme yetkisi Başkan Levent Koç'a verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c6d33afbe5ed",
+   "ozet": "EYM İş Makinaları şirketinin koşulsuz bağışladığı araçların belediyeye alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:61e2646f2287",
+   "ozet": "Belediyenin kadrolarında değişiklik yapılması kabul edildi; hangi kadrolar olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:19f796bb0e81",
+   "ozet": "Ankara seferlerinin yetersiz, araçların küçük ve konforsuz olduğunu, şoförlerden şikâyet geldiğini bildiren ulaşım raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:10ea99efb23f",
+   "ozet": "Tarımda verimi etkileyen etkenler konusunda üreticilerin bilinçlendirilmesi için çalışma yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:2d33cc0c52a1",
+   "ozet": "İş yeri açma ruhsatı için yapılan inceleme ve kontrolün ücretleri belirlendi; tutarlar metinde okunmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:476faf560e64",
+   "ozet": "2025 Ağustos ve Eylül aylarında Tirebolu ve Bulancak ile Sakarya Meydan Muharebesi anma etkinlikleri ve kent gezileri planlandığını bildiren rapor kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:deee1e91d0d3",
+   "ozet": "Belediyenin sosyal işler biriminin kapatılıp kültür ve sosyal işler birimine eklenmesi, veterinerlik işleri birimi kurulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:4871225d4f7c",
+   "ozet": "Market esnafının sorunlarının belirlenmesi için zabıta kontrollerinin sürdürülmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:541385ff96bb",
+   "ozet": "Belediyenin sözleşmeli personelinin 2025 ücretleri belirlendi; tutarlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:930db7578101",
+   "ozet": "Ana caddenin aydınlatıldığını, 15 Temmuz meydanındaki parkın düzenlendiğini ve Yeni Kent Meydanı'na başlandığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:bd393c7a0e52",
+   "ozet": "Yeni Kent Meydanı çevresindeki binaların dış cephelerinin, sahiplerince belediye onayıyla meydana uygun hale getirilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ddaccfdcc0ee",
+   "ozet": "Kar ve buzlanmaya karşı tuz ve iş makinelerinin hazır olduğunu bildiren kış hazırlığı raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e9f2e72581d0",
+   "ozet": "İlçedeki tarihi çeşme ve köprüler ile yapılan onarımları anlatan komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:0b7c10a47c07",
+   "ozet": "Komisyon raporlarının kopya ücreti 10 sayfaya kadar her sayfa için 6,00 lira, üzeri için 3,00 lira olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:d25f55d7686b",
+   "ozet": "Belediyede insan kaynakları ve eğitim birimi ve kadrosu kurulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e768b44b88a3",
+   "ozet": "Sulama ve drenaj kanallarının bakımı için belediyenin iş makinesinin altı ay süreyle Büyükşehir'de geçici görevlendirilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:1d644e068fad",
+   "ozet": "Sezai Keskin, Necati Deniz, Ali Demir, Bekir Hakbilir ve Erdal Özer belediyenin 2024 hesaplarını inceleyecek denetim komisyonuna seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:9955ee6c40ad",
+   "ozet": "Zabıta personeline 2025'te aylık brüt 4.000,00 TL fazla çalışma ücreti ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:5c8f5037cf8b",
+   "ozet": "Evsel atıkların geri dönüşümü konusunda gençler ve vatandaşlar için seminer, konferans ve bilgilendirme yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:605fe163675b",
+   "ozet": "Marketlerde son kullanma tarihlerinin zabıtaca düzenli denetlendiğini, tarihi geçmiş ürüne ceza kesildiğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b80468f5842e",
+   "ozet": "İlçedeki tarihi camileri, 1832'de yapılan Soğulca Camii'ni ve özelliklerini anlatan komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:564fc91bac73",
+   "ozet": "Belediyenin 2025 ücret tarifesi belirlendi; tutarlar metinde okunmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:1e1c2cd58aff",
+   "ozet": "Halk sağlığı konusunda vatandaşları bilinçlendirme çalışmaları yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c3e50fdee977",
+   "ozet": "Serebral Palsili Çocuklar Derneği (SERÇEV) ile Avrupa Birliği hibesiyle “O Köyde Ben de Varım” projesinin yürütülmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c42db492312e",
+   "ozet": "2024'te ilçede yaşayan yabancılara iş yeri ruhsatı verilmediğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:5f552c4f01eb",
+   "ozet": "İlçedeki esnafın tabelalarının kahverengi ahşap üzerine yaldızlı pirinç harfli tek tip tabelayla değiştirilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:f5fdff204b1c",
+   "ozet": "Belediyeye ait taşınmazların satılması kabul edildi; hangi taşınmazlar olduğu metinde okunmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:548d37b4e667",
+   "ozet": "Mamak Belediyesi ile kardeş kent ilişkisi kurulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a458598ac135",
+   "ozet": "Belediyenin kadrolarında değişiklik yapılması kabul edildi; hangi kadrolar olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:141e2f431c35",
+   "ozet": "Belediyenin 2025 bütçesi 433.406.915,00 TL olarak kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:18ecc62135b0",
+   "ozet": "Toprak analizinin önemi konusunda üreticilerin bilinçlendirilmesi için çalışma yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:29931a229140",
+   "ozet": "Toprak kirliliğine karşı ilçe halkının görsel materyallerle bilgilendirilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:569d7c738e8c",
+   "ozet": "Sakarya Zaferi'nin 103. yılı için hatıra ormanı, uçurtma şenliği ve Gökhan Tepe konseri gibi etkinlikleri anlatan komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a3b43be698bb",
+   "ozet": "2024'te cezalı yapı ruhsatı verilmediğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:39685142f3f4",
+   "ozet": "Belediyenin fahiş fiyata değil yalnız etikete bakabildiğini, şikâyetlerin Ticaret Bakanlığı'na yönlendirildiğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c957eeaedb61",
+   "ozet": "2024 evsel katı atık tarife raporu karara bağlandı; tutarlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:95351bfba111",
+   "ozet": "Bulgaristan'ın Çernomorets ilçesiyle kurulan kardeş kent ilişkisinin, iş birliği yapılmadığı için sonlandırılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e879eb25d697",
+   "ozet": "Giresun'un Bulancak Belediyesi ile kardeş kent ilişkisi kurulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8553999e0e32",
+   "ozet": "Belediyenin 2025 performans programı kabul edildi; hedefler metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:792a395874bf",
+   "ozet": "Trafik ve İlkyardım Haftası'nda öğrenci ve velilere trafik güvenliği etkinlikleri düzenlenebileceğini belirten komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:77cf618e2916",
+   "ozet": "İlçede yapımı süren Cimcime Sultan ile birlikte 3 belediye kaplıcası bulunduğunu, yeni kaplıca projesi olmadığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:abbc0819ea06",
+   "ozet": "2024'ün ilk 6 ayında 1.866.181,95 TL emlak vergisi toplandığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:4cebc100164c",
+   "ozet": "Şehit Binbaşı Hüseyin Avni Alparslan'ın Sakarya Meydan Muharebesi'ndeki rolünü anlatan komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a30128122d18",
+   "ozet": "Ekmek fırınlarına yönelik zabıta denetimlerinin sıklıkla sürdürülmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:818cabcf1d6b",
+   "ozet": "2024 Mayıs ayında belediyeye kayıtlı 44.798 vergi mükellefi bulunduğunu bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:f1332d529a3c",
+   "ozet": "Çöp konteynerlerine moloz ve eşya atılmaması için uyarı yapıldığını, çevrelerinin demir korkulukla kapatıldığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:9e107a90f63e",
+   "ozet": "2023'te ilçede kapatılan iş yeri olmadığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:cc3af5ff785a",
+   "ozet": "Çaldağ Müzesi'nin tarihini ve içindeki Sakarya Meydan Muharebesi sergilerini anlatan komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7dbdef6a8695",
+   "ozet": "Belediyeye ait taşınmazların satılması kabul edildi; hangi taşınmazlar olduğu metinde okunmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e24ad0e54f20",
+   "ozet": "Belediyenin fen işleri biriminin görev ve çalışma kurallarında değişiklik yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a4f0b52c4cc7",
+   "ozet": "Belediyenin temizlik işleri biriminin görev ve çalışma kurallarında değişiklik yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7b2810e467d8",
+   "ozet": "Belediyenin gelirlerinin, araçlarının, banka hesaplarının ve listedeki taşınmazlarının haczedilemeyeceğine karar verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:d6bafb63cea5",
+   "ozet": "Sulama ve drenaj kanallarının bakımı için belediyenin iş makinesinin altı ay süreyle Büyükşehir'de geçici görevlendirilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:efc92e833579",
+   "ozet": "Cimcime Sultan Kaplıcası'nın yapımı için İller Bankası'ndan kredi kullanılması, belediye başkanına yetki verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:61d570f63715",
+   "ozet": "Belediyenin hissedarlara satışta fiyatı konum, büyüklük ve piyasa değerine göre belirlediğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c6f98a04aee4",
+   "ozet": "Belediyenin çöp toplama, konteyner yıkama ve sokak süpürme gibi düzenli temizlik işlerini anlatan komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e1059ef6f760",
+   "ozet": "Belediyenin 296.922.500,00 liralık 2023 bütçesinden 234.785.343.16 lira harcandığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:bb3d87d44617",
+   "ozet": "Sivrisinek ve haşerelere karşı ilaçlama yapılması, öncesinde muhtarların ve vatandaşların bilgilendirilmesi, arıcıların mağdur edilmemesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:de76d1b4cb1f",
+   "ozet": "Tüketici hakları için denetim yapıldığını ve vatandaşların tüketici hakem irtibat bürosuna yönlendirildiğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:371e7e7b2411",
+   "ozet": "Kayabaşı, Evliyafakı ve Karahoca'daki belediyeye ait taşınmazların satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e86e756dbd51",
+   "ozet": "Belediyenin 2023 kesin hesabı kabul edildi; gider 234.785.343,16 lira oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7d57101c7d8e",
+   "ozet": "Meclis üyesi Muhammed Said Yılmaz'ın katılamadığı toplantı için izinli sayılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:801be6acb172",
+   "ozet": "İlçenin güney mahallelerindeki okulların öğrenci servisine belediyece 500 litre mazot verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:d33243892a7c",
+   "ozet": "2023'ün ikinci 6 ayında 1.591.242.14 lira emlak vergisi toplandığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:f3c3a56de3b0",
+   "ozet": "İlçenin termal suyunun sedef, egzama ve osteoporoz gibi hastalıklarda etkili olduğunu belirten komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7f342799cf50",
+   "ozet": "Ara tatilde öğrencilere 5 tiyatro oyunu sergilendiğini ve spor kurslarının sürdüğünü bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:0860f2187872",
+   "ozet": "Lokanta ve kafelerde fiyat etiketi denetiminin belediyenin değil Ticaret Bakanlığı'nın yetkisinde olduğunu bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c9b9d01a04c0",
+   "ozet": "Cimcime Sultan Kaplıcası'nın yapımı için İller Bankası'ndan kredi kullanılması, Başkan Özdemir Turgut'a yetki verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:07a19ace8f60",
+   "ozet": "İnternetin gençlere etkileri konusunda üniversiteler ve sivil toplumla seminer ve konferanslar düzenlenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:288d2d39197b",
+   "ozet": "2024 bütçesinden sosyal yardımlara 12.428.459,00 TL ayrıldığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a757060e1959",
+   "ozet": "2023'te 134 sahipsiz köpeğin kısırlaştırıldığını, 180 köpek ve 18 kedinin tedavi edildiğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:613eecb4729a",
+   "ozet": "2023'te pazar esnafına 10 tutanakla 5.297,00 TL para cezası kesildiğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:251b0961fa7f",
+   "ozet": "Kapalı pazar yeri için onaylanan 500.000,00 lira hibe ve 2.900.000,00 TL kredinin Cimcime Sultan Kaplıcası'nın yapımına aktarılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3530856d60dc",
+   "ozet": "Meclis üyesi Vahit Hakbilen'in katılamadığı toplantı için izinli sayılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:5d00d3faca41",
+   "ozet": "Belediyenin sözleşmeli personelinin 2024 ücretleri belirlendi; tutarlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b7ec2a0ba24f",
+   "ozet": "Belediyenin “Geçmişiyle Buluşan Haymana” ve “Haymana Kent ve Gezi Rehber” gibi 3 kültür yayını olduğunu bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:6662e18e66cf",
+   "ozet": "Sel baskınlarında en büyük sorunun dış mahallelerde dere ıslahı yapılmaması olduğunu bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ce718d0759f8",
+   "ozet": "Toprak kirliliğine karşı çiftçilerin bilinçlendirilmesini ve çöplerin doğaya zarar vermeden depolanmasını öneren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:1cf61f5932cb",
+   "ozet": "Belediyenin 2024 ücret tarifesi belirlendi; tutarlar metinde okunmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:bab348add721",
+   "ozet": "Belediyeye ait taşınmazların satılması kabul edildi; hangi taşınmazlar olduğu metinde okunmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:4ef80955650f",
+   "ozet": "Belediyenin kadrolarında değişiklik yapılması kabul edildi; hangi kadrolar olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:72a8b03fc62e",
+   "ozet": "Zabıta personeline 2024'te aylık brüt 3.280,00 TL fazla çalışma ücreti ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e9ba9db9a7fc",
+   "ozet": "Meclis üyesi Vahit Hakbilen'in katılamadığı toplantı için izinli sayılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:eb1768073e1c",
+   "ozet": "Mehmet Aytaç, Havva Feyza Yıldırım, Savaş Kara, Hacı Gümüş ve Volkan Kuş belediyenin 2023 hesaplarını inceleyecek denetim komisyonuna seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:0b71f8098a2b",
+   "ozet": "İlçede yaşayan öğrencilerin 2024 üniversite sınavı başvuru ücretlerinin belediyece karşılanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:fd50ccbf70ba",
+   "ozet": "İlçedeki lise ve üniversite öğrencilerinin eğitim ve kültür etkinliklerinin ulaşım giderlerinin belediyece karşılanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:510a751d6571",
+   "ozet": "Öğrencilerin spora teşviki için spor kulüpleri kurulması ve belediyenin spor kurslarının sürdürülmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ba86ea269038",
+   "ozet": "Belediyenin kadrolarında değişiklik yapılması kabul edildi; hangi kadrolar olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:300819f332a0",
+   "ozet": "Komisyon raporlarının kopya ücreti 10 sayfaya kadar her sayfa için 5,00 lira, üzeri için 2,75 lira olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b0553560514e",
+   "ozet": "“Son Kale Haymana” kick boks turnuvasında ilçeden 6 sporcunun birincilik, 2 sporcunun üçüncülük aldığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c7e7682df1c4",
+   "ozet": "Ruhsatsız iş yerlerinin ruhsat alana kadar kapatılıp mühürlendiğini anlatan komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7f196036ac55",
+   "ozet": "Belediye personeli için yetkili sendikayla sosyal denge sözleşmesi imzalama yetkisi belediye başkanına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:bf0d906fb207",
+   "ozet": "Belediyenin SGK borçlarına karşılık listedeki taşınmazların SGK ile takas edilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ad59448ddf5b",
+   "ozet": "Atıkların azaltılması ve geri kazanımı konusunda gençler ve vatandaşlar için seminer, konferans ve bilgilendirme yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:24ca8c32333c",
+   "ozet": "Market, pazar ve esnaftaki fiyat artışlarının zabıtaca denetlenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:19a43ce85bc4",
+   "ozet": "Sakarya Meydan Muharebesi anma etkinliklerini, çocuk şenliği, konser ve 12 Eylül 2023'teki sempozyumu anlatan komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:87e96100d968",
+   "ozet": "Başkent Doğalgaz'a verilecek güvence bedeli için İller Bankası'ndan kredi kullanılması, Başkan Özdemir Turgut'a yetki verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b968e0a9d5a3",
+   "ozet": "Meclis üyesi Vahit Hakbilen'in katılamadığı toplantı için izinli sayılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a6cd4492798e",
+   "ozet": "Belediyenin 2024 bütçesi 332.976.857 TL olarak kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:35b268a75d52",
+   "ozet": "Okul kantinlerinde zabıta kontrollerinin sürdürülmesi ve öğrencilerde bilinçli tüketim farkındalığı oluşturulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c6c4c341bedd",
+   "ozet": "Yerli ürün kullanımının teşvik edilmesi ve belediyenin alımlarında yerli isteklilere özen gösterilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:181ea441b0d3",
+   "ozet": "Sağlıklı kırtasiye ürünleri için kırtasiye esnafının tercih edilmesi yönünde çalışma yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:4033e3a2ab2e",
+   "ozet": "Karasüleymanlı ve Kavak'takiler dahil belediyeye ait kerpiç ağıl ve arsalarının satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:504c527ec01b",
+   "ozet": "Okulu depreme karşı güçlendirilen Haymana Meslek Lisesi öğrencilerinin taşınması için belediyece 600 litre mazot verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b6ee163f4c24",
+   "ozet": "Belediyenin afet işleri biriminin görev ve çalışma kuralları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:fc5cf8d35e2d",
+   "ozet": "Belediyenin 2023 bütçesine 116.935.000,00 lira ek ödenek yapılması kabul edildi; karar Büyükşehir'in onayına sunulacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:533a9eb78187",
+   "ozet": "Meclis üyesi Talip Kapıcı'nın katılamadığı toplantılar için izinli sayılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:6ce9a6a104e3",
+   "ozet": "Belediyenin 2024 performans programı kabul edildi; hedefler metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7d3070647d57",
+   "ozet": "Meclis üyesi Vahit Hakbilen'in katılamadığı toplantılar için izinli sayılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:4451a71bda47",
+   "ozet": "2022'de personele 16.433.013,36 lira ödendiğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b92852ef05b5",
+   "ozet": "Belediyenin her ay 20 hastaya hasta bezi verdiğini, evde ölçüm ve hasta nakli yaptığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:4c0e6bb61f8c",
+   "ozet": "Kavun karpuz sergilerinde tartı ve tarifeye uygun satışın zabıtaca denetlenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:618cba043e9a",
+   "ozet": "Sıcak (termal) suyun metreküp fiyatı 9,00 lira olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:fc9b1ee43107",
+   "ozet": "Turistlerin gezebileceği Cimcime Sultan Türbesi, Papazın Evi, Çal Dağı ve şehitlikler gibi tarihi yerleri belirleyen komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:02a9d5dceb94",
+   "ozet": "İlçedeki parklara “Son Kale Parkı”, “Hayme Ana Parkı” ve “13 Eylül Zafer Parkı” adları verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:6258bbb2ff15",
+   "ozet": "Belediyede afet işleri birimi ve kadrosu kurulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b7c3aab301cd",
+   "ozet": "Meclis üyesi Vahit Hakbilen'in katılamadığı toplantı için izinli sayılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:03ad38a65000",
+   "ozet": "Belediyeye ait 181 ada 43 numaralı parseldeki Başdeğirmen Mesire Alanı'nın sosyal tesisleriyle birlikte 5 yıllığına kiraya verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:fba6110ecce1",
+   "ozet": "2023'ün ilk 6 ayında 426.016,53 lirası arsa, 148.800,42 lirası arazi vergisi olmak üzere emlak vergisi toplandığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3ccd9e64457a",
+   "ozet": "Bölge kalkınmasında esnaf ve sanatkârın rolü konusunda çalışma yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a9d766d74798",
+   "ozet": "Engellilerin topluma katılımı için bilgilendirme, toplantı ve erişilebilir konut ile ulaşım çalışmaları öneren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:fa28a16cc289",
+   "ozet": "Ankara-Konya bağlantı yolunun ilçedeki bölümünde çeşme başlarına çöp konteyneri konulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:2bf22f9a46e2",
+   "ozet": "İyi tarım uygulamaları konusunda çiftçilerin bilinçlendirilmesi için çalışma yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:6f1637385d78",
+   "ozet": "Serdar Doğru, Yakup Koyuncu, Ayten Bağcı, Yaşar Barut ve Yusuf Gezer'in belediyenin Haymana Jeotermal Enerji ve Turizm şirketinin yönetim kuruluna atanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8dfc9c197b9e",
+   "ozet": "Gençler için mahalleler arası futbol ve kick boks turnuvaları, tekvando, atletizm ve okçuluk kursları yapılacağını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7fb6b5f93c57",
+   "ozet": "Esnafın tabelalarının kahverengi ahşap üzerine yaldızlı ya da gümüş renkli pirinç harfli tek tip olması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:6c5cef955642",
+   "ozet": "Belediyeye ait taşınmazların satılması kabul edildi; hangi taşınmazlar olduğu metinde okunmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:24b1d76dfc8a",
+   "ozet": "Yangın, sel ve heyelan gibi afetlerde zarar görenlere yapılacak para yardımının üst sınırının 20.000,00 liradan 30.000,00 liraya çıkarılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ededd1b4fbb8",
+   "ozet": "Ankara Caddesi'nin okulların bulunduğu bölümünde kahvehane, kıraathane, bar ve internet salonu gibi yerlere ruhsat verilmemesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ca09f6066da6",
+   "ozet": "İstek üzerine yapılacak ağaç budama ve kesiminin ücret tarifesi görüşüldü; tutarlar ve sonucu metinde okunmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:e470d04c1786",
+   "ozet": "Marketlerdeki gıda ürünlerinin son kullanma tarihlerinin düzenli denetlendiğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:0c5f386ed6b1",
+   "ozet": "Bisiklet yolları planlanması ve doğanın korunması için seminer ve bilgilendirmenin sürdürülmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:2d49936d7e18",
+   "ozet": "Riskli yapı tespitinin yapı sahiplerince yaptırılacağını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7abe179aee53",
+   "ozet": "Sakarya Meydan Muharebesi anma etkinlikleri ve Hıdırellez Şenlikleri'nin 2023 giderlerinin belediyeden karşılanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:dd685b6a6a7c",
+   "ozet": "Esnafla ilgili şikâyetlerin başında zincir marketlerde etiket ve kasa fiyatının tutmamasının geldiğini, ceza uygulandığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:5fe04a4deaea",
+   "ozet": "Belediyenin 2022 kesin hesabı kabul edildi; gelir 68.717.598,00 lira, gider 83.920.018,18 lira oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:748e067725a2",
+   "ozet": "Belediyeye ait Küçükyağcı'daki kerpiç ev ve arsası gibi taşınmazların satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:1819501b033f",
+   "ozet": "Belediyenin kültür merkezinde salonun günlük kira ücreti 3.000,00 lira olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:2a23e6cba17e",
+   "ozet": "Tesislere verilen kaplıca suyunun metreküp fiyatının 2,10 liradan 4,18 liraya çıkarılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ca66d4d08d52",
+   "ozet": "Emekli olan belediye işçilerinin kıdem tazminatı için İller Bankası'ndan kredi kullanılması, Başkan Özdemir Turgut'a yetki verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:db314c9a6bc4",
+   "ozet": "Tarihi Kentler Birliği'ne Suat Emektar, Jeotermal Kaynaklı Belediyeler Birliği'ne Erdal Özer asil üye; Oğuz Yücel ve Mehmet Aytaç yedek üye seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:5a5345fae5e3",
+   "ozet": "71 tezgâh bulunan ilçe pazar yerinde isteyen engelli vatandaşlara 2 tezgâhın ücretsiz verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:82748b2a2f12",
+   "ozet": "Hava kalitesini korumak için yeşil alanların artırılması ve yenilenebilir enerji üretimine önem verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:eb9c5859f994",
+   "ozet": "2022'de 31 iş yeri açma ruhsatı başvurusunun 30'una ruhsat verildiğini, 1 başvurunun reddedildiğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:0211c607a513",
+   "ozet": "Belediyeye ait Dereköy'deki 108 ada 25 numaralı parsel ile Tepeköy'deki 113 ada 36 numaralı parselin satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:af5e13db1f17",
+   "ozet": "Belediyenin 2022 faaliyet raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b58c9a18b30f",
+   "ozet": "Meclisin turizm, imar, esnaf ve tüketici gibi ihtisas komisyonlarının üyeleri bir yıllığına seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:2c3d36ca6074",
+   "ozet": "Ahmet Özkan ve Erdal Özer bir yıllığına belediyenin yürütme kuruluna seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:844cca463b5a",
+   "ozet": "Meclisin imar, turizm, bütçe, hukuk, esnaf, eğitim ve ulaşım komisyonlarının beşer üyeyle kurulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:177be43418e8",
+   "ozet": "Gereksiz kâğıt kullanımını azaltmak için belediye personeline bilgilendirme seminerleri düzenlenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:2a21a81d7d4e",
+   "ozet": "Pazar esnafının ödeyeceği pazar yeri işgaliye harcı tezgâh başı 10,00 lira olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:81d3f6c14aa5",
+   "ozet": "Meclisin Turizm ve Çevre Komisyonu'nun adının Turizm, Çevre ve İklim Komisyonu olarak değiştirilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e2048f780967",
+   "ozet": "Salon futbolu, mahalleler arası futbol ve kurumlar arası voleybol turnuvaları düzenlenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:97034f6ae35d",
+   "ozet": "2023 zemin tahrip (altyapı kazı ruhsatı) ücretleri belirlendi; yolu eski haline getirmeyi taahhüt edenden ücret yerine teminat alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:fa3901cffb2b",
+   "ozet": "Baylaz Grup Enerji İnşaat şirketinin koşulsuz ve bedelsiz verdiği 2023 model Skoda aracın belediyeye alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:820c889bd39f",
+   "ozet": "Belediyenin kadrolarında değişiklik yapılması kabul edildi; hangi kadrolar olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:9259942b962a",
+   "ozet": "Meclis üyesi Vahit Hakbilen'in katılamadığı toplantılar için izinli sayılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:96448a3ab792",
+   "ozet": "2022'de 213 hayvanın kısırlaştırıldığını, 154 köpek ile 41 kedinin tedavi edildiğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3c9f35c83e0f",
+   "ozet": "2023 bütçesinden sosyal yardımlara 6.249.333,00 ₺ ayrıldığını, bunun bütçenin % 3,47'si olduğunu bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7575cc4e3cb6",
+   "ozet": "2022'de gelen 198 CİMER başvurusunun 174'üne cevap verildiğini, 24'ünün eksik bilgi yüzünden geri gönderildiğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3b3ccc72daed",
+   "ozet": "Kutluhan Camii'ndeki Hüsameddin Ankaravi Türbesi'ne bilgi panosu ve çevre düzenlemesi yapıldığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:71a7ab485de9",
+   "ozet": "Unlu mamul imalathanelerinde sağlık ve hijyen açısından olumsuz bir işletmeye rastlanmadığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:4faa549bf7d9",
+   "ozet": "Polatlı Belediyesi ile kardeş kent ilişkisi kurulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:5cb3e33d0574",
+   "ozet": "Meclis üyesi Ahmet Özkan'ın katılamadığı toplantılar için izinli sayılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:19144e39387b",
+   "ozet": "Belediyenin 21 sözleşmeli personelinin sözleşmelerinin 2023 için yenilenmesi ve ücretlerinin belirlenmesi kabul edildi; tutarlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a0f0c71c3787",
+   "ozet": "2021'de pazar esnafına 6 tutanakla 1.008,00 ₺ para cezası kesildiğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:2d84c81d1620",
+   "ozet": "Belediyeye ait Kızılkoyunlu ve Sarıgöl'deki arsaların, kerpiç ev ve ağılların satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3646cfea570c",
+   "ozet": "Fen işleri dahil belediye birimleri arasında toplam 8.214.364,37₺ ödenek aktarılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:58722003439b",
+   "ozet": "Belediyenin 2023 ücret tarifesi belirlendi; cins değişikliğinin ücreti konutta 1671.98 ₺, ticarette 4458.60 ₺ oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a97a1c71b6da",
+   "ozet": "Belediyeye ait Sinanlı 137 ada 118, Yenice 113 ada 5 ve Demirözü 167 ada 76 numaralı parsellerin satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:043536d459af",
+   "ozet": "Ahmet Özkan, Erdal Özer, Suat Emektar, Mustafa Öztürk ve Volkan Kuş belediyenin 2022 hesaplarını inceleyecek denetim komisyonuna seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b281faad6e57",
+   "ozet": "Zabıta personeline 2023'te aylık brüt 1.760,00 ₺ fazla çalışma ücreti ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:164bd69149fb",
+   "ozet": "Yaya güvenliği için ilçe merkezinde kasis konulabilecek yerlerin belirlenmesi önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3c767221688c",
+   "ozet": "Meclisin 2023 Ocak ayı olağan toplantısının belediye hizmet binasındaki toplantı salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:9b807f47461b",
+   "ozet": "İlçede hangi mahallelerde kaç halı saha olduğunun araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e29103e47e5a",
+   "ozet": "2021'de pazar esnafına ne kadar para cezası kesildiğinin araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:594c125c1495",
+   "ozet": "Zabıtanın tüketici haklarını korumak için ne sıklıkla denetim yaptığına ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:d8e65b6f3728",
+   "ozet": "Belediyenin çevre sağlığı ve geri dönüşüm çalışmalarına ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:6663018a38ac",
+   "ozet": "Belediyenin 2023'te yapmayı düşündüğü kültürel etkinliklere ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:b36e930cf9fb",
+   "ozet": "2022'nin ilk 6 ayında toplanan emlak vergisine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:69ef03191e48",
+   "ozet": "Belediyeye ait taşınmazların satışa çıkarılmasına ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:8e5b63689e8c",
+   "ozet": "2022'deki tüm ücretlerde % 50 indirim yapılması önerisine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:34ddf1184c96",
+   "ozet": "Meclis üyesi Vahit Hakbilen'in katılamadığı toplantı için izinli sayılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3c209ae93322",
+   "ozet": "2023 ücret tarifesinde değişiklik yapılması teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:48a5f26831b5",
+   "ozet": "Belediye birimleri arasında ödenek aktarılması teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8125e40972f6",
+   "ozet": "Belediyeye ait taşınmazların satışa çıkarılması teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:f9753f7f9405",
+   "ozet": "Bir önceki meclis toplantısının tutanakları kabul edildi; İçişleri Bakanlığı ve Sayıştay'ın 2021 denetim raporları meclise sunuldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:1bd4795d7250",
+   "ozet": "Belediyenin 2023'te yapmayı düşündüğü kültürel etkinliklerin araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3fc1e678e6fa",
+   "ozet": "Ekonomik sıkıntılar nedeniyle 2022'deki tüm ücretlerde %50 indirim yapılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:41c5b6aac615",
+   "ozet": "Meclisin 2022 Aralık ayı olağan toplantısının belediye hizmet binasındaki toplantı salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:706c76d4215a",
+   "ozet": "Belediyenin çevre sağlığı ve geri dönüşüm çalışmalarının araştırılması önerisi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b87b03be1f4c",
+   "ozet": "Zabıtanın tüketici haklarını korumak için ne sıklıkla denetim yaptığının araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c18f61810696",
+   "ozet": "Belediye binası, kültür merkezi ve aile yaşam merkezinin doğalgaz güvence bedeli için İller Bankası'ndan 1.000.000,00 TL gayri nakdi kredi kullanılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ee95c62743e9",
+   "ozet": "847 ada 1 numaralı parseldeki Şehit Er Erdinç Yiğiter Parkı'nın işletmesinin 10 yıllığına kiraya verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:f2fc784106a3",
+   "ozet": "2022'nin ilk 6 ayında ne kadar emlak vergisi toplandığının araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7657fca1a6fe",
+   "ozet": "“Son Kale Haymana” kick boks turnuvasında derece alan ilçe sporcularına ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:f043a08222dc",
+   "ozet": "İlçe merkezinde hastane, okul ve kreş önlerinde kasis olup olmadığına ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:15dc859ff893",
+   "ozet": "Belediyenin iklim değişikliği ve sıfır atık biriminin görev ve çalışma kuralları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e2a7dd96d21f",
+   "ozet": "Belediyenin zabıta biriminin çalışma kurallarının değiştirilmesi kabul edildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:5522a9098673",
+   "ozet": "Belediyeye ait taşınmazların satışa çıkarılması teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:d380dd1ddd5b",
+   "ozet": "Belediyede 1 mimar kadrosunun iptal edilip yerine 1 programcı kadrosu açılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ebbf88aaf36b",
+   "ozet": "Meclisin imar komisyonunun bir raporu kabul edildi; raporun konusu ve içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:417935213bfc",
+   "ozet": "Meclis üyesi Vahit Hakbilen'in katılamadığı toplantı için izinli sayılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:6bbe02c743ba",
+   "ozet": "Bir önceki meclis toplantısının tutanakları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:f20ead5d6f7a",
+   "ozet": "Başkan Özdemir Turgut ile üyeler Erdal Özer, Mehmet Aytaç ve Talip Kapıcı'nın katılamadıkları toplantılar için izinli sayılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3058c12897ae",
+   "ozet": "Belediyenin 2023 bütçesi, performans programı ve ücret tarifesi karara bağlandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:9ba415ef33ba",
+   "ozet": "Meclisin 2022 Kasım ayı olağan toplantısının belediye hizmet binasındaki toplantı salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:d75f9fabb981",
+   "ozet": "661 ada 8 numaralı parselde yapılacak Cimcime Sultan Kaplıcası için İller Bankası'ndan 128.870.000,00 TL kredi kullanılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:59c8c6b02ecb",
+   "ozet": "İlçe merkezinde hastane, okul ve kreş önlerinde kasis olup olmadığının araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8fd9def298fe",
+   "ozet": "“Son kale Haymana” kick boks turnuvasında derece alan ilçe sporcularının araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e20e43bf47f8",
+   "ozet": "2022'de belediye bütçesinden yapılan yardımlara ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:7802098c27aa",
+   "ozet": "Belediyenin üye olduğu birliklere ve aidatlarına ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:e08f756a065e",
+   "ozet": "İlçedeki sel felaketinde mağdur olan esnafa ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:67db663d6b99",
+   "ozet": "2022 yazında gençler için düzenlenen spor turnuvalarına ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:cf3923e10cae",
+   "ozet": "Çöp çıkarma saatinin belirlenmesine ilişkin komisyon raporları kabul edildi; belirlenen saat metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:e2cb5a900697",
+   "ozet": "Türkiye Sağlıklı Kentler Birliği'ne üyelik için belediyede Sağlıklı Kentler Proje Ofisi kurulması ve üyelik aidatlarının ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:185a2fd88fb8",
+   "ozet": "Belediyenin 2023 performans programı kabul edildi; hedefler metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:19fb2a44c892",
+   "ozet": "Meclis üyesi Vahit Hakbilen'in katılamadığı toplantı için izinli sayılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:1d82aa5f5a57",
+   "ozet": "Bir önceki meclis toplantısının tutanakları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8a3d12403ea9",
+   "ozet": "Belediyenin iklim değişikliği ve sıfır atık biriminin çalışma kuralları komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ba9eca32c67c",
+   "ozet": "Belediyenin 2023 bütçe taslağı komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e05249ca7c11",
+   "ozet": "Belediyenin zabıta biriminin çalışma kurallarının değiştirilmesi teklifi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:1745b9c54137",
+   "ozet": "İlçedeki sel felaketinde kaç esnafın mağdur olduğunun araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:6fb0511212a9",
+   "ozet": "2022'de belediye bütçesinden ne kadar yardım yapıldığının araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:bcccf7fe4de1",
+   "ozet": "2022 yazında gençler için hangi spor turnuvalarının düzenlendiğinin araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c72c2902331e",
+   "ozet": "Belediyenin Haymana Jeotermal şirketinin sermayesinin 15.000.000 TL'den 20.000.000 TL'ye çıkarılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:afeedd174886",
+   "ozet": "Türkiye Sağlıklı Kentler Birliği'ne üye olunması teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:0dfc1b14656a",
+   "ozet": "2021'deki denetimlerde kapatılan ve ruhsatı iptal edilen iş yerlerine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:6efe9c0825bf",
+   "ozet": "İlçedeki bağımsız sıfır atık toplayıcılarının çalışma kurallarına ilişkin komisyon raporu kabul edildi; kurallar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:75d9eb79ea67",
+   "ozet": "Belediyenin kadrolarının güncellenmesi kabul edildi; hangi kadrolar olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:a07ff10ce5b2",
+   "ozet": "Belediyeye ait 70 taşınmazın satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7e64520d1807",
+   "ozet": "Bir önceki meclis toplantısının tutanakları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:af2819fcd171",
+   "ozet": "Belediyenin ruhsat ve denetim biriminin kapatılıp yerine iklim değişikliği ve sıfır atık birimi kurulması, ruhsat işlerinin zabıtaya verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3ce5aa7e3be8",
+   "ozet": "Atık toplayıcılarının çalışma kuralları komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:4342bbd3ccbd",
+   "ozet": "Koku ve görüntü kirliliğini önlemek için çöp çıkarma saatinin belirlenmesi önerisi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:621bbc621a0d",
+   "ozet": "Meclisin 2022 Eylül ayı olağan toplantısının belediye hizmet binasındaki toplantı salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:6695afe3370f",
+   "ozet": "2021'deki denetimlerde kaç iş yerinin kapatıldığının ve ruhsatının iptal edildiğinin araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:9907cfec650e",
+   "ozet": "Sakarya Meydan Muharebesi'nin 101. yılında düzenlenecek etkinliklerin araştırılması önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:cf91586bee13",
+   "ozet": "Belediyenin 2022 bütçesine toplam 32.550.000,00 TL ek ödenek yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:124be2f58a99",
+   "ozet": "İlçede Cimcime Otel dahil 10 otelde toplam 1606 yatak bulunduğunu bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:22189ff76dee",
+   "ozet": "Çöp çıkarma saatinin belirlenmesi karara bağlanmadı; daha ayrıntılı araştırma için yeniden komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:55cfc54e7568",
+   "ozet": "Sakarya Meydan Muharebesi'nin 101. yılında düzenlenecek etkinliklere ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:63d13e06f20b",
+   "ozet": "78 mahallede ambalaj atıklarının toplanması ve değerlendirilmesi işinin açık teklif usulüyle ihaleye çıkarılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e7e46b4f08e3",
+   "ozet": "2022'de sosyal yardımlara 2.537.000,00 ₺ ayrıldığını, bunun bütçenin % 4,9'u olduğunu bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:6a71616f7dad",
+   "ozet": "İlçede toplam 36 kadın esnaf bulunduğunu bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:6fa3a4fe103e",
+   "ozet": "Çevre Bakanlığı'nın para yardımıyla Devlet Malzeme Ofisi'nden 1 adet Ford Trucks çekici alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:1e60919589f1",
+   "ozet": "Belediyeye ait taşınmazların satışa çıkarılması teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8ac1f1e06fce",
+   "ozet": "Meclis başkan ve üyelerine katıldıkları her toplantı günü için başkanın günlük ödeneğinin üçte biri oranında huzur hakkı ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c319aff938d3",
+   "ozet": "Meclis üyesi olan belediye başkan yardımcısına, başkana verilen ödeneğin 2/3'ü tutarında aylık ödenek verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:0368780220e4",
+   "ozet": "Belediyenin 2022 ek bütçesi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:948d3b0d8e94",
+   "ozet": "Zabıta personeline 2022'de aylık brüt 1.437,00 TL fazla çalışma ücreti ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ad066603a84e",
+   "ozet": "Bir önceki meclis toplantısının tutanakları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:1c0fb23ff421",
+   "ozet": "Hıdırellez Şenlikleri'nde çocuk oyunu ve halk oyunu gösterileri ile yerel sanatçı konserleri yapıldığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:24b94e62c708",
+   "ozet": "İş yeri ruhsatı için vergi levhası, iskân raporu, ustalık belgesi ve itfaiye raporu gibi belgelerin gerektiğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3caadfadd40b",
+   "ozet": "Meclisin 2022 Ağustos ayı olağan toplantısının belediye hizmet binasındaki toplantı salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:706df646a884",
+   "ozet": "İlçedeki otellerin sayısı ve yatak kapasitesine ilişkin rapor, oda sayılarıyla güncellenmesi için yeniden komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a27dc4ce964a",
+   "ozet": "2022'de sosyal yardımlara ayrılan bütçeye ilişkin konu, daha ayrıntılı araştırma için yeniden komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:f120a538d003",
+   "ozet": "2021'de evde bakım hizmetiyle 25 hastanın hastanelere taşındığını bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e36a325fe0e6",
+   "ozet": "Belediyenin Haymana Jeotermal şirketinin yönetim kuruluna Ramazan Koyuncu'nun yerine Yakup Koyuncu seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ff4ac7a9b64e",
+   "ozet": "Kulu Belediyesi ile kardeş belediye ilişkisi kurulması, protokol için Başkan Özdemir Turgut'a yetki verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7bc0ec5c7605",
+   "ozet": "Meclisin 2022 Temmuz ayı olağan toplantısının belediye hizmet binasındaki toplantı salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:65ce81437810",
+   "ozet": "2022'de esnafa tüketici haklarıyla ilgili ceza uygulanmadığını bildiren komisyon raporu karara bağlandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:9631d885f012",
+   "ozet": "İlçenin genel özelliklerini tanıtan el kitapçıklarının Sakarya Meydan Muharebesi anma etkinliklerinde kullanılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:115cc8fa071b",
+   "ozet": "İlçe merkezinde ve dış mahallelerde yaz boyunca sivrisinek ve haşerelere karşı ilaçlama yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:101134d8e76c",
+   "ozet": "İş yeri ruhsatı belgeleri, otellerin yatak kapasitesi, Hıdırellez Şenlikleri, sosyal yardım bütçesi ve evde bakım hizmetine ilişkin öneriler komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:4c896b38bec9",
+   "ozet": "Belediyenin iş makinelerinin saatlik kirası ekskavatör ve greyderde 1.000,00 ₺, kepçede 600,00 ₺, kamyonda 100,00 ₺ olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ecbf9e9b4497",
+   "ozet": "Serdar Doğru, Ramazan Koyuncu, Ayten Bağcı, Yaşar Barut ve Yusuf Gezer'in belediyenin Haymana Jeotermal şirketinin yönetim kuruluna atanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:90483215f628",
+   "ozet": "Meclisin 2022 Haziran ayı olağan toplantısının belediye hizmet binasındaki toplantı salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7bfd1087c249",
+   "ozet": "Fırınların ramazan pidesini 300, ekmeği 200 gram standardına uygun ürettiğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:cf2986fbd963",
+   "ozet": "2021'de tekvandoda 700, okçulukta 378, fitnessta 200, atletizmde 185 ve futbolda 123 kursiyere eğitim verildiğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:aaf2ce8fd176",
+   "ozet": "Dış mahallelerde kışın bozulan tarla ve mezra yollarının muhtarlarla birlikte onarılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:efaea2ace2c6",
+   "ozet": "Belediyenin 2021 kesin hesabına ilişkin komisyon raporu kabul edildi; toplam 43.597.704,03 lira ödenek ayrılmıştı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:19d532ec98de",
+   "ozet": "Afetlerde zarar görenlere yapılacak yardımın üst sınırının 15.000,00 liradan 20.000,00 liraya çıkarılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:5a768c67e102",
+   "ozet": "Haymana Belediye TV adıyla internet televizyonu ve Haymana Belediye Radyo adıyla radyo kurulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:5f0db46c0769",
+   "ozet": "Meclisin 2022 Mayıs ayı olağan toplantısının belediye hizmet binasındaki toplantı salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8c8c357e7fbb",
+   "ozet": "Ramazan Bayramı öncesinde maddi durumu iyi olmayan çocuklara giyecek ve ayakkabı yardımı yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a116476ad839",
+   "ozet": "İlçede yaşayan yabancılara bugüne kadar iş yeri ruhsatı verilmediğini bildiren komisyon raporu kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8d299b5ec5ae",
+   "ozet": "Belediyenin 2021 kesin hesabı komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ec42bca6b2d6",
+   "ozet": "2022'deki Hıdırellez ve Sakarya Meydan Muharebesi anma etkinliklerinin giderlerinin belediye bütçesinden karşılanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3402eb96a93c",
+   "ozet": "Meclisin eğitim, hukuk, bütçe, imar, turizm ve esnaf gibi ihtisas komisyonlarının üyeleri seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:836196ef0cb3",
+   "ozet": "Belediyenin 2021 faaliyet raporu kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ad108f80541d",
+   "ozet": "Belediyenin 2021 hesaplarına ilişkin denetim komisyonu raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:5f92eeb2b603",
+   "ozet": "Suat Emektar ve Havva Feyza Yıldırım belediyenin yürütme kuruluna, Savaş Kara ve Talip Kapıcı yedek üyeliğe seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:657403d6b152",
+   "ozet": "Meclisin ulaşım, bütçe, hukuk, turizm, imar ve esnaf gibi ihtisas komisyonlarının 5 üyeyle, bir yıllığına kurulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:6432a0766788",
+   "ozet": "Meclisin 2022 Nisan ayı olağan toplantısının belediye hizmet binasındaki toplantı salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:cd2d239e154f",
+   "ozet": "Çiftçilere ve sosyal yardım alan vatandaşlara elektrik faturası yardımı yapılması, bütçe yetersizliği nedeniyle uygun görülmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c3e81c60b152",
+   "ozet": "Covid-19'a karşı cami ve okullar başta olmak üzere kapalı ve açık alanların düzenli dezenfekte edilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:166da44852e0",
+   "ozet": "Zincir market, bakkal ve manavlarda fahiş fiyata karşı ek zabıta denetimi yapılması ve yaptırım uygulanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:d6f3b95f3951",
+   "ozet": "Belediyenin internet ve sosyal medya üzerinden yayın yapacak radyo ve TV kurması teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:3568850ecf95",
+   "ozet": "Meclisin 2022 Mart ayı olağan toplantısının belediye hizmet binasındaki toplantı salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:543eabd4d458",
+   "ozet": "Trafik şeritlerinin Büyükşehir'le birlikte çizilmesi, yeni asfaltlanan cadde ve sokaklara bordür ve kilit taş yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:239005001815",
+   "ozet": "661 ada 8 numaralı parseldeki Cimcime Sultan Kaplıcası için Çevre Bakanlığı'ndan 3.000.000,00 lira hibe alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8e7e451778eb",
+   "ozet": "İlçenin yöresel halk müziği ve folklorunu yaşatmak için belediyece kurslar düzenlenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:397715d72dee",
+   "ozet": "Çevre Bakanlığı'nın elden çıkaracağı 1 aracın bedelsiz olarak belediyeye devredilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:75df9702dcfd",
+   "ozet": "661 ada 8 numaralı parseldeki Cimcime Sultan Kaplıcası'nın yıkılıp yeniden yapılması için İller Bankası'ndan 15.000.000,00 lira kredi kullanılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e83e51cf0854",
+   "ozet": "Fahiş fiyat denetimi, okul ve camilerin dezenfeksiyonu, ihtiyaç sahiplerine ve çiftçilere elektrik yardımı önerileri komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:4db193baef02",
+   "ozet": "Meclisin 2022 Şubat ayı olağan toplantısının belediye hizmet binasındaki toplantı salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:24f1581926a4",
+   "ozet": "Zabıta memurlarına 2022'de aylık 888,00 lira fazla çalışma ücreti ödenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:600abb98ed18",
+   "ozet": "Belediyenin sözleşmeli personelinin 2022 net ücretleri belirlendi; tablodaki tutarlar metinde tam okunmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ade5fc262caa",
+   "ozet": "Termal su fiyatı sözleşme gereği enflasyon oranında arttığı için ayrıca karar alınmasına gerek görülmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ea4754e92b41",
+   "ozet": "Belediye Spor Kulübü'ne ayni ve nakdi yardım yapılması, konaklama, forma ve araç giderlerinin belediyece karşılanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:539432263913",
+   "ozet": "Afetlerde zarar görenlere yapılacak nakdi yardımın üst sınırının 10.000,00 liradan 15.000,00 liraya çıkarılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a2a053a50ccd",
+   "ozet": "Belediyeye ait Cimcime Sultan Oteli'nin açık artırmayla 10 yıllığına kiraya verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a890ea105a8a",
+   "ozet": "Belediyenin memur kadrolarında değişiklik yapılması kabul edildi; hangi kadrolar olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-haymana:0cc3263ab94e",
+   "ozet": "Yöresel halk müziği ve folklorun yaşatılması ile yol şeritlerinin çizilip eksik kaldırım bordürlerinin tamamlanması önerileri komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:634743da1126",
+   "ozet": "Belediyenin Haymana Jeotermal şirketinin sermayesinin 4.000.000,00 lira artırılarak 14.997.000,00 liraya çıkarılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a9d9959dac48",
+   "ozet": "Talip Kapıcı, Erdal Özer, Suat Emektar, Hacı Gümüş ve Volkan Kuş belediyenin 2021 hesaplarını inceleyecek denetim komisyonuna seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:dfa1c8053f47",
+   "ozet": "Meclisin 2022 Ocak ayı olağan toplantısının belediye hizmet binasındaki toplantı salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:2647dec9a59c",
+   "ozet": "Belediye memurlarının 2022 sosyal denge tazminatının tutarını ve başlangıcını belirleme yetkisi belediye başkanına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:45604d0547c8",
+   "ozet": "Şehit Binbaşı Hüseyin Avni Alparslan Caddesi'nden Şehit Er Hasan Elveren Sokak kesişimine kadar olan yerin toplantı ve yürüyüş alanı olması uygun bulundu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:63c35df98922",
+   "ozet": "Belediyenin 2022 performans programı kabul edildi; hedefler metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:39a32606903d",
+   "ozet": "Termal tesis ve otellerde kullanılan sıcak suyun birim fiyatının güncellenmesi teklifi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:dd403970e5fb",
+   "ozet": "Belediye birimleri arasında toplam 5.752.000,00 lira ödenek aktarılması kabul edildi; 4.400.000,00 lirası fen işlerine gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:d43d74d058f7",
+   "ozet": "Afet yardımının üst sınırının 15.000,00 liraya çıkarılması ve Haymana Belediye Spor Kulübü'ne araç ve akaryakıt yardımı önerileri komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b1f22c1235b6",
+   "ozet": "Meclisin 2021 Aralık ayı olağan toplantısının belediye hizmet binasındaki toplantı salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:fc602255f5ac",
+   "ozet": "Bünyamin Adacı Caddesi'nde okula yakın kavşağa üst geçit yapılması için sorumlu Karayolları ile iletişime geçilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c92aeb81d846",
+   "ozet": "İlçedeki okulların sınav başarısının ortalamanın altında kaldığı belirtildi; başarıyı artırmak için danışmanlık firmalarından destek alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c07164842f4d",
+   "ozet": "Belediyenin 2022 ücret tarifesi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:c2feeb7a605b",
+   "ozet": "Ruhsat kazı bedelleri teklifi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:cbbd0cdeb94c",
+   "ozet": "İlçede miting ve gösteri yürüyüşü yer ve güzergâhlarının belirlenmesi önerisi komisyonlara gönderildi, meclis üyesi Vahit Hakbilen izinli sayıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:146d1dbb20a7",
+   "ozet": "Meclisin 2021 Kasım ayı olağan toplantısının belediye kültür merkezi salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:e471863ea0bd",
+   "ozet": "Okullarda güvenlik ve sağlık önlemlerinin zabıta, jandarma, emniyet ve ilçe tarım birimiyle birlikte alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:13db48a8849b",
+   "ozet": "Meclisin bir sonraki olağan toplantısının belediye kültür merkezi salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:eccd88da8443",
+   "ozet": "Belediyenin 2022 bütçe taslağı komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:540145e19130",
+   "ozet": "Okul servislerinin ve kantinlerin denetlenmesi, durumu zayıf öğrencilere kırtasiye yardımı yapılması önerisi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:39c060a927bb",
+   "ozet": "Aydın ve Antalya'daki orman yangınlarına su arazözü, araç ve belediye personeli gönderilmesi, giderlerin belediyece karşılanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8bd7867096f8",
+   "ozet": "Altındağ Belediyesi'nden kilitli taş, kamelya, bank ve çöp konteyneri hibe alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:a46b71e44492",
+   "ozet": "Meclisin 2021 Eylül ayı olağan toplantısının belediye kültür merkezi salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:9f5f023f20df",
+   "ozet": "İş yerlerinin belediyenin kuracağı ekiple daha ekonomik ilaçlanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:8f499639aa9d",
+   "ozet": "Altındağ Belediyesi'nden kilit taş, kamelya, çöp konteyneri ve bank alınması ile yangın bölgesine arazöz gönderilmesi konuları gündeme alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:2d4d42bcd696",
+   "ozet": "Meclisin 2021 Ağustos ayı olağan toplantısının belediye kültür merkezi salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:75302e77bf35",
+   "ozet": "Altındağ Belediyesi'nden 1 adet greyderin bedelsiz alınması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:68c5d2b87ded",
+   "ozet": "İş yerlerinin ilaçlanması ve dezenfekte edilmesi konusu, daha ayrıntılı araştırma için yeniden komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:fadd3afbc63b",
+   "ozet": "Biçim sezonu öncesinde bozulan arazi yollarının muhtarların talepleri doğrultusunda Büyükşehir'le birlikte onarılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ca1193454e48",
+   "ozet": "Cimcime Kaplıcası'nda bir kişilik hamam girişinin 20,00 liraya, iki kişilik küçük özel kabinin 60,00 liraya çıkarılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:25ded164951e",
+   "ozet": "Meclisin 2021 Temmuz ayı olağan toplantısının belediye kültür merkezi salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:4ddcb5f8036e",
+   "ozet": "Köylerde dikilen ağaçların sulama ve bakımına destek, arazi yollarının onarımı ve iş yerlerinin dezenfekte edilmesi önerileri komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:ab1fb724c3cc",
+   "ozet": "Şikâyet üzerine alınan sokak hayvanlarının bakım ve aşıdan sonra yasa gereği alındıkları yere bırakıldığı, tümüyle toplanamayacağı karara bağlandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:7be3ed6ca252",
+   "ozet": "Merkezde çöplerin her gün, dış mahallelerde kışın haftada bir, yazın haftada iki ya da üç gün toplandığı bildirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:81d1b8a9adc1",
+   "ozet": "Meclisin 2021 Mart ayı olağan toplantısının belediye kültür merkezi salonunda yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-haymana:b9e0315a0344",
+   "ozet": "2026 altyapı kazı ücretleri belirlendi; tarife tablosu metinde tam okunmuyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
