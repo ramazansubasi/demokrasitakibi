@@ -33,7 +33,7 @@ BASLIK = re.compile(r"(?m)^[ \t]*(?P<no>\d{1,3})?[ \t]*NOLU[ \t]+KARAR[ \t]+ÖZE
 # Kararın konusu: müdürlük yazısının künyesinden ("... Müdürlüğünün 28.09.2022 tarih ve E.71318 sayılı,")
 # sonra, ilk "ile ilgili"ye kadar. Bazı belgelerde tarih ve sayı hiç yok ya da "sayılı" unutulmuş.
 KUNYE = re.compile(r"^.{0,90}?Müdürlüğü(?:['’]?nün|nü|\s*,[^,]{3,60}?Birimi['’]?nin)\s*,?\s*"
-                   r"(?:[\d.]+\s+tarih(?:li)?\s*(?:ve\s+)?[\w.\-]+\s*(?:sayılı)?\s*,?\s*)?", re.I)
+                   r"(?:[\d.]+\s+tarih(?:li)?\s*(?:ve\s+)?(?:E\.\s+)?[\w.\-]+\s*(?:sayılı)?\s*,?\s*)?", re.I)
 ILE_ILGILI = re.compile(r",?\s*(?:\s(?:ile|le)|ile)\s+ilgili", re.I)
 HAVALE = re.compile(r"^(?:Meclise\s+havale\s*)?(?:Başkanlık\s+Onaylı\s*,?\s*)?", re.I)
 
