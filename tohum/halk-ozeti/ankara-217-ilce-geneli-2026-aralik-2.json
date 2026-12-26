@@ -1,0 +1,606 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "ankara-kahramankazan:7447703e0067",
+   "ozet": "4.917 m² büyüklüğündeki İsmet İnönü Parkı'na aile sağlığı merkezi yapılması için yer ayrılması karara bağlanmadı; imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:1a3cc30b848e",
+   "ozet": "Zabıtanın ilçedeki çiçekçi esnafına yönelik uygulamalarına ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kecioren:0b28cefd160c",
+   "ozet": "Vatandaşların belediyenin makine ikmal ve bakım birimine ilettiği taleplere ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kecioren:e21879d6a5d2",
+   "ozet": "Belediyenin hukuk biriminin tasarruf için nelere dikkat ettiğine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kecioren:f1dd49f95f0d",
+   "ozet": "Belediyenin strateji geliştirme biriminin 2026 yılı harcamalarına ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kecioren:4fded81f7880",
+   "ozet": "Seyyid Abdulkadir Geylani adının verilmesi ve isimsiz park ile tesislere ad verilmesinin sürdürülmesine ilişkin komisyon raporu kabul edildi; adın nereye verildiği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kecioren:0696c69bb23c",
+   "ozet": "Ankara'nın başkent oluşunun yıl dönümünde, 13 Ekim'de yapılan etkinliklere ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kecioren:5c1774ba39d9",
+   "ozet": "Alzheimer hastaları için takip cihazı temin edilmesine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kecioren:5abd51b6cfe6",
+   "ozet": "İlçede kaç ibadethaneye hangi aralıklarla temizlik hizmeti verildiğine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kecioren:e706a322587b",
+   "ozet": "Kadınlara yönelik spor faaliyetlerine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-mamak:5278fbbe5c7e",
+   "ozet": "11 Ekim Dünya Kız Çocukları Günü raporu kabul edildi; Musiki Muallim Mektebi'ndeki belgesel, bilim ve sanat etkinliklerine 250 kişi katıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-mamak:f87a15a61638",
+   "ozet": "19 Ekim Muhtarlar Günü'nde Üreğil'de yapılan toplantıyı anlatan rapor kabul edildi; toplantıda ilçenin sorunları görüşüldü, muhtarların talepleri alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-mamak:c34a1d3e4694",
+   "ozet": "Belediyedeki görevde yükselme ve unvan değişikliği sınavlarının sonuç raporu kabul edildi; 4 mühendis, 2 iç mimar, 1 avukat ve 2 memur atandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-mamak:cd8ae098ca31",
+   "ozet": "Türk İslam Sanat Merkezi ile Hacı Bayram Veli Üniversitesi'nin iş birliğine ilişkin rapor kabul edildi; sınava giren 53 kursiyerden 51 kişi başarılı oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-polatli:02b842fafebb",
+   "ozet": "Köyden mahalleye dönüşen yerlerde 2014 yılı öncesinde tamamlanan yapıların kazanılmış hakları korunarak yenilenmesi, güçlendirilmesi ve onarılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-polatli:3fcb65e3546e",
+   "ozet": "Polatlı genelinde rezerv alanları belirleyecek kentsel dönüşüm strateji belgesinin hazırlanması, ardından ihtiyaç duyulan yerlerde dönüşüm çalışmasına başlanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-polatli:9825c734c994",
+   "ozet": "İlçe genelinde ilave kat yapılacak konutlardan alınacak ücretin, belediyenin tarifesindeki güncel fiyat üzerinden hesaplanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-polatli:a2c25f4c55d2",
+   "ozet": "Meclis toplantısına katılamayan Aysel Demir, Betül Yavaş ve Murat Uzuner'in mazeretleri kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-pursaklar:6fb861b13ee8",
+   "ozet": "İlçe girişleri ve meydanlarda yeni bitkilendirme yapılırken iklime uyumlu, bakım maliyeti düşük bitkilerin tercih edilmesini öneren rapor kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-pursaklar:945178b28608",
+   "ozet": "Kadınların hakları konusunda bilgilendirilmesi, danışmanlık hizmetlerinin tanıtılması ve sosyal hayata katılımı destekleyen faaliyetler yapılmasını öneren rapor kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-pursaklar:e80705364ed9",
+   "ozet": "Vatandaşlara hukuki danışmanlık verilmesi, engelli ve kadın hakları seminerleri düzenlenmesi ve hak arama yollarını anlatan broşür dağıtılması uygun bulundu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-sincan:c1e4f27b86b3",
+   "ozet": "Bedensel engellilerin spor yapabilmesi için belediye tesislerinde fiziki düzenleme yapılması, ulaşımın sağlanması ve serbest zaman etkinliği birimleri açılması uygun bulundu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-sincan:42e00e77bdcf",
+   "ozet": "İlçede kan bağışı bilincini artırmak için konferans, panel ve görsel bilgilendirme çalışmaları düzenlenmesi uygun bulundu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-yenimahalle:47da3c4d0724",
+   "ozet": "42129 ada 3 parselde serbest bırakılmış yapı yüksekliği, 2008 yılındaki yapı ruhsatına göre 5 kat olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-yenimahalle:781be2b08c2a",
+   "ozet": "Atatürk'ü anma programına ilişkin rapor kabul edildi; 10 Kasım akşamı Nazım Hikmet Kongre ve Sanat Merkezi'nde senfoni orkestrası konseri düzenlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-yenimahalle:d0571bcef28c",
+   "ozet": "24 Kasım Öğretmenler Günü dolayısıyla belediyede çalışan öğretmenler için Batıkent Meydan AVM'deki salonda etkinlik düzenleneceğini bildiren rapor kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-yenimahalle:d77e3d4fa7d9",
+   "ozet": "25 Kasım Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü için belediyenin sosyal medya hesaplarından paylaşım yapılacağını bildiren rapor kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-yenimahalle:abd6410723b2",
+   "ozet": "İlçedeki demans hastalarının sayısına ilişkin rapor kabul edildi; belediyenin engelliler birimi 2 kişi bildirdi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-akyurt:8f8afd32b4c2",
+   "ozet": "3 Aralık Dünya Engelliler Günü'nde Engelsiz Yaşam Merkezi öğrencilerinin eserlerinin Necip Fazıl Konferans Salonu'nda sergilenmesi ve gösteri düzenlenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cankaya:e6e19783cd08",
+   "ozet": "\"Tarih Günleri\" başlığıyla söyleşiler düzenlenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cankaya:593bb6dda143",
+   "ozet": "Kadın hakları, şiddetle mücadele hatları ve belediyenin kadınlara sunduğu hizmetleri anlatan el kitapçıkları hazırlanması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cankaya:f52edb064aab",
+   "ozet": "Esnafa tabela vergisinin beyan dönemleri, ödeme tarihleri ve yükümlülükleri konusunda bilgilendirme duyuruları yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cankaya:fe3baa1dfcda",
+   "ozet": "Otoparklarda çalışan belediye personeline iş sağlığı için süt ya da yoğurt dağıtılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cankaya:28afd1fa10ad",
+   "ozet": "Grip ve üst solunum yolu enfeksiyonlarına karşı bilgilendirici broşür hazırlanması ve sosyal medyada paylaşım yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cubuk:43504d4685bf",
+   "ozet": "Belediyenin yeni sosyal tesis işletmesine 10.000.000,00 lira ödenek ayrıldı; bunun 4.000.000,00 lirası yiyecek, 3.000.000,00 lirası içecek alımına gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cubuk:aafeff58659b",
+   "ozet": "Belediyenin iktisadi ve sosyal tesis işletmesine, sermaye ihtiyacı için 2027 bütçesinin yedek ödeneğinden 10.000.000,00 lira borç verilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cubuk:d074b9297399",
+   "ozet": "Belediyenin lokanta, kafeterya, büfe, yüzme havuzu ve spor tesisi gibi yerleri işletmesine ilişkin kurallar, Sayıştay görüşüne göre düzeltilerek kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:5036dbfb3ef7",
+   "ozet": "Mahalle muhtarlıklarının ihtiyaçlarına yardım edilmesi karara bağlanmadı; komisyon raporu yeniden incelenmek üzere komisyona geri gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:ded4992bcd18",
+   "ozet": "Eryaman'da bir çocuk parkına veya yeşil alana trafik kazasında ölen bir gencin adının verilmesi talebi, benzer talepleri artırabileceği gerekçesiyle uygun görülmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:489c149c6fd6",
+   "ozet": "Belediyenin tüm hizmetlerinde 2027'de uygulanacak ücret tarifeleri, incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-golbasi:6c3ed8f7a87b",
+   "ozet": "Destek hizmetleri biriminin görev ve çalışma kuralları görüşüldü; sonucu bilinmiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-golbasi:5ffd86fe0704",
+   "ozet": "Yazı işleri biriminin görev ve çalışma kuralları görüşüldü; sonucu bilinmiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-golbasi:3e64c1daee61",
+   "ozet": "Belediyedeki memur kadrolarında değişiklik yapılması görüşüldü; sonucu bilinmiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kalecik:a1e520d1b9df",
+   "ozet": "İtalya'nın Lecce iline bağlı Copertino Belediyesi ile kültür, turizm, tarım ve eğitim alanlarında kardeş şehir ilişkisi kurulması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kalecik:aba43427ae26",
+   "ozet": "Tarihi merkezde tabelalar kahverengi zemin üzerine sarı pirinç yazılı olacak; ışıklı, neon ve plastik tabela yasak, izinsiz tabela asanlara düzeltmeleri için 7 gün süre verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kalecik:0886cf1fb3ab",
+   "ozet": "Belediyenin Kalbe Gıda şirketinin sermayesinin 40.000.000,00 lira artırılacağı genel kurulda belediyeyi Başkan Satılmış Karakoç'un temsil etmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:eaeb772653ce",
+   "ozet": "Bağlum bölgesindeki imar planı çalışmalarının hangi aşamada olduğuna ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kecioren:f8759e4fa308",
+   "ozet": "34843 ada 8 numaralı parsele ilişkin imar komisyonu raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kecioren:296921917d86",
+   "ozet": "KEÇTAŞ şirketinin SGK, vergi ve diğer kamu borçlarının taksitlendirilmesi için başkana yetki verilmesi teklifi, eski yetkinin iptali de eklenerek komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:165cd73aac4a",
+   "ozet": "Bağlum'da 92392 ada 1 parselin batısındaki park alanının 10 yıla kadar kiraya verilmesi teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:6a75c291d5b5",
+   "ozet": "Türk Hava Kurumu ile teknoloji, eğitim, gençlik ve girişimcilik alanlarında iş birliği protokolü imzalanması için belediye başkanına yetki verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:c657a4ec38fd",
+   "ozet": "Gazi Üniversitesi ile teknoloji, eğitim, gençlik ve girişimcilik alanlarında iş birliği protokolü imzalanması için belediye başkanına yetki verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:856871db3b8f",
+   "ozet": "2027-2030 Yerel Akıllı Şehir Stratejisi ve Eylem Planı, incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:ccd2b9966143",
+   "ozet": "Kadın ve aile hizmetleri biriminin çalışma kurallarının değiştirilmesi teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:0f742750387d",
+   "ozet": "Kültür, sanat ve sosyal işler biriminin çalışma kurallarının değiştirilmesi teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:a8aa733581db",
+   "ozet": "Temizlik işleri biriminin çalışma kurallarının değiştirilmesi teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:d6a0b8a3399a",
+   "ozet": "Destek hizmetleri biriminin çalışma kurallarının değiştirilmesi teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:7e4c9954739b",
+   "ozet": "İklim değişikliği ve sıfır atık biriminin çalışma kurallarının değiştirilmesi teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-mamak:7a9fc32a4288",
+   "ozet": "Belediye birimlerine verilen hukuki görüşlere ilişkin rapor kabul edildi; rapora göre amaç, işlerin kurallara uygun yürümesi ve kamu zararı doğmaması.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-mamak:2b5bb5439297",
+   "ozet": "2026'nın ilk 10 ayında emeklilik, istifa ve vefat nedeniyle ayrılan personele toplam 50.192.003,20 lira ödendiğini bildiren rapor kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-mamak:3f4894cace26",
+   "ozet": "Meclis üyesi Berçin Hava Öztürk'ün toplantıya katılamadığı gün için izinli sayılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-pursaklar:ed3d99db8b22",
+   "ozet": "Kışın karbonmonoksit zehirlenmesi, yangın ve tesisat donmasına karşı halkın broşür, afiş ve sosyal medya ile bilgilendirilmesini öneren rapor kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-pursaklar:b3c038d7bbbb",
+   "ozet": "Çocuk ve gençlerin kışın spora yönlendirilmesi için belediye tesislerinden daha çok yararlanılması ve salon sporlarının artırılmasını öneren rapor kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-pursaklar:fd5e32071c7f",
+   "ozet": "Mevlana Haftası'nda ilçede sema ve ney dinletisi, tasavvuf müziği konseri, panel ve söyleşi düzenlenmesini öneren rapor kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-pursaklar:a7611b023d0e",
+   "ozet": "Kamu tesislerinde enerji israfının önlenmesi ve uygun alanlarda güneş enerjisinden yararlanılması için inceleme ve planlama yapılması uygun bulundu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-pursaklar:68766bcc0b49",
+   "ozet": "12-18 Aralık Yerli Malı Haftası için Bilim Pursaklar atölyelerinde çocuk ve gençlere yönelik bilim, teknoloji ve tasarım etkinlikleri öneren rapor kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-sincan:079b2f938b0e",
+   "ozet": "Belediyenin verdiği emlak rayiç değeri belgesi, ilan reklam kartı ve suret tasdiki için ücret alınmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-yenimahalle:1d8a69673d3e",
+   "ozet": "Tiyatro festivali önerisine ilişkin rapor kabul edildi; 30 Kasım 2026'dan 27 Mart 2027'ye kadar belediyenin tiyatro salonlarında oyunlar sahnelenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-yenimahalle:a6c5081508d5",
+   "ozet": "Budanan ağaç dallarının ekonomik durumu iyi olmayan 350 aileye yakacak olarak verildiğini bildiren rapor kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-yenimahalle:67303561642e",
+   "ozet": "Kızılay Haftası için belediyenin sosyal medya hesaplarından paylaşım yapıldığını bildiren rapor kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-yenimahalle:445c29ac444c",
+   "ozet": "2027 nikah ücretleri belirlendi: öğleden önce oda nikahı 6.000,00, öğleden sonra belediye salonunda 8.000,00, Nazım Hikmet Kongre'nin nikah salonunda hafta sonu 60.000,00 lira olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-yenimahalle:cfabc68ca6f5",
+   "ozet": "Muhtarlıkların doğalgaz, elektrik, su, telefon ve internet faturalarının 2027'de aylık 5.000,00 liraya kadar olan kısmını belediye ödeyecek; bu sınır 2026'da 2.000,00 liraydı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cankaya:a9845ff5711d",
+   "ozet": "Atatürk Sanat Merkezi salonlarının Devlet Tiyatroları, Opera ve Balesi ile Güzel Sanatlar'la birlikte kullanımına ilişkin protokolün yenilenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-cubuk:2905720e7bb0",
+   "ozet": "Belediyenin sosyal tesis işletmesinde 2027'de uygulanacak fiyatlar, incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:b4074729bc69",
+   "ozet": "Zabıta personeline 2027'de ödenecek aylık fazla çalışma ücreti 6.443 lira olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:c16b0dc53db8",
+   "ozet": "Planda konut olan ancak caddesinde işyerleri oluşmuş parsellerin zemin katında ticarete izin verilmesi karara bağlanmadı; sonraki toplantılara bırakıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:f8d5698d93ad",
+   "ozet": "Belediyeye araç alınması için bankalardan 34.444.822,21 lira kredi kullanılması konusunda Belediye Başkanı Adem Barış Aşkın'a yetki verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:fc7215718dc5",
+   "ozet": "Çöp kamyonu, kamyonet, yol süpürme aracı ve kazıyıcı yükleyici gibi araçların kredi veya finansal kiralamayla alınması için Belediye Başkanı Adem Barış Aşkın'a yetki verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:bf49c19d2056",
+   "ozet": "Belediye birimlerinin 2027'de uygulayacağı ücret ve tarifeler, incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:e4132327f949",
+   "ozet": "İlçenin kalabalık bölgelerine sıfır atık ve geri dönüşüm toplama alanları yapılması ve konteyner konması için temizlik işleri birimi görevlendirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:e38a18ffe695",
+   "ozet": "İlçedeki park ve yeşil alanlara güvenlik için aydınlatma ve kamera sistemi kurulması için park ve bahçeler birimi görevlendirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-elmadag:45cf6a7cd53a",
+   "ozet": "Bir önceki meclis toplantısının tutanakları ve karar özetleri okunup kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:35962f724528",
+   "ozet": "Belediyedeki dolu ve boş kadrolarda derece değişikliği yapılması teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:94a50ae0fe39",
+   "ozet": "Mahallelerden pazar yerlerine gidiş dönüş için ücretsiz araç verilmesi teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:cd090601eec9",
+   "ozet": "Görevden uzaklaştırılan Gültekin Bayındır'ın komisyon üyeliklerine Hamiyet Koçer seçildi; partisinden istifa eden Ebru Keyvan komisyonlarda bağımsız üye olarak kalacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:dddf4f685a78",
+   "ozet": "Şehit Sait Ertürk Devlet Hastanesi'nin ruh sağlığı merkezindeki hastaların taşınması için 2 minibüsün bedelsiz verilmesi teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:1ced5b646485",
+   "ozet": "Belediyenin kreş işletmesi ile el ve yöresel ürünler merkezine sermaye aktarılması teklifi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:c1968220696f",
+   "ozet": "İlçedeki vefat haberlerinin meclis üyelerine bildirilmesi önerisi komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:4d5b21464068",
+   "ozet": "Ortak alanlarda uzun süredir duran hurda araçların tespit edilip kaldırılması önerisi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:91a397cf6838",
+   "ozet": "Dünya Braille Günü ve 7-14 Ocak Beyaz Baston Görme Engelliler Haftası için etkinlik düzenlenmesi önerisi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:214393e67bef",
+   "ozet": "10 Ocak Çalışan Gazeteciler Günü'nde ilçedeki gazeteciler için etkinlik düzenlenmesi önerisi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:66cb92f970bf",
+   "ozet": "24 Ocak Uluslararası Eğitim Günü'nde eğitimci, öğrenci ve sivil toplum kuruluşlarının katılacağı programlar düzenlenmesi önerisi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:161d01d1d84b",
+   "ozet": "3-9 Ocak Veremle Savaş Eğitimi Haftası'nda verem hastalığına dikkat çeken bilgilendirme programları düzenlenmesi önerisi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:38fb6711654d",
+   "ozet": "11-17 Ocak Enerji Tasarrufu Haftası'nda vatandaşlara yönelik enerji verimliliği programları düzenlenmesi önerisi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:2b51a81a0bc4",
+   "ozet": "28 Ocak Veri Koruma Günü'nde vatandaşlara yönelik program ve etkinlikler düzenlenmesi önerisi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-etimesgut:34e7880d0788",
+   "ozet": "2026-2027 eğitim yılının yarıyıl tatilinde öğrenciler için program ve etkinlikler düzenlenmesi önerisi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-golbasi:f11bbf9246d9",
+   "ozet": "2026 bütçesinde yetmeyeceği anlaşılan kalemlere ödenek aktarılması görüşüldü; sonucu bilinmiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-kahramankazan:a56131e75a31",
+   "ozet": "Engellilerin güvenle hareket edebilmesi için kaldırımların erişilebilirlik standartlarına uygun yapılması kabul edildi; işi fen işleri birimi yürütecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:f21f37eec028",
+   "ozet": "2027 yılında uygulanacak belediye ücret tarifesi, incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-kecioren:e39d8c7ec783",
+   "ozet": "2027 yılında uygulanacak idari para cezaları, incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
