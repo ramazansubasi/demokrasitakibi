@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Mahallem · Demokrasi Takibi</title>
-<meta name="description" content="İstanbul ve Ankara'daki belediye meclis kararlarını mahallene göre gör: Halk Özeti, karar metni ve kaynağı.">
+<title>Tüm iller · Demokrasi Takibi</title>
+<meta name="description" content="İstanbul, Ankara ve İzmir'deki belediye meclis kararlarını mahallene göre gör: Halk Özeti, karar metni ve kaynağı.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Demokrasi Takibi">
 <meta property="og:title" content="Demokrasi Takibi · Mahallendeki meclis kararları">
-<meta property="og:description" content="İstanbul ve Ankara'daki belediye meclis kararları, mahalle mahalle ve sade dille: Halk Özeti, resmî metin ve kaynak.">
+<meta property="og:description" content="İstanbul, Ankara ve İzmir'deki belediye meclis kararları, mahalle mahalle ve sade dille: Halk Özeti, resmî metin ve kaynak.">
 <meta property="og:image" content="https://ramazansubasi.github.io/demokrasitakibi/apple-touch-icon.png">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -207,15 +207,15 @@ dialog.hd::backdrop{background:rgb(8 12 30/.7)}
 </head>
 <body>
 <section class="hero" id="hero"><div class="in">
-  <div class="top"><a class="marka" id="ana" href="./" title="Ana ekrana dön"><img src="logo.svg" alt="" width="28" height="28"><b>Demokrasi Takibi</b></a><button type="button" class="tema" id="tema" aria-pressed="false" aria-label="Koyu tema" title="Koyu tema"></button>
-    <div class="yer" id="yer"><button type="button" class="yerb" id="yerb" aria-haspopup="dialog" aria-expanded="false" aria-controls="yerp"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span id="yert">İstanbul</span><span class="ok" aria-hidden="true">▾</span></button>
+  <div class="top"><a class="marka" id="ana" href="./" title="Ana sayfaya dön"><img src="logo.svg" alt="" width="28" height="28"><b>Demokrasi Takibi</b></a><button type="button" class="tema" id="tema" aria-pressed="false" aria-label="Koyu tema" title="Koyu tema"></button>
+    <div class="yer" id="yer"><button type="button" class="yerb" id="yerb" aria-haspopup="dialog" aria-expanded="false" aria-controls="yerp"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span id="yert">Tüm iller</span><span class="ok" aria-hidden="true">▾</span></button>
       <div class="yerp" id="yerp" role="dialog" aria-label="İl, ilçe ya da mahalle seç" hidden>
         <input type="search" id="yera" placeholder="İlçe ya da mahalle ara" autocomplete="off" aria-label="İlçe ya da mahalle ara">
         <div class="yerh"><span><button type="button" class="geri" id="yerg" hidden></button></span><span class="sb" title="İl meclisi (büyükşehir belediyesi) kararları">İl meclisi</span><span class="sb" title="İlçe belediyesi meclisi kararları">İlçe meclisi</span></div>
         <ul class="yerl" id="yerl"></ul>
       </div></div></div>
   <p class="ilce" id="ilce"></p>
-  <h1 id="ad">Mahallem</h1>
+  <h1 id="ad">Tüm iller</h1>
   <div id="yayin"></div>
   <div class="kpis" id="kpis"></div>
   <div id="seritkutu" hidden>
@@ -316,11 +316,10 @@ function yerAc(ac){
   if(ac){pv=cur?cur.i?cur.i.slug:cur.il.hepsi?'':cur.il.slug:'';$('yera').value='';yerListe();const o=$('yerl').querySelector('.on');if(o)o.scrollIntoView({block:'nearest'});$('yera').focus({preventScroll:true})}
 }
 function yerYaz(c){$('yert').textContent=c.m?`${c.i.ad} › ${c.m.ad}`:c.i?`${c.il.ad} › ${c.i.ad}`:c.il.ad}
-function remember(r){try{localStorage.setItem('mahallem',r)}catch(e){}}
 // c.il: görünen yerin ili; bb: ilin büyükşehir belediyesinin kısa adı (İBB, ABB)
 const bb=()=>cur.il.bb?cur.il.bb.kisa:'Büyükşehir';
 function begin(c){
-  c.il??=c.i?ilBul(c.i.il):ilBul('istanbul')||IDX.iller[0];
+  c.il??=c.i?ilBul(c.i.il):TUM;
   cur=c;st.year=null;st.kat=null;st.lim=10;st.mec=null;st.ay=null;data=[];
   yerYaz(c);$('yayin').innerHTML=yayinNotu(c);
 }
@@ -337,18 +336,16 @@ async function open(ilceSlug,mahSlug){
   const g=await gundemKartlari(i,m);
   if(my!==seq)return;
   data=d;cur.gundem=g;cur.yillar={};d.forEach(k=>{const c=cur.yillar[ykey(k)]??={};c[k.kategori]=(c[k.kategori]||0)+1});
-  remember(ilceSlug+'/'+mahSlug);
   render();
 }
 // "Tüm iller", bir ilin "Tüm ilçeler" (i=null) ya da bir ilçenin "Tüm mahalleler" görünümü: kararlar yıl yıl yüklenir
 async function openScope(i,il){
-  il=i?ilBul(i.il):il||ilBul('istanbul')||IDX.iller[0];
+  il=i?ilBul(i.il):il||TUM;
   const my=++seq,k=i||il||{sayi:0,yillar:{}};
   begin({kind:i?'ilce':'tum',i,il,m:null,slug:i?i.slug:il.slug,yillar:k.yillar||{},yillar_il:k.yillar_il||{},sayi:k.sayi||0,cache:{}});
   $('ilce').textContent=i?'Tüm mahalleler':il.hepsi?`${IDX.iller.length} il, ${IDX.ilceler.length} ilçe`:'Tüm ilçeler';$('ad').textContent=i?i.ad+' ilçesi':il.ad;
   document.title=(i?i.ad:il.ad)+' · Demokrasi Takibi';
   const y0=yorder(cur.yillar)[0];cur.json=y0&&!il.hepsi?`veri/kapsam/${cur.slug}/${y0}.json`:'veri/index.json';
-  remember(i?i.slug:il.slug);
   if(i&&i.gundem){const g=await gundemKartlari(i);if(my!==seq)return;cur.gundem=g}
   render();
 }
@@ -543,7 +540,8 @@ function kaynaklar(i){
 const acik=()=>box('Açık veri',`<p class="lede">Havuzda ${tr(IDX.toplam_karar)} karar var; ${tr(IDX.mahalleli_karar)} tanesi bir mahalleyle eşleşti. Tüm veriler ve kod MIT lisansıyla açık.</p><p class="kyn"><a href="https://github.com/ramazansubasi/demokrasitakibi">GitHub'da proje</a> · <a href="${esc(cur.json||'veri/index.json')}">Bu sayfanın verisi (JSON)</a></p>`);
 function sideTum(){
   const L=cur.il,m=sum(L.konular),t=sum(L.konular_tum);
-  return acik()
+  return (L.hepsi?box('İller',`<ul class="near">${IDX.iller.map(l=>`<li><a href="#${esc(l.slug)}">${esc(l.ad)}</a><span>${tr(l.sayi||0)} karar</span></li>`).join('')}</ul>`):'')
+    +acik()
     +box('En çok karar çıkan mahalleler',`<ul class="near">${L.en_cok.length?L.en_cok.map(n=>`<li><a href="#${esc(n.ilce_slug)}/${esc(n.slug)}">${esc(n.ad)}, ${esc(n.ilce)}</a><span>${n.sayi} karar</span></li>`).join(''):'<li class="bos">Henüz veri yok.</li>'}</ul>`)
     +box('Kararların konusu',`<p class="lede">${m?`Yalnız bir mahalleyle eşleşmiş ${tr(m)} karar.`:'Havuzdaki, mahalleyle eşleşmiş kararlar.'}</p>${bars(L.konular)}`)
     +box('Tüm kararların konusu',`<p class="lede">${t?`${L.hepsi?'Bütün iller':esc(L.ad)} için toplanan ${tr(t)} kararın tamamı; mahalleyle eşleşmeyenler de dahil.`:'Havuzdaki bütün kararlar, mahalleyle eşleşmeyenler de dahil.'}</p>${bars(L.konular_tum)}`);
@@ -617,6 +615,7 @@ async function openKarar(id){
   begin({kind:'karar',i,il:i?ilBul(i.il):k&&IDX.iller.find(x=>x.bb&&x.bb.kod===k.belediye),m:null,k,id,yillar:{},json:`veri/karar/${karParca(id)}.json.gz`});
   renderKarar();
 }
+const ilLink=l=>`<a href="#${esc(l.slug)}">${l.hepsi?'Bütün illerdeki':esc(l.ad)+ekDa(l.ad)+'ki bütün'} kararlar</a>`;
 function renderKarar(){
   const c=cur,k=c.k,i=c.i;seq++;
   side();
@@ -626,7 +625,7 @@ function renderKarar(){
     }
     $('ad').textContent='Karar bulunamadı';document.title='Karar bulunamadı · Demokrasi Takibi';
     $('lede').textContent='Bu linkteki karar havuzda yok. Link eksik kopyalanmış olabilir.';
-    $('more').innerHTML=`<p class="geri"><a href="#${esc(c.il.slug)}">${esc(c.il.ad)}${ekDa(c.il.ad)}ki bütün kararlar</a></p>`;return;
+    $('more').innerHTML=`<p class="geri">${ilLink(c.il)}</p>`;return;
   }
   $('ilce').textContent=`${k.belediye_ad} meclisi · ${gun(k)}${k.karar_no?' · Karar '+k.karar_no:''}`;
   $('ad').textContent=k.halk_ozeti?'Halk Özeti':'Meclis kararı';
@@ -636,7 +635,7 @@ function renderKarar(){
   $('alert').innerHTML=k.aski_bitis&&days(k.aski_bitis)>=0?`<div class="alert"><span class="n">${days(k.aski_bitis)} gün</span><p><b>İtiraz süresi işliyor.</b> Bu karar askıda. ${fmt(k.aski_bitis)} tarihine kadar belediyeye dilekçeyle itiraz edebilirsin.</p></div>`:'';
   $('tl').innerHTML=card(k);
   const ms=(k.mahalleler||[]).map(x=>{const ii=IDX.ilceler.find(z=>z.ad===x.ilce),mm=ii&&ii.mahalleler.find(z=>z.ad===x.ad);return mm?`<a href="#${esc(ii.slug)}/${esc(mm.slug)}">${esc(x.ad)} Mahallesi’nin bütün kararları</a>`:''}).filter(Boolean);
-  $('more').innerHTML=`<p class="geri">${[...ms.slice(0,4),i&&`<a href="#${esc(i.slug)}">${esc(i.ad)} ilçesinin bütün kararları</a>`,`<a href="#${esc(c.il.slug)}">${esc(c.il.ad)}${ekDa(c.il.ad)}ki bütün kararlar</a>`].filter(Boolean).join('')}</p>`;
+  $('more').innerHTML=`<p class="geri">${[...ms.slice(0,4),i&&`<a href="#${esc(i.slug)}">${esc(i.ad)} ilçesinin bütün kararları</a>`,ilLink(c.il)].filter(Boolean).join('')}</p>`;
 }
 // Kartta "Resmî metin" açılınca metin veri/karar/'dan yüklenir
 $('tl').addEventListener('toggle',async e=>{
@@ -846,10 +845,10 @@ $('tl').addEventListener('click',e=>{
   if(!h.map){const k=b.parentElement.dataset.k;if(k){h[k]=b.dataset.v;gosterge(kok,h.src||'osm',h.lvl||'y')}return}
   if(b.dataset.z==='b')return buyut(kok);ayar(h,b);
 });
+// Adreste yer yoksa ana sayfa: Tüm iller. Her il kendi adresinde açılır (#istanbul, #ankara)
 function route(){
   let h=decodeURIComponent(location.hash.slice(1));
   if(h.startsWith('karar/'))return openKarar(h.slice(6));
-  if(!h){try{h=localStorage.getItem('mahallem')||''}catch(e){}}
   const [a,b]=h.split('/');
   if(a&&b)return open(a,b);
   return openScope(IDX.ilceler.find(x=>x.slug===a)||null,ilBul(a));
@@ -869,11 +868,10 @@ $('keys').onclick=e=>{const b=e.target.closest('[data-k]');if(b){const k=b.datas
 $('mec').onclick=e=>{const b=e.target.closest('[data-m]');if(b){const m=b.dataset.m||null;st.mec=st.mec===m?null:m;st.lim=10;render()}};
 $('aylar').onclick=e=>{const b=e.target.closest('[data-a]');if(b){const a=b.dataset.a;st.ay=st.ay===a?null:a;st.lim=10;render()}};
 addEventListener('hashchange',route);
-// Logo: bütün seçimleri (il/ilçe/mahalle, yıl, konu, hatırlanan mahalle, adres) sıfırlayıp ana ekrana döner
+// Logo: bütün seçimleri (il/ilçe/mahalle, yıl, konu, adres) sıfırlayıp ana sayfaya (Tüm iller) döner
 $('ana').onclick=e=>{
   if(e.metaKey||e.ctrlKey||e.shiftKey||e.button)return;
   e.preventDefault();
-  try{localStorage.removeItem('mahallem')}catch(err){}
   yerAc(false);
   if(location.hash)history.pushState(null,'',location.pathname+location.search);
   scrollTo(0,0);if(IDX)route();
