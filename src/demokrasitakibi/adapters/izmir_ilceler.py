@@ -793,6 +793,12 @@ class BucaAdaptor(IzmirAdaptor):
         return ps
 
 
+def altbilgisiz(metin: str) -> str:
+    """Kararın kendisi web sayfasıysa sondaki iletişim kutusunu ve site menüsünü keser."""
+    return re.split(r"\n\s*(?:Cumhuriyet Mahallesi 313 Sk No\.22 DİKİLİ|(?:Çeşme SECAP raporunu[^\n]*\s*)?İletişim Bilgileri\s*T:)",
+                    metin, maxsplit=1)[0]
+
+
 class CesmeAdaptor(IzmirAdaptor):
     def belgeler(self):
         u = "https://www.cesme.bel.tr/meclis-gundem-ve-kararlari"
@@ -801,7 +807,7 @@ class CesmeAdaptor(IzmirAdaptor):
                 yield a, ad, donem(ad)
 
     def ayir(self, karar: Karar, metin: str) -> list[Karar]:
-        return self._bol(karar, metin, r"(?:(?P<tarih>\d\d[/.]\d\d[/.]20\d\d)\s*)?20\d\d\s*/\s*\d{1,2}\s*-\s*(?P<no>\d{1,3})\s*$")
+        return self._bol(karar, altbilgisiz(metin), r"(?:(?P<tarih>\d\d[/.]\d\d[/.]20\d\d)\s*)?20\d\d\s*/\s*\d{1,2}\s*-\s*(?P<no>\d{1,3})\s*$")
 
 
 class CigliAdaptor(IzmirAdaptor):
@@ -861,6 +867,7 @@ class DikiliAdaptor(IzmirAdaptor):
 
     def ayir(self, karar: Karar, metin: str) -> list[Karar]:
         metin = re.sub(r"⊃([23]);", lambda m: "²³"[int(m.group(1)) - 2], metin)   # sitenin bozduğu "&sup2;"
+        metin = altbilgisiz(metin)
         ps = self._bol(karar, metin, konu=dikili_konu, desen=r"^\W*(?:(?i:G[ÜU]NDEM\s*NO)[\s:.]*[\dIVXL]*\s*\n\W*)?(?i:KARAR\s*NO)[\s:.]*[ıil|]?\s*(?:20\d\d\s*/\s*)?(?P<no>\d{1,3})\b")
         # Belge birkaç birleşimi içerebilir: kararın günü kendinden önceki "Toplantı Tarihi: ..." kutusunda, kutu yoksa
         # "... tarihli ... Meclis Toplantısı" başlığında
@@ -1516,6 +1523,9 @@ class TireAdaptor(IzmirAdaptor):
         m = re.match(r"\s*(?:\d{4}\s*[-/]\s*)?(\d{1,3})(?:\s*[-/]\s*20\d\d)?\s+(.*)", karar.baslik)
         karar.karar_no = int(m.group(1)) if m else None
         karar.konu = karar.baslik = bosluk(m.group(2) if m else karar.baslik)
+        if "Toggle navigation" in metin:   # PDF bağlantısı boş, belge yerine sitenin sayfası geliyor
+            karar.metin = karar.konu
+            return [karar]
         if m := re.search(r"(?m)^\W*İLGİLİ\s+BİRİM|(?<=MECLİS KARARI)\s*\n", metin[:1200]):   # başlık kutusu
             metin = metin[m.start():]
         karar.metin = imzasiz(metin) if len(metin.strip()) > 60 else karar.konu
