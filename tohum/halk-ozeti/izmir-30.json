@@ -1,0 +1,606 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kemalpasa:96da19e31bdc",
+   "ozet": "Kemalpaşa'nın Ansızca, Vişneli, Yeşilköy ve Yiğitler gibi mahallelerindeki 75 belediye taşınmazının satışı kabul edilmedi; üzerinde yapı veya kiracı olanlar ayrılsın diye konu komisyonlara geri gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:2b2bbe081252",
+   "ozet": "Armutlu Hürriyet Mahallesi'nde belediyenin 422 ada 54 numaralı, 671,14 metrekarelik taşınmazı, üzerindeki yapının yapı kayıt belgesi sahibine satılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:4a6446103eac",
+   "ozet": "Örnekköy yerleşkesindeki Mehmet Akif Ersoy ve Soğukpınar mahallelerinde imar sorunu yüzünden doğalgaz gitmeyen yerler için İzmirgaz'a çalışma izni verilmesi önerisi, incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:940813c2ea49",
+   "ozet": "İmbatlı Mahallesi'nde 307 ada 41, 94 ve 211 ile 132 ada 202 numaralı parselleri içeren uygulama alanı sınırının imar planına işlenmesi konusu, tekrar görüşülmek üzere komisyonlarda bırakıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:a4520f4e0140",
+   "ozet": "Kahramandere Mahallesi 846 Sokak, içki satışı yapılabilen \"içkili yer bölgesi\"ne eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:9ce5119ccedb",
+   "ozet": "Kahramandere Mahallesi'nde Hazine'ye ait 1560 ada 3 ve 5 ile 1607 ada 1 numaralı parseller, en çok 3 katlı Güzelbahçe Kaymakamlığı hizmet binası ve lojman alanı olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:2d39556ff815",
+   "ozet": "Çamlı Mahallesi'nde 2599 ada 1 numaralı parselin uygulama imar planı, konut, ticaret, belediye hizmeti ve altyapı alanlarını gösteren üst plana uygun olarak değiştirilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:d2694e4d2a08",
+   "ozet": "Yaka Mahallesi'nde 2857 ada 1, 2, 3 ve 4 numaralı parsellerin baktığı yollar 7 metre olacak; 2857, 2859 ve 2860 numaralı adaların imar sınırları da buna göre değişecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:366427b7bdfb",
+   "ozet": "Alaçatı Mahallesi'nde 3668 ada 1 numaralı belediye hizmet binasının zemin katında dükkânlara izin veren imar planı değişikliğine yapılan itiraz reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:55ecfdc9f222",
+   "ozet": "Alaçatı Mahallesi Dikencik Mevkii'nde iki, Sakarya Mahallesi Kalkandere Mevkii'nde üç belediye arsası satılacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:7b7db0afb7a1",
+   "ozet": "Alaçatı Mahallesi'nde 4372 ada 1 numaralı parselin batısında 24 metrekarelik 1 trafo alanı ayrılacak; trafonun çevresi güvenlik için tel örgüyle kapatılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:f5056e177947",
+   "ozet": "Alaçatı Mahallesi'nde 3668 ada 1 numaralı parselin imar planı değişikliğine yapılan itiraz, incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:f758b1f3fb2a",
+   "ozet": "Alaçatı Mahallesi Tokoğlu Mevkii'nde 439 ada 15 numaralı parseldeki 2,97 metrekarelik belediye hissesi, diğer hissedarlara satılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:67e61f99e398",
+   "ozet": "Ovacık Mahallesi'nde 144 ada 17 numaralı parseldeki 4,03 metrekarelik belediye hissesi, diğer hissedara satılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:fe03856a2a9c",
+   "ozet": "Ovacık Mahallesi'nde 143 ada 28 numaralı parseldeki 12,04 metrekarelik belediye hissesi, diğer hissedarlara satılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:e34db3f1c39c",
+   "ozet": "Reisdere Mahallesi'nde 1172 ada 5 numaralı parseldeki 2,29 metrekarelik belediye hissesi, diğer hissedarlara satılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:a7471b3fadd8",
+   "ozet": "16 Eylül Mahallesi'nde 185 ada 23 numaralı parseldeki 5,87 metrekarelik belediye hissesi, diğer hissedara satılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:62188d97b8ec",
+   "ozet": "Alaçatı Mahallesi'nde 106 ada 6 numaralı parseldeki 1,76 metrekarelik belediye hissesi, diğer hissedara satılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:8ff55c35a116",
+   "ozet": "Ovacık Mahallesi'nde 138 ada 12 numaralı parseldeki 1,46 metrekarelik belediye hissesi, diğer hissedara satılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:a8a7a730b1b0",
+   "ozet": "Ovacık Mahallesi Köyiçi Mevkii'nde 107 ada 15 numaralı parseldeki 15,58 metrekarelik belediye hissesi, diğer hissedara satılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:adb13d9a589d",
+   "ozet": "Alaçatı Mahallesi'nde bir şirketin yapıp belediyeye bağışlayacağı Çocuk Etkinlik Merkezi'ne \"Hayriye Özen ve Vehbi Özen\" adları verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:60498f603ff8",
+   "ozet": "Bornova'da depremde hasar gören yapılara verilen %20 fazla inşaat hakkının, aynı parseldeki hasarsız bloklara da uygulanması önerisi gündemden kaldırıldı; konuyu belediye birimleri değerlendirecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f73569c5e621",
+   "ozet": "Kazımdirik Mahallesi Mustafa Kemal Caddesi'nde Ziraat Bankası'nın kullandığı 399 ada 131 numaralı parsel ticaret alanı olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:da43ca5bd6b6",
+   "ozet": "Kazımdirik Mahallesi'nde 596 ada 6 ve 620 ada 6 numaralı parsellerin kuzeyinde birer trafo alanı ayrılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:13e261873c6c",
+   "ozet": "Bornova'daki pazaryerlerinde sattığı ürünü değiştirmek isteyen esnaftan alınacak ücretler belirlendi; örneğin Bornova Merkez'de balıkçı tezgâhı için 120.000,00 TL, manav için 80.000,00 TL (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:ac7b8a9e5b8b",
+   "ozet": "Kemalpaşa Mahallesi 7085 Sokak'ta 13005 ada 25 numaralı parseldeki 20,00 metrekarelik belediye hissesi, diğer hissedarlara satılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:d202e6407eaa",
+   "ozet": "Mevlana Mahallesi 1725 Sokak'ta 18975 ada 11 numaralı parseldeki 19,00 metrekarelik belediye hissesi, diğer hissedarlara satılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:04ff696bfeff",
+   "ozet": "Mevlana Mahallesi'nde 18975 ada 13 numaralı parseldeki 50,00 metrekarelik belediye hissesi, diğer hissedarlara satılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:d36cbdbeb259",
+   "ozet": "Erzene Mahallesi 45 Sokak'ta 20005 ada 46 numaralı parseldeki 8,70 metrekarelik belediye hissesi, diğer hissedarlara satılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:c2d4831d6eba",
+   "ozet": "Belediyenin sosyal tesisler işletmesinin merkez adresi, Kızılay Mahallesi'nden Çamdibi Barbaros Mahallesi 5332 Sokak'a taşınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:a8b8c0904d18",
+   "ozet": "Ergene Mahallesi'nde belediyenin 474 ada 162 numaralı 1.080,59 metrekarelik ve 177 numaralı 488,00 metrekarelik tarlalarının satılması teklifi, incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:028154c9b863",
+   "ozet": "Kazımdirik gibi mahallelerdeki belediye kafeteryalarının 10 yıllık kullanım hakkının toplam 22.800.000,00 TL değerle İZBAŞ şirketine sermaye olarak verilmesi teklifi, incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:df8c7f8dd87d",
+   "ozet": "Işıklar ve Egemenlik mahallelerinde 11145 ada 1 ile 22771 ada 3 ve 4 numaralı parselleri ticaret alanı yapan imar planı değişikliğine yapılan itiraz, incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:c08ee9fdff1b",
+   "ozet": "Işıklar Mahallesi'nde 8898 ada 2 numaralı sanayi parselindeki 79,06 metrekarelik belediye hissesinin diğer hissedarlara satılması teklifi, incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:8d723ece0bea",
+   "ozet": "Işıklar Mahallesi'nde 11053 ada 1 numaralı parseldeki 53,00 metrekarelik belediye hissesinin diğer hissedarlara satılması teklifi, incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:70ad929c6425",
+   "ozet": "Ergene Mahallesi'nde 534 Sokak ile 549 Sokak kesişimindeki parka, 1981'de uçağı düşerek şehit olan pilot üsteğmen Mustafa Bilgen'in adının verilmesi teklifi, incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:eefdd922903f",
+   "ozet": "Mansuroğlu Mahallesi 286/6 Sokak'ın tek numaralarda 1'den 15'e kadar (15 hariç), çift numaralarda 2 ve 4 numaralı yerleri içkili yer bölgesi oldu (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:579d052e8068",
+   "ozet": "Urla'da Yeni Kent, Altıntaş ve İçmeler mahallelerinde birer bölge üst planda yerleşim alanı oldu; İçmeler kıyısındaki turizm alanının değiştirilmesi için ise konu önce Bakanlığa gönderilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ef4bad3dd494",
+   "ozet": "Urla'nın İçmeler, Altıntaş, Camiatik, Naipli ve Sıra mahallelerini kapsayan 1. Etap imar planı, tespit edilen eksiklerin düzeltilmesi şartıyla kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f576e7f50ad1",
+   "ozet": "Karşıyaka Mustafa Kemal Mahallesi'nde 6753/8 ile 6753/4 numaralı sokaklar arasındaki otopark alanının bir kısmı sağlık tesisi alanı olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:aacca29790e9",
+   "ozet": "Karşıyaka Zübeyde Hanım Mahallesi'nde 2427 ada 19 numaralı parselin güneyindeki yaya yolu ve otopark alanına aile sağlığı merkezi yapılabilmesi için nazım imar planı değiştirilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5489b8ddf6ec",
+   "ozet": "Gaziemir Dokuz Eylül Mahallesi'nde 1833 ada 13 numaralı parselin güneyindeki park, nazım imar planında rekreasyon alanı olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a699de82d0bf",
+   "ozet": "Konak Belediyesi'nin 2025 ücret tarifesi güncellendi; örneğin işyeri açma ruhsatı 1. sınıf lokantada 150.000,00 TL, hipermarkette 600.000,00 TL oldu (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:91d3259935b2",
+   "ozet": "Buca İnönü Mahallesi'nde hastane için ayrılan 7151 ada 1 numaralı parselin içinde, koruma kurulu kararına uygun olarak 1 trafo alanı ayrılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:eab72de5103a",
+   "ozet": "Dikili Kabakum Mahallesi'nde 454 ada 1 numaralı parselin plandaki hatalı \"teknik altyapı alanı\" kullanımı, \"ticaret alanı\" olarak düzeltilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f3c265e32e01",
+   "ozet": "Gaziemir Dokuz Eylül Mahallesi'nde 1833 ada 13 numaralı parselin güneyindeki park rekreasyon alanı olacak; alanın sınırı kuzeydeki mülkiyete göre düzeltilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9b396a478c2f",
+   "ozet": "Menemen Kazımpaşa Mahallesi'nde 5129 ada 7 numaralı parsel özel sağlık tesisi alanı olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1f3529b92291",
+   "ozet": "Çiğli'deki Güzeltepe Kentsel Dönüşüm ve Gelişim Alanı'nda imar uygulamasındaki sorunların giderilmesi ve teknik altyapı yerlerinin belirlenmesi için imar planı değiştirilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:61535d9ab199",
+   "ozet": "Karşıyaka Zübeyde Hanım Mahallesi'nde 2427 ada 19 numaralı parselin güneyindeki yaya yolu ve otopark alanı, aile sağlığı merkezi alanı olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:187d2e6edc4c",
+   "ozet": "Karşıyaka Mustafa Kemal Mahallesi'ndeki aile sağlığı merkezi, afet toplanma alanı olan çocuk bahçesine değil, 6753/8 ile 6753/4 numaralı sokaklar arasındaki parka yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:00e71263fb59",
+   "ozet": "Selçuk İsabey Mahallesi'nde 107 ada 1 numaralı parsel ticaret alanı, 109 ada 1 numaralı parsel ile 2 numaralı parselin bir kısmı belediye hizmet alanı olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:568a74590c37",
+   "ozet": "Karabağlar'ın Barış, Cennetoğlu, Çalıkuşu, Günaltay, Yunus Emre, Karabağlar ve Uğur Mumcu mahallelerindeki bir dizi parsel, imar planında eğitim alanı olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e4782c600d8b",
+   "ozet": "Buca Dumlupınar Mahallesi'ndeki tescilli Hasanağa Bahçesi'nin tamamı, koruma kurulu kararına uygun olarak rekreasyon alanı olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:41b9f0cfc22f",
+   "ozet": "Balçova Çetin Emeç Mahallesi'nde 671 ada 96 numaralı parselin bir kısmının ESHOT için belediye hizmet alanı yapılmasına gelen 3 itiraz reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:53f9b3e6f3dc",
+   "ozet": "Dikili Kabakum Mahallesi'nde 454 ada 1 numaralı parselin nazım imar planındaki hatalı \"teknik altyapı alanı\" kullanımı, \"ticaret alanı\" olarak düzeltilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8337f1f1119a",
+   "ozet": "Menemen Kazımpaşa Mahallesi'nde 5129 ada 7 numaralı parsel, nazım imar planında özel sağlık alanı olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b849addd27e2",
+   "ozet": "Urla Gülbahçe Mahallesi'nde 330 ada 1 ve 2 numaralı parsellere ilişkin çevre düzeni planı değişikliğine TMMOB Şehir Plancıları Odası İzmir Şubesi'nin yaptığı itiraz reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cd83a9e5906c",
+   "ozet": "Bornova Eğridere Mahallesi'nde Büyükşehir'in 8293 ada 1 numaralı, 1.658,00 metrekarelik taşınmazı 25 yıllığına Bornova Belediyesi'ne bedelsiz verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:82559b59493d",
+   "ozet": "Torbalı Belediyesi ile 2022'de yapılan protokol iptal edilecek ve taşınmazları geri verilecek; Büyükşehir, ödediği paraya karşılık Torbalı Mahallesi'ndeki 525 ada 22 numaralı arsayı alacak (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a2544bf2b744",
+   "ozet": "Urla Torasan Mahallesi'nden geçen Pınarlı Deresi, servis yollarıyla birlikte imar planına işlenecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:afb9b0a88d6a",
+   "ozet": "Konak Kubilay Mahallesi'nde antik tiyatronun kuzeyindeki 981 Sokak'ı Hacı Ali Efendi Caddesi'ne bağlayacak 12,00 metrelik yol için taşınmazlar kamulaştırılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f408bd39c351",
+   "ozet": "Konak Umurbey Mahallesi'nde Büyükşehir'in 7868 ada 3 numaralı, 7960,97 metrekarelik taşınmazının, belediye şirketlerinin prim borcuna karşılık SGK'ye devredilmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5f95306a4ea0",
+   "ozet": "Karabağlar Uzundere Mahallesi'nde Karabağlar Belediyesi'nin yaptığı spor merkezini, Bakanlık izin verirse arsanın sahibi olan Büyükşehir satın alacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:be569b039b4a",
+   "ozet": "Buca Tınaztepe, Çiğli Büyükçiğli, Karabağlar Tahsin Yazıcı ve Bornova Erzene mahallelerindeki dört taşınmaz, 906.580.300,00 TL değerle belediye şirketi İZELMAN'a sermaye olarak verilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:23c5dc558a0f",
+   "ozet": "Bayraklı Soğukkuyu Mahallesi'ndeki sokakların çoğunda zemin katlarda ticari kullanıma izin verildi; hiç dükkân bulunmayan 6061, 6062 ve 1846 gibi sokaklar için talep uygun bulunmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4a91d5570245",
+   "ozet": "Bayraklı'da Yamanlar Mahallesi 7355 Sokak ile Anadolu Caddesi'ndeki konutların zemin katlarında ticari kullanıma izin verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:88b03bfcf69b",
+   "ozet": "Ödemiş Birgi Mahallesi'nde 348 ada 1 numaralı parseldeki yeşil alanda, ağaç kesmemek ve tarihi dokuya uymak şartıyla trafo alanı ayrılacak; konu Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:304d179bb39e",
+   "ozet": "Güzelbahçe Kahramandere Mahallesi'ndeki bir park içinde, İZSU'nun talebiyle 1 trafo alanı ayrılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:757c03605a0c",
+   "ozet": "Seferihisar Cumhuriyet Mahallesi'ndeki dört ayrı park içinde birer trafo alanı ayrılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f193cb4d7236",
+   "ozet": "Seferihisar'da Hıdırlık Mahallesi 3525 ada 1 ve Camikebir Mahallesi 3439 ada 4 numaralı parsellerde birer trafo alanı ayrılacak; Camikebir'deki, binanın ön cephe hattını geçmeyecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:db17f52ae650",
+   "ozet": "Urla Çamlıçay Mahallesi'nde 5119 ada 1 numaralı parselin güneyindeki park içinde 1 trafo alanı ayrılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ee2b6281690c",
+   "ozet": "Urla Gülbahçe Mahallesi'nde 325 ada 3 numaralı parselin çevresindeki yaya yolunun kaldırılıp konut ve ticaret alanı yapılması önerisi uygun bulunmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cbb54944488e",
+   "ozet": "Tire İhsaniye Mahallesi'nde 281 ada 3, 4 ve 16 numaralı parsellerde konutların kat sınırı 3'ten 5'e çıkarılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:274c77a5edd8",
+   "ozet": "Bayraklı Mahallesi'nde (Bayraklı) 8776 ada 23 numaralı parselin kuzeyinde 1 trafo alanı ayrılması uygun bulundu; konu Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:984813fb8897",
+   "ozet": "Bayraklı Mahallesi'nde (Bayraklı) 1985 ada 24 numaralı taşınmazın doğusundaki park içinde 1 trafo alanı ayrılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ea2f42679186",
+   "ozet": "Bornova Eğridere Mahallesi'nde Büyükşehir'in 8291 ada 2 numaralı parseli özel sosyal tesis alanı olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:76d4fd760dfc",
+   "ozet": "Bornova'da Kemalpaşa ve Gürpınar mahallelerindeki yaklaşık 190 hektarlık alanın plan notu, TMMOB Şehir Plancıları Odası'nın itirazı üzerine değiştirilecek; yeni not metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0107db8128ad",
+   "ozet": "Konak Kocakapı Mahallesi'nde Konak Belediyesi'ne ait 1598 ada 34 numaralı parseldeki parkta, dış cephesi çevreye uyumlu olmak şartıyla 1 trafo alanı ayrılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e3f7869835a5",
+   "ozet": "Konak Zeytinlik Mahallesi'nde 8336 ada 14, 15 ve 43 numaralı parseller, koruma kurulunun istediği düzeltmeyle belediye hizmet alanı (idari, sosyal ve kültürel tesis) olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c927f0bc8777",
+   "ozet": "Karşıyaka'da Bahriye Üçok Mahallesi 9123 ada 10 ile Bahçelievler Mahallesi 9082 ada 18 ve 19 numaralı parsellerin imar planındaki çizim hataları düzeltilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7b1995fc3cd3",
+   "ozet": "Karşıyaka Dedebaşı Mahallesi'nde 32490 ada 5 numaralı eğitim alanı, en çok 5 katlı ilköğretim tesisi alanı olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7875d911a643",
+   "ozet": "Güzelbahçe Atatürk Mahallesi'nde Büyükşehir'in 2438 ada 1 numaralı parseli özel sosyal tesis alanı olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7611d44652ec",
+   "ozet": "Bornova Ergene Mahallesi'nde Büyükşehir'in 14296 ada 2 numaralı parseli özel sosyal tesis alanı olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:663c21631735",
+   "ozet": "Seferihisar yolundaki dönel kavşak planına Düzce Mahallesi 286 ada 3 numaralı parselin sahibinin yaptığı itiraz, istenen yol bağlantısı güvenli görülmediği için reddedildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:73b9a41559dd",
+   "ozet": "Torbalı Karakuyu Mahallesi'nde 194 ada 5 numaralı parselin 3. derece arkeolojik sit olan kısmının konut alanı olması uygun bulundu; konu Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a2636a93fe06",
+   "ozet": "Torbalı Çaybaşı Mahallesi'nde 1989 numaralı parselin tarım alanından sanayi ve depolama alanına çevrilmesi önerisi, plan bütünlüğüne aykırı olduğu için uygun bulunmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7c652644190c",
+   "ozet": "Ödemiş'teki Kaymakçı Mahallesi Düğün Salonu'nun ücreti hafta içi 15.000,00 TL, hafta sonu 20.000,00 TL olarak onaylandı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:18c7d2aaea8e",
+   "ozet": "Menderes Kısık Mahallesi'nde üç kişi 134 ada 7 numaralı taşınmazdaki hisselerini Büyükşehir'e bağışlayacak; karşılığında Kısık Mahalle Mezarlığı'nda toplam 18 mezar yeri verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:52183d41c804",
+   "ozet": "Karşıyaka Bostanlı Katlı Otoparkı'nın 2, 3 ve 4. katlarının işletmesi, gelirin %30'u karşılığında 5 yıllığına belediye şirketi İZELMAN'a verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7cbe6632a744",
+   "ozet": "Karşıyaka Bahriye Üçok Mahallesi 1836 Sokak'taki yer altı otoparkının işletmesi, gelirin %30'u karşılığında 5 yıllığına belediye şirketi İZELMAN'a verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3414f197be3c",
+   "ozet": "Balçova Bahçelerarası Mahallesi Deniz Feneri Sokak'taki 17 metrekarelik büfenin işletmesi, yıllık 66.000,00 TL artı KDV bedelle 5 yıllığına Grand Plaza A.Ş.'ye verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:121e04b0c415",
+   "ozet": "Aliağa Siteler Mahallesi Hürriyet Caddesi'ndeki sosyal tesisin işletmesi, yıllık 136.250,00 TL artı KDV bedelle 5 yıllığına belediye şirketi İZELMAN'a verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:18bd1390e5e6",
+   "ozet": "Gaziemir Beyazevler Mahallesi 341 Sokak'taki otoparkın işletmesi, gelirin %30'u karşılığında 5 yıllığına belediye şirketi İZELMAN'a verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c9027094af34",
+   "ozet": "Gaziemir Semt Garajı'ndaki (Binbaşı Reşatbey Mahallesi Akçay Caddesi) otoparkın işletmesi, gelirin %30'u karşılığında 5 yıllığına belediye şirketi İZELMAN'a verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e7611697a3a3",
+   "ozet": "Konak'taki Kültürpark Yeraltı Otoparkı'nın işletmesi, gelirin %30'u karşılığında 5 yıllığına belediye şirketi İZELMAN'a verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:aef89408125e",
+   "ozet": "Konak Mahallesi Milli Kütüphane Caddesi'ndeki katlı otoparkın işletmesi, gelirin %30'u karşılığında 5 yıllığına belediye şirketi İZELMAN'a verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b0c3ebba993f",
+   "ozet": "Konak Alsancak Mahallesi 1475 Sokak'taki otoparkın işletmesi, gelirin %30'u karşılığında 5 yıllığına belediye şirketi İZELMAN'a verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3026c3c2f407",
+   "ozet": "Konak Akdeniz Mahallesi Mimar Kemalettin Caddesi'ndeki katlı otoparkın işletmesi, gelirin %30'u karşılığında 5 yıllığına belediye şirketi İZELMAN'a verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d8c5be086dc8",
+   "ozet": "Konak Fatih Mahallesi Birleşmiş Milletler Caddesi'ndeki otoparkın işletmesi, gelirin %30'u karşılığında 5 yıllığına belediye şirketi İZELMAN'a verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:348890d23821",
+   "ozet": "Bornova Ergene Mahallesi 554 Sokak'taki otoparkın işletmesi, gelirin %30'u karşılığında 5 yıllığına belediye şirketi İZELMAN'a verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
