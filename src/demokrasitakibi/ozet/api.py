@@ -48,12 +48,15 @@ IBB = "istanbul-ibb"
 
 # Standart fiyatlar ($ / milyon token: girdi, çıktı). Toplu istek bunun yarısı.
 FIYAT = {
+    "claude-opus-5-6": (4.00, 20.00),
+    "claude-sonnet-5-6": (2.00, 10.00),
     "claude-opus-5-5": (4.00, 20.00),
     "claude-sonnet-5-5": (2.00, 10.00),
     "claude-haiku-5-5": (0.10, 0.50),
 }
 # Önbellekten okuma girdi fiyatının bu katı (Opus/Sonnet 5.5: 0,05; diğerleri 0,1); 1 saatlik yazma 2 katı
-ONBELLEK_OKUMA = {"claude-opus-5-5": 0.05, "claude-sonnet-5-5": 0.05}
+ONBELLEK_OKUMA = {"claude-opus-5-6": 0.05, "claude-sonnet-5-6": 0.05, "claude-opus-5-5": 0.05,
+                  "claude-sonnet-5-5": 0.05}
 
 # Bir toplu isteğin sınırları: 100.000 istek ya da 256 MB
 PARCA_ISTEK = 10_000
@@ -335,7 +338,7 @@ def tahmin(depo: Depo, kodlar: list[tuple[str, int]], atla: set[str], kapsam: st
             girdi += len(kullanici_istemi(k)) / KARAKTER_TOKEN
         satirlar.append({"ilce": kod, "karar": len(ids), "girdi_token": int(girdi)})
     toplam_karar = sum(s["karar"] for s in satirlar)
-    for model, cikti_tok in (("claude-opus-5-5", 400), ("claude-sonnet-5-5", 400), ("claude-haiku-5-5", 400)):
+    for model, cikti_tok in ((m, 400) for m in FIYAT):
         for s in satirlar:
             u = Kullanim(girdi=int(s["girdi_token"]), onbellek_okuma=int(sistem_tok * s["karar"]),
                          cikti=cikti_tok * s["karar"])
@@ -373,6 +376,13 @@ class TopluOzetleyici:
         log.info("toplu istek gönderildi: %s (%d istek)", ", ".join(kimlikler), len(istekler))
         return kimlikler
 
+    def isit(self, k: Karar) -> None:
+        """Ortak sistem istemini önbelleğe yazar: toplu istekler aynı anda başlayınca her biri ayrı yazıp
+        2 kat ücret ödemesin. Gerçek isteğin aynısı tek başına gönderilir, yanıtı kullanılmaz."""
+        m = self.c.messages.create(**istek(k, self.model, self.efor)["params"])
+        self.isitma = Kullanim()
+        self.isitma.ekle(m.usage)
+
     def _bekle(self, kimlikler: list[str]) -> None:
         kalan = list(kimlikler)
         while kalan:
@@ -401,7 +411,7 @@ class TopluOzetleyici:
                     continue
                 m = r.result.message
                 self.kullanim.ekle(m.usage)
-                if m.stop_reason in ("refusal", "max_tokens"):
+                if m.stop_reason in ("refusal", "max_tokens", "schema_enforcement_failed"):
                     log.warning("%s: yanıt tamamlanmadı (%s)", r.custom_id, m.stop_reason)
                     out[r.custom_id] = None
                     continue
