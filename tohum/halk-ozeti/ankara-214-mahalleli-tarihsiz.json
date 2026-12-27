@@ -1,0 +1,606 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "ankara-beypazari:cf0096cf7352",
+   "ozet": "Kurtuluş Mahallesi ikinci bölge kentsel dönüşüm alanındaki imar planı değişikliği karara bağlanmadı; komisyonun isteğiyle yeniden imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:cb445da8652a",
+   "ozet": "Zafer Mahallesi'ndeki 186 ada 1 ve 2 numaralı belediye parsellerinin satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:d06a0e440cb3",
+   "ozet": "Kurtuluş Mahallesi'ndeki 230 ada 2 numaralı parselde trafo alanı ayrılmasına ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:9cc84cdb8544",
+   "ozet": "Zafer Mahallesi'ndeki 197 ada 2 numaralı 31,10 m2'lik ve 197 ada 4 numaralı 58,50 m2'lik belediye arsalarının satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:63daec20b73c",
+   "ozet": "Hacıkara Mahallesi'ndeki 1055 ada 8 numaralı parselde belediyeye ait 12,00 m2'lik payın diğer hissedara satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:1cda520dd58c",
+   "ozet": "Kabaca Mahallesi'ndeki 101 ada 1 numaralı 800,00 m2'lik belediye arsasının satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:47aed77f6f63",
+   "ozet": "Başağaç ve Kurtuluş mahallelerindeki ikinci bölge dönüşüm alanı ile Başağaç Mahallesi'ndeki 1908 ve 1909 adalarda yapılan imar planı değişikliği imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:f8877ca408c2",
+   "ozet": "Gazipaşa Mahallesi'ndeki 155102 ada 1 numaralı 10.372,70 m2'lik Hazine arsası, hayvan pazarı ve mezbaha yapılması için satın alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:2287eb1de966",
+   "ozet": "Kurtuluş Mahallesi Ilıman mevkiindeki kentsel dönüşüm alanının imar planı karara bağlanmadı; yeniden imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:2cfd7e780bfe",
+   "ozet": "Ayvaşık Mahallesi'ndeki 1848 ada 14 numaralı parselin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:54eee9e4a447",
+   "ozet": "Beytepe Mahallesi'ndeki 357 ada 98 numaralı parselin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:87ae4ead8022",
+   "ozet": "Hacıkara Mahallesi'ndeki 753 ada 3 numaralı parselin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:948d600cbb42",
+   "ozet": "Hacıkara Mahallesi'nde 1620 ve 645 adalar arasındaki imar planı değişikliğine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:06fdb8c0bcef",
+   "ozet": "Ayvaşık Mahallesi'nde 7 ada 18 numaralı parselin batısındaki yeşil alana büfe yapılıp 10 yıla kadar kiraya verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:ce78ee20a615",
+   "ozet": "Beytepe Mahallesi'ndeki 357 ada 98 numaralı parsel için istenen imar planı değişikliği imar komisyonuna gönderildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:de6073e72dcd",
+   "ozet": "Beytepe Mahallesi'ndeki 357 adada belediyeye ait altı katlı turistik otel, iş hanı ve 1 numaralı parseldeki bağımsız bölümlerin satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:1e2387dcb919",
+   "ozet": "Hacıkara Mahallesi'ndeki 753 ada 3 numaralı parsel için istenen imar planı değişikliği imar komisyonuna gönderildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:231357888e37",
+   "ozet": "Hacıkara Mahallesi'ndeki Hanımlar Lokali'nin adının Beypazarı Belediyesi Sağlıklı Yaşam Merkezi yapılması ve üyelik bedelinin belirlenmesi konusu hukuk ve tarifeler komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:b2d0c462ac41",
+   "ozet": "Gürsöğüt Mahallesi'ndeki 3988 numaralı belediye parselinde yağmur suyu, su ve kanal çalışması yapması için ASKİ'ye izin verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:7abc11bea6be",
+   "ozet": "Gazipaşa Mahallesi'ndeki 1716 ada 1 numaralı parselde belediyeye ait pay, yenileme çalışması yapılması için 25 yıl süreyle Türkiye Elektrik Dağıtım A.Ş.'nin kullanımına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:ac374fbd6c39",
+   "ozet": "Ayvaşık Mahallesi'ndeki 1205 ada 2 numaralı parselde belediyeye ait 153,00 m2'lik payın diğer hissedarlara satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:f12bf5b098cc",
+   "ozet": "Ayvaşık Mahallesi Akyazı mevkiindeki imar planı değişikliğine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:7aaed6600982",
+   "ozet": "Beytepe Mahallesi'ndeki 357 ada 101 numaralı parselde belediyeye ait bağımsız bölümlerin gelir elde etmek için 10 yıla kadar kiralanması veya satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:cf89ab557d06",
+   "ozet": "Kurtuluş, Gazipaşa ve Hacıkara mahallelerindeki imar planı değişikliğine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:fe6a9b6a0fd0",
+   "ozet": "Ayvaşık Mahallesi'ndeki 1848 ada 14 numaralı parsel için istenen imar planı değişikliği imar komisyonuna gönderildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:82cc0aea7625",
+   "ozet": "Hacıkara Mahallesi'ndeki 1705 ada 5 numaralı 698,00 m2'lik arsada belediyeye ait 471,00 m2'lik payın diğer hissedarlara satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:2c72f41d7827",
+   "ozet": "Hacıkara ve Kurtuluş mahallelerindeki kentsel dönüşüm alanının imar planı imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:df6cecd9f587",
+   "ozet": "Kurtuluş Mahallesi'ndeki 230 ada 2 numaralı parselde trafo alanı ayrılması konusu imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:acabb57f9dce",
+   "ozet": "Başağaç Mahallesi'ndeki 848 ada 1 numaralı parselin imar planı değişikliğine vatandaşların yaptığı itirazlar kabul edildi; parsel eski imar planı haline dönecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:f74c0603c669",
+   "ozet": "Hacıkara Mahallesi'nde 1620 ve 645 adalar arasındaki imar planı değişikliği imar komisyonuna gönderildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:bab03a9065ba",
+   "ozet": "Dibecik Mahallesi'ndeki 130 adada belediyeye ait 2, 3 ve 4 numaralı arsaların satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:6f2e1fa5710d",
+   "ozet": "Beytepe Mahallesi'ndeki 1437 ada 7 numaralı parselde bulunan belediyeye ait ahşap evin 29 yıllık kullanım hakkı, hak sahibi kullanmadığı için iptal edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:c338accb4ab1",
+   "ozet": "Macun Mahallesi'ndeki 152 ada 2 numaralı belediye arsasının satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:2822e6394c14",
+   "ozet": "Başağaç Mahallesi'nde 773 ada 1 numaralı parselin batısındaki parka tek katlı, sökülüp takılabilir bir büfe yapılıp 10 yıla kadar kiraya verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:0bcbcdebf847",
+   "ozet": "Tarımı desteklemek için Ankara Üniversitesi'nin Harmancık Mahallesi 101 adadaki parselleri ile başka tarım arazilerinin kiralanması veya satın alınması konusunda Belediye Başkanı'na yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:ae0a5357fd68",
+   "ozet": "Hacıkara Mahallesi'ndeki 155009 ada 3 numaralı parselde belediyeye ait dükkan, iş yeri ve düğün salonunun satılması oy çokluğuyla, takas edilmesi veya kiralanması oy birliğiyle kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:62cbf3745199",
+   "ozet": "İncepelit Mahallesi'ndeki 658 numaralı 1030,00 m2'lik belediye arsasının satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:ecd44f9461a3",
+   "ozet": "Uruş Mahallesi'ndeki 107 ada 1 ve 2 ile 109 ada 1, 2 ve 3 numaralı belediye arsalarının satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:95b85e7e5a02",
+   "ozet": "Hacıkara Mahallesi'nde 1683 ve 1687 adalar arasındaki yeşil alana tek katlı, sökülüp takılabilir bir büfe yapılıp 10 yıla kadar kiraya verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:2b6fe6524dd3",
+   "ozet": "Kurtuluş Mahallesi'ndeki 230 ada 2 numaralı parselde belediyeye ait 8 numaralı bölüm, göçmenlere sağlık hizmeti verilmesi için 10 yıl süreyle İlçe Sağlık Müdürlüğü'nün kullanımına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:79e487609e4e",
+   "ozet": "Kurtuluş Mahallesi'ndeki 210 ada 72 numaralı parselde bulunan Belediye İş Hanı'nın bodrum, zemin ve üst katındaki bağımsız bölümlerin satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:4d90928b8201",
+   "ozet": "Hacıkara Mahallesi'ndeki 61 ada 1 numaralı parselde bulunan parkın 40 m2'lik kısmı, trafo kurulması için 25 yıl süreyle TEDAŞ'ın kullanımına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:da1e50615e87",
+   "ozet": "Kapullu Mahallesi'ndeki 4472 numaralı 1130,00 m2'lik parselde bulunan belediyeye ait iki katlı ahşap ev, samanlık ve bahçenin satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:1f280ce1fa54",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 486 ada 2 numaralı 90,00 m2'lik arsanın satılması için belediyenin yürütme kuruluna yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:10a288317a21",
+   "ozet": "Kayabükü Mahallesi'ndeki 118 ada 39 numaralı 803,46 m2'lik belediye arsasının satılması için belediyenin yürütme kuruluna yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:5e6360cba3e5",
+   "ozet": "Hacıkara Mahallesi'ndeki Hafız Kız Kuran Kursu inşaatının kalan kısmı belediyenin imkanlarıyla tamamlanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:4f42e4791b88",
+   "ozet": "Beytepe Mahallesi'ndeki 357 ada 107 numaralı parselde bulunan belediyeye ait 53 numaralı bölümün Beypazarı Kent Konseyi'ne verilmesi kararı iptal edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:5c0bb90e733b",
+   "ozet": "Aşağıgüney Mahallesi'ne itfaiye ve büyük araçların ulaşabilmesi için, Yukarıgüney Mahallesi'ndeki 101 ada 140 numaralı belediye tarlasından mahalle yolu geçirilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:cf97e4e30f07",
+   "ozet": "Başağaç Mahallesi'ndeki 1908 ada 1 numaralı parselde belediyeye ait 2.505,00 m2'lik payın diğer hissedarlara satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:bb29ba600432",
+   "ozet": "Ayvaşık Mahallesi Boztepe mevkiindeki 155017 ada 1 numaralı 1670 m2'lik arsada belediyeye ait 270,00 m2'lik payın satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:6935009dc890",
+   "ozet": "Mahmutlar Mahallesi'ndeki 2349 numaralı belediye parselinde bulunan bahçenin satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:621d92d44a22",
+   "ozet": "Kozalan Mahallesi'nin köy yerleşim alanına ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:b045d9a1a761",
+   "ozet": "Beytepe Mahallesi'ndeki 1437 ada 10 numaralı parselde bulunan ahşap evde belediyeye ait 61,00 m2'lik payın diğer hissedarlara satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:cb335d38e289",
+   "ozet": "Hacıkara Mahallesi'ndeki 1680 ada 4 numaralı parselde belediyeye ait 1, 2, 3, 5, 9, 13 ve 14 numaralı bölümlerin satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:f61256f7b954",
+   "ozet": "Ayvaşık Mahallesi'ndeki 783 ada 2 numaralı 4503,00 m2'lik arsada belediyeye ait 797,00 m2'lik pay, eğitim tesisi yapılması için Milli Eğitim Bakanlığı'nın kullanımına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:4fbead1d3615",
+   "ozet": "Hacıkara Mahallesi'ndeki 1700 ada 5 numaralı parsele yurt yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:5959ae439711",
+   "ozet": "Ayvaşık Mahallesi'ndeki 1289 ada 15 numaralı 605,00 m2'lik arsada belediyeye ait 4,00 m2'lik payın diğer hissedarlara satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:697ad9cd7276",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 477 ada 53 numaralı parselde bulunan belediyeye ait avlulu ahşap ev, ilçenin tarihini ve kültürünü tanıtan bir müze olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:98a5695174b1",
+   "ozet": "Gazipaşa Mahallesi'ndeki 155101 ada 2 numaralı parselin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:b0fd7c1a75e0",
+   "ozet": "Beytepe Mahallesi'ndeki 357 ada 98 numaralı parsele ilişkin imar komisyonu raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:d97c164b9e3f",
+   "ozet": "Başağaç Mahallesi'nde konut alanı olan 1910 ada 3 numaralı 4.030,00 m2'lik belediye arsasının satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:d4778fc29d53",
+   "ozet": "Gazipaşa Mahallesi'ndeki 155101 ada 2 numaralı parsel için istenen imar planı değişikliği imar komisyonuna gönderildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:fddee1841bfb",
+   "ozet": "Ayvaşık Mahallesi'ndeki TOKİ konutlarında, 1589 ada 11 numaralı parselde belediyeye ait 10 ve 11 numaralı dairelerin satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:5d4a06e9c51e",
+   "ozet": "Rüstempaşa Mahallesi'ndeki Kent Tarihi Müzesi, 25 yıl süreyle Ankara Büyükşehir Belediyesi'nin kullanımına verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:f886e947725d",
+   "ozet": "Hacıkara Mahallesi'ndeki 885 ada 3 numaralı parselde belediyeye ait 2, 4, 6, 7, 18 ve 23 numaralı bölümlerin satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:5dd002ba9733",
+   "ozet": "Beytepe Mahallesi'nde 4 katlı konut alanı olan 357 ada 95, 98 ve 106 numaralı parsellerin imar planı değişikliği imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:5bab5ee65aaf",
+   "ozet": "Kırbaşı Mahallesi'ndeki 403 numaralı parselin güneş enerjisi santrali imar planına ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:62afd1ac590e",
+   "ozet": "Kurtuluş Mahallesi'nde 1708 ada 3 numaralı parseldeki belediye dükkan ve dairelerinin elektriği için, parselin kuzeyindeki yeşil alandan 5x8 ölçülerinde trafo yeri ayrıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:94117c370429",
+   "ozet": "Başağaç Mahallesi'ndeki 1912 ada 2 ve 1943 ada 1 numaralı parsellerde belediyeye ait payların diğer hissedarlara satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:5ae14c88e496",
+   "ozet": "Kırbaşı Mahallesi'ndeki 403 numaralı parselde güneş enerjisi santrali için imar planı yapılması konusu imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:d15de3de3e15",
+   "ozet": "Kozalan Mahallesi'ndeki 107 ada 10 numaralı 600,71 m2'lik ve 107 ada 11 numaralı 600,76 m2'lik belediye arsalarının satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:fe96efc43c13",
+   "ozet": "Hacıkara Mahallesi'nde 1619 adadaki parktan trafo alanı ayrılmasına ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:72481b9ce73b",
+   "ozet": "Kurtuluş Mahallesi'nde 609 adanın güneyinde trafo yeri ayrılmasına ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:dabc2a154156",
+   "ozet": "Hacıkara Mahallesi'nde 1685 ada 1 ile 1688 ada 1 numaralı parseller arasındaki parktan içme suyu, atık su ve yağmur suyu hattı geçirmesi için ASKİ'ye kullanım hakkı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:7502fd7cf1e4",
+   "ozet": "Kurtuluş Mahallesi ikinci bölge kentsel dönüşüm alanı için imar planı yapılması konusu imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:de328bd1f20f",
+   "ozet": "Karaşar Mahallesi'ndeki 245 ada 3 numaralı parselde bulunan binanın 10, 11 ve 12 numaralı belediyeye ait bölümlerinin satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:44c5a1b0e5ac",
+   "ozet": "Kozalan Mahallesi'nin köy yerleşim alanı konusu imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:c1685a34a726",
+   "ozet": "Türkiye Gençlik Vakfı'na (TÜGVA) verilen yerin parsel numarası düzeltildi; doğrusu Beytepe Mahallesi 357 ada 107 numaralı parseldeki iş merkezinin 56 ve 60 numaralı bölümleri (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:91c22a7beca8",
+   "ozet": "Kurtuluş Mahallesi'ndeki 151 ada 32 numaralı parselde inşaatı süren belediye binasının bir kısmı, kütüphane olarak kullanılması için Kültür ve Turizm Bakanlığı'na verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:88b127c87cf6",
+   "ozet": "Yeşilağaç Mahallesi Gürağaç mevkiindeki 138 ada 54 numaralı 31.840 m2'lik belediye tarlasının satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:81ae265b5e99",
+   "ozet": "Rüstempaşa Mahallesi'ndeki 330 ada 7 numaralı parselde bulunan Halkevi Çay Bahçesi'nin adı Milletevi Çay Bahçesi olarak değiştirildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:b2423c2ebc27",
+   "ozet": "Beytepe Mahallesi'ndeki Dr. İsmet Bilgiç İş Merkezi'nde belediyeye ait dükkan, büro ve kafeteryadan oluşan toplam 24 bağımsız bölümün satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:5ef6a571f89e",
+   "ozet": "Kırşeyhler Mahallesi'ndeki 62 numaralı 48.680,00 m2'lik belediye tarlasının satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:120fce5da981",
+   "ozet": "Hacıkara Mahallesi'ndeki 974 ada 4 numaralı parselde bulunan belediyeye ait bahçeli ev yıkılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:739eef6a71cc",
+   "ozet": "Kurtuluş Mahallesi'ndeki 208 ada 17 numaralı parselde belediyeye ait binanın zemin ve birinci katındaki bağımsız bölümlerin satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:7cbef05fe13a",
+   "ozet": "Rüstempaşa Mahallesi'ndeki 326 ada 1 ve 5 numaralı parsellere ilişkin imar komisyonu raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:c16eb6d4dd6c",
+   "ozet": "Beytepe Mahallesi'ndeki 1437 ada 8 ile Ayvaşık Mahallesi'ndeki 1625 ada 1 numaralı parsellerin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:e35aa18faba5",
+   "ozet": "Ayvaşık Mahallesi'ndeki belediye arsalarında TOKİ ile Şehri Osmangazi adlı ortak konut projesi yapılması için protokol yetkisi oy birliğiyle, arsaların satış yetkisi oy çokluğuyla verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:ee160c501f3e",
+   "ozet": "Rüstempaşa Mahallesi'ndeki 326 ada 1 ve 5 numaralı parseller için istenen imar planı değişikliği imar komisyonuna gönderildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:b74f4051a429",
+   "ozet": "Beytepe Mahallesi'ndeki 1437 ada 8 ile Ayvaşık Mahallesi'ndeki 1625 ada 1 numaralı parsellerin imar planı değişikliği imar komisyonuna gönderildi; değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:9432425422b2",
+   "ozet": "Beytepe Mahallesi'ndeki 354 ada 19 numaralı parselde bulunan, kamulaştırması tamamlanmış 105 m2'lik avlulu ahşap ev yıkılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:c891a47bcbc0",
+   "ozet": "Ayvaşık Mahallesi'nde konut alanı olan 155073, 155074 ve 155075 adalardaki belediye arsalarında TOKİ ile dar gelirliler için toplu konut yapılması amacıyla Belediye Başkanı'na yetki verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:90f120aa6a7b",
+   "ozet": "Hacıkara Mahallesi'ndeki 1688 ada 4 numaralı 7075,00 m2'lik arsada belediyeye ait 2735,00 m2'lik pay, eğitim tesisi yapılması için Milli Eğitim Bakanlığı'nın kullanımına verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:af0b3f6fc061",
+   "ozet": "Hırkatepe Mahallesi'nin adının Kırkatepe olarak değiştirilmesine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:c6eb366b48e6",
+   "ozet": "Ayvaşık Mahallesi'ndeki Oğuzkent bölgesinin ayrı bir mahalle olmasına ve Hacıkara Mahallesi'nin bölünmesine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:4600419553c3",
+   "ozet": "Hacıkara Mahallesi Şehit Uzman Çavuş Mustafa Bozkurt Caddesi'ndeki yeşil alanda bulunan amfi tiyatro inşaatı, tehlike oluşturduğu için yıkılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:bc5491d2e9a7",
+   "ozet": "Ayvaşık Mahallesi'ndeki 155113 ada 1 numaralı parselde yapı mesafesinin değiştirilmesine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:312239dbe3e6",
+   "ozet": "Kurtuluş Mahallesi'ndeki 1708 ada 3 ve 4 numaralı parsellerin imar planı değişikliğine ilişkin komisyon raporu kabul edildi; içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "ankara-beypazari:90d862d2ec0a",
+   "ozet": "Tahir Mahallesi'ndeki 1275 numaralı 2.436,00 m2'lik belediye arsasının satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "ankara-beypazari:329afdd1447b",
+   "ozet": "Kabaca Mahallesi'ndeki 101 ada 5 numaralı 863,95 m2'lik ve 101 ada 6 numaralı 831,54 m2'lik belediye arsalarının satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
