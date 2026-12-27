@@ -402,6 +402,43 @@ def test_kisi_adlari_kararda_hazir_bulunanlar_haric():
     assert denetim.kisi_adlari(metin) == ["Mustafa Demir"]
 
 
+def test_kisi_adlari_ankara_izmir_imzalari_haric():
+    """Kararın altındaki imzalar kararın konusu değildir; önergeyi veren ve yetki verilen kişi konusudur."""
+    abb = ("Meclis Üyesi Ayşe ÖRNEK tarafından verilen önerge üzerine Çevre Komisyonu Raporu oylanarak oybirliği ile "
+           "kabul edildi. Ali DENEME Meclis 1. Başkan V. Veli MİSAL Divan Katibi Can TASLAK Divan Katibi "
+           "T.C. ANKARA BÜYÜKŞEHİR BELEDİYE MECLİSİ Raporumuz Büyükşehir Belediye Meclisinin onayına arz olunur. "
+           "Naz BİRİNCİ Komisyon Başkanı Ece İKİNCİ Başkan Vekili Efe ÜÇÜNCÜ Üye Su DÖRDÜNCÜ Üye")
+    assert denetim.kisi_adlari(abb) == ["Ayşe Örnek"]
+    kazan = ("raporu komisyondan geldiği şekliyle oylanarak oy birliği ile kabul edildi. "
+             "Ali DENEME Veli MİSAL Can TASLAK Meclis Başkanı Kâtip Üye Kâtip Üye")
+    assert denetim.kisi_adlari(kazan) == []
+    etimesgut = ("Meclis Üyesi Sayın Ayşe ÖRNEK ve arkadaşlarının önergesi okundu. Meclis Başkanı Sayın Ali DENEME’ in "
+                 "sözlü önergesi gereği konunun komisyona havalesine oybirliği ile karar verildi.")
+    assert denetim.kisi_adlari(etimesgut) == ["Ayşe Örnek"]
+    elmadag = ("KARAR KONUSU : yetki verilmesi. MEC.BAŞK. : Ali DENEME ÜYE.....: Veli MİSAL ÜYE.....: Can TASLAK "
+               "Belediye Meclisi 5393 sayılı kanunun 20. maddesi gereğince toplandı. GÜNDEM : 16 K A R A R "
+               "Belediye Başkanı Ayşe ÖRNEK’e yetki verilmesine karar verildi.")
+    assert denetim.kisi_adlari(elmadag) == ["Ayşe Örnek"]
+    # virgülle sayılan seçilmiş üyeler imza sanılmaz
+    secim = "Komisyon üyeliklerine Meclis üyesi Ali DENEME, Veli MİSAL, Can TASLAK'ın seçilmelerine karar verildi."
+    assert denetim.kisi_adlari(secim) == ["Ali Deneme", "Veli Misal", "Can Taslak"]
+
+
+def test_kisi_adlari_oy_listesi_ve_soz_alanlar_haric():
+    oylar = ("Oylama sonucunda 7 RED (Üyeler Ali BİRLİK, Veli İKİZ, Can ÜÇER, Ece DÖRTLER, Efe BEŞİR, Su ALTAN, "
+             "Naz YEDİEL, Cem SEKİZOĞLU, Ada DOKUZLU, Ege ONAR) oyla Ayşe ÖRNEK'in önergesinin reddine karar verildi.")
+    assert denetim.kisi_adlari(oylar) == ["Ayşe Örnek"]
+    soz = "A Partisi Grubu adına Ali DENEME, B Partisi Grubu adına Veli MİSAL söz aldı. Kabulüne karar verildi."
+    assert denetim.kisi_adlari(soz) == []
+
+
+def test_cumleler_sira_sayisindan_bolunmez():
+    ozet = "Pursaklar 2. Etap 3. Bölge'de plan değişikliği kabul edildi. Yeşil alan 1.200 m² arttı."
+    assert denetim.cumleler(ozet) == ["Pursaklar 2. Etap 3. Bölge'de plan değişikliği kabul edildi.",
+                                      "Yeşil alan 1.200 m² arttı."]
+    assert denetim.kisalt(ozet) == ozet
+
+
 def test_eksik_kisi_adlari():
     tam = ("Çevre, Sağlık ve Ulaşım Komisyonu'na İbrahim Nazmi İş, Mustafa Gedikoğlu ve Erdal Yasin Tüysüz seçildi; "
            "Hasan Özdemir'in görevden uzaklaştırılması uzatıldı.")

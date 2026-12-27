@@ -40,6 +40,9 @@ on:
         type: boolean
         description: "Seçili 200 kararı Opus ve Sonnet ile yazıp karşılaştır; sonuç yalnız paket olur, siteye gitmez"
         default: false
+      liste:
+        description: "Denemede yazılacak kararların listesi"
+        default: "araclar/deneme/kararlar-200.json"
 concurrency:
   group: api-ozet
   cancel-in-progress: false
@@ -62,7 +65,8 @@ jobs:
       - run: pip install -e ".[api]"
       - env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python -u araclar/api_karsilastir.py --cikti sonuc.json
+          LISTE: ${{ inputs.liste }}
+        run: python -u araclar/api_karsilastir.py --liste "$LISTE" --cikti sonuc.json
       - uses: actions/upload-artifact@v4
         with:
           name: api-deneme

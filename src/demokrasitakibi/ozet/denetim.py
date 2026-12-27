@@ -45,10 +45,21 @@ HUKUK_DILI = ["mezkur", "müdürlüğünce", "tadilen", "istinaden", "binaen", "
               "müdürlüğüne", "müdürlüğe", "encümen", "havale", "tadilat", "meri"]
 
 
+# Sonunda "2." gibi sıra sayısı kalan parça. "... No:14." ve "... 1.200." cümle sonudur.
+_SIRA_SAYISI = re.compile(r"(?:^|[\s(\"“])\d{1,3}\.$")
+
+
 def cumleler(s: str) -> list[str]:
     # "2.400", "m²'lik", "Dr." gibi noktalar cümle sonu sayılmaz
     parca = re.split(r"(?<=[.!?])\s+(?=[A-ZÇĞİÖŞÜ0-9\"“])", s.strip())
-    return [p for p in parca if p.strip()]
+    sonuc: list[str] = []
+    for p in parca:
+        # "2. Etap 3. Bölge", "50. Yıl" gibi sıra sayılarından sonra cümle bitmez
+        if sonuc and _SIRA_SAYISI.search(sonuc[-1]):
+            sonuc[-1] += " " + p
+        else:
+            sonuc.append(p)
+    return [p for p in sonuc if p.strip()]
 
 
 def _rakam(s: str) -> str:
@@ -216,6 +227,8 @@ _SOYAD_DEGIL = {
     "GİDER", "GELİR", "TABLO", "TABLOSU", "LİSTE", "LİSTESİ", "GÖRÜLDÜ", "AYEDAŞ", "İSKİ", "İGDAŞ", "TEİAŞ",
     "TCDD", "PTT", "AFAD", "SİTESİ", "VE", "İLE", "DE", "DA", "ADI", "AÇIKLAMA", "SIRA", "KODU", "TEKMER",
     "OYBİRLİĞİYLE", "OYÇOKLUĞUYLA", "AŞ", "AK", "CHP", "MHP", "İYİ", "PARTİ", "TEDAŞ", "DEM", "HDP", "KARARLAŞTIRILMIŞTIR", "GİSBİR", "TUGS", "RAPORU",
+    "KDGPA", "KDGA", "ÖPA", "İZBAN", "ESHOT", "İZSU", "ASKİ", "EGO", "MADDE", "GELİRİ", "MEMURU", "YÖNETMELİĞİN",
+    "ONAY", "OKUL",
 }
 # Adın yerinde durabilecek ama ad olmayan sözcükler
 _AD_DEGIL = {
@@ -233,6 +246,37 @@ _MAKAM_EKI = re.compile(r"(?:l[iıuü][kğ](?:[iıuü]ne|[eı]|lerine|larına)|l
 _KOMISYON_LISTESI = re.compile(r"(?s)KOM[İI]SYONU(?:\s+RAPORU)?\s*:\s*(?=[^:]{0,600}\((?:Kom|Üye|Rpr|İzinli))[^:]{0,600}?(?=K\s?A\s?R\s?A\s?R\s*:)")
 # Rapor imzasındaki "(Üye)", "(Kom.Bşk.)" gibi görev notlu adlar
 _GOREV_NOTU = re.compile(r"[^,()]{0,40}\((?:Kom\.?\s?Bşk|Üye|Rpr|Raportör|Başkan|İzinli|[^()]{0,30}Müdür)[^)]*\)")
+
+
+# İmza bloğu: karar ya da rapor cümlesi bittikten sonra virgülsüz, görev adlarıyla karışık ad dizisi
+# ("... kabul edildi. Ertan IŞIK Meclis 1. Başkan V. Ece YILMAZ Divan Kâtibi", "Lokman ERTÜRK ... Kâtip Üye")
+_IMZA_ADI = rf"(?:(?:[{_BUYUK}][{_KUCUK}]*\.?\s*){{1,3}}[{_BUYUK}]{{2,}}(?:[ -][{_BUYUK}]{{2,}})?)"
+_IMZA_GOREVI = (r"(?:(?:Meclis|Belediye|Komisyon|Divan)?\s*(?:\(?[\dI]+\)?\s?\.?\s*)?"
+                r"(?:Başkan(?:ı|\s*V(?:\.|ekili))?|(?:Y\.\s?)?[Kk][âa]ti(?:p(?:\s+Üye)?|bi)|Üye)(?![\w’']))")
+_IMZA_BLOGU = re.compile(
+    rf"(?:(?<=[.”\"])|(?<=edildi)|(?<=verildi)|(?<=olunur)|(?<=ederiz))\s*"
+    rf"(?=(?:{_IMZA_GOREVI}\s*)*{_IMZA_ADI}\s+(?:{_IMZA_ADI}|{_IMZA_GOREVI}))"
+    rf"(?:(?:{_IMZA_GOREVI}|{_IMZA_ADI})(?:\s+|$)){{3,}}")
+# Elmadağ biçimi: baştaki yoklama listesi "MEC.BAŞK. : Ad SOYAD ÜYE...: Ad SOYAD ..."
+_YOKLAMA = re.compile(r"(?s)MEC\.\s*BAŞK.{0,2500}?(?=Belediye\s+Meclisi\s+5393|GÜNDEM\s*:|K\s?A\s?R\s?A\s?R\b(?!\s+(?:NO|TARİH)))")
+# Kararın konusu olmayan adlar: havaleyi öneren oturum başkanı, komisyon toplantısına katılanlar, söz alanlar
+_USUL_ADLARI = [
+    re.compile(r"Meclis\s+(?:\d\s?\.?\s*)?Başkan(?:ı|\s*V(?:\.|ekili))\s+(?:Sayın\s+)?[^,;:]{3,50}?['’]\s?[ıiuü]n\s+(?:sözlü|şifahi)\s+öner[ig]"),
+    re.compile(r"Belediye\s+Başkanı\s+[^,;:]{3,50}?['’]\s?[ıiuü]n\s+başkanlığı\s+altında"),
+    re.compile(r"Toplantıya\s[^.;:]{3,300}?\skatılma(?:dı|dılar|mıştır)"),
+    # Ankara Büyükşehir komisyon raporunun altındaki imzalar
+    re.compile(r"(?s)(?<=onayına arz olunur\.)(?:(?!T\.C\.).){10,900}?(?=T\.C\.|$)"),
+    re.compile(r"(?s)Toplantı(?:da|ya)\s(?:(?!Toplantı).){0,300}?hazır\s+bulundu(?:lar)?"),
+    re.compile(r"(?s)Komisyonu\s+Başkanı\s(?:(?!Toplantı).){0,700}?birlikte\s+toplandı"),
+    re.compile(r"(?s)Grubu\s+adına\s.{0,500}?söz\s+al(?:dı|dılar|mıştır)"),
+]
+# Oy listesi: "34 RED (Belediye Meclis Üyeleri ...)", "oy birliği ile (Başkan ..., üyeler: ...) kabul edildi"
+_OY_LISTESI = re.compile(r"(?:RED|KABUL|ÇEKİMSER|[Rr]et|[Kk]abul|[Çç]ekimser|birliği\s+ile|çokluğu\s+ile)\s*\(([^()]{120,})\)")
+
+
+def _oy_listesini_at(m: re.Match) -> str:
+    # az sayıda ad varsa bu bir görevlendirme olabilir, kalsın
+    return " " if len(re.findall(rf"[{_KUCUK}]\s+[{_BUYUK}]{{2,}}", m.group(1))) >= 6 else m.group(0)
 
 
 def _kisi_bolumu(metin: str) -> str:
@@ -264,6 +308,11 @@ def _kisi_bolumu(metin: str) -> str:
     if son is not None:
         m = m[:son.end()]
     m = _KOMISYON_LISTESI.sub(" ", m)
+    m = _YOKLAMA.sub(" ", m)
+    m = _IMZA_BLOGU.sub(" ", m)
+    m = _OY_LISTESI.sub(_oy_listesini_at, m)
+    for kalip in _USUL_ADLARI:
+        m = kalip.sub(" ", m)
     # "Bu konuda Yazı İşleri Müdür Vk. Ad SOYAD'ın hazırladığı rapor okundu": raporu yazan memur kararın konusu değil
     m = re.sub(r"(?is)\bbu\s+konuda[^:]{0,160}?hazırladığı\s+rapor\s+okundu\.?", " ", m)
     m = re.sub(r"\b(Dr|Av|Sn|Prof|Doç|Müh)\.(?=\S)", r"\1. ", m)  # "Dr.Şadi" → "Dr. Şadi"
@@ -292,7 +341,7 @@ def kisi_adlari(metin: str) -> list[str]:
     for s in re.finditer(rf"(?<![{_KUCUK}{_BUYUK}])([{_BUYUK}]{{2,}}(?:[ -][{_BUYUK}]{{3,}})?)(?![{_KUCUK}{_BUYUK}])", m):
         soyad = s.group(1)
         parca = re.split(r"[ -]", soyad)
-        if (any(p in _SOYAD_DEGIL for p in parca) or not re.search(r"[AEIİOÖUÜ]", parca[0])
+        if (any(p in _SOYAD_DEGIL for p in parca) or m[s.end():s.end() + 1].isdigit() or not re.search(r"[AEIİOÖUÜ]", parca[0])
                 or re.fullmatch(r"[IVX]+", parca[0])):  # "YAYLA II" gibi Roma rakamları
             continue
         onceki = m[max(0, s.start() - 60):s.start()]
