@@ -98,6 +98,15 @@ def test_sisli_encumen_kategorisi_de_okunur():
                         "https://www.sisli.bel.tr/Content/council-resolution/file-2.pdf"]
 
 
+def test_sisli_olaganustu_toplanti_satirlari_ayrilir():
+    metin = ("09.12.2026 117 Kreş ücretlerinde kademeli tarife hk.\n14.12.2026 Olağanüstü Meclis\nSıfatlı Encümen 118 "
+             "Turizm Müdürlüğü kurulması hk.\n14.12.2026 Olağanüstü Meclis Sıfatlı Encümen 119 Kadın Müdürlüğü hk.")
+    k = Karar(belediye="istanbul-sisli", kaynak_id="u", kaynak_url="u")
+    parcalar = SisliAdaptor("istanbul-sisli").bol(k, metin)
+    assert [(p.karar_no, p.tarih) for p in parcalar] == [(117, "2026-12-09"), (118, "2026-12-14"), (119, "2026-12-14")]
+    assert parcalar[1].metin == "Turizm Müdürlüğü kurulması hk."
+
+
 def test_bozuk_karar_kaynagin_kalanini_durdurmaz(tmp_path):
     class A(Adaptor):
         def kararlari_listele(self):

@@ -40,6 +40,8 @@ _OCR_RAKAM = str.maketrans({"l": "1", "I": "1", "|": "1", "O": "0", "o": "0"})
 BASLIK_KARAR_NO = r"Karar\s+No\s*[:.]?\s*(?P<yil>\d{4})\s*/\s*(?P<no>\d{1,4})\b"
 # Özet tabloları: "06.03.2025 21 Refahiye ..." ya da "06.11.2026 2026/61 ..."
 SATIR_OZET = (r"(?m)(?:^|(?<=\s))(?P<tarih>\d{1,2}[./]\d{1,2}[./]\d{4})\s+"
+              # Şişli olağanüstü toplantıda tarihle numara arasına toplantının adını yazıyor
+              r"(?:Olağanüstü\s+Meclis(?:\s+Sıfatlı\s+Encümen)?\s+)?"
               r"(?:\d{4}\s*[/l|]\s*)?(?P<no>[\dlI|]{1,4})\s+(?=\S)(?!\d{1,2}[./]\d{1,2}[./]\d{4})")
 
 
