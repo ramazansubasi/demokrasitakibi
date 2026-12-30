@@ -18,7 +18,7 @@ on:
       model:
         type: choice
         options: [claude-opus-5-6, claude-sonnet-5-6, claude-opus-5-5, claude-sonnet-5-5, claude-haiku-5-5]
-        default: claude-opus-5-5
+        default: claude-opus-5-6
       kapsam:
         type: choice
         description: "mahalle: yalnız mahalleye bağlı kararlar; genel: yalnız ilçe geneli ve ilçesiz İBB"
@@ -36,6 +36,9 @@ on:
       devam:
         description: "Önceki çalıştırmanın toplu istek kimlikleri (msgbatch_…), boşlukla; sonuçlarını toplar"
         default: ""
+      butce:
+        description: "Tahmini ücret bu kadar doları aşarsa istek gönderme (0: sınır yok)"
+        default: "0"
       deneme:
         type: boolean
         description: "Seçili 200 kararı Opus ve Sonnet ile yazıp karşılaştır; sonuç yalnız paket olur, siteye gitmez"
@@ -102,12 +105,14 @@ jobs:
           TAHMIN: ${{ inputs.tahmin }}
           DEVAM: ${{ inputs.devam }}
           KAPSAM: ${{ inputs.kapsam }}
+          BUTCE: ${{ inputs.butce }}
         run: |
           set -o pipefail
-          arg=(--model "$MODEL" --sure 320 --kapsam "$KAPSAM")
+          arg=(--model "$MODEL" --sure 270 --kapsam "$KAPSAM")
           if [ -n "$ILCELER" ]; then arg+=($ILCELER); else arg+=(--sirayla "$ADET"); fi
           [ "$SINIR" != "0" ] && arg+=(--sinir "$SINIR")
           [ "$TAHMIN" = "true" ] && arg+=(--tahmin)
+          [ "$BUTCE" != "0" ] && arg+=(--butce "$BUTCE")
           for b in $DEVAM; do arg+=(--devam "$b"); done
           python -m demokrasitakibi api-ozet "${arg[@]}" 2>&1 | tee cikti.txt
           { echo '```'; grep -v '^INFO' cikti.txt | grep -v '^|' ; echo '```'; grep '^|' cikti.txt || true; } >> "$GITHUB_STEP_SUMMARY"

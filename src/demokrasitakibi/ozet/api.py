@@ -43,7 +43,7 @@ from .motor import EN_AZ_METIN, HalkOzetiMotoru, OzetSonucu
 
 log = logging.getLogger(__name__)
 
-VARSAYILAN_MODEL = "claude-opus-5-5"
+VARSAYILAN_MODEL = "claude-opus-5-6"
 IBB = "istanbul-ibb"
 
 # Standart fiyatlar ($ / milyon token: girdi, çıktı). Toplu istek bunun yarısı.
@@ -349,6 +349,14 @@ def tahmin(depo: Depo, kodlar: list[tuple[str, int]], atla: set[str], kapsam: st
     return satirlar
 
 
+def is_tahmini(depo: Depo, kimlikler: list[str], model: str) -> float:
+    """Seçilen kararların tahmini ücreti ($): bütçe sınırı istek gönderilmeden bununla denetlenir."""
+    girdi = sum(len(kullanici_istemi(k)) for i in kimlikler if (k := depo.getir(i)) is not None) / KARAKTER_TOKEN
+    n = len(kimlikler)
+    u = Kullanim(girdi=int(girdi), onbellek_okuma=int(len(sistem_istemi()) / KARAKTER_TOKEN * n), cikti=400 * n)
+    return u.dolar(model) * 1.05
+
+
 # -- toplu çalıştırma ----------------------------------------------------------
 class TopluOzetleyici:
     def __init__(self, istemci, model: str = VARSAYILAN_MODEL, efor: str = "low", bekleme: float = 60,
@@ -359,6 +367,7 @@ class TopluOzetleyici:
         self.bekleme = bekleme
         self.bitis = bitis
         self.kullanim = Kullanim()
+        self.isitma = Kullanim()
         self.toplu_kimlikler: list[str] = []
 
     def _gonder(self, istekler: list[dict]) -> list[str]:
@@ -380,7 +389,6 @@ class TopluOzetleyici:
         """Ortak sistem istemini önbelleğe yazar: toplu istekler aynı anda başlayınca her biri ayrı yazıp
         2 kat ücret ödemesin. Gerçek isteğin aynısı tek başına gönderilir, yanıtı kullanılmaz."""
         m = self.c.messages.create(**istek(k, self.model, self.efor)["params"])
-        self.isitma = Kullanim()
         self.isitma.ekle(m.usage)
 
     def _bekle(self, kimlikler: list[str]) -> None:

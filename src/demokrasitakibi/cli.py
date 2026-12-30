@@ -74,11 +74,13 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--sirayla", type=int, metavar="N",
                     help="özet dosyası olmayan ilçelerden en az bekleyeni olan N tanesi (0: hepsi)")
     ap.add_argument("--sinir", type=int, help="ilçe başına en fazla bu kadar karar (deneme için)")
-    ap.add_argument("--model", default=None, help="varsayılan claude-opus-5-5; ortam: DT_API_MODEL")
+    ap.add_argument("--model", default=None, help="varsayılan claude-opus-5-6; ortam: DT_API_MODEL")
     ap.add_argument("--efor", default="low", choices=["low", "medium", "high"], help="düşünme eforu")
     ap.add_argument("--kapsam", default="hepsi", choices=["hepsi", "mahalle", "genel"],
                     help="mahalle: yalnız mahalleye bağlı kararlar; genel: yalnız ilçe geneli ve ilçesiz İBB")
     ap.add_argument("--tahmin", action="store_true", help="API'ye gitmeden maliyet tahmini yazdır")
+    ap.add_argument("--butce", type=float, metavar="DOLAR",
+                    help="tahmini ücret bunu aşarsa hiçbir istek göndermeden dur")
     ap.add_argument("--sure", type=float, metavar="DAKIKA", help="toplu isteklerin bitmesini en fazla bu kadar bekle")
     ap.add_argument("--devam", action="append", metavar="MSGBATCH",
                     help="önceki çalıştırmanın toplu isteğinin sonuçlarını topla (yeni istek göndermeden)")
@@ -316,8 +318,16 @@ def api_ozet(depo: Depo, a) -> int:
 
     model = a.model or os.environ.get("DT_API_MODEL") or api.VARSAYILAN_MODEL
     bitis = time.monotonic() + a.sure * 60 if a.sure else None
+    if a.butce and not a.devam:
+        beklenen = api.is_tahmini(depo, kimlikler, model)
+        logging.info("%d karar, tahmini ücret $%.2f (sınır $%.2f)", len(kimlikler), beklenen, a.butce)
+        if beklenen > a.butce:
+            logging.error("tahmin bütçeyi aşıyor, istek gönderilmedi")
+            return 1
     t = api.TopluOzetleyici(anthropic.Anthropic(), model, a.efor, bitis=bitis)
     try:
+        if len(kimlikler) >= 100 and not a.devam:  # küçük işlerde ısıtma ücreti kazancından büyük
+            t.isit(depo.getir(kimlikler[0]))
         sonuclar = t.calistir(depo, kimlikler, devam=a.devam)
     finally:
         print("toplu istekler:", " ".join(t.toplu_kimlikler))
@@ -338,7 +348,7 @@ def api_ozet(depo: Depo, a) -> int:
     u = t.kullanim
     print(f"halk özeti ({model}): {sayac}")
     print(f"token: girdi {u.girdi:,}, önbellek yazma {u.onbellek_yazma:,}, önbellek okuma {u.onbellek_okuma:,}, "
-          f"çıktı {u.cikti:,} → yaklaşık ${u.dolar(model):,.2f} (toplu istek fiyatı)")
+          f"çıktı {u.cikti:,} → yaklaşık ${u.dolar(model) + t.isitma.dolar(model, toplu=False):,.2f} (toplu istek fiyatı)")
     for y in yazilan:
         print("yazıldı:", y)
     return 0
