@@ -31,14 +31,14 @@ def _derle(resmi: tuple[str, ...]):
     # Kararlarda geçen başka yazımlar ("Y.Dudullu", "Nenehatun"): listede resmî adı olan ilçede aranır
     takma = {t: m for t, m in takma_adlar().items() if m in resmi}
     adlar = resmi + tuple(takma)
-    ad = "(?:" + "|".join(r"\s*-?\s*".join(re.escape(kucuk(x)) for x in m.split())
+    ad = "(?:" + "|".join(r"\s*(?:-\s*)?".join(re.escape(kucuk(x)) for x in m.split())
                           for m in sorted(adlar, key=len, reverse=True)) + ")"
     ra = re.compile(_B + "(" + ad + r")\s*[)\-–]?\s*(\([^)]{0,40}\)\s*|[-–]\s*[^-–]{1,30}?[-–]\s*)?" + _MAHW)
     rb = re.compile(_B + "((?:" + ad + r"(?:\s+" + _MAHW + r")?\s*(?:,|\s+ve|\s+ile)\s*)+" + ad + r")\s+" + _MAHW)
     rc = re.compile(_B + "(" + ad + r"(?:\s*[-–,]\s*" + ad + r"|\s+ve\s+" + ad + r")*)\s+(?:" + _TESIS + ")")
     rd = re.compile(_B + "(" + ad + r")\s+\d{1,5}\s+\d{1,4}\s+[\d.,]+\s")
     # "eski 154 yeni 1775 ada", "1 ve 2847 ada, 1 parseller 700" gibi künye sözcükleri mahalle sayılmaz
-    ad_e = "(?:" + "|".join(r"\s*-?\s*".join(re.escape(kucuk(x)) for x in m.split())
+    ad_e = "(?:" + "|".join(r"\s*(?:-\s*)?".join(re.escape(kucuk(x)) for x in m.split())
                             for m in sorted(adlar, key=len, reverse=True) if kucuk(m) not in _KUNYE_SOZCUK) + ")"
     re_ = re.compile(_B + "(" + ad_e + r")\s+\d{1,5}\s+(?:ada|parsel|pafta)" if ad_e != "(?:)" else r"(?!)")
     tek = re.compile(_B + ad + _E)
@@ -105,7 +105,7 @@ def ilce_mahalle_bul(metin: str, ilceler: dict[str, tuple[list[str], list[str]]]
     adaylar: dict[str, list[tuple[str, int]]] = {}  # mahalle anahtarı → [(ilçe, uzaklık)]
     for kod, yerler in anilan.items():
         for m in mahalle_bul(metin, ilceler[kod][1]):
-            rx = _B + r"\s*-?\s*".join(re.escape(kucuk(x)) for x in m.split()) + _E
+            rx = _B + r"\s*(?:-\s*)?".join(re.escape(kucuk(x)) for x in m.split()) + _E
             konumlar = [x.start() for x in re.finditer(rx, L)] or [0]
             uzaklik = min(abs(a - b) for a in konumlar for b in yerler)
             adaylar.setdefault(_anahtar(m) + "\0" + m, []).append((kod, uzaklik))

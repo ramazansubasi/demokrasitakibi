@@ -447,8 +447,22 @@ class TopluOzetleyici:
                 toplu = devam
                 self.toplu_kimlikler += devam
             else:
-                toplu = self._gonder([istek(kararlar[kid], self.model, self.efor, d) for kid, d in bekleyen.items()])
-            self._bekle(toplu)
+                istekler = [istek(kararlar[kid], self.model, self.efor, d) for kid, d in bekleyen.items()]
+                try:
+                    toplu = self._gonder(istekler)
+                except Exception as e:  # ör. bakiye bitti
+                    if n == 0:
+                        raise
+                    log.error("düzeltme turu gönderilemedi, ilk turun özetleri yazılıyor (%d karar düzeltilemedi): %s",
+                              len(istekler), e)
+                    break
+            try:
+                self._bekle(toplu)
+            except TimeoutError as e:
+                if n == 0:
+                    raise
+                log.error("düzeltme turu bitmedi, ilk turun özetleri yazılıyor: %s", e)
+                break
             yanitlar = self._sonuclar(toplu)
             sonraki: dict[str, list[str] | None] = {}
             for ozel, ham in yanitlar.items():

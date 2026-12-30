@@ -111,6 +111,22 @@ def test_iki_turda_da_gecemeyen_yazilmaz(tmp_path):
                              tmp_path / "o") == []
 
 
+def test_duzeltme_turu_gonderilemezse_ilk_turun_ozetleri_kalir(tmp_path):
+    """Bakiye ilk turdan sonra biterse yazılmış (ücreti ödenmiş) özetler kaybolmaz."""
+    d, ks = _depo(tmp_path)
+    istemci = SahteIstemci({ks[0].id: [_y(IYI, ["Şifa"])], ks[1].id: [_y(UYDURMA)]})
+    asil = istemci.create
+
+    def create(requests):
+        if istemci.toplular:
+            raise RuntimeError("credit balance is too low")
+        return asil(requests)
+
+    istemci.create = create
+    sonuc = api.TopluOzetleyici(istemci, bekleme=0).calistir(d, [ks[0].id, ks[1].id])
+    assert sonuc[ks[0].id][1].basarili and not sonuc[ks[1].id][1].basarili
+
+
 def test_tahmin_anahtarsiz_calisir(tmp_path):
     d, _ = _depo(tmp_path)
     satir = api.tahmin(d, [("istanbul-tuzla", 0)], set())

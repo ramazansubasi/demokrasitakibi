@@ -95,3 +95,14 @@ def test_baska_yazimlar():
 def test_komisyon_adi_mahalle_sayilmaz():
     assert mahalle_bul("Köyler ve Yeni Mahallelere Hizmet Komisyonu Raporu", ["Yeni"]) == []
     assert mahalle_bul("Cumhuriyet ve Yeni Mahallelerinde yol yapımı", ["Yeni", "Cumhuriyet"]) == ["Cumhuriyet", "Yeni"]
+
+
+def test_uzun_mahalle_listesi_hizli_taranir():
+    """İki sözcüklü adların uzun sıralaması eskiden taramayı saatlerce kilitliyordu."""
+    import time
+    adlar = [f"{a} {b}" for a in ("Ali", "Kemal", "Hasan", "Namık", "Mimar", "Emir") for b in ("Reis", "Paşa", "Kemal", "Sinan", "Sultan", "Bey")]
+    bas = time.monotonic()
+    assert mahalle_bul("sınırı olmayan mahallemiz (" + ", ".join(adlar) + ") onaylandı", adlar) == []
+    assert len(mahalle_bul(", ".join(adlar[:10]) + " mahalleleri", adlar)) == 10
+    assert mahalle_bul("Ali-Reis Mahallesi", ["Ali Reis"]) == mahalle_bul("Ali - Reis Mahallesi", ["Ali Reis"]) == ["Ali Reis"]
+    assert time.monotonic() - bas < 5
