@@ -39,6 +39,7 @@ from ..metin import kucuk
 from ..models import Karar
 from . import istem
 from .hazir import OZET_KLASORU, HazirSaglayici
+from .usul import usul_temizle
 from .motor import EN_AZ_METIN, HalkOzetiMotoru, OzetSonucu
 
 log = logging.getLogger(__name__)
@@ -108,6 +109,7 @@ EK KURALLAR (denetimden geçmek için)
 - Kararın konusunda ya da sonucunda adı geçen kişileri (seçilen üyeler, yetki verilen başkan, adına yer verilen kişi, başvuran ya da teklif veren kişi) ad ve soyadıyla yaz. Katılımcı listesindeki ve imzalardaki adları yazma.
 - Özel kişilerin sağlık durumunu, hastalığını, engelini, ev adresini (sokak ve kapı no), doğum bilgisini, anne ya da baba adını ve kimlik ya da telefon numarasını yazma. Yardım kararlarında mahalle yeter. Kadın sığınma evinin adresini yazma.
 - Sonuç meclisin son karar cümlesidir. Komisyon raporu "... şeklinde", "... tarzında" ya da "... suretiyle" değiştirilerek oylandıysa rapordakini değil, değişmiş halini yaz. Kabul edilen rapor konunun sonra görüşülmesini ya da uygun olmadığını söylüyorsa bunu yaz.
+- Toplantıyı yöneten başkanı, divan ve kâtip üyeleri, imza atanları, kabul ya da ret oyu verenleri ve yalnız raporu yazan komisyon üyelerini ad ad yazma; adları verilen listede geçse bile.
 - Halka "sen" diye hitap edebilirsin ("Mahallendeki …", "Riskli bir binada oturuyorsan …").
 
 ÖRNEKLER (Konu → beklenen yanıt)"""
@@ -282,10 +284,14 @@ def denetle(k: Karar, ham: str, model: str) -> OzetSonucu:
 
 
 def duzeltilecekler(s: OzetSonucu) -> list[str]:
-    """Yeniden yazdırmayı gerektiren sorunlar (mahalle uyarıları tek başına gerektirmez)."""
+    """Yeniden yazdırmayı gerektiren sorunlar.
+
+    Mahalle uyarıları ve "adı geçen kişiler özette yok" tek başına gerektirmez: istemdeki listeye rağmen
+    yazılmayan adlar çoğunlukla imza, kâtip ve toplantı başkanıdır; ısrar edilince özete giriyorlar."""
     if s.durum not in ("reddedildi", "uyarili"):
         return [] if s.basarili else list(s.uyarilar)
-    return [u for u in s.uyarilar if not u.startswith(("metinde bulunmayan mahalle", "ilçesi doğrulanamayan"))]
+    return [u for u in s.uyarilar if not u.startswith(("metinde bulunmayan mahalle", "ilçesi doğrulanamayan",
+                                                       "karar metninde adı geçen kişiler özette yok"))]
 
 
 def kayit(k: Karar, s: OzetSonucu) -> dict:
@@ -297,7 +303,7 @@ def kayit(k: Karar, s: OzetSonucu) -> dict:
     else:
         ilce = bel.get(k.belediye, {}).get("ilce") or ""
         mah = [{"ilce": ilce, "mahalle": m} for m in s.mahalleler]
-    return {"id": k.id, "ozet": s.ozet, "mahalleler": mah, "ozet_belirsiz": bool(s.belirsiz)}
+    return {"id": k.id, "ozet": usul_temizle(s.ozet), "mahalleler": mah, "ozet_belirsiz": bool(s.belirsiz)}
 
 
 # -- maliyet -------------------------------------------------------------------
