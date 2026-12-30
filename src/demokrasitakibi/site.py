@@ -6,10 +6,10 @@
 
     veri/index.json                          ilçeler, mahalleler, sayılar, konu dağılımları
                                              (`iller[].konular`: mahalleyle eşleşenler, `konular_tum`: ilin tamamı)
-    veri/mahalle/<ilce-slug>/<mahalle-slug>.json   o mahalleyi anan kararlar (yeniden eskiye)
-    veri/kapsam/<il-slug>/<yil>.json         ildeki bütün kararlar, yıl yıl ("Tüm ilçeler"; istanbul, ankara);
+    veri/mahalle/<ilce-slug>/<mahalle-slug>.json.gz   o mahalleyi anan kararlar (yeniden eskiye)
+    veri/kapsam/<il-slug>/<yil>.json.gz         ildeki bütün kararlar, yıl yıl ("Tüm ilçeler"; istanbul, ankara);
                                              "Tüm iller" görünümü il dosyalarını tarayıcıda birleştirir
-    veri/kapsam/<ilce-slug>/<yil>.json       ilçe belediyesinin ve ilçenin mahallelerini anan
+    veri/kapsam/<ilce-slug>/<yil>.json.gz       ilçe belediyesinin ve ilçenin mahallelerini anan
                                              büyükşehir kararları ("Tüm mahalleler"); tarihsizler <yil>=tarihsiz
     veri/karar/<parca>.json.gz               {id: karar} — resmî metniyle birlikte her karar bir kez;
                                              <parca> = karar_parcasi(id). Karara özel link (#karar/<id>)
@@ -104,7 +104,7 @@ def _hafif(r: dict) -> dict:
 def _yaz(yol: Path, veri) -> None:
     yol.parent.mkdir(parents=True, exist_ok=True)
     metin = json.dumps(veri, ensure_ascii=False, separators=(",", ":"))
-    if yol.suffix == ".gz":  # GitHub Pages sitesi en fazla 1 GB olabiliyor; resmî metinler sıkıştırılır, sayfa açar
+    if yol.suffix == ".gz":  # GitHub Pages sitesi en fazla 1 GB olabiliyor; kararlar ve listeler sıkıştırılır, sayfa açar
         yol.write_bytes(gzip.compress(metin.encode("utf-8"), 6, mtime=0))
     else:
         yol.write_text(metin, "utf-8")
@@ -270,7 +270,7 @@ def _kapsam_yaz(kdir: Path, ks: list[dict], ilce_kodlari) -> dict:
     for y in yillar:
         parca = [r for r in ks if _yil(r) == y]
         parca.sort(key=lambda r: (r["tarih"] or r.get("donem", ""), r["id"]), reverse=True)
-        _yaz(kdir / f"{y}.json", [_hafif(r) for r in parca])
+        _yaz(kdir / f"{y}.json.gz", [_hafif(r) for r in parca])
     return {"sayi": len(ks), "ozetli": sum(1 for r in ks if r["halk_ozeti"]), "yillar": yillar,
             "yillar_il": _yillar([r for r in ks if r["belediye"] not in ilce_kodlari])}
 
@@ -495,7 +495,7 @@ def disa_aktar(veritabani: str | Path, cikti: str | Path, konum_onbellegi: str |
                           "ilk": min(yillar) if yillar else None, "son": max(yillar) if yillar else None,
                           **({"gundem": gundem_mahalle[m]} if gundem_mahalle[m] else {})})
             if ks:
-                _yaz(mdir / slug(b["ilce"]) / f"{slug(m)}.json", [_hafif(r) for r in ks])
+                _yaz(mdir / slug(b["ilce"]) / f"{slug(m)}.json.gz", [_hafif(r) for r in ks])
         iks = list(ilce_kararlari[kod].values())
         kapsam = _kapsam_yaz(cikti / "kapsam" / slug(b["ilce"]), iks, ilceler)
         index_ilceler.append({"kod": kod, "ad": b["ilce"], "slug": slug(b["ilce"]), "il": slug(b["il"]), "belediye_ad": b["ad"],

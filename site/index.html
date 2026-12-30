@@ -329,9 +329,9 @@ async function open(ilceSlug,mahSlug){
   const my=++seq;begin({kind:'mahalle',i,m,yillar:{}});
   $('ilce').textContent=i.ad+' ilçesi';$('ad').textContent=m.ad+' Mahallesi';
   document.title=`${m.ad}, ${i.ad} · Demokrasi Takibi`;
-  const url=`veri/mahalle/${i.slug}/${m.slug}.json`;cur.json=m.sayi?url:'veri/index.json';
+  const url=`veri/mahalle/${i.slug}/${m.slug}.json.gz`;cur.json=m.sayi?url:'veri/index.json';
   let d=[];
-  if(m.sayi){try{const r=await fetch(url);d=r.ok?await r.json():[]}catch(e){d=[]}}
+  if(m.sayi){try{const r=await fetch(url);d=r.ok?await gzJson(r):[]}catch(e){d=[]}}
   if(my!==seq)return;
   const g=await gundemKartlari(i,m);
   if(my!==seq)return;
@@ -345,13 +345,13 @@ async function openScope(i,il){
   begin({kind:i?'ilce':'tum',i,il,m:null,slug:i?i.slug:il.slug,yillar:k.yillar||{},yillar_il:k.yillar_il||{},sayi:k.sayi||0,cache:{}});
   $('ilce').textContent=i?'Tüm mahalleler':il.hepsi?`${IDX.iller.length} il, ${IDX.ilceler.length} ilçe`:'Tüm ilçeler';$('ad').textContent=i?i.ad+' ilçesi':il.ad;
   document.title=(i?i.ad:il.ad)+' · Demokrasi Takibi';
-  const y0=yorder(cur.yillar)[0];cur.json=y0&&!il.hepsi?`veri/kapsam/${cur.slug}/${y0}.json`:'veri/index.json';
+  const y0=yorder(cur.yillar)[0];cur.json=y0&&!il.hepsi?`veri/kapsam/${cur.slug}/${y0}.json.gz`:'veri/index.json';
   if(i&&i.gundem){const g=await gundemKartlari(i);if(my!==seq)return;cur.gundem=g}
   render();
 }
 async function loadYear(y){
   const c=cur;if(c.cache[y])return c.cache[y];
-  const al=async sl=>{try{const r=await fetch(`veri/kapsam/${sl}/${y}.json`);return r.ok?await r.json():[]}catch(e){return []}};
+  const al=async sl=>{try{const r=await fetch(`veri/kapsam/${sl}/${y}.json.gz`);return r.ok?await gzJson(r):[]}catch(e){return []}};
   const hepsi=c.kind==='tum'&&c.il.hepsi,ls=await Promise.all((hepsi?IDX.iller.filter(l=>(l.yillar||{})[y]).map(l=>l.slug):[c.slug]).map(al));
   const d=ls.length===1?ls[0]:ls.flat().sort((a,b)=>tar(b).localeCompare(tar(a)));
   return c.cache[y]=d;
@@ -592,10 +592,44 @@ function side(){
 // Karara özel link: #karar/<id>. Karar, metniyle birlikte veri/karar/<parça>.json.gz'de (site.py karar_parcasi)
 const karParca=id=>(/:([0-9a-f]{3})/.exec(id)||[,'_'])[1];
 const karUrl=id=>location.href.split('#')[0]+'#karar/'+id;
+// DecompressionStream'i olmayan eski tarayıcılar (2023 öncesi) için gzip açıcı (RFC 1951)
+function gzAc(u){
+  let p=10,bb=0,bn=0,n=0;const f=u[3];  // başlık: ek alan, ad, yorum, sağlama atlanır
+  if(f&4)p+=2+u[p]+(u[p+1]<<8);
+  for(const b of [8,16])if(f&b)while(u[p++]);
+  if(f&2)p+=2;
+  const l=u.length,out=new Uint8Array((u[l-4]|u[l-3]<<8|u[l-2]<<16|u[l-1]<<24)>>>0);
+  const bit=k=>{while(bn<k){bb|=u[p++]<<bn;bn+=8}const v=bb&((1<<k)-1);bb>>>=k;bn-=k;return v};
+  const agac=ls=>{const say=new Uint16Array(16),bas=new Uint16Array(16),sim=new Uint16Array(ls.length);
+    ls.forEach(x=>say[x]++);say[0]=0;for(let i=1;i<16;i++)bas[i]=bas[i-1]+say[i-1];
+    ls.forEach((x,i)=>{if(x)sim[bas[x]++]=i});return {say,sim}};
+  const oku=t=>{let kod=0,ilk=0,yer=0;for(let i=1;i<16;i++){kod|=bit(1);const c=t.say[i];if(kod-c<ilk)return t.sim[yer+kod-ilk];yer+=c;ilk=(ilk+c)<<1;kod<<=1}throw Error('gzip')};
+  const UZ=[3,4,5,6,7,8,9,10,11,13,15,17,19,23,27,31,35,43,51,59,67,83,99,115,131,163,195,227,258],
+    UE=[0,0,0,0,0,0,0,0,1,1,1,1,2,2,2,2,3,3,3,3,4,4,4,4,5,5,5,5,0],
+    ME=i=>i<4?0:(i>>1)-1,MZ=i=>i<4?i+1:((2+(i&1))<<ME(i))+1;
+  for(let son=0;!son;){
+    son=bit(1);const tip=bit(2);
+    if(!tip){bb=bn=0;const k=u[p]|u[p+1]<<8;p+=4;out.set(u.subarray(p,p+k),n);n+=k;p+=k;continue}
+    let H,M;
+    if(tip===1){H=agac(Array.from({length:288},(_,i)=>i<144?8:i<256?9:i<280?7:8));M=agac(Array(30).fill(5))}
+    else{const h=bit(5)+257,m=bit(5)+1,c=bit(4)+4,k=Array(19).fill(0),ls=[];
+      for(let i=0;i<c;i++)k[[16,17,18,0,8,7,9,6,10,5,11,4,12,3,13,2,14,1,15][i]]=bit(3);
+      const K=agac(k);
+      while(ls.length<h+m){const x=oku(K);if(x<16)ls.push(x);else{const v=x===16?ls[ls.length-1]:0;let t=x===16?3+bit(2):x===17?3+bit(3):11+bit(7);while(t--)ls.push(v)}}
+      H=agac(ls.slice(0,h));M=agac(ls.slice(h))}
+    for(let x;(x=oku(H))!==256;){
+      if(x<256){out[n++]=x;continue}
+      x-=257;let k=UZ[x]+bit(UE[x]);const y=oku(M),m=MZ(y)+bit(ME(y));
+      while(k--){out[n]=out[n-m];n++}
+    }
+  }
+  return out;
+}
 // Sıkıştırılmış JSON; sunucu kendisi açıp verdiyse olduğu gibi okunur
 async function gzJson(r){
   const b=await r.arrayBuffer(),u=new Uint8Array(b);
   if(u[0]!==0x1f||u[1]!==0x8b)return JSON.parse(new TextDecoder().decode(b));
+  if(!window.DecompressionStream)return JSON.parse(new TextDecoder().decode(gzAc(u)));
   return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
 }
 async function karAl(id){
@@ -620,9 +654,6 @@ function renderKarar(){
   const c=cur,k=c.k,i=c.i;seq++;
   side();
   if(!k){
-    if(!window.DecompressionStream){
-      $('ad').textContent='Tarayıcı güncellemesi gerekiyor';$('lede').textContent='Kararın metnini açmak için tarayıcınızı güncelleyin (2023 ve sonrası sürümler).';return;
-    }
     $('ad').textContent='Karar bulunamadı';document.title='Karar bulunamadı · Demokrasi Takibi';
     $('lede').textContent='Bu linkteki karar havuzda yok. Link eksik kopyalanmış olabilir.';
     $('more').innerHTML=`<p class="geri">${ilLink(c.il)}</p>`;return;
