@@ -6,6 +6,7 @@ açılıyor, yani Harita'ya basmak uydu getiriyordu. Bu test hem o durumu hem no
 her adımda görünen karo katmanı, seçili (✓) düğme ve haritanın köşesindeki yazı aynı şeyi söylemeli.
 """
 import functools
+import gzip
 import http.server
 import json
 import os
@@ -46,7 +47,7 @@ def site(tmp_path_factory):
     for f in (KOK / "site").iterdir():
         if f.is_file():
             (out / f.name).write_bytes(f.read_bytes())
-    kid = next(r["id"] for r in json.loads((out / "veri/kapsam/tuzla/2026.json").read_text("utf-8")))
+    kid = next(r["id"] for r in json.loads(gzip.decompress((out / "veri/kapsam/tuzla/2026.json.gz").read_bytes())))
     sunucu = http.server.ThreadingHTTPServer(
         ("127.0.0.1", 0), functools.partial(_Sessiz, directory=str(out)))
     threading.Thread(target=sunucu.serve_forever, daemon=True).start()

@@ -141,7 +141,7 @@ GitHub Actions → **Halk Özeti (Claude API)** iş akışı (`.github/workflows
   en sonda "ilçe geneli". İlçesiz İBB kararları (`istanbul-ibb`) en sonda.
 - Aynı sistem istemi (kılavuz + Tuzla örnekleri), aynı denetim (motor.py). Sorunlu yanıtlar sorunları bildirilerek
   ikinci bir toplu istekle yeniden yazılır; yine geçemeyen yazılmaz, sonraki çalıştırmada tekrar denenir.
-- Sonuç: `tohum/halk-ozeti/<ilçe>-NN-<mahalle>.json`. Varsayılan model `claude-opus-5-5`, düşünme eforu `low`.
+- Sonuç: `tohum/halk-ozeti/<ilçe>-NN-<mahalle>.json`. Varsayılan model `claude-opus-5-6`, düşünme eforu `low`.
 - `api-ozet --tahmin` anahtarsız maliyet tahmini verir; çalıştırma sonunda gerçek token kullanımı ve tutar yazılır.
 - İş 320 dakikada toplu isteklerin bitmesini beklemeyi bırakır; kimlikleri (`msgbatch_…`) iş özetinde görünür ve
   `devam` girdisiyle sonuçları sonradan toplanabilir (29 gün saklanır).
