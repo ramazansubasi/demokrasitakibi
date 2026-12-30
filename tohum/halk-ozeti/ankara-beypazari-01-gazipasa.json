@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "ankara-abb:57225f86cd29",
+   "ozet": "Gazipaşa Mahallesi'nde 553 ada 42 ve 57 numaralı arsalarda ne yapılabileceğini belirleyen imar planının değiştirilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Beypazarı",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
