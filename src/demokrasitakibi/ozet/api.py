@@ -106,6 +106,8 @@ EK KURALLAR (denetimden geçmek için)
 - "Dr.", "Av.", "vb." gibi noktalı kısaltmalar kullanma; cümle sonu sanılıyor.
 - "muhtelif", "bazı yerler", "çeşitli", "ilgili alan" gibi muğlak sözler yazma.
 - Kararın konusunda ya da sonucunda adı geçen kişileri (seçilen üyeler, yetki verilen başkan, adına yer verilen kişi, başvuran ya da teklif veren kişi) ad ve soyadıyla yaz. Katılımcı listesindeki ve imzalardaki adları yazma.
+- Özel kişilerin sağlık durumunu, hastalığını, engelini, ev adresini (sokak ve kapı no), doğum bilgisini, anne ya da baba adını ve kimlik ya da telefon numarasını yazma. Yardım kararlarında mahalle yeter. Kadın sığınma evinin adresini yazma.
+- Sonuç meclisin son karar cümlesidir. Komisyon raporu "... şeklinde", "... tarzında" ya da "... suretiyle" değiştirilerek oylandıysa rapordakini değil, değişmiş halini yaz. Kabul edilen rapor konunun sonra görüşülmesini ya da uygun olmadığını söylüyorsa bunu yaz.
 - Halka "sen" diye hitap edebilirsin ("Mahallendeki …", "Riskli bir binada oturuyorsan …").
 
 ÖRNEKLER (Konu → beklenen yanıt)"""
