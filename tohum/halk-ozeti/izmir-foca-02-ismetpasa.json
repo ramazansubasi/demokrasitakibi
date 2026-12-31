@@ -1,0 +1,77 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-foca:68083af253d3",
+   "ozet": "İsmetpaşa Mahallesi'ndeki 1834 ada 15 parsel numaralı arsanın satışı için henüz karar verilmedi; konu Plan-Bütçe Komisyonu'na gönderildi, oturuma 15 dakika ara verilip görüşülecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-foca:778e6589ce95",
+   "ozet": "İsmetpaşa Mahallesi'ndeki 1834 ada 15 parsel numaralı arsanın satışının mecliste görüşülmesi kabul edildi; satış hakkında henüz karar verilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "İsmetpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-foca:d20f62f7e43b",
+   "ozet": "İsmetpaşa Mahallesi'nde belediyeye ait 1834 ada 15 parsel numaralı arsanın satılması kabul edildi (oy çokluğuyla). Satış ihaleyle yapılacak; arsanın büyüklüğü ve fiyatı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "İsmetpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e9d3ae29a40a",
+   "ozet": "Foça'nın Atatürk, Fatih, Fevzi Çakmak, Fevzipaşa, Hacıveli, İsmetpaşa, Koca Mehmetler, Mustafa Kemal Atatürk ve Yeniköy mahallelerinin sınırları, harita üzerinde koordinatlarla belirlenen haliyle adres sistemi için onaylandı.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Fevzi Çakmak"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Fevzipaşa"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Hacıveli"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Koca Mehmetler"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Mustafa Kemal Atatürk"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Yeniköy"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "İsmetpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

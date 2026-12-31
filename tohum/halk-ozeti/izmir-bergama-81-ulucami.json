@@ -1,0 +1,32 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:9221eb7c28fd",
+   "ozet": "İslamsaray'daki Tabakhane ve Çırçır Fabrikası ile Ulucami'de 656 ada 37, 38 ve 39 parseldeki tescilli yapıların restorasyonu için 2020 bütçesine 10.000.000,00 TL eklendi; karşılığı İzmir Valiliği ile yapılan protokolden gelecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ulucami"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "İslamsaray"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:7ce4b1ceb5d1",
+   "ozet": "Ulucami Mahallesi'nde belediyeye ait 656 ada 1 parseldeki 719,00 m²'lik bahçeli ev ile Bergama Ticaret Odası'nın 656 ada 40 parseldeki 611,00 m²'lik bahçeli evinin takas edilmesi kabul edildi; protokolü Belediye Başkanı imzalayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ulucami"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

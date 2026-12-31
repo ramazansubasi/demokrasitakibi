@@ -1,0 +1,23 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:01ed14173905",
+   "ozet": "Çayır Mahallesi'nde içme suyu kuyusu açılması için belediyeye ait 177 ada 8 parseldeki meyve bahçesinin 25 m2'lik köşesi 5 yıllığına İZSU'nun kullanımına verildi. Ağaçlara zarar verilmeyecek; süre istenirse uzatılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çayır"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3ab48b90c276",
+   "ozet": "Çayır Mahallesi'nde İZSU'nun 177 ada 8 parseldeki belediye arsasının 25 m²'lik köşesinde içme suyu kuyusu açma isteği için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

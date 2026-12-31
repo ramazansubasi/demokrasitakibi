@@ -1,0 +1,23 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:256bf1dc1a1d",
+   "ozet": "Büyükavulcuk Mahallesi'nde yola cephesi olmayan 75 parsele ulaşım için, bitişikteki belediyeye ait 76 parselin 135,31 m²'lik kısmından bedeli karşılığında 10 yıl süreyle geçiş hakkı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Büyükavulcuk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:826760a6ff49",
+   "ozet": "Büyükavulcuk Mahallesi'nde 75 numaralı arsa için bitişikteki belediyeye ait 76 numaralı arsadan geçiş hakkı istendi. Henüz karar verilmedi, konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

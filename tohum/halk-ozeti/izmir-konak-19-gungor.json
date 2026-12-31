@@ -1,0 +1,61 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:fdf999979cca",
+   "ozet": "Güngör Mahallesi'nde 349 Sokak ile 376 Sokak'ın kesiştiği yerdeki parka, Şehit Hava Pilot Binbaşı İbrahim Bolat'ın adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Güngör"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:56784c61514a",
+   "ozet": "Güngör Mahallesi'ndeki 6674 ada 3 parsel sayılı hisseli arsanın sahibi, kendine ait ayrı bir arsa için imar planının değiştirilmesini istedi; bu istek onaylanmadı. Arsada bitişik düzende 4 katlı konut hakkı sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Güngör"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:44b921081a43",
+   "ozet": "Güngör Mahallesi'nde 549 ada 2 parseldeki yapının yerinin 2 katlı konut alanından resmî tesis alanına çevrilmesi kabul edildi (oy çokluğuyla). Öneri, Kültür Varlıklarını Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Güngör"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:05acb0269f19",
+   "ozet": "Güngör Mahallesi'nde, Kemeraltı'ndaki 549 ada 2 parsel numaralı arsanın planda \"Resmi Tesis Alanı\" yapılması kabul edildi; burası resmi kurum tesisi için kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Güngör"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9191ad386207",
+   "ozet": "Güngör Mahallesi'nde 349 Sokak ile 376 Sokak'ın kesiştiği yerdeki parkın 2.65 m x 3.65 m'lik bölümü elektrik trafosu için ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Güngör"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

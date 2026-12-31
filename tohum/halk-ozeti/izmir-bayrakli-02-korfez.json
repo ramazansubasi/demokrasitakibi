@@ -1,0 +1,85 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bayrakli:ae5ce7ace7bc",
+   "ozet": "Soğukkuyu, Postacılar, Onur, Yamanlar, Org. Nafiz Gürman ve Körfez mahallelerinde yaklaşık 600 hektarlık alanda yapılaşma kurallarını yenileyecek plan, uygulanmasını zorlaştıran eksikler bulunduğu için bu aşamada onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Körfez"
+    },
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Onur"
+    },
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Org. Nafiz Gürman"
+    },
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Postacılar"
+    },
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Soğukkuyu"
+    },
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Yamanlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:f8c1ce55926b",
+   "ozet": "Onur Mahallesi'nde 25995 ada 8 parselin kuzeyindeki parkta 4 m x 6 m'lik trafo yeri ayrılmasına Körfez Mahallesi Muhtarlığı'nın yaptığı itiraz kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Onur"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:a0036bb6f1f5",
+   "ozet": "Onur, Yamanlar, Postacılar, Org. Nafiz Gürman, Körfez ve Soğukkuyu'da imar işlemlerini durduran 2018 kararı sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Körfez"
+    },
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Soğukkuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2d6a06386deb",
+   "ozet": "Körfez Mahallesi'nde kreş alanı olarak ayrılan 25870 ada 1 ve 4 numaralı arsalar, belediye hizmet alanına çevrildi; burada belediye hizmet binaları yapılabilecek, içinde kreş alanı da yer alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Körfez"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:af1061e29222",
+   "ozet": "Bayraklı Körfez Mahallesi'nde yalnızca kreş için ayrılmış olan 25870 ada 1 ve 4 parsel numaralı arsalar belediye hizmet alanına çevrildi; buraya sağlık tesisi, kreş ve sosyal tesis yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Körfez"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

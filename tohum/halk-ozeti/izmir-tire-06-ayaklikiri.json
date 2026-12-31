@@ -1,0 +1,25 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-tire:316bc607c49b",
+   "ozet": "Tire ile Torbalı arasındaki yaklaşık 18.488 metrelik ilçe sınırı belirlendi. Sınır, Tire'nin Yeniçiftlik, Ayaklıkırı ve Hasançavuşlar mahalleleri ile Torbalı'nın Atalan, Bülbüldere, Göllüce ve Tulum mahalleleri arasından geçiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Ayaklıkırı"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Hasançavuşlar"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Yeniçiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

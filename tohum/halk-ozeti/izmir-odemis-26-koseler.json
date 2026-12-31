@@ -1,0 +1,42 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:b7cd0b1fdd2d",
+   "ozet": "Köseler Mahallesi'nin içme ve kullanma suyu için Kocadere mevkisindeki 220 ada 1 parselde su kuyusu açılacak; belediye arsasının 25,00 m²'lik kısmı 10 yıllığına ücretsiz olarak İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Köseler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:da5980550274",
+   "ozet": "Köseler Mahallesi'ne su sağlayacak kuyu için Kocadere Mevkii'ndeki 220 ada 1 parselde 25 m²'lik belediye arsasının İZSU'nun kullanımına verilmesi konusunda henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a5b5ebc79627",
+   "ozet": "Köseler (115 ada 1 parsel), Küre (314 ada 14 parsel) ve Yeniköy'deki (Seyrekli, 1377 parsel) belediye arsalarının 30 m²'lik kısımları, gezici sağlık hizmeti için prefabrik sağlık istasyonu kurulsun diye 10 yıl ücretsiz İl Sağlık Müdürlüğü'ne verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Köseler"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küre"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yeniköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:55a848bfbe1f",
+   "ozet": "Karşıyaka'da Ordu Bulvarı'nın Şemikler Mahallesi 6200 no'lu Sokak'tan kuzeybatıya uzanan yeni açılan devamı da aynı adı aldı; Girne Bulvarı'ndan başlayan yaklaşık 2180 metrelik yolun tamamı artık \"Ordu Bulvarı\".",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bahçelievler"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Goncalar"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Şemikler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:f866f93e27fc",
+   "ozet": "Goncalar Mahallesi'ndeki 1828 Sokak, binaların zemin katlarının çoğu ticari amaçla kullanıldığı için yol boyu ticaret yapılan sokak olarak belirlendi. Talep, 9825 ada 4 parseldeki arsanın sahibinden gelmişti.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Goncalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:597fbc193c89",
+   "ozet": "Goncalar Mahallesi'nde 9825 ada 4 parsel numaralı arsanın yapılaşma koşulu değişti: plandaki \"Y\" koşulu kaldırıldı, yapı düzeni bitişik bloklar halinde 5 kat (BL-5) olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Goncalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:18f962f7b592",
+   "ozet": "Goncalar Mahallesi'ndeki 9825 ada 4 parsel numaralı arsanın sahipleri, belediyeye yaptıkları talebi geri çekti; meclis bunu kabul etti. Talebin ne olduğu karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Goncalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:7217988c1008",
+   "ozet": "Goncalar Mahallesi'nde 9825 ada 4 numaralı arsadaki \"Y\" yapılaşma koşulunun kaldırılması ve bitişik düzende 8 kat (BL-8) hakkının korunması talebi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Goncalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:b9e48da3f2b3",
+   "ozet": "Goncalar Mahallesi'nde 9825 ada 4 parsel numaralı arsa için imar planında yer alan \"Y\" koşulunun kaldırılması onaylanmadı; koşul geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Goncalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:c3448f4bfdcf",
+   "ozet": "Goncalar Mahallesi'nde 9825 ada 4 parsel numaralı arsanın bulunduğu yerde ne yapılabileceğinin değiştirilmesi isteği onaylanmadı; mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Goncalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:b7e1ba37a789",
+   "ozet": "Maruflar Mahallesi'nde belediyeye ait 50.600,00 m²'lik 441 parsel numaralı tarlanın 30 yıla kadar kiraya verilmesi veya kâr paylı işletilmesi için belediye başkanına yetki verildi. Rüzgar enerjisi firmaları araziyi kiralamak istiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Maruflar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:edcc3347ff14",
+   "ozet": "Maruflar Mahallesi'nde belediyeye ait 3.338,00 m²'lik bahçe (407 parsel), Musacalı Barajı'nın göl alanında kalacağı için Devlet Su İşleri'ne bedelsiz devredilecek. Amacına uygun kullanılmazsa belediye geri alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Maruflar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:93aeee8c1ad4",
+   "ozet": "Belediyeye ait üç taşınmaz, değerleri belirlendikten sonra satılacak: Ferizler'de 2.790,00 m² tarla (138 ada 18 parsel), Ayaskent'te 888,00 m² tarla (200 ada 10 parsel), Maruflar'da 179,00 m² arsa (169 parsel) (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ayaskent"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ferizler"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Maruflar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:3741d59112ee",
+   "ozet": "Orman kadastrosunda (orman ve arazi sınırlarının belirlenmesi) görev yapacak bilirkişiler seçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Maruflar"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yenikent"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

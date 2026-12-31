@@ -1,0 +1,60 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:43fc6673434e",
+   "ozet": "Kurucuova Mahallesi'nde içinde okul binası bulunan 2.841,40 m²'lik belediye arsası (134 ada 1 parsel), eğitimde kullanılmak üzere 20 yıllığına ücretsiz olarak Milli Eğitim Bakanlığı'nın kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kurucuova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4baa736f2293",
+   "ozet": "Ödemiş Kurucuova Mahallesi'nde 780, 783, 784 ve 791 numaralı arsalardan geçen 10 metrelik taşıt yolunun planı kabul edildi. Plan, yolun bir kısmı arkeolojik koruma alanı ilan edildiği için yeniden hazırlandı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kurucuova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1e3231648b54",
+   "ozet": "Kurucuova Mahallesi'nde çöp alanının yanındaki 1287 numaralı mera arazisinin 50.000,00 m²'lik kısmının hafriyat toprağı ve inşaat atığı döküm alanı yapılması için henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b1074836b56e",
+   "ozet": "Kurucuova Mahallesi'nde çöp depolama alanına ulaşım için 780, 783, 784 ve 791 parsellerden 10 metrelik taşıt yolu geçirilmesi onaylanmadı; daha uygun bir yol güzergahı düşünülüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kurucuova"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Türkönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f13405612874",
+   "ozet": "Kurucuova Mahallesi'nde belediyeye ait 1327 parsel numaralı arsanın 5.171,15 m²'lik kısmının Beydağ sulama projesi için Devlet Su İşleri'ne devri kabul edildi; önerilen 58.113,00 TL bedel ayrıca değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kurucuova"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-cesme:041a0a41457f",
+   "ozet": "Belediyenin Haziran 2004-Şubat 2005 çalışma raporu görüşüldü; oylama sonucu eldeki metinde yok. Ekrem Oran'ın Celal Bayar Mahallesi'nin adı \"Plajevleri\" ya da \"Şantiye\" olsun önerisi için henüz karar verilmedi, çalışma yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Celal Bayar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:d75cd0644015",
+   "ozet": "Belediyenin Haziran 2004-Şubat 2005 dönemindeki çalışmalarını anlatan, Başkan Faik Tütüncüoğlu'nun üyelerin sorularını yanıtladığı faaliyet raporu kabul edildi (oy çokluğuyla). Rapora göre 2004 bütçesi 14.879.266.490.962 TL oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cesme:5b3394c2fa0d",
+   "ozet": "Çeşme'de inşaat yasağı 30 Nisan-31 Ekim olarak belirlendi; uymayanlara en az 500.000.000 TL, en çok 3.000.000.000 TL ceza kesilecek (oy çokluğuyla). Sonraki meclis toplantısı 19 Haziran 2003 Perşembe saat 10.00'da yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cesme:daf025a7c084",
+   "ozet": "Boyalık'taki huzurevi binasının yaşlı bakım ve rehabilitasyon merkezi olarak REGEM'e verilmesi kabul edildi, protokol için Başkan Faik Tütüncüoğlu yetkilendirildi. İnşaat yasağı 01 Haziran- 30 Eylül 2001; cezası 150.000.000 ile 500.000.000 TL arası.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Boyalık"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

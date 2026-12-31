@@ -1,0 +1,36 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:c91f45fedec3",
+   "ozet": "Çağlayan Mahallesi'nde köy döneminde içinden yol geçirilen 91 ve 92 numaralı arsaların belediyece parayla satın alınması 2023 programına eklendi. Başvuruyu Sezgin Kazan ve ortakları yaptı; yol, Kadriye Kazan'ın tapulu arazisinden geçirilmişti.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çağlayan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ae7b24661de7",
+   "ozet": "Günlüce'deki 308 ve 318, Dolaylar'daki 457 numaralı belediye arsalarında su kuyusu açılacak. 25,00, 74,20 ve 25,00 m²'lik yerler, Günlüce ve Çağlayan'ın su ihtiyacı için 5 yıl bedelsiz İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Dolaylar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Günlüce"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çağlayan"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

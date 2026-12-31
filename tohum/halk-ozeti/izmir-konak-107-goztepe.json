@@ -1,0 +1,926 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:2846a2559b27",
+   "ozet": "Göztepe Mahallesi'nde 945 ada 9 parselin doğusundaki park alanına GDZ Elektrik için 6.00 m x 4.00 m'lik trafo yeri ayrılması onaylanmadı; 50 metre mesafedeki mevcut trafonun güçlendirilmesi daha uygun görüldü.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:de6de49c143c",
+   "ozet": "Göztepe Mahallesi'nde Mithatpaşa Caddesi No:753/1'deki toplam 875 m²'lik sosyal tesisin işletmesi, yıllık 1.000.000,00 TL + KDV bedelle 5 yıllığına Grand Plaza Gıda Otelcilik ve Turizm İşletmeleri A.Ş.'ye verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:4cc6bddf9cc3",
+   "ozet": "Göztepe Mahallesi'nde Kızılay'a ait 842 ada 8 parseldeki tescilli yapının 10 yıl süreyle bedelsiz olarak belediyenin kullanımına verilmesinden vazgeçildi; 2023'te alınan karar ve protokol iptal edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:ecc320363de5",
+   "ozet": "Göztepe Mahallesi'nde 842 ada 8 parseldeki Kızılay'a ait tescilli yapının kullanım hakkı 10 yıllığına bedelsiz olarak belediyeye geçecek; protokolü imzalama yetkisi Belediye Başkanı Abdül Batur'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:369442861b26",
+   "ozet": "Göztepe Mahallesi 103 Sokak No:4'te, Susuzdede Parkı'nın altındaki Göztepe Katlı Otoparkı'nın işletmesi 5 yıllığına İZELMAN şirketine verildi; şirket karşılığında otopark gelirinin %30'unu ve bu tutarın katma değer vergisini ödeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:d39fc5c3332b",
+   "ozet": "Güney'de 8055 ada 1'deki müştemilat, Göztepe'de 946 ada 3'teki katlı otopark ve diğer yerlerin belediye binasının yapım bedeli karşılığında Büyükşehir'e verilip verilmeyeceği konusunda Başkan Abdül Batur'a yetki verildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:093d9b2d577a",
+   "ozet": "Göztepe Mahallesi'nde 837 ada 17 parseldeki taşınmazına belediyenin kamulaştırma yapmadan el attığı Figen Ertekin'e 23.005,76 TL ek tazminatın faiz ve icra giderleriyle ödenmesi onaylanmadı; konunun mahkemede çözülmesi gerektiği belirtildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:27d9eab5d7bd",
+   "ozet": "Göztepe Mahallesi'nde 931 ada ve 2668 adadaki yaklaşık 8000 m2'lik alanın konut yerine rekreasyon (dinlenme ve eğlence) alanı ve yol olmasına, arsa sahiplerinin vekili Fahri Alpaslan'ın yaptığı itiraz reddedildi; plan değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:29bbfeb4f7f4",
+   "ozet": "Göztepe Mahallesi'nde 931 ada 10 numaralı arsanın sahibi Devrim Öz'ün plan değişikliğine itirazı reddedildi. Bu arsa belediye hizmet alanı olarak kalıyor; 931 ada ve 2668 adadaki diğer arsalar dinlenme ve eğlence alanı ile yol oluyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:4763d2e91126",
+   "ozet": "Göztepe Mahallesi'nde 931 ada 9 parselin sahibi İnci Erkuş'un plan değişikliğine itirazı reddedildi. 931 ve 2668 adalarda konut yerine dinlenme alanı ve yol öngören, yaklaşık 8000 m2'lik bölge parkı niteliğindeki plan değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:48d6d87e2a87",
+   "ozet": "Göztepe Mahallesi'nde 931 ada 8 parselin sahibi Mehmet Tayfun'un plan değişikliğine itirazı reddedildi. 931 ve 2668 adalardaki yaklaşık 8000 m2'lik alan, 5 katlı konut yerine dinlenme ve eğlenme alanı ile yol olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1a9fe85df7d1",
+   "ozet": "Göztepe Mahallesi'nde 931 ada 2, 3, 5, 7, 11, 12, 13 ve 14 parsellerin vekili Fahri Alpaslan'ın, arsalarda ne yapılabileceğini belirleyen plan değişikliğine itirazı henüz karara bağlanmadı; önce Konak Belediye Meclisi kabul ya da ret kararı verecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:22802f4203f9",
+   "ozet": "Göztepe Mahallesi'nde 931 ada 8 parselin sahibi Mehmet Tayfun'un, 931 ve 2668 adalardaki arsaların yapılaşma planı değişikliğine itirazı henüz karara bağlanmadı; itirazı önce Konak Belediye Meclisi kabul ya da reddedecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3b84a6dcd3d3",
+   "ozet": "Göztepe Mahallesi'nde 931 ve 2668 adadaki arsaların yapılaşma koşullarını değiştiren plana İnci Erkuş'un yaptığı itiraz henüz karara bağlanmadı; itirazı önce Konak Belediye Meclisi'nin kabul ya da reddetmesi gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:edc863fe09c1",
+   "ozet": "Göztepe Mahallesi'nde 931 ve 2668 adalardaki arsaların imar planı değişikliğine, 931 ada 10 parselin sahibi Devrim Öz'ün yaptığı itiraz henüz karara bağlanmadı; itirazı önce Konak Belediye Meclisi kabul ya da reddedecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:24e37c7bf556",
+   "ozet": "Göztepe Mahallesi'nde 5 katlı konut yerine rekreasyon alanı ve yol öngören plana, 931 ada 9 parselin sahibi İnci Erkuş itiraz etti. İtiraz kabul ya da reddedilmedi; planı değiştirerek onaylayan İzmir Büyükşehir Belediyesi değerlendirecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:2a1a5ccd9890",
+   "ozet": "Göztepe Mahallesi'nde 931 ada 2, 3, 5, 7, 11, 12, 13 ve 14 parseller için Avukat Fahri Alpaslan'ın plan itirazında karar Büyükşehir'e bırakıldı. İtiraz edilen plan, 5 katlı konut önerilen bu arsaları rekreasyon (dinlenme) alanı ve yol yapıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:8135147c0786",
+   "ozet": "Göztepe Mahallesi'nde 931 ada 10 parselin sahibi Devrim Öz'ün plan değişikliğine itirazının reddi gerektiğine karar verildi; arsa belediye hizmet alanı olarak kalıyor. İtirazı İzmir Büyükşehir Belediyesi değerlendirecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:898fbb2a2751",
+   "ozet": "Göztepe Mahallesi'nde 931 ada 8 parselin sahibi Mehmet Tayfun'un, konut önerilen arsaları rekreasyon alanı ve yola ayıran plana itirazı henüz sonuçlanmadı; itirazı İzmir Büyükşehir Belediyesi değerlendirecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:fd3dd0d5b10b",
+   "ozet": "Göztepe Mahallesi'nde 103/1 Sokak'ta, muhtarlığın önündeki parka \"Göztepe Parkı\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4c04ce62d1e1",
+   "ozet": "Göztepe Mahallesi'nde 931 ada ile 2668 adadaki arsalar dinlenme-eğlence alanı ve yol oldu; 931 adada önerilen 5 katlı konut kabul edilmedi. Koruma altındaki 931 ada 10 parsel belediye hizmet alanı olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3c29eb228d86",
+   "ozet": "Göztepe Mahallesi'nde, planda Mithatpaşa Caddesi üzerinde kalan 848 ada 28 parseldeki arsanın bir kısmının sahiplerinden parayla satın alınması, belediyenin 2020-2025 imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:51a829548e12",
+   "ozet": "Göztepe Mahallesi'nde, planda Mithatpaşa Caddesi üzerinde kalan 848 ada 36 numaralı arsanın bir kısmının belediyece parayla satın alınması için arsa 2020-2025 imar programına eklendi; başvuruyu arsa sahipleri yapmıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:71f540daf738",
+   "ozet": "Göztepe Mahallesi'nde, planda Mithatpaşa Caddesi üzerinde kalan 848 ada 9 parseldeki arsanın bir kısmının belediyece parayla satın alınması 2020-2025 programına eklendi; arsa sahipleri uzlaşma için başvurmuştu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:911c521d287e",
+   "ozet": "Göztepe Mahallesi'nde imar planına göre Mithatpaşa Caddesi'nde kalan 845 ada 34 parseldeki arsanın bir kısmının sahiplerinden parayla satın alınması, belediyenin 2020-2025 imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0d673a19bae1",
+   "ozet": "Göztepe Mahallesi'nde 855 ada 10 ve 12 parseldeki kilise ile 844 ada 7, 8, 9, 10, 11, 36 ve 37 parseller plana korunan kültür varlığı olarak işlendi. Çevrelerindeki koruma alanında yapılaşma koşullarına proje aşamasında Koruma Kurulu karar verecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:e70658bac5dd",
+   "ozet": "Göztepe Mahallesi'nde 931 ve 2668 adalarda 1984'ten beri park, otopark ve belediye hizmet alanı görünen arsalara 5 katlı konut ve park yapılabilmesi kabul edildi; tescilli 931 ada 10 parsel özel kültürel tesis alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e5099375292f",
+   "ozet": "Göztepe'de 842 ada 4 parsel plana korunan kültür varlığı olarak işlenecek; 842 ada 5 ve 49, 843 ada 23, 24 ve 25, 6404 ada 3 ve 4 parseller koruma alanı olacak. Kabul edilen plan Koruma Kurulu'na gidecek; buralarda yapılaşma şartında son söz Kurulun.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:630977780178",
+   "ozet": "Göztepe Mahallesi'nde belediye hizmet alanı olarak ayrılan 931 ada 10 parsel için ocakta kabul edilen plan değişikliği, mahkeme kararları üzerine iptal edildi. Arsanın kullanımı, bölgenin tamamı için hazırlanacak yeni planda ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8605ee9195bc",
+   "ozet": "Göztepe Mahallesi'nde planda Mithatpaşa Caddesi üzerinde kalan 849 ada 6 parseldeki arsanın bir kısmının belediyece parayla satın alınması için 2015-2020 imar programına eklenmesi kabul edildi; başvuruyu arsa sahipleri yapmıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:e00f3fc95ce7",
+   "ozet": "Göztepe Mahallesi'nde 842 ada 4 parsel, plana korunması gereken kültür varlığı olarak işlendi; 842 ada 5 ve 49, 843 ada 23, 24 ve 25 ile 6404 ada 3 ve 4 parseller onun koruma alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:97bf9bc3cf5f",
+   "ozet": "Göztepe Mahallesi'nde 944 ada 10, 11 ve 13 ile 931 ada 10 parseldeki arsaların kültür varlığı koruma sınırlarının plana işlenmesi kabul edildi; koruma alanında yapılaşma koşullarına proje aşamasında Koruma Kurulu karar verecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:eeb2f432d6a2",
+   "ozet": "Göztepe Mahallesi'nde 844 ada 7, 8, 9, 10, 11, 36, 37 ve 855 ada 10, 12 parsellerin korunan kültür varlığı olarak plana işlenmesi ve çevrelerindeki koruma alanının belirlenmesi kabul edildi; plan Koruma Bölge Kurulu'na iletilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:83dad05ffb4d",
+   "ozet": "Göztepe Mahallesi'nde, planda Mithatpaşa Caddesi üzerinde kalan 848 ada 10 parsel numaralı arsanın bir kısmının belediyece parayla satın alınması için 2015-2020 imar programına eklenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6319069b5156",
+   "ozet": "Göztepe Mahallesi'nde 944 ada 10, 11 ve 13 parsellerin korunması gerekli kültür varlığı olarak, bunlarla 931 ada 10 parselin koruma alanlarının da imar planına işlenmesi kabul edildi; plan Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8409a5887914",
+   "ozet": "Göztepe Mahallesi'nde mahkemenin planını iptal ettiği 931 ada 10 parseldeki korunması gerekli tarihi taşınmazın kültürel tesis alanı olması kabul edildi; plan, karar alınması için Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:48a0f4cacb48",
+   "ozet": "Göztepe Mahallesi'nde 844 ada 7, 8, 9, 10, 11, 36, 37 ve 855 ada 10, 12 parseller imar planına korunması gereken kültür varlığı olarak işlenecek; 843, 844, 845, 854, 855 ve 856 adalardaki bazı komşu parseller de koruma alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:95419fd50fa2",
+   "ozet": "Göztepe Mahallesi'nde 931 ada 10 parsel ile 944 ada 10, 11 ve 13 parsellerdeki korunan kültür varlıklarının çevresindeki koruma alanları imar planına işlenecek; 931, 933, 935, 936, 937 ve 944 adalardaki komşu arsalar bu alanlara giriyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:78fce7e472c9",
+   "ozet": "Göztepe Mahallesi'nde 931 ada 10 parseldeki arsanın belediye hizmet alanından konut alanına çevrilmesi onaylanmadı; arsa belediye hizmet alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:05742fdd3353",
+   "ozet": "Göztepe Mahallesi'nde, planda Mithatpaşa Caddesi üzerinde kalan 845 ada 43 parsel numaralı arsanın bir kısmının belediyece parayla satın alınması, sahiplerinin başvurusu üzerine 2015-2020 imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2ee8e45f1fa6",
+   "ozet": "Göztepe Mahallesi'nde 837 ada 24 ve 25 numaralı arsaların yolda kalan 11,13 m²'lik hissesi, sahibi Ayşin Sabiha Tuşiray'dan 98.444,85 TL'ye satın alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7aecb99996f8",
+   "ozet": "Göztepe Mahallesi'ndeki 931 ada 8 parselin sahiplerinden Mehmet Tayfun'un, arsanın konut alanı yapılması için ettiği itiraz kabul edilmedi; Konak Belediyesi'nin satın alma programındaki arsa park ve yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:afb798e74866",
+   "ozet": "Göztepe Mahallesi'nde 931 ada 2, 3, 5, 7 ve 11 parsel sahipleri Onur Yetkin ve Ülkü Selgur'un, arsalarının konut alanı yapılması için ettiği itiraz kabul edilmedi; arsalar park ve yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ebb188c97759",
+   "ozet": "Göztepe Mahallesi'nde 931 ada 12, 13 ve 14 numaralı arsaların sahiplerinden Altay Çizgenakat ve Ural Çizgenakat'ın, arsalarının konut alanı olması için yaptığı itiraz kabul edilmedi; arsalar park ve yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:012acf02eac9",
+   "ozet": "Göztepe Mahallesi'ndeki 931 numaralı yapı adasında nelerin yapılabileceğini değiştiren plana 22.05.2017'de yapılan itiraz reddedildi; plan değişikliği aynen kalıyor. Değişikliğin ayrıntısı karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8ccdd2626d5f",
+   "ozet": "Süleyman Sırrı Aydoğan'ın önerisiyle Göztepe Mahallesi'nde 931 ada 10 parseldeki korunması gerekli tarihi taşınmaz, belediyenin idari, sosyal ve kültürel tesis alanı oldu. Çevresindeki parsellere park ve bölge otoparkı yapılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:1a4ddc641b74",
+   "ozet": "Göztepe Mahallesi'nde 931 ada ile 2668 adadaki arsaların bir kısmı park ve bölge otoparkı alanı oldu. Koruma altındaki 931 ada 10 parsel idari, sosyal ve kültürel belediye tesisine ayrıldı; çevredeki yol bağlantıları yeniden düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:188cf8ccb92c",
+   "ozet": "Göztepe Mahallesi'nde Mustafa Kemal Sahil Bulvarı ve Mithatpaşa Caddesi'nde yolda kalan 831 ada 20 ve 21 numaralı arsalardaki Gülbin German'a ait hisselerin belediyece satın alınması ve bedelinin ödenmesi kabul edildi; German 87.363,00 TL istemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7e5223603355",
+   "ozet": "Göztepe Mahallesi'nde İnönü Caddesi'ndeki Susuzdede Yaya Üst Geçidi'nin yerine yapılan asansörlü ve yürüyen merdivenli yeni üst geçide de \"Şehit Erkan Demir\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:23bdd648d567",
+   "ozet": "Göztepe Mahallesi'nde 832 ada 28 ve 29 parseldeki 4/56 payı için dava açan Halil Ahmet Akbaş'a 45.000,00 TL ödenmesi kabul edildi; ödeme, mahkeme bu payın yol, kaldırım ve yeşil alana bırakılmasına karar verirse yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:87c096d520a1",
+   "ozet": "Göztepe Mahallesi'nde belediyenin bedelini ödemeden el attığı 837 ada 13 parseldeki arsanın hissedarları Füsun Ayşe Çömek, Canan Karadağ, Rukiye Feral Demirel, Adile Şatıroğlu, Mehmet Sani Şatıroğlu ve Ufuk İzer'e, avukatları Salih Serdar Özgür'ün başvurusu üzerine, eksik istenen 5.500,00 TL faiz ödenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:78a219eb6fae",
+   "ozet": "Göztepe Mahallesi'nde 838 ada 39, 42 ve 43 numaralı arsaların imar hattı dışında kalan kısımlarının belediyece satın alınması için henüz karar verilmedi; konu 2015-2019 imar programında değerlendirilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:03130782b1a1",
+   "ozet": "Göztepe Mahallesi'nde yolda kalan 834 ada 26 ve 27 parsel numaralı arsalardaki hissesini belediyeye devredecek olan Hüseyin Erdoğan'a, Hukuk Müşaviri Adnan Çelikkal'ın hesabına göre toplam 101.345,00 TL ödenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b7e2c45042c1",
+   "ozet": "Göztepe Mahallesi'nde 100/1 Sokak ile 100/4 Sokak'ın kesiştiği yere yapılacak asansör ve merdiven kulesi ile bağlantı köprüsü için istenen plan değişikliği onaylanmadı; tesisin projesi sunulmamıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:a4ca9202d137",
+   "ozet": "Göztepe Mahallesi'nde 100/1 ve 100/4 sokakların kesişimine yapılacak asansör, merdiven kulesi ve köprünün planındaki değişiklik kabul edildi: engelli rampası, zemin terası, su deposu ve jeneratör eklenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6e165f4f8050",
+   "ozet": "Göztepe Mahallesi'nde yeşil alandaki 931 ada 2, 3, 5, 7, 11, 12, 13 ve 14 parsellerin durumunun büyükşehirin üst planlarında ele alınması talebi onaylanmadı; mahkeme kararına göre işlemi Konak Belediyesi yapacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:902a3455d7f3",
+   "ozet": "Göztepe Mahallesi'nde Susuzdede arkeolojik ve doğal koruma alanındaki tescilli tarihi yapıların, restore edilmek üzere belediyece parayla satın alınması 5 yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5ec20b0bd019",
+   "ozet": "Göztepe Mahallesi'nde 100/1 Sokak'taki parkın güneybatı köşesinde, istinat duvarının önünde 3 m x 4 m'lik bir bölge regülatörü (şebeke basıncını düzenleyen tesis) için yer ayrıldı; park düzeni ve ağaçlar zarar görmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1db369e7e940",
+   "ozet": "Göztepe Mahallesi'nde belediyenin el attığı 831 ada 19 parseldeki payları için, avukat Oğuz Demirci'nin başvurusuyla Emin Araç'a davanın bitmesi şartıyla 87.363,00 TL ve faizi, Nevzat Tabak'a faizsiz 53.176,00 TL ödenecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:7f30783ccc83",
+   "ozet": "Göztepe Mahallesi'nde 100/1 sokaktaki Yaşar Tahir Kınacıgil Parkı'nın güneybatı köşesine, ağaçlara zarar vermeden 3m.x4m. boyutunda 1 doğalgaz basınç düzenleme istasyonu (bölge regülatörü) yeri ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:88fef5359bf5",
+   "ozet": "Göztepe Mahallesi'nde 100/1 Sokak'taki Reşat Kınacıgil Parkı'nın bir kısmı ile yaya yolu olan 100/4 Sokak'a asansör ve merdiven kulesi ile bağlantı köprüsü yapılabilmesi için plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b19dcda898dc",
+   "ozet": "Göztepe Mahallesi'nde belediyenin el attığı 832 ada 9 parsel için davayı kazananlara 373.447,64 TL ve faizi, Halil Ahmet Akbaş'a ise yol ve kaldırımda kalan payını tapuda devretmesi şartıyla 44.111,36 TL ödenecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:7cd706af4921",
+   "ozet": "Göztepe Mahallesi'nde 100/1 ve 100/4 sokakların kesişimindeki park alanı ile yaya yoluna denk gelen asansör ve merdiven kulesi ile bağlantı köprüsünün, belediyenin projesindeki haliyle imar planına eklenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:68d9eddc40cb",
+   "ozet": "Göztepe Mahallesi'nde bir sokağa \"Şehit Ulaştırma Er Samet Bütün\" adının verilmesi uygun bulundu; konuyu İzmir Büyükşehir Belediyesi Meclisi değerlendirecek. Hangi sokak olduğu kararda yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:195f8dfa3d54",
+   "ozet": "Göztepe Mahallesi'nde Mustafa Kemal Sahil Bulvarı ile Mithatpaşa Caddesi'ne cepheli 832 ada 10 parseldeki arsanın plandaki yapılaşma sınırının, koruma kurulu kararına göre değiştirilmesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6d8df887e601",
+   "ozet": "Göztepe Mahallesi'nde 838 ada 39 parseldeki arsanın yola denk gelen kısmının parayla satın alınması, Konak Belediyesi'nin 5 yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:91f10bd3212e",
+   "ozet": "Göztepe Mahallesi'nde 838 ada 39 numaralı arsanın 99 numaralı sokağa denk gelen kısmı, belediyenin parayla satın alması için 2010-2014 imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8c42ec1a75d3",
+   "ozet": "Göztepe Mahallesi'nde 832 ada 10 parselin Mithatpaşa Caddesi tarafındaki yapı sınırını değiştirecek, Mustafa Kemal Sahil Bulvarı tarafını aynı bırakacak planın Koruma Bölge Kurulu'na gönderilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:f942fd070c85",
+   "ozet": "Göztepe Mahallesi'nde 832 ada 10 parseldeki korunan taşınmazın Mithatpaşa Caddesi tarafındaki yapı sınırının yeniden düzenlenmesi kabul edildi; Mustafa Kemal Sahil Bulvarı tarafındaki sınır, yaya geçişi engellenmesin diye aynı kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:9284c3d84f54",
+   "ozet": "Göztepe Mahallesi'nde 946 ada 37 parseldeki arsanın Mithatpaşa Caddesi'ne bakan yapılaşma sınırının değiştirilmesi onaylanmadı; mevcut plan aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a481ab16e83c",
+   "ozet": "Selim Gökdemir'in başvurusu kabul edildi: Göztepe Mahallesi'nde 849 ada 4 parseldeki yeni yapının zemin ve 1. katı ticarete, 2. ve 3. katı kültürel tesise ayrılacak. Aralık 2010'da değiştirilerek onaylanan önceki karar iptal edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:99d28dc7009b",
+   "ozet": "Göztepe Mahallesi'nde 849 ada 4 parseldeki yeni yapının zemin ve 1. katı ticaret, 2. ve 3. katı kültürel tesis olacak. Yeni yapı, arsadaki tarihi binanın taban alanını ve yüksekliğini aşamayacak, binaya 10 m'den fazla yaklaşamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e8daaa7f700f",
+   "ozet": "Göztepe Mahallesi'nde ruhsatlı binaların bulunduğu 839 ada 27, 28, 29 ve 47 parsel numaralı arsaların doğusundan geçen imar planı çizgisi, bu arsaların tapudaki sınırına çekildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:18b031352ef5",
+   "ozet": "Göztepe Mahallesi'nde 839 ada 40, 41 ve 42 numaralı arsaların bir kısmını da içeren, 4 kata kadar konut ve 7.00 m'lik yaya yolu için ayrılmış alan, 16 numaralı arsadan itibaren yeşil alana çevrildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:20f504618a47",
+   "ozet": "Göztepe Mahallesi'nde 946 ada 37 parsel ve çevresinde yapılaşma sınırı, mahkeme kararına uyularak doğal koruma alanının dışına çekildi; sınırda 37 parselin sınırları esas alınacak, önceki plan koşulları geçerli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:02c9ed6dd582",
+   "ozet": "Göztepe Mahallesi'nde 946 ada 37 parseldeki arsanın yapılaşma sınırının Susuzdede doğal koruma alanının dışına çekilmesi kabul edildi; yeni sınır, arsanın doğu ve güney kenarına göre çizilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:5a38b5e6bf75",
+   "ozet": "Göztepe Mahallesi'nde 931 ada 2, 3, 5, 7, 11, 12, 13 ve 14 numaralı arsalarla ilgili öneri hakkında henüz karar verilmedi; mahkeme süreci sürdüğü için gündemden çıkarıldı, dava sonuçlanınca değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:077d68967b2d",
+   "ozet": "Göztepe Mahallesi'nde 6443 ada 6 parseldeki Şehit Halit Taş İlköğretim Okulu'nun kuzey cephesinde binanın arsa sınırına en az 5 m uzakta olması ve toplam inşaat alanının en fazla arsa alanı kadar olması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:80e558ed5a05",
+   "ozet": "Göztepe Mahallesi'ndeki Şehit Halit Taş İlköğretim Okulu'na ek bina yapılabilmesi için 6443 ada 6 parselin kuzeyinde binanın arsa sınırına en az 5 m uzakta olması kabul edildi. Toplam inşaat alanı en fazla arsanın 1 katı olabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:edf513b51da8",
+   "ozet": "Göztepe Mahallesi'nde 6449 ada 5 parsel numaralı arsanın okul alanında kalan 72 m2'lik kısmı konut alanına çevrildi; burada artık konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2eee5f04b3a9",
+   "ozet": "Göztepe'deki 6429 ada 1 parselde, 1 katlı dükkan yapılmasını öngören önceki karar mahkemece iptal edildiği için arsa konut alanına çevrildi; buraya bitişik düzende 5 katlı konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:01ee08096083",
+   "ozet": "Göztepe Mahallesi'nde 6449 ada 5 parseldeki arsanın okul alanında kalan 72 m²'lik kısmının konut alanına çevrilmesi kabul edildi; 15 m² değil, 72 m²'lik kısımda konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b72d0c4cbff9",
+   "ozet": "Göztepe Mahallesi'nde 6449 ada 5 parsel numaralı arsanın okul alanında kalan kısmının konut alanına çevrilmesine ilişkin öneri hakkındaki rapor kabul edildi; raporun öneriyi uygun bulup bulmadığı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:84cbb8cb3aaa",
+   "ozet": "Göztepe Mahallesi'nde 6449 ada 20 parseldeki arsanın arkeolojik ve doğal koruma alanı (sit) kararının plandan kaldırılmasına ilişkin komisyon raporu kabul edildi; raporun görüşü metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:8c407724e950",
+   "ozet": "Göztepe Mahallesi'nde 6449 ada 20 parsel numaralı arsadaki arkeolojik ve doğal koruma alanı (sit) işaretinin imar planından kaldırılması kabul edildi; koruma kurulu buradaki sit kararını iptal etmişti.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

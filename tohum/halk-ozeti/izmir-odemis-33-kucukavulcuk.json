@@ -1,0 +1,68 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:d2c4a20215aa",
+   "ozet": "Üçkonak Mahallesi'ndeki 49,55 m²'lik alan, su kuyusu için 5 yıl bedelsiz İZSU'nun kullanımına verildi (oy çokluğuyla). Küçükavulcuk Mahallesi'nde istenen 100 m²'lik alan ise belediyenin yetkisi dışında görüldüğü için verilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küçükavulcuk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üçkonak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a39bb44f0681",
+   "ozet": "Küçükavulcuk Mahallesi'nde belediyeye ait 882 parseldeki 96,50 m²'lik bahçeli kargir evin satılması kabul edildi. Yeri, bitişiğindeki 883 parselle birlikte kullanan Yusuf Sezer'in mirasçıları adına İbrahim Sezer ve ortakları satın almak istemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küçükavulcuk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:8c0e559dce5a",
+   "ozet": "Küçükavulcuk Mahallesi'ndeki belediyeye ait 96,50 m²'lik 882 parselin, İbrahim Sezer ve babaları Yusuf Sezer'in diğer mirasçılarına satılması için henüz karar verilmedi; talep incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e8731baae4d7",
+   "ozet": "Küçükavulcuk Mahallesi'nin içme ve kullanma suyu ihtiyacı için Küçük Çay mevkisindeki 229 numaralı belediye arsasının 25 m²'lik köşesi, 1 su kuyusu açılması amacıyla 5 yıl süreyle ücretsiz olarak İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küçükavulcuk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:94f0451c98ac",
+   "ozet": "Ertuğrul, Kazanlı ve Küçükavulcuk mahalleleri ile Ödemiş merkezdeki 617 ada 10 parselde, yer altı suyunu izlemek için 4 kuyu açılacak. Belediyeye ait bu yerler 5 yıllığına Devlet Su İşleri'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ertuğrul"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kazanlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küçükavulcuk"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

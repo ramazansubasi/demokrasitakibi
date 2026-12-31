@@ -1,0 +1,54 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:d1c60de81556",
+   "ozet": "Konak Hurşidiye Mahallesi'nde 360 ada 22 parseldeki arsanın yapılaşma planı ile yerleşim planının değiştirilmesi kabul edildi; değişiklik, tarihi alanları koruyan Koruma Bölge Kurulu'na iletilecek. Yeni kullanım metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Hurşidiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:77737b6d4da1",
+   "ozet": "Hurşidiye Mahallesi'nde zemin katında Osmanlı mezarı bulunan 360 ada 22 parsel, imar planına korunması gereken tarihi yapı olarak işlendi; buradaki tüm işler Koruma Kurulu'nun kararına göre yürütülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Hurşidiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a6178c7a3623",
+   "ozet": "Konak'ta Hurşidiye ve Yenigün mahallelerinin ortak yolu olan 1308 numaralı sokağa \"Gazi Doktor Zibil\" adının verilmesi, adres karışıklığı ve hizmetlerde aksama yaşanabileceği gerekçesiyle onaylanmadı; sokağın adı değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Hurşidiye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenigün"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:3722111f9887",
+   "ozet": "Hurşidiye Mahallesi'nde bir kısmı turizm ve ticaret, bir kısmı meydan alanında kalan 357 ada, koruma altındaki 71 parsel ve çevresinin imar planı, bugünkü mevcut durum dikkate alınarak değiştirildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Hurşidiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-torbali:6e60896e543e",
+   "ozet": "Belediyenin 2024 bütçesi 1.550.000.000 TL olarak kabul edildi (oy çokluğuyla). 01.01.2024'ten itibaren yeni ücretler geçerli; engelliler, şehit aileleri ve gaziler düğün salonlarını indirimli kullanacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-torbali:5cfdd282d419",
+   "ozet": "Torbalı ile Buca arasında Yeşilköy, Demirci, İstiklal, Bozköy, Çakırbeyli ve Dağkızılca mahallelerinden geçen yaklaşık 26.705 metrelik ilçe sınırı için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:61e04fd57b1c",
+   "ozet": "2021 bütçesi gelir ve gider eşit olmak üzere 167.000.000 TL olarak belirlendi (oy çokluğuyla). 01.01.2021'den itibaren geçerli yeni hizmet ücretleri de kabul edildi; tezgâh başına çöp toplama ücreti 18,52 TL.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-bb:47bda8225cbb",
+   "ozet": "Torbalı'nın Bozköy Mahallesi'nde 6165/3 Sokak'ın adının \"Gülbahçesi Sokak\", 6165/1 Sokak'ın adının \"Begonvil Sokak\" olması onaylanmadı; sokaklar mevcut numaralarıyla anılmaya devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Bozköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:7e39e7c9100e",
+   "ozet": "2019 bütçesi 160.750.000 TL olarak belirlendi. 01.01.2019'dan itibaren geçerli tarifede, çalışma gücü kaybını raporla belgeleyen engelliler başvurursa 1 konut aboneliği için evsel katı atık bedeli ödemeyecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  }
+ ]
+}

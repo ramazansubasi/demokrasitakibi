@@ -1,0 +1,51 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:7d4008538ebb",
+   "ozet": "Veliler Mahallesi'nde 102 ada 77 parsel numaralı arsadaki alan içkili yer bölgesine eklendi; burada içkili işyeri açılması için ruhsat başvurusu yapılabilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Veliler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:978dc4400f4a",
+   "ozet": "Zihni İlhan'ın Veliler Mahallesi'nde 102 ada 77 parseldeki yerin içkili yerler bölgesine alınması isteği hakkında henüz karar verilmedi; konu incelenmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:11d4b31ea135",
+   "ozet": "Veliler Mahallesi'nde 116 ada 1 parseldeki 356,17 m²'lik boş avlulu ev, mahalle camisinin imamına lojman olması için 5 yıllığına ücretsiz olarak Ödemiş İlçe Müftülüğü'nün kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Veliler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f3a87c1ee4a3",
+   "ozet": "Veliler Mahallesi'nde yola cephesi olmayan 102 ada 50 parsele ulaşılabilmesi için, bitişikteki belediyeye ait 102 ada 92 parselin 761,24 m²'lik kısmından bedeli karşılığında 10 yıl süreyle geçiş hakkı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Veliler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6ee19a2eb893",
+   "ozet": "Nazım Ak'ın Veliler Mahallesi'ndeki yolu olmayan 102 ada 50 parseldeki arazisine, belediyeye ait 102 ada 92 parselden geçiş izni verilmesi için henüz karar verilmedi; talep incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

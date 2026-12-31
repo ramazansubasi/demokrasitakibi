@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:939a84d0dff4",
+   "ozet": "Karalar Mahallesi'nde belediyeye ait 121 ada 4 parseldeki arsanın 25 m²'si su kuyusu, 52,50 m²'si kanalizasyon hattının sonuna sızdırmaz foseptik yapılması için İzmir Su ve Kanalizasyon İdaresi'nin kullanımına ücretsiz verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Karalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:7dcd5ff96b80",
+   "ozet": "Karalar Mahallesi'nde 150 ada 15 parseldeki 115,24 m²'lik arsa belediye adına satın alınacak. Düğün salonu ve aşevi için bağışlanan 130,38 m²'lik 150 ada 1 parsel, bina yapmaya yetmiyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Karalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:404c735f21d0",
+   "ozet": "Muslu Çolak'ın Karalar Mahallesi'ndeki 130,38 m²'lik arsasını (150 ada 1 parsel) düğün salonu ve aşevi olarak kullanılması şartıyla belediyeye bedelsiz bağışlaması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Karalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

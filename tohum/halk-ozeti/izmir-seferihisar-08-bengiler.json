@@ -1,0 +1,139 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-seferihisar:d4b78146d721",
+   "ozet": "Bengiler'de 1498,65 m²'lik belediye arsası (5442 ada 5 parsel) 10 yıllığına kiraya verilecek. Tepecik'te 4286 ada 12 parsel ile Atatürk Mahallesi'nde 6470 ada 1, 2, 3 ve 5888 ada 11 parseldeki belediye arsaları satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Bengiler"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Tepecik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1a40b62dae82",
+   "ozet": "Bengiler Mahallesi'ndeki 7 parsel numaralı arsanın sahibi Fedakar Yeşilçayir'in, arsasının Doğanbey-Ürkmez Yöresi imar planının dışında bırakılması için yaptığı itiraz kabul edilmedi; arsa plan sınırları içinde kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Bengiler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b302dd553ce2",
+   "ozet": "Sabri Ürkmez'in Mersin Alanı'ndaki 2926 ve Bengiler'deki 391 parsel ile Mahmut Ürkmez'in Mersin Alanı'ndaki 2925 parsel için yaptığı, arsalarının imar planı dışında bırakılması yönündeki itiraz kabul edilmedi; arsalar plan içinde kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Bengiler"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Mersin Alanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fd1912094fc9",
+   "ozet": "Seferihisar'da İzmir ve İnönü caddeleri, Sığacık'ta 145 Sokak ve Bengiler'de Cumhuriyet Caddesi'nin de olduğu yollarda konutların zemin katına ticaret izni onaylanmadı; ilçe belediyesi öneriyi düzeltip gönderirse yeniden değerlendirilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Bengiler"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Sığacık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f335cf413251",
+   "ozet": "Seferihisar'ın Cumhuriyet, Payamlı, Mersin Alanı ve Bengiler mahallelerinde yaklaşık 233 hektarlık alanın genel kullanımını belirleyen Doğanbey-Ürkmez Yöresi III. Etap planı kabul edildi; planın ayrıntıları metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Bengiler"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Mersin Alanı"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Payamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5badf7e54c44",
+   "ozet": "Seferihisar'da adlar değişti: Atatürk Bulvarı Mustafa Kemal Paşa, Errahman Caddesi Hisar, Ege Caddesi Ege Payamlı, Atatürk Meydanı Mustafa Kemal Atatürk oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Bengiler"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Mersin Alanı"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Payamlı"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Sığacık"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Tepecik"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Turabiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:29081ecb474f",
+   "ozet": "Seferihisar Payamlı'da Havacılar Sitesi önündeki parkın iki kısmına Engin Öktü ve Şahap Can, Bengiler'de Vatan Caddesi No:16'daki parka Hasan Vural adının verilmesi onaylanmadı; park adı verme yetkisi ilçe belediyesinde.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Bengiler"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Payamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:de8aadb01db4",
+   "ozet": "Bornova Yıldırım Beyazıt Mahallesi'nde okul alanı olan 5718 parsel lise alanı oldu. Bina arsanın en fazla 0.60'ına oturabilecek, toplam inşaat alanı arsanın 2.00 katı olabilecek, bina arsa sınırından 5 m içeride yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yıldırım Beyazıt"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:0026a9f0d2d9",
+   "ozet": "Yıldırım Beyazıt Mahallesi'nde Burak Reis Caddesi ile 5137 sokağın kesişimindeki Anadolu Lisesi'nin arsası (5718 parsel) planda \"Lise Alanı\" oldu; binalar arsanın en çok 0.60'ına oturabilecek, sınırlardan 5 m çekilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yıldırım Beyazıt"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:43f3fa40b190",
+   "ozet": "Yıldırım Beyazıt Mahallesi'nde Burak Reis Caddesi ile 5137 sokak kesişimindeki okul arsasında (5718 parsel) yapılaşma koşullarının ve binanın çekme mesafelerinin belirlenmesi için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yıldırım Beyazıt"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:23eb333aee1f",
+   "ozet": "Konak ilçesiyle aradaki yaklaşık 5971 metrelik sınır çizgisi kabul edildi. Sınır Kazımdirik, Çınar, Yıldırım Beyazıt, Barbaros, Gazi Osman Paşa, Tuna, Meriç ve Çamkule mahallelerinden geçiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gazi Osman Paşa"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Meriç"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yıldırım Beyazıt"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:1f8e5f9abaa9",
+   "ozet": "Bornova ile Konak arasındaki yaklaşık 5971 metrelik sınırın Kazımdirik'ten Çamkule'ye uzanan mahalleler boyunca haritada belirlenmesi teklifi için henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

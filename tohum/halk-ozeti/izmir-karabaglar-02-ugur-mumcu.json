@@ -1,0 +1,320 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-karabaglar:3009db43c639",
+   "ozet": "Uğur Mumcu Mahallesi'nde 4171 Sokak No:2'deki isimsiz parka, hava uçak bakım astsubayı Ümit İnce'nin adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Uğur Mumcu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3087bafd4aba",
+   "ozet": "Karabağlar'ın Buca ve Konak sınırındaki Âşık Veysel, Arap Hasan, Bahar, Bahçelievler, Basın Sitesi, Çalıkuşu, Esenyalı, General Asım Gündüz, Osman Aksüner ve Üçkuyular mahallelerinin adres sistemindeki dijital sınırları onaylandı.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Arap Hasan"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Bahar"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Bahçelievler"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Basın Sitesi"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Esenyalı"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "General Asım Gündüz"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Osman Aksüner"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Çalıkuşu"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Üçkuyular"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karabaglar:4737ae37c240",
+   "ozet": "Barış, Cennetoğlu, Çalıkuşu, Günaltay, Yunus Emre, Karabağlar ve Uğur Mumcu mahallelerinde yıkım kararı bulunan okulların arsaları planda eğitim alanı olarak belirlendi; yerlerine yeni okul binaları yapılabilmesi için hazırlanan plan kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Barış"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Cennetoğlu"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Günaltay"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Karabağlar"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Uğur Mumcu"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Yunus Emre"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Çalıkuşu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3e59dbcbb17d",
+   "ozet": "Karabağlar'ın başka ilçeyle komşu olmayan, aralarında Bozyaka, Limontepe, Yunus Emre ve Vatan'ın da olduğu iç mahallelerinin sınırları, yeni adres sistemi için haritada koordinatlarla belirlendi; belediye meclisi bu sınırları kabul etti.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Adnan Süvari"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Ali Fuat Cebesoy"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Bahriye Üçok"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Barış"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Bozyaka"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Doğanay"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "General Kazım Özalp"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Gülyaka"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Kazım Karabekir"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Limontepe"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Maliyeciler"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Metin Oktay"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Refet Bele"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Reis"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Salih Omurtak"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Sarıyer"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Selvili"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Sevgi"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Tahsin Yazıcı"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Umut"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Uğur Mumcu"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Vatan"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Yunus Emre"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Yurdoğlu"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Şehitler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karabaglar:abd79a5c8f31",
+   "ozet": "Karabağlar'ın 25 mahallesinin sınırlarını belirleyen çalışma kabul edildi; Bozyaka, Limontepe, Gülyaka, Vatan ve Yunus Emre de bunların arasında. Sınırların nereden geçtiği karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Adnan Süvari"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Ali Fuat Cebesoy"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Bahriye Üçok"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Barış"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Bozyaka"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Doğanay"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "General Kazım Özalp"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Gülyaka"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Kazım Karabekir"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Limontepe"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Maliyeciler"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Metin Oktay"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Refet Bele"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Reis"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Salih Omurtak"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Sarıyer"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Selvili"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Sevgi"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Tahsin Yazıcı"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Umut"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Uğur Mumcu"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Vatan"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Yunus Emre"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Yurdoğlu"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Şehitler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karabaglar:6c72845de64e",
+   "ozet": "Uğur Mumcu Mahallesi'nde 30874 ada 2 parseldeki 206,00 m²'lik arsanın belediyeye ait 16,00 m²'lik hissesi, bedeli karşılığında arsanın diğer ortağına satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Uğur Mumcu"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

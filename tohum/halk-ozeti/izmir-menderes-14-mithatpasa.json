@@ -1,0 +1,125 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:e2efd9b860b3",
+   "ozet": "Menderes'te Gölcükler, Kemalpaşa, Kasımpaşa, Mithatpaşa, Cüneytbey, Altıntepe, Barbaros ve Gazipaşa mahallelerinde belirlenen cadde ve sokaklarda binaların zemin katında ticari kullanıma izin verildi; sokak adları metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Altıntepe"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Cüneytbey"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gazipaşa"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gölcükler"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kasımpaşa"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kemalpaşa"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Mithatpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4fb8f2c36091",
+   "ozet": "Mithatpaşa Mahallesi'nde 196, 239 ve 249 adalardaki plan çizim hatası düzeltildi, 50 adadaki değişiklik onaylanmadı. Cüneytbey Mahallesi'nde 199, 1019 ve 1020 adaların planı, ada ayrım çizgileri kaldırılarak 2007'deki haline göre düzenlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Cüneytbey"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Mithatpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7ffe4c677209",
+   "ozet": "Menderes'te imar planı itirazlarının bir kısmı kabul edildi: Cüneytbey'de 1187 ada 1 parsel hastane, Kemalpaşa'da 2078 ada 1 parsel cami, park ve yol alanı oldu. Barbaros'taki itirazlar ve Mithatpaşa'daki trafo alanı değişikliği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Cüneytbey"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gölcükler"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kasımpaşa"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kemalpaşa"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Mithatpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dab8a8be742a",
+   "ozet": "Menderes'in Mithatpaşa, Kasımpaşa, Cüneytbey ve Gölcükler mahallelerindeki yeşil alanlarda, doğalgaz basıncını düzenleyen tesisler için 3 m x 4 m'lik yerler ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Cüneytbey"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gölcükler"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kasımpaşa"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Mithatpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d98969a620d3",
+   "ozet": "Mithatpaşa Mahallesi'nde 449 ve 450 numaralı imar adaları arasındaki 7 m'lik yaya yolunun, oradaki yapının güneyinden geçecek şekilde kaydırılması onaylanmadı; yolun plandaki yeri değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Mithatpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

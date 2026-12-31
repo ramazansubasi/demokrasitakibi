@@ -1,0 +1,586 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:67d72a36fdce",
+   "ozet": "Halkapınar Mahallesi'nde 8533 ada 1 parselin kuzeyindeki park alanına GDZ Elektrik için 6.00 m x 4.00 m'lik trafo yeri ayrılması onaylanmadı; Yenişehir bölgesinin Büyükşehir'ce hazırlanan üst planı henüz kesinleşmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:1ed71f541b10",
+   "ozet": "Halkapınar Mahallesi'nde 8530 ada 1 parselin doğusundaki park alanında 6.00 m x 4.00 m'lik yer elektrik trafosuna ayrıldı. Kazı, ağaçlara ve köklerine zarar vermeden yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:59b247f17222",
+   "ozet": "Halkapınar Mahallesi'nde 8529 ada 1 parselin kuzeyindeki park alanında 6.00 m x 4.00 m'lik yer, GDZ Elektrik'in trafosu için ayrıldı. Trafo, mevcut ağaçlara zarar vermeden yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:6f1c0ce9d473",
+   "ozet": "Halkapınar Mahallesi'nde 8577 ada 1 parselin doğusundaki park alanında, GDZ Elektrik'in 6.00 m x 4.00 m'lik bir trafo yeri ayrılması isteği kabul edildi; yapım sırasında mevcut ağaçlara zarar verilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:38b396eaa695",
+   "ozet": "Halkapınar Mahallesi'nde belediyeye ait 486,00 m²'lik arsanın (3595 ada, 339 parsel), belediye şirketi Merbel A.Ş.'nin borçlarına karşılık Sosyal Sigortalar Kurumu'na satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6000e349cb40",
+   "ozet": "Halkapınar Mahallesi'nde Mürselpaşa Caddesi'ni Gıda Çarşısı'na bağlayacak araç alt geçidinin yapılabilmesi için imar planının projeye göre değiştirilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f14bd4d80d68",
+   "ozet": "Gençler için Dijital Gençlik Merkezi, Umurbey'deki Tarihi Havagazı Fabrikası yerine Halkapınar'da Şehitler Caddesi No:140'taki Meslek Fabrikası binasının 1. katında 5 yıl hizmet verecek. Proje koordinatörü Fehime Sevinç Ustabaş yerine Sevgi Bandırma Sevimli, yedeği Simge Beştemir Erkin oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6f42546cf61b",
+   "ozet": "Halkapınar Mahallesi'ndeki park alanının içinde 5.00 m x 8.00 m büyüklüğünde bir yerin elektrik trafosuna ayrılması onaylanmadı; burası park alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:d37efb107ec5",
+   "ozet": "Halkapınar Mahallesi'nde 7805 ada 3 parselin kuzeyindeki, planda park olarak ayrılmış kamuya ait alanda 1 adet elektrik trafosu için yer ayrılması kabul edildi. Öneri GDZ Elektrik'ten geldi; alanda ağaç ve yapılmış park yok.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:19ad830b92db",
+   "ozet": "Halkapınar Mahallesi'nde 8510 ada 4 parseldeki arsanın belediyeye ait 1455,73 m²'lik payının, ortaklardan Keşif 5 Konut Yapı Kooperatifi'ne satılması onaylanmadı. Diğer ortaklar: Memnune Şener, Zeki Horzum, Onur Horzum, Oben Kara, Özen Keskinol, Nedret Yalçın, Fikret Kaçamak ve Hicran Şentürk.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f965eb4a364c",
+   "ozet": "Halkapınar Mahallesi'ndeki 8502 ada 1 parsel numaralı arsada yapılaşma planının değiştirilmesi kabul edildi; plan, kültür varlıklarını koruma kuruluna gönderilecek. Arsada neyin değişeceği karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:d301e612a320",
+   "ozet": "Halkapınar Mahallesi'nde 8502 ada 1 parseldeki hastane arsasında yapılacak binanın Halkapınar Şehitliği'nden 10 metre uzakta olması kabul edildi. Arsa hastane alanı olarak kalıyor, en fazla 20 kat sınırı değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4a2c3ed4c1a9",
+   "ozet": "Halkapınar Mahallesi'nde Mürselpaşa Yan Yolu ile 1558 Sokak'ın birleştiği kavşakta kalan, korunması gereken kültür varlığı olarak tescilli baca, imar planlarına işlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:36ff33f539e8",
+   "ozet": "Halkapınar Mahallesi'nde Mürselpaşa Caddesi ile Gıda Çarşısı'nı bağlayacak araç alt geçidi için hazırlanan imar planı değişikliği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:53e22d22ca5a",
+   "ozet": "Halkapınar Mahallesi'nde 1558 Sokağın güneyindeki park alanının içinde 4.00 m × 4.00 m'lik bir yer, regülatör (elektrik ya da gaz gibi hatlarda akışı düzenleyen cihaz) için ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7a15a37c9ae0",
+   "ozet": "Alsancak Liman Arkası ve Salhane bölgesinde ve Halkapınar Mahallesi'ndeki 8502 ada 1 parselde binaların kaç kat olabileceğini belirleyen plan değişiklikleri kabul edildi; yeni kat sayıları karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:e8fc863e99b7",
+   "ozet": "Alsancak Liman Arkası ve Salhane'de serbest olan bina yüksekliğine sınır geldi: iş merkezi alanlarında 200 ya da 150, turizm-ticarette 100, tescilli yapıların yoğun olduğu kesimde 50 metre.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c3098a149349",
+   "ozet": "Halkapınar Mahallesi'ndeki 8502 ada 1 parsel numaralı arsanın hastane alanı olması, Koruma Kurulu'na gönderilmesi şartıyla kabul edildi; toplam inşaat alanı arsanın en fazla 3.50 katı olabilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:d84a12d3b77a",
+   "ozet": "Halkapınar Mahallesi'ndeki 8502 ada 1 parsel numaralı arsada ne yapılabileceğine ilişkin plan değişikliği kabul edildi (oy çokluğuyla). Yeni kullanımın ne olduğu karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d97b66424c93",
+   "ozet": "Halkapınar ile Mersinli mahalleleri arasında, Arap Deresi üzerine yaya köprüsü yapılmasını sağlayacak plan değişikliği onaylanmadı. Köprünün detay projesi sunulmadı, 1201/8 Sokak girişindeki dar kaldırımda yeterli yer olup olmadığı da belirlenemedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Mersinli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:346602c92aa8",
+   "ozet": "Arap Deresi'nin üzerine, Halkapınar Mahallesi'ndeki 8515 ada 1 parsel ile Mersinli Mahallesi'ndeki 8537 ada 1 parsel arasına yaya köprüsü yapılabilmesi için plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Mersinli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1737a44b2438",
+   "ozet": "Halkapınar Mahallesi'nde sağlık tesisine ayrılan 8502 ada 1 parsel numaralı arsa için yeni yapılaşma koşulları kabul edildi (oy çokluğuyla). Koşulların ayrıntısı, örneğin kat sayısı ya da yükseklik, karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:76099ef5e39c",
+   "ozet": "Halkapınar Mahallesi'nde yanlışlıkla işaretlenen 1454 ada 7 parsel numaralı arsa, belediyenin 2015-2020 yıllarını kapsayan imar programından çıkarıldı; bu programda yer alan, belediyenin arsayı parayla satın alması işleminden vazgeçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6de94be43719",
+   "ozet": "Halkapınar Mahallesi'nde belediyeye ait 8547 ada 1 parselde, ESHOT tesislerine elektrik sağlayacak 15,00 m²'lik trafo ile yer altı kablo hattının yerini kullanma hakkı 1,00 TL sembolik bedelle TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:936ac63340e8",
+   "ozet": "Halkapınar Mahallesi'nde Mürselpaşa Bulvarı'na paralel, 17 m genişliğinde planlanan yola denk gelen arsa ve yapıların belediyece parayla satın alınması, 2015-2020 imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:26a64b20af3f",
+   "ozet": "Halkapınar Mahallesi'nde Mürselpaşa Bulvarı'na paralel, planda 17 m genişliğindeki yolun üzerinde kalan yapıların belediyece parayla satın alınması 2015-2020 imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:864c0940e5ca",
+   "ozet": "Halkapınar Mahallesi'nde 8502 ada 1 parseldeki 13.234,00 m²'lik arsanın belediyeye ait 3.472,00 m²'lik payının, arsanın diğer ortağı Başkent Üniversitesi'ne satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:4844ae2dec63",
+   "ozet": "Halkapınar Mahallesi'nde 8502 ada 1 parseldeki arsanın belediyeye ait 3.472,00 m²'lik hissesinin Başkent Üniversitesi'nin kullanımına verilmesi ve sembolik bedelle devredilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5f1173ab2d1b",
+   "ozet": "Halkapınar Mahallesi'nde 8547 ada 1 parseldeki ESHOT arsasına yapılacak elektrik trafosu tesisi GDZ Elektrik'e devredilecek; şirket 85.482,80 TL'lik yapım bedelini ESHOT'a geri ödeyecek. Sözleşmeyi imzalama yetkisi ESHOT'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:11863ef5e636",
+   "ozet": "Halkapınar Mahallesi'nde koruma altındaki tarihi yapının bulunduğu 1443 ada 7 parselin plan sınırlarının düzeltilmesi ve buraya 2 trafo yeri ayrılması kabul edildi; öneri, Kültür Varlıklarını Koruma Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:483f0df4a1f0",
+   "ozet": "Halkapınar Mahallesi'nde Halkapınar Şehitliği yanındaki park alanında, tarihi Un Fabrikası'na doğalgaz verilebilmesi için 3 m x 4 m'lik doğalgaz basınç düzenleme istasyonu (bölge regülatörü) yeri ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4845a82cf99b",
+   "ozet": "Halkapınar Mahallesi'nde restore edilen Tarihi Un Fabrikası'nın elektriği için TEDAŞ'a ait trafonun yeri değiştirilecek, belediye adına ayrı bir trafo kurulacak. Gediz Elektrik ile protokolü imzalama yetkisi Büyükşehir Belediye Başkanı'na verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:332220617ac7",
+   "ozet": "Halkapınar Mahallesi'nde 8511 ada ile 8512 ada arasındaki 10 metre genişlikteki yaya yolu, arsaların batı sınırına kaydırılacak; yapı yoğunluğu artmayacak. Arsa sahibinin takas talebini ilçe belediyesi değerlendirecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:f7093e1b22dd",
+   "ozet": "Halkapınar Mahallesi'nde 8511 ada ile 8512 ada arasındaki 10 metrelik yaya yolunun, 8511 ada 2 parselden yer ayrılarak arsaların batı sınırına kaydırılması kabul edildi; yapı yoğunluğu artmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:d7addf2bdfb0",
+   "ozet": "Halkapınar Mahallesi'nde 8547 ada 1 parsel numaralı arsanın yalnızca bölge otoparkına ayrılan kısmında artık belediye hizmet binası da yapılabilecek; toplam inşaat alanı, arsa alanının en fazla 3.00 katı olabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fbe9302c51fa",
+   "ozet": "Mersinli Mahallesi'ndeki 8547 ada 1 parselde, tramvay deposunun yanındaki bölge otoparkı alanına belediye hizmet binası da yapılabilecek; arsadaki toplam inşaat alanı sınırı arsa alanının 3 katı oldu (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:13e2ad0c34fc",
+   "ozet": "Halkapınar Mahallesi'nde planda katlı otopark alanı olarak görünen 8547 ada 1 parsel numaralı arsanın SGK'ya ait 1/2 hissesinin belediyece parayla satın alınması 5 yıllık imar programına eklendi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:969a500912a8",
+   "ozet": "Halkapınar Mahallesi'nde 1443 Sokak'taki parkta planlanan üç trafo yerinden biri, 1082 Sokak ile 1203/12 Sokak'ın kesiştiği yerdeki park alanına taşınacak; 4.60 m x 7.50 m'lik trafo yer altında yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:62638993355d",
+   "ozet": "Halkapınar Mahallesi ve çevresine elektrik sağlamak için 1443 Sokak'taki parkta planlanan üç trafo yerinden biri, 1082 Sokak ile 1203/12 Sokak'ın kesişimindeki parka taşınacak. Trafo yeraltında yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0d74e752cd74",
+   "ozet": "Halkapınar Mahallesi'ndeki 4.370 m²'lik arsada (1443 ada 7 parsel) Türkiye Elektrik Kurumu'na ait 1/9 pay ve üzerindeki tesislerin 1.550.000,00 TL bedelle belediyeye alınması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1c83da7348b9",
+   "ozet": "Halkapınar Mahallesi'nde 1443 ada 30 parselin sahibi Atila Tanık'ın Yeni Kent Merkezi planına itirazı reddedildi: En küçük arsa büyüklüğü 2500 m2'ye inmedi, 5000 m2 kaldı; yapı hakkının arsanın neresinde verileceği bu planda belirlenmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dc475443095b",
+   "ozet": "Halkapınar Mahallesi'ndeki yeşil alanda, yer altına yapılması şartıyla 4.60 m x 7.50 m büyüklüğünde 3 elektrik trafosu için yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bfb5efd4a646",
+   "ozet": "Halkapınar Mahallesi'nde özelleştirilecek 1443 ada 37 ve 1454 ada 23 parsellerin imar planı değişikliği bu haliyle onaylanmadı; Özelleştirme İdaresi'nden plan notlarını değiştirip planı yeniden hazırlaması istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3c3d8c51a344",
+   "ozet": "Halkapınar Mahallesi'ndeki 1443 ada 36 parselin sahibi Mustafa Burak Usmen adına avukatı Nimet Haytabay'ın Yeni Kent Merkezi planındaki değişikliklere yaptığı itiraz kabul edilmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ca5a32b323e1",
+   "ozet": "Halkapınar Mahallesi'nde 3595 ada 329 parsel numaralı arsa, büyük ölçekli iş ve ticaret merkezi alanı oldu; yapılabilecek toplam inşaat alanı, arsa alanının 1.2 ve 1.3 katı olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:541f66976e0f",
+   "ozet": "Ayşe Duran Talu'nun, Konak'ta Halkapınar Mahallesi 1443 ada 42 parsel ile tapuda \"Tepecik\" olarak geçen bölgedeki 2601 ada 142 parsel için Yeni Kent Merkezi planına yaptığı itiraz kabul edilmedi; plan bu arsalarda değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:740c18cc04b9",
+   "ozet": "Halkapınar Mahallesi'ndeki 1443 ada 36 numaralı arsanın sahibi Mustafa Burak Usmen'in Yeni Kent Merkezi planına yaptığı itiraz kabul edilmedi; plan bu arsa için değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:97a87b470fe9",
+   "ozet": "Halkapınar Mahallesi'ndeki 1443 ada 36 parselin sahibi Mustafa Burak Usmen'in Yeni Kent Merkezi planına yaptığı itiraz için henüz karar verilmedi; konu İmar ve Bayındırlık Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9fa8f48b6d90",
+   "ozet": "Ayşe Duran Talu'nun, Konak'ta Halkapınar'daki 1443 ada 42 parsel ve Tepecik'teki 2601 ada 142 parsel için Yeni Kent Merkezi planına yaptığı itiraz hakkında henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a5882a0c4a35",
+   "ozet": "Ahmetağa Mahallesi'ndeki 610,25 m²'lik İZSU hizmet binası ile Halkapınar Mahallesi'ndeki 4370 m²'lik eski Devlet Güvenlik Mahkemesi binasının (8/9'u belediyenin), 2.100.000,00 YTL bedel üzerinden başa baş takas edilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:ca81d9e65771",
+   "ozet": "Halkapınar'da 3595 ada 329 parseldeki arsanın büyük ölçekli iş ve ticaret merkezi alanı olması kabul edildi; arsaya, toplam inşaat alanı arsa alanının 1.2 katını geçmeyecek şekilde bina yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:c76bbcc1ee13",
+   "ozet": "Halkapınar Mahallesi'nde 3638 ada 1 parseldeki otopark alanının ayrılıp emniyet hizmetlerine verilmesi onaylanmadı; çevredeki parsellerin de kullanım hakkı olan yer otopark olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:da5e0596682b",
+   "ozet": "Halkapınar'da 2195 ada 1 parseldeki arsanın Metropoliten Aktivite Merkezi (büyük iş ve ticaret bölgesi) alanından çıkarılıp akaryakıt istasyonu yapılması görüşüldü; kabul mü ret mi edildiği karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

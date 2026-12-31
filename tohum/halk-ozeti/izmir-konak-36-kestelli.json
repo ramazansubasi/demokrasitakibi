@@ -1,0 +1,82 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:8d9b02322144",
+   "ozet": "Kestelli Mahallesi'ndeki 2381 numaralı yapı adasında, güncellenen arsa sınırı kayıtlarına göre iki koruma planı arasındaki uyumsuzluğu giderecek plan değişikliği kabul edildi; değişikliğin ayrıntıları metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kestelli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7bba82fc2c67",
+   "ozet": "Kestelli Mahallesi'nde 3639 adada bina yerleri ve kullanım sınırlarının yeniden çizilmesi, 13 parselin korunan kültür varlığı olarak plana işlenmesi kabul edildi; plan, kültür varlıklarını koruma kuruluna gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kestelli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:d588fdd77e2b",
+   "ozet": "Kestelli Mahallesi'nde 3639 ada 13 parsel, korunması gereken kültür varlığı olarak plana işlendi. 3639 adada küçük el sanatlarına da açık ticaret alanı ile turizme yönelik ticaret alanının sınırları yeniden çizildi; ikisi de 3 katlı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d50c6b928e17",
+   "ozet": "Kestelli Mahallesi'ndeki 189 ada 6 parselin, korunması gerekli kültür varlığı olarak imar planına işlenmesi kabul edildi; plan değişikliği Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kestelli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:f86b6f9bba9f",
+   "ozet": "Kestelli Mahallesi'ndeki 189 ada 6 parselin, korunması gereken kültür varlığı olarak imar planına işlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kestelli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4f145dfdaf9e",
+   "ozet": "Kestelli Mahallesi'nde 189 ada 21 parseldeki arsanın plandaki \"korunması gerekli kültür varlığı\" işaretinin kaldırılması kabul edildi; değişiklik Kültür Varlıklarını Koruma Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kestelli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:90026d31123c",
+   "ozet": "Kestelli'de 184 ada 2 parsel ile Akıncı'da 374 ada 30 parseldeki vakıf binaları, ayrı ayrı aylık 400,00 TL sabit kirayla 25 yıllığına kiralanacak; onarılıp mahalleliye meslek edindirme ve sosyal gelişme kursları için kullanılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Akıncı"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kestelli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:0a8d7ab6dba0",
+   "ozet": "Belediyenin Göçbeyli, Armağanlar, Sindel ve Yeniler'deki birer, Ferizler'deki iki taşınmazı değer tespitinden sonra satılacak. Çakırlar'da 106 parsel ile Çamköy'de 125 ada 16 parsel satılmayacak, mahalle yararına projeler için belediyede kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Armağanlar"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ferizler"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Göçbeyli"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Sindel"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yeniler"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Çakırlar"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Çamköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

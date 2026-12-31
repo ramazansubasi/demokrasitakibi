@@ -1,0 +1,57 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:f406988bccd8",
+   "ozet": "Akçenger Mahallesi'ndeki 115 ada 7 parsel ile Çeltikçi Mahallesi'ndeki 128 ada 1 parsel numaralı arsaların birleştirilip yeniden ikiye ayrılması kabul edildi; karar İzmir Büyükşehir Belediyesi'nin onayına gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Akçenger"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Çeltikçi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:e8fef1c94836",
+   "ozet": "Akçenger Mahallesi'ndeki 115 ada 7 parsel ile Çeltikçi Mahallesi'ndeki 128 ada 1 parsel numaralı arsaların birleştirilip ikiye ayrılması için henüz karar verilmedi; konu yeniden görüşülmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Akçenger"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Çeltikçi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:f0d3a40df851",
+   "ozet": "Akçenger Mahallesi'ndeki 115 ada 7 parsel ile Çeltikçi Mahallesi'ndeki 128 ada 1 parselde arsa birleştirme, ayırma ve sınır değişikliği için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:c2fea984a193",
+   "ozet": "Akçenger Mahallesi'ndeki 116 ada 1 parsel ile Tırmanlar Mahallesi'ndeki 112 ada 58 parselin birleştirilmesi kabul edildi; oluşacak yeni arsa Tırmanlar sınırlarına girecek. Karar, İzmir Büyükşehir Belediyesi'nin onayına gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Akçenger"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Tırmanlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

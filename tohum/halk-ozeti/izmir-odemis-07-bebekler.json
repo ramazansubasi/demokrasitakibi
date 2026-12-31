@@ -1,0 +1,38 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:3d17a9f0bc87",
+   "ozet": "Ödemiş'te Rahmanlar İçme Suyu Barajı'nın su toplama havzasında kalan Dereuzunyer ve Bebekler mahalleleri için belirlenen yeni yerleşim alanındaki sokaklara Baraj, Orman, Kanal ve Manzara adları verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bebekler"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Dereuzunyer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d90b56a40248",
+   "ozet": "Baraj havzasında kaldığı için yeni yerleşim alanı belirlenen Dereuzunyer Mahallesi'nde 4 sokağa Baraj, Orman, Kanal ve Manzara adlarının verilmesi uygun bulundu; karar İzmir Büyükşehir Belediyesi'ne gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Dereuzunyer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:92ebd0b28aa8",
+   "ozet": "Dereuzunyer Mahallesi'nin baraj havzası nedeniyle belirlenen yeni yerleşim alanındaki 4 sokağa isim verilmesi konusunda henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

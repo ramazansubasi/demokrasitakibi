@@ -1,0 +1,589 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:7af1c276d004",
+   "ozet": "Ödemiş'in Umurbey, Emmioğlu, Üç Eylül, Cumhuriyet ve Atatürk mahallelerinde 16 elektrik trafosu yeri kabul edildi: 14'ü zaten yerinde bulunan trafolar, yeni belirlenen 2 trafo ise yer altında yapılacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b7b19bc2393a",
+   "ozet": "Ödemiş Üçeylül Mahallesi'nde 830 ada 124 parsel numaralı arsanın bulunduğu alanda, Güney Çevre Yolu planına yapılan itirazlar üzerine hazırlanan plan değişikliği kabul edildi; neyin değiştiği karar metninde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d1a6f5c91167",
+   "ozet": "Ödemiş Üç Eylül Mahallesi'nde Güney Çevre Yolu planına yapılan itirazlar üzerine, 1246 ada 412 parseldeki arsanın bulunduğu alanda imar planının değiştirilmesi kabul edildi; değişikliğin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:7cdc58a35639",
+   "ozet": "Üç Eylül Mahallesi'nde park alanında kalan 830 ada 124 parselin sahipleri Sadık Ekici, Mustafa Hadim, Ali Hadim, Suzan Hadim, Hamide Badem ve Ayşe Orhan'ın itirazı kabul edildi; arsa, parsellerin yeniden düzenleneceği 13. Etap bölgesine eklenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a3e190d36629",
+   "ozet": "Üç Eylül Mahallesi'nde 1246 ada 412 parseldeki arsanın sahibi Mehmet Tuna'nın imar planına itirazı kabul edildi; yeni planda 2 kat görünen yapı hakkı 4 kat olarak düzeltilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a4cffe66ea96",
+   "ozet": "Üç Eylül Mahallesi'nde Sabahattin Kaptan'ın, 756 ada 398 parseldeki arsasının planda yeşil alan olmasına itirazı reddedildi. Bölgedeki tüm arsalardan eşit oranda pay kesilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fb27520aa3ae",
+   "ozet": "Ödemiş'teki Türkan Saylan, Serpil Yanbastı ve Üç Eylül Mahallesi çocuk evlerinin aylık ücreti yarım gün 250,00 TL, tam gün 600,00 TL oldu. Dar gelirli aileler, başvuruları uygun bulunursa ücret ödemeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4a426f2fe2a4",
+   "ozet": "Ödemiş Üç Eylül Mahallesi'nde 412 ada 80 parsel belediye hizmet alanı olarak kalıyor; buraya 6 kata kadar sosyal tesis ve yurt yapılabilecek. Arsanın yalnızca sosyal tesis alanına çevrilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1e46f5102e48",
+   "ozet": "Türkan Saylan, Serpil Yanbastı ve Üç Eylül Mahallesi çocuk evlerinde aylık ücret yarım gün 250,00 TL, tam gün 600,00 TL oldu. Başvurusu uygun bulunan dar gelirli ailelerin çocuklarından ücret alınmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ecbd8b73a653",
+   "ozet": "Türkan Saylan, Serpil Yanbastı ve Üç Eylül Mahallesi çocuk evlerinin tam gün ve yarım gün hizmetine göre hazırlanan yeni ücretlere henüz karar verilmedi, konu komisyona gönderildi. Ücretler karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fb00555a7fba",
+   "ozet": "Üç Eylül Mahallesi'nde 412 ada 80 parseldeki 6.352,93 m²'lik belediye arsasına 6 katlı öğrenci yurdu yapılabilmesi için plan değişikliği kabul edildi; İzmir Büyükşehir Belediyesi onaylarsa kesinleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6cea1786bcf7",
+   "ozet": "Üç Eylül Mahallesi'nde öğrenci yurdu için ayrılan 6.352,93 m²'lik arsada (412 ada 80 parsel) 6 kata kadar bina yapılabilmesi teklifi hakkında henüz karar verilmedi; teklif incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:00fc7cd0f1f1",
+   "ozet": "Üç Eylül Mahallesi'ndeki 437 ada 10 parselin sahipleri Mahmut Üzümcü, Mualla Üzümcü ve Kahraman Barış Günar'ın İzmir Yolu çevresi imar planına itirazı reddedildi; arsa planda motodrag pisti, resmi kurum, sağlık, yol, otopark ve imalathane alanında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:304239cd6eae",
+   "ozet": "Üç Eylül Mahallesi'ndeki 438 ada 27 parselin sahipleri Firuzan Yörükoğlu, Rezzan Kocakuşan ve Abdülkadir Çolakoğlu'nun plana itirazı reddedildi; arsada yapılarının bulunduğu kısmın imalathane alanı olması, 40 metre şartı sağlanmadığı için onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:9569afa6db58",
+   "ozet": "Ferit Urgan'ın Üç Eylül Mahallesi'ndeki 437 ada 6 parsel için imar planına yaptığı itiraz reddedildi. Karayolları'nın satın alıp yola kattığı arsa artık ona ait değil; planda 40 metre genişliğindeki Çevre Yolu içinde kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:dfa1071fe77a",
+   "ozet": "Üç Eylül Mahallesi'nde 433 ada 20, 12 ve 26 parsellerin sahibi Refika Damla adına avukatları Fatoş Sezen Cerit ve Keziban Tülek Özben'in İzmir Yolu çevresi imar planına yaptığı itiraz reddedildi; plan bu arsalar için değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1a13e7a4c7c5",
+   "ozet": "Ferit Urgan'ın, Üç Eylül Mahallesi'nde tarım yaptığını belirttiği 437 ada 6 parseldeki arsası için İzmir Yolu çevresi imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:47012270a29f",
+   "ozet": "Mahmut Üzümcü, Mualla Üzümcü ve Kahraman Barış Günar'ın, Üç Eylül Mahallesi 437 ada 10 parseldeki arsalarının planda park, ticaret, sağlık ve yol alanında kalmasına itirazı için henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:8a2049bc450e",
+   "ozet": "Firuzan Yörükoğlu, Rezzan Kocakuşan ve Abdülkadir Çolakoğlu, Üç Eylül Mahallesi'ndeki 438 ada 27 parselin yeşil alan, yol ve kamu hizmet alanı olarak planlanmasına itiraz etti. İtiraz hakkında henüz karar verilmedi, komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ce644b82e11e",
+   "ozet": "Üç Eylül Mahallesi'nde 433 ada 20, 12 ve 26 numaralı arsaların sahibi Refika Damla adına avukatları Fatoş Sezen Cerit ve Keziban Tülek Özben'in İzmir Yolu çevresi imar planına itirazı için henüz karar verilmedi; itiraz komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a3f926e35f48",
+   "ozet": "Ödemiş Üçeylül Mahallesi'nde sanayi alanındaki 431 ada 33 parsele biyokütle enerji tesisi kurulabilmesi onaylanmadı; kurum görüşleri eksik, tesis yerleşim alanlarına 250 metre mesafe şartını da sağlamıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:38af1ead23a6",
+   "ozet": "Üç Eylül Mahallesi'nde sanayi alanındaki 431 ada 33 parsele enerji üretim tesisi kurulabilmesi için Muhittin Girgin'in yaptığı başvuru hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4352534c9757",
+   "ozet": "Üç Eylül Mahallesi'nde sanayi alanındaki 431 ada 33 parsel numaralı arsaya biyokütle enerji tesisi kurulabilmesi kabul edildi; karar Büyükşehir Belediyesi'nin onayına gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:124c7e2b07aa",
+   "ozet": "Üç Eylül Mahallesi Kantarcı Sokak No: 6'daki belediyeye ait Taziye Evi binası, kaymakamlık hizmetlerinde kullanılmak üzere 10 yıllığına ücretsiz olarak Ödemiş Kaymakamlığı'nın kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:45b7de4b4a50",
+   "ozet": "Üç Eylül Mahallesi Kantarcı Sokak No:6'daki Taziye Evi'nin 43,70 m²'lik kuzey kısmı, Kur'an kursu ve din eğitimi yapılmadığı için İlçe Müftülüğü'nden geri alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c5ead7046225",
+   "ozet": "Ödemiş'in Üçeylül Mahallesi'ndeki 442 ada 4 ve 5 numaralı arsalara atık su arıtma tesisi yapılabilmesini sağlayan imar planları kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:517ca0858828",
+   "ozet": "Üç Eylül Mahallesi'nde 442 ada 4 ve 5 parsel numaralı arsalara Ödemiş Süt Ürünleri şirketinin atık su arıtma tesisi yapma teklifi için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:88a1289d75fa",
+   "ozet": "Üç Eylül Mahallesi Eşmentepe'de 442 ada 4 ve 5 numaralı arsalara süt ürünü tesislerinin atık suyu için arıtma tesisi yapılmasını sağlayacak planlar uygun bulundu; İzmir Büyükşehir Belediyesi onaylarsa kesinleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c6b3554f5861",
+   "ozet": "Ödemiş'in Üç Eylül Mahallesi'ndeki 5555.87 m²'lik arsa (412 ada, 79 parsel), yol ve yapım gibi fen işleri hizmetlerinde kullanması için 5 yıllığına ücretsiz olarak Ödemiş Belediyesi'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:2cb1614b8f53",
+   "ozet": "Üç Eylül Mahallesi Eşmentepe'deki 12.126 m²'lik alanda (442 ada, 4 ve 5 parsel) atık su arıtma tesisi için Bakanlıktan kamu yararı kararı istenmesi konusunda henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:bbc9394e3605",
+   "ozet": "Üç Eylül Mahallesi Eşmentepe'de 442 ada 4 ve 5 parseldeki toplam 12.126 m²'lik alan, süt fabrikalarının atık suyunu arıtacak tesis için uygun bulundu. Yapılabilmesi için Çevre ve Şehircilik Bakanlığı'ndan kamu yararı kararı alınması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c6b1f5efed66",
+   "ozet": "Üç Eylül Mahallesi'nde 756 ada 69 parseldeki Taziye Evi'nin bir bölümü, Kur'an kursu ve din eğitimi için 5 yıllığına ücretsiz olarak İlçe Müftülüğü'nün kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d5e69be74f4c",
+   "ozet": "Üç Eylül Mahallesi Kantarcı Sokak No: 2'deki mahalle evi artık İlçe Müftülüğü'nün kullanımında olmayacak. Çocuk evi olarak verilen binanın gündüz bakım evi ve diğer sosyal faaliyetler için kullanılması planlanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3df60daf97b8",
+   "ozet": "Üç Eylül Mahallesi'nde belediyeye ait 412 ada 80 parseldeki 6.352,93 m²'lik arsa, öğrenci yurdu yapılması için 25 yıl süreyle ücretsiz olarak Gençlik ve Spor Bakanlığı'nın kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:66de95972c26",
+   "ozet": "Üç Eylül Mahallesi'nde belediyeye ait 6.352,93 m2'lik arsanın (412 ada 80 parsel) öğrenci yurdu yapılması için Gençlik ve Spor Bakanlığı'nın kullanımına verilmesine henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:51192b626a30",
+   "ozet": "Üç Eylül Mahallesi'nde 1246 ada 393 ve 394 parsel sahibinin yeni imar planına itirazı kabul edildi; adanın tamamında plan yenilenmeden önceki \"B-4\" yapılaşma koşulu (bitişik düzende 4 kat) uygulanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:42f7e7e1e745",
+   "ozet": "Üç Eylül Mahallesi'nde Mehmet Çelti'ye ait 756 ada 251 parsel numaralı arsanın yeşil alandan konut alanına çevrilmesi isteği reddedildi; arsa planda yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c9d69cca510a",
+   "ozet": "Üç Eylül Mahallesi'nde Mehmet Tuna'nın 1246 ada 393 ve 394 parsellerdeki arsaları için yaptığı itiraz kabul edildi; yeni planda 2 kata düşürülen bina yüksekliği, önceki plandaki gibi 4 kat olacak şekilde düzeltilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d2cf18547cda",
+   "ozet": "Üç Eylül Mahallesi'ndeki 438 ada 8 parsel numaralı arsasının yeni planda yeşil alan ve yol olarak gösterilmesine Hayati Kara'nın yaptığı itiraz reddedildi; arsa, planda arsa düzenlemesi yapılacak alan içinde kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fa6b6e85f337",
+   "ozet": "Üç Eylül Mahallesi'ndeki yeni düğün salonunun 4 saatlik kirası 31/12/2018'e kadar KDV hariç hafta içi gündüz 592,00 TL, gece 760,00 TL; hafta sonu gündüz 680,00 TL, gece 1.000,00 TL oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:12ec9fd70034",
+   "ozet": "Hayati Kara'nın, Üç Eylül Mahallesi'ndeki 438 ada 8 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:5536713967e3",
+   "ozet": "Mehmet Çelti'nin, Üç Eylül Mahallesi'ndeki 756 ada 251 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:60daf463d04e",
+   "ozet": "Üç Eylül Mahallesi'nde 1246 ada 393 ve 394 parsel numaralı arsaların sahibi Mehmet Tuna'nın yeni imar planına itirazı hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a7889e6a91ad",
+   "ozet": "Üç Eylül Mahallesi'nde Kantarcı Sokak No: 2'deki Mahalle Evi, belediyeyle ortak kullanılması şartıyla 5 yıl daha İlçe Müftülüğü'nün kullanımına verildi. Bina Kur'an kursu ve kütüphane olarak kullanılıyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:90ee1856c52f",
+   "ozet": "Üç Eylül Mahallesi'nde bir kısmı yolda kalan 252 ada 49 parsel numaralı arsanın belediyece parayla satın alınması, 2017 programına ve hazırlanan 5 yıllık imar programına eklendi. Arsa, çıkmaz olan Eşmen Sokak'ın açılması için gereken yerler arasında.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d93beedab927",
+   "ozet": "Üç Eylül Mahallesi Eşmen Sokak'ta, bir kısmı yolda kalan 252 ada 49 parseldeki binalı arsanın belediyece satın alınıp 2017 programına eklenmesi için henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c66d31e59680",
+   "ozet": "Üç Eylül Mahallesi'nde Kantarcı Sokak ile demiryolunun kesiştiği yerdeki mahalle evinin güneyinde bulunan toplam 3444 m²'lik arsaların, sosyal yaşam merkezi yapılmak üzere belediyece satın alınması 2016 programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e53225bf9332",
+   "ozet": "Üç Eylül Mahallesi'nde Kantarcı Sokak yakınındaki toplam 3444 m²'lik arsaların sosyal yaşam merkezi için 2016'da belediyece satın alınması konusunda henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b6b4911db0a9",
+   "ozet": "Ödemiş'in Üç Eylül Mahallesi'ndeki 2. Köprü Sokak'a, 1979'da Artvin'de askerlik görevini yaparken şehit olan Muammer Gönen'in adının verilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:118ee29b217c",
+   "ozet": "Üç Eylül Mahallesi Ordu Caddesi'ndeki 438 ada 5 parselin 1924 m²'lik kısmı, mahkeme kararı nedeniyle resmî kurum alanı olmaktan çıkarıldı. Bu kısmın yeni kullanımı, Ödemiş'in yenilenen imar planında ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:12a109bf1e7f",
+   "ozet": "Lokman Deliçay'ın, Üç Eylül Mahallesi Ordu Caddesi'ndeki 438 ada 5 parselin plandaki resmi kurum alanından çıkarılması talebi için henüz karar verilmedi; konu incelenmek üzere imar ve hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4d59ffa70077",
+   "ozet": "İlçenin güneyinden geçen çevre yolunun güzergâhına ilişkin plan değişikliği kabul edildi. Mevcut güzergâhın 820 metresi Üç Eylül Mahallesi'nde Kantarcı mevkisindeki yerleşimi ikiye bölüyordu; yeni güzergâh metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f027b9bb05a5",
+   "ozet": "Üç Eylül Mahallesi Kantarcı Mevkii'nde yerleşim yerini 820 metre boyunca ikiye bölen çevre yolunun güzergahıyla ilgili plan değişikliği kabul edildi. Yolun yeni yeri karar ekindeki planda, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:11f588ce8f55",
+   "ozet": "Üç Eylül Mahallesi Kantarcı Mevkii'ni ikiye bölen güneydeki çevre yolunun güzergahını değiştirecek plan için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:32013ead890b",
+   "ozet": "Üç Eylül Mahallesi Kantarcı mevkisini ikiye bölen çevre yolunun güzergahını değiştirecek plan için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6ed73cdd0038",
+   "ozet": "Üç Eylül Mahallesi Bağlar Caddesi'nde, belediyenin mezbaha ve soğuk hava depolarının olduğu 412 ada 9 parselin fen işleri atölyesi, temizlik işleri ve su kanal işleri için 3 kısma ayrılmasına henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:eac2a2f3c79e",
+   "ozet": "Üç Eylül Mahallesi Bağlar Caddesi'nde mezbaha ve soğuk hava depolarının olduğu belediye arsası (412 ada 9 parsel) üçe ayrıldı: 6,013.00 m² fen işleri atölyesine, 5500.00 m² temizlik işlerine, 5700.00 m² su ve kanal işlerine.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3c6927c671c5",
+   "ozet": "Üç Eylül Mahallesi'nde yapımı biten Mahalle Evi, kurs, sağlık taraması ve taziye evi gibi hizmetleri sunması şartıyla 5 yıllığına İlçe Müftülüğü'nün kullanımına verildi. Protokolü Belediye Başkanı imzalayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:321d0e6840c8",
+   "ozet": "Üç Eylül Mahallesi Kantarcı mevkiini ikiye bölen çevre yolunun 1637 metrelik kısmının güzergahını yeniden belirlemek ve yol çevresindeki bina yüksekliklerini yeniden değerlendirmek için yeni imar planı hazırlanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c49a7e272233",
+   "ozet": "Üç Eylül Mahallesi Demiryolu Caddesi'ndeki 440 ada 1 parselde hisse hatası nedeniyle 1987 yılındaki imar planı iptal edildi; arsa sınırları ve hisseler yeniden düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:5fa5b9c766fc",
+   "ozet": "Üç Eylül Mahallesi Kantarcı Mevkii'ni ikiye bölen çevre yolunun 1637 metrelik kısmının yerleşim yeri, hayvan pazarı ve Ziraat Meslek Yüksekokulu'nun güneyine kaydırılması için henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b61100ccc615",
+   "ozet": "Üç Eylül Mahallesi Demiryolu Caddesi'ndeki 440 ada 1 parselde 1987'de yapılan hisse hatasının arsa yeniden düzenlenerek düzeltilmesi için Bülent Erbaş'ın başvurusuna henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

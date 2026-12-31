@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:386b3a84582b",
+   "ozet": "Çahabey Mahallesi'ndeki 538 ada 1 parselin korunması gereken tarihi yapı, güneydoğu cephesindeki çeşmenin de korunacak öğe olarak planlara işlenmesi kabul edildi; değişiklik Koruma Bölge Kurulu'na iletilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Çahabey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:cdd00267e123",
+   "ozet": "Çahabey Mahallesi'nde 538 ada 1 parseldeki yapının güneydoğu cephesinde bulunan çeşmenin, imar planlarına 1. grup korunması gerekli kültür varlığı olarak işlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Çahabey"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

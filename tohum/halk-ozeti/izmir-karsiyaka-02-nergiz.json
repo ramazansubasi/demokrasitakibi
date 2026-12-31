@@ -1,0 +1,254 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:bff571f78c09",
+   "ozet": "Karşıyaka'da Ordu Bulvarı'nın adının \"Mustafa Necati\" olması, 1671 ve 1735 numaralı sokaklara Behiç Erkin, İsmail Hakkı Tonguç, Hasan Ali Yücel ve Reşat Çiğiltepe adlarının verilmesi onaylanmadı; mevcut adlar kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Aksoy"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Alaybey"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bahariye"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bahriye Üçok"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bahçelievler"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bostanlı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Dedebaşı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Demirköprü"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Donanmacı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Fikri Altay"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Goncalar"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Nergiz"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Tersane"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Tuna"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Yalı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Şemikler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3157175acfce",
+   "ozet": "Karşıyaka'da Aksoy, Alaybey, Atakent, Bahariye, Bahriye Üçok, Bostanlı, Dedebaşı, Demirköprü, Donanmacı, Fikri Altay, Goncalar, Nergiz ve Tuna mahallelerinin adres sistemi için harita üzerinde belirlenen sınırları kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Aksoy"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Alaybey"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Atakent"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bahariye"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bahriye Üçok"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bostanlı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Dedebaşı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Demirköprü"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Donanmacı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Fikri Altay"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Goncalar"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Nergiz"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5f1a8c8966f6",
+   "ozet": "Karşıyaka'da Aksoy, Alaybey, Atakent, Bahariye, Bahriye Üçok, Bostanlı, Dedebaşı, Demirköprü, Donanmacı, Fikri Altay, Goncalar, Nergiz ve Tuna'nın dijital mahalle sınırları karara bağlanmadı; teklif yanlışlıkla iptal edilmişti.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Aksoy"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Alaybey"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Atakent"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bahariye"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bahriye Üçok"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bostanlı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Dedebaşı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Demirköprü"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Donanmacı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Fikri Altay"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Goncalar"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Nergiz"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:69cf02dafa02",
+   "ozet": "Karşıyaka'nın Nergiz Mahallesi'nde belediye hizmet binalarına ayrılan 250 ada 132 parsel numaralı arsa park alanına çevrildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Nergiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b8b9c1df48dc",
+   "ozet": "Nergiz Mahallesi'nde Girne Bulvarı No:139 D:5'teki lojman Karşıyaka Belediyesi'nin kullanımına verildi. Bu lojman, Bostanlı'da 6345 Sokak No:24 D:7'de olup büyükşehir personelinin oturduğu lojmanın yerine veriliyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bostanlı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Nergiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:5ddf95c0e246",
+   "ozet": "Nergiz Mahallesi'nde Ali Alp Böke Caddesi ile 1775 Sokak arasındaki parka \"Nergis\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Nergiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:b760eaab740b",
+   "ozet": "Nergiz Mahallesi'nde 299 ada 124 numaralı arsanın yanında, planda kapanan yoldan kalan 9,95 m²'lik belediye yeri, arsanın sahiplerine payları oranında satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Nergiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9ffd1ae121c4",
+   "ozet": "Karşıyaka'da Atakent Venedik Sitesi'nde yapımı süren parka Ahmet Taner Kışlalı, Nergiz Mahallesi'nde yeni yapılan parka Necdet Issı adının verilmesi görüşüldü; metinde kabul ya da ret sonucu yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Nergiz"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,465 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:6033889b545d",
+   "ozet": "Bornova'da Erzene, Evka 3, Kızılay, Çiçekli ve Naldöken dahil, başka ilçeye komşu olmayan iç mahallelerin sınırları adres sistemi için dijital haritada koordinatlarla belirlendi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Birlik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Doğanlar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Egemenlik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Evka 3"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Evka 4"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Işıklar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karaçam"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Koşukavak"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Mevlana"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Naldöken"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Serintepe"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yeşilova"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yeşilçam"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yunus Emre"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Zafer"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çiçekli"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ümit"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:05f9b8aca8f0",
+   "ozet": "Bornova'da ilçe sınırına dayanmayan 24 iç mahallenin sınırları, arsa sahipliği ve arazi durumu dikkate alınarak yeniden belirlendi (oy çokluğuyla). Yeni sınırların ayrıntısı karar ekindeki krokide, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Birlik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Doğanlar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Egemenlik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Evka 3"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Evka 4"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Işıklar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karaçam"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Koşukavak"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Mevlana"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Naldöken"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Serintepe"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yeşilova"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yeşilçam"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yunus Emre"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Zafer"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çiçekli"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ümit"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:6b64c00b74b1",
+   "ozet": "Birlik, Çiçekli, Erzene, Kızılay ve Zafer'in de aralarında olduğu 24 mahallenin sınırlarının yeniden belirlenmesi için henüz karar verilmedi; konu yeniden değerlendirilmek üzere komisyona gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Birlik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Doğanlar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Egemenlik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Evka 3"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Evka 4"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Işıklar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karaçam"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Koşukavak"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Mevlana"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Naldöken"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Serintepe"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yeşilova"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yeşilçam"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yunus Emre"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Zafer"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çiçekli"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ümit"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:b6e82f6f0f6f",
+   "ozet": "Çiçekli'de Pınarlı Sokak No 2-14/A ile Çamlık Caddesi No 1-43 ve 2-42 arası, Yaka Caddesi'nde No 1-37 ve 2-66 arası içkili yer bölgesine alındı; buralarda içkili işyeri açılabilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çiçekli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:4ece9dad4e29",
+   "ozet": "Çiçekli Mahallesi'nde Çamlık Caddesi ile Pınarlı Sokak'ın tamamında içkili yer açılabilmesi talepleri hakkında henüz karar verilmedi; talepler komisyonda görüşülmeye devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çiçekli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:955c4fd40fe1",
+   "ozet": "Çiçekli Mahallesi'nde Çamlık Caddesi ile Pınarlı Sokak'ın tamamında içkili yer açılabilmesi talepleri için henüz karar verilmedi; konu komisyonda görüşülmeye devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çiçekli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:ac8fd754f96e",
+   "ozet": "Çiçekli Mahallesi'nde Çamlık Caddesi ile Pınarlı Sokak'ın tamamında içkili işyeri açılabilmesi talebi için henüz karar verilmedi; konu komisyonda görüşülmeye devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çiçekli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:475493741329",
+   "ozet": "Çiçekli Mahallesi'nde Çamlık Caddesi ve Pınarlı Sokak ile Erzene Mahallesi'nde 31 Sokak'ın tamamında içkili yer açılabilmesi talebi için henüz karar verilmedi; konu komisyonda görüşülmeye devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çiçekli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:8f6b06dabf8b",
+   "ozet": "Çiçekli Mahallesi'nde Çamlık Caddesi ve Pınarlı Sokak ile Erzene Mahallesi'nde 31 Sokak'ın tamamında içkili yer açılabilmesi talepleri için henüz karar verilmedi; konu komisyonda görüşülmeye devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çiçekli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:c14f4099247a",
+   "ozet": "Hiçbir mahalleye bağlı olmayan alanlar paylaştırıldı: dere yataklarına göre Evka 3 ile Naldöken'e, Kemalpaşa ile Gürpınar'a; orman sınırındaki alan Zafer'e katıldı. Zafer-Egemenlik sınırı da yeniden düzenlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Egemenlik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Evka 3"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Naldöken"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Zafer"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:d915b2af44e1",
+   "ozet": "Çiçekli Mahallesi'nde Çamlık Caddesi ile Pınarlı Sokak'ın, Erzene Mahallesi'nde 31 Sokak'ın tamamında içkili yer açılabilmesi talebi için henüz karar verilmedi; konu komisyonda görüşülmeye devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çiçekli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:5a15d7c2797f",
+   "ozet": "Çiçekli Mahallesi'ndeki Çamlık Caddesi'nin tamamında içkili yer açılmasına izin verilip verilmeyeceğine henüz karar verilmedi; konu yeniden incelenmek üzere komisyonlara gönderildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çiçekli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:eabed3e31863",
+   "ozet": "Çiçekli Mahallesi'nde Pınarlı Sokak'ın tamamının içkili işyeri açılabilen bölgeye alınması için henüz karar verilmedi; dosya yeniden incelenmek üzere komisyonlara gönderildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çiçekli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

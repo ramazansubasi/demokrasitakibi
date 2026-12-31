@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:7e78fececc65",
+   "ozet": "Ortaköy Mahallesi'nde içme suyu deposu bulunan 6.854,09 m²'lik belediye arsasının (108 ada 1 parsel) İZSU'ya devri kabul edildi. İZSU 364.390,52 TL bedel belirledi; bedeli belediyenin yetkili kurulu değerlendirecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ortaköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3f4aaa5c4ab9",
+   "ozet": "Ortaköy Mahallesi'nde belediyeye ait 518,00 m²'lik 232 parsel numaralı arsanın satılması kabul edildi. Arsayı, 1994'ten beri üzerindeki evde oturan Cavit Urgan satın almak istemişti; satış fiyatı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ortaköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

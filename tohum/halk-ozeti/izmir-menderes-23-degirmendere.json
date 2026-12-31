@@ -1,0 +1,104 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:8973110b3091",
+   "ozet": "Menderes'teki Değirmendere Mahallesi'nin kırsal mahalle sayılması kabul edildi. Konut, turizm, ticaret, sanayi, depolama ve akaryakıt gibi kırsal olmayan yapılar ile bu amaçla imar planı olan veya yapılacak alanlar indirim ve muafiyetten yararlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Değirmendere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:6afc0bbeae5c",
+   "ozet": "Değirmendere Mahallesi'nin, muhtarın dilekçesi üzerine \"kırsal mahalle\" olarak belirlenmesi uygun bulundu ve kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Değirmendere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:cc17ccd5713c",
+   "ozet": "Değirmendere Mahallesi'nin \"kırsal mahalle\" sayılması için muhtarın yaptığı başvuru hakkında henüz karar verilmedi; konu İmar, Plan ve Bütçe ile Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:ce317db21cb4",
+   "ozet": "Barbaros, Gölcükler, Değirmendere ve Çatalca mahalleleri ile tapuda \"Özdere\" olarak geçen bölgedeki belediyeye ait eski mezarlık arsaları, mezarlık olarak kullanılmak üzere İzmir Büyükşehir Belediyesi'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Değirmendere"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gölcükler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:cfea230e90e2",
+   "ozet": "Gölcükler, Değirmendere ve tapuda Cumaovası, Görece ve Özdere olarak geçen bölgelerdeki belediye arsalarının mezarlık için İzmir Büyükşehir Belediyesi'nin kullanımına verilmesine henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d3f525ad8ab8",
+   "ozet": "Menderes'in Değirmendere Mahallesi ve yakın çevresindeki üreticilere ilaçlama makinesiyle destek verilmesi için Değirmendere Tarımsal Kalkınma Kooperatifi ile protokol imzalanması kabul edildi; makine, kooperatif ortaklarının traktörleriyle çalışacak.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Değirmendere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:2ccea520e0a8",
+   "ozet": "2023 ücretleri belli oldu: Nikah Sarayı ve Kongre Merkezi'nde düğün 2.500,00 TL ya da 3.500,00 TL, gündüz halı saha 100,00 TL, spor salonu kişi başı 60,00 TL. Düğün salonları şehit ve gazi çocukları ile 1. derece yakınlarına ücretsiz.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:f527728112e5",
+   "ozet": "Düğün salonları, halı saha, spor salonu, tenis, spor okulları, kantar ve otobüs için önerilen 2023 ücretleri hakkında henüz karar verilmedi; teklif Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6dc48aa9491a",
+   "ozet": "Menderes'te Görece, Değirmendere ve Gümüldür'de istenen yerlerin konut alanına alınması, Özdere'de yeni gelişme alanı açılması ve 7 köyün sınırlarının değişmesi onaylanmadı. Özdere Çukuraltı'ndaki turizm merkezi sınırının eksik kısmı düzeltilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Değirmendere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:db93459e8416",
+   "ozet": "Tevfik Sipahi'nin Değirmendere Mahallesi'ndeki 434 parsel numaralı arsa için plana yaptığı itiraz reddedildi (oy çokluğuyla); buradaki tarım arazisi planda belirlenen büyüklükten daha küçük parçalara bölünemeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Değirmendere"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:fc171de0ac8c",
+   "ozet": "Aliağa Fatih Mahallesi'nde 4541 ada 8 parsel numaralı arsanın sahibinin, Helvacı yerleşiminde tarımsal sanayi alanlarını da etkileyecek plan kuralı değişikliği isteği onaylanmadı; mevcut kurallar geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-aliaga:9d61bfb809e7",
+   "ozet": "İbrahim Çelik'in, Fatih Mahallesi Gençlik Caddesi'ndeki 63 ada 7 parselde zemin katın ticaret için kullanılabilmesi talebi hakkında henüz karar verilmedi; talep İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:aefb9c12e253",
+   "ozet": "Aliağa'nın Fatih Mahallesi'ndeki 2414 Sokağa \"Şehit Samet Kırcalı\" adı verildi. Ad değişikliğinden etkilenen ev ya da işyeri yok.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

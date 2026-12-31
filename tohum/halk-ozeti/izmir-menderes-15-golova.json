@@ -1,0 +1,49 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-menderes:f2c4407f9e64",
+   "ozet": "Gölova Mahallesi'ndeki bir belediye taşınmazının 10 yıllık işletme hakkı, sermaye olarak belediye şirketi Cumaovası Sosyal Tesis İşletmeleri'ne verildi; değerini mahkeme belirleyecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gölova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:f99826c009c8",
+   "ozet": "Gölova Mahallesi'ndeki belediye taşınmazının 10 yıllık işletme hakkının, belediyenin şirketi Cumaovası Sosyal Tesis İşletmeleri'ne sermaye olarak verilmesine henüz karar verilmedi; konu komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:d62489333844",
+   "ozet": "Menderes ile Selçuk arasındaki yaklaşık 15.332 metrelik ilçe sınırı kabul edildi. Sınır, Gölova ve Ahmetbeyli mahallelerini Selçuk'un Barutçu ve Zeytinköy mahallelerinden ayırıyor; Torbalı sınırından Ege Denizi'ne uzanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Ahmetbeyli"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gölova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d65c82aff545",
+   "ozet": "Gölova Mahallesi'nde köy merkezindeki 8.975,58 m²'lik arsa (155 ada 64 parsel), köy meydanı, halı saha, aile hekimliği birimi ve muhtarlık gibi sosyal tesisler yapılması için Menderes Belediyesi'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gölova"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

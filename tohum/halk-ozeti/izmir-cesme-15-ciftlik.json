@@ -1,0 +1,522 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:9eadb036338d",
+   "ozet": "Çeşme Çiftlik Mahallesi'nde 7620 ada 2 parseldeki arsa kapalı spor tesisi alanı oldu. Toplam inşaat alanı arsa büyüklüğünün 0.70 katı olabilecek, bina yüksekliğini proje belirleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:524930460451",
+   "ozet": "Çeşme'nin Çiftlik Mahallesi'ndeki park alanında 4.00 m x 8.00 m'lik yerin elektrik trafosuna ayrılması onaylanmadı; aynı alanda zaten başka bir trafo yeri var.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:399ae3081cb7",
+   "ozet": "Çeşme Çiftlik Mahallesi'nde belediye hizmetine ayrılan 1096 ada 5, 6 ve 7 parseller park alanı oldu; 1096 adanın doğusundaki park alanı ise pazaryerine ayrıldı, buraya en fazla 2 katlı yapı yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c31631dc594a",
+   "ozet": "Çiftlik Mahallesi'nde 6250 ada 3 ve 6 numaralı arsaların sahibi Haşim Ok'un bölge planına itirazı kabul edilmedi; arsaların planda ağaçlandırılacak alanda kalmadığı belirtildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:4eb3568832c5",
+   "ozet": "Çiftlik, Dalyan, Ilıca ve ilçe merkezinin her birine 15 adet 2x3 ebadında ışıklı reklam panosu için alan ayrılması kabul edildi. Belediye yönetimi bu alanları 10 yıla kadar kiraya verebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Dalyan"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Ilıca"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:6c72845de64e",
+   "ozet": "Çeşme Merkez, Ilıca, Dalyan ve Çiftlik'te reklam panosu yerleri için 10 yıla kadar sözleşme yapılabilecek. Muharrem Güzelsoy'un Dalyan'da 5.50m yükseklik isteği ile Sakarya'daki sağlık ocağı arsasına %90 yapı izni henüz karara bağlanmadı, incelenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Dalyan"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Ilıca"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Sakarya"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:aeebcdc11d9e",
+   "ozet": "Başkan Faik Tütüncüoğlu'nun önerdiği üç konu meclis gündemine alındı: Sheraton Çeşme'nin 2005 model Volkswagen aracını belediyeye bağışlaması, yol süpürge makinesi alınması, Ilıca, Dalyan ve Çiftlik ile merkezde yeni reklam alanları. Henüz karar verilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:0f8413693089",
+   "ozet": "Çeşme'nin yapılaşma kuralları yenilendi (oy çokluğuyla): fay hattına 20 metreden yakın inşaat yapılamayacak, taban alanı dışındaki her 40 m2 için 1 ağaç dikilmeden oturma izni verilmeyecek. Düzenlemeyi Başkan Faik Tütüncüoğlu sundu.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "16 Eylül"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Dalyan"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Ilıca"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Reisdere"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:f44500a7145f",
+   "ozet": "Belediyenin 2007 bütçesi 20.978.000 YTL oldu; fakir aylığı ve üniversite öğrenci bursu 110 YTL olarak belirlendi. Dalyan Mahallesi'nde sit alanı dışında kalan yerlerde koruma planından önceki eski yapılaşma koşullarına dönüldü.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Dalyan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:1d4a9adc9f4c",
+   "ozet": "Zabıta ve itfaiyede çalışan memurların 2006 yılı aylık fazla çalışma ücreti brüt 110 YTL'den 116 YTL'ye çıktı; ele geçecek tutar 97 YTL. Bu, belediyenin verebileceği en yüksek tutar.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cesme:aa64b514c7f9",
+   "ozet": "Çeşme merkezi, Dalyan, Ilıca, Reisdere, Çiftlik ve Ovacık'ın yerleşim alanlarında, anayola cepheli olanlar dışındaki ticaret arsaları \"tercihli ticaret alanı\"na çevrildi; yani ticaret kullanımı zorunlu değil, tercihe bağlı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Dalyan"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Ilıca"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Reisdere"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:17946d6d6e58",
+   "ozet": "Yol ve kavşaklardaki reklam panoları kaldırılacak; reklam yalnızca Ovacık otoban çıkışı, Dalyan girişi, Çiftlik yolu ve Çeşme-İzmir yolunda belirlenen noktalara konabilecek. Dükkânların yola dik tabelaları da sökülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Dalyan"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Ilıca"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Musalla"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:a29e922f0a0b",
+   "ozet": "Reklam panoları yalnızca belirlenen yerlere konabilecek: Ovacık otoban çıkışı, Dalyan girişi, Çiftlik yolu ve Çeşme-İzmir yolu. Yol ve kavşaklardaki diğer panolar ile binalardan yola dik çıkan tabelalar kaldırılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Dalyan"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Ilıca"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Musalla"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:1b5f30915d78",
+   "ozet": "Çiftlik Mahallesi'nde Aziz Çelik ve Mustafa Çelik'e ait 6247 ada 1 parsel numaralı arsanın yeşil alandan çıkarılması isteği kabul edilmedi; kıyıdan itibaren ilk 50 metrede kalan arsa yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:a1c9998d3837",
+   "ozet": "Çiftlik Mahallesi'nde 6248 ada 1 ve 5 numaralı arsaların yeşil alandan yeniden pansiyon alanına çevrilmesi için İsmet Aydın Tonger adına vekili Redif Süha Özçelebi'nin yaptığı itiraz kabul edilmedi; arsalar yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:eb1eebd6e6a1",
+   "ozet": "Meclis başkan vekilliğine Hayrettin Barbaros ve Kadir Karakurt, encümene Mehmet Kumbasar ve Ekrem Oran, İmar Komisyonu'na Işıl Onur, Levent Veryeri, İsmail Yılmaz, Abdullah Aküzüm ve Ünal Sağlamer seçildi. İtalya'nın Ascıno Belediyesi'yle kardeş şehir olunacak; Sakarya'daki Yıldız Sahil Sitesi'nin yeşil alanı altyapıya ayırma talebi görüşüldü.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Sakarya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:4ba15071a3a1",
+   "ozet": "Çiftlik Mahallesi Köyiçi'nde, yatçılık ve denizci kursu için belediyeye verilen 1045 parseldeki harap Gemici Hanı'nın belediye hizmetlerinde de kullanılabilmesi için ilgili kurumlara başvurulması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:54f1de0a2d04",
+   "ozet": "Çiftlik Mahallesi'nde Limanlar Yapı Kooperatifi'ne ait 6299 ada 1 parselde, daha önce kabul edilen plan değişikliğinin arsa içindeki yeri değiştirildi; yapılaşmaya ayrılan alan ve altyapı miktarı aynı kalacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:780a47e29aeb",
+   "ozet": "Beach club ve aqua parklardan 3.000.000.000 TL işyeri açma, 2.000.000.000 TL tatil günü çalışma ücreti alınması; öğrencilere aylık 50.000.000 ve 75.000.000 TL burs verilmesi önerildi. Oylama sonucu eldeki kısaltılmış metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cesme:ccd6e28ed521",
+   "ozet": "Çiftlik Mahallesi Giritli mevkisinde, çevre yolu üzerinde Nermin Özkara'ya ait 7619 ada 5 parsel numaralı arsa ticaret yapılabilen yol güzergahına alındı. Başkan Faik Tütüncüoğlu'nun teklifiyle, konut alanındaki arsada zemin katta çevreyi etkilemeyecek ticaret yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:da3e5ace8f15",
+   "ozet": "Belediyenin 2002 hesapları kabul edildi: 7.562.739.378.781 TL gelir, 6.804.451.554.465 TL gider. Çöp sorununu araştırıp karar için meclise getirecek Çevre Komisyonu'na Kadir Karakurt, Nurettin Başboğa ve Uğur Özdil seçildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cesme:f9a0357d17d3",
+   "ozet": "Çiftlik Mahallesi'nde Şefik İnan'ın başvurusu kabul edildi: Rum mezarlığı ve kemik odası bulunan 7616 numaralı ada konut alanından parka çevrildi. Güneyindeki otopark alanı konuta, doğusundaki çocuk bahçesi otoparka dönüştürüldü.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:20d01e340a8a",
+   "ozet": "Çiftlik Mahallesi'nde Cevdet Şenkul'un başvurusu kabul edildi: 7616 ada 3 parseldeki arsanın bulunduğu yapı adası, küçük sanatlar alanından konut alanına çevrildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:71aa35c10dca",
+   "ozet": "Çiftlik Mahallesi'nde Simge Sitesi'nin kamuya ayrılmış alana yaptırdığı trafonun yerinin siteye verilmesi ya da 49 yıllığına kiralanması onaylanmadı; site, bitişikteki imar dışı alandan yer alırsa sorun orada çözülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:140c0a37e6bb",
+   "ozet": "Çiftlik Mahallesi'nde tamamı yolda kalan 1150 parsel numaralı arsaya inşaat izni verilmesini isteyen Ruhi Mehmet Çilek'in talebi için henüz karar verilmedi; önce plancının görüşü alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:2bdaac506518",
+   "ozet": "Çiftlik Mahallesi'nde, konut alanındaki binaların zemin katında günlük ihtiyaçlara yönelik ticaret yapılabilecek bir yol güzergâhı belirlenmesi kabul edildi; hangi yolların seçileceği kararda yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:cd8b1fe2b143",
+   "ozet": "Çiftlik Mahallesi'nde Recep Halil Gemici'ye ait 6349 ada 7 parseldeki pansiyona kat eklenmesi onaylanmadı; afet kuralları kat ilavesine izin vermiyor, arsa da doğal koruma alanında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:b1555349ab7c",
+   "ozet": "Belediyede zabıta ve itfaiye memurlarına ödenecek aylık fazla çalışma ücreti, nüfusu 250.000'e kadar olan belediyeler için izin verilen en üst sınırdan, brüt 71.500.000 TL olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cesme:1ea130668e17",
+   "ozet": "Çiftlik Mahallesi'nde Çeşme Altınkum ve Pirlanta Sitesi'ndeki yeşil alanda trafo yeri ayrılması kabul edildi. Yerin mülkiyeti belediyede kalacak; bina projesi belediyeye sunulacak ve Koruma Kurulu'ndan onay alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:524a8f33a9aa",
+   "ozet": "Belediyenin 5 yıllık imar ve yatırım programı için henüz karar verilmedi; program, ayrıntılı görüşülmek üzere İmar Komisyonu'na gönderildi. Komisyondan sonra yeniden mecliste ele alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cesme:ab833dcf886d",
+   "ozet": "Belediyenin su ve atık su hizmetinde kullandığı taşınır ve taşınmaz mallar ile süren yatırımlar ÇALBİR'e devredilecek. Ildırı'daki su kuyuları, depolar ve ana borular da devre dahil; Hacı Memiş su tesisatı ve kuyusu devredilmeyecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:0641e90fb0f2",
+   "ozet": "İnönü Mahallesi'nde Ahmet San'ın arsasında yol ve yeşil alan konuta çevrildi, Ethem Bayraktargil'in arsasının da olduğu 7705, 7706 ve 7707 adalarda ticarete izin verildi. Ilıca'da Alp-Can Sönmezışık'ın arsasındaki kesintiyi azaltma isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Ilıca"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:10d7f0ac933b",
+   "ozet": "Çiftlik Mahallesi'nin merkezindeki eski 1085 parselde, muhtarlığın istediği imar planı değişikliği kabul edildi; iptal edilen arsa düzenlemesindeki itirazlar giderilip arsa payları ve kesinti oranı yeniden belirlenebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:9394f6331151",
+   "ozet": "Musalla ve Reisdere'de belirlenen araziler gecekondu önleme bölgesi olacak. Dalyan'da Gülay Berksü'nün arsasına 2 katlı pansiyon izni verildi, Ilıca'da Müjde-Serdar Abdiş'in 15 ve 16 numaralı parsellerindeki otopark alanı küçültüldü.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Dalyan"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Ilıca"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Musalla"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Reisdere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:1467b823d6c1",
+   "ozet": "Çiftlik Mahallesi'nde Atilla Türken'e ait 1058 parselin bulunduğu ticaret adasında yapılaşma hakkı artırıldı: arsa alanına göre izin verilen toplam inşaat oranı %50-%100'den, diğer ticaret adalarındaki gibi %100-%200'e çıktı.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:9ce6acd485dc",
+   "ozet": "Belediye Başkanı Faik Tütüncüoğlu'nun maaşının üst sınırdan, 500.000.000 TL olması oylandı; 5 kabul, 5 ret çıktı, oylar eşit kaldığı için sonuç netleşmedi. Yurt dışındaki üye Ömer Akyüz'ün toplantıya katılamama mazereti kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:e3090ce10848",
+   "ozet": "Çiftlik Mahallesi'nde Nilgün ve Özgür Kınayer'e ait, makilik-fundalık alandaki 357 parsel numaralı arsa için istenen takas veya plan değişikliğine henüz karar verilmedi; konu, bölgenin üst ölçekli planı yenilendikten sonra ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:bd937f5cb79c",
+   "ozet": "Çiftlik Mahallesi'ndeki 704 ve 707 numaralı arsaların imara açılması için Martı Sahil Konut Kooperatifi adına Dilek Çakanşimşek'in yaptığı başvuru hemen karşılanmadı; istek, plan yapılırsa göz önünde bulundurulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:2151932b6d70",
+   "ozet": "Hayrettin Barbaros'un, ödenmemiş su borcunun ana parasını 1 ay içinde yatırandan bir defalık gecikme cezası alınmaması önerisi için henüz karar verilmedi, komisyona gönderildi. Altyapı birliği ÇALBİR'in görüşülmesi 9 Haziran 1999'a ertelendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cesme:858e06badea8",
+   "ozet": "Çiftlik Mahallesi'nde Simge Altınkum Konut Kooperatifi'ne ait 614, 616 ve 617 parseller için istenen özel yapılaşma planı onaylanmadı; arsalar 3. derece doğal sit alanında ve bölgenin genel planı henüz hazır değil (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:04c847dec391",
+   "ozet": "Çiftlik Mahallesi'nde Şazıye Şimşek'in, 1023 numaralı arsasının bir kısmından geçen planlanmış yolun kaldırılması talebine henüz karar verilmedi; yer yeniden incelendikten sonra konu meclise getirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:929b9f8e565f",
+   "ozet": "Belediye başkanının net maaşı 1 Ocak 1999'dan itibaren 360.000.000 TL oldu (oy çokluğuyla). Musalla'da Feridun Erdil'in talebiyle 386 ada 20 ve 21 numaralı arsalarda binanın yola bırakacağı mesafe 3 metreden 2 metreye indi.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Musalla"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:123a5f4ab87c",
+   "ozet": "Çeşme ve Dalyan yat yanaşma yerleri ile Karadağ ve Çiftlik'te yel değirmeni kurulacak yerlerin araştırılması gündeme alındı; henüz karar verilmedi, sonraki toplantılarda görüşülecek. Emin Yüce ve Haluk Pamir'in toplantıya katılmama mazeretleri kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Çiftlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

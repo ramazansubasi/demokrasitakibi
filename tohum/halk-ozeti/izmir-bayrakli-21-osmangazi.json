@@ -1,0 +1,762 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bayrakli:3c38775c83eb",
+   "ozet": "Osmangazi Mahallesi'nde üzerinde Mevlana Camii bulunan 602,00 m²'lik belediye arsası (4078 ada 3 parsel), cami olarak kullanılmak üzere 25 yıllığına Diyanet İşleri Başkanlığı'nın kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c46ce72de5f2",
+   "ozet": "Osmangazi Mahallesi'nde 40014 ada 1 parseldeki 6369,12 m²'lik arsanın belediyeye ait 212,35 m²'lik payı, arsanın diğer ortağı Raflex Kauçuk şirketine para yerine yapılacak binadan pay alınması karşılığında satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ab086fcf2dd8",
+   "ozet": "Osmangazi Mahallesi'nde 4074 ada 6 parseldeki 158,00 m²'lik arsanın belediyeye ait 11,00 m²'lik payı, arsanın diğer ortakları Fatma Ercan, Nuran Kılınçaslan, Zevcan Acar, Mehmet Çayırlı, Gökhan Çayırlı ve Fatih Çayırlı'ya payları oranında satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:2ed7c61fbeb5",
+   "ozet": "Osmangazi Mahallesi'nde üzerinde cami bulunan 14100 ada 1 parseldeki belediyeye ait 23,97 m²'lik payın İlçe Müftülüğü'nün kullanımına verilme süresi 25 yıl olarak belirlendi; önceki kararda süre yazmıyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:5ee9cc830330",
+   "ozet": "Osmangazi Mahallesi'nde belediyeye ait 12.591,53 m²'lik arsa (8333 ada 5 parsel), meslek okulu için 25 yıllığına Milli Eğitim Bakanlığı'nın kullanımına verildi. 8333 ada 3 parsel için 2017'de verilen kullanım hakkı kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:17bf283e2f27",
+   "ozet": "Osmangazi Mahallesi'nde 468 ada 201 parselin doğusundaki parkın içinde 5.00 m x 8.00 m'lik bir yer, elektrik trafosu için ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:24beebfce1da",
+   "ozet": "Osmangazi Mahallesi'nde belediyeye ait yan yana iki arsanın (40216 ada 1 parsel, 1.107,23 m² ve 2 parsel, 916,21 m²) bedeli karşılığında İzmir Büyükşehir Belediyesi'ne devredilmesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:5107edbcb046",
+   "ozet": "Osmangazi Mahallesi'nde üzerinde lise bulunan 14146 ada 1 parseldeki arsanın belediyeye ait 4.050,03 m²'lik payı, 25 yıl süreyle Milli Eğitim Bakanlığı'nın kullanımında olacak; 2010'daki kararda süre belirtilmemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:b687711e805d",
+   "ozet": "Osmangazi Mahallesi'nde belediyeye ait 4069 ada 4 parsel numaralı 171,00 m²'lik arsanın, gecekondu hak sahibine satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:f56cc864512d",
+   "ozet": "Osmangazi Mahallesi'nde, üzerinde okul bulunan 2.585,00 m²'lik belediye arsası (256 ada 84 parsel), ilkokul olarak kullanılmak üzere 25 yıllığına Milli Eğitim Bakanlığı'nın kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:de069434b2c7",
+   "ozet": "Bornova Laka'daki 549, 552, 553 parseller ile Bayraklı Osmangazi'deki 238 ada 88 parselin 20 m'lik taşıt yoluna denk gelen kısımları, belediyenin parayla satın alabilmesi için 2020-2025 imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Laka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ef1cbb493cd9",
+   "ozet": "Bayraklı Osmangazi Mahallesi'nde, 2 katlı konut alanındaki 4077 ada 10 numaralı arsada belediyeye ait 122 m²'lik payın, arsanın diğer ortağı Mehmet Seyhan'a satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:6437794445c7",
+   "ozet": "Osmangazi Mahallesi'nde 468 ada 201 parselin doğusundaki park alanında, bölgenin elektrik ihtiyacı için 5.00 x 8.00 metrelik trafo yeri ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bcf6a7c040fd",
+   "ozet": "Bayraklı Osmangazi Mahallesi'nde sağlık tesisi için ayrılan 40216 ada 1 ve 2 numaralı arsalar, belediyenin parayla satın alabilmesi için 2020-2025 imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:4eed995f1688",
+   "ozet": "Osmangazi Mahallesi'nde 590/2 ile 590/3 sokakları arasındaki, Tespo Alışveriş Merkezi'nin altındaki çocuk parkına, 2019'da Van Gürpınar'da kaza sonucu şehit olan polis memuru Uğur Sarıkaya'nın adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:85b232f1d574",
+   "ozet": "Osmangazi Mahallesi'nde 596/1 ile 597 sokaklar arasında elektrik ya da gaz gibi altyapı düzenleyicisi (regülatör) için ayrılan 4 m x 4 m'lik yer, itirazlar üzerine iptal edildi; burası park alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:c31f1ea529dd",
+   "ozet": "Osmangazi Mahallesi'nde 596/1 ile 597 sokaklar arasındaki parka 4 m x 4 m'lik regülatör (elektrik ya da gaz düzenleme ünitesi) yeri ayrılmasına mahallelinin yaptığı itirazlar kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:2841b4eaf9c9",
+   "ozet": "Osmangazi Mahallesi'nde 256 ada 84 parseldeki 2.585,00 m²'lik arsadaki belediye hissesinin, belediyenin vergi borcuna karşılık Hazine'ye devredilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:66086866dafe",
+   "ozet": "Osmangazi Mahallesi'ndeki 256 ada 86 parselde bulunan 1.142,00 m²'lik arsadaki belediye hissesinin, belediyenin vergi borcuna karşılık Hazine'ye devredilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:79385ff56a6e",
+   "ozet": "Osmangazi Mahallesi'nde 40280 ada 1 parseldeki 1.219,33 m²'lik arsada bulunan belediye hissesinin, belediyenin vergi borcuna karşılık Hazine'ye devredilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:73452504c5d4",
+   "ozet": "Osmangazi Mahallesi'ndeki 3999 ada 3 numaralı arsada belediyeye ait 107,32 m²'lik hisse, arsanın diğer hissedarına satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e8f9033e6b40",
+   "ozet": "Osmangazi Mahallesi'nde ortaokul için ayrılan 3011 ada 1 parselde yapılabilecek toplam inşaat alanı, arsa alanının 0,60 katından 1,00 katına çıkarıldı; bina en fazla 7 kat olabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b687c6efb457",
+   "ozet": "Osmangazi Mahallesi'nde 596/1 ile 597 sokaklar arasındaki park alanının 4.00 m x 4.00 m'lik bölümü, regülatör (gaz ya da elektrik gibi şebekelerde basınç veya gerilimi ayarlayan tesis) yeri olarak ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:fdaf8b2bbfff",
+   "ozet": "Osmangazi Mahallesi'nde 3011 ada 1 parseldeki ortaokul arsasında daha fazla inşaat yapılabilecek: toplam inşaat alanı sınırı arsa alanının 0.60 katından 1.00 katına çıktı, bina yüksekliği en çok 7 kat olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:69f0ca83e601",
+   "ozet": "Osmangazi Mahallesi'nde 255 ada 20 parsel ile 617 Sokak arasındaki parka \"30 Ekim Lions Parkı\" adı verildi; Lions Dernekleri Federasyonu parka 182.601,96 TL'lik malzeme ve hizmet gibi para dışı destek sağladı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:ab43824353f8",
+   "ozet": "Osmangazi Mahallesi'nde Yavuz Caddesi 321/A numaradaki belediyeye ait kafeteryanın, 3 yıllığına ücret karşılığında Türkiye Emekli Astsubaylar Derneği Bayraklı İlçe Başkanlığı'nın kullanımına verilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:ce4d207cc0e9",
+   "ozet": "Osmangazi Mahallesi'nde Yavuz Caddesi No:321'deki belediye hizmet binasının, Türkiye Emekli Astsubaylar Derneği Bayraklı İlçe Başkanlığı'nın kullanımına 3 yıllığına ücret karşılığı verilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:34ec47dd2d57",
+   "ozet": "Osmangazi Mahallesi'nde 596/1 ile 597 sokaklar arasındaki park alanında, 4 m x 4 m büyüklüğünde 1 adet regülatör (basınç ya da gerilim düzenleyen cihaz) için yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7b8e1e305a34",
+   "ozet": "Osmangazi Mahallesi'nde 4051 ada 9 numaralı 203,00 m²'lik arsadaki belediyeye ait 8,00 m²'lik pay, arsanın diğer ortağı Koray Akçay'a satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:8af6b929fa4e",
+   "ozet": "Osmangazi Mahallesi'ndeki 9.623,38 m²'lik 14146 ada 1 parsel numaralı arsada belediyenin 5.573,35 m²'lik payı, belediyenin vergi borçlarına karşılık 7.802.683,99 TL bedelle Hazine'ye devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:790d0e2fe92c",
+   "ozet": "Osmangazi Mahallesi'nde itfaiye için ayrılan 5.421,09 m²'lik belediye arsası (14147 ada 1 parsel), 2021 içinde 4 eşit taksitle ödenmesi şartıyla 8.100.000,00 TL'ye İzmir Büyükşehir Belediyesi'ne devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9fb946b6faf2",
+   "ozet": "Osmangazi Mahallesi'nde belediye hizmetlerine ayrılan 14147 ada 1 parsel numaralı arsanın belediyece parayla satın alınması, 2015-2020 yıllarını kapsayan imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d0712070e2af",
+   "ozet": "Osmangazi Mahallesi'ndeki 605 numaralı sokağa, Zeki Akdoğan'ın istediği \"Şehit Ali Akdoğan\" adının verilmesi onaylanmadı; sokağın adı değişmiyor. Bunun yerine sokağa şehidin adını taşıyan bir anı levhası takılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:bcc14d98c46e",
+   "ozet": "Osmangazi Mahallesi'ndeki 4074 ada 3 numaralı arsada belediyeye ait 31,00 m²'lik pay, arsanın diğer ortaklarına payları oranında satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:4483d38e5bde",
+   "ozet": "Osmangazi Mahallesi'nde 617/6 Sokak'taki Belediye Hizmet Binası'nın arkasında bulunan parka, İzmir'in işgalinde ilk kurşunu sıkan gazeteci Hasan Tahsin'in adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:a97685a0b0cb",
+   "ozet": "Osmangazi Mahallesi'nde 3017 ada 27 parsel numaralı arsadaki 3,42 m²'lik belediye payı, arsanın diğer ortağına satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7aedeaa08674",
+   "ozet": "Osmangazi Mahallesi'ndeki 605 numaralı sokağa \"Şehit Uzman Çavuş Ali Akdoğan\" adının verilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0e97b821baad",
+   "ozet": "Osmangazi Mahallesi'nde 2084/8 Sokak No:20'deki binanın 2. katında bulunan, belediyeye ait 5, 6, 7 ve 8 numaralı 4 daire ihaleyle halka satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5726dff72e11",
+   "ozet": "Osmangazi Mahallesi'nde cami alanı olan 14100 ada 1 parselde binanın arsa sınırına ne kadar yaklaşabileceği yeniden belirlendi; eğitim tesisi alanına bakan batı cephesinde bu mesafe 3 metre olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9f1990ed78ca",
+   "ozet": "Osmangazi Mahallesi'nde 4079 ada 9 parseldeki 222,00 m²'lik arsanın belediyeye ait 61,00 m²'lik payı, arsanın diğer ortağı Veysel Sevgili'ye satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b1b4a995d49c",
+   "ozet": "Bayraklı'nın Osmangazi Mahallesi'ndeki 579 numaralı sokağın adının \"Kahraman Şehit Polis Fethi Sekin Sokak\" olarak değiştirilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:10a979a380ba",
+   "ozet": "Bayraklı Osmangazi Mahallesi'ndeki 4150 ada 1 parsel numaralı arsa, imar planında \"Sosyal Tesis Alanı\" iken \"Özel Sosyal Tesis Alanı\" oldu; değişiklik kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:233478ea93eb",
+   "ozet": "Bayraklı Osmangazi Mahallesi'ndeki 579 numaralı sokağa \"Şehit Polis Fethi Sekin\" adının verilmesi onaylanmadı; bu ad daha önce Adalet ve Çınarlı mahallelerinin ortak caddesi olan İslam Kerimov Caddesi'ne verilmişti.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:862cfbec06b8",
+   "ozet": "Osmangazi Mahallesi'nde ilkokul için ayrılan 4159 ada 1 parsel numaralı arsa, özel eğitim alanına çevrildi; burada ilkokul yerine özel eğitim tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:850f9209ee53",
+   "ozet": "Osmangazi Mahallesi'nde 4150 ada 1 parsel numaralı arsa, planda \"sosyal tesis alanı\" iken \"özel sosyal tesis alanı\" oldu; değişiklik kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ae0e64b1ad26",
+   "ozet": "Osmangazi Mahallesi'nde 40043 ada 1 parseldeki binanın 3. katında bulunan, belediyeye ait 9 ve 10 numaralı daireler ihaleyle halka satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9b5e54433894",
+   "ozet": "Osmangazi Mahallesi'nde 4159 ada 1 parseldeki arsada özel eğitim tesisi yapılabilecek; planda ilköğretim alanı olarak görünen yerin gösterimi buna göre yeniden düzenlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7171d71461e3",
+   "ozet": "Osmangazi Mahallesi'nde 4079 ada 9 parseldeki 222 m²'lik arsanın belediyeye ait 61 m²'lik payı, Umut Kulp'un başvurusu üzerine arsanın diğer ortağı Hüseyin Kulp'un mirasçılarına satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:57dd8a6376f1",
+   "ozet": "Osmangazi Mahallesi'nde 255 ada 2 ve 3 numaralı arsaların planının değişmesi kabul edildi: meslek lisesi alanının biçimi değişecek, iki ayrı konut alanı ayrılacak ve düzenleme sınırı yeniden çizilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8a4ac53aac42",
+   "ozet": "Osmangazi Mahallesi'nde 40043 ada 1 parseldeki 1971,19 m²'lik konut arsasının büyükşehire ait 141 m²'lik payı, Bayraklı Belediyesi dışındaki diğer ortaklara payları oranında, parayla veya yapılacak binadan pay karşılığında satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b27bcedf7ea8",
+   "ozet": "Osmangazi Mahallesi'nde 255 ada 2 ve 3 numaralı arsalardaki konut, meslek lisesi, sağlık tesisi, yol ve yeşil alanların yeniden düzenlenmesi onaylanmadı; oyun alanının bütünlüğünü bozduğu belirtilen değişiklik yapılmayacak, mevcut plan geçerli.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:211f896ec0b6",
+   "ozet": "Osmangazi Mahallesi'nde 2 katlı bitişik konut yapılabilen 4078 ada 2 parsel numaralı arsa, güneyindeki 3 parselde bulunan cami alanına katıldı; burada artık konut yerine cami yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0022e01b6bf5",
+   "ozet": "Osmangazi Mahallesi'nde 3003 ada 31 parselde, planda bir kısmı yolda kalan ruhsatlı bina ve eklerinin yapı alanına alınması onaylanmadı; 6 m'lik yaya yolu daraltılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2f0cda9eb81a",
+   "ozet": "Mansuroğlu Mahallesi'nde 70, 3957 ve 3937 adalardaki eğitim alanına 2 katlı pazar yeri ve yer altı otoparkı, Osmangazi Mahallesi'nde itfaiyeye ayrılan 14147 ada 1 parsele eğitim tesisi yapılması onaylanmadı; mevcut plan geçerli.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Mansuroğlu"
+    },
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:de7f4180823a",
+   "ozet": "Osmangazi Mahallesi'nde 8354 ada 4 parseldeki arsada bina yüksekliği sınırının 24.80 metre, toplam inşaat alanının en fazla 9540 m² olması onaylanmadı; bitişik düzende 2 ve 4 katlı yapılaşma kuralı aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:18c9ce12879a",
+   "ozet": "Osmangazi Mahallesi'nde 4165 ada 2 parseldeki 755,92 m²'lik arsanın belediyeye ait 237,00 m²'lik payı, arsanın diğer ortağı Mustafa Urhan'a güncel piyasa değeri üzerinden satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:abacb8f133f6",
+   "ozet": "Osmangazi Mahallesi'nde 255 ada 2 ve 3 parsellerde meslek lisesi alanının biçiminin değiştirilmesi ve en fazla 27.80 metre yükseklikte iki ayrı konut alanı ayrılması onaylanmadı; mevcut plan aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7c4566dff945",
+   "ozet": "Osmangazi Mahallesi'nde park alanına 5.00 x 3.00 metrelik yer altı trafosu yapılmasını öngören plan, Gediz Elektrik'in itirazı üzerine yeniden düzenlendi ve kabul edildi; yapılan değişikliğin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9524996076c7",
+   "ozet": "Bayraklı Osmangazi Mahallesi'ndeki yeşil alanın 4.00 m x 3.00 m'lik bölümü, boru hattı vanalarının konulacağı yer olarak ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:17b75b85a089",
+   "ozet": "Bayraklı'nın Osmangazi Mahallesi'nde park olarak ayrılan alanda 5.00 m x 3.00 m boyutlarında 1 yer altı elektrik trafosu için yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4834c9b04b37",
+   "ozet": "Osmangazi Mahallesi'nde 4057 ada 4 parseldeki 154 m²'lik arsanın belediyeye ait 35 m²'lik payı, vekili Hakan Ünsal'ın başvurusu üzerine arsanın diğer ortağı İbrahim Ünsal'a satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:475cfb4b858c",
+   "ozet": "Bayraklı'nın Osmangazi Mahallesi'ndeki park alanında 4.00 m x 6.00 m'lik yer elektrik trafosu için ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0cfad0c7b8b7",
+   "ozet": "Osmangazi Mahallesi'nde 8354 ada 4 parseldeki arsada bina yüksekliği sınırının 24.80 metre, toplam inşaat alanının en fazla 9540 m² olması, zemin raporundaki olumsuzluklar nedeniyle onaylanmadı; mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a4ea86e6b7f7",
+   "ozet": "Osmangazi Mahallesi'nde Şehit Pilot Üsteğmen Türker Aydın (613) Sokak ile Yüzbaşı İbrahim Hakkı Caddesi'ni bağlayan köprünün taşıt trafiğine açılması ve sokağın 12 metrelik taşıt yolu yapılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0c2587195e0b",
+   "ozet": "Osmangazi Mahallesi'nde yeşil alanda 22.00 x 37.00 metrelik trafo merkezi için ayrılan yer, dere ıslahı sonrası plan araziye uymadığı için 7 metre kuzeye kaydırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0d650c1559d5",
+   "ozet": "Osmangazi Mahallesi'nde Bayraklı Belediyesi'ne ait 540 ada 1 ve 2 parsel numaralı arsalar açık pazar alanı olmaktan çıktı; buraya en fazla 9.80 metre yüksekliğinde sosyal ve kültürel tesis yapılabilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d191029b6eb2",
+   "ozet": "Osmangazi Mahallesi'nde 4126 numaralı ada ile Laka Deresi arasındaki park alanında, 3.00 m x 5.00 m boyutunda 1 elektrik trafosu için yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c6a5d3791720",
+   "ozet": "Osmangazi Mahallesi'nde Bornova Çayı ile Yüzbaşı İbrahim Hakkı Caddesi arasındaki park alanında 4,60 x 7,50 metrelik 1 elektrik trafosuna yer ayrılması, akaryakıt istasyonundan 30 metre uzakta olması şartıyla kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Osmangazi"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

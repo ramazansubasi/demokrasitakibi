@@ -1,0 +1,104 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:92ab472c078a",
+   "ozet": "Bayındır'da Atatürk, Hatay, Yenice ve Turan dahil, başka ilçeye komşu olmayan iç mahallelerin sınırlarının koordinatlarla dijital haritada belirlenmesi kabul edildi. Başka ilçelere komşu mahallelerin sınır çalışması sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Kabaağaç"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Karahalilli"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Karahayıt"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Karapınar"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Karaveliler"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Kurt"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Kızılcaağaç"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Mektep"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Mithatpaşa"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Necati Uza"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Orta"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Sadıkpaşa"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Sarıyurt"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Söğütören"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Turan"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yakapınar"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yeni"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yenice"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:de792b91d2b9",
+   "ozet": "Bayındır'ın Necati Uza, Yenice ve Hatay mahallelerinde yaklaşık 13,1 hektar, TOKİ ile kentsel dönüşüm ve toplu konut alanı olarak kabul edildi. Uygulama yetkisi Başkanı Mehmet Kertiş olan Bayındır Belediyesi'ne verildi; Bakanlar Kurulu onayı bekleniyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Hatay"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Necati Uza"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yenice"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

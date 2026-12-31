@@ -1,0 +1,59 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bayindir:122d0b3aa1da",
+   "ozet": "Çiftçigediği, Yusuflu, Atatürk, Karaveliler ve Karapınar mahallelerinde arsa ve arazi kayıtları güncellenirken kadastro ekibinde görev yapacak bilirkişilerin listesi kabul edildi; isimler karar ekinde, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Karapınar"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Karaveliler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayindir:58a1aa622a9a",
+   "ozet": "Karapınar Mahallesi'nde İbrahim Eldek'in satın almak istediği belediyeye ait 62.500,00 m²'lik zeytinliğin (575 parsel), değeri belirlendikten sonra herkesin teklif verebileceği açık artırmayla satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Karapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayindir:63cbf83bbbfb",
+   "ozet": "Muhtar İbrahim Kahraman'ın talebi kabul edildi: Karapınar Mahallesi'ndeki 1086 parselin bir bölümü, içme suyu arıtma tesisi yapması için hizmet sürdükçe bedelsiz olarak İZSU'nun kullanımına verildi. Misafirhane korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Karapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayindir:fd8c404c7aba",
+   "ozet": "İbrahim Eldek'in Karapınar Mahallesi'ndeki 62.500,00 m²'lik zeytinliği (575 parsel) satın alma talebi hakkında henüz karar verilmedi; talep görüşülmek üzere Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayindir:602a94833a45",
+   "ozet": "Karapınar Mahallesi Köy İçi'ndeki 1086 numaralı, 328 m2'lik belediyeye ait misafirhane ve avlusunun kullanıma verilmesi için henüz karar verilmedi; öneri Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-cesme:3a23aff7b7e7",
+   "ozet": "Celal Bayar Mahallesi'nde Çeşme Plaj Evleri Kooperatifi'nin \"Çeşme'nin varoluş sebebi yazlıkçılardır\" yazılı panosu hemen kaldırılacak, kooperatife kınama yazısı gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Celal Bayar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:34c5f4dbfc18",
+   "ozet": "Yaz sezonu için belediyenin 73 geçici işçisine ek olarak 360 adam/ay geçici işçi çalıştırma izni istenmesi kabul edildi; karar Valilik onayına sunulacak. Ömer Tütüncüoğlu ve Ahmet Subay'ın toplantıya katılamama mazeretleri kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  }
+ ]
+}

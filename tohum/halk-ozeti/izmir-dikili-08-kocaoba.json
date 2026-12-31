@@ -1,0 +1,70 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-dikili:9b6b924aee06",
+   "ozet": "Bademli, Gökçeağıl, İslamlar, Kocaoba, Yahşibey, Demirtaş, Mazılı, Merdivenli, Kıratlı ve Çağlan'da orman sınırı dışına çıkarılmış tarım arazilerinin belediyece satın alınmasına henüz karar verilmedi; teknik inceleme sürdüğü için ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Bademli"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Demirtaş"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gökçeağıl"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kocaoba"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kıratlı"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Mazılı"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Merdivenli"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Yahşibey"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Çağlan"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "İslamlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:0985dadd4259",
+   "ozet": "Maaşların düzensiz ödenmesi nedeniyle temizlik işinden ayrılan Erhan Songurtekin'in kıdem tazminatı davasında uzlaşmaya gidilmesi kabul edildi; anlaşmayı yapma yetkisi Belediye Başkanı'na verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-dikili:373398813d42",
+   "ozet": "Kocaoba Mahallesi Eşektepe mevkisinde belediyeye ait 88 parsel numaralı arsanın 25 m²'lik kısmı, su kuyusu açılması için İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kocaoba"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

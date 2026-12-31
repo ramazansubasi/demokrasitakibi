@@ -1,0 +1,73 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:e56dcdb93ffd",
+   "ozet": "Tuzcu'daki tarihi İkiçeşmelik Çeşmesi'nin yanındaki trafonun, Dayıemir'de 668 ve 672 sokakların kesişiminde yer altına taşınmasına dair kararın yazım hatası düzeltildi; karardan “Koruma Kuruluna gönderilmek üzere” ifadesi çıkarıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Dayıemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tuzcu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4dc613cb9f08",
+   "ozet": "Tuzcu Mahallesi'ndeki tarihi İkiçeşmelik Çeşmesi'nin yanındaki trafonun taşınması için Dayıemir Mahallesi'nde 668 ve 672 sokakların kesişimindeki yaya yolunda 2.45 m x 5.30 m'lik yer altı trafo alanı ayrılması kabul edildi; plan koruma kuruluna gidecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Dayıemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tuzcu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:ba4bbf8db55f",
+   "ozet": "Tuzcu Mahallesi'ndeki tarihi İkiçeşmelik Çeşmesi'nin bitişiğindeki trafonun, Dayıemir Mahallesi'nde 668 ve 672 sokakların kesişimindeki yaya yolunda 2.45 m x 5.30 m'lik alana taşınması, yeraltına yapılması şartıyla kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Dayıemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tuzcu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0abc896d0e01",
+   "ozet": "Tuzcu Mahallesi'nde 456 ada 21 parseldeki arsanın yapı ve yol sınırlarının tarihi koruma alanına göre yeniden çizilmesi değişiklikle kabul edildi; 768 Sokağı 742 Sokağa bağlayan 4 m'lik yaya yolu kesintisiz kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Tuzcu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:509313cb239c",
+   "ozet": "Dayıemir Mahallesi'nde konut alanı ile yolda kalan 456 ada 21 parsel numaralı arsayı belediyenin parayla satın alabilmesi için, tarihi koruma alanının sınırı plana işlenerek yapı sınırlarının ve yolların yeniden düzenlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Dayıemir"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

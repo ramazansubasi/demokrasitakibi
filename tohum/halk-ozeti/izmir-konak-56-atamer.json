@@ -1,0 +1,78 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:10063e0b13cd",
+   "ozet": "Atamer Mahallesi'nde 40054 numaralı adanın yoldan arsaya çevrilmesinden vazgeçilmesi ve imar planının buna göre değiştirilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Atamer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:c3161b0945ac",
+   "ozet": "Atamer Mahallesi'nde 40054 numaralı yapı adasında, yoldan arsaya yer katılmasını öngören plan düzenlemesinin kaldırılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Atamer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4a49b74576aa",
+   "ozet": "Atamer Mahallesi'nde Arı Caddesi üzerindeki Kenan Evren Lisesi'nin kuzeybatısındaki otoparkta, artan elektrik ihtiyacı için trafo yeri ayrıldı; mevcut ağaçlara zarar verilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Atamer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3559285b9156",
+   "ozet": "Atamer Mahallesi'nde Arı Caddesi'ndeki Kenan Evren Lisesi'nin kuzeybatısındaki otoparkta, ağaçlara zarar vermeden elektrik trafosu için yer ayrılması önerisine henüz karar verilmedi; öneri komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:82314f2fa187",
+   "ozet": "Atamer Mahallesi'nde 2614/1 Sokak için istenen trafo, önerilen yer yolda kaldığı için Arı Caddesi'nde, Kenan Evren Lisesi'nin kuzeybatısındaki otoparka ağaçlara zarar vermeden yapılacak; bu yer kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Atamer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:21a42ee2d81d",
+   "ozet": "Atamer Mahallesi'nde 2594 Sokak'ı Arı Caddesi'ne bağlayan 7 metrelik yaya yolunun güzergâhı, yoğun ağaç dokusu ve yerin bugünkü durumu dikkate alınarak değiştirildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Atamer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:dcbe6bf3771f",
+   "ozet": "Atamer Mahallesi'nde 2594 Sokak'ı Arı Caddesi'ne bağlayan 7 m'lik yaya yolunun güzergâhı, ağaçlar ve mevcut yol dikkate alınarak değiştirilecek. 40086 ada 6 ve 7 parsellerin yolda kalan kısımlarının satın alınması değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Atamer"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

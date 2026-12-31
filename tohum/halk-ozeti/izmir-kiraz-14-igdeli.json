@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:48ccb4f32feb",
+   "ozet": "Kiraz ilçesi İğdeli Mahallesi'ndeki 121 ada 161 parsel numaralı arsa, akaryakıt ve servis istasyonu alanı olarak belirlendi; burada benzin istasyonu yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kiraz",
+     "mahalle": "İğdeli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f8ce53f899fe",
+   "ozet": "Kiraz'ın İğdeli Mahallesi'ndeki 121 ada 161 parsel numaralı arsa, akaryakıt ve servis istasyonu alanı olarak belirlendi; burada benzin istasyonu yapılabilmesine yönelik plan kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kiraz",
+     "mahalle": "İğdeli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:af35785ebf80",
+   "ozet": "Kiraz'ın İğdeli Mahallesi ve çevresinde 2087 ortağından süt toplayan İğdeli ve Çevre Köyleri Tarımsal Kalkınma Kooperatifi'ne 2 adet 6.000 litrelik sabit süt soğutma tankı verilecek; tankları belediye karşılayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kiraz",
+     "mahalle": "İğdeli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

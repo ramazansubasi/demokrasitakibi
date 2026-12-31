@@ -1,0 +1,186 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:a25e6d61ec7e",
+   "ozet": "Çiğli'de İnönü Mahallesi 9202 ve 9225 sokaklarda zemin katlara dükkân açılabilecek. Uğur Mumcu 8982 ve Ataşehir 8019/22 sokaklar için onaylanmadı; Güzeltepe 8413 Sokak için daha önce karar alındığından yeni karar alınmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Güzeltepe"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Uğur Mumcu"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:e128788a9bd2",
+   "ozet": "Güzeltepe'de 8413, Uğur Mumcu'da 8982, İnönü'de 9202 ve 9225 sokaklara cepheli konut arsaları ile Ataşehir'de 8019/22 Sokak no:2 D:2, yol boyu ticaret yeri kabul edildi; konut için ayrılan bu yerlerde ticari faaliyetin önü açıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Güzeltepe"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Uğur Mumcu"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:1a07e9c84575",
+   "ozet": "İnönü Mahallesi'nde 9501 ve 9504 sokakların kesiştiği yerdeki Erdal İnönü Parkı, İzmir Büyükşehir Belediyesi'ne devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:a1688aa11551",
+   "ozet": "Ahmet Efendi Mahallesi büyütüldü: Balatçık'tan Anadolu Caddesi ile demiryolu arasındaki Donbayçayırı bölgesi, Uğur Mumcu'dan 1113 parseldeki Centaş Sitesi 2 Blok ve kuzeyindeki park bu mahalleye geçti.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ahmet Efendi"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Balatçık"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Uğur Mumcu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:8e3fcddcf092",
+   "ozet": "Ataşehir'de Atatürk Bulvarı, Maltepe'de Maltepe Caddesi, Köyiçi'nde Dere Caddesi ve İnönü'de Millet Caddesi dahil, kararda sayılan cadde ve sokaklara bakan konut arsaları yol boyu ticaret yeri sayıldı; buralarda ticari faaliyet yürütülebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ahmet Efendi"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Egekent"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Esentepe"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Evka-2"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Güzeltepe"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Köyiçi"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Maltepe"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Uğur Mumcu"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İnönü"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İzkent"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Şirintepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b329580804b5",
+   "ozet": "Çiğli'de İnönü Mahallesi'ndeki 2003 ada 1 ve 2 parsel numaralı arsalar ilköğretim alanından meslek lisesi alanına çevrildi; buraya en fazla 8 katlı meslek lisesi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:4b340fd0565f",
+   "ozet": "İnönü Mahallesi'nde Hazine'ye ait 9.588,00 m²'lik 2003 ada 2 parsel ile 2.500,00 m²'lik 2003 ada 1 parsel, temel eğitim alanından meslek ve teknik okul alanına çevrildi; burada en çok 8 katlı okul yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ff14ab4a1a63",
+   "ozet": "Çiğli'nin Turgut Özal, İnönü ve Cumhuriyet mahallelerinden geçen Harmanadolu Caddesi'nin adı, vatandaşların tepkisi üzerine \"9 Eylül Caddesi\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

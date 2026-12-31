@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:821d7c4c91a8",
+   "ozet": "Beyazıtlar Mahallesi'ne içme ve kullanma suyu sağlayan kuyunun bulunduğu 374 parseldeki 25 m²'lik belediye arsası, 5 yıl daha ücretsiz olarak İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Beyazıtlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1feb1f6164c1",
+   "ozet": "Beyazıtlar Mahallesi'nin içme ve kullanma suyu için belediyeye ait 374 parsel numaralı tarlanın 25 m2'lik kısmı, 1 su kuyusu açılmak üzere 5 yıllığına İZSU'nun kullanımına verildi. Süre bitince meclis konuyu yeniden değerlendirecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Beyazıtlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ba288d77e688",
+   "ozet": "Beyazıtlar Mahallesi'ne içme suyu kuyusu açılması için belediyeye ait 374 parsel numaralı arsanın 25 m²'lik kısmının İZSU'nun kullanımına verilmesi konusunda henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Beyazıtlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

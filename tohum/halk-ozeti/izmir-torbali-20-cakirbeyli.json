@@ -1,0 +1,48 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:ad8a2a7f0abc",
+   "ozet": "Torbalı'nın Çakırbeyli Mahallesi'ndeki 160 ada 5, 6 ve 8 parsel numaralı arsalar mezarlık alanı olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Çakırbeyli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:406d2541e54f",
+   "ozet": "Torbalı'da Dağkızılca, Saipler, Çakırbeyli, Çapak, Ortaköy ve Yedi Eylül mahallelerinin ortak yolu Philsa Caddesi'nin adının \"Philip Morris\" olarak değiştirilmesi onaylanmadı; caddenin adı aynı kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Dağkızılca"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ortaköy"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Saipler"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yedi Eylül"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Çakırbeyli"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Çapak"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

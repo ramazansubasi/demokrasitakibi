@@ -1,0 +1,84 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-tire:2cac52939704",
+   "ozet": "Dere Mahallesi'nde Suratlı Camii Caddesi'nde yapımı süren çocuk parkına, mahallenin vefat eden eski muhtarı Zihni Dağlı'nın adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Dere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8764acd89595",
+   "ozet": "Tire Belediyesi'nin Dere Mahallesi'ndeki 151 ada 61 ve 158 ada 19 parsel ile Ertuğrul Mahallesi'ndeki 420 ada 3 parseldeki taşınmazlarını Büyükşehir restore edecek; 151 ada 61 parseldeki yapıyı 25 yıl Büyükşehir kullanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Dere"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Ertuğrul"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-tire:e8552ba68d5a",
+   "ozet": "Dere Mahallesi'nde 151 ada 61 ve 158 ada 19 parsel ile Ertuğrul Mahallesi'nde 420 ada 3 parseldeki belediye yapılarını İzmir Büyükşehir Belediyesi restore edecek; 151 ada 61 parseldeki yapı 25 yıl onun kullanımına verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Dere"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Ertuğrul"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-tire:47f5c447ebbd",
+   "ozet": "Dere Mahallesi'nde 159 ada 9, 10 ve 11 parsel numaralı arsalar, belediyenin 5 yıllık imar ve parayla satın alma (kamulaştırma) programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Dere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-tire:2edc5fd0e448",
+   "ozet": "Dere Mahallesi'nde bir kısmı imar planında yola ayrılan 164 ada 1 parseldeki taşınmaz, belediyenin 5 yıllık imar ve satın alma programına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Dere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-tire:351f0874a571",
+   "ozet": "Belediyeye 1 evlendirme memuru kadrosu açıldı. Dere'de 164 ada 1 parselin belediyece satın alma programına eklenmesi ve Kurtuluş'ta Hakimiyet Caddesi'nin plan düzeltmesi için henüz karar verilmedi, konular komisyona gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Dere"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Kurtuluş"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

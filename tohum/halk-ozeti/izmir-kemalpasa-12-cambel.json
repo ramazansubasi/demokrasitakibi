@@ -1,0 +1,45 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kemalpasa:07273af0ced0",
+   "ozet": "Çambel Mahallesi'nde belediyeye ait 148 ada 3 parseldeki 1.457,00 m²'lik arsa ve üzerindeki tek katlı bina, jandarma karakolu olarak kullanılmak üzere 25 yıllığına ücretsiz İçişleri Bakanlığı'na (Jandarma Genel Komutanlığı) verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çambel"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:c844f20d0335",
+   "ozet": "Çambel Mahallesi'nde belediyeye ait 1.457,00 m²'lik arsadaki (148 ada 3 parsel) tek katlı binanın karakol olarak Jandarma'nın kullanımına verilmesi için henüz karar verilmedi; konu komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cbdbd2a35862",
+   "ozet": "Çambel Mahallesi'nde 152 ada 15 parseldeki arsanın bir kısmına atık su arıtma tesisi yapılmasını sağlayan plana Makbule Şevik'in yaptığı itiraz kabul edilmedi; arsanın o kısmı arıtma tesisi alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çambel"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0dfaba969634",
+   "ozet": "Çambel Mahallesi'ndeki 152 ada 15 parsel numaralı arsanın bir kısmı atık su arıtma tesisi alanı olarak belirlendi; buraya bölgenin atık sularını arıtacak paket tesis yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çambel"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

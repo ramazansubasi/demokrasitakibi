@@ -1,0 +1,86 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:e2d7df567c24",
+   "ozet": "Göllüce Mahallesi'ndeki 198 parsel numaralı arsa güneş enerjisi santrali alanı olarak kalıyor: Torbalı Belediyesi'nin itirazı kabul edildi, santral iznini kaldıran plan iptal edildi. Uygulama için ilgili kurumların uygun görüşü alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Göllüce"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a3fe98b9e452",
+   "ozet": "Göllüce Mahallesi'nde mera olarak kullanılan 198 parsele güneş enerji santrali yapılmasını sağlayan plan, muhtar Mustafa Göbekli ve mahallelinin itirazı kabul edilerek iptal edildi; santral talebi başka bir alan için ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Göllüce"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0f0292a9dd0e",
+   "ozet": "Torbalı'nın Göllüce Mahallesi'ndeki 198 parsel numaralı arsanın bir kısmına güneş enerjisi santrali kurulabilmesine izin veren plan kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Göllüce"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:c676f79e4dcb",
+   "ozet": "Tepeköy Mahallesi'nde Sayime Koruvatan'a ait 175 ada 75 parseldeki 309,00 m²'lik arsa, belediyenin 5 yıllık imar programına eklendi. Yaklaşık 218,00 m²'si yolda kalan, kalanına tek başına bina yapılamayan arsayı belediye satın alabilecek ya da takas edebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Tepeköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:d86a7f6c1637",
+   "ozet": "Göllüce Mahallesi'nde belediyeye ait 198 numaralı parselin 22,2602 hektarlık alanının 16,3764 hektarına güneş enerji santrali yapılabilmesi için henüz karar verilmedi; öneri İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:3b956eb2f58f",
+   "ozet": "Karakuyu'da Muammer Ergin'in 206,00 m²'lik 958 parselinin satın alınması ve Yazıbaşı'nda belediyenin 361,98 m²'lik arsasının Nerman Şekertekin'e satışı onaylanmadı. Göllüce'de 128 parselin 32.000,00 m²'sinin satın alınması 5 yıllık programa eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Göllüce"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yazıbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:fd7cf7807b76",
+   "ozet": "Göllüce Mahallesi'ndeki 198 numaralı, 222.602,00 m²'lik arsanın kırsal kalkınma amacıyla belediye tarafından satın alınması ya da bedeli ödenerek kamuya geçirilmesi, belediyenin beş yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Göllüce"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

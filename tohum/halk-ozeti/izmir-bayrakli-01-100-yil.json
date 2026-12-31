@@ -1,0 +1,29 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bayrakli:e07a82d52dc2",
+   "ozet": "Refik Şevket İnce ve Cengizhan mahallelerinden ayrılan alanlarla, TOKİ konutlarının bulunduğu bölgede \"100. Yıl\" adıyla yeni bir mahalle kurulması kabul edildi. 75. Yıl Mahallesi'nden yer alınması ise onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "100. Yıl"
+    },
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "75. Yıl"
+    },
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Cengizhan"
+    },
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "R. Şevket İnce"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

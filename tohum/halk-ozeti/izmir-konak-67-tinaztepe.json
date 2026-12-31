@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:89ddc12274f4",
+   "ozet": "Kültür Mahallesi'nde 1068 ada 1 numaralı arsadaki, Kültürpark biriminin kullandığı belediye binası, rektörlük ve akademik birimleri için 3 yıllığına İzmir Tınaztepe Üniversitesi'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kültür"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3b94000f7ff3",
+   "ozet": "Tınaztepe Mahallesi'nde Eşrefpaşa ve Rakım Elkutlu caddelerinin kesişimindeki 39 numaralı adanın güneyi, imar planına \"Metropolitan Aktivite Merkezi Alanı\" olarak işlendi; planda yanlışlıkla belirtilmemişti (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Tınaztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:c61009daf8e6",
+   "ozet": "Tınaztepe Mahallesi'nde Eşrefpaşa ve Rakım Elkutlu caddelerinin kesişimindeki 39 numaralı imar adasının güney kısmında, planda yanlışlıkla belirtilmeyen \"Metropoliten Aktivite Merkezi\" (kent merkezi) kullanımının plana işlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Tınaztepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

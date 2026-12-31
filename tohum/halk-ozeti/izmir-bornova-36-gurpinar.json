@@ -1,0 +1,967 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bornova:1e1d9bbb2262",
+   "ozet": "Kemalpaşa ve Gürpınar mahallelerinde, 6108/1 Sokak'ın 7004 Sokak kesişimi ile Pınar Caddesi arasındaki yaklaşık 189 hektarlık alanda yapılaşma kurallarını belirleyen ayrıntılı plan kabul edildi; içme suyu kaynaklarını koruma alanları plan dışında.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:de0dee701456",
+   "ozet": "Kemalpaşa ve Gürpınar mahallelerinde, Pınarbaşı Gazinolar (Değirmenaltı) mevkiindeki Tepebağ Höyüğü'nü kapsayan yaklaşık 4 hektarlık tarihi alanın koruma planı kabul edildi; alandaki yapılaşma bu plana göre olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5449c219f8fa",
+   "ozet": "Gürpınar Mahallesi'nde 22604 ada 1 parseldeki (eski 3472 parsel) kültür varlığı koruma kaydının imar planına işlenmesi kabul edildi; plan, Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:30cc642f2e33",
+   "ozet": "Gürpınar Mahallesi'nde 6106/26 Sokak ile 7237 Sokak arasında planlanan 20 metrelik taşıt yolu, arazi çok eğimli olduğu için yapılamıyor; yerine 15 metrelik taşıt yolu, 7 metrelik yaya yolu ve yeşil alan yapılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:d283e601ab74",
+   "ozet": "Kemalpaşa ve Gürpınar mahallelerinde, su kaynağı koruma alanları dışında kalan yaklaşık 189 hektarda yapılaşma kurallarını belirleyecek yeni imar planı için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:7759f2050f7a",
+   "ozet": "Gürpınar Mahallesi'nde 6106/26 Sokak ile 7237 Sokak arasında planlanan 20 metrelik taşıt yolunun yerine 12 metrelik taşıt yolu, yaya yolu ve yeşil alan yapılması için henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:0aa129f71f1a",
+   "ozet": "Gürpınar Mahallesi'nde belediyeye ait 2339,00 m²'lik arsanın (13078 ada 5 parsel) satılması kabul edildi (oy çokluğuyla). Arsa, planda sıvı gaz dolum tesisi alanında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:0ee9ece66e73",
+   "ozet": "Gürpınar Mahallesi'nde 22604 ada 1 parseldeki Cuma Camii'nin korunması gereken tarihi yapı olduğu ve koruma alanının sınırları imar planına işlenecek; plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:af4facd8fcc6",
+   "ozet": "Gürpınar Mahallesi'nde belediyeye ait, sıvı gaz dolum tesisi alanındaki 2339,00 m²'lik arsanın (13078 ada 5 parsel) satılması için henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:4583c94bb573",
+   "ozet": "Gürpınar Mahallesi'nde 22604 ada 1 parsel numaralı arsa için belirlenen kültür varlığı koruma alanı sınırlarının imar planına işlenmesine henüz karar verilmedi; teklif İmar ile Kültür, Turizm ve Dış İlişkiler komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:92f721a0dd96",
+   "ozet": "Gürpınar Mahallesi'nde hayvan damlarına ayrılan 13220 ada 1, 2, 3, 4, 5 ve 6 parsellerde yapı sınırı değişti: en fazla 6.50 metre yükseklik yerine en fazla 2 kat kuralı geçerli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:3261d904d85b",
+   "ozet": "Gürpınar Mahallesi'nde hayvan damları için ayrılan 13220 ada 1, 2, 3, 4, 5 ve 6 numaralı arsalarda 6.50 metre olan bina yüksekliği sınırı \"en fazla 2 kat\" olarak değiştirildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:58a546390abe",
+   "ozet": "Kazımdirik'te 4 ada 174, 175, 187 ile 2 ada 20 ve 145 parsellerin, Gürpınar'da 13220 adadaki hayvancılık alanının ve Işıklar-Hilal elektrik hattının plan değişikliklerine henüz karar verilmedi, ertelendi (Kazımdirik 2 ada oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:31f9e68739cd",
+   "ozet": "Gürpınar Mahallesi'nde hayvancılık damları için ayrılan 13220 ada 1, 2, 3, 4, 5 ve 6 numaralı arsalarda bina yüksekliğinin \"teknolojinin gerektirdiği kadar\" olması teklifine henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:e92abfaf15c8",
+   "ozet": "Murat Kaya'nın, Gürpınar Mahallesi'ndeki 7010/3, 7010/4, 7010/5 ve 7010/6 sokaklara doğalgaz bağlanması için verdiği öneri hakkında henüz karar verilmedi; öneri incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3479a8970166",
+   "ozet": "Fevzi Çiçekçi, Mahmut Temurtaş, Gülay İyiçalışkan, Ömür İyiçalışkan, Mustafa İduğ ve Arif Temurtaş adına vekilleri Naciye Gür'ün, Bornova'da Kemalpaşa ve Gürpınar mahallelerindeki arsalarının park, yol, mezarlık gibi kamu alanlarında kalmasına itirazı kabul edilmedi. Plan değişikliği arsaların kullanımını değiştirmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f606586fbb0a",
+   "ozet": "Işıkkent Ayakkabıcılar Sitesi ve Pınarbaşı Kavşağı çevresinin yeni imar planı kabul edildi. Kuzeyde 16 taşınmazlık alana tır ve kamyon parkı, park ve yol; güneyde 53 taşınmazlık alana imalathane, açık spor tesisi, park ve yol yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b544f7d0a17b",
+   "ozet": "Bornova Gürpınar Mahallesi'nde eğitim tesisi için ayrılan 22546 ada 1 parselde yeni yapılaşma şartları kabul edildi: bina sınırdan 5 metre içeride olacak, arsanın en çok 0,60'ına oturacak, toplam inşaat alanı arsanın 1,50 katı olabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:995f0b338eb6",
+   "ozet": "Gürpınar Mahallesi'nde Reşat Turhan İlkokulu ve Ortaokulu'nun bulunduğu 22546 ada 1 parseldeki 7839,46 m²'lik belediye hissesi, 100,00 TL sembolik bedelle 25 yıllığına İl Milli Eğitim Müdürlüğü'ne verildi. Buraya anaokulu yapılması planlanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:025e7fc3fe6e",
+   "ozet": "Kemalpaşa Mahallesi'nde arsaları olan Alaettin Orhan'ın plana itirazı kabul edilmedi: Bölgeden geçen ana yol planda kalıyor, \"toptan ticaret\" kuralı \"her türlü ticaret\" olarak genişletilmiyor, arsalardan yapılacak kesinti oranı bu planda değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:06e44c87ab1c",
+   "ozet": "Gürpınar Mahallesi'nde 22617 ada 166 parselin sahibi Fatma Meral Gedik ile 156 ve 171 parsellerin sahibi Şenay Tanrıkulu Demiröz'ün vekili Serkan Ekinci'nin, arsaların tamamının yeni imar planına alınmamasına yaptığı itiraz kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:076666bc080e",
+   "ozet": "Kemalpaşa Mahallesi'nde 23037 ada 24 ve 25 parsellerin sahiplerinden Mürevvet Noyaner ile İbrahim Zeytinci'nin, arsaların tamamının arkeolojik koruma alanında kaldığı yönündeki plan itirazı kabul edilmedi; yalnızca 24 parselin bir kısmı bu alanda.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:08f47e5dbc3e",
+   "ozet": "Gürpınar'da Mustafa Derviş'in plana itirazından yalnızca zemin etüdündeki yerleşime uygunluk sınırlarının haritaya işlenmesi kabul edildi; 66 ve 67 parsellerin sanayi alanı olması onaylanmadı. Kemalpaşa'da Tufan, Ömür ve Gülay İyiçalışkan ile Mahmut Temurtaş adına Mustafa Kemal Turan'ın plana itirazı reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0ac9726650ea",
+   "ozet": "Gürpınar Mahallesi'ndeki 22617 ada 172 parselin sahibi Levent Köroğlu'nun yeni imar planına itirazı kabul edilmedi; arsanın sanayi ve depolama alanı yapılması ve 5 metrelik yeşil alanın sanayiye katılması istekleri onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5b80e72777a9",
+   "ozet": "Kemalpaşa Mahallesi'ndeki 23016 ada 2 parselin sahibi Saffet Eygi'nin, arsasının park ve yeşil alanda kaldığı yönündeki itirazı kabul edilmedi; arsa planda park değil, konut dışı kentsel çalışma alanı (konut yerine iş yeri türü kullanım) olarak görünüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:67ced9e56824",
+   "ozet": "Bornova'nın Kemalpaşa ve Gürpınar mahallelerindeki yeni imar planına Mustafa Murat Daşdelen, Ali Üstün ve Niğdesan Hurdacılık adına Erdal Temurtaş'ın itirazları kabul edilmedi. Arsa birleştirme ve derinlik konuları daha ayrıntılı planla çözülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a67ec00ef097",
+   "ozet": "Bornova'nın Kemalpaşa ve Gürpınar mahallelerinde arsaları yeni planda okul, park, yol, otopark, mezarlık gibi kamu alanlarında kalan arsa sahiplerinin itirazları kabul edilmedi; plan değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b15018750b82",
+   "ozet": "Bornova'nın Kemalpaşa ve Gürpınar mahallelerindeki yeni imar planına arsa sahiplerinin yaptığı itirazlar kabul edilmedi; arsalarının kullanım türü değişmeyecek, plan olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e0df2be43afb",
+   "ozet": "Bornova'nın Kemalpaşa ve Gürpınar mahallelerinde arsa sahiplerinin, arsalarının \"Tır, Kamyon, Makine Parkı ve Garaj Alanı\" olarak belirlenmesine yaptığı itirazlar kabul edilmedi; arsalar planda bu kullanımda kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f681e42c0d84",
+   "ozet": "Kemalpaşa Mahallesi'nde Demirören Ağır Metal adına Burak Şahin'in istediği, 23051 ada 47 ve 23056 ada 1 parsellerin sanayi alanı olması onaylanmadı. İtirazdan yalnızca zemin raporundaki yerleşime uygunluk sınırlarının plana işlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:7bcda91a8294",
+   "ozet": "Gürpınar Mahallesi 7010 Sokak'taki 13007 ada 11 parselde bulunan bahçeli bir katlı evin arsasındaki 7,00 m²'lik belediye payı, arsanın diğer sahiplerine payları oranında satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:7d07f1543b0b",
+   "ozet": "Gürpınar Mahallesi'nde Reşat Turhan İlkokulu ve Ortaokulu'nun bulunduğu arsadaki 7.783,17 m²'lik belediye hissesinin, anaokulu yapılması için İl Milli Eğitim Müdürlüğü'ne verilmesine henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:1a07b8fe72f2",
+   "ozet": "Gürpınar Mahallesi'nde 7056 ve 7058 sokakların kesişimindeki 22546 ada 1 parselde yeni yapı şartları kabul edildi: bina her cepheden 5 metre içeride olacak, arsanın en çok 0.60'ına oturacak, toplam inşaat alanı arsanın 1.50 katı olabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:b2a0a15d7936",
+   "ozet": "Gürpınar Mahallesi 7010 Sokak'taki 13007 ada 11 parselde belediyeye ait 7,00 m²'lik payın arsanın diğer ortağına satılması için henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:91eb49ff8afd",
+   "ozet": "Gürpınar Mahallesi'ndeki Reşat Turhan İlkokulu'nun arsasında (22546 ada 1 parsel) binanın sınırlara 5 metre mesafe bırakması ve inşaat alanının arsanın 1.50 katı olması istendi; henüz karar verilmedi, teklif komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:ba4c3d70cae5",
+   "ozet": "Gürpınar Mahallesi 7226 Sokak'ta, sıvı gaz dolum tesisi alanındaki 2.763,46 m²'lik arsanın (13169 ada 6 parsel) belediyeye ait 133,57 m²'lik payı, arsanın diğer ortaklarına satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:78e41b9911a2",
+   "ozet": "Bornova'nın Kemalpaşa ve Gürpınar mahallelerinde, Kemalpaşa Caddesi'nin güneyinde Pınar Caddesi ile 6108/1 Sokak arasındaki yaklaşık 250 hektarlık alanın yenilenen ve genişletilen ana imar planı kabul edildi; yeni kullanımlar metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8ff7386929c5",
+   "ozet": "Bornova'da Kemalpaşa ve Gürpınar mahallelerinde, Kemalpaşa Caddesi'nin güneyinde, Pınar Caddesi ile 6108/1 Sokak arasındaki bölgede kalan 1. ve 3. derece arkeolojik sit alanı (korunan tarihi alan) için hazırlanan koruma planı kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:060de412d6b8",
+   "ozet": "Gürpınar Mahallesi'nde Bornova Belediyesi'ne ait 535 ada 13 parsel numaralı arsa, konut alanından ibadet alanına çevrildi; burada konut yerine cemevi yapılabilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:593ac3c939c1",
+   "ozet": "Gürpınar Mahallesi'nde 7039 ve 7064 sokaklar arasındaki belediyeye ait 535 ada 13 parsel numaralı arsa, konut alanından ibadet alanına çevrildi; buraya cemevi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:07745164198c",
+   "ozet": "Gürpınar Mahallesi'nde 7010/6 Sokak No: 17'deki 174,00 m²'lik arsanın (13006 ada 2 parsel) belediyeye ait 5 m²'lik payı, arsanın diğer ortaklarına satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:22d75a1b3fa8",
+   "ozet": "Gürpınar Mahallesi'nde 7039 ve 7064 sokaklar arasındaki 535 ada 11 parsel numaralı arsanın ibadet alanı (cemevi) yapılması teklifi için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:fa10bf62da59",
+   "ozet": "Gürpınar Mahallesi 7010/6 Sokak No:17'deki 174,00 m²'lik arsada belediyeye ait 5 m²'lik payın diğer ortaklara satılması için henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:9c42968ce90a",
+   "ozet": "7085 Sokak'taki 129,00 m²'lik arsada (13005 ada 19 parsel) belediyeye ait 6 m²'lik hisse, arsanın diğer ortaklarına satılacak. Arsanın mahallesi teklifte Kemalpaşa, kabul edilen raporlarda Gürpınar olarak geçiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:cc8bd9392810",
+   "ozet": "7085 Sokak'ta, 13005 ada 16 parseldeki bir ve iki katlı iki binanın bulunduğu 127,00 m²'lik taşınmazda belediyeye ait 2 m²'lik payın diğer pay sahiplerine satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:d25d099d2009",
+   "ozet": "Gürpınar Mahallesi 7010/6 Sokak'ta, üzerinde bahçeli bir katlı bina bulunan 156,00 m²'lik arsadaki (13007 ada 13 parsel) 12 m²'lik belediye payının arsanın diğer ortaklarına satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:e0592c563860",
+   "ozet": "Gürpınar Mahallesi'nde 13006 ada 4, 5, 6 ve 7 numaralı arsalardaki belediyeye ait küçük paylar (sırasıyla 1, 7, 7 ve 6 m²), arsaların diğer ortaklarına satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:089905ef9c6f",
+   "ozet": "Gürpınar Mahallesi'nde 13006 ada 4, 5, 6 ve 7 numaralı arsalardaki 1, 7, 7 ve 6 m²'lik belediye paylarının diğer hissedarlara satılması için henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f1f4e0c18b11",
+   "ozet": "Gürpınar Mahallesi'nde 7010/6 Sokak'taki 13007 ada 13 numaralı arsada belediyeye ait 12 m²'lik payın diğer hissedarlara satılması için henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:acd86c5e9f7c",
+   "ozet": "Gürpınar Mahallesi'nde 22611 ada 4 parsele 3 katlı, Kazımdirik Mahallesi'nde 8482 ada 2 parsele 4 katlı karakol yapılabilecek. Kazımdirik'teki bitişik 1 parselin mevcut yapılaşma koşulları değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:35283b0c6415",
+   "ozet": "Akın Dalgıç ve Selma Kısa'nın, Gürpınar Mahallesi'ndeki eski mezbaha arsasının (22617 ada 81 parsel) hastane yapılana kadar yeşil alan olması teklifi onaylanmadı (oy çokluğuyla). Gerekçe, bölge sakinlerinin güvenlik şikayetleri ve çocuk oyun alanı istememesi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:dd96e86dc8a5",
+   "ozet": "Gürpınar Mahallesi 7006 Sokak civarındaki 22611 ada 4 parsel, 3 kat sınırıyla karakol alanı oldu. Kazımdirik Mahallesi 194 Sokak civarındaki 8482 ada 2 parselde ise yol boyu ticaret hakkı kaldırıldı, arsa karakol yapımına uygun hale getirildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:d651bb4f64a0",
+   "ozet": "Gürpınar'da 7006 Sokak civarındaki 22611 ada 4 parsel ile Kazımdirik'te 194 Sokak civarındaki 8482 ada 2 parsele karakol yapılması için henüz karar verilmedi; İl Emniyet Müdürlüğü'nün talebi İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:b9915b3815fa",
+   "ozet": "Kemalpaşa Mahallesi'ndeki 23001 ada 1 ve 2 parsellerin taziye evi yapılması onaylanmadı. Yerine Gürpınar Mahallesi'nde Çanakkale Caddesi ile 7051/2 Sokak köşesindeki depo binası taziye evi olacak. Teklif: Selma Kısa, Akın Dalgıç, Adem Kasacı, Emin Turan, Hatice Yıldırım, Ethem Ok.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:3e510f6cfd25",
+   "ozet": "Gürpınar Mahallesi'nde 7005/1 Sokak'taki 22617 numaralı yapı adasının kuzeyindeki açıklığın planda kapatılması onaylanmadı. Çıkmaz sokak halen kullanıldığı için konu, bölgede arsa düzenlemesi yapılırken ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:376c12a6c885",
+   "ozet": "Kemalpaşa Mahallesi'nde 22889 ada 4, 17, 18, 19 ve 20 numaralı belediye arsalarının planına Akın Dalgıç, muhtarlar, esnaf kuruluşları ve derneklerin itirazı kabul edilmedi; arsalar belediye hizmet alanı, ayrıntılı planda dinlenme ve spor alanı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:907b82d5049b",
+   "ozet": "Kemalpaşa Mahallesi'nde 22889 ada 4, 17, 18, 19 ve 20 parseldeki belediye arsalarının planına Akın Dalgıç, Cezmi Culhaoğlu, muhtarlar, esnaf kuruluşları ve derneklerin itirazı kabul edilmedi; arsalar dinlenme ve spor alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d98211a9dd10",
+   "ozet": "Bornova'da Gürpınar'daki 22617, 22588, 22590, 22604, 22606, 22608, 22618, 22619 ve Kemalpaşa'daki 23004, 23005 numaralı yapı adalarının 1983 planında açık kalan sınır çizgilerinin kapatılması onaylanmadı; yol ve otopark artırılarak yeniden ele alınması istendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:091e8fa54618",
+   "ozet": "Gürpınar'da 7005/1 Sokak'taki 22617 ada ile 22588, 22590, 22604, 22606, 22608, 22618, 22619 ve Kemalpaşa'da 23004, 23005 numaralı adaların plandaki açık bırakılmış sınır çizgileri kapatılarak düzenlendi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:9e539d073848",
+   "ozet": "Gürpınar Mahallesi'nde 7005/1 Sokak'taki 22617 numaralı yapı adasının plandaki sınır çizgilerinin yeniden düzenlenmesi teklifi için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:789f7f2666ef",
+   "ozet": "Gürpınar Mahallesi'nde 7048 Sokak ile 7048/1 Sokak'ın kesişimindeki parka, Bornova'da görev yaptığı polis kontrol noktasında şehit düşen polis Mehmet Çelik'in anısına \"Şehit Polis Mehmet Çelik\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:05b1ae821da0",
+   "ozet": "Bornova Işıklar Mahallesi'ndeki arsalarının, Kemalpaşa ve Gürpınar mahallelerinde Kemalpaşa Caddesi'nin güneyini düzenleyen planın dışında bırakılmasını isteyen Murat Kayıkçı, Uğur Çaybaşı, Ayşen Işıklı, Orhan Tahiroğlu, İpek Sert, Mustafa Sert, Bahadır Önkahraman, Ahmet Özdemir, Derya Önkahraman, Mehmet Ali Günay, Ali Çetinoğlu, Faruk Çimen, Bircan Apa, Mesut Çetinoğlu, Banu Tahiroğlu, Gonca Kayıkçı, Cengaver Önkahraman, Hakan Tezcan, Volkan Tezcan, Esin Önkahraman, Bülent Şahin, Raşit Mamak, Ünal Işıklı, Mehmet Gökoğlan, Oya Tandır, Eşref Tandır, Emel Işıklı, İbrahim Işıklı, Kaan Şahin, İlknur Kider ve Kenan Altınuşak'ın itirazları kabul edilmedi; arsalar planın içinde kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Işıklar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:25416d89002a",
+   "ozet": "Kemalpaşa ve Gürpınar mahallelerinde, Kemalpaşa Caddesi'nin güneyindeki bölge için yapılan plan değişikliğine 895 parselin sahibi Nurettin Demir'in itirazı kabul edilmedi; arsası plan sınırı içinde kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6c208b590475",
+   "ozet": "Bornova'da Kemalpaşa Caddesi'nin güneyini kapsayan plana Hüseyin Avni Okutan, Yaşar Alev, Sabahattin Doğru, Azize Paçacı, Sabahat Soyaşçı ile Hulusi Bağcı ve Hülya Bağcı Arıcı adına vekilleri Erol Çakır'ın yaptığı itirazlar kabul edilmedi. 1322, 1329, 1321, 340 ve 2507 parseller planda kentsel gelişme alanında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d2c06cbc0bfe",
+   "ozet": "Kemalpaşa Caddesi'nin güneyindeki 335, 336, 337, 338, 339 ve 2766 parsellerin sanayi alanı olması için Demirören Ağır Metal Sanayi adına Erdoğan Demirören'in yaptığı plan itirazı reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2da5792fe661",
+   "ozet": "Bornova'nın Kemalpaşa ve Gürpınar mahallelerinde, Kemalpaşa Caddesi'nin güneyinde, Pınarbaşı yerleşimi ile 6108/1 Sokak arasındaki bölgenin genel arazi kullanım planı değişti; yeni kullanımın ne olduğu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e15f1b415cf6",
+   "ozet": "Gürpınar Mahallesi Kurudağ'daki telsiz ve baz istasyonlarına giden elektrik hattının yenilenmesi için Turkcell ve Türk Telekom'la yapılan anlaşma iptal edildi; rasathanesi için Ege Üniversitesi'nin de katıldığı yeni anlaşma kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:0c113382ed9f",
+   "ozet": "Gürpınar Mahallesi 7056/2 Sokak No: 52'deki 403,00 m²'lik belediye arsası (542 ada 4 parsel) ihaleyle satılacak; satış bedeli 600.000,00 TL'nin altında olamayacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:bd63ff2100c3",
+   "ozet": "Gürpınar Mahallesi 7056/2 Sokak No: 52'deki 403 m²'lik belediye arsasının satışı için henüz karar verilmedi, teklif komisyonlara gönderildi. Belediye, Lütfiye Yeşilkaya'nın payını Ali Aykut ve Nurhayat Yakay'ın katıldığı ihaleyle almıştı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dd68e5e13cd3",
+   "ozet": "Bornova Gürpınar Mahallesi'nde 7004 Sokak'taki 13078 ada 1 parselin başka sanayi tesislerine açılması onaylanmadı; arsada yalnızca likit gaz dolum tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:2d4c42cf3f19",
+   "ozet": "Gürpınar Mahallesi'nde, üzerindeki bina Mustafa Topaç'a ait olan 325,00 m²'lik belediye arsasının (13003 ada 4 parsel) ihaleyle satılması kabul edildi. Arsa, 2 katlı konut alanında.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:fc3304da7d0c",
+   "ozet": "Gürpınar Mahallesi'nde belediyeye ait 13003 ada 4 parseldeki 325,00 m²'lik arsanın ihaleyle satılması için henüz karar verilmedi; teklif Hukuk, İmar, Plan ve Bütçe komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:041118937e63",
+   "ozet": "Gürpınar Mahallesi 7004 Sokak'taki 13078 ada 1 parsel numaralı arsa, likit gaz dolum tesisi yeri olmaktan çıkarılıp sanayi alanı yapıldı; burada gaz dolum tesisi dışındaki sanayi faaliyetleri yer alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f26a967f3c70",
+   "ozet": "Erzene, Gürpınar (7004 sokak) ve Kazımdirik (367/6 sokak) mahalleleri ile Doğanlar otoyolu çevresinde yapılaşma ve yol planlarının değişmesi için verilen 4 talep hakkında henüz karar verilmedi; talepler komisyonda bekleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:b69e89183ee7",
+   "ozet": "Erzene'de 166 numaralı planın çevresi, Doğanlar otoyolu çevresi ve Gürpınar'da 7004 sokaktaki 13078 ada 1 numaralı arsa için istenen imar planı değişikliklerine henüz karar verilmedi; dosyalar komisyonda bekleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:460a358c8c27",
+   "ozet": "Gürpınar Mahallesi 7004 Sokak'taki 13078 ada 1 parselin gaz dolum tesisi yerine, bu tesis dışındaki işlere açık sanayi alanı olması teklif edildi; henüz karar verilmedi, konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:33e155256706",
+   "ozet": "Gürpınar Mahallesi'nde 7004 ve 7004/5 sokaklar arasındaki akaryakıt ve LPG tesisi arsasında (13207 ada 1 parsel) pompa üstü çatılar için 10 m çekme mesafesi kuralı getirilmedi; başvuran teklifini geri çekince konu gündemden kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:2b9260263b90",
+   "ozet": "Gürpınar Mahallesi'nde 7004/5 ve 7004 sokaklar arasındaki akaryakıt ve LPG tesisi arsasının (13207 ada 1 parsel) yapılaşma koşullarına not eklenmesi için henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:6855b142a3d1",
+   "ozet": "Gürpınar Mahallesi Çakabey Caddesi'ndeki 3180 numaralı arsanın yanında belediye adına kaydedilecek 11,38 m²'lik parçanın, bu arsanın sahiplerine satılması kabul edildi. Satış bedeli tapu kaydından sonra belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f149543fb1bb",
+   "ozet": "Gürpınar Mahallesi'nde 7004/5 ve 7004 sokaklar arasındaki 1751 parsel numaralı arsaya akaryakıt ve LPG istasyonu yapılabilmesini öngören plan önerisi için henüz karar verilmedi; öneri İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9d925b9a7963",
+   "ozet": "Bornova Gürpınar Mahallesi'nde 7057 ve 7064 sokaklar arasındaki 1084 numaralı arsa ve çevresinde, plandaki yapılaşma sınırlarında oluşan kaymanın düzeltilmesi onaylanmadı; mevcut plan aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:08b09f741121",
+   "ozet": "Gürpınar Mahallesi'nde 7057 ile 7064 sokaklar arasındaki 1084 parsel ve çevresinde, imar planındaki kaymış çizgiler gerçek arsa sınırlarına göre düzeltildi; imar hakları korundu. 512 ada 1 ve 10 parsellerde yan bahçe mesafesi 2 metreden 3 m'ye çıktı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:9ec7e66cb59f",
+   "ozet": "Gürpınar Mahallesi'nde 7057 ile 7064 sokaklar arasındaki 1084 numaralı arsa ve çevresinde ne yapılabileceğini belirleyen planın değiştirilmesi istendi; henüz karar verilmedi, konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b1c67a5f8ce8",
+   "ozet": "Gürpınar Mahallesi'nde Cumhuriyet Meydanı No:102'deki boş büro, zabıta karakolu olarak kullanılmak üzere Bornova Belediyesi'ne verildi. Büroyu daha önce Kemalpaşa Mahallesi Muhtarlığı kullanıyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:77047adb220c",
+   "ozet": "Pınarbaşı Mahallesi Cumhuriyet Meydanı'nda, 31 Sokak No:22/1-01 adresindeki boş belediye dükkanı, muhtarlık hizmetlerinde kullanılmak üzere Gürpınar Mahalle Muhtarlığı'na ücretsiz verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

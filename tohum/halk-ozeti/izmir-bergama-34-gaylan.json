@@ -1,0 +1,47 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:073aecccc83d",
+   "ozet": "Gaylan Mahallesi'nde 113 ada 15 parselin 600,00 m²'si ile Karalar Mahallesi'nde 123 ada 30 parselin 900,00 m²'si, atık su arıtma tesisi yapılması için 15 yıllığına İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Gaylan"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Karalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:ea9dc5ff81bb",
+   "ozet": "Yeni su kuyuları açılması için Çamoba'daki 194 ada 14 parselin 40,00 m²'si ile Gaylan'daki 113 ada 51 parselin 25,00 m²'si, ücretsiz olarak İzmir Su ve Kanalizasyon İdaresi'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Gaylan"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Çamoba"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:9d9851884441",
+   "ozet": "Gaylan Mahallesi'nde arsa ve arazi sınırlarını gösteren kadastro kayıtlarının yenilenmesinde bilirkişi olarak görev yapmak üzere Ali Şenkaya, Recep Kaymak, Mehmet Ali Kaymak, Yonis Çakmak, Hüseyin Girgin ve Mehmet Erik seçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Gaylan"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

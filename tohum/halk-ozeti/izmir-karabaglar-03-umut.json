@@ -1,0 +1,54 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:9f1885695530",
+   "ozet": "Bozyaka Mahallesi'nde Muharrem Aslanhan'a ait 3455 ada 115 parseldeki arsanın yol ve merdiven olarak kullanılmayan 24,86 m²'lik kısmı, 105.381,54 TL ödenerek belediye adına satın alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Bozyaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karabaglar:903338b57a41",
+   "ozet": "Umut Mahallesi'nde belediyeye ait 39633 ada 12 parseldeki 123,00 m²'lik arsanın tamamı satılacak; üzerindeki yapı imar affından yararlandığı için hak sahipliği niteliği taşıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Umut"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karabaglar:56a50a895668",
+   "ozet": "Umut Mahallesi'nde Öğretmen Rasime Şeyhoğlu Caddesi ile 3825/1 Sokak kesişimindeki yeşil alana 3.00x5.50 metrelik elektrik trafosu yeri ayrılması onaylanmadı; alan planda yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Umut"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karabaglar:3cb8215a0d47",
+   "ozet": "Umut Mahallesi'ndeki Ferdi Sefa Kılıç Sokak (eski 3869) No: 24, 24/1, 26, 39, 45, 47, 51, 63, 73 ile 3880 Sokak No: 30'un Gazi Mahallesi'ne geçmesi onaylanmadı; bu adresler Umut Mahallesi'nde kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Gazi"
+    },
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Umut"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

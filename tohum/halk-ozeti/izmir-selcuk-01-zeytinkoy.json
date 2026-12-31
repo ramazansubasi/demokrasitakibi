@@ -1,0 +1,220 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-selcuk:49b80e0cd977",
+   "ozet": "Filiz Ceritoğlu Sengel'in önerisiyle Gökçealan, Çamlık, Sultaniye, Atatürk, Zeytinköy, Barutçu, İsa Bey ve Belevi mahalleleri için belirlenen sınırlar kabul edildi. Sınırların nereden geçtiği karar ekindeki krokide, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Barutçu"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Belevi"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Gökçealan"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Sultaniye"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Zeytinköy"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Çamlık"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "İsa Bey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-selcuk:8f5188d1e90a",
+   "ozet": "Selçuk ile Menderes ilçeleri arasındaki yaklaşık 15.332 metrelik sınırın belirlenmesi kabul edildi. Sınır, Torbalı'dan Ege Denizi'ne uzanıyor; Barutçu ve Zeytinköy'ü Menderes'in Gölova ve Ahmetbeyli mahallelerinden ayırıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Barutçu"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Zeytinköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-selcuk:86481661cd77",
+   "ozet": "Barutçu ve Zeytinköy mahallelerinin Menderes ilçesiyle ortak sınırını belirleyen yaklaşık 15.332 metrelik hat için henüz karar verilmedi; teklif hukuk, imar, çevre ve sağlık komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d19035fa8c3b",
+   "ozet": "Selçuk'ta Zeytinköy, Barutçu, Acarlar, Sultaniye, Çamlık, Gökçealan, Havutçulu ve Belevi kırsal mahalle oldu; konut, turizm, ticaret ve sanayi gibi imar planlı alanlar kapsam dışı. Şirince'nin kırsal mahalle olması bu aşamada onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Acarlar"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Barutçu"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Belevi"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Gökçealan"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Havutçulu"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Sultaniye"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Zeytinköy"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Çamlık"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Şirince"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-selcuk:1e6ddad7224f",
+   "ozet": "Arsa sınırlarını yenileme çalışması için yerel bilirkişiler: Şirince'de Mehmet Özülkü, Musa Göle, Orbay Yenigün, Hüseyin Özülkü, Ahmet Balaban, Ali Balaban; Zeytinköy'de Abdullah Altay, Kerim Şener, Riza İçten, Süleyman Koral, Yüksel Atıcı, Hüseyin Tosca; Atatürk Mahallesi'nde Halil Öztürk, Habib Öztürk, Ferdan Akyol, Şaban Uçbay, Mehmet Aytar ve Murat Çavdarlı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Zeytinköy"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Şirince"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-selcuk:478d206e2e96",
+   "ozet": "Zeytinköy, Barutçu, Acarlar, Sultaniye, Çamlık, Gökçealan, Havutçulu, Şirince ve Belevi'nin \"Kırsal Mahalle\" sayılması teklifinin mecliste görüşülmesi kabul edildi; metinde teklifin sonucu yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Acarlar"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Barutçu"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Belevi"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Gökçealan"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Havutçulu"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Sultaniye"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Zeytinköy"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Çamlık"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Şirince"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-selcuk:6a7a1bd9252e",
+   "ozet": "Zeytinköy, Barutçu, Acarlar, Sultaniye, Çamlık, Gökçealan, Havutçulu, Şirince ve Belevi mahallelerinin \"Kırsal Mahalle\" sayılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Acarlar"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Barutçu"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Belevi"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Gökçealan"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Havutçulu"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Sultaniye"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Zeytinköy"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Çamlık"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Şirince"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-selcuk:b322ea48ca3a",
+   "ozet": "Zeytinköy, Barutçu, Acarlar, Sultaniye, Çamlık, Gökçealan, Havutçulu, Şirince ve Belevi'nin \"kırsal mahalle\" sayılması için henüz karar verilmedi; konu hukuk, imar ve bütçe komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

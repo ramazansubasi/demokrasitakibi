@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:a5c5074b29f2",
+   "ozet": "Ödemiş'te 02/06/2022-03/06/2022, Tire'nin Çeriközü Mahallesi'nde 16/06/2022 tarihindeki sağanak ve doludan zarar gören küçük çiftçilere, tohum ve gübre gibi üretim girdilerindeki kayıplarının %30'u ödenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Çeriközü"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

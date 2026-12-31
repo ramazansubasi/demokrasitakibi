@@ -1,0 +1,211 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:86136a12b113",
+   "ozet": "Narlıdere'de Çatalkaya ve Narlı mahalleleri arasındaki sınır yeniden belirlendi; önceki sınırın iki blokta adres değişikliğine yol açacağı görülmüştü.",
+   "mahalleler": [
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Narlı"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Çatalkaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f637d371b547",
+   "ozet": "Narlıdere'nin komşu ilçelere sınırı olan 2. İnönü, Huzur, Ilıca, Limanreis ve Sahilevleri mahallelerinin adres sisteminde kullanılacak dijital harita sınırları onaylandı.",
+   "mahalleler": [
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "2. İnönü"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Huzur"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Ilıca"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Limanreis"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Sahilevleri"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:12f68937f304",
+   "ozet": "Narlıdere'nin Altıevler, Atatürk, Çamtepe, Çatalkaya, Narlı ve Yenikale mahallelerinin sınırları, konuma dayalı yeni adres sistemi için harita üzerinde koordinatlarla belirlendi; bu sınırlar kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Altıevler"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Narlı"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Yenikale"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Çamtepe"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Çatalkaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:70f66ce6f055",
+   "ozet": "Yollara ad verildi: Yenikale: Ada; Limanreis: Aydemir, Alev; Çatalkaya: Türkü; Altıevler: Kıyı, Elit; İnönü: Doğa; Çamtepe: Yaman, Onat; Narlı: Yeşim; Ilıca: Toprak, Yetişkin; Sahilevleri: Okyanus; Huzur: Orman Yolu, Ateş, Duru, Eren, Abdullah Cömert, Kıvanç.",
+   "mahalleler": [
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Altıevler"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Huzur"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Ilıca"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Limanreis"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Narlı"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Sahilevleri"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Yenikale"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Çamtepe"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Çatalkaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f15606f09876",
+   "ozet": "Narlıdere'de Mithatpaşa Caddesi'nin de aralarında olduğu, belirlenen cadde ve sokaklardaki konutların zemin katında günlük ticaret yapılabilecek. Ticaretin gelişmediği güzergahlar listeden çıkarıldı; diğer sokaklar için istenen kural onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Altıevler"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Huzur"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Ilıca"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Limanreis"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Narlı"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Sahilevleri"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Yenikale"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Çamtepe"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Çatalkaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:07418fe96ff0",
+   "ozet": "Narlı ve Çatalkaya mahallelerinde Tuna Caddesi, Şenel Sokak ve Gelincik Sokak ile çevrili yaklaşık 15 hektarlık yerin kentsel dönüşüm alanı olması kabul edildi. Alanda kamuya ait yerler de olduğu için karar Bakanlar Kurulu'nun onayına sunulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Narlı"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Çatalkaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:81f94d913c1c",
+   "ozet": "Narlıdere Belediyesi'nin plana itirazı reddedildi: Çatalkaya ve Narlı'daki gecekondu bölgesinin yenileme için bu plana alınması, 6533 ada 5 ve 6 ile 8144 ada 1 parselin belediye hizmetine ayrılması ve Zeytin Sokak'ın güneyinin yeniden ele alınması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Altıevler"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Limanreis"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Narlı"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Sahilevleri"
+    },
+    {
+     "ilce": "Narlıdere",
+     "mahalle": "Çatalkaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,797 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-dikili:5549d72fc8a0",
+   "ozet": "Gazipaşa Mahallesi'nde planda büyük kısmı park, küçük kısmı yol olarak ayrılan 240 ada 24 parsel numaralı arsa, belediyenin parayla satın alabilmesi için beş yıllık imar programına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:70079083b2a9",
+   "ozet": "Dikili'nin Gazipaşa Mahallesi'nde İZSU'nun talebiyle atık su pompa istasyonu (kirli suyu arıtmaya ileten tesis) ve park için yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:b1167bb8a3d3",
+   "ozet": "Gazipaşa Mahallesi'nde 2052 ada 19 parsel numaralı arsadaki 2,69 m²'lik belediye payının satışı için henüz karar verilmedi; konu İmar Komisyonu ile Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:947846e92658",
+   "ozet": "Gazipaşa Mahallesi'nde 831, 832, 833, 834, 835 ve 2273 adalardaki arsaların tapusundan elektrik hattı kısıtı kaldırılacak; TEDAŞ'ın hat için kullanım hakkı, yol, yeşil alan ve çocuk bahçesinde belediye adına açılacak parsellere 1 TL bedelle geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:bfb5f97ba971",
+   "ozet": "Gazipaşa Mahallesi'nde 242 ada 20 ve 28 parsel numaralı arsaların düzenlenmesiyle yeni arsalara dağıtılan kullanım hakları (irtifak) için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:9a9d601f0fd2",
+   "ozet": "Gazipaşa Mahallesi'ndeki 242 ada 35 parsel numaralı arsa 38 ve 39 numaralı iki arsaya bölünecek; 38 numaralı arsa, İl Emniyet Müdürlüğü'nün kullanımına verilmesi için Maliye'ye devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:9b3932f5d2a2",
+   "ozet": "Gazipaşa Mahallesi'nde belediyeye ait 844,00 m²'lik arsa (440 ada 7 parsel), teknik birim olarak kullanılması için İzmir Su ve Kanalizasyon İdaresi'ne (İZSU) bedelsiz devredilecek; İZSU burayı zaten kullanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:e41de1181fe9",
+   "ozet": "Gazipaşa Mahallesi'nde belediyeye ait 40.831,00 m²'lik tarla (242 ada 23 parsel), Dikili Atıksu Arıtma Tesisi yapılması için İzmir Su ve Kanalizasyon İdaresi'ne (İZSU) ücretsiz devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4dcac61850f9",
+   "ozet": "Gazipaşa Mahallesi'nde konut alanındaki 242 ada 23 parselin atık su arıtma tesisi alanı olması kabul edildi. Arsanın turizm bölgesi içinde kalan kısmı için plan Kültür ve Turizm Bakanlığı'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:740935a5d040",
+   "ozet": "Gazipaşa Mahallesi'ndeki belediyeye ait 440 ada 7 parsel numaralı arsanın, teknik birim olarak kullanılması için İzsu'ya bedelsiz devri hakkında henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:90cbe2017634",
+   "ozet": "Gazipaşa Mahallesi'nde 242 ada 35 parselin bölünmesiyle oluşacak 38 numaralı arsanın, İl Emniyet Müdürlüğü'nün kullanması için Maliye'ye devrine henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:f65ab65beb32",
+   "ozet": "Gazipaşa Mahallesi'ndeki belediyeye ait tarlanın (242 ada 23 parsel), Dikili Atıksu Arıtma Tesisi yapımı için İzsu'ya bedelsiz devri hakkında henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:147a9a75e94d",
+   "ozet": "Gazipaşa Mahallesi'nde belediyenin 111,12 m²'lik arsasının (240 ada 22 parsel), 240 ada 12 parselin yaklaşık 495 m²'lik kısmıyla takası kabul edildi. Arsa sahibi önce yasal payını yola bırakacak, takas edilecek kısım ayrı parsel olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:0c06ee0a254b",
+   "ozet": "İsmetpaşa'da 359 ada 1 parsel önündeki trafo yeri, plana uygun yeniden çizilince belediye arsası yapılacak ve TEDAŞ'a kullanım hakkı verilecek. Gazipaşa'da 2279 ada 7 parsel önündeki trafo için önce imar planı değişecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "İsmetpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:6b694195eb61",
+   "ozet": "Gazipaşa Mahallesi'ndeki 240 ada 12 parsel numaralı arsanın, belediyeye ait 240 ada 22 parselle değiştirilmesi talebi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:7c7a808bc4fb",
+   "ozet": "İsmetpaşa Mahallesi'nde 359 ada 1 parsel ve Gazipaşa Mahallesi'nde 2279 ada 7 parsel önündeki trafo alanlarının belediye adına kaydedilip trafo için kullanım hakkı verilmesine henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1b0328b03853",
+   "ozet": "Dikili'nin İsmetpaşa ve Gazipaşa mahallelerinde yapılaşma kurallarını belirleyen planın değiştirilmesi onaylanmadı (oy çokluğuyla). Değişikliğin ayrıntısı ve hangi arsaları kapsadığı karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "İsmetpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:15fd7ba2f67b",
+   "ozet": "Gazipaşa Mahallesi'ndeki 240 ada 12 parselin sahibiyle takas şartlı kabul edildi: Önce yoldan arsaya çevrilen yer belediye adına kaydedilecek, sahibi yeniden başvurursa arsasından yasal sınırın üzerinde kesilen kısım bu yerle takas edilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:dd4754f3a8bd",
+   "ozet": "İsmetpaşa ve Gazipaşa mahallelerinde yapılaşma kurallarını belirleyen imar planının değiştirilmesi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:cf7be2f06085",
+   "ozet": "Gazipaşa Mahallesi'nde belediyeye ait 40.784,00 m²'lik tarla (241 ada 13 parsel), belediyenin Sosyal Güvenlik Kurumu'na olan prim borçlarına karşılık güvence olarak gösterilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:66cadfdf29b7",
+   "ozet": "Gazipaşa Mahallesi'ndeki belediyeye ait 241 ada 13 parsel numaralı tarlanın, belediyenin Sosyal Güvenlik Kurumu'na prim borçlarına karşılık güvence gösterilmesi için henüz karar verilmedi; konu komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:a90b721d3ccd",
+   "ozet": "Gazipaşa Mahallesi'ndeki 242 ada 21 parsel numaralı, 57.234,00 m²'lik belediye merasının 1494,41 m²'si mera olmaktan çıkarılacak: 250,76 m²'si telsiz alanı, 1243,65 m²'si yol olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:7bb5831c5629",
+   "ozet": "Gazipaşa Mahallesi'ndeki 242 ada 21 parsel numaralı arsanın kullanım amacının değiştirilmesi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:9901958feb25",
+   "ozet": "Gazipaşa Mahallesi Salhane mevkisinde kıyıya küçük tekne yanaşma yeri yapılmasına izin veren plan, ilgili kurumların olumlu görüşü alınması şartıyla kabul edildi. Yapılar tek katlı ve en fazla 4.50 m, asma katlıysa 5.50 m olabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:a47ce79fd369",
+   "ozet": "Çandarlı, Gazipaşa ve İsmetpaşa mahallelerinde Gediz Elektrik'in kuracağı 4 adet elektrik trafosu için yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Çandarlı"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "İsmetpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:660b7a62af37",
+   "ozet": "Gazipaşa Mahallesi'nde küçük teknelerin yanaşacağı bir yer yapılmasına yönelik plan teklifi için henüz karar verilmedi; teklif incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:974a6a84a659",
+   "ozet": "Dikili Gazipaşa Mahallesi'nde 412 ada 6 parseldeki arsanın yola cephesi olmadığı için, plandaki çocuk bahçesi alanının 7 m genişliğinde yaya yolu ile yeniden düzenlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cad0f2249cc2",
+   "ozet": "Dikili Gazipaşa Mahallesi'nde 73 Sokak ile 75 Sokak arasındaki oyun alanında, elektrik ya da gaz gibi hatlarda ayar yapan regülatör için 16 m²'lik yer ayrılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:55c5ac632556",
+   "ozet": "Gazipaşa Mahallesi'nde Şehit Sami Akbulut Caddesi 27 Evler mevkiindeki parka verilecek isim için henüz karar verilmedi; konu İsimlendirme Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:9099047c47fe",
+   "ozet": "Gazipaşa Mahallesi'ndeki 240 ada 12 parsel numaralı arsanın sahibinin talebi hakkında henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:cb073ab2f2ee",
+   "ozet": "Gazipaşa Mahallesi'nde Şehit Sami Akbulut Caddesi'nin 27 Evler mevkiindeki parkın adı \"Çocuk Hakları Parkı\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c0837104d4a4",
+   "ozet": "Dikili'nin İsmetpaşa ve Gazipaşa mahallelerinde belirlenen bölgelerde toplam inşaat alanı sınırının kaldırılması onaylanmadı; öneri, kat yüksekliğini ve inşaat alanını artıracağı için uygun bulunmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "İsmetpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:73c05aa87063",
+   "ozet": "Gazipaşa Mahallesi'nde 412 ada 6 parsel numaralı arsanın yola cephesi olmadığı için bitişikteki çocuk bahçesinden 7 metrelik yaya yolu ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bb967837a5fa",
+   "ozet": "Dikili Gazipaşa Mahallesi'nde konut alanındaki 242 ada 23 parsel numaralı arsanın atık su arıtma tesisi alanına çevrilmesi önerisi kabul edildi; öneri Kültür ve Turizm Bakanlığı'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:d19f1a00a3d5",
+   "ozet": "Gazipaşa Mahallesi'nde 412 numaralı ada ve bitişiğindeki çocuk bahçesinde ne yapılabileceğini değiştirecek plan için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:e35f819a4ea2",
+   "ozet": "Gazipaşa Mahallesi'nde doğalgaz için bölge regülatörü (gaz basıncını ayarlayan tesis) yeri ayrılmasına yönelik plan değişikliği kabul edildi; kesinleşmesi için İzmir Büyükşehir Belediyesi'nin onayı gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:2a79d998492b",
+   "ozet": "Gazipaşa Mahallesi'nde 831-835 arası imar adalarının güneyindeki elektrik hattı için TEDAŞ'a, yol ve yeşil alanda oluşturulacak belediye arsalarında arsa başına 1 TL bedelle kullanım hakkı verilecek; imar parsellerindeki eski hak kaldırılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:27545a12e9a3",
+   "ozet": "Çandarlı, Gazipaşa ve İsmetpaşa mahallelerindeki park alanlarına trafo yapılabilecek; Çandarlı'dakiler ile diğer iki mahalledekilerin bir kısmının yeri değiştirildi. Salihler'de parka yeni trafo onaylanmadı, çünkü aynı parkta zaten trafo var.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Çandarlı"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "İsmetpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:e08df0afef25",
+   "ozet": "Gazipaşa Mahallesi'nde 831, 832, 833, 834 ve 835 numaralı imar adaları ile güneyindeki elektrik hattının geçiş hakkına ilişkin düzenleme için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:fc913aec08cb",
+   "ozet": "Gazipaşa Mahallesi'nde konut alanındaki 647 ada 9 parsel numaralı arsada belediyeye ait 143,00 m²'lik hissenin satılması kabul edildi; hisseye 255.000,00 TL değer biçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:420020c94568",
+   "ozet": "Gazipaşa Mahallesi'nde 647 ada 9 parsel numaralı arsadaki 143,00 m²'lik belediye hissesinin satışı için henüz karar verilmedi; konu İmar Komisyonu ile Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:83a18a5dc7b0",
+   "ozet": "İsmetpaşa, Çandarlı, Gazipaşa ve Salihler mahallelerindeki 7 trafonun imar planlarına işlenmesi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:3c73cea6dd67",
+   "ozet": "Gazipaşa Mahallesi'nde, üzerinde iki ev bulunan 228 ada 10 parseldeki 214,77 m²'lik arsanın belediyeye ait 9,89 m²'lik payının satılması kabul edildi; paya 25.000,00 TL değer biçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:385cd000a782",
+   "ozet": "Gazipaşa Mahallesi'nde 228 ada 10 parseldeki iki evli arsada belediyeye ait 9,89 m²'lik payın satışı için henüz karar verilmedi; konu İmar Komisyonu ile Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:514e5c0398fe",
+   "ozet": "Gazipaşa Mahallesi'nde 220 ada 1, 5 ve 6, Salimbey Mahallesi'nde 173 ada 13 ve 14 numaralı arsalarda yapılaşma kurallarının değişmesi kabul edildi; binalar ömrünü tamamladığı için yenilenmek isteniyor. Yeni kurallar metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salimbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:2be24c8d3570",
+   "ozet": "Gazipaşa Mahallesi'nde 220 ada 1, 5 ve 6 parseller ile Salimbey Mahallesi'nde 173 ada 13 ve 14 parsellerdeki arsalarda ne yapılabileceğini değiştiren öneri için henüz karar verilmedi; öneri İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:60aabd44b021",
+   "ozet": "Gazipaşa Mahallesi'nde 227 ada 11 parseldeki 353,81 m²'lik evli arsada belediyeye ait 19,03 m²'lik payın, satın almak isteyen diğer hissedara satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:8bb79e5bc9d2",
+   "ozet": "Gazipaşa Mahallesi'nde 252 adadaki arsada binanın arsa sınırına bırakması gereken boşluğun 3 metreden 2 metreye düşürülmesi onaylanmadı; bu mesafeler bölgenin imar planı yenilenirken düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:263b833ee324",
+   "ozet": "Gazipaşa Mahallesi'nde belediyeye ait 444 ada 35 parseldeki 1.050 m² bahçeli kagir işyeri, kredinin kullanılmayan 1.450.000,00 TL'lik kısmı için bankalara ipotek gösterilecek. Kredi için Başkan Adil Kırgöz'e yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:517e2893df5c",
+   "ozet": "Gazipaşa Mahallesi'ndeki 252 numaralı adada binaların yola ve komşu arsalara bırakacağı boşluk mesafeleri için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:3568256d7ea8",
+   "ozet": "Kredi kullanmak gerekirse İsmetpaşa Mahallesi'ndeki 579 ada 1 parsel ile 283 ada 7 ve 8 parseller bankaya güvence gösterilecek; yetki Başkan Adil Kırgöz'e verildi. Gazipaşa Mahallesi'ndeki 444 ada 35 parselden vazgeçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "İsmetpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:30beb5be1ba4",
+   "ozet": "Gediz A.Ş.'nin Gazipaşa Mahallesi'nde 73 Sokak'taki parkın içindeki trafo alanı için istediği plan değişikliğinde komisyon görüşü aynen kabul edildi; talebin onaylanıp onaylanmadığı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a2481698d7d3",
+   "ozet": "Dikili Gazipaşa Mahallesi'nde Yunus Emre Camii'nin güneyindeki parkın 4 m x 5 m'lik bölümü elektrik trafosu yeri olarak ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:3a17653a3bbb",
+   "ozet": "Gazipaşa Mahallesi'nde 73 Sokak üzerindeki parkta bulunan trafo alanı için Gediz A.Ş.'nin istediği plan değişikliğinde komisyon görüşü aynen kabul edildi; görüşün talebi onaylayıp onaylamadığı karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:52040dec2b0a",
+   "ozet": "Gazipaşa Mahallesi'nde Şakayık Sokak'taki eski Yunus Emre Camii'nin sağındaki trafo alanı için Gediz A.Ş.'nin istediği plan değişikliğinde komisyon görüşü aynen kabul edildi; görüşün olumlu mu olumsuz mu olduğu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:698e122eda6d",
+   "ozet": "Gazipaşa Mahallesi'nde 233 ada 14 parseldeki arsanın belediyeye ait 20,43 m²'lik hissesi satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:29fa908381f1",
+   "ozet": "Gazipaşa Mahallesi'nde 73 Sokak'taki parkta bulunan trafo alanı için Gediz A.Ş.'nin istediği plan değişikliği hakkında henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:e9dfbd0d4824",
+   "ozet": "Gazipaşa Mahallesi Şakayık Sokak'ta, eski Yunus Emre Camii'nin sağındaki trafo alanı için Gediz A.Ş.'nin istediği plan değişikliği hakkında henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:40cde4b0a690",
+   "ozet": "Dikili Gazipaşa Mahallesi'ndeki 252 ve 430 numaralı adalarda izin verilen bina yüksekliği bitişik düzende 5 kattan 3 kata indirildi; 2012 planında yanlışlıkla 5 kat yazılmıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:292028531935",
+   "ozet": "Dikili Gazipaşa Mahallesi'nde ilkokul için ayrılan 2049 ada 1 parseldeki arsanın yapılaşma koşullarının değiştirilmesi onaylanmadı; arsanın bir kısmı askeri yasak bölgede kalıyor ve Milli Savunma Bakanlığı görüşü yok (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:5efb7c76464c",
+   "ozet": "Gazipaşa Mahallesi'nde belediyeye ait 233 ada 2 numaralı arsanın yanındaki 3 ve 4 numaralı arsalarla birleştirilmesi ve bir kısmının yola bırakılması konusundaki komisyon kararı aynen kabul edildi; ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:53059f5ac692",
+   "ozet": "Gazipaşa Mahallesi'nde belediyeye ait 233 ada 2 numaralı arsanın 3 ve 4 numaralı arsalarla birleştirilmesi ve bir kısmının yola bırakılması için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:db9f4032171d",
+   "ozet": "Dikili Gazipaşa Mahallesi'nde yıkılıp yeniden yapılmak istenen riskli caminin (571 ada 1 parsel) arsa sınırına bırakacağı boşluğun 10 metreden 5 metreye inmesi kabul edildi; öneri Çevre ve Şehircilik Bakanlığı'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:cadf58be3e69",
+   "ozet": "Gazipaşa Mahallesi'nde 252 ve 430 numaralı adalardaki arsalarda ne yapılabileceğine ilişkin değişiklik önerisi hakkında hazırlanan rapor aynen kabul edildi; değişikliğin ayrıntısı ve raporun görüşü karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:8cfb2f94c675",
+   "ozet": "Gazipaşa Mahallesi'nde 252 ve 430 numaralı adalarda ne yapılabileceğini değiştirecek plan önerisi için henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:a0f028e2eac9",
+   "ozet": "Gazipaşa Mahallesi'ndeki 2049 ada 1 parsel numaralı arsada ne yapılabileceğini değiştiren öneri için hazırlanan rapor aynen kabul edildi; raporun önerinin kabulünü mü reddini mi istediği ve değişikliğin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:e5e9907172be",
+   "ozet": "Gazipaşa Mahallesi'ndeki 571 ada 1 parsel numaralı arsada ne yapılabileceğini belirleyen planın değiştirilmesi önerisi için henüz karar verilmedi; öneri İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:f96c12c10b9a",
+   "ozet": "Gazipaşa Mahallesi'ndeki 2049 ada 1 parsel numaralı arsada ne yapılabileceğini değiştirecek plan önerisi için henüz karar verilmedi; öneri İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:568ca078fcb9",
+   "ozet": "Gazipaşa Mahallesi'nin Kanlıçukur mevkisindeki 241 ada 20 parsel numaralı arsayla ilgili öneri kabul edildi: Alan ağaçlandırılıp \"Pınar Doğan Hatıra Ormanı\" olarak düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:91e4a97c1115",
+   "ozet": "Gazipaşa Mahallesi Kanlıçukur mevkisindeki 241 ada 20 parsel numaralı arsanın ağaçlandırılıp \"Pınar Doğan Hatıra Ormanı\" yapılması için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:eac67124ded7",
+   "ozet": "Gazipaşa Mahallesi'nde 252 ada 1 parseldeki binanın kentsel dönüşüm kapsamında yıkılıp yeniden yapılmasına ilişkin komisyon kararı aynen kabul edildi (oy çokluğuyla); komisyonun görüşü metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:0c81d2812450",
+   "ozet": "Gazipaşa Mahallesi'nde 252 ada 1 parseldeki yapının kentsel dönüşüm kapsamında yıkılıp yeniden yapılmasına izin verilmesi konusunda henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9ed27e3de707",
+   "ozet": "Dikili'nin Gazipaşa Mahallesi'nde, 647 numaralı adanın batısındaki park alanına basketbol, futbol, voleybol ve tenis oynanabilecek spor sahası yapılacak. Büyükşehir Belediye Başkanı'na Dikili Belediyesi'yle anlaşma imzalama yetkisi verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:3e6a791fa9db",
+   "ozet": "Gazipaşa Mahallesi'nde 552,00 m²'lik 647 ada 10 parsel numaralı arsadaki 19,00 m²'lik belediye payının, arsanın diğer ortağı Tolga Anıl'a satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:8a0541e1b85b",
+   "ozet": "Gazipaşa Mahallesi'nde Şehit Sami Akbulut Caddesi No:185'teki belediye işletmesinin adı \"Şafak Pavey Gençlik Merkezi\" oldu (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:b2ed9719b154",
+   "ozet": "Gazipaşa Mahallesi Şehit Sami Akbulut Caddesi No:185'teki belediye işletmesinin adı için henüz karar verilmedi; konu İsimlendirme Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a9fd37159062",
+   "ozet": "Dikili'nin Gazipaşa ve Salimbey mahallelerindeki 39 ve 55 numaralı sokakların bir kısmının adı \"Yakamoz Caddesi\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salimbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:c2ca6d4fa233",
+   "ozet": "Altına otopark yapılan konut binalarına 1 metre 20 santime ve 2 metre 60 santime kadar ek yükseklik izni veren iki imar kuralının kaldırılması teklifi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:9d5019b3c7d6",
+   "ozet": "Gazipaşa Mahallesi'ndeki 222 ada 1 parsel numaralı arsayla ilgili talep hakkında henüz karar verilmedi; konu, süren çalışmalar tamamlandıktan sonra yeniden görüşülmek üzere ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:2e390355625c",
+   "ozet": "Gazipaşa Mahallesi'ndeki 222 ada 1 parsel numaralı arsa hakkında henüz karar verilmedi, konu İmar Komisyonu'na gönderildi. Meclis üyesi Nazire Kösten, konu kendisini ilgilendirdiği için görüşmeye ve oylamaya katılmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:2375ea880069",
+   "ozet": "Gazipaşa Mahallesi'ndeki Atatürk Parkı'nın beton platform olan bölümüne Çocuk Hakları Sanat Merkezi binası yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:58d6ac386fc4",
+   "ozet": "Gazipaşa Mahallesi'ndeki kapanan eski belediye mezbahasının binası Gençlik Merkezi'ne dönüştürülecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

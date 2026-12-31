@@ -1,0 +1,44 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:d1f0eb8cf874",
+   "ozet": "Ödemiş'in Demirdere Mahallesi'ndeki 176 ada 62 parsel numaralı arsaya, üreticilerin ürünlerini saklayabileceği soğuk hava deposu yapılması için Ödemiş Belediyesi ile iş birliği protokolü imzalanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Demirdere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:633dc8b79fcf",
+   "ozet": "Orman sınırı dışına çıkarılan alanlardaki kadastro (arazi ölçüm ve kayıt) çalışmaları için 7 yeni bilirkişi seçildi: Güney'de Mustafa Atik, Hamam'da Cavit Tahta, Cevizalan'da Kemal Demir ve Niyazi Mersin, Çayır'da Mehmet Tunçbilek, Demirdere'de Şakir Albaş ve Saffet Dülger.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cevizalan"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Demirdere"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Güney"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Hamam"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çayır"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

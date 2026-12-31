@@ -1,0 +1,109 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:9c7f472a7ba7",
+   "ozet": "Ayasköy'de 193 ada 2 ve 7 parsel ile Kadıköy'de 143 ada 1 parseldeki belediye arsalarının bir kısmını 30 yıla kadar kullanma hakkı, elektrik iletim şirketi TEİAŞ'a verildi. Bedeller sırasıyla 8.000,00, 120.000,00 ve 400.000,00 TL.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kadıköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:266ccdf8bff0",
+   "ozet": "Bergama'nın Kadıköy Mahallesi'ndeki 42 ve 43 numaralı arsalar belediye hizmet alanı oldu; buraya tarım ürünlerini işleme, kurutma, paketleme ve depolama tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kadıköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:399c3e1cdcd6",
+   "ozet": "Bergama Kadıköy Mahallesi'nde belediyenin 972.000,00 TL değerindeki 42 ve 396.000,00 TL değerindeki 43 numaralı arsaları, belediye şirketi Baysan'a sermaye olarak devredilecek. Şirket buraya meyve sebze kurutma ve paketleme tesisi kurmak istiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kadıköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c04910c63747",
+   "ozet": "Belediye, şirketi BAYSAN'a 58.074.204,45 TL nakit ile Menemen Türkelli'deki soğuk hava deposunu, Bergama Kadıköy'deki 2 arsayı ve Urla Bademler'deki okul, sağlık ocağı ve futbol sahasının 5 yıllık kullanım hakkını verecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kadıköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:4342020ae701",
+   "ozet": "Kadıköy Mahallesi'nde belediyeye ait 42 numaralı parseldeki 10.800,00 m²'lik tarla, 356.400,00 TL bedelle İzmir Büyükşehir Belediyesi'ne devredilecek. Konu görüşülürken Ali Bor söz aldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kadıköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f80d0882a6e5",
+   "ozet": "Bergama Kadıköy Mahallesi'ndeki 42 parsel numaralı 10.800,00 m²'lik arsa, Bergama Belediyesi'nden 356.400,00 TL'ye satın alınacak. Burada domates kurutma, soğuk hava deposu ve ürün paketleme tesisi planlanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kadıköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:24557894c02f",
+   "ozet": "Kadıköy Mahallesi'nde 151 ada 2 numaralı 2.900 m²'lik arsadaki kantar, rampa ve idari binaların, Kadıköy Mahallesi Mera Yönetim Birliği'ne 3 yıllığına ücretsiz verilen kullanım hakkı iptal edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kadıköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:f272a53b0ef1",
+   "ozet": "Kadıköy Mahallesi'nde belediyeye ait 151 ada 2 numaralı arsadaki kantar, rampa ve idari binalar, 3 yıllığına ücretsiz olarak Kadıköy Mahallesi Mera Yönetim Birliği'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kadıköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:9b3aa2709c85",
+   "ozet": "Bölcek Mahallesi'ndeki kantar ve rampa Bölcek Sulama Birliği'ne, Kadıköy Mahallesi'ndeki kantar, rampa ve idare binası Kadıköy Mahallesi Mera Yönetim Birliği'ne tarımsal amaçla 1 yıllığına ücretsiz verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Bölcek"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kadıköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

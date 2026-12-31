@@ -1,0 +1,76 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bayindir:6a0ca2924002",
+   "ozet": "Yeni Mahalle'de Çayır Caddesi'ndeki yeşil alan ve çocuk parkına, Siirt'teki maden kazasında şehit olan Emre Gökduman'ın adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:00dd8a6dd600",
+   "ozet": "Bayındır'ın Yeni Mahallesi'nde ilkokul için ayrılan 181 ada 23 parselde yapı yüksekliğinin en fazla 4 kat olarak belirlenmesi ve binanın arsa sınırlarına uzaklığının değiştirilmesi onaylanmadı; mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bbf694ec2e03",
+   "ozet": "Bayındır Yeni Mahallesi'nde 181 ada 7 parseldeki anaokulu alanı ile 17 parseldeki parkın bir bölümü ilkokul alanına çevrildi. Ağaçlar korunacak, okul binası batı sınırından 30 m içeride yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:17e987c97d7f",
+   "ozet": "Bayındır'da Yeni Mahalle'deki park alanının yaklaşık 12 m²'lik bölümü, İzmir Doğalgaz Dağıtım Anonim Şirketi'nin talebiyle doğalgaz basıncını düzenleyen bölge regülatörüne ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f9733759f7c2",
+   "ozet": "Bayındır'da Yeni Mahalle'deki 181 ada 7 numaralı Hazine arsası anaokulu alanı oldu. Fatih Mahallesi'ndeki 654 ada 1 numaralı İZSU arsası ise belediye hizmetlerine ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5dc7c792c37f",
+   "ozet": "Bayındır'da Yeni Mahalle'deki 181 ada 7 parsel numaralı arsanın anaokulu alanına çevrilmesi onaylanmadı; arsa belediye hizmetlerine ayrılmış alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

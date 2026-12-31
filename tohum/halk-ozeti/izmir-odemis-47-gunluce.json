@@ -1,0 +1,49 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:d5f7877715a4",
+   "ozet": "Günlüce Mahallesi'nde 308 parseldeki belediye arsasında İZSU'ya su kuyusu için verilen 25 m²'lik yer, sondaj makinesi sığmadığı için değiştirildi; aynı arsada krokide gösterilen yeni alan 5 yıl bedelsiz İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Günlüce"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fffc33cabfe3",
+   "ozet": "Günlüce Mahallesi'nde 1206 parseldeki Sağlık Evi'nin lojmanı ve bahçesi, 5 yıl ücretsiz olarak İlçe Sağlık Müdürlüğü'nün kullanımına verildi; zeytin ağaçları ve ürünü hariç. Lojmanda sağlık evinin ebesi kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Günlüce"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1d5f803c41e4",
+   "ozet": "Günlüce'deki Geleneksel Yarış ve Oyun Alanı'nın restoranı içkili yer bölgesine alındı. Bülent Candan'ın Bıçakçı'da 151 ada 26 parseldeki işyeri için içkili lokanta talebi ise jandarma uygun görmediğinden kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bıçakçı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Günlüce"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a79116a23252",
+   "ozet": "Günlüce'deki Geleneksel Yarış ve Oyun Alanı'nın restoranı ile Bülent Candan'ın Bıçakçı'da içkili lokanta açmak istediği 151 ada 26 parselin içkili yer bölgesi olması için henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

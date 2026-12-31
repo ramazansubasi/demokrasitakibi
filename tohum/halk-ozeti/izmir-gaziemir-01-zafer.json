@@ -1,0 +1,62 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:50f9eddb0a45",
+   "ozet": "Zafer Mahallesi'nde Bülent Ecevit Parkı'nın bulunduğu 7715,97 m²'lik arsa, 20 metrelik yola denk gelen kısmı hariç, 25 yıl bedelsiz Gaziemir Belediyesi'nin kullanımına verildi; parkın aydınlatmaları ve futbol sahası yenilenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Gaziemir",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:14a13a85a4e9",
+   "ozet": "Gaziemir'in Zafer, Irmak, Beyazevler ve Fatih mahallelerinde park alanlarına, Beyazevler'de ayrıca piknik alanına elektrik trafosu yeri ayrıldı; Irmak'takiler yer altında olacak. Ağaçlara dikkat edilerek trafolar 3 metreye kadar kaydırılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Gaziemir",
+     "mahalle": "Beyazevler"
+    },
+    {
+     "ilce": "Gaziemir",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Gaziemir",
+     "mahalle": "Irmak"
+    },
+    {
+     "ilce": "Gaziemir",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5878fbac9573",
+   "ozet": "Gaziemir'de Zafer Mahallesi Evka-7'deki mezarlık dolduğu için, Çay Mahallesi'ndeki 4 ada 10 ve 12 parsel numaralı arsaların yeni mezarlık alanı olması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Gaziemir",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8e1a0f24951d",
+   "ozet": "Zafer Mahallesi'nde, Evka-7'de 800 Sokağın doğusunda ona paralel uzanan yeşil alan, 7 metrelik yolla ayrılarak rekreasyon (dinlenme ve eğlenme) alanına dönüştürüldü.",
+   "mahalleler": [
+    {
+     "ilce": "Gaziemir",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

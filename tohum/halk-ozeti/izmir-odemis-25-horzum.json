@@ -1,0 +1,88 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:1652014e4a3b",
+   "ozet": "Belediyeye ait 136 sıralık listedeki arsa, tarla, zeytinlik, ev ve iş yerlerinin satılması kabul edildi (oy çokluğuyla). Listede en çok Bademli'den yer var; Kurucuova'daki 43.078,75 m²'lik tarla ile Kaymakçı'daki daireler de satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bademli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Birgi"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bozcayaka"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Gölcük"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Hacıhasan"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Horzum"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kazanlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kemer"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Konaklı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kurucuova"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ortaköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:44711be4f564",
+   "ozet": "Belediyeye ait arsa, tarla, zeytinlik, ev ve iş yerlerinin satılması için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi. Listede Bademli, Birgi, Kurucuova, Ovakent ve Kaymakçı gibi mahallelerden taşınmazlar var.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e818f6aef039",
+   "ozet": "Horzum Mahallesi Darıovası mevkisindeki 17.008,77 m²'lik mezarlık (135 ada 1 parsel), mezarlık olarak kullanılmak üzere İzmir Büyükşehir Belediyesi'ne bedelsiz devredilecek; işlemler için belediye başkanına yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Horzum"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b431e5884a62",
+   "ozet": "Horzum Mahallesi'nde 135 ada 1 parseldeki 17.008,77 m²'lik belediye mezarlığının İzmir Büyükşehir Belediyesi'ne devri için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

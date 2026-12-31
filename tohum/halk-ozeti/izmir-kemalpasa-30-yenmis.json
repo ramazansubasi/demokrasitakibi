@@ -1,0 +1,81 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kemalpasa:37ee9547c059",
+   "ozet": "Ansızca, Aşağı Yenmiş, Kızılüzüm ve Yenmiş'te belediyeye ait konut alanındaki 32 arsanın satışı kabul edildi (oy çokluğuyla). Alıcılar ilgili mahallede kesintisiz 5 yıl oturacak, arsayı 15 yıl satamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Kızılüzüm"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Yenmiş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a45c1a796259",
+   "ozet": "Yenmiş Mahallesi'nde sanayi alanındaki 771 parselin Gebze-İzmir Otoyolu için ayrılan sınırın dışında kalan kısmı yeniden düzenlendi: sanayi alanı, elektrik hattı ve direk yeri, 10 metrelik taşıt yolu ve otopark olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Yenmiş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:aeda93d794d4",
+   "ozet": "Kemalpaşa'da istenen 34 elektrik trafosu yerinin bir kısmı kabul edildi: Akalan, Yenmiş, Ulucak, Armutlu, Ören, Örnekköy ve ilçe merkezi. Sütçüler ve Çiniliköy'dekiler ile Armutlu, Ören ve Örnekköy'dekilerin bir bölümü onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Akalan"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Yenmiş"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Örnekköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0ba533548add",
+   "ozet": "Kemalpaşa Yenmiş Mahallesi'nde sanayi alanı olan 763 parselin yapılaşma planındaki değişiklik ve arsanın yol bağlantısı için hazırlanan ek plan kabul edildi; değişikliğin ayrıntısı karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Yenmiş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:274ff33596c7",
+   "ozet": "Yenmiş Mahallesi'ndeki 763 parselin planının İstanbul-Bursa-Balıkesir-İzmir Otoyolu sınırına göre yenilenmesi ve yol bağlantısının belirlenmesi onaylanmadı; zemin incelemesi gibi eksiklerin tamamlanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Yenmiş"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

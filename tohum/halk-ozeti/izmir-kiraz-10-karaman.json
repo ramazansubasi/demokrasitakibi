@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:ee6e83f211ce",
+   "ozet": "Kiraz'ın Karaman Mahallesi'nde 67 üyesinden süt toplayan Karaman Tarımsal Kalkınma Kooperatifi'nin 6000 litrelik sabit süt soğutma tankı ihtiyacı için kooperatifle protokol imzalanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kiraz",
+     "mahalle": "Karaman"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0a5813b6b7b6",
+   "ozet": "Kiraz'daki Karaman Mahallesi Tarımsal Kalkınma Kooperatifi'ne 1 adet 6.000 litrelik sabit süt soğutma tankı verilecek; 25 ortağından süt toplayan kooperatifin soğutma tankı yoktu.",
+   "mahalleler": [
+    {
+     "ilce": "Kiraz",
+     "mahalle": "Karaman"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

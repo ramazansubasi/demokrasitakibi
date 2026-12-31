@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:a472158e6ba8",
+   "ozet": "Bergama'nın Yerlitahtacı Mahallesi'nde \"Anı Evi\" yapılması için Bergama Belediyesi ile iş birliği anlaşması imzalanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yerlitahtacı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:1fec9b8dd175",
+   "ozet": "Yerlitahtacı Mahallesi'nde belediyeye ait 243 ada 2 ve 3 parsel numaralı arsalar, anı evi yapılıp halka açılması için 25 yıllığına ücretsiz olarak İzmir Büyükşehir Belediyesi'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yerlitahtacı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:2fb16ae54f4a",
+   "ozet": "Yerlitahtacı Mahallesi'nde 535 numaralı parseldeki 53,00 m²'lik kagir evin, müze yapılması şartıyla belediyeye bağışlanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yerlitahtacı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

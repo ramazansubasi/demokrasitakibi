@@ -1,0 +1,281 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:af8a7877091a",
+   "ozet": "Tire'nin 4 Eylül'den Yenioba'ya, başka ilçeye komşu olmayan iç mahallelerinin sınırları, konuma dayalı yeni adres sistemi için dijital haritada belirlendi ve kabul edildi. Başka ilçelere komşu mahallelerin sınır çalışması sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "4 Eylül"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Adnan Menderes"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Akmescit"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Akyurt"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Akçaşehir"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Alacalı"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Alaylı"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Armutlu"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Bahariye"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Başköy"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Boynuyoğun"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Büyükkale"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Büyükkemerdere"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Büyükkömürcü"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Cambazlı"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Dallık"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Dağdere"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Dere"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Dereli"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Dibekçi"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Duatepe"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Dumlupınar"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Dündarlı"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Ertuğrul"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Gökçen"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Hisarlık"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Hürriyet"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Işıklı"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Kaplan"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Karaca Ali"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Ketenci"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Kireli"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Kurtuluş"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Kurşak"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Kürdüllü"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Küçükburun"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Küçükkale"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Küçükkemerdere"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Küçükkömürcü"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Mehmetler"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Musalar"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Ortaköy"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Osmancık"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Paşa"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Peşrefli"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Saruhanlı"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Somak"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Topalak"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Toparlar"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Turan"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Turgutlu"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Yamandere"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Yemişler"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Yeni"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Yenioba"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Çayırlı"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Çeriközü"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Çiniyeri"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Çobanköy"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Çukurköy"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Üzümler"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "İhsaniye"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "İpekçiler"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

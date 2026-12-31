@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:736cca45634b",
+   "ozet": "Atçılar Mahallesi'nde belediyeye ait 142 ada 1 parsel numaralı taşınmazın, Atçılar Mahallesi Kalkındırma ve Yardımlaşma Derneği'nin kullanımına verilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Atçılar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,134 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:7440c3195d63",
+   "ozet": "Konak'ta Gültepe bölgesindeki mahallelerin yeni imar planı değişikliklerle kabul edildi: Millet Mahallesi'ndeki 6088 parsel cemevi alanı olacak, Boğaziçi ve Gaziler caddelerinin kesiştiği kavşağın plandaki sınırları yeniden çizilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Cengiz Topel"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Huzur"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Millet"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yavuz Selim"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zeybek"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ada73f0ffc6f",
+   "ozet": "Millet Mahallesi'nde 2572, 2578 ve 2579 sokaklar arasında belediye hizmetlerine ayrılan yerdeki arsa ve binaların belediyece parayla satın alınması, 5 yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Millet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c512b29447da",
+   "ozet": "Konak'ta Millet, Atamer ve Çınartepe mahallelerindeki sokaklarda yol, kaldırım ve merdiven kaplaması için krediyle karşılanacak 3.000.000,00 YTL'lik ek ödenek 2008 bütçesi için kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Atamer"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Millet"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çınartepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:25ec42b38f1c",
+   "ozet": "Millet, Atamer ve Çınartepe mahallelerindeki sokaklarda yol, kaldırım ve merdiven kaplaması yapılması için 2008 bütçesine 3.000.000,00 YTL ek ödenek eklendi; para krediyle karşılanacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Atamer"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Millet"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çınartepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:33ed2cb8c04a",
+   "ozet": "Millet, Atamer ve Çınartepe mahallelerinde sokaklara yol, kaldırım ve merdiven kaplaması yapılması için gereken 4.000.000,00 YTL'nin 3.000.000,00 YTL'si İller Bankası'ndan kredi alınarak karşılanacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Atamer"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Millet"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çınartepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:62d9a6e86ae7",
+   "ozet": "Gültepe'deki Millet Mahallesi'nde 2 katlı konut alanı, belediye hizmet alanına çevrildi; burada artık konut yerine belediye hizmet binası yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Millet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:de0e38ba1c7b",
+   "ozet": "Millet Mahallesi'nde Samsun Caddesi ile 2579 sokağın kesişimindeki 5846 numaralı arsada, trafikte görüşü kapattığı belirtilen yapılaşma sınırının arsanın gerisine çekilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Millet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:14a51daf54bd",
+   "ozet": "Millet Mahallesi'nde Samsun Caddesi ile 2579 Sokak'ın kesiştiği yerdeki 5846 parselde yapı sınırının geri çekilmesi kabul edildi; böylece kavşakta sürücülerin görüş alanı açılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Millet"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

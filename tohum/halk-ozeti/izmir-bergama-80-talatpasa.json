@@ -1,0 +1,140 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:5618f1b22335",
+   "ozet": "Bergama'da Ulucami Mahallesi'ndeki 651 ada ile Talatpaşa Mahallesi'ndeki 454 adada yapılaşma kurallarının, koruma kurulunun düzelttiği haliyle değişmesi kabul edildi. Yeni kuralların ne olduğu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Talatpaşa"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ulucami"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5f11eb03e152",
+   "ozet": "Bergama Ulucami Mahallesi'ndeki arsa sahiplerinin, arsalarının 651 ve 454 adaları kapsayan plan değişikliğine eklenip park alanı yapılması için yaptığı itirazlar reddedildi; plan değişmedi, belediyenin satın alma süreci mahkemece durdurulmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Talatpaşa"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ulucami"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:99dae51bdf18",
+   "ozet": "Bergama'da Talatpaşa Mahallesi 455 ada 54 parsel ile Ulucami Mahallesi 651 ada 31 parsel sahiplerinin park alanı kararıyla ilgili itirazları kabul edilmedi; bu arsalar, değiştirilen planın sınırları dışında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Talatpaşa"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ulucami"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:a8e051ea7d99",
+   "ozet": "Ulucami Mahallesi 651 ada ile Talatpaşa Mahallesi 454 adada, Selinos Antik Kanalı'nın onarım ve ıslah projesi için hazırlanan, tescilli tonozların da işlendiği plan değişikliği kabul edildi (oy çokluğuyla). Plan, İzmir Büyükşehir'in onayına gidecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Talatpaşa"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ulucami"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:18a5649e5ec1",
+   "ozet": "Ulucami Mahallesi'ndeki 651 ada ile Talatpaşa Mahallesi'ndeki 454 adada yapılaşma kurallarının değiştirilmesi önerisi için henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:01ff96b4fb53",
+   "ozet": "Bergama'da Ulucami Mahallesi 651 ada ve Talatpaşa Mahallesi 454 adadaki plan değişikliği kabul edildi, Koruma Bölge Kurulu'na gönderilecek. Meclis, yeri satın alınacak mülk sahiplerinin Bergama TOKİ Konutları'ndan yararlandırılmasını istedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Talatpaşa"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ulucami"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b506ce769c7f",
+   "ozet": "Bergama'da Ulucami Mahallesi 651 ada ile Talatpaşa Mahallesi 454 adadaki imar planı değişikliği kabul edildi; Koruma Bölge Kurulu'na gönderilecek. Meclis, yeri kamulaştırılacak mülk sahiplerine Bergama TOKİ konutlarından yararlanma hakkı istedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Talatpaşa"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ulucami"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:8edc876b9222",
+   "ozet": "Selinos Deresi'nin kuzeyinde, Ulucami Mahallesi 651 ada ve Talatpaşa Mahallesi 454 adadaki konut alanlarının parka, korunacak tarihi yapıların sosyal tesise çevrilmesi kabul edildi (oy çokluğuyla). Plan, İzmir Büyükşehir Belediyesi'nin onayına gidecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Talatpaşa"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ulucami"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:21b28192e04f",
+   "ozet": "Bergama'da Kınık Caddesi yeni yollarla Adnan Menderes Bulvarı'na uzatıldı; Kestel Caddesi, Uğur ve 914 sokakları kısaldı. Ayrılan yol kısımlarına Şehit Ümit Özerli, Şehit Ömer Yiğit Ulus ve Masal sokakları adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kurtuluş"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Talatpaşa"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Turabey"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "İslamsaray"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

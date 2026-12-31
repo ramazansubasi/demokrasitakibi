@@ -1,0 +1,745 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kemalpasa:c7cba4f71da9",
+   "ozet": "Musa Çelik, Çetin Kayalı ve Nejat Özden'in önerisi kabul edildi: Sütçüler Mahallesi'ndeki doğalgaz hattı Gülistan Sokak'tan geçecek şekilde uzatılacak. Hattın 10 yıl içinde taşınması gerekirse masrafı belediye ödeyecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:284ae37149df",
+   "ozet": "Kemalpaşa'nın Sütçüler Mahallesi'nde toprak dolgu izni alınan 154.743,98 m²'lik orman alanı, inşaat kazılarından çıkan toprağın döküleceği saha olarak işletilecek; Başkana bunun için İZBETON ile anlaşma imzalama yetkisi verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:556759aec9d0",
+   "ozet": "Sütçüler Mahallesi'nde 361 ada 35 numaralı 4.568,88 m²'lik arsa, park olarak kullanılması için 10 yıllığına Kemalpaşa Belediyesi'ne verildi; bedelsiz istenen arsa için yılda 1.200,00 TL ödenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:609416243d0e",
+   "ozet": "Sütçüler Mahallesi'nde belediyeye ait 7037,52 m²'lik tarlanın (388 ada 2 parsel) orman sınırı içinde kalan 256,50 m²'lik kısmı, Orman Genel Müdürlüğü'ne bedelsiz devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:b858fd378f28",
+   "ozet": "Sütçüler Mahallesi'nde 157 ada 11 parseldeki arsanın bulunduğu Gümüştel Sokak, konut alanından yol boyu ticaret alanına çevrildi; otopark ihtiyacı karşılanırsa binaların yola bakan zemin katlarında dükkân, kuaför, eczane gibi yerler açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:547d95dc6302",
+   "ozet": "Sütçüler Mahallesi'nde 157 ada 11 parseldeki arsanın bulunduğu Gümüştel Sokak'ın konut alanından, dükkân gibi günlük ihtiyaç yerlerine izin veren yol boyu ticaret alanına çevrilmesine henüz karar verilmedi; talep komisyonlara gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:cb26a1b2735b",
+   "ozet": "Sütçüler Mahallesi'nde belediyeye ait 388 ada 2 parseldeki tarlanın orman sınırı içinde kalan 256,50 m²'lik kısmının Orman Genel Müdürlüğü'ne devri için henüz karar verilmedi; konu İmar, Tarım ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:dae2c42df178",
+   "ozet": "Sütçüler Mahallesi'nde Işılay Saygın Sokak'taki parka \"Kadir Cansu Parkı\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:567ff671da8c",
+   "ozet": "Sütçüler Mahallesi'nde 164 ada 3 parseldeki arsanın bulunduğu Göçmen Sokak, konut alanından yol boyu ticaret alanına çevrildi; otopark ihtiyacı karşılanırsa binaların yola bakan zemin katlarında dükkân, kuaför, eczane gibi işyerleri açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:cd8e41618822",
+   "ozet": "Sütçüler Mahallesi'nde Işılay Saygın Sokak'taki parka Kadir Cansu adının verilmesi için henüz karar verilmedi; teklif Çevre ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:54bfe4caed0f",
+   "ozet": "Sütçüler Mahallesi'nde 347 ve 348 adalar arasındaki taşıt yolu ile 351 ada 1 parseldeki arsanın plandaki sınırları, arsa sınırlarıyla uyuşmadığı için düzeltildi. Plana, 07/07/2022 onaylı zemin raporuna uyma şartı eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:fffe4d619509",
+   "ozet": "Sütçüler Mahallesi'nde 164 ada 3 parselin bulunduğu Göçmen Sokak'ta binaların alt katlarında dükkân, kuaför, eczane gibi iş yerlerine izin verilmesi için henüz karar verilmedi; talep İmar ve Esnaf komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8c1ca079cf61",
+   "ozet": "Kemalpaşa'nın Sütçüler Mahallesi'nde yeni açılacak, \"Kümeevler\" (toplu yerleşimin dışındaki evler) niteliğindeki yola \"Uçurtma\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:4e431023c6ab",
+   "ozet": "Sütçüler Mahallesi'nde 347 ve 348 adalar arasındaki taşıt yolunun ve 351 ada 1 parseldeki arsanın plandaki sınırlarının, arsa sınırlarını belirleyen uygulamaya uyacak şekilde düzeltilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:76c881e1f7f0",
+   "ozet": "Sütçüler Mahallesi'nde 347 ve 348 adalar arasındaki araç yolu ile 351 ada 1 parseldeki arsanın plandaki sınırlara uygun hale getirilmesi önerisi için henüz karar verilmedi; öneri İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:a4210c0ae877",
+   "ozet": "Sütçüler Mahallesi'nde Şener Yaşar'ın cami ve cami lojmanı yapılması şartıyla bağışladığı 307,43 m²'lik arsanın (184 ada 4 parsel), aynı şartla Türkiye Diyanet Vakfı'na satılması için yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:88175b0ebbc2",
+   "ozet": "Sütçüler Mahallesi'nde Göktürk Sokak ile Akevler Sokak'ın çevrelediği park alanında, yeşil dokunun korunması şartıyla 4.00 metre x 4.00 metre büyüklüğünde regülatör (basınç ya da gerilim ayarlayan tesis) yeri ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:0823fe453b55",
+   "ozet": "Sütçüler Mahallesi'nde Şener Yaşar'ın cami ve lojman yapılması şartıyla bağışladığı 307,43 m²'lik arsanın (184 ada 4 parsel) Türkiye Diyanet Vakfı'na satışı için henüz karar verilmedi; konu komisyonlara gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:924b0d7fbae8",
+   "ozet": "Sütçüler Mahallesi'nde Göktürk Sokak, Akevler Caddesi ve Damla Sokak arasındaki parkın 16 m²'lik bölümü, İzmir Doğalgaz'ın gaz basıncını düzenleyen tesisi (regülatör) için ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:fa9d550db685",
+   "ozet": "Sütçüler Mahallesi'nde Göktürk Sokak, Akevler Caddesi ve Damla Sokak arasındaki parkta 16 m²'lik yerin doğalgaz basınç düzenleme istasyonuna ayrılması için henüz karar verilmedi; İzmir Doğalgaz'ın önerisi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:442ed31dd36a",
+   "ozet": "Sütçüler Mahallesi'nde 162 ada 8 parsel numaralı arsanın bulunduğu Akevler Caddesi, konut alanından yol boyu ticaret alanına çevrildi; otopark ihtiyacı karşılanırsa binaların yola bakan zemin katlarında dükkân, eczane, kuaför gibi yerler açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:1b20980b818e",
+   "ozet": "Sütçüler Mahallesi'nde 162 ada 8 numaralı arsanın bulunduğu Akevler Caddesi'nde evlerin altına dükkân açılabilmesi talebi için henüz karar verilmedi; konu İmar, Hukuk, Çevre ve Esnaf komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3c7edd06b006",
+   "ozet": "Sütçüler Mahallesi'nde 182 adadaki dükkân ve konut alanı, park, taşıt ve yaya yollarının yeniden düzenlenmesi kabul edildi. Bitişik 4 katlı binaların ön bahçe bırakılmadan yapılabilmesi ise onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:b73c1977e8a9",
+   "ozet": "Sütçüler Mahallesi'nde 179 ada 8 parsel numaralı arsanın bulunduğu Gazi Atatürk Caddesi, konut alanından yol boyu ticaret alanına çevrildi; otopark ihtiyacı karşılanırsa binaların zemin katında dükkân, eczane, kuaför, lokanta açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:4fdf283046e3",
+   "ozet": "Sütçüler Mahallesi'nde 179 ada 8 parseldeki arsanın bulunduğu Gazi Atatürk Caddesi'nin konut alanından, dükkân gibi işyerlerine de izin veren yol boyu ticaret alanına çevrilmesi için henüz karar verilmedi; talep komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:8ec2e5bb999d",
+   "ozet": "Sütçüler Mahallesi'nde 182 ada 1, 4-10 ve 15-25 parsel numaralı arsalarla çevresinde yapılaşma koşullarını yeniden düzenleyen plan değişikliği kabul edildi. Alan önceki planda ticaret, konut ve yoldu; yeni koşullar metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:7f82b76b4d43",
+   "ozet": "Sütçüler Mahallesi'nde 182 ada 1, 4-10 ve 15-25 parsel numaralı, ticaret, konut ve yol alanındaki arsalarda yapılaşma koşullarını yeniden belirleyecek öneri için henüz karar verilmedi; öneri İmar, Hukuk, Esnaf ve Çevre komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:50476675cc90",
+   "ozet": "Kemalpaşa Sütçüler Mahallesi'nde, Esenler Sokak ile Kahyalar Sokak arasındaki park alanının 10 metre x 20 metrelik bölümü elektrik trafosu yeri olarak ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b96c01bf0c97",
+   "ozet": "Kemalpaşa'nın Sütçüler Mahallesi'ndeki isimsiz yola \"Yaman Sokak\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:594bf66f3fa3",
+   "ozet": "Sütçüler Mahallesi'nde Esenler Sokak ile Kahyalar Sokak arasındaki park alanının 200 m²'lik bölümüne, İzmir - Ankara Caddesi üzerindeki mahallelere ve sanayi kuruluşlarına elektrik sağlayacak ana trafo dağıtım merkezi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:99925f9b6726",
+   "ozet": "Sütçüler Mahallesi'nde Esenler ve Kahyalar sokakları arasındaki park alanının 200 m²'lik kısmına elektrik trafo merkezi yapılması için henüz karar verilmedi; öneri İmar ve Çevre komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f59d4405e33b",
+   "ozet": "Kemalpaşa ilçesinde Yukarı, Çiniliköy, Örnekköy, Armutlu ve Ören'in de aralarında olduğu mahallelerde 16 elektrik trafosu yeri kabul edildi. Sütçüler'de parkta, çocuk oyun alanının bitişiğinde istenen yaklaşık 200 m²'lik trafo yeri onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:11be8f9eb5d7",
+   "ozet": "Çiniliköy, Örnekköy ve Sütçüler mahalleleri ile Yukarı, Armutlu ve Ören olarak geçen bölgelerde, park alanlarının içindeki toplam 17 yer elektrik trafosu alanına çevrildi. Değişikliği Gediz Elektrik Dağıtım A.Ş. istedi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1341fda17e05",
+   "ozet": "Kemalpaşa Sütçüler Mahallesi'nin yeni yapılaşma planına 65 parsel numaralı arsanın sahibi adına yapılan itiraz kabul edilmedi; planda arsa düzenlemesi için çizilen sınır olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2d27de297e46",
+   "ozet": "Sütçüler Mahallesi'ndeki 45 numaralı arsanın sahibinin yeni imar planına yaptığı itiraz onaylanmadı; Kemalpaşa'da kabul edilen itiraz geçerli olmayacak, arsayı da kapsayan düzenleme sınırı aynı kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7f050eb909b7",
+   "ozet": "Kemalpaşa Sütçüler Mahallesi'nin imar planına, planı hazırlayanın yaptığı itirazın çoğu onaylanmadı. Yalnızca plana, arsalardan yol ve park gibi alanlar için yapılan kesinti oranı düşmemek şartıyla uygulamanın etap etap yapılabileceği eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d8d9b53e6c27",
+   "ozet": "Kemalpaşa Sütçüler Mahallesi'nde 24 parselin sahibi adına, arsadan yasal orandan fazla kesinti yapıldığı gerekçesiyle imar planına yapılan itiraz kabul edilmedi; düzenleme alanının sınırı değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f800a9056a90",
+   "ozet": "Sütçüler Mahallesi'nde 119 ada 10 parseldeki arsanın hissedarı, evlerin arsada kaplayabileceği alanı belirleyen 0.30 oranını yetersiz bulup itiraz etmişti. İtirazın kabulü onaylanmadı; oran değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:ae3c78778315",
+   "ozet": "Gediz Elektrik Dağıtım A.Ş.'nin Çiniliköy, Örnekköy ve Sütçüler mahalleleri ile Yukarı, Armutlu ve Ören olarak geçen bölgelerde istediği 17 trafo alanı için henüz karar verilmedi; öneriler imar komisyonuna gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3e99fe9de87b",
+   "ozet": "Kemalpaşa Sütçüler Mahallesi'nde ilk kez ad verilen sokaklara Can, Zor, Sare, Koçyiğit, Dağ ve Uğurlu adları verildi. Bir sokağa \"Tetik\" adının verilmesi ise şiddet çağrıştırdığı gerekçesiyle onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:04f67449c6c6",
+   "ozet": "Sütçüler Mahallesi'nin genel imar planına, planı hazırlayan Serkan Ekinci'nin yaptığı itiraz kabul edilmedi (oy çokluğuyla). Arsalardan yol, park gibi ortak alanlara ayrılacak pay düşürülmedi; kesin oran sonraki uygulamada belli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:34e6f66188b0",
+   "ozet": "Sütçüler Mahallesi'nde 1046 ve 1047 parsellerin sahibi Hüseyin Sabri Özkalay adına vekili Erkan Ulaş'ın, 1047 parselin doğusundaki 10 metrelik yolun plandan kaldırılması isteği kabul edilmedi; yol, yaya yolu olarak planda kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:40b8124f5d1a",
+   "ozet": "Kemalpaşa Sütçüler Mahallesi'ndeki 24 parselin sahibi Demirören Ağır Metal Sanayi Anonim Şirketi'nin, arsasından ortak kullanım alanlarına ayrılan paya yaptığı itiraz kabul edilmedi; imar planı değişmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:47a766b03d63",
+   "ozet": "Sütçüler Mahallesi'ndeki 45 numaralı parselin sahibi Neslihan Akalın'ın, yeni imar planında arsasından ortak kullanım alanları için kesilecek paya yaptığı itiraz kabul edilmedi (oy çokluğuyla). Kesinti oranı daha sonraki arsa düzenlemesinde netleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:aafbbe2a0ccc",
+   "ozet": "Sütçüler Mahallesi'nde ticaret alanı olan 1090 parselin sahibi Mat İnşaat'ın, arsadan yapılacak kesinti oranına ve güneydeki 20 metrelik taşıt yoluna itirazı kabul edilmedi; plan değişmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:4baaa9add747",
+   "ozet": "Sütçüler Mahallesi'ndeki 1090 parsel için Mat İnşaat şirketi yetkilisi Engin Turhan'ın yeni imar planına yaptığı itiraz reddedildi. Arsanın yandaki 843 parselle birlikte düzenlenmesi isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:58c1c3ad15e4",
+   "ozet": "Sütçüler Mahallesi'ndeki 1059 parsel numaralı arsanın hissedarı Halil Güleç'in, arsasının yeni imar planı sınırına alınması için yaptığı itiraz reddedildi. Arsa, üst ölçekli planlarda tarım alanında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:5c73488678e8",
+   "ozet": "Sütçüler Mahallesi'nde 1046 ve 1047 parsellerin sahibi Hüseyin Sabri Özkalay adına vekili Erkan Ulaş'ın, arsaların doğusundaki 10 metrelik yolun kaldırılması için yaptığı itiraz reddedildi; planda yaya yolu olan bu yol kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:794e0c854942",
+   "ozet": "Sütçüler Mahallesi'ndeki 65 parselin sahibi Mehmet Peder adına vekili Uğur Aydın'ın imar planına itirazı kabul edildi. Arsalardan yapılacak kesinti yasal oranı aştığı için birlikte düzenlenecek alanın sınırları yeniden değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:ad36981b321e",
+   "ozet": "Sütçüler Mahallesi'ndeki 119 ada 10 parselin hissedarı Dilek Yaman'ın itirazı kabul edildi: yeni planda konutlar için belirlenen, binanın arsada kaplayabileceği alanı gösteren 0.30 oranı yeniden değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:c2ae4d6a4fea",
+   "ozet": "Sütçüler Mahallesi'ndeki 45 parselin sahibi Neslihan Akalın'ın imar planına itirazı kabul edildi. Arsalardan yapılacak kesinti yasal oranı aştığı için planda birlikte düzenlenecek alanın sınırları yeniden değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:d210ff79a9e9",
+   "ozet": "Sütçüler Mahallesi'nde Demirören Ağır Metal Sanayi adına Burak Şahin'in 24 parseldeki imar planı itirazı kabul edildi. Arsalardan yapılacak kesinti yasal oranı aştığı için plandaki uygulama sınırlarının yeniden değerlendirilmesi istendi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:d555d67ccdda",
+   "ozet": "Sütçüler Mahallesi'nin yeni imar planına yapılan itiraz kabul edildi: arsalardan yasal orandan fazla kesinti çıktığı için uygulama sınırları ve yola bedelsiz yer bırakanların inşaat hakkıyla ilgili iptal edilen kural yeniden değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:f0beef0dea6c",
+   "ozet": "Sütçüler Mahallesi'ndeki 1106, 1070 ve 1074 numaralı Hazine arsaları için Milli Emlak'ın yeni imar planına yaptığı itiraz reddedildi; arsalar, birlikte imar düzenlemesi yapılacak alanın dışında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:211e0f41bdee",
+   "ozet": "Sütçüler Mahallesi'ndeki 45 parsel numaralı arsanın sahibi Neslihan Akalın, yeni imar planında arsasından yasal orandan fazla kesinti yapıldığını söyleyerek itiraz etti. İtiraz için henüz karar verilmedi, İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:53fbd7097aaa",
+   "ozet": "Sütçüler Mahallesi'ndeki 24 parsel numaralı arsanın sahibi Demirören Ağır Metal Sanayi A.Ş. adına Burak Şahin'in yeni imar planına yaptığı itiraz için henüz karar verilmedi; itiraz İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:5ff8649e64b5",
+   "ozet": "Sütçüler Mahallesi'ndeki 65 parselin sahibi Mehmet Peder adına vekili Uğur Aydın, yeni imar planında arsadan yapılacak kesinti oranının yasaya aykırı olduğunu belirterek itiraz etti. Henüz karar verilmedi, itiraz İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:722c68884b06",
+   "ozet": "Sütçüler Mahallesi'ndeki 1090 numaralı arsanın sahibi Mat İnşaat adına Engin Turhan'ın yeni imar planına itirazı için henüz karar verilmedi; arsanın 843 numaralı arsayla birlikte düzenlenmesi isteği de İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:8603f4d2eeac",
+   "ozet": "Sütçüler Mahallesi'ndeki 1059 parsel numaralı arsanın hissedarı Halil Güleç, arsasının yeni imar planı sınırına alınması için itiraz etti. Henüz karar verilmedi; itiraz incelenmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:a03320c5f66a",
+   "ozet": "Hazine'nin, Sütçüler Mahallesi'ndeki 1106, 1070 ve 1074 parsel numaralı arsalarının yeni imar planında düzenleme sınırı dışında bırakılmasına yaptığı itiraz için henüz karar verilmedi; itiraz İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:a065aa7e975a",
+   "ozet": "Dilek Yaman, Sütçüler Mahallesi'ndeki hissedarı olduğu 119 ada 10 parsel için yeni planda binanın arsada kaplayabileceği alanı belirleyen 0.30 oranını yetersiz bulup itiraz etti. Henüz karar verilmedi, itiraz İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:be7b3d170360",
+   "ozet": "Sütçüler Mahallesi'nde 1046 ve 1047 numaralı arsaların sahibi Hüseyin Sabri Özkalay adına vekili Erkan Ulaş, arsaların doğusundaki 10 metrelik yolun plandan kaldırılmasını istedi. Henüz karar verilmedi, itiraz İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:f3f2cfc230b7",
+   "ozet": "Sütçüler Mahallesi'nin yeni imar planına, planı hazırlayan uzman arsalardan yapılacak kesintinin yasal oranın çok üstünde olduğunu söyleyerek itiraz etti. İtiraz hakkında henüz karar verilmedi, İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:52efa0bda1e0",
+   "ozet": "Kemalpaşa'nın Sütçüler Mahallesi'nde, Baltalanı mevkisinde İzmir-Ankara yolu ile İzmir-İstanbul otobanı arasında kalan alanın genel yapılaşma planı kabul edildi; alanda nelerin yapılabileceği karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7f749af4b743",
+   "ozet": "Sütçüler Mahallesi'nde İzmir-Ankara Yolu'nun kuzeyi ile İzmir-İstanbul Otobanı'nın güneyi arasındaki Baltalanı bölgesinin yenilenen ve genişletilen yapılaşma planı, arsa düzenlemesi ve yerleşik konut kurallarında değişiklik yapılarak kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ad5bc894a00a",
+   "ozet": "Sütçüler Mahallesi Baltalanı mevkisinde, İzmir-Ankara yolu ile İzmir-İstanbul otobanı arasındaki alanın üst ölçekli çevre planının değiştirilmesi kabul edildi; alanda neye izin verileceği karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:122003c2ef04",
+   "ozet": "Sütçüler Mahallesi'nde 423 ve 424 parsel numaralı arsalar ile 422 numaralı arsanın bir kısmına benzin, LPG ve servis istasyonu yapılmasına izin verecek plan onaylanmadı; önceki ret gerekçesi hâlâ geçerli.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8b42bc0b696b",
+   "ozet": "Sütçüler Mahallesi'nde 422 parselin bir kısmı ile 423 ve 424 parsellere akaryakıt, LPG ve servis istasyonu yapılması onaylanmadı; çünkü öneri, herkese ait yolu istasyon alanına katarak yolun devamını kesiyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:abe6a48d22ee",
+   "ozet": "Sütçüler Mahallesi'nde Akevler Caddesi ile Ömeroğlu Sokak'ın kesiştiği yerdeki parkın yaklaşık 81 m²'lik bölümü, artan elektrik ihtiyacı nedeniyle GEDİZ A.Ş.'nin talebiyle trafo alanına ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:af4550a3d15f",
+   "ozet": "Kemalpaşa Sütçüler Mahallesi'nde Ömeroğlu ve Akevler sokakları arasındaki parkın içinde elektrik trafosu için yer ayrılması, eksik belgeler tamamlanmadığı için onaylanmadı; alan park olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2b8863a8da2b",
+   "ozet": "Sütçüler Mahallesi Kabakçeşme'deki 25, 28, 31 ve 32 numaralı arsaların tarım alanında kalmasına, sahiplerinin vekili Mustafa Kemal Turan'ın yaptığı itiraz reddedildi; arsalar planda tarım alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6cd49103821b",
+   "ozet": "Sütçüler Mahallesi'nde Kemal Üstüner'e ait 412 numaralı arsanın tarım alanından çıkarılıp tarımsal amaçlı dumansız sanayi ve depolama alanına çevrilmesi onaylanmadı; arsa tarım alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6f5f5bab33f1",
+   "ozet": "Kemalpaşa'nın Sütçüler Mahallesi'nde tarım alanı olarak ayrılan bölgenin iş yerlerine açılacak kentsel çalışma alanına çevrilmesi onaylanmadı. Kemalpaşa Belediyesi'nin itirazı reddedildi; bölge planda tarım alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0663f075fd30",
+   "ozet": "Sütçüler mahkeme kararıyla yeniden köy olduğu için, Sütçüler Mahallesi'nin Kemalpaşa ilçesine bağlanmasına ilişkin eski meclis kararı iptal edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:808dcb1443bf",
+   "ozet": "Beştepeler planına itirazda 19 Mayıs'taki 36517 ada 22 parsel ile Kocatepe'deki 22 ada 14 parselin bir kısmının okul, Aziz Elie Kilisesi'nin kilise, 36468 ada 4 parselin cami alanı olması kabul edildi. Diğer Hazine arsaları için itiraz reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zafertepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9eaf08f621f3",
+   "ozet": "Karayolları'nın İzmir-Urla-Çeşme Otoyolu'nun kent geçişindeki Konak-Yeşildere bağlantı yolu için istediği plan değişikliği kabul edildi; işlemler tarihi ve doğal varlıkları koruma kurallarına göre yürütülecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:709f5079ccfb",
+   "ozet": "Dikili'deki Yaylayurt Mahallesi'nin sınırı, yapılan kadastro (arazi ölçüm) çalışmalarına göre haritada yeniden belirlendi ve yeni sınır kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Yaylayurt"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:86ab0d75693a",
+   "ozet": "Yaylayurt Mahallesi'nin sınırı, mahallenin bugünkü yerleşim alanına göre yeniden çizildi; yerleşimin bir kısmı tapu haritasında Çandarlı Mahallesi sınırları içinde kalıyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Yaylayurt"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Çandarlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:2574c5ec5bf1",
+   "ozet": "Yaylayurt Mahallesi'nin sınırının yeniden düzenlenmesi hakkında henüz karar verilmedi, konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:d48b677f58c2",
+   "ozet": "Yaylayurt Mahallesi'nde 106 ada 2 numaralı arsanın 45,68 m²'lik kısmının yeni su kuyusu açılması için İzsu'nun kullanımına verilmesine henüz karar verilmedi; konu İmar Komisyonu'na gönderildi, ikinci oturumda görüşülecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:f689365ed76b",
+   "ozet": "Yaylayurt Mahallesi'nde 106 ada 2 parseldeki arsanın 45,68 m²'lik kısmı, yeni su kuyusu açılabilmesi için 10 yıllığına İzsu'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Yaylayurt"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

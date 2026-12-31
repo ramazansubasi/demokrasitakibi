@@ -1,0 +1,61 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:7fed24214d6c",
+   "ozet": "Sekiköy, Yusufdere, Mursallı ve Üzümlü'de 25,00 m²'lik, Ocaklı'da 34,65 m²'lik belediye arsası bölümlerindeki çalışan su kuyuları, içme ve kullanma suyu için 5 yıl daha ücretsiz olarak İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Mursallı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ocaklı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Sekiköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yusufdere"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üzümlü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c699937e1b21",
+   "ozet": "Üzümlü Mahallesi Çamaşırlık Mevkii'nde belediyeye ait 102 parsel numaralı arsanın 25 m²'lik kısmı, içme ve kullanma suyu için 1 kuyu açılması amacıyla 5 yıllığına İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üzümlü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:250e37f5e32f",
+   "ozet": "Üzümlü Mahallesi'ndeki 102 parsel numaralı belediye arsasının 25,00 m²'lik kısmının içme suyu kuyusu açılması için İZSU'nun kullanımına verilmesi konusunda henüz karar verilmedi; talep komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3bcb6c06cbb8",
+   "ozet": "Ödemiş'in Üzümlü Mahallesi'nde 132 ortağından süt toplayan Üzümlü Köyü Tarımsal Kalkınma Kooperatifi'ne 1 adet 6.000 lt'lik sabit süt soğutma tankı desteği için yapılacak anlaşma kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üzümlü"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

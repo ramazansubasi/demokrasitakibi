@@ -1,0 +1,51 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:4cb4d99cfdcd",
+   "ozet": "Oğlananası Atatürk Mahallesi'ndeki parkta 3.00 m x 8.00 m'lik trafo yeri ayrılması ve Görece Cumhuriyet Mahallesi'ndeki parkta trafo yerinin 7.50 m x 4.60 m'den 10.00 m x 20.00 m'ye çıkarılması, İZSU'nun görüşü bulunmadığı için onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Oğlananası Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:af633d21e0c5",
+   "ozet": "Buca ile ilçe sınırı belirlendi: Gaziemir sınırından Torbalı sınırına uzanan yaklaşık 2.683 metrelik hat, Kısık ve Oğlananası Atatürk mahallelerini Buca'nın Karacaağaç Mahallesi'nden ayırıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kısık"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Oğlananası Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:663d9828d9d2",
+   "ozet": "Oğlananası Atatürk'te 300 ada 1 parselin kuzeyindeki parkta trafo yeri ayrılması kabul edildi. Görece Cumhuriyet'te 547 ada 3 parselin yanındaki parka yeni trafo yerine, 545 ada 9 parselin doğusundaki parkta bulunan trafo alanı büyütülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Oğlananası Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

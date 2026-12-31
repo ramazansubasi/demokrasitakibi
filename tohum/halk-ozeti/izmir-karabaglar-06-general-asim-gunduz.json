@@ -1,0 +1,61 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:a04d6498b058",
+   "ozet": "Bozyaka Mahallesi'nde 3471 ada 95, 428, 429 ve 431 parsellerin bir kısmına atıksu arıtma tesisi yapılabilmesine 6 mahalle muhtarının yaptığı itirazlar kabul edilmedi; itfaiye ve su deposu da bulunan alanda arıtma tesisi izni sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Bozyaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karabaglar:6b2a2ba3ad44",
+   "ozet": "General Asım Gündüz Mahallesi'nde 30453 ada 19-27 parsellerdeki okul alanının bir kısmının 3 katlı konut alanına çevrilmesi onaylanmadı; arsaların tamamı eğitim tesisi alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "General Asım Gündüz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karabaglar:30724007774b",
+   "ozet": "General Asım Gündüz Mahallesi'nde 5713 Sokak otobüs son durağındaki parka, oyun oynarken nereden geldiği belli olmayan kurşunla hayatını kaybeden 6 yaşındaki Umut Ceylan'ın adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "General Asım Gündüz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karabaglar:f48d1091d6c3",
+   "ozet": "General Asım Gündüz Mahallesi'nde 31716 ada 13 parseldeki 241.00 m²'lik belediye arsasının tamamının satılması kabul edildi; arsanın üzerindeki yapı imar affından yararlanmıştı. Satış bedeli metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "General Asım Gündüz"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karabaglar:42e8ec08daab",
+   "ozet": "General Asım Gündüz Mahallesi'nde 31741 ada 2 parseldeki 198.00 m2'lik belediye arsasının, üzerindeki imar affından yararlanan yapının hak sahibine satılması onaylanmadı; arsa planda yol ve yeşil alanda kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "General Asım Gündüz"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

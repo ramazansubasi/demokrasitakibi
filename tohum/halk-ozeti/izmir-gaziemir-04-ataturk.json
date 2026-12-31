@@ -1,0 +1,40 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:d978cddee889",
+   "ozet": "Gaziemir Belediyesi'nin 2023'ün kalanında uygulayacağı yeni ücretler kabul edildi: İmar başvurusu 200,00 TL'den 300,00 TL'ye, yıkım izni 875,00 TL'den 1.500,00 TL'ye çıktı; kültür, sanat ve spor kursları aylık 100,00 TL oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2f01666438db",
+   "ozet": "Gaziemir Sevgi Mahallesi Abdülhamit Yavuz Caddesi'ndeki Atatürk Kültür Merkezi'nin 6.436.900,00 TL'lik tadilatının %70'ini, yani 4.505.830,00 TL'sini Büyükşehir karşılayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Gaziemir",
+     "mahalle": "Sevgi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8f21b1075650",
+   "ozet": "Gaziemir'de Evlendirme Salonu, Atatürk Kültür Merkezi, Ahmet Taner Kışlalı ve Esbaş spor salonları ile futbol sahası için kamu kurumlarına ve belediye personeline 2008'de uygulanacak ücretler kabul edildi; fiyatlar metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-gaziemir:6ea0fce76bfd",
+   "ozet": "Menderes ve Atatürk mahallelerinde arsa sınırlarını belirleme çalışması (kadastro) için yöreyi bilen kişilerin belirlenmesi görüşüldü; seçilen kişiler ve sonuç metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Gaziemir",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

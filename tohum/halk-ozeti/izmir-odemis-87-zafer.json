@@ -1,0 +1,667 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:2559b7476a85",
+   "ozet": "Zafer Mahallesi'nde Levent Sokak ile 1337 Sokak arasındaki parka \"Şehit Piyade Onbaşı Ahmet Akbay Parkı\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:426c759c1fe8",
+   "ozet": "Zafer Mahallesi Fen Sokak'ta 556 ada 20 parselde yapılan 100. Yıl Konutları'nda belediyeye kalan 5 dairenin satılması kabul edildi. Dairelerin net alanı 109 ile 173 m² arasında; satış fiyatı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:39e1c62506f9",
+   "ozet": "Zafer Mahallesi'nde yeni açılacak bir caddeye \"Şehit Piyade Komando Üsteğmen Tunahan Yavuz\" adı verilecek. Teklifte bu ad, Ortaç Sokak ile 1342 Sokak arasındaki yeşil alan için istenmişti.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:9fe99c169ea8",
+   "ozet": "Zafer Mahallesi Fen Sokak'taki 832,80 m²'lik belediye arsasına (556 ada 20 parsel) 100. Yıl Konutları'nı, dairelerin ya da gelirin müteahhitle paylaşılması gibi yöntemlerle yaptırması için belediye başkanına yetki verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:439b9eef02b1",
+   "ozet": "Mehmet Emin Alabıçak'ın Zafer Mahallesi 1359 Sokak'taki arsalarını, belediye hizmetlerinde kullanılması şartıyla belediyeye bağışlaması kabul edildi. Arsa numaraları başvuruda 1094 ve 1095, kararda ise 1095 ve 1096 olarak geçiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:34df9844cec6",
+   "ozet": "125. Yıl Kültürpark içindeki 409 ada 141 parselden 1200 mm çaplı yağmur suyu borusu geçirilmesine izin verildi. İZSU, belediyeye ait arsanın borunun geçeceği kısımlarını en fazla 30 yıl bedelsiz kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:618aa75a8dcd",
+   "ozet": "Atatürk Mahallesi'nde 125. Yıl Kültürpark içindeki 409 ada 141 numaralı arsadan İZSU'nun 1200 mm çaplı yağmur suyu borusu geçirmesine izin için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e9759ffe9f11",
+   "ozet": "Atatürk (Zafer) Mahallesi'nde 588 ada 6 parselin doğusundaki ve 410 ada 27 parselin içindeki park alanlarında Gediz Elektrik'e trafo yeri verilmesi kabul edildi; plan değişikliği Büyükşehir Belediyesi'nin onayına gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:046830759922",
+   "ozet": "Atatürk Mahallesi'nde 588 ada 6 parselin doğusundaki ve 410 ada 27 parselin batısındaki parklara 5x6 metrelik 2 elektrik trafosu yapılması için henüz karar verilmedi; Gediz Elektrik'in talebi İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:5f90020b7d9d",
+   "ozet": "Atatürk Mahallesi'nde 410 ada 6, 7, 8 ve 11 parsel numaralı arsalarda ne yapılabileceğini değiştiren plana BSKM Proje Danışmanlık şirketinin yaptığı itiraz reddedildi; plan değişikliği geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fe1b1a3d209f",
+   "ozet": "Atatürk Mahallesi'ndeki 409 ada 247 parsel numaralı arsada ne yapılabileceğini belirleyen plan değişikliğine BSKM Proje Danışmanlık şirketinin yaptığı itiraz reddedildi; plan itirazda istendiği gibi değiştirilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:36ef06bfd8dc",
+   "ozet": "Atatürk Mahallesi'nde 410 ada 6, 7, 8 ve 11 parsel numaralı arsalarda ne yapılabileceğini belirleyen plan değişikliğine BSKM Proje Danışmanlık şirketinin yaptığı itiraz için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:5320f07f579d",
+   "ozet": "Atatürk Mahallesi'ndeki 409 ada 247 parsel numaralı arsanın imar planına BSKM Proje Danışmanlık şirketinin yaptığı itiraz için henüz karar verilmedi; konu incelenmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:388bb68f535b",
+   "ozet": "Zafer Mahallesi'nde Şehit Şükrü Uzun Sokak, 1336 Sokak ve 1330 Sokak arasındaki, çevre düzenlemesi süren isimsiz parka \"Ata Park\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d7a3c221f404",
+   "ozet": "Zafer Mahallesi'nde Şehit Şükrü Uzun Sokak, 1336 Sokak ve 1330 Sokak arasındaki parka \"Ata Park\" adının verilmesi için henüz karar verilmedi; konu incelenmek üzere Kültür ve Turizm Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1de8d79ec778",
+   "ozet": "Zafer Mahallesi'nde Şehit Erdal Bodur Caddesi'nde yapımı süren parka, görev şehidi öğretmen ve öğrencilerin anısına \"Eğitim Şehitleri Parkı\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6997e4755337",
+   "ozet": "Atatürk Mahallesi'ndeki 409 ada 247 parsel numaralı arsanın plan değişikliğine BSKM Proje Danışmanlık şirketinin itirazı için henüz karar verilmedi; itiraz, İzmir Büyükşehir Belediye Meclisi üst plana itirazı değerlendirdikten sonra görüşülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:976b45ddaef2",
+   "ozet": "Atatürk Mahallesi'nde 410 ada 6, 7, 8 ve 11 parsellerin yeni imar planına BSKM Proje Danışmanlık şirketinin itirazı için henüz karar verilmedi; önce İzmir Büyükşehir Belediyesi'nin üst plana yapılan itirazı değerlendirmesi beklenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c1d851869c3c",
+   "ozet": "Zafer Mahallesi'nde 409 ada 247 parseldeki arsanın planındaki \"U\" işaretli yapılaşma koşulunun mahkeme kararı üzerine kaldırılması kabul edildi; Büyükşehir'in onayı bekleniyor. Arsa sahibi BSKM şirketinin plan önerisi eksik belge nedeniyle onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c64bdcfd81ee",
+   "ozet": "Zafer Mahallesi'ndeki 409 ada 247 parselin sahibi BSKM şirketinin açtığı davada mahkeme, imar planındaki \"U\" işaretli yapılaşma koşulunu iptal etti. Belediye meclisi bu işaretin plandan kaldırılmasını kabul etti; son onayı Büyükşehir verecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3154ae9a3d61",
+   "ozet": "Zafer (Atatürk) Mahallesi'nde mahkemenin yapılaşma koşullarını iptal ettiği 409 ada 247 parsel için hazırlanan imar değişikliği henüz onaylanmadı; arsa sahibi BSKM şirketinin önerileriyle birlikte yeniden değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c8c8730976e9",
+   "ozet": "Zafer Mahallesi'nde BSKM Proje Danışmanlık şirketine ait 409 ada 247 parsel numaralı arsa için, mahkeme kararı üzerine hazırlanan yeni imar planı önerisi hakkında henüz karar verilmedi; öneri İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:cea8c7eef6dc",
+   "ozet": "Zafer Mahallesi'ndeki 409 ada 247 parselle ilgili mahkeme kararı üzerine imar planından \"U\" işaretinin kaldırılması için henüz karar verilmedi; konu bir sonraki meclis toplantısına ertelendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:285e85a7312c",
+   "ozet": "Zafer Mahallesi'nde 409 ada 247 parseldeki arsanın yapılaşma koşullarını mahkeme kararına göre değiştirecek plan için henüz karar verilmedi; konu incelenmek üzere İmar ve Hukuk Ortak Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:536560720fbb",
+   "ozet": "Zafer Mahallesi'ndeki 409 ada 247 parselle ilgili mahkeme kararı üzerine hazırlanan, arsanın planındaki “U” işaretini kaldıracak değişiklik için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:72284f772fb7",
+   "ozet": "Atatürk Mahallesi'nde belediyeye ait 6722,39 m²'lik arsa (410 ada 113 parsel), ilk ve ortaöğretim alanı olarak kullanılması için 25 yıl süreyle ücretsiz Milli Eğitim Bakanlığı'nın kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:193b008a6cfb",
+   "ozet": "Atatürk Mahallesi'nde 410 ada 47 ve 107 parsellerin düzenlenmesiyle oluşan 113 parsel numaralı arsa, ilkokul ve ortaöğretim alanı olarak Milli Eğitim Bakanlığı'na bedelsiz devredilecek; işlemler için belediye başkanına yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:351580256bf3",
+   "ozet": "Zafer Mahallesi'nde Şehit Erdal Bodur Caddesi, Şehit Turan Emeksiz Caddesi ve 1324 Sokak arasındaki parka, Milliyetçi Hareket Partisi'nin kurucusu ve ilk genel başkanı Alparslan Türkeş'in adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:36a98c7af134",
+   "ozet": "Ocaklı Mahallesi'ndeki 667 ve 668 numaralı arsaların sahibi Ali Fuat Yalvaç'ın yeni imar planına itirazı reddedildi. Yalvaç, inşaat hakkının arsa alanının 1 katından 1.20 katına çıkarılmasını ve yapı adalarının küçültülmesini istiyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ocaklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4e56a3c6c49f",
+   "ozet": "Atatürk Mahallesi'nde 410 ada 107 parsel numaralı arsanın %57,26'sını Neriman Gürdamla, Mehmet Ateş, Keriman Ersus, Müjgan Şahbaz, Coşkun Ateş ve Memnune Öztopuz'un belediyeye bağışlaması kabul edildi. Şart, bu kısmın okul alanı olarak Milli Eğitim Bakanlığı'na devredilmesi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6fa09ed2d8c2",
+   "ozet": "Atatürk Mahallesi'nde 410 ada 47 parseldeki arsanın %56,97'sinin, okul alanı olarak Milli Eğitim Bakanlığı'na devredilmesi şartıyla belediyeye bağışı kabul edildi. Bağışlayanlar: Hayriye Boyacıoğlu, Atiye Sönmez, Yıldız Köybaş, Enver Sönmez, Ayten Günay, Akyüz Abdurrahman Sezgin ile Mehmet Günay'ın mirasçıları Nurhan, Osman ve Alev Günay.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:003a79075222",
+   "ozet": "Atatürk Mahallesi'nde okul alanındaki 410 ada 107 parsel numaralı arsanın %57,26'lık kısmının, ilk ve ortaöğretim alanı olarak Milli Eğitim Bakanlığı'na devredilmesi şartıyla belediyeye bağışlanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:53b6dc427607",
+   "ozet": "Zafer Mahallesi'nde 410 ada 8 parsel numaralı arsanın %65'inin, yol ve park olarak kullanılması şartıyla sahiplerince belediyeye bağışlanması kabul edildi; bağış işlemlerini belediye başkanı yürütecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:abdbe037c608",
+   "ozet": "Atatürk Mahallesi'ndeki 410 ada 47 parsel numaralı arsanın %56,97'lik kısmının, ilk ve ortaöğretim alanı olarak Milli Eğitim Bakanlığı'na devredilmesi şartıyla belediyeye bağışlanması kabul edildi; işlemler için belediye başkanına yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f0bfcff43fc1",
+   "ozet": "Ödemiş'in Zafer Mahallesi'nde 1336 Sokak'a \"Şehit Ömer Halisdemir\", 1334 Sokak'a \"Şehit Fethi Sekin\" adının verilmesi onaylanmadı; sokakların adı değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:268b7848c663",
+   "ozet": "Zafer Mahallesi'nde 1336 Sokak'ın adının Şehit Ömer Halisdemir Sokak, 1334 Sokak'ın adının Şehit Fethi Sekin Sokak olarak değiştirilmesinin İzmir Büyükşehir Belediyesi'ne önerilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fbd96b7dc7a3",
+   "ozet": "Zafer Mahallesi'ndeki Ortaç Sokak'ın adının Mehmet Akif Ersoy Caddesi olması için İzmir Büyükşehir Belediyesi'ne öneri götürülmesi konusunda henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:61fbbcd7353b",
+   "ozet": "Türkmen Mahallesi'nde İzmir Yolu üzerindeki 348 ve 550 adaların ara yolları ile Umurbey, Üç Eylül ve Zafer (Ocaklı) mahallelerindeki sokaklara henüz isim verilmedi; konu, imar planı yenileme görüşmelerine ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Türkmen"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b2d784a7b90f",
+   "ozet": "Zafer (Atatürk) Mahallesi'nde 920 ada 140 ve 141 parseldeki 6800 m²'lik ilkokul alanı meslek lisesi alanı oldu. İnönü Mahallesi'nde 718 ada 150 ve 151 parseldeki meslek lisesi alanı, yoldan katılan 340 m² ile ilkokul alanına çevrildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:cf85d88bc7ef",
+   "ozet": "Zafer Mahallesi'nde (Atatürk) İbrahim Günay'ın, planda yatılı lise yeri olan 5.370 m2'lik 410 ada 47 parsel numaralı arsanın imara açılması talebi reddedildi; arsa yatılı lise alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e601380480ef",
+   "ozet": "Türkmen Mahallesi'nde İzmir Yolu üzerindeki 348 ve 550 numaralı adaların ara yolları ile Umurbey, Üç Eylül ve Zafer (Ocaklı) mahallelerindeki sokakların adları için henüz karar verilmedi; inceleme için 2 ay daha süre verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Türkmen"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:7f76c2eb3e45",
+   "ozet": "İbrahim Günay'ın, planda yatılı lise yeri olan 410 ada 47 parsel numaralı arsanın imara açılması talebi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi. İl Milli Eğitim Müdürlüğü talebi uygun görmemişti.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f5412680f3e8",
+   "ozet": "Zafer (Atatürk) Mahallesi'ndeki 6.800,00 m²'lik ilköğretim alanının meslek lisesine, İnönü Mahallesi'ndeki 34.966,00 m²'lik meslek lisesi alanının ilköğretime çevrilmesine henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:41cbf962f113",
+   "ozet": "Zafer Mahallesi'nde 1343 Sokak'ın trafiğe açılması için 411 ve 414 numaralı arsaların yolda kalan kısımlarının belediyece parayla satın alınması, 2013 yılı programına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:741be802d3eb",
+   "ozet": "Türkmen Mahallesi'nde İzmir Yolu üzerindeki yeni ara yollar ile Umurbey, Üç Eylül ve Zafer mahallelerindeki bazı sokakların adlarına henüz karar verilmedi; isim çalışması için 3 ay ek süre verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Türkmen"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-odemis:f42771573d03",
+   "ozet": "Zafer Mahallesi'nde 1343 Sokak'ın kapalı kısmını açmak için 411 ve 414 numaralı arsaların yolda kalan bölümlerinin belediyece parayla satın alınmasına henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4457976fec7f",
+   "ozet": "Türkmen Mahallesi'nde İzmir Yolu üzerindeki ara yollar ile Umurbey, Üç Eylül ve Zafer'deki bazı sokakların adlarına henüz karar verilmedi. Eski belediye başkanlarının adları da önerildiği için konu, üç ay çalışılmak üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-odemis:c9f74a76737b",
+   "ozet": "Zafer Mahallesi Ortaç Sokak'ta park ve spor alanı olarak ayrılan 409 ada 247 parsel numaralı arsanın belediyece parayla satın alınması, 2016 yılının dördüncü döneminden 2013 yılının birinci dönemine çekildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:49f2df2f0a9f",
+   "ozet": "Atatürk Mahallesi Ortaç Sokak'ta park ve spor alanı olarak ayrılan 10488.52 m2'lik 247 numaralı arsanın belediyece satın alınmasının 2016'dan 2013'e çekilmesi için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c5c74c5aa17c",
+   "ozet": "Türkmen Mahallesi'nde İzmir Yolu üzerindeki 348 ve 550 adalarda açılan ara yollar ile Umurbey, Üç Eylül ve Zafer mahallelerindeki isimsiz sokaklara ad verilmesi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f9e890ab15bd",
+   "ozet": "Zafer Mahallesi Şehit Turhan Emeksiz Sokak'ta yapımı süren Şeker Camii'nin kuzeyindeki yeşil alanın 56,25 m²'lik kısmı, umumi tuvalet ve şadırvan yapılması şartıyla Türkiye Diyanet Vakfı Ödemiş Şubesi'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:23650fd2fc6a",
+   "ozet": "Zafer (Ocaklı) Mahallesi'nde Ticaret Borsası'na ait eski Tekstil Fabrikası'nın arsası sanayi alanından çıktı: 61,000.00 m² üniversiteye, 20,000.00 m² Borsa hizmet binasına ayrıldı. Şart, TOBB Üniversitesi fakültesinin 3 yıl içinde yapılması.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:2f8e56f94f58",
+   "ozet": "Zafer Mahallesi'nde Ticaret Borsası'na ait eski Tekstil Fabrikası'nın bulunduğu 749 parsel numaralı arsaya fakülte yapılabilmesi için istenen plan değişikliğine henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4f9c11d11213",
+   "ozet": "Zafer Mahallesi'nde Ticaret Borsası'na ait eski Tekstil Fabrikası'nın bulunduğu 749 parsel numaralı arsaya fakülte (TOBB Ekonomi ve Teknoloji Üniversitesi) yapılması için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6a92ad5f89e2",
+   "ozet": "Zafer Mahallesi'nde Şeker Camii'nin kuzeyindeki parkta 56,25 m²'lik yerin tuvalet ve şadırvan için Türkiye Diyanet Vakfı Ödemiş Şubesi'nin kullanımına verilmesine henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:87abb3b218c6",
+   "ozet": "Zafer Mahallesi'ndeki Şehit Turan Emeksiz Sokağı, geniş ve uzun olduğu için caddeye dönüştürüldü; yeni adı \"Şehit Turan Emeksiz Caddesi\" oldu. Değişikliği Şerif Çırak istemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:99a2beebf9db",
+   "ozet": "Zafer Mahallesi'nde Ticaret Borsası'na ait eski Tekstil Fabrikası arsasına (749 parsel) fakülte yapılabilmesi için arsanın bölünmesini yasaklayan kuralın kaldırılması görüşüldü; henüz karar verilmedi, konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:9a5552a00f4a",
+   "ozet": "Zafer Mahallesi'nde Ticaret Borsası'na ait eski Tekstil Fabrikası'nın bulunduğu 749 parsel numaralı arsanın bölünmesi ve başka arsayla birleştirilmesi yasağı, 3 yıl içinde TOBB Ekonomi ve Teknoloji Üniversitesi'ne bağlı fakülte yapılması şartıyla kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c58c007fe471",
+   "ozet": "Zafer (Ocaklı) Mahallesi'nde Ticaret Borsası'na ait eski Tekstil Fabrikası'nın bulunduğu 749 parsel, sanayi alanından çıkarıldı; buraya 3 yıl içinde yapılması şartıyla TOBB Ekonomi ve Teknoloji Üniversitesi'nin fakültesi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ocaklı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a9f9bb29ba09",
+   "ozet": "Zafer Mahallesi'nde Ödemiş Ticaret Borsası'na ait tekstil fabrikasının bulunduğu 749 parselde, borsa hizmet binası ve TOBB Ekonomi ve Teknoloji Üniversitesi'ne bağlı fakülte için plan değişikliği talebi uygun bulundu; planı ilgili kurum hazırlatacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f3c3779c1c1e",
+   "ozet": "Zafer (Ocaklı) Mahallesi'nde Ticaret Borsası'na ait sanayi alanındaki 749 numaralı arsaya yeni hizmet binası ve fakülte yapılabilmesi için istenen plan değişikliğine henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:30e597e2011e",
+   "ozet": "Zafer Mahallesi'nde Kültürpark'ın doğusundan Ahrandı Yolu'na kadar 1200 m uzunluğunda, 25 m genişliğinde motodrag (motosiklet hız yarışı) pisti yapılmasına izin veren plan kabul edildi; Genev Deresi'nin yatağı değiştirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4867c7adfb7f",
+   "ozet": "Zafer Mahallesi'ndeki 1321 Sokak'ın adı, Kuzey Irak'ta şehit olan Piyade Asteğmen Adem Dertsiz'in anısına \"Şehit Adem Dertsiz Sokak\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:62d25e59bf55",
+   "ozet": "Zafer Mahallesi'nde 409 ada 12, 13, 14, 15, 21, 22 ile 409, 411, 434, 1123, 1122, 1121, 428, 426, 1260 ve 1259 parsel numaralı arsaların yol ve yeşil alanda kalan kısımlarını belediye parayla satın alacak; iş 2012'nin ilk 6 ayına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:25051fa8c8de",
+   "ozet": "Zafer Mahallesi'nde yeni motodrag (motosiklet hızlanma yarışı) pisti ve tesisi yapılması için hazırlanan imar planı değişikliğine henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6b2131d88658",
+   "ozet": "Zafer Mahallesi'nde motodrag pisti için 409 adadaki 12, 13, 14, 15, 21 ve 22 parsellerle bazı arsaların yol ve yeşil alanda kalan kısımlarının belediyece satın alınmasına henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

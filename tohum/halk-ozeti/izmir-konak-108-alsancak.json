@@ -1,0 +1,832 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:20b40b1142cb",
+   "ozet": "Alsancak Mahallesi'nde 1440 ve 1441 sokaklardaki tente ve tabelalara standart getirilmesi kabul edildi (oy çokluğuyla). Standartların ayrıntıları karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:91b0462c19dd",
+   "ozet": "Alsancak Mahallesi'nde zabıta amirliği olarak kullanılan, İzmir Büyükşehir Belediyesi'ne ait 125,25 m²'lik yerin (1211 ada 6 parsel) belediye hizmetleri için 10 yıl ücretsiz kullanılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:6a08290d6199",
+   "ozet": "Alsancak Mahallesi'nde 3641 ada 1 parseldeki arsada bina yüksekliğini en fazla 65 metre olarak belirleyen plan değişikliğine Temiz İzmir Derneği adına Nivent Kurtuluş'un yaptığı itiraz reddedildi; plan değişikliği aynen kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:e8e9c28d500f",
+   "ozet": "Alsancak Mahallesi'nde 3641 ada 1 numaralı arsada bina yüksekliğini en fazla 65 metre olarak belirleyen plana Temiz İzmir Derneği adına Ercüment Şahin'in yaptığı itiraz reddedildi (oy çokluğuyla); plan değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:ade827513527",
+   "ozet": "Alsancak Mahallesi'nde belediyeye ait 7649 ada 1 parseldeki parka GDZ Elektrik'in 68.04 m2'lik trafo alanı önerisi, ağaçlara, park düzenine ve yaya geçişine zarar vereceği için onaylanmadı; burası park olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1890a4521a8d",
+   "ozet": "Alsancak Mahallesi'nde 1267 ada 1 parseldeki belediyeye ait bina ve alanların 2024-2034 arasında 10 yıllık kullanım hakkı, sermaye payı olarak Grand Plaza A.Ş.'ye verildi; mahkeme bu hakkın değerini 10,800,000,00 TL belirledi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c96a4a3ce5bc",
+   "ozet": "Alsancak Mahallesi'ndeki Alsancak İş Merkezi'nin 301, 302 ve 303 numaralı ofislerinin 5 yıl ücretsiz olarak Türkiye Sağlıklı Kentler Birliği'ne verilmesi kabul edildi; bunun için binanın yarı hissedarı Vakıflar Genel Müdürlüğü'nün de onayı alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f63fd420a2ee",
+   "ozet": "Alsancak Mahallesi'nde hastane alanı olan 1248 ada 1 parselde binanın yapılabileceği sınırların yeniden düzenlenmesi, değişiklikle kabul edildi. Yanında koruma altında bir parsel olduğu için plan Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:6322c18c2223",
+   "ozet": "Alsancak Mahallesi'nde Alsancak Ağız ve Diş Sağlığı Merkezi'nin bulunduğu 1248 ada 1 parselin tamamı hastane alanı oldu; buraya yanındaki binalara bitişik, 5 katlı hastane yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b5b2d509d335",
+   "ozet": "Alsancak Mahallesi'ndeki 1215 ada 1 parselin özel kültürel tesis alanı olması, plana eklenmek istenen 1 numaralı notun çıkarılması şartıyla kabul edildi; karar Koruma Bölge Kurulu'na iletilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:404afb773075",
+   "ozet": "Alsancak Mahallesi'ndeki 3641 ada 1 parsel numaralı arsada bina yüksekliğini belirleyen plan değişikliği kabul edildi; kaç kat ya da kaç metre olacağı karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:51a672a51c46",
+   "ozet": "Alsancak Mahallesi'nde, tarihi yapıların bulunduğu ve planda otel ile park alanı olan 3641 ada 1 parselde bina yüksekliği en fazla 65 metre olarak belirlendi. Arsanın koruma alanı da plana işlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5d37f1b7a6cf",
+   "ozet": "Alsancak Mahallesi'ndeki 1466 Sokak'a Zeynel Ergin adının verilmesi onaylanmadı; sokağın adı değişmiyor. Zeynel Ergin'in adının sokağa konacak bir anı tabelasıyla yaşatılması önerildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:27295b2c46c8",
+   "ozet": "Alsancak Mahallesi'nde koruma altındaki 1215 ada 1 parsel, arsa sahiplerinin vekilinin önerisiyle özel kültürel tesis alanı yapıldı; koruma altında olduğu plana işlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1e406e9bdbbe",
+   "ozet": "Alsancak Mahallesi'nde 1823 ada 17 parseldeki arsa için hazırlanan yeni imar planına Taner Kazanoğlu'nun yaptığı itiraz kabul edilmedi; plan itiraz nedeniyle değiştirilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7f52069a054a",
+   "ozet": "Alsancak Mahallesi'ndeki 3641 ada 1 parselin sahibi Ege Yıldızı Gayrimenkul adına Ergun Emişen'in, Alsancak-Kahramanlar bölgesinde nereye ne yapılabileceğini belirleyen plana itirazı kabul edilmedi; plan bu itiraz nedeniyle değişmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b5f0e2b354fa",
+   "ozet": "Alsancak Mahallesi'nde koruma altındaki tarihi 1215 ada 3 parselin özel kültürel tesis alanı olmasını öngören plan, 2 numaralı plan notu iptal edilerek yeniden Koruma Kurulu'na gönderilecek; kurul uygun bulursa kesinleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:55225e37707a",
+   "ozet": "Alsancak Mahallesi 1475 Sokak No:2A'daki Alsancak Katlı Otoparkı'nın işletmesi, otopark gelirinin %30'u karşılığında 5 yıllığına yeniden İZELMAN A.Ş.'ye verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:59803ea6c9a9",
+   "ozet": "Alsancak Mahallesi'nde 7682 ada 33 parseldeki 225,71 m²'lik arsanın belediyeye ait 33,27 m²'lik payının, arsanın diğer ortağı Can Armao'ya satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f9da3a8b2c7f",
+   "ozet": "Alsancak Mahallesi'nde resmî kurum alanı olan 1215 ada 1 parseldeki arsanın özel kültür tesisi alanına çevrilmesi onaylanmadı; koruma kurulu uygun bulmadığı için öneriyi Konak Belediyesi yeniden değerlendirecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:15790fb40dc5",
+   "ozet": "Alsancak Mahallesi'nde koruma altındaki 1215 ada 3 parselin özel kültürel tesis alanı olması, arsanın kuzeyi yeniden düzenlenmek şartıyla kabul edildi; plan Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:518762fb8f5c",
+   "ozet": "Alsancak Mahallesi'nde resmi kurum alanı olan 1215 ada 1 parseldeki arsanın özel kültürel tesis alanına çevrilmesi, plan notlarının 1. maddesi çıkarılarak kabul edildi; öneri Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:74a088fc50ac",
+   "ozet": "Alsancak Mahallesi'ndeki 1460 numaralı sokağa \"Sanat\" adının verilmesi onaylanmadı; Zeynep Aktosun'un istediği değişiklik, yaratacağı teknik sorunlar nedeniyle uygun bulunmadı ve sokağın adı aynı kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:2e8c08fcced9",
+   "ozet": "Alsancak Mahallesi'nde resmî kurum alanı olan 1215 ada 1 parseldeki tescilli taşınmaz özel kültürel tesis alanına çevrildi; burada müze gibi kültürel kullanımlar olabilecek, restoran ve kafe açılamayacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:db2bdd766cb9",
+   "ozet": "Alsancak Mahallesi'ndeki 1215 ada 3 parsel numaralı arsa \"Özel Kültürel Tesis Alanı\" oldu. Burada müze ve müze satış yeri açılabilecek; restoran ve kafe gibi ticari kullanımlara izin verilmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1c5cb0d43ecf",
+   "ozet": "Alsancak Mahallesi'nde anıt yapı olarak korunan 1215 ada 3 parsel, sahipleri adına Şebnem Tabak ve Zümrüt Özkan'ın itirazı üzerine özel kültürel tesis alanı oldu; burada müze, sergi salonu, tiyatro gibi özel tesisler yer alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3a3c4cecb03f",
+   "ozet": "Alsancak Mahallesi'nde 1251 ada 1, 2, 3 ve 4 parsellerin sahipleri adına Meral Celep'in, arsaların ticaret, turizm ve konut alanı olması için yaptığı itiraz kabul edilmedi; arsalar eğitim alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:64cf15c64017",
+   "ozet": "Alsancak Mahallesi'nde Megapol Emlak Yatırım adına Hakan Yıldız ve Burçin Karaşahin'in başvurusu kabul edildi: tescilli anıt yapının bulunduğu 1215 ada 1 parsel, müze, sergi salonu, tiyatro gibi işlevler için özel kültürel tesis alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fa5041b14a47",
+   "ozet": "Alsancak Mahallesi'ndeki Kıbrıs Şehitleri Caddesi'nin adının değiştirilmesi onaylanmadı; Hediye Saçlıoğlu'nun başvurusu reddedildi, caddenin adı aynı kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:879d90796815",
+   "ozet": "Alsancak Mahallesi'nde 1480, 1481 ve 1221/1 sokaklar arasındaki Kıbrıs Şehitleri Parkı'nda yer altına 3.00 m x 6.00 m boyutunda elektrik trafosu yapılması onaylanmadı; park olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:13d6a5873fac",
+   "ozet": "Alsancak Mahallesi'nde 1480, 1481 ve 1221/1 sokaklar arasındaki Kıbrıs Şehitleri Parkı'nda GDZ Elektrik'in 3.00 m x 6.00 m'lik bir elektrik trafosu için yer ayrılması, trafonun yeraltında yapılması şartıyla kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:cae7bde5fa77",
+   "ozet": "Alsancak Mahallesi'nde 1213 ada 71 parseldeki otelin yükseklik sınırının 9.80 metreden 61.00 metreye çıkarılması talebi, kabul ya da ret kararı verilmeden gündemden düşürüldü. Alan koruma altına alındığı için önce koruma amaçlı plan gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:9796408c6f1e",
+   "ozet": "Alsancak Mahallesi'nde 7730 ada 27 parseldeki 176,50 m²'lik taşınmazın belediyeye ait 75,50 m²'lik hissesi, diğer hissedar Türkiye Garanti Bankası'na satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:a1d915901b0e",
+   "ozet": "Alsancak Mahallesi'nde Kıbrıs Şehitleri Caddesi 1448 Sokak No:22'deki, belediyenin kullandığı binaya Necdet Alpar adı verildi; bunun için İzmir Sosyal Yardımlaşma ve Dayanışma Vakfı ile yeni bir protokol yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:e4f7dfec582d",
+   "ozet": "Alsancak Mahallesi 1448 Sokak No:22'deki binayla (1212 ada 13 parsel) ilgili talep reddedildi. Bina belediyenin değil, Sosyal Yardımlaşma ve Dayanışma Vakfı'nın; belediye burayı protokolle kullanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:5f9ed1bdf37a",
+   "ozet": "Alsancak Mahallesi'nde 1291 ada 44 parseldeki 105,18 m²'lik belediye payının diğer hissedarlar Ali İhsan Karaoğlan, Gülağa Meşe ve Bahar Karaoğlan'a satılması onaylanmadı; arsa, müteahhitle daire karşılığı inşaat anlaşması yapılarak değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e072ee372869",
+   "ozet": "Alsancak Mahallesi'nde 1260 ada 21, 1299 ada 37, 1235 ada 9 ve 1219 ada 14 parsel numaralı arsaların planda askeri alan yapılması onaylanmadı; Milli Savunma Bakanlığı'nın bu yöndeki itirazı reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e583e27a5958",
+   "ozet": "Alsancak Mahallesi'nde 1251 ada 1, 2, 3 ve 4 numaralı arsaların ticaret, turizm ve konut alanı olması için arsa sahipleri adına Meral Celep'in yaptığı itiraz kabul edilmedi; planlarda okul alanı olan arsaların kullanımı değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c803083aad35",
+   "ozet": "Kültürpark'taki yenileme projesi kapsamında belediye çalışanları Müge Deniz Bal ve Esen Kurt, 16-20 Eylül 2015'te Paris'teki eğitim ve araştırma gezisine gönderilecek; uçak, konaklama ve şehir içi ulaşım giderlerini belediye ödeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cee7601dc0ea",
+   "ozet": "Kültürpark'ın yenileme projesi kapsamında Ertan Dikmen ve Ebru Kandilci Köran, 16-20 Eylül 2015'te Paris'teki eğitim ve araştırma gezisine gönderilecek; uçak, konaklama, yemek ve müze giriş masraflarını belediye ödeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:73270a54490d",
+   "ozet": "Alsancak Mahallesi'nde 3641 ada 1 numaralı arsada yapılabileceklerin değişmesi önerisi onaylanmadı; öneri, bölgenin üst ölçekli planına ve kültür varlıklarını koruma kurallarına aykırı bulundu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c925ab1d8315",
+   "ozet": "Alsancak Mahallesi'nde 7730 ada 20 parseldeki koruma altındaki tarihi yapı için plan değişikliği düzeltilerek kabul edildi: arsanın sınırı eski haline göre çizilecek, yapının yola bırakılan kısmı yeniden arsaya katılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bb53e671f3fb",
+   "ozet": "Alsancak Mahallesi'nde TCDD'ye ait 1445 ada 25 parsel ve 3330 ada 5 parsel ile 2128 ada 2 parselin bir kısmı, mahkeme kararı gereği planda demiryolu alanı olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c140d7e3227e",
+   "ozet": "Alsancak Mahallesi'ndeki Kıbrıs Şehitleri Caddesi'nin imar planında yaya yolu yapılması onaylanmadı, mevcut plan aynen kalıyor. Yolların araçlara kapatılmasını önce büyükşehrin ulaşım kurulu değerlendirecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:717dd3c535a7",
+   "ozet": "Alsancak Mahallesi'nde 3641 ada 1 parseldeki arsanın 59.50 metre yüksekliğe izin veren turizm tesisi alanına çevrilmesi onaylanmadı; arsa, 7 kat ve üstüne çekme kat yapılabilen otel alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a77b9c8b9dd0",
+   "ozet": "Alsancak Mahallesi'nde 1125 ada 1 parseldeki \"Kültür Merkezi\" alanı kültür ve sanat eğitimi alanına çevrildi; kuzeyindeki 20 metrelik yol plandan kaldırıldı. Vahap Özaltay Meydanı'nı Atatürk Caddesi'ne bağlayan yola ise genişleme payı bırakıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:71476aaf4bdb",
+   "ozet": "Alsancak Mahallesi'nde 1125 ada 1 parselin kültür ve sanat amaçlı eğitim alanı olması ve kuzeyindeki 20 metrelik taşıt yolunun plandan kaldırılması kabul edildi; tescilli yapılar korunacak. Kullanım değişikliğini Büyükşehir de değerlendirecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:7c36fa22f19e",
+   "ozet": "Alsancak Mahallesi'nde, önceki planı mahkemece iptal edilen 1291 adadaki 7, 8, 9, 15 ve 16 parsellerde bitişik düzende 7 katlı, ticarete de açık konut yapılması kabul edildi. 15 ve 16 parseller belediyenin.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4ea54e4a332a",
+   "ozet": "Alsancak Mahallesi'nde 3641 ada 1 parselin turizm tesisi alanı olan kısmının iş merkezi alanına çevrilmesi onaylanmadı; arsanın sahibi Ege Yıldızı şirketinin itirazı nüfusu artıracağı için reddedildi, bu kısım turizm alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:648087f3410f",
+   "ozet": "Alsancak Mahallesi'nde 1251 ada 1, 2, 3 ve 4 parsel numaralı arsaların ilköğretim okulu alanından iş merkezi alanına çevrilmesi için arsa sahipleri adına Meral Celep'in yaptığı itiraz reddedildi; arsalar okul alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6afcadaec421",
+   "ozet": "Alsancak Mahallesi'nde 1823 ada 17 parselin sahibi Artı Üç Yapı Sanayi ve Ticaret A.Ş. adına Özcan Türkoğlu'nun plana itirazı reddedildi; arsa planın içinde, resmi kurum binalarına ayrılmış alan olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:94d579e5db71",
+   "ozet": "Alsancak Mahallesi'nde 1215 ada 3 parseldeki arsanın sahiplerinden Yavuz Başar'ın, arsanın plandaki kullanımına yaptığı itiraz reddedildi; arsa resmî kurum binalarına ayrılmış olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0b06629ab9ba",
+   "ozet": "Alsancak Mahallesi'nde 1291 adadaki 7, 8, 9, 15 ve 16 numaralı arsalara bitişik düzende 7 katlı konut ve ticaret binası yapılabilmesi önerisi, mahkeme kararının gereği yerine getirilmediği için onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:f1ceea1fe754",
+   "ozet": "Alsancak Mahallesi'nde Hazine'ye ait 1125 ada 1 parseldeki korunan tarihi yer, planda kültür merkezi olmaktan çıkarılıp kültür ve sanat eğitimi verilecek alana çevrildi; değişiklik kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:06dfc4f46bcd",
+   "ozet": "Alsancak Mahallesi'nde 1291 adadaki 7, 8, 9, 15 ve 16 parsellerin belediye hizmet binasına ayrılmasından vazgeçilmesi kabul edildi; bu arsalara bitişik düzende 7 katlı, ticarete de izin verilen konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:898cec8dcc55",
+   "ozet": "Alsancak Mahallesi'nde Kıbrıs Şehitleri Caddesi ile Mahmut Esat Bozkurt Caddesi'nin kesiştiği yere trafo yapılması onaylanmadı; burası planda araç yolu olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0a19bef8a9f8",
+   "ozet": "Alsancak Mahallesi'nde 1291 ada 7, 8, 9, 15 ve 16 parsel numaralı arsaların, içinde ticaret de yapılabilen 7 katlı konut alanına çevrilmesi onaylanmadı; arsalar idari, kültür ve sanat kullanımlarına ayrılmış olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:b07671254678",
+   "ozet": "Alsancak Mahallesi'nde 1291 ada 7, 8, 9, 15 ve 16 numaralı arsalar belediye hizmet alanından çıkarıldı; buralara bitişik düzende 7 katlı konut ya da ticaret binası yapılabilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:d07f105a6861",
+   "ozet": "Alsancak Mahallesi'nde Yüzbaşı Şerafettin Bey Sokak No:9'daki, Kızılay'a ait olan ve belediyenin restore ettiği bina \"Neşe ve Karikatür Müzesi\" olarak kullanılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:fdf82e2c007c",
+   "ozet": "Alsancak Mahallesi'nde 1251 ada 1, 2, 3 ve 4 numaralı arsaların eğitim alanından çıkarılıp 4 ve 5 katlı yapılaşmaya açılması onaylanmadı; arsalar eğitim alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4eeb1c8d495c",
+   "ozet": "Alsancak Mahallesi'nde belediye hizmetlerine ayrılan 1291 ada 7, 8, 9, 15 ve 16 numaralı arsalarda idari, kültür ve sanat kullanımlarına izin verildi; zemin katta ticaret yapılması ise onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:12254a861f1e",
+   "ozet": "Alsancak Mahallesi 1453 Sokak No:22'de Mülkiyeliler Birliği Derneği'ne ait koruma altındaki tarihi yapının projeleri, İl Özel İdaresi'ndeki kültür varlıklarını koruma fonundan hazırlatılacak; yapı daha sonra restore edilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:eb7d3f898385",
+   "ozet": "Alsancak Mahallesi 1469 Sokak No:9-11'deki, İl Dernekler Müdürlüğü'nün kullandığı koruma altındaki Hazine yapılarının projeleri hazırlanıp restore edilmesi kabul edildi. Proje parası İl Özel İdaresi'ndeki fondan, kalanı İl Dernekler Müdürlüğü'nden.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:021738a3f0e4",
+   "ozet": "Alsancak Mahallesi'nde 1281 ada 4 parsel numaralı arsa için istenen plan değişikliği onaylanmadı. Arsa, resmî kurum binalarına ayrılmış alan olarak kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:f0b128c7dfad",
+   "ozet": "Alsancak Mahallesi'nde 1259 ada 8 parseldeki arsa için istenen plan değişikliği onaylanmadı; bina yüksekliği sınırı 5 kat olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:0bc2a96aa994",
+   "ozet": "Alsancak Mahallesi'nde 1125 ada 1 parseldeki koruma altındaki yapılar için istenen plan değişikliği onaylanmadı; plan aynen kalıyor. Yapıların bir kısmı planda arsanın kuzeyindeki 20 m'lik taşıt yolunda kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:de6ce4c428cf",
+   "ozet": "Alsancak Mahallesi'nde 1473 ve 1472 sokakların kesişimindeki parkın kuzeybatı köşesinde, aşırı enerji sıkıntısı nedeniyle 2,65x3,65 metrelik yer altı elektrik trafosu için yer ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:079bff6257d7",
+   "ozet": "442 Sokak No:58'deki ve Alsancak Mahallesi 1462 Sokak No:9'daki koruma altındaki tarihi yapıların onarım projeleri hazırlatılacak ve yapılar aslına uygun onarılacak; bunun için Valilik fonundan ödenek alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f56fb3ca15e6",
+   "ozet": "Alsancak Mahallesi'nde Kıbrıs Şehitleri Caddesi'ndeki park alanında, mevcut ağaçlara zarar vermemek şartıyla (2.70 x 6.30) x 4 ebadında trafo yeri ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d12cd4081285",
+   "ozet": "Konak'ın Alsancak Mahallesi'ndeki 1462 numaralı sokağın adı \"Yüzbaşı Şerafettin Bey\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:57cc1d808cec",
+   "ozet": "Alsancak Mahallesi'nde 3646 ada 1 parseldeki arsada izin verilen bina yüksekliği 5 kattan 7 kata çıkarıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:329a128322ce",
+   "ozet": "Alsancak Mahallesi'nde 1213 ada 71 parseldeki arsada 61.00 metreye çıkarılan bina yüksekliği sınırı, kesinleşen mahkeme kararı üzerine iptal edildi; en fazla yükseklik yeniden 9.80 metre oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:84e6db00a60d",
+   "ozet": "Alsancak Mahallesi'ndeki 3646 ada 1 parselde yapılaşma düzeninin B-7 (bitişik, 7 kat) olarak düzeltilmesi için henüz karar verilmedi; ret yönünde görüş bildirilen öneri yeniden komisyona gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5dea830b5fc5",
+   "ozet": "Alsancak Mahallesi'ndeki Alsancak Pazaryeri ve Ticaret Merkezi'nin 2. katında bulunan belediyeye ait 201 numaralı büro, birlik merkezi olarak kullanması için en fazla 25 yıllığına Kıyı Ege Belediyeler Birliği'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:98f59d0c790f",
+   "ozet": "Alsancak Mahallesi'nde 1259 ada 10 parselde bitişik düzende 3 kat, 8 parselde bitişik düzende 5 kat yapılaşma öngören plan değişikliği önerisine ilişkin rapor kabul edildi; raporun önerisi onaylama mı ret mi, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:91fa60114f18",
+   "ozet": "Alsancak Spor Salonu'nun batısındaki 2334 ada 33 parsel numaralı arsaya yeraltı otoparkı yapılması kabul edildi. Otopark, plandaki kaldırım sınırını ve yol seviyesini aşmayacak; ağır trafik yüküne göre önlem alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:9f57c1cd4d6a",
+   "ozet": "Kemeraltı koruma planına yapılan itirazlardan Altay Mahallesi'nde afet bölgesindeki ve bitişiğindeki 434 ada 1, 2, 3, 4 ile 443 ada 18 parsel için olanlar reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Altay"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kubilay"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

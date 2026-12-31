@@ -1,0 +1,23 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-cesme:9e5c1773ccce",
+   "ozet": "Belediyenin 2003 bütçesinde kullanılmayan bölümlerden su, imar, otobüs ve park hizmetleri ile Çeşme-Alaçatı Birliği'ne toplam 1.080.000.000.000 TL aktarılması kabul edildi (oy çokluğuyla). Ayaseranda kıyısının imar planları da görüşüldü.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:3ff230499466",
+   "ozet": "Altınyunus Mahallesi'nde Kalemburnu ve çevresinin turizm, konut ve günübirlik alanlarında yapılaşma koşullarını belirleyen koruma amaçlı imar planları kabul edildi; uygulama, Koruma Kurulu onayından sonra başlayacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Altınyunus"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

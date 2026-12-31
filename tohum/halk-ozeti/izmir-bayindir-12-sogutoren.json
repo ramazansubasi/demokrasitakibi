@@ -1,0 +1,23 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bayindir:062e29bbf808",
+   "ozet": "Ali Bağdatlı'nın satın almak istediği, Söğütören Mahallesi'ndeki belediyeye ait 12.622,22, 14.212,01 ve 12.531,37 m²'lik zeytinlikler (108 ada 63, 110 ada 70 ve 71 parsel), değeri belirlendikten sonra herkese açık ihaleyle satılacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Söğütören"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayindir:17baa2df49fa",
+   "ozet": "Ali Bağdatlı'nın Söğütören Mahallesi'ndeki 12.622,22 m², 14.212,01 m² ve 12.531,37 m²'lik 3 zeytinliği satın alma isteği hakkında henüz karar verilmedi; konu Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

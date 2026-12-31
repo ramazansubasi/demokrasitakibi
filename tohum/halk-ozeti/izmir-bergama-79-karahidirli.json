@@ -1,0 +1,76 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:5ea96d62dcdb",
+   "ozet": "Bergama'nın Karahıdırlı Mahallesi'nde, Köyüstü mevkisindeki 608, 609 ve 627 parsel numaralı arsaların mezarlık alanı olması, kültür varlıklarını koruma kurulunun istediği düzeltmeler yapılarak kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Karahıdırlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e96843851dac",
+   "ozet": "Karahıdırlı Mahallesi'nde 608, 609 ve 627 numaralı arsaların mezarlık alanı olması kabul edildi. 609 numaralı arsada Osmanlı Mezarlığı bulunduğu için plan, kültür varlıklarını koruma kuruluna gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Karahıdırlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:282b28edec68",
+   "ozet": "İçme suyu arıtma tesisi için İZSU'ya bedelsiz yer verildi: Karahıdırlı Mahallesi 954 parselde ayrılan alan 100,00 m²'den 200,00 m²'ye çıktı, Kadıköy Mahallesi 42 parselde 500,00 m² ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kadıköy"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Karahıdırlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:5fd057a6ff9d",
+   "ozet": "Karahıdırlı Mahallesi'nde belediyeye ait, tapuda zeytinlik görünen ama mezarlık olarak kullanılan 1.600 m²'lik arsa (627 parsel), İzmir Büyükşehir Belediyesi'ne bedelsiz devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Karahıdırlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:eba45513a56a",
+   "ozet": "Karahıdırlı Mahallesi'ndeki 609 parsel numaralı, 12.000 m²'lik belediyeye ait mezarlık, İzmir Büyükşehir Belediyesi'ne bedelsiz devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Karahıdırlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:cebf555886ea",
+   "ozet": "Karahıdırlı Mahallesi Deliktaş mevkisindeki belediyeye ait 731 numaralı parsele geçici hayvan bakımevi yapılacak. Bakanlıkla görüşme ve protokol yapma yetkisi Belediye Başkanı Mehmet Gönenç'e verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Karahıdırlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

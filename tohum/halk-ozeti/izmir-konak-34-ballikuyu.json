@@ -1,0 +1,84 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:baf15ce7c396",
+   "ozet": "Kocakapı Mahallesi'nde 1179 ada 17, 19 ve 20 parsellerdeki yapıların imar planında korunması gerekli kültür varlığı olarak gösterilmesi kabul edildi. Akarcalı'daki 1614 ada 12 parseli de kapsayan plan, Koruma Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Akarcalı"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocakapı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:4c18894f59d9",
+   "ozet": "Ballıkuyu ve Akarcalı mahalle muhtarlıklarının bulunduğu binanın üst katındaki spor salonuna, vefat eden eski İzmir Belediyesi meclis üyesi Ahmet Kesici'nin adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Akarcalı"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Ballıkuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b902c5684ba1",
+   "ozet": "Kocakapı Mahallesi'nde 1179 ada 17 ve 19 parseller planda korunması gerekli yer olarak işaretlenecek; Akarcalı'da 1614 ada 12 parsel de aynı şekilde işaretlenip cami alanı olacak. Plan, Koruma Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Akarcalı"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocakapı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cdefa440d88b",
+   "ozet": "Akarcalı Mahallesi'nde, Ballıkuyu kentsel dönüşüm alanında kalan ve Kırım Mescidi'nin bulunduğu 11161 ada 9 parsel numaralı arsanın planda cami alanı olarak belirlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Akarcalı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:0bcec93f9fbb",
+   "ozet": "Kocakapı Mahallesi'nde, Ballıkuyu kentsel dönüşüm alanı içinde kalan taşınmazlar, harca esas bedelleri üzerinden İzmir Büyükşehir Belediyesi'ne devredilecek. Taşınmazların listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocakapı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7d1d827f6d5c",
+   "ozet": "Küçükada Mahallesi'nde 317 numaralı adanın Gürçeşme Caddesi ile 3556 Sokak arasında kalan kısmı yeşil alan oldu; zemin sakıncalı olduğu için buradaki yapı yasağı sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Küçükada"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

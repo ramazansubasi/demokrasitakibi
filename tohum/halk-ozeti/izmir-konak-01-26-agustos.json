@@ -1,0 +1,378 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:e495d3b6acad",
+   "ozet": "Konak'ın başka ilçeye komşu olmayan iç mahallelerinin (Alsancak, Kadifekale, Güzelyurt, Zeytinlik gibi) sınırları adres sistemi için harita koordinatlarıyla belirlendi. Başka ilçelere komşu mahallelerin sınır çalışması sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "1. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "26 Ağustos"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Akarcalı"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Akdeniz"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Akın Simav"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Akıncı"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Ali Reis"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Altay"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Altınordu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Anadolu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Aziziye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Ballıkuyu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Bozkurt"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Boğaziçi"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dayıemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Duatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Ege"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Emir Sultan"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Etiler"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Faik Paşa"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Fevzi Paşa"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Güney"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Güneş"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Güngör"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Güzelyurt"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Hasan Özdemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Hilal"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Hurşidiye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Huzur"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kadifekale"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kahraman Mescit"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kahramanlar"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kemal Reis"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kestelli"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocakapı"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Konak"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kosova"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kubilay"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kurtuluş"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kültür"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Küçükada"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Levent"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Mecidiye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Millet"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Mimar Sinan"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Mirali"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Mithatpaşa"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Namazgah"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Namık Kemal"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Odunkapı"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Oğuzlar"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Pazaryeri"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Sakarya"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Selçuk"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Sümer"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Süvari"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tan"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Trakya"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Turgut Reis"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tuzcu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Türkyılmaz"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tınaztepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Umurbey"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Uğur"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Vezirağa"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yavuz Selim"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yeni"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenigün"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenişehir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yeşildere"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yeşiltepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yıldız"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zeybek"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zeytinlik"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çahabey"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Ülkü"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İmariye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Şehit Nedim Tuğaltay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:d438f08e51aa",
+   "ozet": "Lale, Saygı ve 26 Ağustos mahallelerini de kapsayan listedeki taşınmazlarda, inceleme sonucu hak sahibi olduğu anlaşılan başvuru sahiplerine güncel piyasa değeri üzerinden tapu verilmesi kabul edildi. Liste karar ekinde, metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:ca53ec2b6095",
+   "ozet": "26 Ağustos Mahallesi'ndeki 85 parsel numaralı arsaya, yandaki binalara bitişik 4 katlı bina yapılabilmesi talebi onaylanmadı; arsadaki mevcut yapılaşma kuralları aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "26 Ağustos"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

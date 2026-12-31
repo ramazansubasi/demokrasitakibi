@@ -1,0 +1,126 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:eb702bdee233",
+   "ozet": "Dikili'de Bademli, Cumhuriyet, Gazipaşa, İslamlar, Kabakum ve Salihler'in de aralarında olduğu, başka ilçeye komşu olmayan mahallelerin sınırları, konuma dayalı yeni adres sistemi için dijital haritada belirlendi; bu sınırlar kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Bademli"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Bahçeli"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Deliktaş"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Denizköy"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Esentepe"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gazipaşa"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kabakum"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Katıralanı"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kıroba"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kızılçukur"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Merdivenli"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Nebiler"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salimbey"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Uzunburun"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Yahşibey"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Yaylayurt"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "İslamlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:769ff224e3d5",
+   "ozet": "Muhtarlar, belli masrafları kendileri karşılamak şartıyla 28-29 Eylül 2019'da Midilli Adası'na götürülecek. Geziye Belediye Başkanı Adil Kırgöz, belediyeden Gönenç Turan ve Bülent Dalfesoğlu ile muhtarlar Muvaffak Yıldız, Neslihan Kutlu Maraş, Sabri Gören, Ramazan Özel, Kemal Karayelli, Yüksel Sezer, Muammer Kayı, Yücel Uçar, Safa Eşit, Hasan Basri Güneş, Ali Koldagüç, Zekeriya Akmeşe, Halil Aydın, Erdoğan Erim, Savaş Akbulut, Yahya Kaya, Yusuf Girgin, Burhan Kocabaş, Hüseyin Arslan ve Gürsel Uslu katılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:161bf1939c35",
+   "ozet": "Dikili'de 47 yeni yola ad verildi: İslamlar'da Arkadaş Z.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Esentepe"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kabakum"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Uzunburun"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "İslamlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

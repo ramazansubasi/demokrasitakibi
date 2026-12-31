@@ -1,0 +1,56 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:5c91f883e0ec",
+   "ozet": "Menemen Türkelli'deki 193 parsel numaralı arsanın tarımsal sanayi alanına alınması onaylanmadı; arsa, koruma altındaki Menemen Ovası'nda kalıyor. İtirazı arsanın sahibi Hedef Gıda ve İnşaat şirketi yapmıştı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e95c99822a6f",
+   "ozet": "Menemen Türkelli'deki 3503 parsel numaralı arsanın ticaret alanı yapılması için Seracettin Sakıpağa ve arsanın diğer ortaklarının tarımsal sanayi alanı planına yaptığı itiraz kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Hatundere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dcc5f553fc47",
+   "ozet": "Menemen'in Türkelli ve Hatundere mahallelerinde tarıma dayalı sanayi tesislerine yer ayıran imar planı kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Hatundere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2ba2538a4b11",
+   "ozet": "Menemen Hatundere Mahallesi'nde, 264 parseldeki cezaevi ve sosyal tesisleri alanının lojman bölümünden 10.00 m genişliğinde araç yolu ayrılması kabul edildi; yol, bölge halkının anayola ulaşım sorununu çözmek için planlandı.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Hatundere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dcddcc118db6",
+   "ozet": "Menemen Hatundere Mahallesi'ndeki 186 parselin sahibi İbrahim Şahin'in, arsasının tarım alanından çıkarılıp sanayi alanı yapılması için yaptığı itiraz reddedildi; arsa tarım alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Hatundere"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

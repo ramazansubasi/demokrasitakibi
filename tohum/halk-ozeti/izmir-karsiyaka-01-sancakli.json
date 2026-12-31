@@ -1,0 +1,119 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-karsiyaka:41510d458f6d",
+   "ozet": "Sancaklı Mahallesi Küme Evler No:46/1'deki Kahvaltı Salonu'nun kullanım hakkı için Sancaklı Mahallesi Tarımsal Kalkınma Kooperatifi ile anlaşma yapma yetkisi Belediye Başkanı Cemil Tugay'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Sancaklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5a238deab3be",
+   "ozet": "Karşıyaka'daki Sancaklı ve Yamanlar mahalleleri \"kırsal mahalle\" kabul edildi. Konut, turizm, ticaret, sanayi, depo ve akaryakıt amaçlı yapılar ile bu amaçlarla imar planı olan ya da yapılacak alanlar kapsam dışında.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Sancaklı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Yamanlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:13da5466c6af",
+   "ozet": "Sancaklı ve Yamanlar mahallelerinin, muhtarlarının talebi üzerine \"kırsal mahalle\" olarak belirlenmesi kabul edildi. İki mahalle de daha önce köydü.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Sancaklı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Yamanlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:e53384d5f341",
+   "ozet": "Sancaklı ve Yamanlar mahallelerinde tarımı ve tarım turizmini desteklemek, halka ek gelir sağlamak için belediyede Yerel Hizmetler Müdürlüğü kurulması ve buraya memur kadrosu açılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Sancaklı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Yamanlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:137552e6f8f6",
+   "ozet": "Sancaklı ve Yamanlar mahallelerinde, şehre göçü önlemek için gençlere ve kadınlara yönelik meslek edindirme kursları açılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Sancaklı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Yamanlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:9278231b1f4d",
+   "ozet": "Yamanlar ve Sancaklı mahallelerinde arsa sınırlarını gösteren haritalar yenilenecek, tapu kayıtlarında gerekli düzeltmeler yapılacak. Ekiplerle çalışmak üzere her mahalle için muhtar dışında 6 bilirkişi belirlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Sancaklı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Yamanlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:438e81ca1810",
+   "ozet": "Karşıyaka'da Yamanlar ve Sancaklı'daki Köy İçi Küme Evleri \"Yamanlar Küme Evler\" ve \"Sancaklı Küme Evler\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Aksoy"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bahariye"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bostanlı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Sancaklı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Yamanlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

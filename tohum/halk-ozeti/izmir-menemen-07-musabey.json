@@ -1,0 +1,25 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:a6d950ba99dc",
+   "ozet": "Menemen Fatih Mahallesi'nde isimsiz yollara Reyhan, Ihlamur, Orkide gibi adlar verildi; 11 no'lu Sokak Ilgın, 1/11 Açelya, 1/12 İnci oldu. Camiikebir ve Musabey'deki Maltepe Yolu Kümeevleri yolunun adı \"Menemen Maltepe Yolu Sokak\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Camiikebir"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Musabey"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

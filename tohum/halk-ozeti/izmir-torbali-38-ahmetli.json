@@ -1,0 +1,62 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:7b5a7fd6343c",
+   "ozet": "Torbalı'nın Ahmetli Mahallesi'nde, yerleşim alanındaki dere yataklarının taşkınları önlemek için düzenlenmesine yönelik İZSU projesi kapsamında hazırlanan imar planı değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ahmetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:ee564bb9aeec",
+   "ozet": "Tepeköy Mahallesi'nde çocuk bahçesi için ayrılan 1105 adada Osman Kılıç'ın 495,64 m², Hanifi İpekli'nin 349,98 m² ve Suphiye Yüksel'in 349,94 m²'lik arsalarının belediyece parayla satın alınması, beş yıllık imar programına eklenerek kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Tepeköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:9ab7b565e2b7",
+   "ozet": "Ahmetli Mahallesi'nde belediyeye ait 147 ada 3 parsel numaralı arsanın satılması için henüz karar verilmedi; konu İmar Komisyonu ile Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:9446e8209126",
+   "ozet": "Ahmetli Mahallesi'nde eski köy yerleşim alanındaki arsaların hak sahiplerine bedelsiz verileceği ve metrekare fiyatıyla satılacağı listelerdeki hatalı, eksik bilgiler düzeltildi; yeni listeler kabul edildi. Tapu masrafını hak sahipleri ödeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ahmetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:75bfc1ea56e3",
+   "ozet": "Ahmetli'de metrekaresi 1 TL'den hak sahiplerine satılacak 3 arsanın ölçüsü düzeltildi: 133 ada 1 parsel 2.072,22 m², 154 ada 2 parsel 1.440,24 m², 156 ada 3 parsel 615,59 m² oldu. Arsalardaki yapılar Hasan Aybuğa, Veli Şengül, Müslime Koç, Mehmet Şengül, Ali Şınık ve Ahmet Argun'a ait.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ahmetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:01dbf06d5a71",
+   "ozet": "Ahmetli Mahallesi'nde köy tüzel kişiliğinden belediyeye geçen, vatandaşların uzun yıllardır kullandığı taşınmazların hak sahiplerine geri verilmesi ve satılması için henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

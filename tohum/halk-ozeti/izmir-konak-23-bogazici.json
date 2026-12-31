@@ -1,0 +1,71 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:880f154f93a0",
+   "ozet": "Konak'ta Gültepe bölgesindeki mahallelerin yapılaşma kurallarını yenileyen plan onaylanmadı, mevcut plan geçerli kalıyor (oy çokluğuyla). Dere hatları, su koruma alanları, yol genişlikleri ve otopark kurallarının yeniden düzenlenmesi istendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Boğaziçi"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Cengiz Topel"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Huzur"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yavuz Selim"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zeybek"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d734d328513f",
+   "ozet": "Konak'ta Çınartepe, Zeybek, Huzur ve Boğaziçi'nin de aralarında olduğu mahalleleri kapsayan Gültepe bölgesinin yeni imar planı onaylanmadı; dere güzergâhları, ulaşım bağlantıları ve plan kuralları yeniden düzenlenmeli (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Boğaziçi"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Cengiz Topel"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Huzur"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yavuz Selim"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zeybek"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9fcc0b7f8781",
+   "ozet": "Boğaziçi Mahallesi'nde, Boğaziçi Caddesi üzerinde 2208 Sokak ile 1184/1 Sokağın kesiştiği köşedeki yeşil alanda, artan elektrik ihtiyacı için yaklaşık 34.50 m²'lik trafo yeri ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Boğaziçi"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

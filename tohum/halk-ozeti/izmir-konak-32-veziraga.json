@@ -1,0 +1,69 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:066fbfab7255",
+   "ozet": "Melez Rekreasyon Alanı için Konak'ta Gürçeşme ve Güney, Buca'da Kızılçullu mahallelerindeki arsalar ile Konak'ta Vezirağa ve 19 Mayıs mahallelerindeki yapılar, belediyenin parayla satın alacağı yerler olarak 2020-2025 programına eklendi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Güney"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Vezirağa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:609eef99933f",
+   "ozet": "Vezirağa Mahallesi'nde 5402 ve 2251 sokaklar bölgesindeki taşıt köprüsü inşaatına engel olan telefon hatlarını Türk Telekom taşıyacak, işçilik bedelini belediye ödeyecek; bunun için yapılacak anlaşma kabul edildi. Tutar metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Vezirağa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:3c51b71a1f29",
+   "ozet": "Vezirağa Mahallesi'nde Yeşildere Caddesi güzergahındaki tarihi su kemerinin aslına uygun onarılması ilke olarak uygun bulundu; imar planı yönünden şimdilik bir değerlendirme yapılmasına gerek görülmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Vezirağa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b4c3c31f8af6",
+   "ozet": "Vezirağa Mahallesi'nde 19 Mayıs İlköğretim Okulu'nun bitişiğindeki, İl Özel İdaresi'ne ait 36517 ada 3 parsel numaralı arsadaki karakol alanı, ilköğretim okulu alanına katıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Vezirağa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:d08256285d03",
+   "ozet": "Vezirağa Mahallesi'nde 19 Mayıs İlköğretim Okulu'nun bitişiğindeki, İl Özel İdaresi'ne ait 36517 ada 3 parsel numaralı arsanın karakol alanından çıkarılıp okul alanına katılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Vezirağa"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

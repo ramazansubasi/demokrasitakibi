@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:3225e7b50b66",
+   "ozet": "Kılıç Reis Mahallesi'nde belediyeye ait 647 ada 26 parseldeki arsa konut alanından çıkarıldı; buraya konut yerine idari, sosyal ve kültürel belediye tesisi yapılabilecek. Bitişik düzende 4 kat sınırı aynı kaldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kılıç Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:83fc3771da91",
+   "ozet": "Kılıç Reis Mahallesi'ndeki 356 Sokak'a Mustafa Uktay adının verilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kılıç Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f07719b68ead",
+   "ozet": "Kılıç Reis Mahallesi'nde Kemal Keser Sokak ile 300 Sokak'ın kesişimindeki yeşil alanda, elektrik trafosu için 13.80 m2'lik yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kılıç Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

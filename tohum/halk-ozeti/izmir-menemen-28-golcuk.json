@@ -1,0 +1,66 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:b7e39717f534",
+   "ozet": "Menemen Gölcük Mahallesi'nde 441 Sokak No:8 yanındaki Barış ve Demokrasi Parkı'nda açılması planlanan ekmek satış büfesinin işletmesi, yıllık 132,00 TL + KDV bedelle 5 yıllığına Grand Plaza şirketine verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Gölcük"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:50a44015f546",
+   "ozet": "Menemen'de Gölcük ve Yeşil Pınar mahallelerindeki 441 numaralı sokağın adının \"Şehit Serdar Amak\" olarak değiştirilmesi onaylanmadı; sokağın adı aynı kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Gölcük"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Yeşil Pınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8ec4c8e56eb2",
+   "ozet": "Menemen'in Gölcük ve Yeşil Pınar mahallelerindeki 441 no'lu Sokak'ın adının \"Şehit Piyade Er Serdar Amak Caddesi\" olması onaylanmadı; cadde sayılması için en az 17 metre genişlik gerekiyor, sokak daha dar (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Gölcük"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Yeşil Pınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7b393dcb52c8",
+   "ozet": "Menemen Değirmendere Mahallesi'ndeki Cami Caddesi'nin adı \"Değirmendere Cami Caddesi\" oldu. Gölcük ve Yeşil Pınar mahallelerindeki 441 no'lu Sokağa \"Şehit Piyade Er Serdar Amak\" adının verilmesi ise onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Değirmendere"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Gölcük"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Yeşil Pınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

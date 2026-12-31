@@ -1,0 +1,43 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:41343339f491",
+   "ozet": "Saygı Mahallesi'nde Konak Belediyesi'ne ait, 4 katlı konut yapılabilen 4566 parsel numaralı arsa belediye hizmet alanına çevrildi; buraya semt merkezi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Saygı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:514645b8e953",
+   "ozet": "Saygı Mahallesi'nde belediyeye ait 4566 parsel numaralı arsanın belediye hizmetleri için kullanılacak alan olarak belirlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Saygı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:c0595af27f05",
+   "ozet": "2010'da yapılan yol, kaldırım ve merdiven kaplamaları için katılım payı alınmayacak. Karar, Saygı'da 2722, Aziziye'de 721 ve 728 sokaklar ile Şehit Nihat Bey Caddesi, Dario Moreno, 301, 305, 1541 ve 1542 sokakların da olduğu işleri kapsıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Aziziye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Saygı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

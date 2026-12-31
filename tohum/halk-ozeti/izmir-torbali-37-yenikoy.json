@@ -1,0 +1,59 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-torbali:9fefa9dfd795",
+   "ozet": "Yeniköy Mahallesi'nde Şeker, Yukarı Camii ve 4059 sokaklar doğalgaz hattı yapılabilecek yerlere eklendi. Hatların yapımından sonraki 10 yıl içinde yerinin değişmesi gerekirse masrafı belediye ödeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yeniköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:1bdf7b537654",
+   "ozet": "Yeniköy Mahallesi Muhtarı'nın, doğalgaz dağıtım şirketlerinin hizmet verip şebeke kurabilmesi için ek karar alınması talebi hakkında henüz karar verilmedi; konu İmar ve Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:495ceed277cd",
+   "ozet": "Yeniköy Mahallesi muhtarının başvurusu üzerine gündeme gelen, doğalgaz şirketlerinin ilçede hizmet verip boru hattı yatırımı yapabilmesi konusunda henüz karar verilmedi; konu İmar ve Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:55e734f811e4",
+   "ozet": "Torbalı merkezin yeni imar planı değişikliklerle kabul edildi: Tepeköy'de 165 ada 21 ve 22 parseller otopark olacak, Doğan Bursalıoğlu Caddesi ile 1501 Sokak bağlantısına kavşak yapılacak. Faruk Aksekili'nin vekili Serkan Ekinci'nin dilekçesi değerlendirilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Tepeköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:257361fbe83a",
+   "ozet": "Torbalı'da Pancar Mahallesi 2090, Pamukyazı Mahallesi 383 ve Yeniköy Mahallesi 1604 parselin bir kısmı, İZSU'nun atık su projesi için ayrıldı; buralara atık suyu pompalayan terfi merkezi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Pamukyazı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Pancar"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yeniköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,660 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:25a4f364cd42",
+   "ozet": "Ödemiş Emmioğlu Mahallesi'nde 605 ada 30 ve 22 numaralı arsaların bulunduğu alanda, mevcut atık su arıtma tesisi ile tesisin genişleme alanının planda birleştirilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bef04637be1b",
+   "ozet": "Ödemiş Emmioğlu Mahallesi'nde 606 ada 17 parselin olduğu yerin imar planı itiraz üzerine değişti. Güney Çevre Yolu planındaki küçük sanayi alanlarında ofis ve servis için, bölümün 1/3'ünden az olmayan asma kat yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e935d0685041",
+   "ozet": "Emmioğlu Mahallesi'ndeki Ödemiş Sebze Hali'nde esnaftan alınacak 2024 güvence parası belli oldu: A, B, C ve D bloklardaki iş yerleri için 23.000,00 TL, ihaleyle kiralanan 1 ile 1-I arası dükkânlar için 70.000,00 TL ile 268.000,00 TL arasında.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1ab7d603d0cc",
+   "ozet": "Mahmut Badem'in Emmioğlu Mahallesi'ndeki 606 ada 17 parsel numaralı arsası için Güney Çevre Yolu planına yaptığı itiraz kabul edildi; plandaki yol 10 metre genişliğinde düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a105a91266b5",
+   "ozet": "Esin Gözaydın'ın, Emmioğlu Mahallesi'ndeki 5 ada 135 parsel numaralı arsasının küçük sanayi alanı yapılması için imar planına yaptığı itiraz reddedildi; bunun için önce üst ölçekli planın değişmesi gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:07276ce3fc3f",
+   "ozet": "Emmioğlu Mahallesi'nde cami alanındaki iki arsanın (248 ada, Türkiye Diyanet Vakfı'na ait 32 parsel ile belediyeye ait 11 parsel) birleştirilmesi kabul edildi; tüm masrafları vakıf karşılayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:787f1a329ab5",
+   "ozet": "Emmioğlu Mahallesi'ndeki Saracoğlu Toplu Konutları'nda (32 ada) yapılmayan 5 katlı 2 blok için belediye başkanına ihale yetkisi verildi; bloklar müteahhide daire ya da gelir paylaşımı karşılığında yaptırılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d112dc5c716d",
+   "ozet": "Ödemiş'in Emmioğlu Mahallesi'nde belediyeye ait 5 ada 139 numaralı 11334,29 m²'lik arsa, su ve kanal idaresi İZSU'nun hizmet alanı olarak 25 yıllığına ücretsiz kullanımına verildi; arsayla ilgili 2017 tarihli eski karar iptal edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1d4ff1ee1570",
+   "ozet": "Emmioğlu Mahallesi'nde Canlı Hayvan Pazarı alanındaki 606 ada 94 ve 112 parsellerden yağmur suyu hattı geçirilmesine izin verildi; İZSU hattın geçeceği kısımları en fazla 30 yıl bedelsiz kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:84670207c89b",
+   "ozet": "Emmioğlu Mahallesi'nde Canlı Hayvan Pazarı alanındaki 606 ada 94 ve 112 parsellerden İZSU'nun yağmur suyu borusu geçirmesine izin verilip verilmeyeceğine henüz karar verilmedi; konu imar ve hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:793cfaf8902b",
+   "ozet": "Emmioğlu Mahallesi'ndeki Ödemiş Mezbahası, ekipmanıyla birlikte 5 yıllığına belediye şirketi BAYSAN'a işletmesi için devredilecek. Belediye, şirketteki payını korumak için ayrıca 72.592.500,68 TL nakit koyacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:503379531389",
+   "ozet": "Konak'ta Tarihi Kemeraltı'ndaki Havra Sokağı ile 920, 926 ve 937 sokaklar büyükşehirin sorumluluğuna geçti. Ödemiş Emmioğlu Mahallesi'ndeki Fatih Caddesi ise Karayolları'nın sorumluluğunda olduğu için büyükşehirin listesinden çıkarıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3964fbaba425",
+   "ozet": "Emmioğlu Mahallesi Hacı Sadık Çarşısı No:8'deki yerin içkili yerler bölgesine alınması ve içkili lokanta ruhsatı verilmesi için Uğur Kızılışık'ın yaptığı başvuru, güvenlik ve asayiş yönünden olumsuz görüş nedeniyle reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c7929d8af1f3",
+   "ozet": "Emmioğlu Mahallesi'nde Hacı Sadık Çarşısı No:8'deki yerin içkili yerler bölgesine alınması için henüz karar verilmedi; konu, kaymakamlığın güvenlik ve asayiş görüşü geldikten sonra değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:670aaaa1d01d",
+   "ozet": "Uğur Kızılışık'ın Emmioğlu Mahallesi Hacı Sadık Çarşısı No:8'deki birahanesini içkili lokantaya çevirebilmek için yaptığı, yerin içki satılabilen bölgeye alınması başvurusu hakkında henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f529f7cd789b",
+   "ozet": "Emmioğlu Mahallesi'nde 605 ada 12 parseldeki belediye arsasının 5.000 m²'si, çöp aktarma istasyonu olarak 28.11.2042'ye kadar İzmir Büyükşehir Belediyesi'ne bedelsiz verildi (oy çokluğuyla). Protokolü Başkan Mehmet Eriş imzalayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a59343baba5a",
+   "ozet": "Ödemiş Emmioğlu Mahallesi'nde 5 ada 131 parselin İZSU'nun kullandığı, toplu işyerlerine ayrılmış kısmı, 5 ada 130 parselle birlikte İZSU'nun hizmet alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:5ad3d2e7fff4",
+   "ozet": "Emmioğlu Mahallesi'nde Kent Konseyi binası olarak kullanılan 125,00 m2'lik avlulu ahşap ev (259 ada 7 parsel), sosyal destek hizmetleri için 5 yıl bedelsiz olarak Aile, Çalışma ve Sosyal Hizmetler İl Müdürlüğü'nün kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:34a508f31009",
+   "ozet": "Atatürk'te okul ve konut alanlarının bir kısmı parka, 409 ada 7 parsel konut ve ticaret-konuta; Emmioğlu'nda 5 ada 79 parsel kamu hizmet binası alanına çevrildi. Türkmen'de 978 ada 4 parselde park ile konut dışı çalışma alanının yeri değişti.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Türkmen"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:62f15ee91795",
+   "ozet": "Emmioğlu Mahallesi'ndeki 5 ada 79 parsel numaralı arsanın sahibinin yeni imar planına yaptığı itiraz kabul edildi; Tarım ve Köy İşleri Bakanlığı'na verilen arsada ilçe müdürlüğü için hizmet binası yapılması öngörülüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1a3fb7e59674",
+   "ozet": "Murat Balıkçı'nın Emmioğlu Mahallesi'ndeki 325 ada 27 parsel numaralı arsası için yeni imar planına yaptığı itiraz kabul edilmedi; arsaya eski plandaki gibi komşu parsellerle birleşmeden, tek başına inşaat izni verilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3777c6255a5a",
+   "ozet": "Sitte Aslan'ın, Emmioğlu Mahallesi'ndeki 5 ada 67 parsel numaralı arsasının yapılaşmaya açılması isteği kabul edilmedi; arsa planda otopark alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:9fc3e08719a9",
+   "ozet": "Emmioğlu Mahallesi'nde 5 ada 79 parseldeki arsa için İlçe Gıda, Tarım ve Hayvancılık Müdürlüğü'nün itirazı kabul edildi; planda belediye hizmetine ayrılan arsa, Gıda Tarım ve Hayvancılık Bakanlığı'nın resmi kurum alanı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:7b3c6500581d",
+   "ozet": "Emmioğlu Mahallesi'ndeki 5 ada 79 parsel numaralı arsa için İlçe Gıda Tarım ve Hayvancılık Müdürlüğü'nün yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:86af50e281c9",
+   "ozet": "Sitte Aslan'ın, Emmioğlu Mahallesi'nde sahibi olduğu 5 ada 67 parsel numaralı arsa için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fd91554f432a",
+   "ozet": "Murat Balıkçı'nın, Emmioğlu Mahallesi'nde sahibi olduğu 325 ada 27 parsel numaralı arsa için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:8bfc1e61924a",
+   "ozet": "Emmioğlu Mahallesi'nde belediyeye ait 150,00 m²'lik 248 ada 11 parsel numaralı arsanın satılması kabul edildi. Tapuda avlulu kargir ev olarak geçen yer planda cami alanında; müftülük burada yeni cami yapılmasının planlandığını bildirdi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:feb0f0d3d40d",
+   "ozet": "Emmioğlu Mahallesi'nde 83 ada 45 parseldeki tek katlı tescilli yapı için Mehmet Çoşan Talu'nun şartlı bağışı kabul edildi. Yapı \"Gülsün Talu Gündüz Çocuk Bakımevi\" adıyla düzenlenecek, İnönü İlköğretim Okulu kullanacak; diğer yarı hisse Ali Rıza Akaydın'ın.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:94272db47b9e",
+   "ozet": "Mehmet Coşan Talu'nun Emmioğlu Mahallesi'ndeki 83 ada 45 parselin ½ hissesini, \"Gülsün Talu Gündüz Çocuk Bakımevi\" adıyla kullanılması şartıyla bağışlama teklifine henüz karar verilmedi; konu komisyona gönderildi. Diğer ½ hisse Ali Rıza Akaydın'ın.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:9e9c36d31233",
+   "ozet": "Emmioğlu Mahallesi Gençlik Caddesi'nde, planda cami alanı olan 248 ada 8 parseldeki 39 m2'lik dükkan ile 11 parseldeki 150 m2'lik avlulu evin belediyece parayla satın alınması 2017 programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d436bd4d4633",
+   "ozet": "Ödemiş Emmioğlu Mahallesi'nde 5 ada 130 parseldeki 7.513,15 m²'lik belediye arsası, belediye hizmet birimi olarak kullanılmak üzere su ve kanalizasyon idaresi İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:5a6ad3b1e452",
+   "ozet": "Emmioğlu Mahallesi Gençlik Caddesi'nde, planda cami alanında kalan 248 ada 8 ve 11 parsel numaralı arsaların belediyece parayla satın alınmasının programa eklenmesi için henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bd90fb1e18ec",
+   "ozet": "Emmioğlu Mahallesi'nde 606 adadaki 5, 6, 8, 15, 16, 96 ve 98 numaralı arsaların bir kısmı park ve belediye hizmet alanı olarak kalıyor; 16 numaralı arsanın sahibinin bu plana itirazı kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ddb9ff1f9943",
+   "ozet": "Emmioğlu Mahallesi'nde 606 adadaki 5, 6, 8, 15, 16, 96 ve 98 numaralı arsaların bir kısmı park ve belediye hizmet alanı olarak kalıyor; Ödemiş Belediyesi'nin \"hayvan pazarının kapasitesi azalıyor\" itirazı kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:007818676e0d",
+   "ozet": "Emmioğlu Mahallesi'ndeki hayvan pazarını 20550 m²'den 11870 m²'ye düşüren Büyükşehir planına itiraz edilmesi konusunda henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3c3569c86154",
+   "ozet": "Sadık Hazer'in, Emmioğlu Mahallesi'nde 606 ada 16 parseldeki arsasının bir kısmını belediye hizmet alanı ve yeşil alana ayıran plana itirazı haklı bulundu. İtiraz İzmir Büyükşehir Belediyesi'ne iletilecek; plan henüz değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f4557c53fec2",
+   "ozet": "Emmioğlu Mahallesi'ndeki hayvan pazarının alanını 20550 m²'den 11870 m²'ye düşüren İzmir Büyükşehir Belediyesi planına itiraz edilmesi kabul edildi; itiraz Büyükşehir'e gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:50685632d9f3",
+   "ozet": "Emmioğlu Mahallesi'nde 606 ada 8 ve 16 parsellerin belediye tarım ve hayvancılık tesisi ile 25 m'lik taşıt yoluna denk gelen kısmının belediyece parayla satın alınması 5 yıllık programa eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:148f7c129c2e",
+   "ozet": "Emmioğlu Mahallesi'nde Ödemiş Et Entegre Tesisi ve çevresindeki 606 ada 5, 6, 8, 15, 16, 96 ve 98 parsellerin bir kısmı, belediye hizmet alanı ve park alanı olarak belirlendi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:32e588138552",
+   "ozet": "Ödemiş Emmioğlu Mahallesi'nde belediye destek hizmet birimi için ayrılan 5 ada 130 parsel numaralı arsanın belediyece parayla satın alınması, 5 yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:13909b2d34a2",
+   "ozet": "Emmioğlu Mahallesi'ndeki et tesisinin yapımına destek için Ödemiş Belediyesi'yle yapılan anlaşma sona erdirildi (oy çokluğuyla). Arsası devredilen tesisi Ödemiş Belediyesi yerine İzmir Büyükşehir Belediyesi işletebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:02ad2e6e8076",
+   "ozet": "Emmioğlu Mahallesi'nde 32 ada 86 parselde yapımı süren Saracoğlu Toplu Konutları'nın satış ve takas yetkisi belediyenin yürütme kuruluna verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:878c96da5c76",
+   "ozet": "Emmioğlu Mahallesi'nde İzmir Oteli yanındaki belediyeye ait korunması gereken tarihi yapının onarım projeleri 2014'te bitmeyeceği için, yaklaşık 50.000,00 TL'lik maliyetin % 40'ı 2014, % 60'ı 2015 bütçesinden ödenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:2b2d473f21c1",
+   "ozet": "Emmioğlu Mahallesi'ndeki Saraçoğlu Toplu Konutları 1. etapta satılacak konutlarda bedelin %50'si satış kararının bildirilmesinden sonraki 15 günde, kalanı tapuda ödenecek (oy çokluğuyla). Ağaçlandırma sahalarının devri komisyona gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c6267cbde744",
+   "ozet": "Emmioğlu Mahallesi'nde eski hal binasının yerine yapılacak Saracoğlu Toplu Konutları 1. Etap 3. Kısım inşaatı 2014'te bitmeyecek. Yaklaşık 5.000.000,00 TL'lik maliyetin % 80'i 2014, % 20'si 2015 bütçesinden karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:83550a2372a2",
+   "ozet": "Tire İncir Tarım Satış Kooperatifi'nin arsalarına yapılacak 34 konutun kat karşılığı belediyeye devri kabul edildi: 20'si Emmioğlu Mahallesi'nde 32 ada 2 parselde, 14'ü Cumhuriyet Mahallesi'nde 23 ada 4 parseldeki B Blok'ta.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e24644895926",
+   "ozet": "Ödemiş'in Emmioğlu Mahallesi'nde yapımı süren et kesim ve işleme tesisi (et kombinası) için Ödemiş Belediyesi'ne 2.931.474,00 TL yardım yapılacak; bu tutar, 4.187.820,00 TL'lik ihale bedelinin %70'i.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:0af17fea10e0",
+   "ozet": "Emmioğlu Mahallesi'ndeki Ödemiş İlk Kurşun Müzesi binasının yaklaşık 250.000,00 TL'lik restorasyonu 2013'te bitmeyecek; paranın % 40'ının 2013, % 60'ının 2014 bütçesinden ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b556935baa2c",
+   "ozet": "Emmioğlu Mahallesi'nde Yıldız Kent Arşivi ve Müzesi'nin yanındaki 158 ada 6 parselde bulunan, koruma altındaki binayı Katal İnşaat belediyeye bedelsiz bağışlıyor; bağış kabul edildi, bina müzeye katılacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:dc156f17e9cb",
+   "ozet": "Emmioğlu Mahallesi'nde 606 ada 8, 96 ve 98 numaralı arsalarda planlanan et kombinası 2013'te bitmeyeceği için, yaklaşık 5.000.000,00 TL'lik maliyetin % 65'i 2013, % 35'i 2014 bütçesinden karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:44f72127a416",
+   "ozet": "Emmioğlu'nda 605 ada 1, 2 ve 32 parseller atık su arıtma, 12 parsel asfalt üretim ve çöp toplama alanı oldu. Tapuda \"Örnekçiftliği\" diye geçen 70 ve 71 parsellere biyogaz ve katı atık tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f70d81267a50",
+   "ozet": "Emmioğlu Mahallesi'nde 605 ada 1, 2 ve 32 parseller atık su arıtma, 12 parsel asfalt üretim ve çöp toplama alanı oldu. Örnekçiftliği denen yerdeki 70 ve 71 parsellere biyogaz ve katı atık tesisi yapılabilecek; plan kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1883fe2542e8",
+   "ozet": "Emmioğlu Mahallesi 605 ada 1, 2, 12 ve 32 parseller ile Örnekçiftliği 70 ve 71 parsellere atık su arıtma, asfalt üretim, çöp toplama, katı atık ve biyogaz tesisi planı için henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:62f0d86807fd",
+   "ozet": "Emmioğlu Mahallesi'nde 605 ada 1, 2, 12 ve 32 parseller ile Örnekçiftliği'ndeki 70 ve 71 parsellere atık su arıtma, asfalt üretim, çöp toplama, katı atık ve biyogaz tesisi planı için henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d41b323a3550",
+   "ozet": "Emmioğlu Mahallesi'nde 70 ve 71 parsel numaralı belediye arsalarına kurulacak çöp ve katı atık tesisini 29 yıl işletecek şirkete arsaları kullanma hakkı tapuya işlenerek verilecek; şirket yılda 30.000,00 TL ödeyecek, bedel her yıl artacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:81f1f8ad573b",
+   "ozet": "Cumhuriyet ve Emmioğlu mahallelerinde yapılacak Saraçoğlu Toplu Konutları'nın 1. etap 2. kısmı 2013'te bitmeyecek; yaklaşık 3.500.000,00 TL'lik maliyetin % 75'i 2013, % 25'i 2014 bütçesinden ödenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c0e2a2f07663",
+   "ozet": "Emmioğlu Mahallesi Fakülte Caddesi'nde, hayvan pazarının bulunduğu 5600 m²'lik belediye arsasına yeni et tesisi yapılması kabul edildi. Tesisi meslek kuruluşları yapıp işletecek, belediye gelirden pay alacak; eski mezbaha kapatılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4531f67c7ca9",
+   "ozet": "Emmioğlu Mahallesi Otel Sokak'ta 158 adadaki 319,50 m²'lik 4 ve 235 m²'lik 7 numaralı tescilli taşınmazların, Yıldız Kent Arşivi ve Müzesi'ne katılmak üzere belediyece satın alınması 2012 programına ve 5 yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:57cfa765112c",
+   "ozet": "Emmioğlu Mahallesi Otel Sokak'ta 158 ada 4 ve 7 parseldeki tarihi yapıların Yıldız Kent Arşivi ve Müzesi için belediyece parayla satın alınmasının programa eklenmesine henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a0c3aa940fcb",
+   "ozet": "Emmioğlu Mahallesi'nde Tire İncir Satış Kooperatifi'ne ait toplam 6.134 m2'lik iki arsaya toplu konut yapılacak. İnşaat alanının en fazla %30'unun kooperatife verileceği sözleşme için Belediye Başkanı Bekir Keskin'e yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d874968a9a6d",
+   "ozet": "Emmioğlu Mahallesi ve Örnekçiftliği'ndeki 87,582.02 m²'lik belediye arsalarına atık su arıtma, katı atık ve biyogaz tesisi planı için henüz karar verilmedi; plan, kurum görüşleri ve onaylı zemin raporu hazırlanınca değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c82c132413c6",
+   "ozet": "Emmioğlu Mahallesi'nde ve tapuda \"Örnekçiftliği\" olarak geçen bölgede belediyenin 87,582.02 m²'lik arsalarına atık su arıtma, katı atık ve biyogaz tesisi planı için henüz karar verilmedi; plan incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ecb5c9e0db2c",
+   "ozet": "Emmioğlu Mahallesi'nde atık su arıtma tesisinin bulunduğu 605 ada 1 ve 2 parsel ile katı atık ve biyogaz tesisi kurulacak 605 ada 12 parsel ve tapuda \"Örnekçiftliği\" olarak geçen yerdeki 70 ve 71 parseller için imar planı yapılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

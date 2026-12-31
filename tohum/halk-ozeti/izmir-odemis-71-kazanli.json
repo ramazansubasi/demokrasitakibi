@@ -1,0 +1,67 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:4f8dcecf386b",
+   "ozet": "Kazanlı Mahallesi'nde 128 ada 11 parseldeki belediye arsasının 100 m²'lik kısmı, mahallenin atık suyunun toplandığı fosseptik için 10 yıl daha ücretsiz olarak İZSU'nun kullanımına verildi; İZSU 25 yıl istemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kazanlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:445bdc914917",
+   "ozet": "Kazanlı Mahallesi'nde belediyeye ait arsalardaki 6 su kuyusunun alanı, içme ve kullanma suyu ihtiyacı için 5 yıl daha bedelsiz olarak İZSU'nun kullanımına verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kazanlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3099636fd5f4",
+   "ozet": "Kazanlı Mahallesi'nde içme suyu sağlayan 6 su kuyusunun yerlerinin 5 yıl daha İZSU'nun kullanımına verilmesi için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:399fbe7666f2",
+   "ozet": "Kazanlı Mahallesi'ndeki 444, 445 ve 446 parsellere tıbbi ve aromatik bitki işleme ve kurutma tesisi için İzmir Kalkınma Ajansı'na destek başvurusu yapılacak; proje başarılı bulunursa uygulanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kazanlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:712292664600",
+   "ozet": "Kazanlı Mahallesi'nde 128 ada 11 parseldeki belediye arsasının 100 m²'lik kısmı, atık sular için 100 ton kapasiteli fosseptik tankı konulmak üzere 5 yıllığına ücretsiz olarak İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kazanlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:acd17c0bb2cd",
+   "ozet": "Kazanlı Mahallesi'nin içme ve kullanma suyu için belediyeye ait 135 parsel numaralı arsanın 25 m²'lik kısmı, 1 su kuyusu açılmak üzere İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kazanlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
