@@ -141,6 +141,13 @@ def test_cumle_sayimi():
     assert len(denetim.cumleler("Gül Sokağı'na 2.400 m²'lik park yapılacak.")) == 1
 
 
+def test_kisaltmalar_cumleyi_bolmez():
+    for o in ("Protokolü Başkan A. Mehmet Eriş imzalayacak.", "Erzene'de Ord. Prof. Dr. Ekrem Akurgal Parkı yapılacak.",
+              "Arsa Sepiciler Deri San. Tic. A.Ş. adına onaylandı.", "Arsa Asran Müh. Ltd. Şti. şirketine verildi."):
+        assert denetim.cumleler(o) == [o] and denetim.kisalt(o) == o
+    assert len(denetim.cumleler("Park için 5 KM. yol açılacak. Yol 2027'de bitecek.")) == 2
+
+
 def test_uzun_metin_basi_ve_sonu_korunur():
     m = "BAŞ " + "x" * 30000 + " SON: oybirliği ile karar verildi."
     k = istem.metni_kisalt(m, 1000)
