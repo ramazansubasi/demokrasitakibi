@@ -1,0 +1,21 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:69dd21604e5a",
+   "ozet": "Aliağa'nın Yenişakran (Hacıömerli) Mahallesi'nde, yenilenen ALOSBİ-Bergama yüksek gerilim elektrik hattının (154 kilovolt) geçtiği yerlerin imar planına işlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Hacıömerli"
+    },
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Yenişakran"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

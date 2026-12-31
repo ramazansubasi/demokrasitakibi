@@ -1,0 +1,54 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:89a61447c2ab",
+   "ozet": "Menemen Çavuş Mahallesi'nde 209 Sokak güneye, 203 ve 300 sokakların kesişimine kadar uzatıldı. Kesik Mahallesi'nde 3027, 3028 ve 3038 sokaklar kuzeybatıya doğru uzatıldı; sokakların numaraları aynı kaldı.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Kesik"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Çavuş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:085d23368563",
+   "ozet": "Kesik Mahallesi'nde 1210 ada 5 parseldeki yeşil alan ile 7.00 m'lik yaya yolunun konut alanına katılması, karşılığında 1201 ada 1 parselin bir kısmının yaya yolu, 3 parselin yeşil alan olması onaylanmadı; mevcut plan aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Kesik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7607e7260f66",
+   "ozet": "Kesik Mahallesi'nde yapılaşmış imar adalarında binalar arsanın en çok 0.25'ine oturabilecek, toplam inşaat alanı arsanın 0.50 katı olabilecek. 1197 ada 1, 2, 3 ile 1210 ada 5 ve 2 numaralı arsalarda konut ve yeşil alanlar yeniden düzenlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Kesik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d491f249d382",
+   "ozet": "Menemen'in Kesik Mahallesi'nde 1197 ada 1, 2, 3 ve 1210 ada 5 ve 2 parsel numaralı arsalardaki konut ve yeşil alanların yeniden düzenlenmesi kabul edildi; yeni sınırlar metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Kesik"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

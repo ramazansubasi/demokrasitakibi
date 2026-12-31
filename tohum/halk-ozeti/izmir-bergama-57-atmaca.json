@@ -1,0 +1,67 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:5e18d8b1bb8f",
+   "ozet": "Atmaca Mahallesi'nde 329 adadaki 57, 61 ve 62 numaralı arsalarda konut ve park alanı, belediye hizmet alanı ve parka çevrildi; park büyüklüğü korunacak. Değişiklik İzmir Büyükşehir Belediyesi onaylayınca kesinleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Atmaca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:b3815ccda100",
+   "ozet": "Atmaca Mahallesi'ndeki 329 numaralı adada yapılaşma koşullarını belirleyen planın değiştirilmesi önerisi hakkında henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:3057153b64fd",
+   "ozet": "Atmaca Mahallesi'nde 320 ada 1 parseldeki 366,71 m²'lik avlulu evin kullanım hakkı, \"Enhoş Çocuk Kreşi\" adıyla çocuk kreşi yapılmak üzere 30 yıllığına belediyeye geçecek; protokolü Belediye Başkanı Mehmet Gönenç imzalayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Atmaca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:24e8640dc698",
+   "ozet": "Bergama Atmaca Mahallesi'nde 329 ada 57, 61 ve 62 numaralı arsaların belediye hizmet alanı ve park yapılması onaylanmadı; konut alanından parka çevrilmek istenen 61 numaralı arsanın sahiplerinin izni yok, mülkiyet işlemleri de tamamlanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Atmaca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7eab100adc70",
+   "ozet": "Bergama Atmaca Mahallesi'nde 329 ada 57, 61 ve 62 numaralı arsaların belediye hizmet alanı ve park yapılması onaylanmadı; 61 numaralı arsanın sahiplerinin izni yok ve mülkiyetle ilgili hukuki işlemler tamamlanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Atmaca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:6d400b9aec19",
+   "ozet": "Atmaca Mahallesi'nde 329 ada 57, 61 ve 62 numaralı arsalarda konut ve park yerine park ile idari, sosyal ve kültürel belediye tesisleri yapılabilecek. Şart: belediye, 61 numaralı arsanın satın alınmasını tamamlayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Atmaca"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

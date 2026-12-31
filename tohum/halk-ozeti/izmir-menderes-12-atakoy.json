@@ -1,0 +1,51 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-menderes:d7046209e694",
+   "ozet": "Ataköy Mahallesi'nde belediyeye ait 120 ada 2 parsel numaralı arsanın 50 m²'lik kısmı, içme suyu için kuyu açılması amacıyla 10 yıllığına İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Ataköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:500158bf6fc0",
+   "ozet": "Ataköy Mahallesi'nde belediyeye ait 120 ada 2 parseldeki arsanın 50 m²'lik kısmının su kuyusu açılması için 10 yıl İZSU'nun kullanımına verilmesi konusunda henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8c3e3dc87455",
+   "ozet": "Ataköy Mahallesi'ndeki 127 ada 3 parsel numaralı arsaya akaryakıt ve servis istasyonu yapılabilmesi için arsa sahibinin istediği plan, İl Tarım ve Orman Müdürlüğü'nün görüşü doğrultusunda onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Ataköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:7b6d783b2a2d",
+   "ozet": "Ataköy Mahallesi'nin içme suyu ihtiyacı için, belediyeye ait 120 ada 2 parsel numaralı arsanın 25 m²'lik kısmı kuyu açılmak üzere İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Ataköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:d1bbee48fbe0",
+   "ozet": "Ataköy Mahallesi'nde 120 ada 2 parseldeki belediye arsasının 25 m²'lik kısmının, içme suyu kuyusu açılması için İZSU'nun kullanımına verilmesi konusunda henüz karar verilmedi; konu komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

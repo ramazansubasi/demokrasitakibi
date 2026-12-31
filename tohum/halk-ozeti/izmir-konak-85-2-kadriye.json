@@ -1,0 +1,113 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:4f601db26397",
+   "ozet": "2. Kadriye Mahallesi'ndeki park alanında 3 m x 5 m büyüklüğünde bir elektrik trafosu için yer ayrılması kabul edildi; trafo yer altına yapılmak zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:72f6b5e62cd8",
+   "ozet": "2. Kadriye Mahallesi'nde 678. Sokak ile 541. Sokak'ın kesişimindeki yeşil alanda 15.00 m²'lik yer, GDZ Elektrik'in önerisiyle trafo alanına ayrıldı; trafo yalnızca yer altına yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:78494c737fc1",
+   "ozet": "2. Kadriye Mahallesi'nde Yeşildere Karayolu için 3152 ada 16 ve 3156 ada 10 parsel numaralı Hazine arsalarının birer kısmı karayolu koruma kuşağına alındı; bu arsaların bir kısmı planda piknik ve dinlenme alanıydı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bcf3fc32b165",
+   "ozet": "2. Kadriye Mahallesi'nde, Konak-Yeşildere Karayolu için 3152 ada 16 parsel ile 3156 ada 10 parseldeki Hazine arsalarının bir kısmı karayolu koruma şeridine ayrıldı; bu arsaların bir bölümü planda piknik ve dinlenme alanıydı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:191b095e0398",
+   "ozet": "Zafertepe ve 2. Kadriye mahallelerinde konut, yol ve yeşil alanların yeri yeniden düzenlendi. 2. Kadriye'de birleştirilen 36455 ve 36456 numaralı yapı adalarında 10 m'lik yola bakan arsalara 4 kat, diğerlerine 3 kat bina yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zafertepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:289ddc8e87e3",
+   "ozet": "Zafertepe Mahallesi'nde 1104, 2706 ve 36453, 2. Kadriye Mahallesi'nde 36454, 36455 ve 36456 numaralı adalarda yapılaşma planı değişti. Yol, park gibi ortak alanlarda kalan yerlerin parayla satın alınması şart koşuldu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zafertepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:82faf948fd7d",
+   "ozet": "Melez Çayı (Buca sınırı) ile 2. Kadriye Mahallesi arasında kalan ve hiçbir mahalleye bağlı olmayan bölgenin 2. Kadriye Mahallesi'ne bağlanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:a079a43c6180",
+   "ozet": "2. Kadriye Mahallesi'nde 541 ve 683 sokakların kesişimindeki park alanıyla ilgili talep onaylanmadı; alan belediyenin elinde olmadığı için planda park olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:dca2ed3f6e04",
+   "ozet": "2. Kadriye Mahallesi'nde 691/2 Sokak köşesindeki bölgesel otopark alanıyla ilgili talep onaylanmadı; yer planda otopark olarak kalıyor. Alan Büyükşehir Belediyesi'nin yetkisinde.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

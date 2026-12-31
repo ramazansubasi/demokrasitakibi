@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:99a2f4b2cc64",
+   "ozet": "Yeşilköy Mahallesi'nde belediyeye ait 636 m²'lik 310 parsel numaralı arsa, üzerindeki dam için Yapı Kayıt Belgesi alan Orhan Algın'a güncel piyasa değeri üzerinden doğrudan satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yeşilköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

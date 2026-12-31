@@ -1,0 +1,38 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kemalpasa:c5a1046adb8b",
+   "ozet": "Kemalpaşa ile Buca arasındaki yaklaşık 9.754 metrelik ilçe sınırı belirlendi. Sınır, Kızılüzüm ve Vişneli mahallelerinin Buca'nın Kaynaklar Merkez ve Kırklar mahalleleriyle komşu olduğu hattan geçiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Kızılüzüm"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Vişneli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:47554414a3cc",
+   "ozet": "Kızılüzüm ve Vişneli mahallelerinin Buca ile komşu olduğu yaklaşık 9.754 metrelik ilçe sınırının belirlenmesi hakkında henüz karar verilmedi; konu İmar, Hukuk, Çevre ve Esnaf komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ef8c135496e2",
+   "ozet": "Kemalpaşa'nın Vişneli Mahallesi'nde 178 ada 6 parseldeki arsa atık su arıtma tesisi alanı olarak belirlendi; buraya bölgenin atık sularını arıtacak paket tip bir tesis yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Vişneli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,32 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:dfb40abdcbe0",
+   "ozet": "Kiraz'ın Arkacılar Mahallesi'nde 324 parseldeki akaryakıt ve LPG istasyonu alanında, karayoluna bakan sundurmaların yola terk sonrası oluşacak yeni arsa sınırından 10 metre geride yapılması kuralı kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kiraz",
+     "mahalle": "Arkacılar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2b9b0acd3076",
+   "ozet": "Kiraz'da Yağlar ve Arkacılar, Ödemiş'te Esselli mahallelerinde Torbalı-Bayındır-Ödemiş-Kiraz Devlet yoluna denk gelen toplam 7.056,39 m²'lik mezarlık arsaları, 66.508,02 TL karşılığında Karayolları Genel Müdürlüğü'ne devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kiraz",
+     "mahalle": "Arkacılar"
+    },
+    {
+     "ilce": "Kiraz",
+     "mahalle": "Yağlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

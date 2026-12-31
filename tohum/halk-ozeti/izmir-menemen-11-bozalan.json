@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:c0e80f7b494d",
+   "ozet": "Menemen'in Bozalan Mahallesi'nde tapuda kaydı olmayan bir alan, bölgenin atık sularını arıtacak paket arıtma tesisine ayrıldı; İzmir Su ve Kanalizasyon İdaresi'nin istediği tesis buraya yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Bozalan"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

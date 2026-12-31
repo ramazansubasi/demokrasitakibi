@@ -1,0 +1,42 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:d0024e1ee9d4",
+   "ozet": "Kiraz'da 2022 belediye ücretleri kabul edildi: nikah dosyası 260,00 TL'den 280,00 TL'ye, hamam 20,00 TL'den 25,00 TL'ye, düğün salonu hafta sonu geceleri 1.100,00 TL'den 1.300,00 TL'ye çıktı. Umumi tuvalet 2,00 TL kaldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:25c58a897098",
+   "ozet": "Kiraz'ın Cumhuriyet, İstiklal ve Kırköy mahallelerinde elektrik trafosu kurulabilmesi için toplam 4 trafo alanı ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kiraz",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Kiraz",
+     "mahalle": "Kırköy"
+    },
+    {
+     "ilce": "Kiraz",
+     "mahalle": "İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b7d5fc053076",
+   "ozet": "Kiraz'ın Kırköy Mahallesi'ndeki Tarımsal Kalkınma Kooperatifi ile istiridye mantarı yetiştiriciliği için iş birliği yapılması kabul edildi. Desteğin tutarı ve ayrıntıları karar ekinde, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kiraz",
+     "mahalle": "Kırköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

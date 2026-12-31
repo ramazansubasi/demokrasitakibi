@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:22a00ef5e57c",
+   "ozet": "Torbalı'nın Atalan Mahallesi'nde bir kısmı mezarlık alanında kalan 349 numaralı arsa, belediyenin 2020-2025 imar programına eklendi; böylece arsanın bir bölümü belediyece parayla satın alınabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Atalan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:30a61650b699",
+   "ozet": "Torbalı'nın Atalan Mahallesi'nde zaten mezarlık olarak kullanılan 14 numaralı arsa ile 349 numaralı arsanın bir kısmı, imar planında resmen mezarlık alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Atalan"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

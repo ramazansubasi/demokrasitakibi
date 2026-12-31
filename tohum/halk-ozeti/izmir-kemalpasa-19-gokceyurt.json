@@ -1,0 +1,46 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kemalpasa:2d6059be683c",
+   "ozet": "Gökçeyurt Mahallesi'nde belediyeye ait 101 ada 4 parseldeki 1513,93 m²'lik tarlanın satılması onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Gökçeyurt"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:95a2dfe1721e",
+   "ozet": "Gökçeyurt Mahallesi'nde belediyeye ait 101 ada 4 parseldeki 1513,93 m²'lik tarlanın gelir getirmesi için satılması konusunda henüz karar verilmedi; teklif İmar, Plan Bütçe, Hukuk, Çevre ve Tarım komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:8b172947ea1a",
+   "ozet": "Tapuda Armutlu, Akalan, Gökçeyurt, Ören, Ulucak ve Yukarıkızılca'da görünen toplam 8 mezarlığın İzmir Büyükşehir Belediyesi'ne devri için henüz karar verilmedi; konu İmar, Hukuk ve Çevre komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:7ec41bc56fda",
+   "ozet": "Gökçeyurt Mahallesi'nde 109 ada 1 parseldeki 193,70 m2'lik belediye arsasında bulunan parka \"Şehit Onbaşı Haluk Güler\" adının verilmesi kabul edildi; karar Kemalpaşa Kaymakamlığı'nın onayına gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Gökçeyurt"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:a2aa94931bfd",
+   "ozet": "Gökçeyurt Mahallesi'nde 109 ada 1 numaralı 193,70 m2'lik belediye arsasındaki parka Şehit Onbaşı Haluk Güler adının verilmesi için henüz karar verilmedi; konu Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

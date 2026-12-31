@@ -1,0 +1,134 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-menderes:4d11f3386d15",
+   "ozet": "Menderes'in Buca, Gaziemir, Karabağlar, Seferihisar, Selçuk ve Torbalı ile anlaşılan ilçe sınırına göre hazırlanan, Ahmetbeyli, Bulgurca, Kısık ve Yeniköy'ün de aralarında olduğu mahallelerin haritadaki koordinatlı sınırları kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Ahmetbeyli"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Ata"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Bulgurca"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Efemçukuru"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gölova"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gümüldür Atatürk"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gümüldür Cumhuriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Hürriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Karakuyu"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Keler"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kuyucak"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kısık"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Oğlananası Atatürk"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Oğlananası Cumhuriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Tekeli Atatürk"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Tekeli Fevzi Çakmak"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Yeniköy"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Çakaltepe"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Çatalca"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Çileme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:4952fb1b2011",
+   "ozet": "Ahmetbeyli, Bulgurca, Görece Cumhuriyet ve Yeniköy'ün de aralarında olduğu mahallelerin sınırlarını haritada koordinatlarla kesinleştiren belgeler için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:b1d27b2bf911",
+   "ozet": "Seferihisar ile ilçe sınırımız, Karabağlar sınırından Ege Denizi'ne kadar yaklaşık 32361 metre olarak belirlendi. Sınır Efemçukuru, Yeniköy, Kuyucak, Keler, Gümüldür Atatürk ve Gümüldür Cumhuriyet mahallelerinden geçiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Efemçukuru"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gümüldür Atatürk"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gümüldür Cumhuriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Keler"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kuyucak"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Yeniköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:d7c13d46f3a9",
+   "ozet": "Kınık'ta Fatih Mahallesi'nde Nimet ve Mehtap sokakları arasındaki parkta ve Poyracık Mahallesi'nde İğdecik Caddesi ile Kocapınar Sokak arasındaki parkta 4.00 x 4.00 metrelik regülatör (basınç ya da gerilim ayar tesisi) yeri ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Poyracık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a40a8fea55c1",
+   "ozet": "Kınık'ta Fatih Mahallesi'ndeki parkta 1 regülatör ve 1 vana yeri, Poyracık'taki parkta 1 regülatör yeri ayrıldı (her biri 3.00 m x 4.00 m). Fatih'te kavşaktaki, Poyracık'ta ağaçlık alandaki regülatör yerleri onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Poyracık"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kemalpasa:2e81df38a114",
+   "ozet": "Sarıçalı Mahallesi'nde belediyeye ait 386,40 m²'lik arsanın (103 ada 13 parsel) tamamı, paket atık su arıtma tesisi yapılması için 25 yıllığına ücretsiz olarak İzmir Su ve Kanalizasyon İdaresi'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sarıçalı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:76d5081d7aca",
+   "ozet": "Sarıçalı Mahallesi'ndeki 386,40 m²'lik belediye arsasının (103 ada 13 parsel) atık su arıtma tesisi yapılması için İZSU'nun kullanımına verilmesine henüz karar verilmedi; konu ve süresi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-menderes:35263fc5988e",
+   "ozet": "Efemçukuru Mahallesi'nde belediyeye ait 171 ada 41 parseldeki 5.592,01 m²'lik arsanın 100,00 m²'lik kısmı, içme ve kullanma suyu için yeni bir su kuyusu açılması amacıyla İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Efemçukuru"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:5d1410226907",
+   "ozet": "Efemçukuru Mahallesi'nde 171 ada 41 parseldeki belediye arsasının 100,00 m²'lik kısmının su kuyusu açması için İZSU'nun kullanımına verilmesi konusunda henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:653699a6316a",
+   "ozet": "Efemçukuru Mahallesi'nde belediyeye ait 127 ada 4 parsel numaralı arsanın 40,34 m²'lik kısmı, kanalizasyon hattı ve bacaları yapılması için İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Efemçukuru"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:acf9cf7beae2",
+   "ozet": "Efemçukuru Mahallesi'ndeki 127 ada 4 parsel numaralı belediye arsasının 40,34 m²'lik kısmının kanalizasyon hattı için İZSU'nun kullanımına verilmesine henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7ae4668b3d66",
+   "ozet": "Efemçukuru Mahallesi'nde 101 ada 207 parsel numaralı arsa atık su arıtma tesisi yeri olarak belirlendi; belediyenin satın alma işlemleri süren güzergâh da arsaya ulaşım yolu olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Efemçukuru"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-foca:1a094b4229e5",
+   "ozet": "Mareşal Fevzi Çakmak Mahallesi'nde 513129 ada 12 parseldeki 437,50 m²'lik arsanın belediyeye ait 22,00 m²'lik payının, başka ortak bulunmaması şartıyla arsanın diğer ortağına satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Mareşal Fevzi Çakmak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-foca:b69d869a9ce3",
+   "ozet": "Mareşal Fevzi Çakmak Mahallesi'nde 513129 ada 17 parseldeki arsanın belediyeye ait 50,05 m²'lik payının, arsanın diğer ortağı Erdoğan Bayılmaz'a satılması kabul edildi; varsa diğer ortağın da onayı alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Mareşal Fevzi Çakmak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-foca:b9809cd478a6",
+   "ozet": "Mareşal Fevzi Çakmak Mahallesi'nde 513129 ada 17 parseldeki arsada belediyeye ait 50,05 m2'lik payın diğer ortağa satılması için henüz karar verilmedi; konu Plan ve Bütçe, İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

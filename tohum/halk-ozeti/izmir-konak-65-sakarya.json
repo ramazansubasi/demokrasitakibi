@@ -1,0 +1,57 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:7a5bc7db88c0",
+   "ozet": "Sakarya Mahallesi'ndeki 821, 822 ve 824 sokaklarda, tarihi dokuya uygun sokak yenileme çalışması yapılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:130ca58c9eda",
+   "ozet": "Melez Rekreasyon Alanı için Konak Gürçeşme'de 576, 577 ve 579, Buca Sakarya'da 38201, 38202, 38206 ve 38207 adalardaki belirli arsa ve yapıların belediyece parayla satın alınması 2020-2025 imar programına eklendi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ed2a421f39c7",
+   "ozet": "Sakarya Mahallesi'nde Konak Belediyesi'ne ait 394 ada 4 parseldeki koruma altındaki yapının, konut alanından çıkarılıp restore edilerek sosyal ve kültürel tesis olarak kullanılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Sakarya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:56097895bc52",
+   "ozet": "Ozan Bağyapan, Cavit Bağyapan, Osman Vedat Gürkaynak, Osman Gürkaynak, Ahmet Gürkaynak, Şefika Gürkaynak ve Gürtaş şirketinin Narlıdere, Konak, Torbalı ve Gaziemir'deki arsaları için daha fazla inşaat hakkı, yerleşime açma ve belediyece satın alma istekleri reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:5c7f924ed4fc",
+   "ozet": "Gaziemir Sakarya Mahallesi'nde 2060 ada 1 parseldeki 1134 m²'lik arsanın belediyeye ait 75 m²'lik payı, plandaki amacına uygun olarak sağlık ve sosyal tesis için kullanılmak üzere Gaziemir Belediyesi'ne bedelsiz devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Sakarya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cf7579954ba3",
+   "ozet": "Konak, Bozyaka, Gaziemir Sakarya Mahallesi ve Buca'daki arsalarda akaryakıt ya da LPG istasyonu taleplerine Mustafa Kocaoğlu'nun itirazıyla ilgili rapor kabul edildi (oy çokluğuyla); istasyonlara izin çıkıp çıkmadığı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

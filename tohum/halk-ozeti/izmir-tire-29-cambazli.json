@@ -1,0 +1,43 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-tire:ee700ab2c879",
+   "ozet": "Halkapınar Mahallesi'ndeki Halkapınar Yayla Sokak ile Cambazlı Mahallesi'ndeki Bozukbahçe Sokak'ta içkili yer açılabilmesi onaylanmadı; Kaymakamlık bu yerleri güvenlik ve asayiş yönünden uygun bulmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Cambazlı"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Halkapınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-tire:8a270981aec7",
+   "ozet": "Cambazlı Mahallesi'nde belediyeye ait 175 ada 4 parsel numaralı arsanın 99,67 m²'lik kısmı, yeni içme suyu kuyusu açılması için İzmir Büyükşehir Belediyesi'nin su idaresi İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Cambazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-tire:5af169c5412a",
+   "ozet": "Cambazlı Mahallesi'nde 170 ada 5 parsel numaralı arsanın batısındaki 50 m²'lik alan, yeni içme suyu kuyusu açılması için İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Cambazlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

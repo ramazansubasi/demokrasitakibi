@@ -1,0 +1,84 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-buca:09f0ae7cde19",
+   "ozet": "Yiğitler Mahallesi'nde 339/1 Sokak'taki 746 ada 387 parsel numaralı arsada zemin katın dükkân ya da iş yeri olarak kullanılabilmesi için sokağın ticaret yapılan yol sayılması isteği reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Yiğitler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:2f66996380c1",
+   "ozet": "Dumlupınar Mahallesi'nde belediye hizmetine ayrılan 700 ada 45 parsele ve Yiğitler Mahallesi'nde açık otoparka ayrılan 501 ada 296 parsele elektrik trafosu yeri ayrılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Yiğitler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6a34f151c955",
+   "ozet": "Yiğitler Mahallesi'nde 20 metrelik taşıt yolunda kalan 723 ada 215 parsel ile belediye hizmet alanı ve yaya yolunda kalan 213 parselin Buca Belediyesi'nce parayla satın alınabilmesi için 2020-2024 imar programına eklenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Yiğitler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:5f1c976306ce",
+   "ozet": "Yiğitler Mahallesi'nde 20 metrelik taşıt yolunda kalan 723 ada 215 parsel ile belediye hizmet alanı ve yaya yolunda kalan 723 ada 213 parsel numaralı arsalar, belediyenin 2020-2024 imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Yiğitler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d6a83bc500ee",
+   "ozet": "Buca'da Adnan Kahveci Caddesi'nin Güven Mahallesi'nde 388 Sokak ile Onat Caddesi arasındaki kısmının adı \"347 Sokak\" oldu. Yiğitler ve Barış mahallelerinde Onat Caddesi'nden 152 Sokak'a kadar olan kısmın adı Adnan Kahveci Caddesi olarak kaldı.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Barış"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Güven"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Yiğitler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0e10b63ef284",
+   "ozet": "Yiğitler Mahallesi'ndeki yeşil alanın 3 x 6 metrelik, 18 m2'lik bölümü elektrik trafosu yeri olarak ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Yiğitler"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

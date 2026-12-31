@@ -1,0 +1,92 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-buca:e33f49ff2728",
+   "ozet": "Göksu ve Çamlıpınar mahallelerinde otopark için ayrılan iki alana 24.00 m2'lik birer elektrik trafosu yapılması onaylanmadı; bu bölgelerde otoparka ihtiyaç olduğu için alanlar otopark olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Göksu"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Çamlıpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3c511d9bcde9",
+   "ozet": "Buca'da Atatürk, Çamlıkule, Çamlıpınar, Kozağaç ve Yıldız mahallelerinden geçen 220 no'lu Sokağın caddeye çevrilmesi onaylanmadı; teknik incelemede cadde niteliği taşımadığı belirtilen yol sokak olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Kozağaç"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Yıldız"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Çamlıkule"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Çamlıpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5fe773fe0b15",
+   "ozet": "Buca Çamlıpınar Mahallesi'nde 10587 ada 1, 2, 3, 4, 5, 6 ve 7 numaralı arsalarda ne yapılabileceğini belirleyen planın değiştirilmesi kabul edildi; yeni kullanımın ne olduğu karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Çamlıpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:eb3eb0cd578f",
+   "ozet": "Buca Çamlıpınar Mahallesi'nde 647 ada 16, 125 ve 134 parsellerdeki ağaçlandırılacak alan ve yolun yerine ilköğretim okulu (yaklaşık 15000 m²), park, otopark, yaya yolu ve taşıt yolu yapılabilecek; çok küçük bir bölüm konut alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Çamlıpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9e3fe2763946",
+   "ozet": "Buca'nın Adatepe Mahallesi'nde pazar alanı kurulmasına yönelik plan onaylanmadı (oy çokluğuyla). Pazarın açık mı kapalı mı olacağı belirtilmemiş, gerekli zemin raporu da hazırlanmamıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Adatepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c9440be95ed5",
+   "ozet": "Buca Çamlıpınar Mahallesi'nde yol ve ağaçlandırma alanı olan 674 ada 16, 125 ve 134 parsellerin okul, park, otopark, yaya yolu ve taşıt yoluna ayrılması onaylanmadı; arsaların plandaki kullanımı aynı kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Çamlıpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

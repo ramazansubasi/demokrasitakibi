@@ -1,0 +1,43 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-selcuk:ed4edd9495bc",
+   "ozet": "Selçuk ile Torbalı arasındaki yaklaşık 26.277 metrelik ilçe sınırı belirlendi. Sınır, Barutçu, İsa Bey ve Belevi mahallelerini Torbalı'nın Ahmetli, Sağlık ve Tulum mahallelerinden ayırıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Barutçu"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "Belevi"
+    },
+    {
+     "ilce": "Selçuk",
+     "mahalle": "İsa Bey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-selcuk:21cb8142097c",
+   "ozet": "Selçuk ile Torbalı arasında Barutçu, İsa Bey ve Belevi mahallelerinden geçen yaklaşık 26.277 metrelik sınırın belirlenmesi için henüz karar verilmedi; konu Hukuk ve İmar komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-selcuk:46568a9caff6",
+   "ozet": "Tarımsal Hizmetler Müdürlüğü'nün yenilenen çalışma kuralları kabul edildi: Birim çiftçiye eğitim ve sulama desteği verecek; özel bahçelerde sepetli aracın yetişebildiği tehlikeli ağaçları ücret karşılığında budayacak ya da kesecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-selcuk:7140ab3095d7",
+   "ozet": "Belediyenin tarım biriminin çalışma kuralları kabul edildi: çiftçiye eğitim, zeytin zararlılarıyla mücadele ve sulama desteği verecek; Deppo Efes Soğuk Hava İşletmesi, sebze meyve hali ve parklara bakacak. Kurallar ilan edilince yürürlüğe girecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  }
+ ]
+}

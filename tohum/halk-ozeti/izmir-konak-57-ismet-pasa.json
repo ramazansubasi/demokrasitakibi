@@ -1,0 +1,42 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:c7ba6048b995",
+   "ozet": "Ege ve İsmet Paşa'da 1. ve 2. sınıf öğrencileriyle ailelerine bilgisayar ve tablet eğitimi verilip tablet dağıtılması için Roman derneğiyle ortak proje başvurusu kabul edildi. Proje onaylanırsa sözleşmeyi Turan Ateş imzalayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Ege"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:6598a584521c",
+   "ozet": "İsmet Paşa Mahallesi'nde 435 ada 199, 200, 201 ile 41889 ada 1, 2, 3, 4 parseller sosyal-kültürel tesis ve yaya yolu, Lale'de 576 ada 118, 119, 120 parseller park ve yaya yolu alanı oldu. Belediye önce şahıs arsalarını satın alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Lale"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:448e771b5abc",
+   "ozet": "Konak İsmetpaşa Mahallesi'nde ilkokul, kreş, park, bölge otoparkı ve açık pazar için ayrılan yerin eğitim, park, otopark ve belediye hizmet alanı (sağlık, pazar, spor) olarak değiştirilmesi onaylanmadı; mevcut plan aynen kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:8d535bf7fbbf",
+   "ozet": "Bergama'nın Sarıcalar Mahallesi'nde 109 ada 169 parsel (eski 2099 parsel) numaralı arsaya güneş enerjisi santrali yapılmasına izin veren imar planları kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Sarıcalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:e8fda30bad5b",
+   "ozet": "Sarıcalar Mahallesi'nde belediyeye ait 2099 parsel numaralı arsaya güneş enerjisi santrali yapılmasına izin veren plan kabul edildi; plan, İzmir Büyükşehir Belediyesi onaylayınca kesinleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Sarıcalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:db78e0470fff",
+   "ozet": "Sarıcalar Mahallesi'ndeki 2099 numaralı arsaya güneş enerjisi santrali kurulmasına ilişkin imar planı önerisi için henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:83339f276f5f",
+   "ozet": "Sarıcalar Mahallesi'nde belediyeye ait 1627 parseldeki palamutlu tarlanın 50.000,00 m²'lik kısmının 10 yıl süreyle kiraya verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Sarıcalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:95c11aa53bb4",
+   "ozet": "Sarıcalar Mahallesi'nde belediyeye ait 1627 numaralı arsanın yaklaşık 20.000,00 m²'lik kısmına 1 MW gücünde güneş enerjisi santrali kurulması için İller Bankası'ndan 5.000.000,00 TL kredi alınacak; işlemler için Belediye Başkanı Mehmet Gönenç yetkili.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Sarıcalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:58cb004c78ad",
+   "ozet": "Sarıcalar Mahallesi'nde 1829 parseldeki 60,37 m²'lik belediyeye ait kahvehane binası, muhtarlık bürosu olarak kullanılmak üzere aylık 20,00 TL bedelle 4 yıllığına Sarıcalar Mahalle Muhtarlığı'na verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Sarıcalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:70d5498fa177",
+   "ozet": "Bergama'da göletlerden tarla sulama suyunun 2014 ücreti dekar başına Yenikent'te 6,00 TL, Göçbeyli ve Aşağıkırıklar'da 40,00 TL, Sarıcalar'da saati 13,00 TL oldu. Ücretin %25'i peşin, %75'i Kasım ayında ödenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Aşağıkırıklar"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Göçbeyli"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Sarıcalar"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yenikent"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

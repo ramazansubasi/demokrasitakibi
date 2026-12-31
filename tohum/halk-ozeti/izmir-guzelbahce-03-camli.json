@@ -1,0 +1,368 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-guzelbahce:93c8acc6b090",
+   "ozet": "Siteler Mahallesi'nde belediyeye ait 14522,23 m²'lik sağlık tesisi arsasının (1358 ada 1 parsel) imar planına \"Kamu veya özel sağlık tesisi yapılabilir\" notu eklendi; buraya devlet de özel sektör de sağlık tesisi yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Siteler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:08ba42738daf",
+   "ozet": "Çamlı Mahallesi'nde nereye ne yapılabileceğini gösteren ayrıntılı imar planı, değişiklik yapılarak kabul edildi. Değişikliklerin ne olduğu karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1ebd2ff66088",
+   "ozet": "Urla'nın Bademler Mahallesi'nde, Çamlı ile Ulamış arasındaki bölgenin 2017'de onaylanan imar planının yeniden düzenlenen kısımlarında değişiklik kabul edildi; hangi arsaların nasıl değiştiği karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Bademler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:b0762d203172",
+   "ozet": "Çamlı Mahallesi'nde nerede ne yapılabileceğini belirleyen ayrıntılı yapılaşma planı kabul edildi. Plan, Çamlı ile Ulamış arasını kapsayan büyükşehir planının 1. etabı; yapı koşulları karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:079c55525218",
+   "ozet": "Çamlı Mahallesi'nde 2599 ada 1 parseldeki arsanın kullanımı yeniden belirlendi: arsa, ticaret ve konut, yeni konut, park ve yeşil alan, belediye hizmeti ve sosyal tesis alanlarına ayrıldı. Arsa sahibinin önerisi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0ca1f24b7626",
+   "ozet": "Güzelbahçe'nin Çamlı Mahallesi'nde, Taç Sokak'tan başlayıp güneydoğuya uzanan ve yine Taç Sokak'ta biten isimsiz sokağa \"Uyar\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:df047efba826",
+   "ozet": "Çamlı Mahallesi'nde 2625 ada 23 numaralı belediye arsasının 39,24 m²'lik kısmı, doğalgaz vanalarının bulunacağı alan olarak 25 yıllığına ücretsiz İzmirgaz'ın kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:17fa50c0d7dc",
+   "ozet": "Çamlı Mahallesi'nde tarım alanı olan 2596 ada 3 parsel numaralı arsanın kentsel gelişme alanına çevrilerek yerleşime açılması onaylanmadı; arsa tarım alanı olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:35960e8ca4c1",
+   "ozet": "Çamlı Mahallesi'nde sağlık evinin bulunduğu 1324,98 m²'lik belediye arsası (2625 ada 25 parsel) Sağlık Bakanlığı'nın kullanımına verildi; Bakanlığın istediği 924,62 m²'lik 26 parselin verilmesi ise onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:f416033d11be",
+   "ozet": "Çamlı Mahallesi'nde Çamlıca Caddesi'ndeki yeşil alanda İzmirgaz'a 32 m²'lik doğal gaz vana alanı ayrılması onaylanmadı (oy çokluğuyla). Vana yeri, mahalle için hazırlanan yeni imar planında ayrılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:feef885fd440",
+   "ozet": "Çamlı Mahallesi'nde 2599 ada 1 parsel numaralı 57.748 m²'lik arsada yapılaşma hakkının artırılması onaylanmadı. Teklif kabul edilseydi 5774,8 m² yerine 24.000 m² konut yapılabilecekti; ilkokul, kültürel tesis ve yeşil alan da ayrılacaktı.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1e8c1ae03292",
+   "ozet": "Çamlı Mahallesi'nde 2573 ada 2 parsel numaralı arsaya LPG de satabilecek akaryakıt ve servis istasyonu yapılması onaylanmadı; istenen yol kapatılırsa arsanın arkasındaki sitelere başka yoldan ulaşılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3154ef5667ab",
+   "ozet": "Çamlı Mahallesi'nde 2599 ada 1 parseldeki arsaya ticaret ve konut alanı, genel otopark ve yeni yol getirecek plan değişikliği, yapılaşmayı ve nüfusu artıracağı için onaylanmadı; arsanın mevcut planı geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:367c7d872c53",
+   "ozet": "Güzelbahçe ile Urla arasındaki ilçe sınırı, denizden Seferihisar sınırına kadar yaklaşık 21.099 metre olarak belirlendi. Sınır Siteler, Yelki ve Çamlı mahallelerinin Urla'ya komşu kenarından geçiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Siteler"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yelki"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5b146bc55e3e",
+   "ozet": "Çamlı Mahallesi'nde 2573 ada 2 parsele akaryakıt ve servis istasyonu (LPG de olabilecek) yapılması bu aşamada onaylanmadı; Karayolları giriş-çıkışlar konusunda yeniden, ayrıntılı görüş verirse teklif tekrar değerlendirilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:52075c89f9e4",
+   "ozet": "Çamlı Mahallesi'nde 2 ada 1 parseldeki arsada ne yapılabileceğini değiştirecek plan önerisi onaylanmadı; başvuranlar dosyalarını geri istediği için öneri hakkında kabul ya da ret kararı verilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:2d16456456c5",
+   "ozet": "Çamlı Mahallesi'nde belediyeye ait, 403,17 ile 438,82 m² arasında değişen 2651 ada 3, 4, 5, 6 ve 7 parsel numaralı arsaların ihaleyle satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:290f346b4fc7",
+   "ozet": "Çamlı Mahallesi'nde belediyeye ait 434,94 m²'lik arsanın (2651 ada 3 parsel) ihaleyle 10 yıllığına kiraya verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:11dc3a1f4d2e",
+   "ozet": "Belediye, Çamlı Mahallesi'nde faaliyet gösteren Çamlıköyü Tarımsal Kalkınma Kooperatifi'ne üye olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:41ae7aab9c96",
+   "ozet": "Çamlı Mahallesi'nde 82 ve 810 numaralı arsalar ve yakın çevresinde 5 katlı konut ve ticaret binaları, park ve yaya yolu yapılabilmesi kabul edildi. Yapılaşmada zemin raporuna uyma şartı eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:6827319bee4d",
+   "ozet": "Çamlı Mahallesi'nde 82 ve 810 numaralı arsalar için yeni imar planı kabul edildi: bir kısmına 5 katlı, en fazla % 80'i konut olabilen dükkân ve konut binaları yapılabilecek, kalan kısımlar yol ve yeşil alan olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5218010ba57a",
+   "ozet": "Çamlı Mahallesi'nde 603, 604, 605 ve 792 parsellerin sahibi Hedef Ziraat A.Ş.'nin 15 metrelik yolun kaldırılması ve tarım alanı kurallarının değişmesi istekleri onaylanmadı; yalnızca plandaki madde numarası hataları düzeltilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fa808ff9fd06",
+   "ozet": "Çamlı Mahallesi'ndeki arsalarının, Bademler Mahallesi için hazırlanan imar planının dışında bırakılmasını isteyen arsa sahiplerinin itirazı kabul edilmedi; arsalar plan sınırı içinde kalıyor. İtiraz edenler: Fatma Turan, Huri Özgen, Tevfik Çamkök, Hüseyin Çamkök, Ayşe Özkan, Zerrin Akkaş, Penbe Urancı, Vesile Alkan, Gülşah Çağlar, Mehmet Çalık, Yalçın Su, Müesser Öztezcan, Nazire Su, Hatice Su, Abdullah Nedim Turan, Mehmet Ruhi Turan, Ayşe Özmalatyalılar, Hacer Turan, Mustafa Turan, Mehmet Ali Turan, Huriye Demircigüzel, Fadime Karlı, Hakan Karaağaç, Gülsüm Alkan, Mehmet Ali Aydın, Turgut Ergüçlü, Süleyman Altıntaş, Gürhan Su, Nebahat Acar, Hürcan Çetin, Mustafa Alkan, Mehmet Ali Eskici, Halil Altıntaş, İbrahim Aydın, Şenay Aydın, Bekir Alkan, Hasan Erdemir, Hatice İlhan Turan, Ali Gün, Abdullah Gün, Ahmet Erdem Gün, Ceyhun Altıntaş, Mürrüvet Günsili, Türkan Zeybekoğulu, Ayşe Yetim, Mehmet Cihan Altıntaş, Ahmet Altıntaş, Selahattin Yalçınöz, Abdullah Su, Ali Erol, Serpil Erol, Bekir Su, Burçin Su, Rabia Su, Burcu Su, Hüseyin Su ve Hasan Altınhan.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Bademler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e1cdf5c7ab38",
+   "ozet": "Çamlı Mahallesi 113 parseldeki soğuk hava depolarının aylık oda kirası 60 tonluk için 2.000,00 TL, 30 tonluk için 1.000,00 TL, 10 tonluk için 350,00 TL artı elektrik oldu; Güzelbahçe'deki köy kalkınma kooperatifleri yalnızca elektrik ödeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:36ce000eebfe",
+   "ozet": "Çamlı Mahallesi 113 parseldeki soğuk hava depolarının aylık ücreti 60 tonluk oda için 2.000,00 TL, 30 tonluk için 1.000,00 TL, 10 tonluk için 350,00 TL oldu; elektrik ayrıca ödenecek. İlçedeki köy kalkınma kooperatifleri yalnızca elektrik ödeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f2009a36d24e",
+   "ozet": "Güzelbahçe'nin Çamlı Mahallesi'ndeki Atatürk Meydanı'nın adı \"Mustafa Kemal Atatürk\" oldu; Mustafa Kemal Paşa ve Yelki mahallelerindeki Atatürk Caddesi'nin adı aynı kaldı.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Mustafa Kemal Paşa"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yelki"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:ca69f55f8d69",
+   "ozet": "Çamlı Mahallesi'nde belediyeye ait 3230 m²'lik 1179 numaralı tarla, 3 yıldan fazla, 10 yıla kadar kiraya verilebilecek. Kiracı buraya çiftçinin barınması için yapı yaparsa yapı belediyenin olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:898c3c9090c5",
+   "ozet": "Güzelbahçe'nin Çamlı Mahallesi'ndeki 792, 603, 604 ve 605 numaralı arsalar, mahkeme kararı doğrultusunda şehir planında \"Tarım Alanı\" olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c0c07bd3c674",
+   "ozet": "Mustafa Kemal Paşa, Yelki ve Çamlı mahallelerini kapsayan yeni imar planı kabul edildi: Güzelbahçe–Seferihisar yolu 40 metre olacak, çevresi iş merkezi alanı oldu; Yelki'de 2677 parsel özel sosyal tesise ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Mustafa Kemal Paşa"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yelki"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1968377d8359",
+   "ozet": "Çamlı Mahallesi'ndeki 790 numaralı arsa için sahibi Hedef Ziraat Ticaret ve Sanayi A.Ş. adına Özdemir Bahar'ın İzmir'in genel imar planına yaptığı itiraz reddedildi; sınırda tereddüt olursa resmî orman sınırları esas alınacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

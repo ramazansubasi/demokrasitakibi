@@ -1,0 +1,89 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-torbali:ca86376628a0",
+   "ozet": "Subaşı Mahallesi'nde 212 ada 8 numaralı arsanın doğusundaki park alanının 5 metre x 11 metrelik kısmı elektrik trafosuna ayrıldı. Dağkızılca, Karaot ve Karakızlar'ın Kemalpaşa ile yaklaşık 18.491 metrelik ilçe sınırı da kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Dağkızılca"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakızlar"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karaot"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Subaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:1f679fd22404",
+   "ozet": "Dağkızılca, Karaot ve Karakızlar mahallelerinden geçen, Kemalpaşa ile aramızdaki yaklaşık 18.491 metrelik ilçe sınırının harita üzerinde belirlenmesi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:3173e756cac1",
+   "ozet": "Pamukyazı, 19 Mayıs, Arslanlar, Atalan, Bozköy, Bülbüldere, Dağkızılca, Dirmil, Karakızlar ve Karaot'un da olduğu mahallelerde muhtarlıklara 3 yıllığına bedelsiz verilen belediye dükkanlarının kullanım hakkı, Sayıştay denetimi üzerine kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Dağkızılca"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karaot"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cc191b392c17",
+   "ozet": "Torbalı'nın Karaot Mahallesi'nde yeni açılacak meydana \"Şehit Harun Şenözüar\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karaot"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:85af25562e72",
+   "ozet": "Karaot Mahallesi'ndeki yeni meydana, muhtar Hüseyin Önder'in başvurusuyla şehit Jandarma Uzman Çavuş Harun Şenözüar'ın adının verilmesi İzmir Büyükşehir Belediyesi'ne tavsiye edildi; ismi verme yetkisi Büyükşehir'de.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karaot"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:67c6c8c9fcd4",
+   "ozet": "Karaot Mahallesi'nde Dildare Akal'a ait 83,61 m²'lik arsanın (112 ada 19 parsel) belediyece satın alınması için henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:9702a23472dc",
+   "ozet": "Karaot Mahallesi'nde Mecit Özata, Emel Aytekin ve Remziye Özdinç'e ait 112 ada 18 numaralı 89,54 m²'lik arsanın belediyece satın alınması için henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karaot"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,57 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:b91b385f4db7",
+   "ozet": "Bozyerler Mahallesi'ndeki 191 ada 5 parsel numaralı 424,96 m²'lik arsanın tapusu Mehmet Çakmak'a verilecek. Çakmak arsayı 2010'da köy yönetiminden 6.375,00 TL'ye almış, parasını ödemiş ancak tapusu devredilmemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Bozyerler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:cb23026edba0",
+   "ozet": "Belediyenin Bozyerler'de 306,41 ve 346,67 m²'lik, Kurfallı'da 825 m²'lik, Turabey 2. Göçmen Sokak'ta 193 m²'lik arsaları (oy çokluğuyla) ve Göçbeyli'de 3286 parseldeki evin 33 m²'lik belediye payı, değerleri belirlendikten sonra satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Bozyerler"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Göçbeyli"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kurfallı"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Turabey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:1938b79762f0",
+   "ozet": "Belediyeye ait Bozyerler'de 188 ada 5 ve 184 ada 1, Kurfallı'da 124 ada 8, Göçbeyli'de 3286 ve Turabey'de 991 ada 15 parsel numaralı arsaların satışına henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:1d32238496df",
+   "ozet": "Bozyerler Mahallesi'nde belediyeye ait, büyüklükleri 233,71 m² ile 555,11 m² arasında değişen arsalar satılacak: 184 ada 2, 3, 4; 186 ada 3, 4, 6, 8, 9; 187 ada 3; 190 ada 1, 2, 7 ve 191 ada 2 parsel.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Bozyerler"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-dikili:7cb355f3f3ab",
+   "ozet": "Uzunburun Mahallesi'nde köy dokusunu korumak için yeni yapılacak yapılara standart getirilmesiyle ilgili komisyon kararı aynen kabul edildi; standartların ne olduğu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Uzunburun"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:d0c682ab5756",
+   "ozet": "Uzunburun Mahallesi'nde köy dokusunu korumak için yeni yapılacak yapılara standart getirilmesi hakkında henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:a9f693a90c16",
+   "ozet": "Uzunburun Mahallesi'ndeki belediyeye ait arsaların satışıyla ilgili komisyon kararları aynen kabul edildi (oy çokluğuyla). Komisyonların ne önerdiği, hangi arsaların satışının görüşüldüğü ve fiyatları metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Uzunburun"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:ba610520e847",
+   "ozet": "Uzunburun Mahallesi'ndeki belediyeye ait arsaların satışı için henüz karar verilmedi; konu imar, bütçe ve hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:c5d25f1e2275",
+   "ozet": "Uzunburun Mahallesi'ndeki arsanın satışı, temmuz ayında alınan karardaki şekliyle yeniden oylandı ve kabul edildi (oy çokluğuyla). Arsanın numarası, büyüklüğü ve fiyatı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Uzunburun"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:cc9f01ca781e",
+   "ozet": "Mehmet Ali Akşengür ve Ali İmren, Uzunburun Mahallesi'ndeki arsaların köylüye satılmasını, bu olmuyorsa satış kararının iptalini istedi. Henüz karar verilmedi; önce belediyenin ilgili birimlerinden ve hukukçularından görüş alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Uzunburun"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

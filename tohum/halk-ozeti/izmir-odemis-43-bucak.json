@@ -1,0 +1,34 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:4e682fe2871d",
+   "ozet": "Bucak Mahallesi'nde 672 parseldeki 355,00 m²'lik köy odası ve avlusunun Akif Sudur'a ait 155/355 hissesinin belediyece satın alınması, 2016 yılı programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bucak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f49b3dc9b76a",
+   "ozet": "Bucak Mahallesi'nde muhtarlık ofisinin bulunduğu 355 m²'lik arsada (672 parsel) belediyenin 40/71 payının Akif Sudur'a satılması onaylanmadı; belediye, Akif Sudur'un 155/355 payını satın alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bucak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b268ed409be2",
+   "ozet": "Bucak Mahallesi'nde 672 parseldeki 355 m²'lik köy odası ve avlusu için henüz karar verilmedi, konu komisyona gönderildi. Akif Sudur belediyenin 40/71 payını almak istiyor; belediyenin onun payını satın alması da görüşülecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,1262 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-urla:e14c71782dc2",
+   "ozet": "Zeytinalanı Mahallesi'nin kıyı kesimi ve kıyı arkasındaki imar planı değişikliği kabul edildi: Kocadere ve Sungurlu derelerinin yan kolları ile servis yolları plana işlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:4d1f4570d925",
+   "ozet": "Zeytinalanı Mahallesi'nde Kocadere ve Sungurlu derelerinin yan kolları ve servis yollarıyla birlikte imar planına işlenmesi için henüz karar verilmedi; öneri incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:106f1f13996a",
+   "ozet": "Zeytinalanı Mahallesi'nde ticari yeşil alandaki 1.179,62 m²'lik arsanın (3092 ada 7 parsel) 10 yıllık kullanım ve gelir hakkı, URİT Urla İnşaat Turizm şirketine sermaye olarak verildi; bedelini mahkeme belirleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:b881b4ff6278",
+   "ozet": "Zeytinalanı Mahallesi'nde 3092 ada 7 parseldeki 1.179,62 m²'lik ticari yeşil alanın kullanım hakkının 10 yıllığına URİT Urla İnşaat Turizm şirketine sermaye olarak verilmesi için henüz karar verilmedi; konu Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9acdd2803100",
+   "ozet": "Urla'nın Kalabak Mahallesi'nde, 4607 ada 1 parseldeki kültürel tesis alanının bir kısmı özel sosyal tesis alanına çevrildi. Teklifte Zeytinalanı yazan mahalle adı Kalabak olarak düzeltildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:eaf3a3a27dac",
+   "ozet": "Zeytinalanı Mahallesi'nde 3092 ada 7 parseldeki 1.179,62 m²'lik arsanın kullanım hakkının 10 yıllığına URİT Urla İnşaat Turizm şirketine sermaye olarak verilmesi iptal edildi; burada sahil düzenlemesi yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:86587efb25d5",
+   "ozet": "Zeytinalanı Mahallesi'nde 3107 ada 1 ve 2 numaralı arsaların yeni konut alanı yapılması onaylanmadı (oy çokluğuyla). Gerekçelerden biri, toprak koruma projesinin onaylatılmamış olması.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:b599a997de9d",
+   "ozet": "Zeytinalanı Mahallesi'nde ticari yeşil alandaki 1.179,62 m²'lik arsanın (3092 ada 7 parsel) 10 yıllık kullanım hakkı, URİT Urla İnşaat Turizm şirketine sermaye olarak verildi. Bu konudaki önceki meclis kararı iptal edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:6a0a5db7cb72",
+   "ozet": "Zeytinalanı Mahallesi'nde 3092 ada 7 parseldeki 1.179,62 m²'lik arsanın kullanım hakkının 10 yıllığına sermaye olarak URİT Urla İnşaat Turizm şirketine verilmesi için henüz karar verilmedi; konu Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:4baf038f3fd7",
+   "ozet": "Zeytinalanı Mahallesi'nde belediyeye ait 3092 ada 1 parseldeki arsanın 10 yıllık kullanım ve gelir hakkı, URİT Urla İnşaat Turizm şirketine sermaye olarak verildi. Hakkın bedelini mahkeme belirleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:ac1761185234",
+   "ozet": "Zeytinalanı Mahallesi'nde belediyeye ait 3092 ada 1 parseldeki arsanın kullanım hakkının 10 yıllığına sermaye olarak URİT Urla İnşaat şirketine verilmesi için henüz karar verilmedi; konu Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:31618109bc96",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde 3100 ada 5 parseldeki arsanın imar sınırlarının yeniden çizilmesi ve park alanının içinde bir elektrik trafosu yeri ayrılması onaylanmadı; mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:33bd232603c7",
+   "ozet": "Zeytinalanı Mahallesi'nde belediyeye ait 8,85 m²'lik arsanın (3111 ada 5 parsel) satılması kabul edildi. Arsayı, birleştirilmesi gereken 3111 ada 3 parselin sahibi satın almak istiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:5417c859810f",
+   "ozet": "Zeytinalanı Mahallesi'ndeki belediyeye ait 3111 ada 5 parsel numaralı arsanın satışı için henüz karar verilmedi; konu incelenmek üzere Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:0d085faf5150",
+   "ozet": "Zeytinalanı Mahallesi'nde 3100 ada 5 parsel numaralı arsadaki otopark ve park alanının, arsanın içinde kalmak şartıyla batıya kaydırılması ve park alanına trafo eklenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:c6235342b31c",
+   "ozet": "Zeytinalanı Mahallesi'nde 3100 ada 5 parseldeki otopark ve park alanının batıya kaydırılması ve parka trafo eklenmesi için henüz karar verilmedi; teklif incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:468306ab046f",
+   "ozet": "Zeytinalanı Mahallesi'nde belediyeye ait, tapuda \"Çeşme\" olarak geçen 3111 ada 5 parselin kaydı \"Arsa\" olarak değiştirilecek. Tek başına inşaata elverişli olmayan bu yerin, yanındaki 3 parselle birleştirilmesi gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c21303e54be5",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde 2 katlı konut yapılabilen 4726 ada 1 parsel numaralı arsa, park alanı ve yaya yoluna çevrildi; burada artık konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:0a32d6ab1f23",
+   "ozet": "Zeytinalanı Mahallesi'nde 3862 parselin doğusundaki kamuya bırakılmış alanın konut alanından çıkarılıp yeşil alan yapılmasına yönelik itiraz kabul edilmedi; alan yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:30a97efc26d4",
+   "ozet": "Zeytinalanı Mahallesi'nde 2869 ve 2870 parsellerin güneyindeki kamuya bırakılmış alanlar ile otopark alanı için hazırlanan plan değiştirilerek kabul edildi; kamuya bırakılmış alanlar yeşil alan olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:da4102456e68",
+   "ozet": "Zeytinalanı Mahallesi'nde 3862 parselin doğusundaki yaklaşık 160 m²'lik kamuya ait alan, 2 katlı konut alanı olmaktan çıkarılıp yeşil alana çevrildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:35ae2deb79d3",
+   "ozet": "Zeytinalanı Mahallesi'nde 3862 numaralı arsanın plan değişikliği kabul edildi; plan, arsanın doğusunda daha önce yol, otopark ve yeşil alan olarak bırakılan 160,42 metrekarelik yere göre düzenlendi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:bc2ae52742db",
+   "ozet": "Zeytinalanı Mahallesi'ndeki 3862 parsel numaralı arsada ne yapılabileceğini değiştirecek teklif için henüz karar verilmedi; teklif incelenmek üzere İmar, Kent ve Çevre ile Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e5dc04a9d691",
+   "ozet": "Zeytinalanı Mahallesi'nde Mustafa Kemal Bulvarı, İsmet İnönü Bulvarı ve ESHOT otobüslerinin son durak alanı için hazırlanan düzenleme projesinin imar planına işlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:e8c437843667",
+   "ozet": "Zeytinalanı Mahallesi'nde 2869 ve 2870 parsellerin güneyindeki 2 katlı konut alanlarının yeşil alan yapılması onaylanmadı; 2869 parselin güneyindeki parsel numarası olmayan boşluk, otoparkla birlikte yeniden planlanıp imarlı arsa yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:07c4ad594b0b",
+   "ozet": "Zeytinalanı Mahallesi'ndeki 67 ada 1 parsel numaralı arsaya ilkokul ve ortaokul da yapılabilmesi, arsa yeterince büyük olmadığı için onaylanmadı; buraya yalnızca özel anaokulu yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:e628c0c656bd",
+   "ozet": "Zeytinalanı Mahallesi'nde, planda anaokulu alanı olarak görünen 67 ada 1 parsel numaralı arsada ne yapılabileceğine ilişkin değişiklik kabul edildi; arsanın yeni kullanımı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:c052c0c5490f",
+   "ozet": "Zeytinalanı Mahallesi'ndeki 67 ada 1 parsel numaralı arsanın anaokulu alanından anaokulu, ilkokul ve ortaokul yapılabilecek özel eğitim alanına çevrilmesi için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:62bddd8a29b0",
+   "ozet": "Zeytinalanı Mahallesi'nde 1971 ada 3 ve 4, 308 ve 5254 parselleri kapsayan plan değişikliğinin önceki kararındaki yazım hatası düzeltildi: kamuya bırakılan alanın yeri \"5286 parselin doğusu\" değil, \"5186 parselin doğusu\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f0b1efe14249",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde, 1840 ada 2 parselin güneybatısındaki otopark alanının 28 m²'lik bölümü elektrik trafosu yeri olarak ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7302e61f8a48",
+   "ozet": "Urla'nın Zeytinalanı Mahallesi'nden geçen Sivrice Deresi'nin güzergâhı, bölgede nereye ne yapılabileceğini gösteren imar planına işlenecek; plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:84fa29ebf9c5",
+   "ozet": "Zeytinalanı Mahallesi'nde 1971 ada 3 ve 4 parsel ile belediyeye ait 5254 ve 5186 parsellerde yapılaşma planının değiştirilmesi onaylanmadı; 5186 parselin yanında zaten park ve otopark bulunduğu için park alanlarının yeniden ele alınması istendi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:cfefcf048417",
+   "ozet": "Zeytinalanı Mahallesi Kültür Merkezi çevresinde mevcut trafo yetersiz kaldığı için, 1840 ada 2 parselin güneyindeki otopark alanında 4m.x7m. boyutunda trafo yeri ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:c14384f3ebe0",
+   "ozet": "Zeytinalanı Mahallesi'nde 1840 ada 2 parselin güneyindeki otopark alanında elektrik trafosu için yer ayrılması teklifine henüz karar verilmedi; teklif incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:cdf7d2c896e6",
+   "ozet": "Zeytinalanı Mahallesi'ndeki 1971 ada 3 ve 4 parsel ile 5186 ve 5254 parsellerde ne yapılabileceğini değiştirecek teklif için henüz karar verilmedi; teklif incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ff5a9cf3a00c",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde anaokuluna ayrılmış 67 ada 1 parseldeki arsa, özel eğitim alanına çevrildi; burada özel anaokulu, ilkokul ve ortaokul yapılabilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:301552e0ac52",
+   "ozet": "Zeytinalanı Mahallesi'nde 4169 Sokak'taki parka isim verilmesi konusunda henüz karar verilmedi; konu incelenmek üzere Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0d9996dfde9b",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde 2109 parselin doğusundaki parkın batısında bulunan 28 m²'lik elektrik trafosu yerinin, parkın doğusuna kaydırılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:a06cb450bcda",
+   "ozet": "Zeytinalanı Mahallesi'nde 1971 ada 3 ve 4 parsel ile belediyeye ait 1836 ada 1 parsel ve 1837 ada 1 parselde plan değişikliği kabul edildi. Şart: kaldırılan yeşil alan kadar yeni yeşil alan ayrılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:80aa5a8a1ce1",
+   "ozet": "Zeytinalanı'nda 1971 ada 3 ve 4, 1836 ada 1 ve 1837 ada 1 parsel numaralı arsalarda ne yapılabileceğini değiştirecek teklif için henüz karar verilmedi; teklif incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:4232e23bac24",
+   "ozet": "Kezban Hocek ve Mücella Babur'un vekili Uğur Bayrak'ın başvurusu üzerine, Zeytinalanı'nda 1971 ada 3 ve 4 parsellerin yanlışlıkla yeşil alan yapılan kısmı için plan değişikliği hazırlanacak; şart, aynı bölgede kaldırılan kadar yeni yeşil alan ayrılması.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:85c240ba93b7",
+   "ozet": "Zeytinalanı Mahallesi'nde 3072 parselin bitişiğindeki belediyeye ait 3073 parsel numaralı arsanın satın alınma talebi kabul edildi; arsaya tek başına bina yapılamıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:afb403cda8dd",
+   "ozet": "Zeytinalanı Mahallesi'nde belediyeye ait 3073 parsel numaralı arsanın satışı için henüz karar verilmedi; konu incelenmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:f5f0547f9e1d",
+   "ozet": "Zeytinalanı Mahallesi'nin kıyı kesimindeki 1971 ada 3 ve 4 numaralı arsalarla ilgili yenilenen yapılaşma planı için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:36094e7161cc",
+   "ozet": "Zeytinalanı Mahallesi'nde 1971 ada 3 ve 4 parseller ile belediyeye ait 1836 ada 1 ve 1837 ada 1 parselin imar planının değişmesi onaylanmadı; önce İzmir Büyükşehir Belediyesi'nin üst ölçekli plan yenilemesini onaylaması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:4cc7c4d17ca2",
+   "ozet": "Zeytinalanı Mahallesi'nde 2109 parselin doğusundaki park alanının 28 m2'lik kısmı (7.00 m x 4.00 m) elektrik trafosu yeri olarak ayrıldı; teklif GDZ Elektrik Dağıtım'dan geldi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:aa5a676d9ec6",
+   "ozet": "Zeytinalanı Mahallesi'nde belediyeye ait 1840 ada 2 parseldeki 1000 m2'lik arsa, Hacı Bektaş Veli Anadolu Kültür Vakfı'nın kullanımına verildi. Vakıf 30 yıl istemişti; kararda süre yazmıyor, şartları başkanın imzalayacağı protokol belirleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:0d6622e56569",
+   "ozet": "Zeytinalanı Mahallesi'nde 2109 numaralı parselin doğusundaki park alanında elektrik trafosu için yer ayrılması teklifine henüz karar verilmedi; teklif incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:858eab233d1b",
+   "ozet": "Zeytinalanı Mahallesi'nde 1971 ada 3 ve 4 parseller ile belediyeye ait 1836 ada 1 parsel ve 1837 ada 1 parselde ne yapılabileceğini değiştirecek teklif için henüz karar verilmedi; teklif incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:ac70e1c9bb9b",
+   "ozet": "Hacı Bektaş Veli Anadolu Kültür Vakfı, Zeytinalanı Mahallesi'ndeki 1840 ada 2 parsel numaralı belediye arsasını kullanma hakkı istedi. Henüz karar verilmedi; talep incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:33bf22e04356",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde 321 numaralı parselin doğusundaki park alanında 7 m x 3.80 m'lik yer elektrik trafosu için ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:dec2cc89f61b",
+   "ozet": "Zeytinalanı Mahallesi'nde planda pazar yeri olarak ayrılan 5164 parsel numaralı arsa için belediye yönetiminin daha önce aldığı kararın uygulanması kabul edildi; o kararda ne yapılacağı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:6bda617ea8b6",
+   "ozet": "Zeytinalanı Mahallesi'nde 321 parselin doğusundaki kamuya bırakılmış alanda, GDZ Elektrik Dağıtım'ın başvurusuyla 7.00 x 3.80 metre boyutunda, toplam 26.60 m²'lik yer elektrik trafosu için ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:ec2aa4eaa8a2",
+   "ozet": "Zeytinalanı Mahallesi'nde 36 ada 5 parselin batısındaki parkın 24.00 m²'lik kısmı trafo yeri olarak belediye adına kaydedilecek; bu yerin kullanım hakkı toplam 1 TL sembolik bedelle 99 yıllığına elektrik kurumu TEDAŞ'a verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:028c5d3ef360",
+   "ozet": "Zeytinalanı Mahallesi'nde 321 parselin doğusundaki kamuya bırakılmış alanda ne yapılabileceğinin değişmesi için henüz karar verilmedi; teklif incelenmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:a5b8c5d9d5c2",
+   "ozet": "Zeytinalanı'nda 36 ada 5 parsel ile 5089 parseldeki alanların trafo yeri olarak belediye adına tapuya yazılması ve kullanım hakkı kurulması için henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:291838bb9a4b",
+   "ozet": "Zeytinalanı Mahallesi'nde 321 parselin doğusundaki parkta 10 m x 15 m'lik elektrik trafosu yeri ayrılması, trafik güvenliğini olumsuz etkileyeceği gerekçesiyle onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:607ffd36f138",
+   "ozet": "Zeytinalanı Mahallesi'nde 4154 ve 4179 sokakların kesiştiği noktadaki parka, Vasfiye Bükülmez'in dedesi Mustafa Bükülmez'in adının verilmesi isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:f019b3977f07",
+   "ozet": "Zeytinalanı Mahallesi'nde 4154 ve 4179 numaralı sokakların kesiştiği noktadaki parka isim verilmesi için henüz karar verilmedi; konu incelenmek üzere Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:b0241f5ba1e6",
+   "ozet": "Zeytinalanı Mahallesi'nde 321 parselin doğusundaki park alanında elektrik trafosu için yer ayrılması teklifi hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:4d3eaf5002c1",
+   "ozet": "Zeytinalanı Mahallesi'ndeki 360 parsel numaralı arsanın imar planına yapılan itiraz kabul edilmedi; arsada ne yapılabileceğini belirleyen plan olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:61654fe3b7af",
+   "ozet": "Zeytinalanı Mahallesi'ndeki 360 parsel numaralı arsada ne yapılabileceğini belirleyen plana itiraz edildi; itiraz hakkında henüz karar verilmedi, incelenmesi için İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:573da60dc96d",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde 5089 parselin doğusundaki kamuya bırakılmış alanda, elektrik trafosu için 8.00 m x 3.00 m ölçüsünde 24 m²'lik yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:0aa715a40f73",
+   "ozet": "Zeytinalanı Mahallesi'nde 2215 ada 8 parsel numaralı arsadaki 102,09 m²'lik belediye hissesi satılacak; hisseyi satın almak için Nurcan Huz başvurmuştu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:d6d5343f7ff5",
+   "ozet": "Zeytinalanı Mahallesi'nde 2215 ada 8 parsel numaralı arsadaki 102,09 m2'lik belediye hissesinin güncellenen değer raporu hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:96c373ed0b91",
+   "ozet": "Zeytinalanı Mahallesi'nde 2215 ada 8 parseldeki 102,09 m²'lik belediye hissesinin, arsanın ortaklarından Nurcan Huz'a satışına henüz karar verilmedi; talep, bedel güncel piyasa fiyatlarına göre yenilendikten sonra değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:914715003800",
+   "ozet": "Zeytinalanı Mahallesi'nde 2215 ada 8 parseldeki hisseli arsada, talep üzerine yapılacak hisse satışı için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:e777ed04f42b",
+   "ozet": "Zeytinalanı Mahallesi'nde 5089 numaralı arsanın doğusundaki park alanının 24.00 m²'lik bölümü, GDZ Elektrik'in başvurusuyla trafo yeri olarak ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:89c6dda254fe",
+   "ozet": "Zeytinalanı Mahallesi'nde 5089 parselin doğusunda elektrik trafosu için yer ayrılması teklifi hakkında henüz karar verilmedi; teklif incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:ac5f74f52e24",
+   "ozet": "Zeytinalanı Mahallesi'ndeki kadastro çalışmalarında ekiplerle birlikte görev yapacak bilirkişi değişti: görevi kabul etmeyen Cemil Adıyaman'ın yerine başka bir kişi seçildi; yeni bilirkişinin adı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:73bf1cff2aae",
+   "ozet": "Zeytinalanı Mahallesi'ndeki 5350 parselin imar planı önerisi onaylanmadı; plan tek arsa için değil tüm yapı adası için hazırlanıp yeterli park, okul gibi ortak alan ayrılınca, kurum görüşleri ve zemin raporları tamamlanınca yeniden görüşülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:9782de189f88",
+   "ozet": "Zeytinalanı Mahallesi'ndeki 5350 numaralı parselde ne yapılabileceğini belirleyecek imar planı teklifi için henüz karar verilmedi; teklif incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:7913ebc2b10c",
+   "ozet": "Zeytinalanı Mahallesi'nde yapılacak kadastro (arazi ve parsel tespiti) çalışmasında ekiplerle birlikte görev yapacak bilirkişiler seçildi; seçilenlerin adları karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:a71ed7386b67",
+   "ozet": "Zeytinalanı Mahallesi'ndeki 360 parsel numaralı arsa için hazırlanan ayrıntılı yapılaşma planı kabul edildi. Arsa, üst planda \"Doğal (Ağaçlık) Karakteri Korunacak Alanlar\" içinde yer alıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:0ea2c0ac95e8",
+   "ozet": "Zeytinalanı Mahallesi'ndeki 360 parsel numaralı arsada ne yapılabileceğini değiştirecek plan önerisi için henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:ede2c14e4a91",
+   "ozet": "Zeytinalanı Mahallesi'nde arazi ve arsa sınırlarının kayda geçirilmesi çalışmalarında kadastro ekipleriyle birlikte görev yapacak, bölgeyi bilen bilirkişiler seçildi; seçilenlerin adları karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:00b69edaf8fb",
+   "ozet": "Zeytinalanı Mahallesi'nde arsa ve arazi sınırlarının belirlenmesi çalışmalarında görev yapacak 2 bilirkişinin seçimi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e03114ce9bd3",
+   "ozet": "Zeytinalanı Mahallesi'nde Urla Belediyesi'ne ait 5018 numaralı arsa park ve dinlenme alanına çevrildi; 2118 numaralı arsanın yanındaki kamuya bırakılmış park alanı ise belediye hizmet alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e4c1ccdbb27c",
+   "ozet": "Zeytinalanı Mahallesi'nde Urla Belediyesi'ne ait 5018 numaralı arsa park alanına çevrildi; 2118 numaralı arsanın güneybatısındaki park alanı ise belediye hizmet alanı oldu, burada belediye hizmet tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:5990f22b47b1",
+   "ozet": "Zeytinalanı Mahallesi'ndeki kadastro çalışmasında ekiplerle birlikte görev yapacak bilirkişiler seçildi: Hayri Uçar, Abdülkadir Bıyık, Osman Durdu, Muzaffer Özhan, Cemil Adıyaman ve Burhan Özbay.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:2130b8b07730",
+   "ozet": "Zeytinalanı Mahallesi'nde 4096, 4107, 4099 ve 4105/2 sokakların kesiştiği yerdeki parka Şehit Polis Fatih Dik'in adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:53ec1c0a1a13",
+   "ozet": "Zeytinalanı Mahallesi'nde 4096, 4107, 4099 ve 4105/2 sokakların kesiştiği parka Şehit Polis Fatih Dik adının verilmesi için henüz karar verilmedi; konu incelenmek üzere Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:903440af0658",
+   "ozet": "Zeytinalanı Mahallesi'nde 5018 parsel ve kuzeybatısındaki alanın yeşil alana, 2118 adanın güneybatısındaki yeşil alanın belediye hizmet alanına çevrilmesi kabul edildi; plan İzmir Büyükşehir Belediyesi'nin onayına gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:e0b1d69e6897",
+   "ozet": "Zeytinalanı Mahallesi'ndeki 5018 parsel numaralı arsada ne yapılabileceğini değiştirecek plan önerisi için henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0a6a95d057a9",
+   "ozet": "Zeytinalanı Mahallesi'nde, halen yeşil alan olan 1840 ada 2 parselin planda da yeşil alan yapılması, karşılığında 2066 ada 1 parselin kuzeyindeki yeşil alanın belediye hizmet binalarına ayrılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:177c7202b0ff",
+   "ozet": "Zeytinalanı Mahallesi'nde 1840 ada 2 parseldeki belediye hizmet alanının yeşil alana, 2066 ada 1 parselin kuzeyindeki yeşil alanın ise belediye hizmet alanına çevrilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:b104ca517800",
+   "ozet": "Zeytinalanı Mahallesi'nde planda ilköğretim alanı olan belediyeye ait 3603 parsel numaralı arsa, acil okul ihtiyacı nedeniyle 25 yıl süreyle Urla İlçe Milli Eğitim Müdürlüğü'nün kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:f1c782ee6664",
+   "ozet": "Zeytinalanı Mahallesi'nde belediyeye ait 3603 parsel numaralı arsanın Urla İlçe Milli Eğitim Müdürlüğü'nün kullanımına verilmesi için henüz karar verilmedi; konu Hukuk ve İmar komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:07118935eb03",
+   "ozet": "Zeytinalanı Mahallesi'nde 4167 Sokak'taki mevcut parka \"Zübeyde Hanım\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:5c57980ec469",
+   "ozet": "Zeytinalanı Mahallesi 4167 Sokak'taki parka \"Zübeyde Hanım\" adının verilmesi için henüz karar verilmedi; konu incelenmek üzere Hukuk Komisyonu ile Kültür, Sanat ve Turizm Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:fbf81c9d53b6",
+   "ozet": "Zeytinalanı Mahallesi'nde park olarak kullanılan 1840 ada 2 parsel yeşil alan olacak, belediye hizmet alanı 2066 adanın kuzeyindeki yeşil alana taşınacak. Meclis kabul etti; plan İzmir Büyükşehir Belediyesi onaylarsa kesinleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:df326d9a759c",
+   "ozet": "Zeytinalanı Mahallesi'ndeki 1840 ada 2 parsel numaralı arsada ne yapılabileceğini değiştirecek öneri için henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:99d7412f5bbe",
+   "ozet": "Zeytinalanı Mahallesi'nde İzmir Uygar Eğitim Kooperatifi'ne ait 1848 ada 1 parseldeki 1560.00 m²'lik eğitim binasının arsadaki mevcut yeri ve ölçüleri onaylandı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:a040c9aa27a7",
+   "ozet": "Zeytinalanı Mahallesi'nde 1848 ada 1 parseldeki 1560.0 m²'lik İzmir Uygar Eğitim Kooperatifi eğitim binasının mevcut haliyle onaylanması için henüz karar verilmedi; konu incelenmek üzere ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:d7c8c244cdf4",
+   "ozet": "Zeytinalanı Mahallesi'nde 1848 ada 1 parseldeki belediyeye ait İzmir Uygar Eğitim Kooperatifi eğitim binasının kütle onayı (binanın boyutu ve arsadaki yerleşimi) için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:39e6d12c0461",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde tapuda ortak yol olarak kayıtlı 1420 parsel numaralı arsa, imar planına yol olarak işlenecek; ancak planda otopark olarak ayrılmış alan otopark olarak kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3a44b244eda3",
+   "ozet": "Urla'nın Zeytinalanı Mahallesi'ndeki 373 parsel numaralı arsa için hazırlanan ayrıntılı yapılaşma planı kabul edildi; arsaya ne yapılabileceği karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:31eb31bf7dee",
+   "ozet": "Zeytinalanı Mahallesi'nde tapuda ortak yol olarak kayıtlı 1420 numaralı arsanın tamamının planda yola çevrilmesi onaylanmadı; çünkü 4319 ve 4320 numaralı taşınmazların sahiplerinden izin alınmamıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:69ac849deac8",
+   "ozet": "Zeytinalanı Mahallesi'nde yeşil alan olarak kullanılan 1840 ada 2 parselin planda da yeşil alan yapılması, 1899 adanın doğusundaki yeşil alanın ise belediye hizmet alanına çevrilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:115b3f87a26b",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde, plandaki 17 m'lik yolda kalan 1884 parsel numaralı arsanın belediyece parayla satın alınması 5 yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ae0decceffa9",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde 3755 ve 3756 parseller arasında kalan, konut alanı olarak planlı kamuya ait yer yeşil alana çevrildi; bu iki parselin çevresindeki yapı adası sınırlarının değiştirilmesi ise onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:388869d33755",
+   "ozet": "Zeytinalanı Mahallesi'nde 3755 ve 3756 numaralı arsaların çevresinin yeniden düzenlenmesi ve aralarına yeşil alan ayrılması onaylanmadı; doğudaki 7 m'lik yaya yolunu daraltacağı için mevcut plan aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cba4792b81d6",
+   "ozet": "Zeytinalanı Mahallesi'ndeki Zeytinalanı Mezarlığı içinde kalan 167 parsel numaralı arsadaki kişilere ait payların belediyece parayla satın alınması, 5 yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9a9f9afbc9c5",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde 1971 ada 3 ve 4 parsel numaralı arsaların konut alanına çevrilmesi onaylanmadı; arsalarda mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1c2bd95f16f5",
+   "ozet": "Urla Zeytinalanı Mahallesi'ndeki 4542 parsel numaralı arsanın bir kısmı özel ilköğretim okulu, bir kısmı spor alanına çevrildi; burada özel ilköğretim okulu ve spor tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:49986bd5b7a2",
+   "ozet": "Urla'nın Zeytinalanı Mahallesi'nde, Kocadağ mevkisindeki katı atık (çöp) bertaraf tesisine ulaşım için 8.50 metre genişliğinde servis yolu açılması plana eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:36c5289719b1",
+   "ozet": "Urla Zeytinalanı Mahallesi'ndeki 5047 parsel numaralı arsanın ticaret, konut ve otopark alanı olarak düzenlenmesi kabul edildi; burada iş yeri, konut ve otopark yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:63eacf41502a",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde 3755 ve 3756 numaralı arsalarda yapı adası sınırının değiştirilmesi ve 1030 ile 3397 numaralı arsalarla ilgili planda yanlışlıkla kaldırılan kadar yeşil alan ayrılması onaylanmadı; mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d838988de27f",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde 4105 parseldeki mevcut elektrik trafosunun bulunduğu yer, imar planına trafo yeri olarak işlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:090fbd1b2006",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde 373 parsel numaralı arsayı kapsayan yeni yapılaşma planı onaylanmadı; plan yeşil alanı azaltıyor ve doğal karakteri korunacak alanı bütün olarak ele almıyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4c227b788651",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde spor alanı olan 4542 numaralı arsanın bir kısmına özel ilköğretim okulu yapılabilecek; kalan kısmı spor alanı olacak ve bu bölümün kamuya bırakılması şart.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c511cb9b1a21",
+   "ozet": "Urla Zeytinalanı Mahallesi'ndeki 4542 parselin bir kısmına özel ilköğretim okulu, bir kısmına kamuya bırakılması şartıyla spor alanı yapılabilecek. Bornova Belediyesi'nin 2010 bütçesinde 3.275.400,00 TL'lik kalemler arası aktarma da kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:380247e2713e",
+   "ozet": "Urla Zeytinalanı Mahallesi'ndeki 5047 parsel numaralı arsanın 4924 m²'sinin ticaret, 2799 m²'sinin konut alanı olması onaylanmadı; ticaret kısmı için yapılaşma koşulu belirlenmemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:acacda352d89",
+   "ozet": "Zeytinalanı Mahallesi'ndeki arsa sahiplerinin arsalarının kentsel alana alınması isteği onaylanmadı. Urla'da önceden onaylanmış imar planları geçerli kalacak; kentsel kullanım verilmemiş yerlerde Urla planının kuralları uygulanacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d6d5ad34b181",
+   "ozet": "Zeytinalanı Mahallesi'nde Adnan Kuzu ve Kamil Yıldırım'ın 1671 ada 5 parseli ile Nusret Elgül'ün 220 parselinin kentsel alan yapılması onaylanmadı. Urla'da kentsel kullanım verilmemiş yerlerde Urla planının kuralları uygulanacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0a4130453be9",
+   "ozet": "Urla Zeytinalanı Mahallesi'ndeki 4230 parsel numaralı arsanın sahibi Sabri Akselioğlu'nun, İzmir'in kentsel bölge planına yaptığı itiraz kabul edilmedi; plan bu arsa için değişmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:490a2b1a4a6e",
+   "ozet": "Zeytinalanı Mahallesi'ndeki 298 parselin sahipleri Safiye Temiztepe ve Kemal Temiztepe'nin, yapı sınırının yöresel ürün işleme tesisinde 5000 m²'ye, hayvancılık yapılarında 10.000 m²'ye çıkarılması talebi onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:75d4c9b02467",
+   "ozet": "Zeytinalan Mahallesi'ndeki 4530 numaralı arsanın sahibi Kazım Dur'un İzmir'in kentsel bölge planına yaptığı itiraz, yeşil kuşak koruma ve nüfus yoğunluğu ilkelerine aykırı bulunarak reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b09a5a43cb8d",
+   "ozet": "Zeytinalanı Mahallesi'ndeki 54 ada 1 parselin sahibi Binnaz Kahya'nın, kentin genel imar planına anaokulu kullanımıyla ilgili itirazı reddedildi; bu konunun daha ayrıntılı planlarda belirlendiği belirtildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:06fb96419099",
+   "ozet": "Zeytinalanı Mahallesi Çayıriçi mevkisindeki 3897, 3907 ve 3908 numaralı arsaların sahiplerinin imar planına itirazı üzerine, bu arsaların bulunduğu yerdeki imar sınır çizgisinin yeniden düzenlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:696180aacf60",
+   "ozet": "Zeytinalanı Mahallesi'nde Helvacıboğazı mevkisindeki 3397 parsel numaralı arsa, sahibinin itirazı üzerine yeşil alandan A-2 konut alanına çevrildi; burada artık konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6eea5216ce16",
+   "ozet": "Urla'nın Zeytinalanı Mahallesi'nde, Kocadağ mevkisindeki 423 ve 424 parsellerin bir kısmı ile Kocadağ Devlet Ormanı'nın bir kısmını kapsayan 20488 m²'lik alana çöp bertaraf tesisi kurulmasına izin veren plan kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:78834fc62eb9",
+   "ozet": "Zeytinalanı Mahallesi'nde Helvacıboğazı Mevkii'ndeki 1030 parsel, hissedarının itirazı üzerine yeşil alandan konut alanına çevrildi; burada en fazla 2 katlı, ayrık konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9c5c4f835ce0",
+   "ozet": "Zeytinalanı Mahallesi Çamlıçay Mevkii'ndeki 1470 parsel numaralı arsanın ticari yeşil alandan 2 katlı konut alanına çevrilmesi onaylanmadı; arsa ticari yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bc89c8f9b16e",
+   "ozet": "Urla'nın Zeytinalanı Mahallesi'nde, Kocadağ'daki 423 ve 424 numaralı arsalar ile devlet ormanının birer bölümünü kapsayan 20488 m²'lik alana çöp bertaraf tesisi kurulmasına imkân veren plan kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:37fe4c96adc3",
+   "ozet": "Zeytinalanı Mahallesi'nde ağaçlandırılacak alandaki 381 ve 4573 parseller ile Çayiçi mevkisinde tarım alanı olarak korunacak 298 parsel için Safiye ve Kemal Temiztepe'nin imar planına itirazı reddedildi; plan bu arsalarda değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:658c6a496e20",
+   "ozet": "Urla Zeytinalanı Mahallesi'ndeki 4530 numaralı arsanın sahibi Kazım Dur'un, bölgenin imar planına yaptığı itiraz kabul edilmedi; arsa planda \"Doğal Karakteri Korunacak Alan\" olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:caebf4af28bb",
+   "ozet": "Urla Zeytinalanı Mahallesi'nde 3809 ve 3810 parsellerin sahibi Vehbi Durdu'nun imar planına itirazı kabul edilmedi; arsalar planda tarımsal niteliği korunacak alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:38a676dccc3c",
+   "ozet": "Safiye ve Kemal Temiztepe'nin, Urla Zeytinalanı Mahallesi'nde ağaçlandırılacak alanda kalan 381 ve 4573 parseller ile Çayiçi mevkisinde tarım alanında kalan 298 parsel için plana itirazı komisyona gönderildi; henüz karar verilmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3b92a281bba1",
+   "ozet": "Vehbi Durdu'nun, Urla Zeytinalanı Mahallesi'nde planda tarım alanı olarak korunan 3809 ve 3810 parsel numaralı arsaları için plana yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar ve Bayındırlık Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8e819c4cd8cf",
+   "ozet": "Kazım Dur'un, Zeytinalanı Mahallesi'nde \"Doğal Karakteri Korunacak Alan\"da kalan 4530 parsel numaralı arsası için plana yaptığı itiraz hakkında henüz karar verilmedi; itiraz komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

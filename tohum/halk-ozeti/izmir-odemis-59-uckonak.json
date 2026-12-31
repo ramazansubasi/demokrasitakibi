@@ -1,0 +1,49 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:77b9d8b0f63c",
+   "ozet": "Üçkonak Mahallesi'ndeki 385 parsel numaralı belediye zeytinliğinin su kuyusu bulunan 35,50 m²'lik kısmı, içme ve kullanma suyu için 10 yıl daha bedelsiz olarak İZSU'nun kullanımına verildi; İZSU 25 yıl istemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üçkonak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4b2d65b4abc5",
+   "ozet": "Üçkonak Mahallesi'nde belediyeye ait 385 parsel numaralı arsanın 35,50 m²'lik kısmı, sık yaşanan su şebekesi arızalarına karşı maslak (su basıncını düşüren yapı) kurması için 5 yıllığına bedelsiz olarak İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üçkonak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:45e29e8c7d4c",
+   "ozet": "Üçkonak'ta 385 numaralı belediye arsasının 35,50 m²'lik kısmının, içme suyu basıncını dengeleyecek bir yapı için İZSU'nun kullanımına verilmesi istendi; henüz karar verilmedi, konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:83146207949b",
+   "ozet": "Kazanlı Mahallesi'ndeki 25.480,00 m²'lik tarla (226 parsel) ile Üçkonak Mahallesi'ndeki 5.560,00 m²'lik zeytinliğin (211 parsel) satılması kabul edildi (oy çokluğuyla). Tarlayı Nadir Öncel, zeytinliği Mert Turak satın almak istemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kazanlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üçkonak"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-menderes:03278c115335",
+   "ozet": "Tekeli Atatürk ve Tekeli Fevzi Çakmak mahallelerinde kaldırılan elektrik hattının ve koruma şeridinin plandan silinip bölgenin yeniden düzenlenmesi için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Tekeli Atatürk"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Tekeli Fevzi Çakmak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:23729b575f7c",
+   "ozet": "Menderes'te aynı adı taşıyan cadde, sokak, meydan ve bulvarların adı değişti: Hürriyet Mahallesi'nde Kenan Evren Bulvarı \"Uğur Mumcu\", Tuna Caddesi \"Görkem\"; Ata Mahallesi'nde Adnan Menderes Sokağı \"Turgut Özal\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Ata"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Bulgurca"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gazipaşa"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gümüldür Fevzi Çakmak"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Hürriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kemalpaşa"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Orta"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Tekeli Atatürk"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Tekeli Fevzi Çakmak"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Çukuraltı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:695b3ff4620a",
+   "ozet": "Aliağa'nın Helvacı bölgesindeki Fatih, Mimar Sinan ve B. Hayrettin Paşa mahallelerinde yol boyu ticarete açılacak cadde ve sokakların belirlenmesi onaylanmadı; konu, Helvacı'nın imar planı yenilendikten sonra değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "B. Hayrettin Paşa"
+    },
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Mimar Sinan"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

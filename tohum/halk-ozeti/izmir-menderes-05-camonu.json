@@ -1,0 +1,23 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-menderes:9b97e077c21d",
+   "ozet": "Çamönü Mahallesi'nde 160 ada 12 parselin doğusundaki kaldırıma 9.00 m x 4.00 m'lik trafo yapılması onaylanmadı; yaya geçişini ve ESHOT durağını etkileyebileceği için trafoya daha uygun bir yer belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Çamönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:60ae6f4974b6",
+   "ozet": "Çamönü Mahallesi'nde 160 ada 12 parselin doğusundaki kaldırımın bir kısmının elektrik trafosu alanına çevrilmesi için henüz karar verilmedi; teklif, İmar Komisyonu ile Çevre ve Sağlık Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

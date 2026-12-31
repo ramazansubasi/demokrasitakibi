@@ -1,0 +1,83 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:55a874c3a322",
+   "ozet": "Dikili'de Kabakum, Nebiler ve Salimbey mahallelerinin sınırları, yapılan arazi ve tapu haritası çalışmalarına göre yeniden belirlendi; yeni sınırlar kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kabakum"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Nebiler"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salimbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:4d2541b565d1",
+   "ozet": "Kabakum, Nebiler ve Salimbey mahalleleri arasındaki sınırlar, arazi ölçüm ve tapu haritası çalışmalarının ardından yeniden düzenlendi; yeni sınırlar kabul edildi. Sınırların geçtiği yerler karar ekindeki haritada, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kabakum"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Nebiler"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salimbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:d385355c1b6e",
+   "ozet": "Kabakum, Nebiler ve Salimbey mahallelerinin sınırlarının yeniden düzenlenmesi hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7895aa08fab6",
+   "ozet": "Dikili'nin Nebiler Mahallesi'nde belediyeye ait 48 numaralı arsanın 50,00 m²'lik kısmı, mahallenin içme ve kullanma suyu için kuyu açılması amacıyla ücretsiz olarak İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Nebiler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:7938637703ff",
+   "ozet": "Nebiler Mahallesi'ndeki 20 parselde 50 m²'lik yeri cep telefonu vericisi için 3 yıllığına kiralamak isteyen Avea-Vodafone ortaklığının talebinde komisyon görüşleri aynen kabul edildi; görüşlerin olumlu olup olmadığı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Nebiler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:b8930f421333",
+   "ozet": "Nebiler Mahallesi'nde tapuda tarla görünen ama mezarlık olarak kullanılan 20.550,00 m²'lik belediye arsası (48 parsel) İzmir Büyükşehir Belediyesi'ne devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Nebiler"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

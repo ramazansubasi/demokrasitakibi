@@ -1,0 +1,97 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-menderes:d2a540453d53",
+   "ozet": "Belediyenin 2024 bütçesi 1.280.000.000,00 TL olarak kabul edildi; gelir ve gider eşit. 2024 ücret tarifeleri de onaylandı: Karpuz, kavun ve mısır tezgâhı ücreti merkezde 15.000,00 TL, sahilde 20.000,00 TL oldu (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-bb:a9ed2b0538c1",
+   "ozet": "Menderes'in Küner Mahallesi \"kırsal mahalle\" kabul edildi. Kırsal mahallelere tanınan muafiyet ve indirimler konut, turizm, ticaret, sanayi, depo ve akaryakıt amaçlı yapılarla bu amaçla imar planı olan ya da yapılacak alanlarda geçmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Küner"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:ff1030cb2638",
+   "ozet": "Küner Mahallesi'nin, mahalle muhtarının başvurusu üzerine \"kırsal mahalle\" olarak belirlenmesi uygun bulundu.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Küner"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:081a584cd4d7",
+   "ozet": "Küner Mahallesi'nin \"kırsal mahalle\" sayılması için mahalle muhtarının yaptığı başvuru hakkında henüz karar verilmedi; konu İmar Komisyonu ile Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dc38a2fcc020",
+   "ozet": "Menderes'te 2023 ücretleri kabul edildi: düğün salonları ilçede oturanlara 1.000-5.500 TL, Menderes dışından gelenlere 17.000 TL'ye kadar; halı saha saati gündüz 100, gece 140 TL.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:db82d89fdc9b",
+   "ozet": "Tekeli, Gümüldür, Küner, Bulgurca ve Görece düğün salonları, Orhan Veli Parkı, Boncuk Cafe ve Ahmetbeyli otoparkları dahil 20 işletme ve taşınmaz, Cumaovası şirketinden belediyenin kendi işletmesine devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Bulgurca"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Cüneytbey"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gümüldür Atatürk"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Hürriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Küner"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Çukuraltı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:051fafda717f",
+   "ozet": "Belediyenin Cumaovası Sosyal Tesis İşletmeleri şirketindeki düğün salonu, kültür merkezi, otopark ve parkların da olduğu 20 işletme ve taşınmazın belediyenin kendi işletmesine devri için henüz karar verilmedi; konu komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:905636737600",
+   "ozet": "Menderes'te 2017 ücretleri kabul edildi: kantar ücreti 5 TL, tüm pazarlarda yer verilmesi ve devri 1.500 TL oldu. Yol katılım payı 72,00 TL'den 80 TL'ye çıktı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

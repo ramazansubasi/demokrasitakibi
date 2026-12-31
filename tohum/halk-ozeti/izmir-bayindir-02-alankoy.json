@@ -1,0 +1,323 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bayindir:fd3e2968ad44",
+   "ozet": "Mektep, İbrahimçavuş, Alankıyı, Zeytinova, Çırpı Cami ve kararda adı geçen diğer mahallelerin haritadaki sınırları kabul edildi. Kemalpaşa, Ödemiş, Tire ve Torbalı ile anlaşılan ilçe sınırı esas alındı; gerekli resmî onaylar istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Alanköy"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Alankıyı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Arıkbaşı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Balcılar"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Buruncuk"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Dernekli"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Elifli"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Fırınlı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Gaziler"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Hasköy"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Havuzbaşı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Hisarlık"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Kızılcaova"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Kızılkeçili"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Kızıloba"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Lütuflar"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Osmanlar"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Pınarlı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Tokatbaşı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yakacık"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yeşilova"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yusuflu"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Zeytinova"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Çiftçigediği"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Çınardibi"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Çırpı Cami"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayindir:faf318e3b450",
+   "ozet": "Bayındır ile Ödemiş arasındaki yaklaşık 15.742 metrelik ilçe sınırı kabul edildi. Sınır; Kızılkeçili, Lütuflar, Alanköy ve Gaziler mahallelerinin Ödemiş'e komşu kenarından geçiyor, Manisa il sınırından Tire sınırına uzanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Alanköy"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Gaziler"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Kızılkeçili"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Lütuflar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayindir:952fe8233e38",
+   "ozet": "Alankıyı, Arıkbaşı, Çırpı Cami, Hasköy, Yakapınar ve Zeytinova'nın da aralarında olduğu, kararda adı geçen mahallelerin kırsal yerleşim özelliğinin sürdüğü kabul edildi. İbrahim Çavuş talep listesinde var, kabul edilenler arasında yok.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Alanköy"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Alankıyı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Arıkbaşı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Balcılar"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Buruncuk"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Dereköy"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Dernekli"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Elifli"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Ergenli"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Fırınlı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Gaziler"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Hasköy"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Havuzbaşı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Hisarlık"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Kabaağaç"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Karahalilli"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Karahayıt"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Karapınar"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Karaveliler"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Kızılcaağaç"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Kızılcaova"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Kızılkeçili"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Kızıloba"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Lütuflar"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Mektep"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Necati Uza"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Osmanlar"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Pınarlı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Sarıyurt"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Söğütören"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Tokatbaşı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Turan"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yakapınar"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yeşilova"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yusuflu"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Zeytinova"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Çamlıbel"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Çenikler"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Çiftçigediği"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Çınardibi"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Çırpı Cami"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

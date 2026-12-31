@@ -1,0 +1,599 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:285cd6b932d0",
+   "ozet": "Gediz Elektrik'in itirazı kabul edildi: Kuvvetli'de 362 ada 27 parsel, Türkmen'de 904 ada 1 parsel ile Atatürk'te 409 ada 333 parsel ve 992 ada 2 parselin önündeki yeşil alanlar için plana elektrik trafosu yeri işlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Türkmen"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:efd6bf9de06a",
+   "ozet": "Gediz Elektrik'in Kuzey Çevre Yolu planına itirazı için henüz karar verilmedi, konu komisyona gönderildi. Şirket, Kuvvetli ve Türkmen'de plandan kaldırılan trafo yerlerinin geri konmasını, Atatürk'te yeşil alanlara trafo yeri eklenmesini istiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:400a642e0fdd",
+   "ozet": "Kuvvetli Mahallesi'nde Gediz Caddesi'ndeki yeni düzenlenen parka, 23 Haziran 2022'de Diyarbakır Lice'de şehit olan Turgut İçen'in anısına \"Şehit Jandarma Uzman Çavuş Turgut İçen\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:48cf18e0a78b",
+   "ozet": "Ödemiş'te parklara elektrik trafosu yeri ayrılması için yapılan 14 önerinin bir kısmı kabul edildi: Cumhuriyet, Atatürk ve Türkmen mahallelerindeki parklarda yer ayrıldı. Kuvvetli'deki öneri ile Cumhuriyet ve Atatürk'teki bazı öneriler onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Türkmen"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:49e51a087b37",
+   "ozet": "Ödemiş Kuvvetli Mahallesi'ndeki 1231 ada 122 parselin sahibinin yeni imar planına yaptığı itiraz kabul edilmedi. Arsanın köşesindeki kırık sınır çizgisi çevredeki adalarda da bulunduğu için plan değişmeden kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d62372521ef6",
+   "ozet": "Ödemiş Kuvvetli Mahallesi'nde 930 ada 56 ve 57 parsel numaralı arsaların sahibinin yeni imar planına itirazı kabul edildi; plan mevcut yol ve binalar dikkate alınarak burada yeniden düzenlenecek. Düzenlemenin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dc4ca46cd6fd",
+   "ozet": "Ödemiş Kuvvetli Mahallesi'nde 930 ada 57 parseldeki arsanın sahibinin yeni imar planına yaptığı itiraz kabul edildi; plan, mevcut yol ve yapılara göre önerilen yeni düzenlemeyle değişecek. Düzenlemenin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1081aff38e8d",
+   "ozet": "Kuvvetli Mahallesi'ndeki 1231 ada 132 parselin sahibinin, arsasında binanın yerleşim düzeninin değiştirilmesi için yaptığı itiraz kabul edilmedi; arsada mevcut imar planı geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:457acd40c7f9",
+   "ozet": "Kuvvetli Mahallesi'ndeki 845 ada 126 parselin sahibinin, arsasında binaların yerleşim düzeninin değişmesi için yaptığı itiraz kabul edilmedi; arsa için yürürlükteki imar planı aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4dfdd60277e4",
+   "ozet": "Ödemiş Kuvvetli Mahallesi'nde 845 ada 125 parseldeki arsanın sahibinin plana itirazı kabul edilmedi; yalnızca bu arsa için binaların yerleşim düzeninin değiştirilmesi onaylanmadı, mevcut plan aynen geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:613d51acd1fb",
+   "ozet": "Ödemiş Kuvvetli Mahallesi'nde 638 ada 90 parseldeki arsanın sahibinin imar planına itirazı kabul edilmedi; yalnız bu arsaya farklı kat yüksekliği verilmesi onaylanmadı, mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:71d5c89aa520",
+   "ozet": "Ödemiş Kuvvetli Mahallesi'ndeki 638 ada 86 parselin sahibinin imar planına itirazı kabul edilmedi; bu arsaya aynı sıradaki komşularından farklı kat yüksekliği verilmesi onaylanmadı, mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:89a2ac1ebb65",
+   "ozet": "Kuvvetli Mahallesi'ndeki 845 ada 2 parselin sahibinin, arsasındaki yapılaşma düzeninin ve köşe kırığının (köşedeki kesik sınırın) değişmesi için yaptığı itiraz onaylanmadı; arsada mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bd73e495f0d4",
+   "ozet": "Ödemiş'in Kuvvetli Mahallesi'ndeki 1231 ada 123 parsel numaralı arsanın sahibinin plana itirazı kabul edilmedi; arsaya komşularından farklı bahçe mesafesi verilmesi onaylanmadı, mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c2c46f3a51c5",
+   "ozet": "Kuvvetli Mahallesi'ndeki 638 ada 91 parselin sahibinin yeni imar planına itirazı kabul edilmedi; yalnızca bu arsa için önerilen farklı kat yüksekliği onaylanmadı, mevcut plan aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:df4eadecc9a5",
+   "ozet": "Ödemiş Kuvvetli Mahallesi'ndeki 1231 ada 151 parsel sahibinin, arsasında farklı bahçe mesafesi uygulanması için imar planına yaptığı itiraz onaylanmadı; plandaki mevcut kural aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f33e96b716ee",
+   "ozet": "Kuvvetli Mahallesi'nde 1231 ada 150 parseldeki arsanın sahibinin imar planına itirazı kabul edilmedi; arsaya komşularından farklı bahçe mesafesi verilmesi onaylanmadı, mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f54190123d95",
+   "ozet": "Kuvvetli Mahallesi'ndeki 867 ada 148 parselin sahibinin plana itirazı kabul edilmedi; bu arsa için önerilen farklı kat yüksekliği onaylanmadı, mevcut plan aynen geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:17c296aa3ac6",
+   "ozet": "Kuvvetli Mahallesi'nde Nebahat Fidan'ın, planda otopark olarak ayrılan 638 ada 87 parseldeki arsası için yaptığı itiraz reddedildi. Arsanın bulunduğu yapı adasında parsellerin birlikte yeniden düzenlenmesi plana işlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:2aaa596c6787",
+   "ozet": "Kuvvetli Mahallesi'nde Firdes Uslu'nun yeni imar planına itirazı kabul edildi: 1231 ada 132 parselin bulunduğu bölgede binalar ayrı ayrı değil, eski plandaki gibi bitişik yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4c4efaac18e0",
+   "ozet": "Kuvvetli Mahallesi'ndeki 638 ada 69 parselin sahibi Hikmet Mehmet Çaylı'nın yeni imar planına itirazı reddedildi; arsa planda yeşil alan olarak kalıyor. Mağduriyetin, çevredeki arsalarla birlikte yapılacak arsa düzenlemesiyle çözülmesi öngörüldü.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4d8893dad825",
+   "ozet": "Semiha Gökçen'in itirazı kabul edildi: Kuvvetli Mahallesi'nde 867 ada 148 parseldeki arsasında izin verilen bina yüksekliği, bölgedeki diğer arsalar gibi 2 kattan 4 kata çıkarılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4e71e569a690",
+   "ozet": "Kuvvetli Mahallesi'ndeki 638 ada 90 parselin sahibi Aziz Özcan'ın yeni imar planına itirazı kabul edildi; planda 3 kata düşürülen arsanın yapı hakkı, önceki gibi bitişik düzende 4 kat olarak düzeltilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:600b555b4b88",
+   "ozet": "Kuvvetli Mahallesi'nde İlhan Gezer ve Nermin Gezer'in 845 ada 125 parseldeki arsaları için yaptığı itiraz kabul edildi; yeni plandaki ayrık 4 kat yerine eski plandaki gibi bitişik (blok) düzende 4 katlı konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:669a161b0ef1",
+   "ozet": "Mehmet Kılınç'ın itirazı kabul edildi: Kuvvetli Mahallesi'ndeki 845 ada 2 parsel numaralı arsada yeni planın getirdiği ayrık 4 kat yerine, eski plandaki gibi bitişik düzende 4 katlı konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6ae9b9bd50f5",
+   "ozet": "Kuvvetli Mahallesi'nde Zeybek Süt Mamulleri şirketinin itirazı kabul edildi: 930(361) ada 57 parseldeki ruhsatlı 4 katlı bina yeni planda yolun içinde kalıyordu, planda yolun yeri binaya göre düzeltilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:7c489f4ae56d",
+   "ozet": "Kuvvetli Mahallesi'nde Mehmet Emin Altın'a ait 1231 ada 151 parselin yeni plandaki ön bahçe mesafesine itirazı kısmen kabul edildi: mesafe, mevcut yapılaşmaya göre yeniden değerlendirilip plan düzeltilecek; diğer talebi reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:801170b979b7",
+   "ozet": "Kuvvetli Mahallesi'nde 1231 ada 150 parselin sahibi Mustafa Dağlı'nın yeni imar planına itirazı kısmen kabul edildi: 5.00 metrelik ön bahçe mesafesi mevcut yapılaşmaya göre yeniden düzenlenecek, diğer talebi reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a01c79acf50c",
+   "ozet": "Muhammed Mümtaz Toksal'ın Kuvvetli Mahallesi'ndeki 363 ada 107 parsel numaralı arsası için yeni imar planına yaptığı itiraz reddedildi. Arsa sınırları, plan yürürlüğe girince hazırlanacak 5 yıllık programa göre yeniden düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a2a3529ac441",
+   "ozet": "Kuvvetli Mahallesi'ndeki 1231 ada 122 parselin sahibi Vergül Sülün'ün yeni imar planına itirazı kabul edildi; arsanın köşesinden yola pay ayıran kesik kaldırılacak, köşe önceki plandaki haline dönecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a9b5d79fcd3c",
+   "ozet": "Kuvvetli Mahallesi 1231 ada 123 parselin sahibi İsmail Ekmen'in yeni imar planına itirazı kısmen kabul edildi: 5.00 metrelik ön bahçe mesafesi mevcut yapılaşmaya göre yeniden değerlendirilecek, diğer talebi reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d0be8da43ce9",
+   "ozet": "Kuvvetli Mahallesi'ndeki 368 ada 128 parselin sahibi Mehmet Ali Çetiner'in, arsası yolda kaldığı için imar planına yaptığı itiraz reddedildi; yolun plandaki çizgisi değişmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d7996d940757",
+   "ozet": "Kuvvetli Mahallesi'ndeki 845 ada 126 parselin sahibi Seçkin Öner'in yeni imar planına itirazı kabul edildi; arsada ayrık bina şartı yerine eski plandaki gibi bitişik (blok) düzende 4 katlı konut hakkı korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fd2462081455",
+   "ozet": "Kuvvetli Mahallesi Muhtarı Şenol Kiremit'in imar planına itirazı kabul edildi: Mahalledeki yolların plandaki çizgisi ruhsatlı yapılara göre düzenlenecek, arsa köşelerindeki kırıklar yürürlükteki plana göre düzeltilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:0a6bdb3a2410",
+   "ozet": "Kuvvetli Mahallesi'ndeki 845 ada 125 parsel numaralı arsanın sahipleri İlhan Gezer ve Nermin Gezer'in yeni imar planına itirazı için henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:10371350e61c",
+   "ozet": "Mustafa Dağlı'nın, Kuvvetli Mahallesi'nde sahibi olduğu 1231 ada 150 parsel numaralı arsa için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:118ce978d133",
+   "ozet": "Mehmet Emin Altın'ın, Kuvvetli Mahallesi'ndeki 1231 ada 151 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:130cd82a7d59",
+   "ozet": "Kuvvetli Mahallesi Muhtarı Şenol Kiremit'in, Ödemiş'in merkez mahallelerini kapsayan yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:19b166976a5d",
+   "ozet": "Seçkin Öner'in, Kuvvetli Mahallesi'ndeki 845 ada 126 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:2a2c5a7fa318",
+   "ozet": "Semiha Gökçen'in, Kuvvetli Mahallesi'ndeki 867 ada 148 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:30e6337f1ad9",
+   "ozet": "Zeybek Süt Mamulleri şirketinin, Kuvvetli Mahallesi'ndeki 930(361) ada 57 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6318d153df9b",
+   "ozet": "Kuvvetli Mahallesi'ndeki 368 ada 128 parsel numaralı arsanın sahibi Mehmet Ali Çetiner'in yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:67dc18bd2aa0",
+   "ozet": "Hikmet Mehmet Çaylı'nın, Kuvvetli Mahallesi'ndeki 638 ada 69 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:732800a4c127",
+   "ozet": "Kuvvetli Mahallesi'ndeki 638 ada 91 parsel numaralı arsanın sahibi Mehmet Emin Tikenli'nin yeni imar planına yaptığı itiraz için henüz karar verilmedi; itiraz, incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:7afa11b0d4c1",
+   "ozet": "Firdes Uslu'nun, Kuvvetli Mahallesi'nde sahibi olduğu 1231 ada 132 parsel numaralı arsa için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:92498fcf745a",
+   "ozet": "İsmail Eken'in Kuvvetli Mahallesi'ndeki 1231 ada 123 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:9fe57e8f1bf7",
+   "ozet": "Kuvvetli Mahallesi'ndeki 845 ada 2 parsel numaralı arsanın sahibi Mehmet Kılınç'ın yeni imar planına yaptığı itiraz için henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a176e89ac20b",
+   "ozet": "Nebahat Fidan'ın, Kuvvetli Mahallesi'ndeki 638 ada 87 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a41fb7e554a9",
+   "ozet": "Mehmet Avcı ve Osman Önder'in, Kuvvetli Mahallesi'ndeki 638 ada 86 parsel numaralı arsaları için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ab72f0784b59",
+   "ozet": "Muhammed Mümtaz Toksal'ın, Kuvvetli Mahallesi'nde sahibi olduğu 363 ada 107 parsel numaralı arsa için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ba03256ce0bc",
+   "ozet": "Kuvvetli Mahallesi'ndeki 1231 ada 122 parselin sahibi Vergül Sülün'ün yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ba6dcc14eb1a",
+   "ozet": "Aziz Özcan'ın Kuvvetli Mahallesi'ndeki 638 ada 90 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6d38ce0d9952",
+   "ozet": "Kuvvetli Mahallesi'nde 815 ada 8 parsel numaralı arsa için hazırlanacak \"60'tan Sonra Huzur-Ödemiş\" projesiyle İzmir Kalkınma Ajansı'na destek başvurusu yapılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a5ce6e4706f5",
+   "ozet": "Kuvvetli Mahallesi Manyası Caddesi'nde belediyeye ait, 3 kat yapı izni olan ve şu anda kirada bulunan 638 ada 113 parsel numaralı arsanın satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ca0959966b32",
+   "ozet": "Ödemiş'in imar planı düzeltildi: Atatürk Mahallesi'nde 256 ada 270 ve 271 parseller konut, 1185 ada 2 parsel ibadet alanı oldu; Ocaklı ve Kuvvetli'de plan yapılaşmaya uyduruldu. Ödemiş-Birgi-Bozdağ-Salihli Yolu planda 40 m'den 25 m'ye indi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ocaklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e587ee379a2c",
+   "ozet": "Ödemiş Kuvvetli Mahallesi'nde lise ve dengi okullar için ayrılan 638 ada 108 parseldeki arsanın bir kısmında, binanın arsa sınırına ne kadar yaklaşabileceği değiştirildi; yeni mesafe karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:2d8552ce328f",
+   "ozet": "Kuvvetli Mahallesi'ndeki 638 ada 108 parselde, eskiden yol olan 168,63 m²'lik alan, 24 derslikli meslek lisesi ve atölye yapılması amacıyla Hazine'ye bedelsiz devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e6304d415cee",
+   "ozet": "Kuvvetli Mahallesi'nde 24 derslikli meslek lisesi planlanan 638 ada 108 parselde binanın Örnek Sokak'a ve parka bırakacağı boşluğun 15 m'den 5 m'ye inmesi kabul edildi; İzmir Büyükşehir Belediyesi onaylarsa kesinleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e7bde5e163dd",
+   "ozet": "Kuvvetli Mahallesi Manyası Caddesi'ndeki 361 ada 80 parselde, belediyeye ait arsanın 10.000 m²'lik bölümü için 1981'de Y.S.E. idaresine verilen ve sonra İl Özel İdaresi'ne geçen kullanım hakkı kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:06068122b99b",
+   "ozet": "Türkmen Mahallesi'nde Perşembe Pazarı içindeki belediye kafeteryasında nişan ve benzeri törenler yapmanın ücreti, KDV dahil 250,00 TL olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Türkmen"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

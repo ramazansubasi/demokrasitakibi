@@ -1,0 +1,650 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:954b2158b57c",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1046 ada 17 parselin kuzeyindeki refüje, GDZ Elektrik'in istediği 6.00 m x 4.00 m'lik trafo yeri ayrılması onaylanmadı. Gazi Bulvarı'ndaki yoğun ağaç dokusu dikkate alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:d2e485466de5",
+   "ozet": "İsmet Kaptan Mahallesi'nde Gazi Bulvarı'ndaki 1047 ada 14 parselin kuzeyine, yolun orta refüjüne GDZ Elektrik için 6.00 m x 4.00 m'lik trafo yeri ayrılması onaylanmadı; ağaç yoğunluğu dikkate alındı, mevcut trafoların yeterliliği incelenmemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fc9d89ad31b2",
+   "ozet": "İsmet Kaptan Mahallesi'ndeki 1039 ada 8 parsel numaralı arsada yapılaşma kurallarının değişmesi kabul edildi (oy çokluğuyla). Değişiklik Koruma Bölge Kurulu'na gönderilecek; yeni kuralların ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8c133f24afab",
+   "ozet": "İsmet Kaptan Mahallesi'nde Ahmet Piriştina Kent Arşivi ve Müzesi'nin bulunduğu alandaki sosyal tesisin işletmesi, yıllık 312.000,00 TL + KDV bedelle 5 yıllığına Grand Plaza şirketine verildi; tesisi daha önce İZELMAN işletiyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:1748fb5a4185",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1154 ada 23 parseldeki 2.815,12 m²'lik arsada belediyeye ait 77,71 m²'lik payın, arsanın diğer ortağına satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c5879a6cedd1",
+   "ozet": "Konak Belediyesi Güney'deki arsasını, Göztepe'deki katlı otoparkı ve Alanyalı Konak'ı Büyükşehir'e devredecek; karşılığında İsmet Kaptan'daki yeni hizmet binasının yapım parasını Büyükşehir ödeyecek. Protokol için Başkan Mustafa Tunç Soyer'e yetki verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Güney"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:c20cc6c3feab",
+   "ozet": "İsmet Kaptan Mahallesi'nde 9 Eylül Meydanı No:6'daki belediye arsasına yapılacak yeni hizmet binasının elektriği için trafoyu belediye yapacak; GDZ Elektrik Dağıtım ile yürütülecek işlemler için Başkan Abdül Batur'a yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:f09947a3a383",
+   "ozet": "Güney'de 8055 ada 1 parsel, Göztepe'de 946 ada 3 parsel ve katlı otopark ile tapuda \"Natırzade\" geçen yerdeki 119 ada 4 parsel, İsmet Kaptan'a hizmet binası yapımı karşılığı Büyükşehir'e devredilecek; Abdül Batur yetkili (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Güney"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:aabce32a4bd8",
+   "ozet": "İsmet Kaptan Mahallesi'ndeki Ahmet Piriştina Kent Arşivi ve Müzesi alanında bulunan 330 m²'lik sosyal tesisin işletmesi, yıllık 148.000,00 TL + KDV bedelle 5 yıllığına İZELMAN'a verildi. Şirket burayı kitap kafe yapmayı planlıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8e95c0ef4f1f",
+   "ozet": "İsmet Kaptan Mahallesi'ndeki 1368 no'lu sokağa Ömer Zeybek adının verilmesi onaylanmadı, sokağın adı değişmiyor; ismin sokakta bir anı tabelasıyla yaşatılması uygun görüldü.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:820ec724a25e",
+   "ozet": "Konak'ta İsmet Kaptan Mahallesi'ndeki 1032 ada 22 parsel numaralı arsa (eski 16 ve 19 parseller) özel sağlık alanı oldu; burada özel sağlık tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e1ee8374ff26",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1028 ada 10, 14, 24, 25, 26 ve 28 parseller koruma alanı oldu; buralarda bina yüksekliği ve yapılaşma koşullarını Koruma Kurulu değerlendirecek. 18 parsel plana korunan kültür varlığı olarak işlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4c24fbee8ede",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1028 ada 13 parsel ile 1138 ada 19 parselde bina yüksekliği artık \"serbest\" olmayacak; kat sınırı getirilmesi kabul edildi. Yeni kat sayıları karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f846615a0e30",
+   "ozet": "İsmet Kaptan Mahallesi'nde Eski İtfaiye Binası - Ahmet Piriştina Kent Arşivi ve Müzesi'nin kullandığı 1023 ada 2, 6, 7, 8 ve 9 parsellerdeki \"korunması gerekli kültür varlığı\" işareti imar planından kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:69ca502d51b5",
+   "ozet": "İsmet Kaptan Mahallesi'nde yüksekliği serbest olan iki arsaya sınır getirildi: bina yüksekliği 1028 ada 13 parselde 43.07 metre, 1138 ada 19 parselde 44.90 metre olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:282a55a752d1",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1028 ada 18 parselin plana korunan yapı olarak işlenmesi, 10, 14, 24, 25, 26 ve 28 parsellerin koruma alanı olması kabul edildi; yapı sınırları değişmeyecek. Plan, Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9b539c568eca",
+   "ozet": "Konak'ın İsmet Kaptan Mahallesi'ndeki 1138 ada 11 parsel numaralı arsanın imar planında kilise yeri olarak belirlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d724c911e726",
+   "ozet": "Konak'ın İsmet Kaptan Mahallesi'nde 1032 ada 16 ve 19 parsel numaralı arsaların özel sağlık alanına çevrilmesi kabul edildi; arsa sahipleri adına yapılan başvuru üzerine burada özel sağlık tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:25e690181564",
+   "ozet": "İsmet Kaptan Mahallesi'nde İsevi Topluluklar Derneği'ne ait, hâlen kilise olarak kullanılan 1138 ada 11 parseldeki yer, planda 7 kata kadar konut ve ticaret alanıyken kilise alanına çevrildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:95296704ec11",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1028 ada 18 parsel imar planına korunması gerekli tescilli yer olarak işlenecek, plandaki kilise gösterimi düzenlenecek. Aynı adadaki 10, 14, 24, 25, 26 ve 28 parseller koruma alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e3948c54877a",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1023 adadaki 1, 2, 6, 7, 8, 9 ve 10 parseller imar planına korunan kültür varlığı olarak işlenecek, yapılaşma sınırları düzenlenecek. 1022 ada 23, 1024 ada 12 ve 1025 ada 15 parseller de koruma alanına girecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:c19d961e3d3a",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1023 ada 1, 2, 6, 7, 8, 9 ve 10 parseller imar planına korunan kültür varlığı olarak işlendi. Çevresinde 1022 ada 23, 1024 ada 12 ve 1025 ada 15 parseli de kapsayan alanda inşaat işlerini Koruma Kurulu değerlendirecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3d30545b87b5",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1041 ada 2, 15, 16 ve 17 parseller resmi kurum alanından belediye hizmet alanına çevrildi; idari, sosyal ve kültürel tesis ile çok amaçlı salon yapılabilecek. 4 ve 8 kat olan bina yüksekliği 8 kat oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:b654fe6a0dc5",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1041 ada 2, 15, 16 ve 17 parsel numaralı arsalar belediye hizmet alanı oldu; buraya bitişik düzende 8 katlı idari, sosyal ve kültürel tesis ile çok amaçlı salon yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:0d5e8d0f6cf6",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1047 ada 19 parseldeki 250,53 m²'lik arsanın belediyeye ait 6,16 m²'lik payı, arsanın diğer ortaklarına payları oranında satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:950bcef64e71",
+   "ozet": "İsmet Kaptan Mahallesi'nde Mustafa Emre Karcıoğlu'nun, ortağı olduğu 1025 ada 15 parseldeki arsanın ticaret, turizm ve konut alanı olması isteği onaylanmadı. Alsancak-Kahramanlar planının 1.5 numaralı uygulama kuralı ise kaldırıldı; içeriği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cffae62bafa5",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1024 ada 8 parseldeki arsanın ticaret, turizm ve konut alanı olması için sahipleri adına Meral Celep'in yaptığı itiraz onaylanmadı. Alsancak-Kahramanlar planının 1.5 numaralı uygulama kuralı ise kaldırıldı; içeriği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d5243decabc7",
+   "ozet": "İsmet Kaptan Mahallesi'ndeki 1045 ada 9 parselin ticaret, turizm ve konut alanı olması için arsa sahiplerinden Mustafa Emre Karcıoğlu'nun yaptığı itiraz onaylanmadı. Alsancak-Kahramanlar planının 1.5 numaralı uygulama kuralı ise kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2ad047990219",
+   "ozet": "İsmet Kaptan Mahallesi'nde Gazi Bulvarı üzerindeki yeşil alanda 12 m² yer, doğalgaz basıncını düzenleyen bölge istasyonuna ayrıldı; istasyon yalnızca yer altına yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:18dca5b93268",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1041 ada 15-17 numaralı arsaların belediyece parayla satın alınması 2010-2014 imar programında zaten yer aldığı için, önergedeki talep hakkında yeni bir karar alınmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:84c730734df8",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1023 ada 10 parseldeki yedi katlı tarihi Atlas Oteli'nin satın alınıp onarılarak Konak Kültür Merkezi yapılması önerisi kabul edilmedi, gündemden düşürüldü; gerekirse yeni dönemde değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bd4e51b111d3",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1155 ada 13, 14 ve 16 numaralı arsaların sahipleri adına Meral Celep'in, Alsancak-Kahramanlar bölgesi imar planının yapılaşma kurallarını anlatan notlarına yaptığı itiraz reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:230b0e54e3b8",
+   "ozet": "İsmet Kaptan Mahallesi'nde resmi kurum binası için ayrılan 1041 ada 15 ve 17 parsel numaralı arsaların parayla satın alınması, Konak Belediyesi'nin 5 yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:d89ac05d9e67",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1041 ada 15 ve 17 numaralı arsaların belediyece parayla satın alınmak üzere 2010-2014 yıllarını kapsayan imar programına eklenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a7025f6256e2",
+   "ozet": "İsmet Kaptan Mahallesi'ndeki 1039 ada 8 parsel numaralı arsa turizm ve ticaret alanı oldu; buraya toplam 104.000 m² inşaat yapılabilecek, bina yüksekliğinde sınır olmayacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cdf576ca4990",
+   "ozet": "İsmet Kaptan Mahallesi'nde EGS ve Güç Yapı şirketlerine ait 1039 ada 8 parseldeki 20.866,10 m²'lik arsanın Tasarruf Mevduatı Sigorta Fonu'nca satılması talebi reddedildi; sözleşmedeki bina yapılmadı, arsanın imar planı da yok.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:07b327a734d1",
+   "ozet": "İsmet Kaptan Mahallesi'ndeki 1039 ada 8 parselin turizm ve ticaret alanı olması kabul edildi (oy çokluğuyla). Arsada toplam 104.000 m2 inşaat yapılabilecek, bina yüksekliğine sınır konmadı; plan için Büyükşehir Belediyesi'nin işlemi bekleniyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:a0da3f019020",
+   "ozet": "İsmet Kaptan Mahallesi 1365 Sokak No:2'deki Emniyet Çankaya Hizmet Binası'nın (eski Tekel tütün deposu) yaklaşık 11.800.000,00 TL'lik restorasyonunda maliyetin %80'i 2012 bütçesine bırakıldı; katkı payı dışındaki parayı Emniyet karşılayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fd3e2e25dcc6",
+   "ozet": "İsmet Kaptan Mahallesi'nde Şevket Özçelik Sokağı'nın (eski 1379 Sokak) Hürriyet Bulvarı ile Şehit Nevres Bulvarı arasındaki kısmının taşıt yolundan yaya yoluna çevrilmesi kabul edildi; burası sevgi yolu olarak düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:6bac65c60011",
+   "ozet": "İsmet Kaptan Mahallesi'nde Şevket Özçelik Sokak'ın Hürriyet Bulvarı ile Şehit Nevres Caddesi arasında kalan, zaten yaya yolu olarak düzenlenmiş bölümünün planda da taşıt yolundan yaya yoluna çevrilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:dff023d4c5ef",
+   "ozet": "İsmet Kaptan Mahallesi 1365 Sokak No:2'deki tarihi eser olarak korunan yapıların projeleri hazırlanacak ve yapılar restore edilecek. Para Valilik fonundan istenecek, kalanını İzmir Emniyet Müdürlüğü ödeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:307aae8b2440",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1039 ada 8 parseldeki arsaya, yükseklik sınırı olmadan 104.000 m2 inşaatlı iş merkezi ve belediye hizmet alanı yapılması onaylanmadı. Üst ölçekli planı mahkeme durdurduğu için mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:a343cc235426",
+   "ozet": "İsmet Kaptan Mahallesi'ndeki 1039 ada 8 parsel numaralı arsa, iş merkezi ve belediye hizmet alanı olarak belirlendi; plan değişikliğinin kesinleşmesi için büyükşehir belediyesinin onayı gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:19dc61013a52",
+   "ozet": "İsmet Kaptan Mahallesi'nde, önceki planı mahkemece iptal edilen 1039 ada 8 parsel numaralı arsa için yeni plan kabul edildi: burada iş merkezi ve belediye hizmet binası yapılabilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:001125a9c999",
+   "ozet": "Konak'ın İsmet Kaptan Mahallesi'ndeki sokakların yol kaplaması için Konak Belediyesi'nin kredi borçlanmasına bağlı olarak 2008 yılına 1.000.000.00 YTL ek ödenek verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:6a6c5f7df1da",
+   "ozet": "İsmet Kaptan Mahallesi'ndeki sokakların yol kaplaması için 2008 bütçesine 1.000.000,00 YTL ek ödenek eklendi; para İller Bankası kredisinden karşılanacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d5ac50815d44",
+   "ozet": "İsmet Kaptan Mahallesi'nde Gazi Bulvarı ile 1362 sokağın kesişiminde, yer altına elektrik trafosu yapılması için 2.65 m x 3.65 m'lik yer ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:86998cfcc878",
+   "ozet": "İsmet Kaptan Mahallesi'nde Gazi Bulvarı ile 1362 Sokak'ın kesişimindeki refüjde, Gediz Elektrik'in istediği 2.65mx3.65m boyutundaki trafonun ağaçlara ve yeşil alana zarar vermeden yer altına yapılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:2146f1b64353",
+   "ozet": "İsmet Kaptan Mahallesi'ndeki sokakların yol kaplaması için İller Bankası'ndan 1.125.000,00 YTL kredi kullanılacak; işin toplam bedeli 1.500.000,00 YTL (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6c9a2d98fd53",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1023 ada 1 parseldeki 299 m2'lik tarihi binanın işletmesi, korunup halkın kullanımına açılması için 31.08.2009'a kadar aylık 50,00 YTL bedelle belediye şirketi Grand Plaza'ya verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3ed4c0cb31f9",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1023 ada 1 parseldeki 299 m2'lik tarihi binanın işletmesinin belediye şirketi Grand Plaza'ya devri için henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dae40cb6316d",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1039 ada 8 parselin iş merkezi ve kültürel tesis alanı olmasını sağlayan planı mahkeme iptal etmişti. Dava sürdüğü için henüz karar verilmedi; plan, kesin mahkeme kararından sonra değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:31f18ad59e1f",
+   "ozet": "İsmet Kaptan Mahallesi'nde iş merkezi ve kültür tesisi alanı yapılan 1039 ada 8 parseldeki arsanın mahkemece iptal edilen planı için henüz karar verilmedi; değerlendirmenin dava bitince yapılması konusu komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:9dc5b806c42d",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1039 ada 8 parseldeki arsanın mahkemece iptal edilen imar planı için henüz karar verilmedi; konu, Büyükşehir Belediyesi'nin yeni üst ölçekli planı onaylayıp göndermesinden sonra ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a4f9accf9c91",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1032 ada 2 parseldeki arsanın, B-5 yapılaşma düzeni korunarak özel sağlık tesisi alanına çevrilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:a010c9e7bb5d",
+   "ozet": "İsmet Kaptan Mahallesi'ndeki 1032 ada 2 parsel numaralı arsa özel sağlık tesisi alanı oldu; burada özel sağlık tesisi yapılabilecek. Bitişik düzende 5 katlık yapılaşma hakkı (B-5) değişmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:ddfbd4dd3894",
+   "ozet": "İsmet Kaptan Mahallesi'nde 1041 ada 17 parseldeki arsanın resmi tesis alanından ticaret alanına çevrilmesi, 1368 Sokak tarafında 5, Dokuz Eylül Meydanı tarafında 8 kata izin verilmesi onaylanmadı; plan aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:3e319517a510",
+   "ozet": "İsmet Kaptan Mahallesi'nde mahkeme kararıyla plansız kalan 1039 ada 8 parselin bir kısmı iş merkezi, bir kısmı kültür tesisi alanı oldu; toplam inşaat alanı arsanın en fazla 4,5 katı olabilecek, yükseklik serbest (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

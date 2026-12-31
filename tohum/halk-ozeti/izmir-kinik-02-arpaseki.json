@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:f7dd4f143b4d",
+   "ozet": "Kınık'ın Arpaseki Mahallesi'nde, halkın ortak kullanımındaki mera olan 109 ada 45 parsel numaralı arazi açık spor tesisi alanı olarak belirlendi; burada açık spor tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Arpaseki"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

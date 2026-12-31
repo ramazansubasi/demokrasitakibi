@@ -1,0 +1,21 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:d1fe336444ff",
+   "ozet": "Menemen'de Haykıran Mahallesi'ndeki 800 Sokak'tan Çukurköy Mahallesi Meydanı'na giden bağlantı yoluna, vefat eden Menemenli eski Adalet Bakanı Ahmet Kahraman'ın adı verildi; yolun adı \"Ahmet Kahraman Caddesi\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Haykıran"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Çukurköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

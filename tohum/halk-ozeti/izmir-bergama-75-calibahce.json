@@ -1,0 +1,56 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:8406ba20d61b",
+   "ozet": "Bergama Çalıbahçe Mahallesi'nde 123 ada 135 parsel ile 119 ada 46, 52, 53, 54, 55, 56, 57, 104, 105 ve 106 parsellerin imar planı değişikliği, İZSU görüşüne göre düzeltilmesi şartıyla kabul edildi; yeni kullanım metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Çalıbahçe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:2103512f38c8",
+   "ozet": "Çalıbahçe Mahallesi'nde 119 ve 123 adalardaki kireç üretim ve kırma tesisi alanının, doğal gaz hattı plana işlenerek 18.50 yükseklik sınırıyla sanayi alanına çevrilmesi kabul edildi (oy çokluğuyla); İzmir Büyükşehir Belediyesi onaylarsa kesinleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Çalıbahçe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:67649a3a18bc",
+   "ozet": "Çalıbahçe Mahallesi'nde yapılaşma kurallarını değiştirecek plan için henüz karar verilmedi. Dikili doğal gaz hattının güzergahı değiştiği için BOTAŞ'tan yeniden görüş alınacak; konu tekrar komisyona gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Çalıbahçe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:cfbcae00c5dc",
+   "ozet": "Çalıbahçe Mahallesi'nde yapılaşma kurallarını belirleyen imar planının değiştirilmesi önerisi için henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:504fc42e7fe3",
+   "ozet": "Çalıbahçe Mahallesi'nde 119 ada 53, 54, 55, 56 ve 57 parsel numaralı arsaların sanayi alanı olması ve buradaki yapılaşma koşullarının düzenlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Çalıbahçe"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

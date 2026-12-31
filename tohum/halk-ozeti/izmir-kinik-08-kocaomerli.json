@@ -1,0 +1,23 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kinik:a9b1028a90cc",
+   "ozet": "Kocaömerli Mahallesi'nde belediyeye ait 102 ada 5 ve 106 ada 2 parsel numaralı arsaların 200'er m²'lik kısmı, 2 su kuyusu açılması için 25 yıllığına bedelsiz olarak İZSU'nun kullanımına verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Kocaömerli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kinik:64cc1e83f8a3",
+   "ozet": "Kocaömerli Mahallesi'nde 2 su kuyusu açılması için 102 ada 5 parsel ve 106 ada 2 parseldeki belediye arsalarından toplam 400 m²'nin İZSU'nun kullanımına verilmesine henüz karar verilmedi; talep komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

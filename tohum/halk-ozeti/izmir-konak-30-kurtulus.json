@@ -1,0 +1,76 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:91b49769ba3e",
+   "ozet": "Kurtuluş Mahallesi'ndeki tarihi Manisa-Akhisar Oteli'nin korunması için yapılan plan değişikliğine, 7342 ada 1 parseldeki arsanın sahibinin itirazı reddedildi; plan, Büyükşehir'in onayladığı haliyle kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kurtuluş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fda98b219b02",
+   "ozet": "Kurtuluş Mahallesi'nde 7342 ada 1, 6, 7 ve 8 numaralı arsalar için Kemeraltı koruma planında yapılan değişiklik kabul edildi. Koruma kurulunun şartı üzerine, yapının batı bölümünde açılmak istenen geçiş plandan çıkarıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kurtuluş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:633ccc218fb8",
+   "ozet": "Kurtuluş Mahallesi'nde 7342 ada 1, 6, 7 ve 8 parsellerin imar planı değiştirildi; arsalara bölünmüş tarihi Manisa-Akhisar Oteli binası planda bir bütün olarak korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kurtuluş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3679ea25293d",
+   "ozet": "Kurtuluş Mahallesi'ndeki 380 ada 1 parselin imar planında \"korunması gerekli kültür varlığı\" olarak gösterilmesi kabul edildi; plan değişikliği Kültür Varlıklarını Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kurtuluş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:baac3e07c7c5",
+   "ozet": "Kurtuluş Mahallesi'ndeki 380 ada 1 parsel numaralı arsanın, korunması gereken kültür varlığı olarak imar planına işlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kurtuluş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:433c7c6e57ab",
+   "ozet": "Kemeraltı'nda İzmir Tarih Projesi için Güzelyurt Mahallesi'ndeki 203 ada 35 ve 75 parsel ile Kurtuluş Mahallesi'ndeki 381 ada 35 parsel numaralı arsaların parayla satın alınması, belediyenin 5 yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Güzelyurt"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kurtuluş"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

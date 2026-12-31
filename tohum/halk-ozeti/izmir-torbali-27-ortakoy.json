@@ -1,0 +1,56 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-torbali:6543faec3112",
+   "ozet": "Ortaköy Mahallesi'ndeki 170 ada 9 parsel numaralı arsanın bir kısmının akaryakıt ve servis istasyonu alanı olması kabul edildi. Başvuruyu arsa sahibinin vekili Serkan Ekinci yapmıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ortaköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:8ebcd7a60170",
+   "ozet": "Ortaköy Mahallesi'nde 170 ada 9 numaralı arsanın bir kısmına akaryakıt ve servis istasyonu yapılabilmesi için arsa sahibinin vekili Serkan Ekinci'nin sunduğu öneri hakkında henüz karar verilmedi; öneri İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:19cae6a11505",
+   "ozet": "Torbalı'nın Ortaköy Mahallesi'ndeki 170 ada 9 parsel numaralı arsa, akaryakıt ve servis istasyonu alanı oldu; arsa sahibinin hazırlattığı plan önerisi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ortaköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2d82b68c47cf",
+   "ozet": "Torbalı Ortaköy Mahallesi'ndeki 170 ada 9 parsel numaralı arsaya akaryakıt ve servis istasyonu yapılmasının önünü açacak plan onaylanmadı; güneyindeki yoğun yol ve kavşakta trafik tehlikesi oluşturabileceği belirtildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ortaköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:ce8e33c60e17",
+   "ozet": "Ortaköy Mahallesi Philsa Caddesi No:64'teki yeni jandarma binasına 40 metre duvar, 32 metre garaj ve nezarethane yapılması ile İlçe Jandarma Komutanlığı'nın büro mobilyası ihtiyacının belediyece karşılanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ortaköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

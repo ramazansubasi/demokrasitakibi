@@ -1,0 +1,904 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-urla:1455a5e4f227",
+   "ozet": "Güvendik Mahallesi'nde 2428 ada 34 parselin tamamı ile 14 parselin bir kısmında yapılaşma sınırı belirlendi: toplam inşaat alanı, arsa alanının en fazla 0.80 katı olabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2b121a3ac9cb",
+   "ozet": "Urla'nın Güvendik Mahallesi'nde yeni konutlar için ayrılan 2312 ada 9 parsel numaralı arsa, belediye hizmet alanına çevrildi; burada konut yerine belediye hizmet tesisi yapılabilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:b88906a88516",
+   "ozet": "Güvendik Mahallesi'ndeki 2416 ada 1, 2, 3 ve 4 parsel numaralı arsalarda binaların oturacağı yerin plana işlenmesi teklifi için henüz karar verilmedi; teklif incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:e632f2a965e8",
+   "ozet": "Güvendik Mahallesi'nde 2428 ada 14 ve 34 numaralı arsalarda ne yapılabileceğini değiştirecek plan önerisi için henüz karar verilmedi; konu daha ayrıntılı incelenmek üzere ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:4f7bce936c57",
+   "ozet": "Güvendik Mahallesi'nde 2428 ada 14 ve 34 parsel numaralı arsalarda ne yapılabileceğini değiştirecek plan önerisi için henüz karar verilmedi; öneri incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d2f66d2ae9f8",
+   "ozet": "Urla Güvendik Mahallesi'nde 2416 ada 1, 2, 3 ve 4 numaralı arsaların da bulunduğu konut alanında, binaların arsadaki yerini ve biçimini yeniden belirleyecek plan değişikliği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:d158f0014115",
+   "ozet": "Güvendik Mahallesi'nde kent parkı alanında kalan 2439, 2440, 2451, 2452, 2453, 2454, 2455 ve 2456 adalardaki arsaların tapusuna, belediyenin parayla satın alma kararını gösteren ve silinmiş olan not yeniden yazılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:db0e0c9031b0",
+   "ozet": "Güvendik Mahallesi'nde 2312 ada 9 parsel numaralı arsa, mahkeme kararı doğrultusunda konut alanı oldu; buraya bahçe içinde, bitişik olmayan, en fazla 2 katlı konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:575c07c89c1e",
+   "ozet": "Güvendik Mahallesi'ndeki arsaların tapu kaydına, belediyenin parayla satın alma işlemi başlattığını gösteren not konulmasına henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:6d2a8a4f70a3",
+   "ozet": "Güvendik Mahallesi'ndeki 2312 ada 9 parsel numaralı arsanın konut alanı yapılması teklifi için henüz karar verilmedi; teklif incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:171b21ab09c2",
+   "ozet": "Urla Güvendik Mahallesi'nde, iki plan paftasında farklı kullanımlarla gösterilen 2427 numaralı imar adasının (yapı adası) tamamının planda \"Tercihli Turizm\" alanı olması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e727d9220a53",
+   "ozet": "Güvendik Mahallesi'nde 2428 ada 14 parselin kuzeyindeki kaldırımın park ve 6.00 m x 4.00 m'lik elektrik trafosu alanına çevrilmesi, yer seçimi uygun bulunmadığı için onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:79dfc9c42377",
+   "ozet": "Güvendik Mahallesi'nde 2416 ada 1, 2, 3 ve 4 parsel numaralı arsalar için, binaların oturacağı yeri gösteren ve en az bina cephesi ile derinliği şartını sağlayan plan değişikliği hazırlanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:03124f5c3dc8",
+   "ozet": "Denizli Mahallesi'ndeki 3731 ada ile Güvendik Mahallesi'ndeki 2416 ada 1, 2, 3 ve 4 parsel numaralı arsalar hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:2fb1de9e57e6",
+   "ozet": "Güvendik Mahallesi'nde 2427 numaralı adanın planındaki \"2 katlı ayrık konut\" işareti kaldırıldı; adanın tamamı, turizm tesisi yapımına öncelik tanıyan \"tercihli turizm\" alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:064a72d4b7c2",
+   "ozet": "Güvendik Mahallesi'ndeki 2427 numaralı adanın, turizm tesisi yapılmasına da izin veren \"tercihli turizm\" alanı olarak planlanması için henüz karar verilmedi; teklif incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:078a6bfc5807",
+   "ozet": "Güvendik Mahallesi'nde 243/3 Sokak No:2 adresinin içkili yer açılabilecek bölgeye eklenmesi, yerleşim alanı içinde kaldığı için onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:507ce9f71e5a",
+   "ozet": "Güvendik Mahallesi 243/3 Sokak No:2 adresinin içkili yerler bölgesine alınması için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:45684f536093",
+   "ozet": "Güvendik Mahallesi'nde Kent Park alanındaki 2439, 2440, 2451, 2452, 2453, 2454, 2455 ve 2456 adalarda sayılan arsaların tapusuna, belediyenin buraları parayla satın alacağını gösteren ve silinmiş olan not yeniden konulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:5cf045323f5f",
+   "ozet": "Güvendik Mahallesi'nde 2428 ada 14 parselin kuzeyindeki kaldırım alanı, park alanına ve GDZ Elektrik'in bölgeye elektrik sağlaması için 6 m x 4 m'lik 1 trafo alanına çevrildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:3405fcf72e9b",
+   "ozet": "Güvendik Mahallesi'ndeki Kent Park alanında kalan arsaların tapusundan silinen, belediyenin parayla satın alacağını gösteren notların yeniden yazılması için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:a77aa2f7f023",
+   "ozet": "Güvendik Mahallesi'nde belediyeye ait 2461 ada 2 parseldeki 1.505,35 m²'lik eski mezarlık arsası, mezarlık olarak kullanılmak üzere 25 yıllığına İzmir Büyükşehir Belediyesi'ne verildi; süresi belirsiz olan önceki karar iptal edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:c8ed5951fcf4",
+   "ozet": "Güvendik Mahallesi'nde belediyeye ait 1.505,35 m²'lik arsanın (2461 ada 2 parsel) 25 yıllığına İzmir Büyükşehir Belediyesi'nin kullanımına verilmesi için henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:7d6a344c7565",
+   "ozet": "Güvendik Mahallesi'nde 243/3 Sokak No:2 adresinin, içkili işyeri açılabilecek yerler arasına alınması talebi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:0eb563557727",
+   "ozet": "Güvendik Mahallesi'nde 243/3 Sokak No:2 adresinin içkili işletme açılabilecek yerler arasına alınması için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8bf54e85ea98",
+   "ozet": "Güvendik Mahallesi'nde 2495 ada 1 parselin yaya yolunda kalan kısmının konut alanına çevrilmesi ve yakınındaki dere hattı, yaya yolları ve yeşil alanların yeniden düzenlenmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:827a0603a42a",
+   "ozet": "Güvendik Mahallesi'nde Kent Park alanında kalan 2439, 2440 ve 2451-2456 adalardaki arsalar 5 yıllık imar programına alındı; belediyenin bu arsaları parayla satın alacağına dair silinen not tapuya yeniden yazılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c2114a53038a",
+   "ozet": "Urla Güvendik Mahallesi'nde 2312 ada 9 parseldeki arsanın en fazla 2 katlı konut alanı yapılması onaylanmadı; benzer teklif daha önce de reddedilmişti, aynı gerekçeler sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:69958ed3c54a",
+   "ozet": "Şenay Aytaçlar adına Yusuf Baratalı'nın başvurusu kabul edildi: Güvendik Mahallesi'ndeki 2312 ada 9 parsel numaralı arsa konut alanı oldu; buraya bitişik olmayan, en fazla 2 katlı ev yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:3eab69fb4d36",
+   "ozet": "Güvendik Mahallesi'ndeki 2312 ada 9 parselin, bahçeli ayrı binalar halinde 2 katlı konut yapılabilecek alan olması için henüz karar verilmedi; teklif incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:7b86ab637d5c",
+   "ozet": "Güvendik Mahallesi'nde 2495 ada 1 ve 2 parsel numaralı arsalar ile kuzeyindeki dere ve çevresinde ne yapılabileceğini değiştirecek teklif için henüz karar verilmedi; teklif incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:3c28c4c8beae",
+   "ozet": "Güvendik Mahallesi'nde 2416 ada 1, 2, 3 ve 4 numaralı arsalarda ön ve yan bahçe mesafesi belirtilmeden 2 katlı ayrık yapılaşma isteği onaylanmadı; sorunun arsa sınırları yeniden düzenlenerek çözülebileceği belirtildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ab0583d8a33e",
+   "ozet": "Güvendik Mahallesi'nde belediye hizmetleri için bırakılmış alandan oluşan 2312 ada 9 parsel numaralı arsanın 2 katlı konut alanına çevrilmesi onaylanmadı; gerekçede kamu yararı olmadığı ve yeşil alan ihtiyacının karşılanmadığı belirtildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:5136c7fa635a",
+   "ozet": "Güvendik Mahallesi'nde 2331 ada 12 parselin güneydoğusundaki yaya yolunun \"tercihli kullanım alanı\"na çevrilmesi onaylanmadı; yer yaya yolu olarak kalıyor. Teklifi Hasan Balaban adına vekili Tuğba Öztürk vermişti.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:fe855a182e2f",
+   "ozet": "Güvendik Mahallesi'nde 2416 ada 1, 2, 3 ve 4 numaralı arsalarda ne yapılabileceğini değiştirecek plan için henüz karar verilmedi; konu daha detaylı incelenmek üzere ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:1412a063a33d",
+   "ozet": "Güvendik Mahallesi'nde 2416 ada 1, 2, 3 ve 4 parsel numaralı arsalarda ne yapılabileceğinin değişmesi konusunda henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:ce29b2de5e6d",
+   "ozet": "Güvendik Mahallesi'ndeki 2331 ada 12 parsel numaralı arsada ne yapılabileceğini belirleyen planın değiştirilmesi hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:620e25a3eba9",
+   "ozet": "Güvendik Mahallesi'nde 2312 ada 9 parsel numaralı arsa, belediye hizmet alanı yerine konut alanı olarak imar planına işlenecek; buraya bahçeli, ayrık ve 2 katlı konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:88542a46688c",
+   "ozet": "Güvendik Mahallesi 177 Sokak'taki TEMA Parkı'nın adı, vefat eden TEMA Vakfı Kurucu Onursal Başkanı anısına \"Hayrettin Karaca TEMA Parkı\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:e9cc01906505",
+   "ozet": "Güvendik Mahallesi 177 Sokak'taki \"TEMA Parkı\"nın adının \"Hayrettin Karaca TEMA Parkı\" olması için henüz karar verilmedi; konu incelenmek üzere Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:aea56d773eb4",
+   "ozet": "Urla Güvendik Mahallesi'nde 2336 ada 1 parselin güneybatısındaki parkta bulunan 5.00 x 7.00 metrelik elektrik trafosu yeri, 2499 ada 2 parselin kuzeyindeki parkın batısına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:5b9894583a20",
+   "ozet": "Güvendik Mahallesi'nde 2357 ada 1 parseldeki belediyeye ait 3072 m² alan ve içindeki 330 m² gazinonun kiracısından, salgın nedeniyle kapalı kaldığı dönemin kirası alınmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:a087313336dc",
+   "ozet": "Güvendik Mahallesi'ndeki belediyeye ait gazinonun kiracısından, salgında kapalı kaldığı Nisan, Mayıs, Haziran 2020 kirasının ve ödenmeyen yıllık kiranın faizinin alınmaması için henüz karar verilmedi; konu Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9c07f565d655",
+   "ozet": "Urla Güvendik Mahallesi'nde 2312 ada 33, 34, 35, 36, 52 ve 68 numaralı arsaların bulunduğu alandan 7 metrelik yol geçirilmesi onaylanmadı; meclis böyle bir yola gerek olmadığına ve tarım alanlarına baskıyı artıracağına karar verdi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:db23d50be7f9",
+   "ozet": "Güvendik Mahallesi'nde 2336 ada 1 parselin güneybatısındaki elektrik trafosu yeri, 2499 ada 2 parselin kuzeyindeki park alanının batısına taşındı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:c691f7522945",
+   "ozet": "Güvendik Mahallesi'nde 2336 ada 1 parseldeki trafo alanının 2499 ada 2 parselin kuzeyine taşınması için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:e707d1ac0114",
+   "ozet": "Güvendik Mahallesi'nde 2336 ada 1 parselin önündeki elektrik trafosu yerinin kaldırılıp aynı arsanın güneybatısına alınması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:f905227f2920",
+   "ozet": "Güvendik Mahallesi'nde 2336 ada 1 parselin önündeki elektrik trafosu yerinin kaldırılıp aynı arsanın güneybatısına alınması için henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:d5df47002dfc",
+   "ozet": "Güvendik Mahallesi'nde Hazine'ye ait, belediyenin elinde bulunan 77,93 metrekarelik taşınmazın 10 yıllık kullanım hakkı, URİT Urla İnşaat Turizm şirketine sermaye olarak verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:fcfb0120c135",
+   "ozet": "Güvendik Mahallesi'ndeki 77,93 m²'lik Hazine arsasının kullanım hakkının 10 yıllığına URİT Şirketi'ne sermaye olarak verilmesi için henüz karar verilmedi; konu incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:5df5e6d48681",
+   "ozet": "İskele, Denizli ve Güvendik mahallelerinde arsalarla deniz arasındaki kamuya ait alanın yeniden düzenlenmesi için yönetmelik hazırlanmasına henüz karar verilmedi; konu Kent Estetik Komisyonu'nda değerlendirilip yeniden görüşülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Denizli"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "İskele"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:d06406fe5919",
+   "ozet": "Güvendik Mahallesi'nde 141, 158 ve 160 sokakların kesiştiği yerde yapılacak parka \"Ferda Gürsoy\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:21c1e7be83be",
+   "ozet": "Urla'nın Güvendik Mahallesi'nde 992, 994 ve 995 parsel numaralı arsalara denk gelen yaya yolunun 7 metre olarak devam ettirilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:93566e6f0002",
+   "ozet": "Güvendik Mahallesi'nde 994 ve 995 parsellerin önünden kademeli geçen ve bu arsaları ikiye bölen yolun güzergâhının düzeltilmesi kabul edildi; yol 7 metre olarak devam edecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:0a4ebc36a37c",
+   "ozet": "İskele, Denizli ve Güvendik mahallelerinde arsalarla deniz arasındaki kamuya ait alanın yeniden düzenlenmesi için kural hazırlanması konusunda henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Denizli"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "İskele"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:75f3020d8789",
+   "ozet": "Urla Güvendik Mahallesi'nde 1618 numaralı arsanın doğusundan geçen yolun kenarı, mahkeme kararına uyularak arsa sınırına çekildi; düzenleme 1617 ve 1619 numaralı arsaları da kapsıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:b37501e0164a",
+   "ozet": "Güvendik Mahallesi'nde 7 ada 5 parsel numaralı arsa için 1999'da kabul edilen imar planı değişikliğinin çizimi bulunamadığından, eksik plan çiziminin o karara uygun olarak hazırlanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d45035fe582d",
+   "ozet": "Urla Güvendik Mahallesi'nde 1736 parsel numaralı arsadan geçen 7 m'lik yaya yolu, mahkeme kararı doğrultusunda imar planından kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:94b57895271b",
+   "ozet": "Güvendik Mahallesi'nde 1618 parselin doğusundan geçen yaya yolu, mahkeme kararı doğrultusunda arsanın sınırına kadar daraltılacak; bunun için hazırlanan plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:a4157dab72f9",
+   "ozet": "Güvendik Mahallesi'ndeki 1618 parsel numaralı arsada ne yapılabileceğini değiştirecek plan teklifi için henüz karar verilmedi; teklif incelenmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:2c7b44c0a338",
+   "ozet": "Güvendik Mahallesi'nde 1736 numaralı arsanın içinden geçen yolun plandan kaldırılması teklifi hakkında henüz karar verilmedi; teklif incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:b0ec4498dc06",
+   "ozet": "Güvendik Mahallesi'nde kadastro haritalarının yenilenmesi çalışmasında ekiplerle birlikte görev yapacak bilirkişiler seçildi: İsmail Şahin, Celal Günay, Gökhan Balıkçıoğlu, Osman Şahin, Yaşar Uncu ve Nihat Karasakal.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:3b288539b6e1",
+   "ozet": "Güvendik Mahallesi'nde 22-A uygulamasında (kadastro haritalarının yenilenmesi) görev yapacak altı bilirkişinin seçimi için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:3b51c9d5835d",
+   "ozet": "Güvendik Mahallesi'nde İzmir Şoförler ve Otomobilciler Odası'na ait 2245 ve 1000 parsel numaralı arsalar için yapılan talep reddedildi; bodrum kat yapılmasına engel bir durum görülmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:fce5d1e70366",
+   "ozet": "Güvendik Mahallesi'nde 2245 ve 1000 numaralı arsalardaki turistik tesis alanlarına ait plan kuralının uygulanması talebi için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:b41848afaf5c",
+   "ozet": "Güvendik Mahallesi'nin Çeşmealtı bölgesindeki bir parka, Urla'da trafik kazasında 18 yaşında hayatını kaybeden İlkay Matlı'nın adı verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:7bbcec219aeb",
+   "ozet": "Güvendik Mahallesi'nde Çeşmealtı'ndaki bir parka isim verilmesi talebi hakkında henüz karar verilmedi; talep incelenmek üzere Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:381fec06451d",
+   "ozet": "Güvendik Mahallesi'nde mezarlık olarak kullanılan, belediyeye ait 1777 numaralı arsa İzmir Büyükşehir Belediyesi'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:88d8c2238a43",
+   "ozet": "Güvendik Mahallesi'nde mezarlık olarak kullanılan 1777 parselin İzmir Büyükşehir Belediyesi'nin kullanımına verilmesi için henüz karar verilmedi; konu İmar ve Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fded7637b5c1",
+   "ozet": "Güvendik Mahallesi'nde 1344 parselin doğusundaki yeşil alanın ilköğretim okulu alanına, parselin güneyinin yeşil alana çevrilmesi, ilgili kurumun görüşü alınmadığı için onaylanmadı; mevcut plan aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:655025413373",
+   "ozet": "Urla Güvendik Mahallesi'ndeki 2325 parsel numaralı arsa ile doğusundaki kamuya bırakılmış alanın bir kısmı yeşil alana, bir kısmı otopark alanına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:c4b699d83a95",
+   "ozet": "Güvendik Mahallesi'nde Ören Caddesi, Mehmetali Aygüven Caddesi ve 193 Sokak'ın kesiştiği yerdeki parka Celal Çınar'ın adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:f32699969d06",
+   "ozet": "Güvendik Mahallesi'nde Ören Caddesi, Mehmetali Aygüven Caddesi ve 193 sokağın kesiştiği parka Celal Çınar adının verilmesi için henüz karar verilmedi; konu incelenmek üzere Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:127fe409e290",
+   "ozet": "Güvendik Mahallesi'nde ilkokul-ortaokul alanı olan belediyeye ait 1344 parselin güneyindeki 252 m² yeşil alana ayrıldı; buna karşılık parselin doğusundaki 263 m²'lik yeşil alan okul alanına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:cfb4cc888b89",
+   "ozet": "Güvendik Mahallesi'nde belediyeye ait 1344 parsel numaralı arsanın doğusundaki kamuya bırakılmış alanda ne yapılabileceğini değiştirecek plan önerisi için henüz karar verilmedi; öneri incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:4c0641d442ff",
+   "ozet": "Güvendik Mahallesi'nde ticaret ve otopark alanı olan 2325 parselin planını mahkeme iptal etmişti; karara uygun yeni plan kabul edildi. Arsanın bir kısmı yeşil alan, bir kısmı otopark olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:9bccf0ed73bf",
+   "ozet": "Güvendik Mahallesi'ndeki 2325 parsel numaralı arsada ne yapılabileceğini belirleyecek plan teklifi için henüz karar verilmedi; teklif incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d2b69cd78e6d",
+   "ozet": "Urla Güvendik Mahallesi'nde 1914 ve 1915 numaralı adalardaki arsaların arasına 7 metrelik yaya yolu konması kabul edildi; çevredeki arsalarda yürürlükteki yapılaşma ölçüleri de plana yazılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:13f9471e2c90",
+   "ozet": "Urla Güvendik Mahallesi'nde 1992 parsel numaralı arsanın hissedarlarından Hasan Ayer'in, İzmir'in geneli için hazırlanan çevre düzeni planına itirazı reddedildi; itiraz, planın yeşil kuşak koruma ve nüfus kurallarına aykırı bulundu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0fb44ee2ade6",
+   "ozet": "Urla Güvendik Mahallesi'nde 2325 parsel ve doğusundaki alana çocuk parkı ve otopark yapılması şimdilik onaylanmadı; bölgenin planını mahkeme iptal ettiği için konu, hazırlanacak yeni Urla-Çeşmealtı planında ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:01ea7bc9b41f",
+   "ozet": "Urla'nın Güvendik Mahallesi'nde 242/1 Sokak'taki 7 metrelik yaya yolu, mahkeme kararı uyarınca imar planından kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0095f8dd9910",
+   "ozet": "Güvendik Mahallesi'ndeki 662 numaralı arsanın hissedarları Hasan Ayer, Fatma İbolar, Nusret Şenel, Nevzat Akarçay, Fikret Karadeniz, Nadide Özkıdırır ve Ali Akbeniz'in, kentin yeni imar planına yaptığı itiraz reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:36f017939018",
+   "ozet": "Güvendik Mahallesi'ndeki 639 numaralı arsanın sahipleri Erdem Yücel ve Mükerrem Leloğlu'nun, İzmir'in kentsel bölge planına yaptığı itiraz reddedildi; arsa için planda değişiklik yapılmayacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:53031331aeb3",
+   "ozet": "Güvendik Mahallesi'ndeki 1845 parselin sahipleri Canpolat Yılmaz, Erdem Yücel ve Mükerrem Leloğlu'nun, kentin genel imar planına yaptığı itiraz kabul edilmedi; plan bu arsa için değişmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:803d77ef4022",
+   "ozet": "Güvendik Mahallesi Akyer Mevkii'ndeki 647 parsel numaralı arsanın sahipleri Dilek Bakır ve Hakkı Günenç'in kent planına yaptığı itiraz kabul edilmedi; arsada mevcut yapılaşma koşulları geçerli (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dd5415f7266f",
+   "ozet": "Urla'da Yelaltı, Sıra ve Güvendik mahalleleri ile Kuşçular'da arsaları olan İbrahim Ethem Günenç, Hakkı Günenç, Dilek Bakır, Melek Günenç, Gülsen Günenç ve Erol Ahmet Günenç'in plana itirazı reddedildi; arsalar kentsel gelişme alanına alınmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Sıra"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yelaltı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:77c8712b6701",
+   "ozet": "Güvendik Mahallesi'nde 242/1 Sokak'taki 7 metrelik yaya yolunun plandan kaldırılması onaylanmadı; yolla ilgili dava sürdüğü için yaya yolu planda kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4f229a8e6bc1",
+   "ozet": "Urla Güvendik Mahallesi'ndeki 242/1 Sokak, planda 7 metrelik yaya yolu oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:99adfef1be76",
+   "ozet": "Güvendik Mahallesi'nde 2325 parsel numaralı arsanın doğusundaki park ve otopark alanının yeniden düzenlenmesi kabul edildi; yeni düzenin ayrıntıları metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:81cc38f6513f",
+   "ozet": "Urla'da merkez mahalleleri, Zeytinalanı, Çeşmealtı, Denizli, Güvendik ve Özbek'te kamuya bırakılmış alanlarda toplam 36 trafo yeri belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Güvendik"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Özbek"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

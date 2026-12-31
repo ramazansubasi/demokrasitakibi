@@ -1,0 +1,32 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:f56fb3ca15e6",
+   "ozet": "Koyuneli Mahallesi'nde 162 ada 11 parseldeki arsanın 328,55 m²'lik kısmında belediyeye ait olan, Bozköy'ün içme suyu tesisleri için kullanım hakkı 1,00 TL bedelle İZSU'ya devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Bozköy"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Koyuneli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:de4da4f9f444",
+   "ozet": "Bozköy Mahallesi'nde belediye, kooperatifin 444 numaralı arsasına yeni yağhane yapacak. Karşılığında kooperatif, köy meydanındaki 170 m²'lik eski yağhaneyi 516 ve 518 numaralı arsalarıyla birlikte belediyeye bedelsiz devredecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Bozköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

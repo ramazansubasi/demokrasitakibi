@@ -1,0 +1,51 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kemalpasa:016a50b5cb0f",
+   "ozet": "Bağyurdu Kazımpaşa Mahallesi'nde 592 ve 482 numaralı yapı adalarının sınırları, arsaların cephe ve derinlik şartlarına uymaması ve Küçükparsa Deresi nedeniyle DSİ ve İZSU görüşlerine göre değiştirildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Bağyurdu Kazımpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:3662549b7a81",
+   "ozet": "Bağyurdu Kazımpaşa Mahallesi'nde 592 ve 482 numaralı yapı adalarının sınırlarının Küçükparsa Deresi de dikkate alınarak değiştirilmesi teklifi için henüz karar verilmedi; teklif İmar ve Çevre komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e059a2712303",
+   "ozet": "Bağyurdu Kazımpaşa Mahallesi'nde 592 ve 482 numaralı adalar ile çevresindeki konut alanları, park ve yolların yeniden belirlenmesi onaylanmadı; öneri, kurum görüşlerine uygun hazırlanmamıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Bağyurdu Kazımpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:20a3a8a4c274",
+   "ozet": "Bağyurdu Kazımpaşa Mahallesi'nde 592 ve 482 numaralı adalardaki arsaların imar planı, cephe ve derinlik şartlarına uymayan arsalar ve Küçükparsa Deresi nedeniyle değiştirildi; yeni kullanımın ayrıntıları metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Bağyurdu Kazımpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:98344b84f8fd",
+   "ozet": "Bağyurdu Kazımpaşa Mahallesi'nde Küçükparsa Deresi nedeniyle 592 ve 482 numaralı adalardaki arsaların yapılaşma planının değiştirilmesi için henüz karar verilmedi; öneri İmar, Tarım ve Çevre komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

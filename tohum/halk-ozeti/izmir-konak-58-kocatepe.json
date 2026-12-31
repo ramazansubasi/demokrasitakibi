@@ -1,0 +1,29 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:ed8158e95b01",
+   "ozet": "İl Çevre ve Şehircilik Müdürlüğü'nün plan itirazı reddedildi: Kocatepe'de 22 ada 14 parselin bir kısmı ilkokul ve ortaokul, kalanı park olacak; 2. Kadriye'de Aziz Elie Kilisesi'nin bulunduğu 3152 ada 10 parsel planda \"Kilise\" olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "1. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocatepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

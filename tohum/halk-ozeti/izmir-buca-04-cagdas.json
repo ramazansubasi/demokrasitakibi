@@ -1,0 +1,49 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-buca:c1fd2409e93b",
+   "ozet": "Şirinkapı, İzkent, Gaziler ve Çağdaş mahallelerindeki toplam 112.043 m2'lik alanın kentsel tasarım ve kent mobilyaları projesi için Dokuz Eylül Üniversitesi Mimarlık Fakültesi ile danışmanlık anlaşması yapılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Çağdaş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cb88f64312fd",
+   "ozet": "Buca'da Aziz Nesin Eğitim Merkezi, Türkan Saylan Çağdaş Yaşam Merkezi ve Olimpik Yüzme Havuzu'na 2 yıldızlı, Tarık Akan Gençlik Merkezi'ne 1 yıldızlı Engelsizmir Kırmızı Bayrak verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7a7d16194931",
+   "ozet": "Buca Evka-1'de 1203 Sokak No:7'deki semt merkezi, muhtarlık hizmetleri için en fazla 25 yıllığına Murathan ve Çağdaş mahalleleri muhtarlıklarının ücretsiz kullanımına verildi; belediye isterse bina hemen boşaltılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Murathan"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Çağdaş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ca99ad704945",
+   "ozet": "Buca Çağdaş Mahallesi'nde, Yavuz Selim Camii alanına dayanan 1252 Sokak'ın caminin yanından 10 metre genişliğinde bir yolla 1251 Sokak'a bağlanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Çağdaş"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

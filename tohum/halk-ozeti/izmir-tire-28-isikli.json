@@ -1,0 +1,32 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-tire:cd2f645094c0",
+   "ozet": "Boynuyoğun Mahallesi'nde belediyeye ait 124 ada 13 parsel numaralı arsanın kuzeydoğusundaki 44,78 m²'lik kısım, Boynuyoğun ve Işıklı'nın içme ve kullanma suyu için yeni sondaj kuyusu açılmak üzere İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Boynuyoğun"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Işıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-tire:220df7629be3",
+   "ozet": "Ali Ayyıldız, Meltem Hepşen, İbrahim Ülgüdür, Yekta Saçkesen, İsmail Tapkın ve Mustafa Maltepe'nin, Işıklı Mahallesi'nde tapuda \"metruk mezarlık\" yazan 111 ada 8 parselin sosyal tesise çevrilmesi önerisi onaylanmadı; önce imar planı yapılması ve kurumlardan görüş alınması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Işıklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

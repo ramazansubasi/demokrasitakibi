@@ -1,0 +1,34 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:59e91226c900",
+   "ozet": "Torbalı'nın Arslanlar Mahallesi'nde, Türkiye Elektrik İletim Anonim Şirketi'ne ait 762 parsel numaralı arsa trafo alanı olarak belirlendi; burada elektrik trafosu yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Arslanlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:05e5eabc3981",
+   "ozet": "Arslanlar Mahallesi'nde Türkiye Elektrik İletim Anonim Şirketi'ne ait 762 parsel numaralı arsanın trafo alanı olması için hazırlanan plan hakkında henüz karar verilmedi; öneri İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:e425f2c0143c",
+   "ozet": "Arslanlar Mahallesi'nde yol olarak kullanılan 421 ve 561 parsel numaralı belediye arsalarının Arslanlar Kavşağı sınırında kalan kısımları, toplam 418.167,36 TL karşılığında Karayolları Genel Müdürlüğü'ne devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Arslanlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

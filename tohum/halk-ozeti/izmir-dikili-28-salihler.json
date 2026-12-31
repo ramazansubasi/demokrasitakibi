@@ -1,0 +1,738 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-dikili:1a08f1fc4f04",
+   "ozet": "Salihler Mahallesi'nde 2060 parsel numaralı arsanın doğusundaki trafo binasının yeri için istenen plan değişikliğine henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:fb4b52dead6c",
+   "ozet": "Salihler Mahallesi'nde muhtarlığın dağıttığı arsalar, evini yapmış, 5 yıl köyde oturmuş, başka evi olmayan hak sahiplerine devredilecek. 31/12/2024'ten önce başvurup kalan taksitleri güncel değerle ödemek şart; arsa listesi karar ekinde.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:a06fbbfd49b5",
+   "ozet": "Salihler Mahallesi'ndeki arsaların devri için henüz karar verilmedi; konu incelenmek üzere Hukuk Komisyonu ile Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:1764f8280f5b",
+   "ozet": "Merkez, Çandarlı ve Salihler'deki semt pazarı esnafından alınan işgal ve temizlik ücreti hakkında henüz karar verilmedi; konu Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:45837014db05",
+   "ozet": "İşten çıkan ve çıkacak belediye personelinin kıdem ve ihbar tazminatları için İller Bankası'ndan borç alınmasına henüz karar verilmedi; konu Plan ve Bütçe Komisyonu'na gönderildi, 03/05/2024'te saat 16.00'daki toplantıda görüşülecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-bb:c761b3c584a7",
+   "ozet": "Dikili Salihler Mahallesi'nde 7 metrelik yolun bir kısmının parka katılması ve parkın içinde 2.70 m x 2.60 m'lik elektrik trafosu yeri ayrılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:0898ad5d01d3",
+   "ozet": "Salihler Mahallesi'nde 349 ada 2 parselin kuzeyindeki 7 metrelik yaya yolu 3 metreye düşürüldü, yeşil alan artırıldı; yolda kalan mevcut elektrik trafosunun yeri park alanı içinde plana işlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:e604425bd277",
+   "ozet": "Salihler Mahallesi'nde Salihleraltı Caddesi'nin devamında yol boyunca ticarete izin verilmesi onaylanmadı; caddenin bu kısmında yeni ticaret hakkı tanınmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:a26dadcc3046",
+   "ozet": "Salihler Mahallesi'nde Sahil Yolu Caddesi ve Ege Caddesi boyunca ticarete izin verilmesi teklifi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ed05a45c7ad6",
+   "ozet": "Dikili'nin Salihler Mahallesi'nde 262 ada 1, 179 ada 1, 318 ada 1 ve 263 ada 1 parsel numaralı arsaların çevrelediği yeşil alanın içinde 4.5 m x 2.7 m'lik yer elektrik trafosuna ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:a7a4a0e9cbcc",
+   "ozet": "Salihler Mahallesi'nde 263 ada 1 parseldeki Uçar İş Merkezi'nin mevcut trafosu, bulunduğu yere uygun olarak imar planına işlendi. İş merkezi yönetimi, trafoyu ve sorumluluğunu Gediz A.Ş.'ye devretmek istiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:22b3384df46f",
+   "ozet": "Salihler Mahallesi'ndeki 263 ada 1 parsel numaralı arsada ne yapılabileceğinin değiştirilmesi teklifi hakkında henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:cebf8d0729eb",
+   "ozet": "Salihler Mahallesi'nde geçmiş yıllarda da gece pazarı olan 254 ada 2 parseldeki arsa, 01/07/2020-31/08/2020 arasında yine gece pazarı için devletten kiralanacak. Kiralama işlemlerini Fatma Yasemin Delen yürütecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:11d415dc108e",
+   "ozet": "Salihler Mahallesi'nde 258 ada 24 ve 25 parsel numaralı arsalarda 3 kata izin verilmesi onaylanmadı; çevredeki binalar 2 katlı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:92ec0fbd2e46",
+   "ozet": "Salihler Mahallesi'ndeki 258 ada 24 ve 25 parsel numaralı arsalarda ne yapılabileceğini değiştirecek teklif için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:42391ceb36fc",
+   "ozet": "Salihler Mahallesi'nde zaten mezarlık olarak kullanılan 528 parsel ile çevresindeki tapuya kayıtlı olmayan alanın planda mezarlık olması kabul edildi; öneri Kültür ve Turizm Bakanlığı'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e27e9ec47711",
+   "ozet": "Salihler Mahallesi'nde 137 ada 5 parsel numaralı arsanın yakınındaki yeşil alanda 20 m²'lik elektrik trafosu yeri ayrılması, su idaresi İZSU'nun görüşüne uyulması şartıyla kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:309f2e50ffed",
+   "ozet": "Dikili'nin Salihler Mahallesi'nde, 271 ada 1 parsel numaralı arsanın yakınındaki elektrik trafosu alanı için hazırlanan imar planı değişikliği kabul edildi; değişikliğin ayrıntısı karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:0ade33a13903",
+   "ozet": "Salihler Mahallesi'nde 137 ada 5 parsel civarındaki trafo alanı için Gediz A.Ş.'nin istediği plan değişikliğinde komisyonun görüşü aynen kabul edildi; görüşün olumlu mu olumsuz mu olduğu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4c43620f6f6b",
+   "ozet": "Salihler Mahallesi'nde Uçar Sokak, Salihleraltı Caddesi'nin Uçar ve Kamelya sokakları arası ile Özgür Sokak'ın 281 ada 1 parsele kadarki kısmına cepheli binaların zemin katlarında dükkân gibi ticari kullanıma izin verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:6abf88bf3890",
+   "ozet": "Salihler Mahallesi'nde 271 ada 1 parsel numaralı arsanın civarındaki elektrik trafosu alanı için Gediz A.Ş.'nin plan değişikliği konusunda komisyonun kararı aynen kabul edildi; değişikliğin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:e8e73ba91c1e",
+   "ozet": "Salihler Mahallesi'nde Eğitimciler Sitesi karşısındaki parkta bulunan trafo alanı için Gediz A.Ş.'nin istediği plan değişikliğinde komisyon görüşü aynen kabul edildi; görüşün olumlu mu olumsuz mu olduğu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:3957fda4a8cb",
+   "ozet": "Salihler Mahallesi'nde Sahil Yolu olarak bilinen caddede binaların zemin katlarında ticaret yapılmasına ilişkin komisyon kararı aynen kabul edildi; komisyonun ne önerdiği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:e567f766d395",
+   "ozet": "Salihler Mahallesi'nde Sahil Yolu olarak bilinen caddedeki binaların zemin katlarında ticaret yapılmasına izin verilip verilmeyeceği konusunda henüz karar verilmedi; dosya incelendiği için görüşme ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:340b2c72b73f",
+   "ozet": "Salihler Mahallesi'ndeki Sahil Yolu'nda binaların zemin katlarında ticaret yapılmasına izin verilmesi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:2544cbae7e61",
+   "ozet": "Salihler Mahallesi'nde Eğitimciler Sitesi karşısındaki parkta bulunan trafo alanı için Gediz A.Ş.'nin plan değişikliği talebinde komisyon görüşü aynen kabul edildi; görüşün olumlu mu olumsuz mu olduğu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:28f7a78535cc",
+   "ozet": "Salihler Mahallesi'nde 137 ada 5 numaralı arsa civarındaki trafo alanı için Gediz A.Ş.'nin istediği plan değişikliğinde komisyon görüşü aynen kabul edildi; görüşün olumlu mu olumsuz mu olduğu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:7f4366167aac",
+   "ozet": "Salihler Mahallesi'nde Başaran Sitesi içinde, 47 Sokak'ın karşısındaki parkta bulunan trafo alanı için Gediz A.Ş.'nin istediği plan değişikliğinde komisyon görüşü aynen kabul edildi; görüşün olumlu mu olumsuz mu olduğu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:c9e6d4a8ac8e",
+   "ozet": "Salihler Mahallesi'nde 271 ada 1 numaralı arsanın civarındaki elektrik trafosu alanı için Gediz A.Ş.'nin istediği plan değişikliğinde komisyon raporu aynen kabul edildi; raporun olumlu mu olumsuz mu olduğu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:5811de28cda8",
+   "ozet": "Salihler Mahallesi'nde Eğitimciler Sitesi karşısındaki parkta bulunan trafo alanı için Gediz A.Ş.'nin istediği plan değişikliğine henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:c4d7485ee106",
+   "ozet": "Salihler Mahallesi'nde Başaran Sitesi içinde, 47 Sokak'ın karşısındaki parkta bulunan Gediz A.Ş. trafosunun yeri için istenen plan değişikliğine henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:d5ee2d04294d",
+   "ozet": "Salihler Mahallesi'nde 137 ada 5 parsel numaralı arsanın yakınındaki trafo alanı için Gediz A.Ş.'nin istediği plan değişikliğine henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:df656f685c33",
+   "ozet": "Salihler Mahallesi'nde 271 ada 1 parsel numaralı arsanın civarındaki Gediz A.Ş. trafo alanı için istenen plan değişikliği hakkında henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:34dc5e07c8d7",
+   "ozet": "Dikili'nin Salihler Mahallesi'nde 403 ada 1 parsel numaralı arsanın doğusunda zaten bulunan köşk tipi elektrik trafosunun imar planına işlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3721c058004e",
+   "ozet": "Dikili'nin Salihler Mahallesi'nde, 281 ve 301 numaralı adalar arasındaki yeşil alanda elektrik trafosu için yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0a323798a151",
+   "ozet": "Salihler Mahallesi'ndeki 423 parselin sahipleri Mustafa Oran ve H.E.S. İnşaat'ın plan itirazı ilke olarak uygun bulundu; bölgenin \"tercihli kullanım alanı\" yapılması talebi, önce üst planda değerlendirilmesi için Bakanlığa iletilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dac78d92c08e",
+   "ozet": "Salihler Mahallesi'ndeki 431 parselin sahipleri Emel Aras, Ali Yüceyurt, Hasan Ünlüçay, Dilek Keçeci, Songül Alıcı, Hasan Gümüş ve Bekir Özcan'ın plana itirazı ilke olarak uygun bulundu (oy çokluğuyla). Bölgenin \"tercihli kullanım alanı\" olması henüz kesinleşmedi; talep önce Çevre ve Şehircilik Bakanlığı'na iletilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ea75600789ae",
+   "ozet": "Salihler Mahallesi'nde 422 parselin sahibi H.E.S. İnşaat şirketinin plana itirazı ilke olarak uygun bulundu; bölgenin \"tercihli kullanım alanı\" olması talebi, önce üst planda değerlendirilmesi için Bakanlığa iletilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:97b46f036fb2",
+   "ozet": "Salihler Mahallesi'ndeki Ayko Sitesi'nde, 401 ada 1 numaralı arsanın doğusuna trafo yapılmasına ilişkin plan değişikliği önerisinde komisyon görüşü aynen kabul edildi; görüşün olumlu mu olumsuz mu olduğu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:dff39204424d",
+   "ozet": "Salihler Mahallesi'nde 281 ve 301 numaralı adalar arasındaki trafo yeriyle ilgili plan değişikliği için hazırlanan rapor aynen kabul edildi; raporun ne önerdiği karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:6738162599b8",
+   "ozet": "Salihler Mahallesi'nde 281 ve 301 numaralı adalar arasındaki trafo yerinin planda değiştirilmesi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:f174e0d11f7a",
+   "ozet": "Salihler Mahallesi'ndeki Ayko Sitesi'nde 401 ada 1 parsel numaralı arsanın doğusuna trafo yapılabilmesi için plan değişikliği önerisine henüz karar verilmedi; öneri İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0a605212204c",
+   "ozet": "Dikili Salihler Mahallesi'nde Ayko Sitesi'nin doğusundaki yeşil alanda elektrik trafosu için yer ayrılması onaylanmadı; öneri onaylı plan üzerinde hazırlanmamıştı ve mevcut planlar birbiriyle uyuşmuyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0f50c9ff8e44",
+   "ozet": "Dikili'nin Salihler Mahallesi'nde 281 ve 301 numaralı adalar arasında elektrik trafosu için yer ayrılması onaylanmadı; öneri onaylı plan üzerinde hazırlanmamıştı ve mevcut planlar birbiriyle uyuşmuyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:799085793bf4",
+   "ozet": "Salihler Mahallesi'nde Töyko Sitesi'ndeki parka ad verilmesine ilişkin öneri kabul edildi; parkın yeni adı karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5a960e43d93d",
+   "ozet": "Salihler Mahallesi'nde trafo ve su deposu için ayrılan 442 ada 1 parsel numaralı arsanın bölünmesi kabul edildi; arsadaki trafonun Gediz Elektrik Dağıtım şirketine devri gündemde.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:46f699c73f23",
+   "ozet": "Salihler Mahallesi'nde Töyko Sitesi'ndeki parka \"Musa Can Parkı\" adının verilmesi için henüz karar verilmedi; öneri İsimlendirme Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:3244adce7475",
+   "ozet": "Salihler Mahallesi'nde Ay-Ko Sitesi'nin doğusundaki trafo binasının Gediz A.Ş.'ye devri için plan değişikliğiyle ilgili komisyon kararı kabul edildi. İzsu'dan su ve kanal hattı raporu alınıp İzmir Büyükşehir Belediyesi'nin onayına gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:e298d1ef4fd6",
+   "ozet": "Salihler Mahallesi'nde 281 ve 301 numaralı adalar arasındaki trafo yeri için plan değişikliği kabul edildi. İzsu'dan su ve kanal hatları raporu alınacak; karar, İzmir Büyükşehir Belediyesi onaylarsa kesinleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e9f473aff405",
+   "ozet": "Dikili Salihler Mahallesi'nde iki arsanın kullanımı yer değiştirdi: 582 ada 4 parsele elektrik trafosu yapılabilecek, trafo yeri olan 582 ada 5 parsel ise altyapı tesislerine ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:cd8d8e4d0f87",
+   "ozet": "Salihler Mahallesi'nde Ay-Ko Sitesi'nin doğusundaki trafo binasının Gediz A.Ş.'ye devredilebilmesi için istenen plan değişikliği hakkında henüz karar verilmedi, konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:d247a2d0b44e",
+   "ozet": "Salihler Mahallesi'nde 281 ile 301 numaralı yapı adaları arasındaki elektrik trafosu yeri için istenen plan değişikliğine henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:39a44e99e74b",
+   "ozet": "Salihler Mahallesi Aktepe mevkisindeki 442 ada 1 numaralı teknik altyapı arsasının bölünmesi için hazırlanan plan değişikliğinde komisyon görüşü aynen kabul edildi; görüşün ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:4c502a0af02e",
+   "ozet": "Salihler Mahallesi'nde nereye ne yapılabileceğini belirleyen ayrıntılı imar planı önerisi hakkındaki komisyon kararı aynen kabul edildi; önerinin onaylanıp onaylanmadığı ve planın ayrıntıları metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:8ad623963fb1",
+   "ozet": "Salihler Mahallesi Aktepe mevkisinde altyapı tesislerine ayrılan 442 ada 1 numaralı arsanın bölünmesi için hazırlanan plan değişikliği hakkında henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:b1811e801559",
+   "ozet": "Salihler Mahallesi'nde nereye ne yapılabileceğini belirleyen ayrıntılı imar planı önerisi hakkında henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:7fe116a797ca",
+   "ozet": "Salihler Mahallesi'nde 582 ada 4 ve 5 parsel numaralı arsalar için hazırlanan imar planı değişikliği raporu aynen kabul edildi; arsalarda neyin değiştiği ve raporun olumlu mu olumsuz mu olduğu karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d8c94d9b69a8",
+   "ozet": "Salihler Mahallesi'ndeki park alanında, Tüm Halk Eğitimciler İşletme Kooperatifi için 2 adet köşk tipi trafo (kabin içinde elektrik trafosu) yeri ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e3bb6d0e4a7f",
+   "ozet": "Dikili'nin Salihler Mahallesi'nde 674 ada 1 parsel ve 679 ada 1 parseldeki konut arsalarının sınır ve biçiminin yeniden düzenlenmesi onaylanmadı; mevcut plan olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:79abfd525cf2",
+   "ozet": "Salihler Mahallesi Karamürsel mevkisindeki 679 ada 1 parsel ve 674 ada 1 parsel numaralı arsalarda yapılaşma kuralının değişmesi kabul edildi; arsa sahipleri birbirine bağlı kalmadan yapı ruhsatı alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:1c75141fc123",
+   "ozet": "Salihler Mahallesi Karamürsel mevkisindeki 679 ada 1 parsel ve 674 ada 1 parsel numaralı arsalarda ne yapılabileceğinin değişmesi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:ce009b067e21",
+   "ozet": "Salihler Mahallesi'nde elektrik ihtiyacı için iki adet köşk tipi trafo yeri ayrılması kabul edildi. Başvuruyu Tüm Halk Eğitimcileri İşletme Kooperatifi yaptı; plan, onay için İzmir Büyükşehir Belediyesi'ne gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:27541c4aff6a",
+   "ozet": "Dikili'nin Salihler Mahallesi'nde, 291 ada 3 parsel numaralı arsanın doğusundaki park alanının 7.5 m x 4.60 m'lik bölümü elektrik trafosu yeri olarak ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:b4a1f5de7280",
+   "ozet": "Salihler Mahallesi'nde elektrik ihtiyacı için iki adet köşk tipi trafo yeri ayrılmasına henüz karar verilmedi; Tüm Halk Eğitimcileri İşletme Kooperatifi'nin istediği plan değişikliği İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:66e66d3124b4",
+   "ozet": "Dikili Salihler Mahallesi'nde 674 ada 1, 678 ada 1 ve 679 ada 1 parsellerdeki konut alanlarının yeniden düzenlenmesi onaylanmadı; bu arsalarda mevcut plan aynen geçerli kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:64472b11fd34",
+   "ozet": "Dikili'nin Salihler Mahallesi'ndeki yeşil alanda, Eskişehir Beyazkent Site Evleri'ne ait 4.6 m x 7.5 m büyüklüğünde elektrik trafosu yeri ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:962a427b5d5a",
+   "ozet": "Dikili'nin Salihler Mahallesi'nde, park alanının içinde 4.60 m x 7.50 m'lik bir yer elektrik trafosu için ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:fc679594c9de",
+   "ozet": "Salihler Mahallesi Karamürsel mevkisindeki 678 ada 1, 679 ada 1 ve 674 ada 1 parsel numaralı arsalarda yapılabilecek konut sayısı 74'ten 60'a düşürüldü; arsa sahiplerinin ayrı ayrı ruhsat alabilmesinin yolu açıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:0f622cc24ba0",
+   "ozet": "Salihler Mahallesi Karamürsel mevkisindeki 678 ada 1, 679 ada 1 ve 674 ada 1 parsellerde yapılaşmanın ada bütünü yerine tek tek parsellere göre olması teklifi için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f959ac76087c",
+   "ozet": "Salihler Mahallesi Karamürsel mevkisindeki 673, 674, 675, 678 ve 679 ada 1 numaralı arsaların içine, arsaların nasıl bölüneceğini gösteren çizgiler eklenmesi onaylanmadı; mevcut plan aynen geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:5e922b430beb",
+   "ozet": "Salihler Mahallesi'ndeki belediyeye ait 517 ada 2 parsel numaralı arazinin Dikili Sol Sahil Sulama Birliği'nin kullanımına verilmesi için henüz karar verilmedi; talep İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:fa5a1ccf7c8d",
+   "ozet": "Salihler Mahallesi Karamürsel mevkiinde konut alanındaki 678/1, 679/1, 675/1, 674/1 ve 673/1 numaralı arsaların kendi içinde bölünebilmesi kabul edildi; arsalardan yer ayrılarak 7 metre genişliğinde yaya yolları açılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:1627f6a0670e",
+   "ozet": "Rıza Gök'ün Salihler Mahallesi Karamürsel mevkiindeki 678, 679, 675, 674 ve 673 ada 1 parsel numaralı arsalar için istediği imar planı değişikliği hakkında henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:816ce23dd3e4",
+   "ozet": "Salihler Mahallesi'nde 259 ada 12 parsel numaralı arsanın ticari amaçla kullanılabilmesi için istenen plan değişikliğine ön izin verilmedi; talep onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:79ca22563552",
+   "ozet": "Salihler Mahallesi'ndeki 259 ada 12 parsel numaralı arsada ne yapılabileceğinin değişmesi için istenen ön izne henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:a02c67f20d3c",
+   "ozet": "Salihler Mahallesi'nde 619 ada 2 parsel numaralı arsaya otel yapılması için istenen değişiklik, bölgedeki yapılaşmayı artıracağı gerekçesiyle onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:5c8e1e673658",
+   "ozet": "Salihler'deki 619 ada 2 numaralı arsada yapılmak istenen otel için Kayıkçıoğulları şirketinin istediği inşaat alanı artışına henüz karar verilmedi; konu İmar Komisyonu'na gönderildi. Arsada şu an 2 kata izin var.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Salihler"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

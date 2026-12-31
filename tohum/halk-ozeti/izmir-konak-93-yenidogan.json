@@ -1,0 +1,321 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:9e597e2e2b27",
+   "ozet": "Yenidoğan Mahallesi'nde krokide belirlenen sokak ve caddelere doğalgaz hattı çekilebilmesi için gereken izin ve taahhüt kabul edildi. Hatların 10 yıl içinde taşınması gerekirse masrafı belediye ödeyecek; sokak adları metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:f4ec4335901d",
+   "ozet": "Yenidoğan Mahallesi'nde 2342 ada 136 parselin güneybatısındaki park alanına GDZ Elektrik için 5.00 m x 8.00 m'lik elektrik trafosu yeri ayrılması onaylanmadı; burası park alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:723e4b904a53",
+   "ozet": "Yenidoğan Mahallesi'nde Gaziler Caddesi'ne bakan 8055 ada 1 parseldeki belediye hizmet alanının bir kısmına akaryakıt istasyonu yapılması onaylanmadı; yandaki özel sağlık tesisine 50 metre uzaklık şartı sağlanmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:1a50c79a242a",
+   "ozet": "Yenidoğan Mahallesi'nde 8055 ada 1 parseldeki arsanın Gaziler Caddesi'ne bakan kısmında akaryakıt ve servis istasyonu, kalanında en fazla 5 katlı belediye hizmet, sosyal, kültürel ve spor tesisi yapılabilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:68b35621c665",
+   "ozet": "Güney Mahallesi'nde 2601 ada 142 parseldeki spor alanının bir kısmına pazar yeri, otopark ve sosyal tesis, Yenidoğan Mahallesi'nde 41569 adaya spor tesisi ve park yapılmasına yönelik plan değişikliği onaylanmadı; mevcut plan aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Güney"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:c1fcbc9d9cbf",
+   "ozet": "Yenidoğan Mahallesi'nde Gaziler Caddesi üzerindeki 8053 ada 1 parsel ve 8054 ada 1 parselin belediye hizmet alanı yapılmasına gelen itiraz kabul edilmedi; iki arsa belediye hizmet alanı olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3fd25047117e",
+   "ozet": "Yenidoğan Mahallesi'nde 8053 ada 1 ve 8054 ada 1 parsel belediye hizmet alanı olarak kalıyor: Kiracı İzmir Şoförler ve Otomobilciler Esnaf Odası adına avukat Fuat Özcan Tokuş'un yer seçimine itirazı kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:76a74b1bbb4f",
+   "ozet": "Yenidoğan Mahallesi'nde 8053 ada 1 ve 8054 ada 1 parsel, yükseklik sınırı olmayan belediye hizmet alanı oldu. 41569 ada 4-13, 21 ve 22 parseller pazar alanına ayrıldı; 4-13'ü Konak Belediyesi parayla satın alacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b82b35ea647e",
+   "ozet": "Yenidoğan Mahallesi'nde Konak Belediyesi'ne ait 8053 ada 1 parsel ve 8054 ada 1 parsel belediye hizmet alanına ayrıldı; 21 ve 22 parselleri de kapsayan 41569 adada pazar yeri için alan ayrıldı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:47cefb4b3de5",
+   "ozet": "Yenidoğan Mahallesi'nde akaryakıt istasyonu görünen 8053 ada 1 parsel, 8054 ada 1 parselle birleşip yeni belediye binasına ayrıldı; yükseklik sınırı yok. 41569 adada 4-13 ile 21 ve 22 parseller pazar yeri olacak; 4-13 satın alınacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:0e6f68ec2d1e",
+   "ozet": "Yenidoğan Mahallesi'nde pazar yeri olarak ayrılan 8054 ada 1 parselde belediye binası ve halka açık sosyal-kültürel tesis yapılabilmesi kabul edildi. Pazar yeri 41569 adaya alınacak; belediye buradaki 4-13 arası parselleri satın alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:afe3eb449296",
+   "ozet": "Konak'ta Yenidoğan ile Güney mahalleleri arasındaki demiryolu geçidi için tasarlanan Ülkü Sineması Yaya Altgeçidi imar planına eklendi; 1140 ve 1137 sokakların kesişimindeki, demiryolu nedeniyle yapılamayan taşıt yolu plandan çıkarıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Güney"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:16f617e62b0b",
+   "ozet": "Yenidoğan Mahallesi'nde Konak Belediyesi'ne ait 8054 ada 1 parseldeki pazar alanına resmi kurum, ticaret ve sosyal kullanım ile yükseklik sınırı olmayan yapılaşma izni verilmesi onaylanmadı; arsa pazar alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:3c8e8a20c550",
+   "ozet": "Yenidoğan ile Güney mahalleleri arasındaki tren yolu geçidine Ülkü Sineması Yaya Alt Geçidi yapılması plana işlendi; 1140 ve 1137 sokakların kesişiminde tren yolu nedeniyle kullanılamayan araç yolu plandan kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Güney"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f6845bae4de8",
+   "ozet": "Yenidoğan Mahallesi'nde 2216 Sokak'ta, banliyö hattını geliştirme projesi kapsamında belirlenen yaya üst geçidinin imar planına eklenmesi kabul edildi; geçidin yeri planda otopark ve yeşil alanda kalıyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:b52d1454b928",
+   "ozet": "Yenidoğan Mahallesi'nde banliyö hattı üzerindeki 2216 Sokak'a, Büyükşehir Belediyesi'nin projelendirdiği yaya üst geçidinin yapılabilmesi için plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:a3e8c4c0b6ad",
+   "ozet": "Yenidoğan Mahallesi'nde 2342 ada 133 numaralı arsaya bitişik düzende 7 katlı özel sağlık tesisi yapılmasına izin veren plana itiraz kabul edilmedi; plan aynen kalıyor. Otopark ihtiyacı arsanın içinde karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:add40f95ac92",
+   "ozet": "Yenidoğan Mahallesi'ndeki 2342 ada 133 parsel numaralı arsaya özel sağlık tesisi yapılabilecek. Bitişik düzende 7 kat sınırı değişmedi; tesisin otopark ihtiyacı kendi arsası içinde karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:46ebb09c3b4c",
+   "ozet": "Yenidoğan Mahallesi'nde üzerinde ruhsatlı hastane bulunan 2342 ada 133 parsel, planda \"Özel Sağlık Tesisi\" olarak belirlendi. Yapılaşma koşulu (B-7) değişmedi; otopark ihtiyacı kendi arsası içinde karşılanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:698363f17ef8",
+   "ozet": "Yenidoğan Mahallesi 1137 Sokak'taki Yenişehir Zabıta Karakolu ile Saadet Mirci Evi için 3'er silahsız özel güvenlik görevlisinin şirketten hizmet alınarak artırılması kabul edildi; bunun için Valiliğe başvurulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2cb4689e1a6c",
+   "ozet": "Yenidoğan Mahallesi'nde 2342 ada 136 ve 137 numaralı arsaların bir bölümüne özel sağlık tesisi yapılabilecek; bina yüksekliği sınırı 21.80 metre olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7f811b6c10d4",
+   "ozet": "Yenidoğan Mahallesi'nde 2342 ada 136 ve 137 parsellerin bir kısmına en fazla 21.80 m yüksekliğinde özel hastane yapılabilecek; giriş çıkış 15.00 m'lik yoldan olacak, otopark hastanenin kendi arsasında çözülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b219c7efbf18",
+   "ozet": "Yenidoğan Mahallesi'nde 2342 ada 136 ve 137 numaralı arsaların bir kısmına, en fazla 21.80 metre yüksekliğinde özel sağlık tesisi yapılabilmesi için istenen değişiklik onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f26122f89e74",
+   "ozet": "Yenidoğan Mahallesi'nde Gürçeşme Caddesi üzerindeki Gürol Tarhan Parkı'nda, yer altında 2.65 m x 3.65 m büyüklüğünde 1 elektrik trafosu için yer ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:7506fd832408",
+   "ozet": "Yenidoğan Mahallesi'nde Gürçeşme Caddesi'ndeki Gürol Tarhan Parkı'na, Gediz Elektrik'in istediği 2.65mx3.65m boyutundaki trafonun yapılması, yeraltında olması ve ağaçlarla yeşil dokuya zarar vermemesi şartıyla kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:309e064933d7",
+   "ozet": "Yenidoğan Mahallesi'nde 2342 ada 136 ve 137 parsel numaralı arsaların bir kısmının özel sağlık tesisi alanı olması kabul edildi; burada yüksekliği en fazla 21.80 metre olan özel sağlık tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ca94f8cfbab9",
+   "ozet": "Yenidoğan Mahallesi'nde Mevlana İlköğretim Okulu'nun bulunduğu 2348 ada 235 ve 251 parsellerde, binanın arsa sınırından en az 5 m içeride yapılması şartı kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:70e8459d9c66",
+   "ozet": "Yenidoğan Mahallesi'nde Mevlana İlköğretim Okulu'nun bulunduğu 2348 ada 235 ve 251 parsellerde, binanın yoldan 5 m geride olması şartı yalnızca 1195 Sokak cephesinde kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Yenidoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

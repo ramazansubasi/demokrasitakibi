@@ -1,0 +1,47 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:1eb56f622418",
+   "ozet": "Alaşarlı, Pirinççi, Küçükören, Küre ve Kızılcaavlu'ya düğün salonu olarak da kullanılabilecek çok amaçlı sosyal tesisler, İzmir Valiliği ile ortak yapılacak. Küçükören, Küre ve Kızılcaavlu'da kapalı okulların yeri kullanılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küre"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küçükören"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kızılcaavlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:74fc5cf3bf65",
+   "ozet": "Küre Mahallesi'nin içme suyu için 296 ada 1 parseldeki belediye arsasının kuzey köşesinde 25 m²'lik yer, su kuyusu açılmak üzere 5 yıllığına İZSU'nun kullanımına verildi. Süre uzatımını gerekirse belediye meclisi ayrıca değerlendirecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küre"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:0a79fdf908b6",
+   "ozet": "Küre Mahallesi'ndeki belediyeye ait 296 ada 1 parselde 25 m²'lik yerin içme suyu kuyusu açılması için İZSU'nun kullanımına verilmesi konusunda henüz karar verilmedi; konu ortak komisyona gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küre"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

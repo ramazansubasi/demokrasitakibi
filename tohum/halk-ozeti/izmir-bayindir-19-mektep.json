@@ -1,0 +1,61 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bayindir:f93f2101fdc8",
+   "ozet": "Çırpı'daki Mektep Mahallesi'nde 198 ada 27 parseldeki 515,43 m²'lik arsanın belediyeye ait 104,55 m²'lik payı, arsanın diğer ortağı Nuray Örün'e satılacak; satış bedeli henüz belirlenmedi, değer tespitiyle belli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Mektep"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayindir:3ae5dfb95e37",
+   "ozet": "Çırpı'daki Mektep Mahallesi'nde 198 ada 27 parsel numaralı 515,43 m²'lik arsanın 104,55 m²'lik belediye payının diğer hissedar Nuray Örün'e satışı için henüz karar verilmedi; konu Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8355f312a460",
+   "ozet": "Bayındır'da parklara Muhtar Ahmet Aka (Atatürk), Muhtar İlyas Tuna (Cumhuriyet), Muhtar Namık Kemal Varolsan ve Hamit Kahyalar (Cami), Mahmut Akyavaş (İbrahim Çavuş), Orhan Kasap (Mektep) adları verildi. Karaveliler'deki sebze yükleme yerinin adı Talip Çıtır Ağa oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Karaveliler"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Mektep"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6bdd62c1178c",
+   "ozet": "Bayındır'da iki şehidin adını taşıyan sokakların adları, şehitlerin yaşadıkları mahallelere göre yer değiştirdi: Hasköy Mahallesi'ndeki sokak Şehit Kemal Hatipoğlu, Mektep Mahallesi'ndeki sokak Şehit Oktay Ardıç adını aldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Hasköy"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Mektep"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

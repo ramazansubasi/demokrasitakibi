@@ -1,0 +1,109 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-torbali:52d7563645f8",
+   "ozet": "Düğün salonu ücreti Türkmenköy'de 1.000 TL'ye, Yazıbaşı'nda 750 TL'ye, Yeniköy ve Yoğurtçular'da 600 TL'ye; halı saha Subaşı'nda 300 TL'ye, Karakuyu'da 200 TL'ye çıktı. İbrahim Erdemoğlu Spor Salonu 750 TL, nikâh salonu 500 TL oldu; işyeri ruhsatları da zamlandı.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Subaşı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Türkmenköy"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yazıbaşı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yeniköy"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yoğurtçular"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ba0a783c83c7",
+   "ozet": "Torbalı'nın Yoğurtçular Mahallesi'nde, 6449 Sokak'taki Köy Konağı'nın içinde bulunan düğün salonunun 2017 yılı ücreti 110,00 TL olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yoğurtçular"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:e6ae8d1a9b85",
+   "ozet": "Yoğurtçular Mahallesi 6449 Sokak'taki Köy Konağı'nın içinde bulunan düğün salonunun ücreti 110,00 TL olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yoğurtçular"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ef4ebfeb52d6",
+   "ozet": "Torbalı Belediyesi'nin 173.000.000 TL'lik 2017 bütçesi kabul edildi. Ayrancılar, Yazıbaşı, Pancar, Çapak ve Torbalı'da meydan, Türkmenköy ve Yoğurtçular'da mahalle konağı, Atatürk, Ayrancılar ve Yazıbaşı'nda düğün salonu için borç alınabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ayrancılar"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Pancar"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Torbalı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Türkmenköy"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yazıbaşı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yoğurtçular"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Çapak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:aec2742540ea",
+   "ozet": "Kararda \"Ayrancılar Mustafa Kemal Paşa\" diye geçen yerdeki 2375 parselde, imar kesintisinin yüzde 40'ı aşan kısmını belediye parayla satın alacak. Yoğurtçular Mahallesi'ndeki 469 m²'lik 173 parsel de belediye hizmetleri için satın alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yoğurtçular"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

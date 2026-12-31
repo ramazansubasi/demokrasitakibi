@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:1f1f40ff416f",
+   "ozet": "Menemen'de aynı adı ya da numarayı taşıyan yolların adları değişti: Fatih'te 2 numaralı sokak Papatya, Yanıkköy'de 501 Deniz, Günerli'de 1001 numaralı cadde Umut, Kesik'te 2001 Ümit oldu. Adı değişen başka yollar da var.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "9 Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

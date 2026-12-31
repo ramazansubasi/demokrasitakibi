@@ -1,0 +1,155 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:d3bcd23dec0f",
+   "ozet": "Buca Yeşilbağlar Mahallesi'ndeki 637/52 Sokak'ta binaların zemin katlarında, imar kurallarında izin verilen türden dükkân ve işyerleri açılabilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Yeşilbağlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:d5e604af767b",
+   "ozet": "Yeşilbağlar Mahallesi'nde 637/52 Sokak, dükkânların yerleştiği sokak sayıldı; 53040 ada 16 parseldeki binanın zemin katı ticaret için kullanılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Yeşilbağlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:2eee7505538e",
+   "ozet": "Yeşilbağlar Mahallesi'nde 637/36 Sokak'taki 7090 ada 1, 2 ve 3 parsel numaralı arsalarda binaların zemin katının ticaret için kullanılabilmesi isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Yeşilbağlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:5f36a4e54705",
+   "ozet": "Yeşilbağlar Mahallesi'nde 637/52 Sokak'taki 53040 ada 16 parsel numaralı arsada, binanın zemin katının ticaret için kullanılabilmesi isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Yeşilbağlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:802dc4be3e8a",
+   "ozet": "Yeşilbağlar Mahallesi'nde 637/39 sokağın, 53016 ada 24 parseldeki binanın zemin katında dükkân ya da iş yeri açılabilmesi için ticaret yapılan sokak sayılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Yeşilbağlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:89d4e7f0972d",
+   "ozet": "Yeşilbağlar Mahallesi'nde 7090 ada 1, 2, 3, 4 ve 5 parsellerin güney cephesinde zemin kata ticaret, üst katlara ticaret veya konut yapılmasını sağlayan koşulun kaldırılması onaylanmadı; mevcut koşul sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Yeşilbağlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:60c909de216a",
+   "ozet": "Yeşilbağlar Mahallesi'nde 7090 adadaki 1, 2, 3, 4 ve 5 numaralı arsaların bulunduğu adanın tamamına ticaret izni verilmesi onaylanmadı; ticaret yalnızca güney cephede yapılabilecek, 4 kat sınırı da aynı kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Yeşilbağlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:614a9d5076dc",
+   "ozet": "Buca'da Efeler Mahallesi 323, Yenigün Mahallesi 268/4, Göksu Mahallesi 682/9, Yeşilbağlar Mahallesi 679/19 ve 646/1 sokaklardaki binaların zemin katlarında, yönetmelikte belirtilen türde iş yerleri açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Efeler"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Göksu"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Yenigün"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Yeşilbağlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:7ca8d9881e51",
+   "ozet": "Yeşilbağlar Mahallesi'nde 647/19 ve 646/1 sokaklarda, Göksu Mahallesi'nde ise 682/9 Sokak'ın kentsel sit alanı ve koşullu konut alanları dışında kalan kısmında binaların zemin katlarının dükkân ya da iş yeri olarak kullanılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Göksu"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Yeşilbağlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6972ba97ff0b",
+   "ozet": "Buca'da Adatepe, Akıncılar ve Atatürk mahallelerindeki yeşil alanlarda, Yeşilbağlar Mahallesi'nde ise park alanında doğalgaz basınç düzenleme istasyonu için yer ayrıldı. Toplam 4 istasyonun her biri 4 x 4 metre olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Adatepe"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Akıncılar"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Yeşilbağlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cd9d294a0a82",
+   "ozet": "Buca Yeşilbağlar Mahallesi'nde 42134 ada 9 ve 10 parsel numaralı arsaların yolda kalan kısmının Buca Belediyesi'nce parayla satın alınması, ilçenin 5 yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Yeşilbağlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:a2073313c893",
+   "ozet": "Akın Simav Mahallesi'nde 6676 numaralı yapı adasının 340 Sokak ile 352 Sokak'a bakan kenarında, imar planındaki sınır çizgisinin tapu sınırlarıyla uyuşmayan yerlerinin düzeltilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Akın Simav"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:93e21b3a96df",
+   "ozet": "Akın Simav Mahallesi'nde 6676 numaralı yapı adasının 340 ve 352 sokaklara bakan cephesinde, plandaki yapı sınırı ile tapu sınırları arasındaki uyumsuzluğu gideren plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Akın Simav"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7e569290610e",
+   "ozet": "Akın Simav Mahallesi'nde konut alanındaki 662 ada 38 parsel numaralı tescilli arsanın belediye hizmet alanına çevrilmesi kabul edildi; karar Kültür Varlıklarını Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Akın Simav"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:cdc2f9652ed4",
+   "ozet": "Akın Simav Mahallesi'nde belediyeye ait 662 ada 38 parsel numaralı tescilli taşınmazın semt evi olarak kullanılabilmesi için imar planında belediye hizmetlerine ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Akın Simav"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:96efe9819a77",
+   "ozet": "Akın Simav Mahallesi'nde 662 adadaki tarihi eser kayıtlı 104 numaralı arsa konut alanından çıkarılıp yeşil alan, 103 ve 105 numaralı arsalar yol oldu; 33, 34, 35, 36, 38 ve 42 numaralı arsalar da plana tarihi eser olarak işlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Akın Simav"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-urla:e2c79ac0e5cc",
+   "ozet": "Barbaros Mahallesi'nde 7021 Sokak No:5 adresindeki işyerinin talebi kabul edildi; bu adres, içkili işyeri açılabilen bölgeye alındı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:38163614bcd4",
+   "ozet": "Barbaros Mahallesi'nde 7021 Sokak No:5'in içkili işletme açılabilecek yerler arasına alınması için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu ile Kent, Çevre, Kent Tarihi ve Turizm Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:74d03de009f8",
+   "ozet": "Barbaros Mahallesi'nde 103 ada 9 parseldeki 1.565,03 m²'lik arsanın tamamı, paket atık su arıtma tesisi yapılması için 25 yıllığına İzmir Su ve Kanalizasyon İdaresi'nin (İZSU) kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:45e261c72bc2",
+   "ozet": "Barbaros Mahallesi'nde 103 ada 9 parseldeki 1.565,03 m²'lik arsanın atık su arıtma tesisi yapılması için 25 yıllığına İzmir Su ve Kanalizasyon İdaresi'ne verilmesine henüz karar verilmedi; konu Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:bcd8a4b065d3",
+   "ozet": "Barbaros Mahallesi'nde belediyeye ait 104 ada 27 parseldeki 1.716,72 m²'lik arsanın 48,50 m²'si, su kuyusu açılabilmesi için 25 yıllığına İzmir Su ve Kanalizasyon İdaresi'nin kullanımına verildi. Süresi belirsiz olan eski karar iptal edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:c522f6c02d9b",
+   "ozet": "Barbaros Mahallesi'nde belediyeye ait 104 ada 27 parseldeki arsanın 48,50 metrekaresinin 25 yıllığına İZSU'nun kullanımına verilmesi için henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:10d437ae2b73",
+   "ozet": "Barbaros Mahallesi'nde lavanta gibi susuz tarıma uygun bitkilerin ekilip işleneceği proje için ilçe tarım, milli eğitim, halk eğitim ve Barbaros Köyü Kooperatifi ile işbirliği protokolünü imzalama yetkisi Başkan Vekili Murtaza Dayanç'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:eb31e2b918ab",
+   "ozet": "İçme suyu sıkıntısı yaşanan Barbaros Mahallesi'nde, belediyeye ait 143 ada 82 parseldeki arsanın 100 m²'lik kısmı su kuyusu açılması için 25 yıllığına İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:00431dafc2b5",
+   "ozet": "Barbaros Mahallesi'nde belediyeye ait 143 ada 82 numaralı arsanın 100 metrekaresinin su kuyusu açılması için İZSU'nun kullanımına verilmesine henüz karar verilmedi; konu Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:97521cc6bb05",
+   "ozet": "İçme suyu sıkıntısı yaşayan Barbaros Mahallesi'nin su ihtiyacı için, 136 ada 19 parseldeki belediye arsasının 25 metrekarelik kısmı 25 yıllığına İzmir Su ve Kanalizasyon İdaresi'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:b61a28ec8a6d",
+   "ozet": "Barbaros Mahallesi'nde belediyeye ait 136 ada 19 parseldeki 25 m²'lik alanın İzmir Su ve Kanalizasyon İdaresi'nin kullanımına verilmesi için henüz karar verilmedi; konu Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:3c97ca9c5ef5",
+   "ozet": "Barbaros Mahallesi'nde 178 ada 9 parseldeki 166,14 m²'lik arsa, üzerindeki yarım kalmış tek katlı yapıyla birlikte ihaleyle 10 yıllığına kiraya verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:a140e4204e9b",
+   "ozet": "Barbaros Mahallesi'nde 178 ada 9 parseldeki 166,14 metrekarelik taşınmazın Barbaros Köyü Tarımsal Kalkınma Kooperatifi'ne 10 yıllığına kiralanması için henüz karar verilmedi; konu incelenmek üzere Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1e09a459b9b6",
+   "ozet": "Urla Barbaros Mahallesi'ndeki 7032 numaralı sokağın adının \"Şehit Piyade Er Süleyman Dutak\" olarak değiştirilmesi onaylanmadı; bunun yerine sokağa şehidin adını taşıyan bir anı levhası takılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:22c99c802890",
+   "ozet": "Barbaros Mahallesi 7000 Sokak No:23'teki işyerinin içki satışı yapılabilen yerler arasına alınması onaylanmadı; işyeri içkili olarak çalışamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:990947ff77b0",
+   "ozet": "Barbaros Mahallesi'nde 7000 Sokak No:23 adresinin içkili yer açılabilecek alanlara eklenmesi için henüz karar verilmedi; konu incelenmek üzere İmar, Kent ve Çevre ile Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:f0691520ab14",
+   "ozet": "Barbaros Mahallesi'nde 138 ada 6, 145 ada 7 ve 194 ada 57 parsel numaralı arsalardan geçen yolun resmî hale getirilmesi için güzergâhı belirlendi. Yolun mera alanındaki yeri karar ekindeki krokide gösteriliyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:5f05d5e31bd6",
+   "ozet": "Barbaros Mahallesi'nde 138 ada 6, 145 ada 7 ve 194 ada 57 parsel numaralı arsaların üzerindeki yolun resmî hale getirilmesi için henüz karar verilmedi; konu daha ayrıntılı incelenmek üzere ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:90d698e8dfa3",
+   "ozet": "Barbaros Kütüphanesi'nin 2–14 Temmuz'daki “Permakültür Tasarım Sertifikası Kursu” için Türkiye Permakültür Araştırma Enstitüsü'nün kullanımına verilmesi onaylanmadı; enstitü talebinden kendisi vazgeçmişti.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:8e3b39b7fcf0",
+   "ozet": "Barbaros Mahallesi Kütüphanesi'nin 2-14 Temmuz'da permakültür kursu için Türkiye Permakültür Araştırma Enstitüsü'ne, günlük ücretle de başka etkinliklere açılması konusunda henüz karar verilmedi; konu daha ayrıntılı incelenmek üzere ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:4fa7580e00ac",
+   "ozet": "Barbaros Mahallesi'nde belediyeye ait 104 ada 27 parsel numaralı 1.716,72 m²'lik arsanın 48,50 m²'lik kısmı, su kuyusu açılması için İzmir Su ve Kanalizasyon İdaresi'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:de05f1c4990c",
+   "ozet": "Barbaros Mahallesi'nde belediyeye ait 104 ada 27 parseldeki arsanın 48,50 m²'lik kısmının İzmir Su ve Kanalizasyon İdaresi'nin kullanımına verilmesi için henüz karar verilmedi; konu Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:b6f31b304e2f",
+   "ozet": "Barbaros Mahallesi'nde 155 ada 3 parseldeki belediye binası, ortak hizmet projesi kapsamında 1 yıl süreyle Batı Urla Köyleri Derneği'nin kullanımına verildi. Proje için ilçenin en üst mülki amirinin izni alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:fc7bab5bfb77",
+   "ozet": "Barbaros Mahallesi'nde 155 ada 3 parseldeki belediye binasının Batı Urla Köyleri Derneği'nin kullanımına verilmesi için henüz karar verilmedi; konu incelenmek üzere Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:0efab973b341",
+   "ozet": "Barbaros Mahallesi'nde 106 ada 11 parseldeki yolun kamuya bırakılmasına izin verilmesi için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:872ee718d0c3",
+   "ozet": "Barbaros Mahallesi'nde 1587 parseldeki Barbaros Çocuk Köyü'nde müzik odası, kütüphane, konferans ve tiyatro salonu gibi kullanımları olan çok amaçlı salonun en çok 7.80 m (2 kat) yüksekliğinde olması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:34d7099f7271",
+   "ozet": "Barbaros Mahallesi'ndeki 1587 parsel numaralı arsanın imar planına yeni bir yapılaşma notu eklenmesi önerisi hakkında henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

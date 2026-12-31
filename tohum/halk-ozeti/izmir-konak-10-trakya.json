@@ -1,0 +1,55 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:d6cedafd5149",
+   "ozet": "Huzur ve Trakya mahallelerindeki Meltem Caddesi'nin adına \"Hüseyin Polat\" eklenmesi onaylanmadı. Eski Gültepe Belediye Başkanı Polat'ın adı, aynı caddeye konacak anıtsal bir eserde yaşatılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Huzur"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Trakya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:048dcc4b39c9",
+   "ozet": "Adem Yavuz Caddesi'nde 63'ten 137'ye kadar tek kapı numaralı yerlerin (1185/4 ile 2463 sokakları arası) Cengiz Topel Mahallesi'nden Trakya Mahallesi'ne geçirilmesi onaylanmadı; bu yerler Cengiz Topel'de kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Cengiz Topel"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Trakya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:6490e64d0b47",
+   "ozet": "Murat Mahallesi'nde Adem Yavuz Caddesi'nin çift numaraları ile 2476-2494 arası sokaklarda oturanların Trakya Mahallesi'ne geçme isteği reddedildi. Cengiz Topel Mahallesi'ndeki 2318 ada 64-99 numaralı arsaların Trakya'ya katılması da onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Cengiz Topel"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Murat"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Trakya"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

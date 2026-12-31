@@ -1,0 +1,35 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-cesme:a4920c8bb0da",
+   "ozet": "Belediye meclisinin 06.02.2002 tarihli Şubat toplantısının tutanak özetleri okundu ve kabul edildi (oy çokluğuyla). Üye Coşkun Kalkan, önergesinin tutanağa doğru yazılmadığını söyleyerek karşı çıktı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cesme:9282b8860d4d",
+   "ozet": "Ömer Akyüz, Ömer Tütüncüoğlu, Hasan Özçakır, Coşkun Kalkan ve Mustafa Cenger'in, otogara vefat eden meclis üyesi Ahmet Gören'in adının verilmesi önerisi gündeme alındı. 2001 bütçesi, yoksul aylıkları ve öğrenci burslarına henüz karar verilmedi, komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:cba68b262283",
+   "ozet": "Sakız Adası kardeş şehir oldu. Bakanlıkların görüşü alındıktan sonra Sakız'da açık hava tiyatrosu yapılması, Çakabey Kültür Merkezi olan eski kilisenin onarılıp ibadete ve sergilere açılması için AB hibesine başvurulması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:30192c872eb1",
+   "ozet": "İsmet İnönü Mahallesi'nde Adnan Menderes Bulvarı'ndaki belediye binasının, dershane işletmesi için Osman Aslan'a 5 yıllığına kiralanması kabul edildi. Çiftçi Malları Koruma Meclisi seçimi sonraki oturuma ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

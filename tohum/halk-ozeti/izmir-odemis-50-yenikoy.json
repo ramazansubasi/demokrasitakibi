@@ -1,0 +1,50 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:8ec438b17e7e",
+   "ozet": "Yeniköy Mahallesi'nde Çetin Altan Özvan'ın 637 parseldeki arazisine elektrik alabilmesi için, belediyenin 600,00 m²'lik çeşme ve meydan alanından (631 parsel) ücreti karşılığında en fazla 10 yıllığına yer altı elektrik kablosu geçirmesine izin verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yeniköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6a2ad7b2a852",
+   "ozet": "Muammer Demirkol'un Yeniköy Mahallesi'ndeki 278 m²'lik bahçeli evini (574 parsel), imam evi olarak kullanılması şartıyla belediyeye bağışlaması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yeniköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fbacf0b356ed",
+   "ozet": "Yeniköy Mahallesi'nin içme ve kullanma suyu ihtiyacı için belediyeye ait 727 parsel numaralı arsanın 200 m2'lik kısmı, 1 su kuyusu açılmak üzere 5 yıl süreyle ücretsiz olarak İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yeniköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c3ccc3444c74",
+   "ozet": "Ödemiş'in Yeniköy Mahallesi'ndeki Tepecik Sokak'ın adının \"Şehit Cengiz Topel Sokak\" olarak değiştirilmesi onaylanmadı; sokağın adı aynı kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yeniköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:1c5b10d2e8fa",
+   "ozet": "Alhatlı Mahallesi'nde belediyeye ait 153 ada 61 parsel numaralı mezarlık arsası, mezarlık olarak kullanılması şartıyla İzmir Büyükşehir Belediyesi'ne bedelsiz devredilecek; amacı dışında kullanılırsa geri alınabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Alhatlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:06386b08067c",
+   "ozet": "Bergama'nın Alhatlı Mahallesi'nde, Bergama Belediyesi'ne ait ve tapuda fıstık çamlığı olarak geçen arsanın (153 ada 16 parsel) bir kısmı mezarlık alanı olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Alhatlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

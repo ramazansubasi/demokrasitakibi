@@ -1,0 +1,63 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:4383ce5ce89b",
+   "ozet": "Pireveliler Mahallesi'nin adının \"Pirveliler Mahallesi\" olarak değiştirilmesi kabul edildi. Değişikliği, mahalle halkının talebiyle Muhtar Nihal Kaya istemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Pireveliler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:957c5022a604",
+   "ozet": "Belediye arsası üzerinde yapı kayıt belgeli yapısı olanlar, arsayı belediyeden değerinin tamamını 4 hafta içinde peşin ödeyerek satın alabilecek. 31/12/2017'den sonra yapılan yapıların arsaları ile park, okul ve sağlık alanları satılmayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-bergama:c3dc56b86352",
+   "ozet": "Ertuğrul Mahallesi'ndeki 1126 ada 26 parsel numaralı arsanın tapu devri onaylanmadı; belediye meclisinin bu konuda karar verme yetkisi olmadığı belirtildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ertuğrul"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:cc4501ef05c0",
+   "ozet": "Pireveliler Mahallesi'nin adının değiştirilmesi konusunda henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na ve Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:7ba637536a13",
+   "ozet": "Belediyenin Yerlitahtacı'daki 1.250,00 m², Ayaskent'teki 945,00 m² tarlası ile Pireveliler'deki 5.600,00 m² tarladaki 1/2 payı satılacak. Zafer'deki 1400 ada 7 parselde 10.320,66 m²'lik payın satışı ertelendi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ayaskent"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Pireveliler"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yerlitahtacı"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

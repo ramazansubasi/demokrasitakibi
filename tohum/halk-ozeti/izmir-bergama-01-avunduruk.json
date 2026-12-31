@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:f5ca8c8552c9",
+   "ozet": "Avunduruk Mahallesi'ndeki 103 ada 1 parsel numaralı 449,46 m²'lik belediye arsası, cami yeri olarak kullanılmak üzere 25 yıllığına ücretsiz olarak Diyanet İşleri Başkanlığı'nın kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Avunduruk"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

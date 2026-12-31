@@ -1,0 +1,23 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-menderes:5bd284e85d54",
+   "ozet": "Muhtar Veli Karakaya'nın Karakuyu Mahallesi'ne doğalgaz gelmesi için istediği, hatların 10 yıl içinde taşınması gerekirse masrafı belediyenin ödemesi taahhüdüne henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:db662b16f193",
+   "ozet": "Menderes'in Karakuyu Mahallesi'nde, ilçe belediyesine ait 101 ada 38 parsel numaralı arsaya, üreticilerin ürünlerini pazara göndermeden önce tartması için 3 m x 16 m boyutunda 60 tonluk kantar yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

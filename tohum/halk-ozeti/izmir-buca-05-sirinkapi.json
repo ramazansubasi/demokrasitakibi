@@ -1,0 +1,86 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-buca:38c834b5caac",
+   "ozet": "Barış, Çamlık, Dicle, Laleli, Menderes, Şirinkapı, Ufuk, Yaylacık ve Yiğitler mahallelerinde yaklaşık 208 hektarlık alanda nereye ne yapılabileceğini gösteren ayrıntılı planın yenilenmesi işine ilişkin teklif kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Barış"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Dicle"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Laleli"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Menderes"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Ufuk"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Yaylacık"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Yiğitler"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Çamlık"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Şirinkapı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:29477b416871",
+   "ozet": "Şirinkapı Mahallesi'nde Şehit Er Mehmet Çadırcı Caddesi ile Akıncılar Mahallesi'nde 551 Sokak'taki binaların zemin katında ticarete izin verildi. Tarihi koruma alanı ile planda koşullu konut alanı (TM ve TM1) olan kısımlar hariç.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Akıncılar"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Şirinkapı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:665dce3f4f2d",
+   "ozet": "Ufuk Mahallesi'nin sınırları genişletildi: Konak'ın mahalleleri, Bornova-Buca ilçe sınırı ve Şirinkapı Mahallesi arasında kalan, hiçbir mahalleye bağlı olmayan arazi Ufuk Mahallesi'ne bağlandı.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Ufuk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a464de5c0abc",
+   "ozet": "Buca'nın Şirinkapı Mahallesi'nde 1036 Sokak ile 1044 Sokak'ın kesişimindeki park alanında, elektrik trafosu için 4.60x7.50 m. boyutunda yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Şirinkapı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

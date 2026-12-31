@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-tire:3b49ebec5218",
+   "ozet": "Çayırlı Mahallesi'nde belediyeye ait 600,00 m²'lik 170 parsel numaralı arsanın 275.000,00 TL bedelle İzmir Büyükşehir Belediyesi'ne satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Çayırlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c7d7dffa05c5",
+   "ozet": "Tire'nin Çayırlı Mahallesi'ndeki 600 m²'lik 170 parsel numaralı arsa, kültür merkezi yapılmak üzere Tire Belediyesi'nden 275.000 TL'ye satın alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Çayırlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

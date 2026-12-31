@@ -1,0 +1,89 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:a1a0b6b27c0b",
+   "ozet": "Payamlı Mahallesi'ndeki Elmabelen Sokağı, bittiği yerden güneybatıya doğru 1125 ada 17 numaralı arsanın güney köşesine kadar uzatıldı; eklenen bölüm de aynı adı taşıyacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Payamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:7249e1b6cdd1",
+   "ozet": "Çamlı, Maltepe, Payamlı, Siteler, Yaka ve Yelki mahallelerinin sınırları, komşu ilçelerle anlaşılan ilçe sınırına göre belirlendi. Tapuda Yelki'de görünen 2340 ada 1 parsel numaralı arsa Çamlı Mahallesi sınırlarında kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Maltepe"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Payamlı"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Siteler"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yaka"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yelki"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:7bc38b0964bc",
+   "ozet": "Güzelbahçe ile Karabağlar arasındaki ilçe sınırının yaklaşık 8.120 metrelik kısmı belirlendi. Sınır, Narlıdere'den Seferihisar'a kadar Yaka ve Payamlı mahallelerini Karabağlar'ın Kavacık Mahallesi'nden ayırıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Payamlı"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:04f48601f32d",
+   "ozet": "Güzelbahçe ile Seferihisar arasındaki yaklaşık 8.320 metrelik ilçe sınırı belirlendi. Sınır, Çamlı ve Payamlı mahallelerinin Seferihisar'ın Gölcük, Gödence ve Çamtepe mahalleleriyle komşu olduğu hattan geçip Karabağlar sınırında bitiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Payamlı"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:b9198a228b3c",
+   "ozet": "Payamlı Mahallesi'nde belediyeye ait 103 ada 23, 124 ada 2 ve 126 ada 23 parsel numaralı taşınmazların müftülük hizmeti için Diyanet İşleri Başkanlığı'nın kullanımına verilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Payamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

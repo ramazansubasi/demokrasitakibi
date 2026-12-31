@@ -1,0 +1,121 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:32aff1e0a1ef",
+   "ozet": "Kemalpaşa'da Atatürk ve Soğukpınar mahallelerindeki KM-11 numaralı bölge otoparkının sınırı ve bu bölgede uygulanacak birim otopark bedeli yeniden belirlendi; yeni bedel karar ekindeki tabloda, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Soğukpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:94da8ea4a788",
+   "ozet": "Soğukpınar ve Atatürk mahallelerinin riskli alandaki kısımlarında tapu, imar ve hizmet sorunları için çalışma başlatılacak; burada yaşayanlar sürece katılacak, hazırlanacak yapılaşma planı meclise getirilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Soğukpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:29e5d647cf7c",
+   "ozet": "Soğukpınar ve Atatürk mahallelerinin bir bölümünü de kapsayan riskli alandaki tapu, imar ve kentsel hizmetlere ulaşma sorunları için henüz karar verilmedi; konu detaylı inceleme için yeniden komisyonlara gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Soğukpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:3d819b4f83d4",
+   "ozet": "Soğukpınar ve Atatürk mahallelerinin bir kısmını da içine alan riskli alandaki tapu, imar ve kentsel hizmetlere ulaşma sorunları için henüz karar verilmedi; konu ayrıntılı incelenmek üzere meclis gündeminde bırakıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Soğukpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:ae0bf24a5a30",
+   "ozet": "Barış Uçar, Muammer Altın, İsmail Bodur, Şaban Tak, Tevfik Uğur, Nejat Özden, Metin Yaşar, Okan Bildirici ve İzzettin Güler'in Soğukpınar ve Atatürk mahallelerindeki riskli alanda tapu ve imar sorunlarının çözülmesi önerisi için henüz karar verilmedi; öneri komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:ddeafc055938",
+   "ozet": "Soğukpınar, Atatürk ve 8 Eylül mahallelerindeki kentsel dönüşüm alanında İzmirgaz'ın uygun gördüğü yerlere doğalgaz bağlanabilecek. Hatların 10 yıl içinde yerinin değişmesi gerekirse tüm masrafı belediye ödeyecek; İzmirgaz'la protokol yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "8 Eylül"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Soğukpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:97075f016aaa",
+   "ozet": "Soğukpınar, Atatürk ve 8 Eylül'deki kentsel dönüşüm alanına çekilecek doğalgaz hatlarının 10 yıl içinde yeri değişirse tüm masrafı belediyenin ödemesi için henüz karar verilmedi; konu İmar, Plan Bütçe ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:183530045b9c",
+   "ozet": "Ulucak İstiklal, Ulucak Cumhuriyet ve Ulucak Mustafa Kemal Atatürk mahallelerinde, bölgenin elektrik ihtiyacı için 14 adet trafo yeri ayrılması kabul edildi. Trafo yerlerinin ölçüleri 8´5, 9´5 ve 8´15.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:e82087327494",
+   "ozet": "Ulucak İstiklal, Ulucak Cumhuriyet ve Ulucak Mustafa Kemal Atatürk mahallelerinde elektrik ihtiyacı için 14 trafo yeri ayrılması önerisi hakkında henüz karar verilmedi; öneri incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:1e7b4f4a3609",
+   "ozet": "Ulucak İstiklal, Ulucak Cumhuriyet ve Ulucak Mustafa Kemal Atatürk mahallelerinde toplam 12 yer, Gediz Elektrik Dağıtım A.Ş.'nin talebiyle elektrik trafosu alanı olarak plana işlendi; buralara trafo yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:f52eca1fcfb3",
+   "ozet": "Ulucak İstiklal, Ulucak Cumhuriyet ve Ulucak Mustafa Kemal Atatürk mahallelerinde Gediz Elektrik'in istediği 12 adet elektrik trafosu yeri için henüz karar verilmedi; plan değişikliği önerisi İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

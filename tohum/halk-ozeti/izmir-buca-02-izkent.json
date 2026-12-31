@@ -1,0 +1,44 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:8cb55f222efa",
+   "ozet": "Konak'ta Pazaryeri (680,00 TL) ve Aziziye (951,00 TL), Buca'da Çaldıran (340,00 TL), Çiğli'de İzkent (517,00 TL) mahallelerindeki ekmek büfelerini 5 yıl Grand Plaza şirketi işletecek; tutarlar ilk yılın KDV hariç bedeli.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Çaldıran"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İzkent"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Aziziye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Pazaryeri"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:e842d47c498d",
+   "ozet": "Yenigün Mahallesi'ndeki 292/21 Sokak ile İzkent Mahallesi'ndeki 1311 Sokak'ta binaların zemin katlarının dükkân ve benzeri ticari amaçla kullanılabilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Yenigün"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "İzkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

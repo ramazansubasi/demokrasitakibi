@@ -1,0 +1,37 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:cb5d6c52bba1",
+   "ozet": "Menemen'in Alaniçi, Karaorman, Çaltı, Telekler, Bozalan ve Turgutlar mahalleleri kırsal mahalle sayıldı. Köy yerleşimi özelliği taşımayan konut, turizm, ticaret, sanayi, depo ve akaryakıt yapıları ile bu amaçla planlanan alanlar kapsam dışında.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Alaniçi"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Bozalan"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Karaorman"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Telekler"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Turgutlar"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Çaltı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:2a88de17a176",
+   "ozet": "Tire'nin Küçükkömürcü Mahallesi'ndeki 139 ada 2 parsel numaralı arsanın mezarlık alanı olması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Küçükkömürcü"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

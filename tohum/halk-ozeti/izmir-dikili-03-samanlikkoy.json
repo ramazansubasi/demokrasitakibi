@@ -1,0 +1,104 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-dikili:064743011f0a",
+   "ozet": "Dikili ile Bergama arasındaki yaklaşık 70082 metrelik sınır, haritada gösterildiği şekliyle kabul edildi. Sınır, kuzeyde Kıratlı Mahallesi'nden güneyde Çandarlı Mahallesi'ne, Ege Denizi'ne kadar uzanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Demirtaş"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gökçeağıl"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kocaoba"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kıratlı"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Mazılı"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Samanlıkköy"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Yenice"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Çandarlı"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Çağlan"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "İsmetpaşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:a4130552a251",
+   "ozet": "Bahçeli, Demirtaş, Gökçeağıl, İslamlar, Kıratlı, Kızılçukur, Kocaoba, Mazılı, Samanlıkköy, Uzunburun ve Yenice mahallelerinde arsa ve arazi kayıtlarının yenilenmesi çalışmasında görev yapacak 6'şar bilirkişi seçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Bahçeli"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Demirtaş"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gökçeağıl"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kocaoba"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kıratlı"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kızılçukur"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Mazılı"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Samanlıkköy"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Uzunburun"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Yenice"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "İslamlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

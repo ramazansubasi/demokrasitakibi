@@ -1,0 +1,83 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-aliaga:7f388c2a1ca3",
+   "ozet": "Yüksekköy Mahallesi'nde Küme Evler No: 1'deki binanın (101 ada 1 numaralı parsel) muhtarlık binası olarak kullanımı iptal edildi; bina 2015'te muhtarlığın kullanımına verilmişti.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Yüksekköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-aliaga:a5e233a042ca",
+   "ozet": "Yüksekköy Mahallesi'nde muhtarlık binası yapılması için muhtarlığın kullanımına verilen 124 ada 1 numaralı arsayla ilgili karar iptal edildi; arsa artık muhtarlığın kullanımında değil.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Yüksekköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:31586aa19a50",
+   "ozet": "Aliağa'nın Yüksekköy Mahallesi'ndeki 68.600 m²'lik arsaya (126 ada 80 parsel) güneş enerji santrali kurulabilmesini sağlayan plan kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Yüksekköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fe2d3c13a463",
+   "ozet": "Aliağa Yüksekköy Mahallesi'nde 126 ada 80 parseldeki 68.600 m²'lik arsaya güneş enerjisi santrali kurulmasına yönelik plan, eksiklerin tamamlanması gerektiği için onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Yüksekköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b5be3b14376d",
+   "ozet": "Yüksekköy Mahallesi'ndeki 68.600 m²'lik 126 ada 80 parsel numaralı arsa, sahibinin talebiyle güneş enerji santrali alanı olarak belirlendi; burada güneş enerjisi santrali yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Yüksekköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c387788d323c",
+   "ozet": "Aliağa'nın Yüksekköy Mahallesi'ndeki 125 ada 50 parsel numaralı arsanın, artan ihtiyaç nedeniyle planda mezarlık alanı olarak belirlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Yüksekköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f66b8cac8ba8",
+   "ozet": "Yüksekköy Mahallesi'ndeki 125 ada 50 parsel numaralı arsa, artan ihtiyaç nedeniyle mezarlık alanı olarak belirlendi; arsanın belediyenin kullanımına verilmesi amaçlanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Yüksekköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

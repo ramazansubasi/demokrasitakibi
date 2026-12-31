@@ -1,0 +1,92 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-seferihisar:b3070866a387",
+   "ozet": "Payamlı Mahallesi'nde 5116 ada 14 numaralı, 234,12 m²'lik arsanın belediyeye ait 38,92 m²'lik payı, arsanın diğer ortaklarına satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Payamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-seferihisar:11e5ec27044c",
+   "ozet": "Payamlı Mahallesi'nde 5102 ada 8 parseldeki 241,26 m²'lik arsanın belediyeye ait 29,26 m²'lik hissesinin satılması ya da kat karşılığı anlaşmayla değerlendirilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Payamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:229a626c66e7",
+   "ozet": "Seferihisar'da istenen 8 elektrik trafosu yerinden yalnızca Camikebir Mahallesi'nde park alanlarındaki 2 trafo kabul edildi. Camikebir'de 119 ada 1 ve 2 parseldeki 1, Cumhuriyet'teki 3, Payamlı'daki 1 ve Hıdırlık'taki 1 trafo onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Camikebir"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Mersin Alanı"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Payamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:76a25d5374b5",
+   "ozet": "Payamlı Mahallesi'ndeki 790 parselin sahipleri Salih Değerli ve Mehmet Seyhan'ın, arsalarının planda eğitim alanı olmasına yaptığı itiraz kabul edilmedi; arsa planda eğitim alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Payamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9c4e9591ba2b",
+   "ozet": "Recep Metin Budak'ın Payamlı'daki 748, Doğan Onutgan'ın Payamlı'daki 749 ve Sabri Ürkmez'in Mersin Alanı'ndaki 1698 numaralı arsasının imar planı dışında bırakılması isteği kabul edilmedi; arsalar plan sınırı içinde kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Mersin Alanı"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Payamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:336a81aceff6",
+   "ozet": "Payamlı Mahallesi Galinos mevkisindeki 1356 parselin ortasından geçen 7 metrelik yaya yolu plandan kaldırıldı; burası en fazla 5 katlı ve 15.80 metre yüksekliğinde otel yapılabilecek turizm alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Payamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

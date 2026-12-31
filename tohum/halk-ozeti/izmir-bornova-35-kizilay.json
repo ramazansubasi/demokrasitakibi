@@ -1,0 +1,807 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:e09e73e70ee1",
+   "ozet": "Bornova Kızılay Mahallesi'ndeki 484/1 Sokak'ın şehir planında yanlışlıkla 15 metre yazılan yol genişliği 12 metre olarak düzeltildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:907bc17b7d4b",
+   "ozet": "Ergene Mahallesi'nde 474, 487 ve 472 sokaklar arasındaki 415 ada 4, 5, 6, 7, 8, 10, 11, 12, 20 ve 22 numaralı arsalarda belediye hizmet alanının ne için kullanılacağı mahkeme kararı üzerine plana yazıldı; kullanım türü metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:d991e8f99578",
+   "ozet": "Kızılay Mahallesi 478/1 Sokak No:16'daki Özel Bornova Belediyesi Yükseköğrenim Kız Öğrenci Yurdu'nun, binanın depreme dayanıklılığını inceleyen raporların sonucu üzerine kapatılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:72e8cb0219ed",
+   "ozet": "Ergene Mahallesi'nde 468 Sokak üzerindeki 179,03 m²'lik arsanın (3429 ada 13 parsel) belediyeye ait 145,03 m²'lik payının, arsanın diğer ortaklarına payları oranında satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:e1e85ee5edff",
+   "ozet": "Ergene Mahallesi 468 Sokak'taki 179,03 m²'lik arsada (3429 ada 13 parsel) belediyeye ait 145,03 m²'lik payın satılması için henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2ffe48996c6b",
+   "ozet": "Bornova Ergene Mahallesi'nde dinlenme ve eğlenceye ayrılan yeşil alanlarda 4.00 m x 8.00 m ve 5.00 m x 6.00 m boyutlarında 2 elektrik trafosu yeri ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:99d99aa59351",
+   "ozet": "Kızılay Mahallesi'nde 468 Sokak ve 478/1 Sokak'taki park alanlarında 4.00 x 8.00 ve 5.00 x 6.00 metrelik 2 elektrik trafosu yeri ayrılması kabul edildi; trafoyu yapacak kurum can ve mal güvenliği önlemlerini almak zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:25575c140263",
+   "ozet": "Kızılay Mahallesi'nin yenilenen imar planının, sınırı ve çevresiyle birlikte yeniden değerlendirilmesi için verilen 19 itiraz dilekçesi kabul edilmedi; plan değişmedi. İtiraz edenler: Necdet Akkuy, Lütfiye Bağarkası, Aysel Çolak Kaya, Recebiye Çetin, Kadir Çetin, Hakan Çetin, Ümmet Karaduman, Hamdiye Pekacar, Mustafa Gürgen, Fatma Aydoğan, Ömür Sultan Mermer, Rasim Korkmaz, Abdullah Kaya, Feride Taşkın, Nurettin Duman, Ayhan Yurt, Mustafa Naci Taşbaşı ve Selime Karabacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4fcd9520d915",
+   "ozet": "Bornova Kızılay Mahallesi'nin yenilenen imar planına Kuran İlimlerine ve Milli Kültüre Hizmet Vakfı'nın yaptığı itiraz kabul edilmedi; gerekli kurum görüşleri bulunmadığı için talep değerlendirilemedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:990fb5a26ed5",
+   "ozet": "Kızılay Mahallesi'nin yenilenen imar planına karşı eski planın geçerli kalması için verilen 16 itiraz dilekçesi kabul edilmedi; yeni plan değişmedi. İtiraz edenler: Zeynep Kuyucu, Emine Türkel, Mehmet Çelik, Emine Çelikkan, Hasan Yünlü, Muttalip Demirkol, Fahriye Erol, Kadriye Bilgiç, Emine Avdal, Fatma Yumru, Şaban Necip Bora, Hamdi Abay, Ayten Akıncı, Bülent Erben, Göksel Tümbelekciler ve Hüseyin Varlı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:eb56a4ca4f6f",
+   "ozet": "Kızılay Mahallesi'nin yeni imar planına İzzet Al, Meliha İşgüden, Nahit Ketboğa, Hüseyin Kaş, Sibel Kaş, Hasan Girgör, Nurten Sülük, Mustafa Anoz, Gülay Karahan, Enver Gül, Ali Rıza Çalkın ve arkadaşlarının 11 dilekçeyle yaptığı itirazlar kabul edilmedi. Arsaların kullanımı, yapılaşma koşulları ve arsalardan kesilen ortak alan payı planda değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:1c85cbd7a8c7",
+   "ozet": "Kızılay Mahallesi'nin yeni imar planına, tapuda Ergene Mahallesi'nde kayıtlı 412 ada 298 parsel ile 3429 ada 2 ve 3 parselin sahiplerinin yaptığı itiraz reddedildi; plan bu arsalar için değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:26ad95b4a1a2",
+   "ozet": "Kızılay Mahallesi'nin yenilenen imar planına, tapuda Ergene Mahallesi 359 ada 91 parsel olarak kayıtlı arsanın sahiplerinin yaptığı itiraz reddedildi; plan bu arsa için değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:2ccfdcce04de",
+   "ozet": "Kızılay Mahallesi'nin yeni imar planına, tapuda Ergene Mahallesi'nde kayıtlı 14153 ada 1 numaralı arsanın sahiplerinin yaptığı itiraz reddedildi; arsanın plan dışına çıkarılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:3ca63ae55bc7",
+   "ozet": "Kızılay Mahallesi'nin yeni imar planına 416 ada, 417 ada ve 435 adadaki bazı arsaların sahiplerinin yaptığı itiraz kabul edilmedi; plan bu arsalar için değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:4af25c535e77",
+   "ozet": "Kızılay Mahallesi'nin yenilenen imar planına 435, 439, 563 ve 3175 adalardaki bazı arsaların sahiplerinin yaptığı itirazlar reddedildi; plan bu itirazlar nedeniyle değiştirilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:5b1b6f9a9e1c",
+   "ozet": "Kızılay Mahallesi'nin yenilenen imar planına, 415 ada 2, 3, 4, 12, 20, 22 ve 367 ada 234 parsel numaralı arsaların sahiplerinin yaptığı itiraz reddedildi; plan bu arsalar için değiştirilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:8643fa6689b1",
+   "ozet": "Kızılay Mahallesi'nin yeni imar planına Ergene'deki iki arsa için yapılan itirazlar reddedildi: 4883 ada 3 parsel plana alınmadı, 229 ada 11 parsel ise zaten planın dışında. 4883 ada 3 parselin bölgesi ilerleyen yıllarda ele alınabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:89f262520638",
+   "ozet": "Kızılay Mahallesi'nin yenilenen imar planına 14280 ada 5, 8 ve 9 parsel ile 218 ada 1 parseldeki arsa sahiplerinin yaptığı itiraz kabul edilmedi; plan bu arsalar için değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:94a1ff2a5763",
+   "ozet": "Kızılay Mahallesi'nin yenilenen imar planına, tapuda Ergene'de kayıtlı 225 ada 4, 10 ve 17 numaralı arsaların sahiplerinin yaptığı itiraz reddedildi; plan bu arsalar için değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:ab8cf2e8bd0e",
+   "ozet": "Kızılay Mahallesi'nin yeni imar planına, tapuda Ergene Mahallesi'nde kayıtlı 500 ada 12 ve 13 ile 501 ada 5, 6, 7 ve 8 parsel sahiplerinin yaptığı itiraz reddedildi; plan bu arsalar için değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:acaffa7eb319",
+   "ozet": "Kızılay Mahallesi'nin yeni imar planına, tapuda \"Ergene\" olarak geçen 226 ada 5 ve 8 ile 227 ada 19, 21, 23 ve 24 parsel numaralı arsaların sahiplerinin yaptığı itiraz reddedildi; plan bu arsalar için değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:c10f404c4918",
+   "ozet": "Kızılay Mahallesi'nin yenilenen imar planına, tapuda Ergene olarak geçen 436 ada 442 parseldeki arsanın sahiplerinin yaptığı itiraz reddedildi; plan bu arsa için değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:3a8aa8fc1d2e",
+   "ozet": "Kızılay Mahallesi'nin yenilenen imar planına 436 ada 442 numaralı arsanın sahiplerinin yaptığı itiraz için henüz karar verilmedi; itiraz, incelenmek üzere İmar ve Kent Yenileme komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:6cc56bfa44a2",
+   "ozet": "Kızılay Mahallesi'nin yenilenen imar planına 230, 231, 4875, 4878 ve 4879 adalardaki bazı arsaların sahipleri itiraz etti; itirazlar hakkında henüz karar verilmedi, konu komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:70add4af349b",
+   "ozet": "Kızılay Mahallesi'nin yeni imar planına 14280 ada 5, 8 ve 9 parsel ile 218 ada 1 parseldeki arsaların sahipleri itiraz etti. İtirazlar için henüz karar verilmedi, konu komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:777e7c8c5d00",
+   "ozet": "Kızılay Mahallesi'nin yenilenen imar planına 435, 439, 563 ve 3175 adadaki bazı arsaların sahiplerinin yaptığı itirazlar hakkında henüz karar verilmedi; konu incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:85d5b821d691",
+   "ozet": "Kızılay Mahallesi'nde 359 ada 91 parsel numaralı arsanın sahipleri, mahallenin yenilenen imar planına itiraz etti. İtiraz hakkında henüz karar verilmedi, konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:98a5dc9f42e6",
+   "ozet": "Kızılay Mahallesi'nin yeni imar planına 412 ada 298 parsel ile 3429 ada 2 ve 3 parseldeki arsaların sahipleri itiraz etti. İtiraz hakkında henüz karar verilmedi, konu İmar ve Kent Yenileme komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:99c2099db3cd",
+   "ozet": "Kızılay Mahallesi'nin yenilenen imar planına, plan sınırı dışında kalan 4883 ada 3 parsel ve 229 ada 11 parsel sahiplerinin yaptığı itiraz için henüz karar verilmedi; konu İmar ve Kent Yenileme komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:9f89e2ccdb30",
+   "ozet": "Kızılay Mahallesi'nin yeni imar planına 415 ada 2, 3, 4, 12, 20, 22 parsel ve 367 ada 234 parseldeki arsaların sahipleri itiraz etti. İtirazlar için henüz karar verilmedi, konu incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:b4b852254618",
+   "ozet": "Kızılay Mahallesi'nde 225 ada 4, 10 ve 17 numaralı arsaların sahipleri, mahallenin yeni imar planına itiraz etti. İtiraz hakkında henüz karar verilmedi, konu komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:b94cc4e98be7",
+   "ozet": "Kızılay Mahallesi'nde 359 ada 13 numaralı arsanın sahipleri, mahallenin yenilenen imar planına itiraz etti. İtiraz hakkında henüz karar verilmedi, konu incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:ba04e0ce707f",
+   "ozet": "Kızılay Mahallesi'nin yenilenen imar planına 14153 ada 1 parseldeki arsanın sahipleri itiraz etti. İtiraz hakkında henüz karar verilmedi, konu İmar ve Kent Yenileme komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:e8235d7ce8f2",
+   "ozet": "Kızılay Mahallesi'nin yeni imar planına 226 ada 5 ve 8 ile 227 ada 19, 21, 23 ve 24 numaralı arsaların sahiplerinin yaptığı itiraz için henüz karar verilmedi; konu İmar ve Kent Yenileme komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f8a5e14c9fc8",
+   "ozet": "Kızılay Mahallesi'nin yeni imar planına 500 ada 12, 13 ile 501 ada 5, 6, 7, 8 parsel sahiplerinin yaptığı itiraz hakkında henüz karar verilmedi; konu imar ve kent yenileme komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1f9dd8045dc3",
+   "ozet": "Kızılay Mahallesi'nde Bornova Çayı'nın kuzeyindeki yaklaşık 30 hektarın yeni yapılaşma planı değiştirilerek kabul edildi: binalar hiçbir cepheden 6 katı (18.80 metre) geçemeyecek; ilkokul, sağlık, sosyal tesis ve belediye binaları en çok 4 kat olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a57a2b0738de",
+   "ozet": "Bornova'nın Kızılay Mahallesi'nde, Bornova Çayı'nın kuzeyindeki yaklaşık 30 hektarlık alanda nereye ne yapılabileceğini gösteren ana plan yenilendi. Yapılaşmada neyin değiştiği karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:a05e717af9a1",
+   "ozet": "Depremde orta ve ağır hasar alan ya da riskli sayılan binaların yenilenmesi için ek yapılaşma kuralları ve Evka 4'ün güneyi, ilçe merkezi ve Pınarbaşı'nın da olduğu 5 bölge kabul edildi; Büyükşehir'in onayına sunulacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:219ccd2362c3",
+   "ozet": "Kızılay Mahallesi'nde Bornova Çayı'nın kuzeyindeki yaklaşık 30 hektarlık alanın yapılaşma planı yenilendi: gelişme konut alanlarında 6 katlı ayrık binalar yapılabilecek, yeşil alan ve yol gibi ortak alanlar artırılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f23c2d57a93d",
+   "ozet": "Kızılay Mahallesi'nde Bornova Çayı'nın kuzeyindeki yaklaşık 30 hektarlık alanda yapılaşma kurallarının yenilenmesi için henüz karar verilmedi; teklif incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:5c2729248730",
+   "ozet": "Ergene Mahallesi'nde 435 ada 458 parseldeki 202,00 m²'lik belediye arsası, imar barışı kapsamında Zeynep Güngör'ün mirasçılarına hisseleri oranında satılacak; satış bedeli daha sonra belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:0189492c8bbe",
+   "ozet": "Ergene Mahallesi'nde belediyeye ait 3428 ada 18 parseldeki 55,00 m²'lik arsa, üzerindeki yapının imar barışı belgesine dayanılarak Hüseyin Namlı'nın mirasçılarına hisseleri oranında satılacak; satış bedeli henüz belirlenmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:90abc26a9091",
+   "ozet": "Tapuda Ergene, adreste Kızılay Mahallesi'nde görünen 4873 ada 10 parseldeki 211,00 m²'lik belediye arsası, imar barışı kapsamında Şükran Öztokat'ın mirasçılarına satılacak; fiyat, değer belirleme komisyonunun biçtiği bedel olacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:b459cfbfaba8",
+   "ozet": "Belediyenin tapuda Ergene Mahallesi'nde kayıtlı 3428 ada 18 parseldeki 55,00 m²'lik arsasının, üzerindeki yapı kayıt belgeli konut nedeniyle Hüseyin Namlı'nın mirasçılarına satışı için henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a569af27cf12",
+   "ozet": "Kültürpark'taki büfe ile Umurbey'de Liman Caddesi, Kızılay ve Sasalı'daki sosyal tesisleri 31/07/2024'e kadar 5 yıl daha belediye şirketi Grand Plaza işletecek. Bedeller protokolde, karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Sasalı Merkez"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:d418c7b1f712",
+   "ozet": "Kızılay Mahallesi 478/1 Sokak No: 16'daki belediyeye ait yükseköğretim kız öğrenci yurdunun kurucu temsilcisi Belediye Başkanı Mustafa İduğ oldu; yurdun açma, kapatma, devir ve taşıma işlemlerini o yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f9fa5fd76d4a",
+   "ozet": "Kızılay Mahallesi 478/1 Sokak No: 16'daki belediye binası, üniversite öğrencileri için kız öğrenci yurdu olacak; yurdu açma, kapatma ve devretme işlemleri için Belediye Başkanı Olgun Atila'ya yetki verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:df8751e5621c",
+   "ozet": "Bornova Kızılay Mahallesi'nde ilkokul için ayrılan 3115 ada 20 parselde binanın arsa sınırlarına bırakacağı mesafe ve yapılaşma koşulu değişti; yeni ölçüler karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:6719ffa07320",
+   "ozet": "Ergene ve Kızılay mahallelerinde, 498 ile 719 sokaklar arasındaki ilkokul arsasında (3115 ada 20 parsel) toplam inşaat alanı en fazla arsa alanı kadar olacak; güneyde bırakılacak boşluk 20 metreden 5 metreye indi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:44176a0a3114",
+   "ozet": "Kızılay Mahallesi'nde 719, 707 ve 498 sokaklar arasındaki 3.500,00 m²'lik belediye arsası (3115 ada 20 parsel), 25 yıllığına Milli Eğitim Bakanlığı'nın kullanımına verildi. Arsa planda yol, yeşil alan ve ilkokul alanında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:fa3725358655",
+   "ozet": "Ergene-Kızılay Mahallesi'nde 498 ile 719 sokaklar arasındaki 3115 ada 20 parsel numaralı arsada, İl Milli Eğitim Müdürlüğü'nün istediği imar planı değişikliği için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2c93cab9ef48",
+   "ozet": "Bornova Ergene Mahallesi'nde, planda yol ve otopark olarak ayrılan 464 Sokak 8 ve 14 numaradaki yapılar ile eski 95 ada 2 parseldeki yapının belediyece parayla satın alınması 2014-2018 imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:eb186f81b905",
+   "ozet": "Ergene Mahallesi 464 Sokak'ta 8 ve 14 numaradaki yapılar ile eski 95 ada 2 parseldeki yapı, belediyenin parayla satın alması için imar programına eklendi (oy çokluğuyla). Burası planda yol ve otopark alanı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:2774f47991a5",
+   "ozet": "508, 513/1 ve 513/2 sokaklar arasındaki 474 ada 158 numaralı arsanın 2 katlı bitişik konut alanında kalan kısmının otopark alanına çevrilmesi onaylanmadı; bu kısım konut alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:e5605fc3b69a",
+   "ozet": "Ergene-Kızılay'da 508, 513/1 ve 513/2 sokaklar arasındaki 474 ada 158 numaralı arsanın bulunduğu bölgede ne yapılabileceğinin değişmesi için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:aa831ad42be8",
+   "ozet": "Erzene'de imar ve 3.00 x 6.00 metrelik trafo yeri, Kızılay'da kentsel dönüşüm, Doğanlar'da otoyol ve dere hattı, Kazımdirik'te 64 ada 195 ve 196 parsellerle ilgili talepler dahil 8 dosyada henüz karar verilmedi; dosyalar komisyonda bekleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Doğanlar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:933bd5c62a3b",
+   "ozet": "Aşık Veysel Rekreasyon Alanı, Sasalı Doğal Yaşam Parkı ve Eski Havagazı Fabrikası'ndaki sosyal tesisler ile Kültürpark'taki İsmet İnönü Sanat Merkezi büfesini 01/08/2014'ten itibaren 5 yıl daha Grand Plaza A.Ş. işletecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Mimar Sinan"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:beab6e5dbc87",
+   "ozet": "Erzene'deki plan değişikliği ve 113/17 Sokak'ın kuzeyindeki yeşil alana trafo yeri, Kızılay'daki kentsel dönüşüm ve Doğanlar otoyolunun kaydırılması talepleri için henüz karar verilmedi; 4 dosya komisyonda bekleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:41aebe2897b7",
+   "ozet": "Erzene'de plan değişikliği ve 113/17 Sokak'ın kuzeyindeki yeşil alana trafo, Kızılay'da kentsel dönüşüm, Doğanlar otoyolu ve Kazımdirik'te 14069 ada 1-6 parseller için henüz karar verilmedi; dosyalar komisyonda bekleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:37960c4236ff",
+   "ozet": "Erzene'deki plan değişikliği, Kızılay'daki kentsel dönüşüm, Doğanlar'da otoyol güzergahının kaydırılması ve İzmir Doğalgaz'ın bölge regülatörü yerleri için henüz karar verilmedi; 4 dosya komisyonda bekleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:0b16d29b3702",
+   "ozet": "Henüz karar verilmedi, dosyalar komisyonda bekleyecek: Erzene'de imar planı değişikliği, Kızılay'da kentsel dönüşüm, Doğanlar otoyolunun güzergahının kaydırılması ve kamulaştırma sınırının daraltılması, ilçedeki trafo yerlerinin plana işlenmesi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:398eb38e8ada",
+   "ozet": "Erzene'deki imar değişiklikleri, Kızılay'daki kentsel dönüşüm ve Kavaklıdere'deki Belkahve Anıtı'nın koruma planı dahil 10 dosya için henüz karar verilmedi; yazışma, arazi çalışması ve mahkeme kararı nedeniyle komisyonda bekleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kavaklıdere"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:093cf26837d1",
+   "ozet": "Atatürk, İnönü ve Kızılay mahallelerindeki eski Gecekondu Önleme Bölgesi'nde, 04.06.2012'ye kadar belgelerini tamamlayıp inşaat ruhsatı almaya hak kazananların duran ruhsat işlemlerinin sürdürülmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:affedf7b370b",
+   "ozet": "Erzene, Doğanlar, Kazımdirik, Kızılay, Gürpınar ve Kavaklıdere'deki yerleri de içeren 14 imar dosyası için henüz karar verilmedi; yazışmalar, arazi çalışmaları ve mahkeme kararı beklendiğinden dosyalar komisyonda kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Doğanlar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:bcd73744b4d4",
+   "ozet": "Erzene, Doğanlar, Kazımdirik ve Işıklar'daki arsalarda yapılaşma koşullarının değişmesi ile Kızılay'daki kentsel dönüşüm dahil 12 dosyada henüz karar verilmedi; yazışma, arazi çalışması ve mahkeme kararı beklendiği için dosyalar komisyonda kaldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Doğanlar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Işıklar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:43da28c0577e",
+   "ozet": "Kızılay Mahallesi'ndeki kentsel dönüşüm çalışmaları için henüz karar verilmedi; teklif, incelenmek üzere İmar ve Kent Yenileme komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8c7db1d9caa1",
+   "ozet": "Kızılay Mahallesi'ndeki Aşık Veysel Rekreasyon Alanı'nda buz pateni salonundaki 3 nolu büfe ile 1 ve 2 nolu çay bahçelerini belediye şirketi Grand Plaza işletecek (oy çokluğuyla). Süre ve bedel karar ekinde, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:643c10397b78",
+   "ozet": "Bornova'nın Kızılay Mahallesi'nde, Atatürk Mahallesi'ne ana bağlantıyı sağlayan taşıt yolunun plandaki genişliği 10 metreden 15 metreye çıkarıldı; yolun çevresi de buna göre düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cfc90ba04a56",
+   "ozet": "Bornova Kızılay Mahallesi'nde, Atatürk Mahallesi'ne ana bağlantıyı sağlayan 10.00 m ve 12.00 m genişliğindeki taşıt yolunun 15.00 m'ye çıkarılması ve çevresinin düzenlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kızılay"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

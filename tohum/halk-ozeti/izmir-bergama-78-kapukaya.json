@@ -1,0 +1,46 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:74589e3ae061",
+   "ozet": "Kapıkaya Mahallesi'nin adının \"Kapukaya Mahallesi\" olarak değiştirilmesi kabul edildi. Değişikliği, resmî kayıtlardaki adın karışıklığa yol açtığını belirten mahalle muhtarı istemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kapukaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:290503b15d80",
+   "ozet": "Kapukaya Mahallesi'nde Kapukaya Sokak 48 numaradaki, pansiyon olarak çalışan Selinos Otel Cafe Restaurant'ın yeri (81 numaralı parsel) içkili yer bölgesi olarak belirlendi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kapukaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:99254b750613",
+   "ozet": "Kapıkaya Mahallesi'nin içkili yerler bölgesine alınması kararı iptal edildi; Nevzat Taban'ın işlettiği Selinos Otel, Cafe, Restaurant'a içki satış izni verilmesi, jandarma güvenlik açısından sakıncalı bulduğu için uygun görülmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:5a420448bb37",
+   "ozet": "Kapıkaya Mahallesi'nin içkili yerler bölgesine alınması konusunda anlam karmaşası oluştuğu için henüz yeni bir karar verilmedi; konu yeniden incelenmek üzere İçkili Yer Bölgesi Tespit Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:e6ef267498a0",
+   "ozet": "Kapıkaya Mahallesi'nin içkili yerler bölgesine, yani içkili işletmelere izin verilebilen alana eklenmesi kabul edildi (oy çokluğuyla). Konuyla ilgili gerekli görüşlerin alınması için çalışmalar sürüyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

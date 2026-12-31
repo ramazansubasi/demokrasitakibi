@@ -1,0 +1,34 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:74a1896931c3",
+   "ozet": "Tekkedere Mahallesi'nde belediyeye ait 123 ada 1 ve 2 numaralı arsalarda zamanla oluşmuş yolların arsalardan ayrılıp resmen yol yapılması kabul edildi. Karar, İzmir Büyükşehir Belediyesi'nin onayına gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Tekkedere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:93acdb394cba",
+   "ozet": "Tekkedere'de 123 ada 1 ve 2 numaralı arsalarda fiilen oluşmuş yolların kamu yararı kararıyla yola bırakılması için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:7de11f846de5",
+   "ozet": "Tekkedere Mahallesi'nde 205 parseldeki 50.400,00 m²'lik belediye tarlasının 20.000,00 m²'lik kısmının, yeni su kuyusu açılması için bedel karşılığında İzmir'in su idaresi İZSU'nun kullanımına verilmesi kabul edildi. Görüşmede Fikret Çam ve Mustafa Durmaz söz aldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Tekkedere"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

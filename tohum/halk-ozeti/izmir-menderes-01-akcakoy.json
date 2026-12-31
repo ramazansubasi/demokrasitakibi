@@ -1,0 +1,196 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:dd2c50e40774",
+   "ozet": "Menderes'in komşu ilçelerle sınırı olan mahallelerinin, Ahmetbeyli, Bulgurca, Çileme, Gölova, Kısık ve Yeniköy dahil, adres sisteminde kullanılacak dijital harita sınırları kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Ahmetbeyli"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Ata"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Bulgurca"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Efemçukuru"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gölova"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gümüldür Atatürk"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gümüldür Cumhuriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Hürriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Karakuyu"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Keler"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kuyucak"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kısık"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Oğlananası Atatürk"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Oğlananası Cumhuriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Tekeli Atatürk"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Tekeli Fevzi Çakmak"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Yeniköy"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Çakaltepe"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Çatalca"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Çileme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4ac19f556f8b",
+   "ozet": "Menderes'in başka ilçelere komşu olmayan iç mahallelerinin (Akçaköy, Altıntepe, Gölcükler, Gümüldür İnönü, Özdere Cumhuriyet ve listedeki diğerleri) sınırları, yeni adres sistemi için dijital haritada belirlendi; bu sınırlar kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Akçaköy"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Altıntepe"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Ataköy"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Cüneytbey"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Dereköy"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Develi"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Değirmendere"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gazipaşa"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gölcükler"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gümüldür Fevzi Çakmak"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gümüldür İnönü"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kasımpaşa"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kemalpaşa"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Küner"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Mithatpaşa"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Orta"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Sancaklı"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Çamönü"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Çile"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Çukuraltı"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Özdere Cumhuriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Şaşal"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:df4ccf660d92",
+   "ozet": "Belediyenin Ertuğrul, Göçbeyli ve Koyuneli'deki arsaları ile Durmuşlar'daki arsaları ve 2.864,15 m² zeytinliği, Gökçeyurt'taki 7.250,74 m² ve Soma'daki 5.680,00 m² tarlası, değerleri belirlendikten sonra satılacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Durmuşlar"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ertuğrul"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Gökçeyurt"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Göçbeyli"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Koyuneli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

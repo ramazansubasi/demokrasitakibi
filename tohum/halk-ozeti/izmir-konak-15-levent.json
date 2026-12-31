@@ -1,0 +1,129 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:42bcb54a5dad",
+   "ozet": "Zeytinlik, Levent, Emir Sultan, Güney ve Tınaztepe mahallelerinde krokide belirlenen sokaklara doğalgaz hattı çekilebilmesi kabul edildi. Hatların 10 yıl içinde taşınması gerekirse taşınan kısmın masrafını belediye ödeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Emir Sultan"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Güney"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Levent"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tınaztepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zeytinlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:09b7b911c192",
+   "ozet": "Levent Mahallesi'nde 3483 Sokak'taki sağlık ocağının karşısında bulunan çocuk parkına Doktor Adnan Çetin'in adının verilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Levent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:ad4121662b2f",
+   "ozet": "Gültepe, Gürçeşme ve Beştepeler bölgelerinde krokide belirlenen sokaklara doğalgaz hattı çekilmesinin önü açıldı. Hatların 10 yıl içinde yerinin değişmesi gerekirse masrafı belediye ödeyecek; sokak listesi karar ekinde, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Boğaziçi"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Emir Sultan"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Ferahlı"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Güney"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Küçükada"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Lale"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Levent"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Mehtap"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zafertepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zeytinlik"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:af5a4ee7d948",
+   "ozet": "Zeytinlik, Levent ve Güney mahallelerinde İzmirgaz'ın doğalgaz çalışmasına önce hem bugün kullanılan hem imar planında yer alan cadde ve sokaklarda başlaması kabul edildi; plana göre yeni açılacak yollarda çalışma sonra sürecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Güney"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Levent"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zeytinlik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:75dc1c90b8a9",
+   "ozet": "İsmet Paşa Mahallesi'nde 3541, 3538, 3540 ve 3611 sokaklar ve çevresinde yapılaşma koşulları, yol genişlikleri ve bağlantılarının arazinin eğimine göre yeniden düzenlenmesi kabul edildi; üst ölçekli plan için Büyükşehir'e tavsiyede bulunulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

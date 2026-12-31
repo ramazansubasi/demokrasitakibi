@@ -1,0 +1,131 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bayindir:866573dc8ef7",
+   "ozet": "Bayındır ile Tire arasındaki yaklaşık 46.558 metrelik ilçe sınırı kabul edildi. Sınır; Hasköy, Yeşilova, Elifli, Fırınlı, Tokatbaşı, Fatih, Yusuflu, Yakacık, Buruncuk, Zeytinova ve Pınarlı mahallelerinin Tire'ye komşu kenarından geçiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Buruncuk"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Elifli"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Fırınlı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Hasköy"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Pınarlı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Tokatbaşı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yakacık"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yeşilova"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Yusuflu"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Zeytinova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5acb79e8bc29",
+   "ozet": "Bayındır'da Arıkbaşı, Tokatbaşı ve Pınarlı mahallelerindekiler dahil Bayındır Belediyesi'ne ait kantarları belediye işletirse, tartım ücreti KDV dahil traktör ve kamyonete 4,00 TL, kamyon ve tıra 5,00 TL olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Arıkbaşı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Pınarlı"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Tokatbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a2beb556adb5",
+   "ozet": "Bayındır'da aynı adı taşıyan yol ve meydanların adları değişti: Zeytinova'da Okul Caddesi Yaşar Kemal Caddesi, Tokatbaşı'nda Atatürk Meydanı Tokatbaşı Meydanı, Turan'da Cumhuriyet Sokağı 29 Ekim Sokağı oldu. Tam liste kararda.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Tokatbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e43eab7befb0",
+   "ozet": "Bayındır'ın Tokatbaşı Mahallesi için daha önce kabul edilen yenilenmiş imar planının kararındaki yazım hatası düzeltildi: planın işlem numarası \"İÇDP-4347,1\" yerine \"NİP-4347,1\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Tokatbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c81d392df41b",
+   "ozet": "Bayındır'ın Tokatbaşı Mahallesi'nde nerede ne yapılabileceğini gösteren 1/5000 ölçekli ana plan yenilendi; 2013'te onaylanan eski planın yerine hazırlanan yeni plan kabul edildi. Yeni planın ayrıntıları karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Tokatbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:95d99e986836",
+   "ozet": "Bayındır'ın Tokatbaşı Mahallesi'nde yapılaşma kurallarını belirleyen 1/1000 ölçekli ayrıntılı imar planının iptali kabul edildi; iptal, büyükşehir 1/5000 ölçekli üst planı yenileyene kadar geçerli olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Tokatbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0bb327cf9ef3",
+   "ozet": "Bayındır'ın Tokatbaşı Mahallesi'nde 2013'te onaylanan 1/5000 ölçekli ana imar planı, yenisi hazırlanana kadar yürürlükten kaldırıldı. Daha ayrıntılı 1/1000 ölçekli yapılaşma planının kaldırılması için ilçe belediyesinin de karar alması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Tokatbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

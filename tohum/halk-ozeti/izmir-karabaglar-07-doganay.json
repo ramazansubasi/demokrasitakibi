@@ -1,0 +1,56 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-karabaglar:d0bd5f42b109",
+   "ozet": "Mahallendeki eski elektrik trafosunun yenilenmesi için Reis Mahallesi'nde 13161 ada 6 parselin güneyindeki parkta 27 m2'lik trafo alanı ayrılması ve Doğanay Mahallesi'nde 13193 ada 5 parselin kuzeyi için sunulan teklif, komisyonlardan geldiği haliyle kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dc578f1b0824",
+   "ozet": "Doğanay Mahallesi'nde koruma altındaki tarihi su toplama havuzunun bulunduğu 3622 ada 665, 666, 671 ve 672 parseller park alanı oldu; burada yapılacak her türlü inşaat ve uygulama için önce Koruma Kurulu'ndan izin alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Doğanay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1c10f051383d",
+   "ozet": "Doğanay Mahallesi'nde tarihi su toplama havuzunun bulunduğu 3622 ada 665, 666, 671 ve 672 parsellerin park alanı olması kabul edildi; değişiklik, kültür varlıklarını koruma kuruluna gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Doğanay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karabaglar:8a873b1ce9b3",
+   "ozet": "Doğanay Mahallesi'nde 3622 ada 665, 666, 671 ve 672 numaralı özel mülkiyetteki arsaların park alanına çevrilmesi kabul edildi. Belediye, tarihi eser olarak korunan su toplama havuzunun bulunduğu alan için proje hazırlayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Doğanay"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:83166a32b195",
+   "ozet": "Doğanay Mahallesi'nde 13188 ada 1 ve 2 parsel numaralı arsalar konut alanı oldu; zemin ve 1. katta ticaret, üst katlarda konut-ticaret kullanımı kaldırıldı. Binalar için yapılaşma koşulu aynı kaldı.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Doğanay"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

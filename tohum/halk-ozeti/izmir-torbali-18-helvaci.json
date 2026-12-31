@@ -1,0 +1,23 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:7ef548398763",
+   "ozet": "Helvacı Mahallesi'ndeki 6280 numaralı sokağa Şehit Mustafa Korkmaz adının verilmesi onaylanmadı; sokağın adı değişmiyor. Bu adın yeni açılacak bir sokak için değerlendirilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Helvacı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:21dd6d4c0811",
+   "ozet": "Helvacı Mahallesi'nde belediyeye ait 4.125,00 m²'lik arsanın (124 ada 181 parsel) satılması için henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

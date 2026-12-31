@@ -1,0 +1,67 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:b5a7bda9ec13",
+   "ozet": "Çamlıca'daki 256.68 m²'lik arsanın (442 ada 3 parsel) tamamı ve Sekiköy'deki 756 parselin 1536,23 m²'si, atık su arıtma tesisi yapılması için 5 yıl ücretsiz olarak İZSU'nun kullanımına verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Sekiköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çamlıca"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ecb81db018f8",
+   "ozet": "Sekiköy Mahallesi'nde belediyeye ait 1095 parsel numaralı 634 m²'lik arsanın yaklaşık 387 m²'si, mahalle kuyuları için içme suyu arıtma tesisi yapılması amacıyla 5 yıllığına ücretsiz olarak İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Sekiköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:721a7db825f3",
+   "ozet": "Sekiköy Mahallesi'ndeki 634,00 m²'lik 1095 numaralı belediye arsasının yaklaşık 387,00 m²'sinin içme suyu arıtma tesisi için İZSU'nun kullanımına verilmesine henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a7a3f53a6218",
+   "ozet": "Su kuyusu için Ocaklı'da 521 parselin 34,65 m²'si, Yusufdere'de 105 ve Sekiköy'de 756 parsellerin 25'er m²'si 5 yıllığına İZSU'nun kullanımına verildi. Yolüstü'nde 618 parselde istenen 124,75 m²'lik kuyu yeri onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ocaklı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Sekiköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yolüstü"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yusufdere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:0e47a85bb220",
+   "ozet": "Yolüstü, Ocaklı, Yusufdere ve Sekiköy mahallelerindeki belediye arsalarında içme suyu kuyusu açılması için İZSU'ya yer verilmesi konusunda henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

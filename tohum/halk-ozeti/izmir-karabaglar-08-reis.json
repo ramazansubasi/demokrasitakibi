@@ -1,0 +1,61 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-karabaglar:68c8915b86a3",
+   "ozet": "Reis Mahallesi'nde 3058 ada 5 parseldeki arsanın hissedarlarının, bitişik düzende 4 kat yapılaşma şartına itirazı kabul edilmedi; plan aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karabaglar:7b08788258a2",
+   "ozet": "Reis Mahallesi'nde 3058 ada 10 parseldeki arsa için yapılan itiraz kabul edilmedi: Karşı ve yan adalarda altı kat izni olduğu belirtilmişti; bu adada dört kat sınırı aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karabaglar:fe0d4db3b54d",
+   "ozet": "Reis Mahallesi'nde 3058 ada 4 parseldeki arsanın sahiplerinin, karşı ve yan adalar altı katlıyken kendi adalarının dört katlı olmasına yaptığı itiraz kabul edilmedi; dört kat sınırı değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karabaglar:1fbc43718748",
+   "ozet": "Reis Mahallesi'nde 13452 ada 9 parseldeki 703,00 m²'lik arsada belediyeye ait 193/3515 hisse, arsadaki imar affından yararlanan yapının sahibine satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karabaglar:71a9f5c94393",
+   "ozet": "Reis Mahallesi'nde 13121 ada 4 parseldeki 470,00 m²'lik arsanın belediyeye ait 70,00 m²'lik payının satılması kabul edildi. Arsadaki yapı imar affından yararlandığı için hak sahipliği taşıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karabağlar",
+     "mahalle": "Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

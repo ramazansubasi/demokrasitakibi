@@ -1,0 +1,87 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-tire:76fb68a13b4d",
+   "ozet": "Fatih Mahallesi'nde (Cumhuriyet Mahallesi) 1697 numaralı adanın kuzeyindeki park ve trafo alanı, Trafik Park Projesi için dinlenme ve eğlenme alanına çevrildi; trafonun yeri de değişecek.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:206e63fcdf56",
+   "ozet": "Tire'nin Fatih Mahallesi'nde Molla Arap Deresi'nin plandaki güzergâhı, park ve taşıt yoluyla birlikte yeniden düzenlendi; değişiklik, İZSU'nun derede yapacağı ıslah çalışmasına göre hazırlandı.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-tire:29f49c15a539",
+   "ozet": "Fatih Mahallesi'nde 1691 ada 1 ve 6 numaralı arsalarda, binaların Demokrasi Caddesi'ne bırakması gereken en az mesafe 7 metreden 5 metreye indirildi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-tire:3f918fe19f34",
+   "ozet": "Fatih Mahallesi'nde demiryoluna paralel uzanan ve imar planında yeşil alan görünen Mollaarap Deresi'nin yatağı, İZSU'nun görüşüne göre plana dere olarak işlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-tire:0e1e9a2eed25",
+   "ozet": "Fatih Mahallesi'nde 1691 ada 1 ve 6 numaralı arsalarda binaların Demokrasi Caddesi'ne ve komşu arsaya 7 metre olan uzaklığı, zorunlu hallerde 5.00 metreye kadar düşürülebilecek. 5 kat sınırı değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:379dfe067fe9",
+   "ozet": "Tire Turan (Fatih) Mahallesi'nde 1394 ada 1, 2 ve 3 parsellerde binaların her yönden 5 m geri çekilmesi ve ön cephenin Çağlayan Caddesi'ne bakması teklifi, gerek görülmediği için onaylanmadı; mevcut 4 kat yapılaşma koşulları sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Turan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f1a6ff589e18",
+   "ozet": "Tire'nin Fatih Mahallesi'nde Gediz Elektrik Dağıtım A.Ş.'nin yapmayı planladığı elektrik trafosu için yer ayrılması onaylanmadı; öneri kurallara uygun hazırlanmamış, bilgi ve belgeleri de eksik bulundu.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

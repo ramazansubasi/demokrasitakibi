@@ -1,0 +1,21 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:b72578eda04f",
+   "ozet": "Bayındır merkez imar planındaki düzeltmelerin çoğu kabul edildi, bir kısmı onaylanmadı. Hacı İbrahim'de 139 ada 29 ve 30 parsellere ayrık 3 kat, Demircilik'te 457 adanın tamamına bitişik 2 kat konut koşulu getirildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Demircilik"
+    },
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Hacı İbrahim"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

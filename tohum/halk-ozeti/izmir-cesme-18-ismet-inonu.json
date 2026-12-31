@@ -1,0 +1,520 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:d6d3f9b7c0b4",
+   "ozet": "Çeşme'nin İnönü Mahallesi'ndeki 453 ada 29 ve 30 numaralı arsaların 1. derece arkeolojik koruma alanı olarak plana işlenmesi önerisi kabul edildi; öneri Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a38d1835bb9c",
+   "ozet": "Çeşme İnönü Mahallesi'nde 453 ada 29 ve 30 numaralı arsaların planda en sıkı korunan arkeolojik alan (1. derece sit) olarak gösterilmesi kabul edildi; plan önerisi Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:771828e8edaf",
+   "ozet": "Çeşme'nin İnönü Mahallesi'nde 262 ada 7 ve 43 parsel numaralı arsalarda ne yapılabileceğini belirleyen planın değiştirilmesi kabul edildi; yeni kullanımın ne olduğu karar metninde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:83d12fbfde7c",
+   "ozet": "Çeşme İnönü Mahallesi'nde yanlışlıkla belediye hizmetine ayrılan 237 adadaki 1 parselin geleneksel ticarete, 2, 3, 4 ve 8 parsellerin geleneksel konuta çevrilmesi kabul edildi; 12 parsel değişmiyor. Plan, Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fcfd6e59b12f",
+   "ozet": "İnönü Mahallesi'nde Hazine'ye ait 262 ada 43 parseldeki park alanı konut alanına çevrildi; kaldırılan yeşil alanın yerine aynı adadaki tapuya kayıtlı olmayan alandan yeşil alan ayrılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0eeac3693cfe",
+   "ozet": "Çeşme İnönü Mahallesi'ndeki 487 ada 2 parsel numaralı arsanın sahibi Nezahat Talay'ın, İzmir'in batı bölgesini kapsayan imar planına yaptığı itiraz kabul edilmedi; plan bu arsa için değişmedi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c7c72a408259",
+   "ozet": "Çeşme'nin İnönü Mahallesi'ndeki 321 ada 30 parselin sahibi Yıldırım Aksoy'un, İzmir'in batı bölgesinde arazilerin nasıl kullanılacağını gösteren plana yaptığı itiraz kabul edilmedi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f39ac5e769b5",
+   "ozet": "İsmet İnönü Mahallesi, Mamurbaba mevkisindeki 516 ada 12 parselin sahipleri Ayşe Yaşar Gezgin, Ayten Gezgin, Ali Tanju Gürpınar, Nevin Gezgin, Hülya Berber, Gaye Gürpınar, Cumhur Gezgin, Ali Gezgin, Didar Gezgin ve Mustafa Kemal Gezgin'in İzmir Batı Bölgesi imar planına itirazı kabul edilmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cc1277f02c14",
+   "ozet": "Çeşme İnönü Mahallesi'nin Mamurbaba mevkisindeki yaklaşık 25 hektarlık alan için hazırlanan yeni imar planı onaylanmadı. Alan doğa koruma bölgesinde kaldığı için koruma amaçlı yeni bir plan hazırlanması gerekiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:19465b2f1a85",
+   "ozet": "Çeşme İnönü Mahallesi'nde otel yapılması planlanan 6976 ada 1 parselde binanın arsa sınırlarına bırakacağı mesafeler, Süleyman Sırrı Aydoğan'ın istediği metin düzeltmeleriyle değiştirildi. Arsadaki yel değirmenini mal sahipleri koruyacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ebd1894a448d",
+   "ozet": "Çeşme'de İnönü Mahallesi'ndeki 5519 ada 1 numaralı arsada, yapıların 35 metrelik yoldan 10 metre geride olması kuralı küçük bir düzeltmeyle kabul edildi; planın onay sınırı bu mesafeyi de kapsayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:352bc7d47dec",
+   "ozet": "Çeşme İnönü Mahallesi'nde, tarihi koruma alanındaki 248 ada 1 parsel numaralı arsada bulunan sarnıcın (eski su deposu) imar planına işlenmesi kabul edildi; plan Koruma Kurulu'na gönderilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:4f62e47bd66b",
+   "ozet": "İsmet İnönü Mahallesi'nde 261 ada 23 parselin yola bırakılacak kısmının tamamen kaldırılması istenmişti; arsanın yola kısmen bırakılması kabul edildi. Başvuruyu Zekiye, Şenol ve Pınar Gürsoy adına İsmail Alphayta yaptı.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:85ae3faa30ca",
+   "ozet": "İsmet İnönü Mahallesi'nde 262 ada 34 parselin yanındaki 7 metrelik yaya yolunun yeri kaydırılacak; açıkhava tiyatrosunun binası ve bahçe duvarı yola taştığı için yol açılamıyordu. Talep Çeşme Atılım Yapı İnşaat'ındı.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:ba27b10fd445",
+   "ozet": "İsmet İnönü Mahallesi'nde 6493 adadaki arsaların içinden geçen yolun üst tarafa kaydırılması isteği için henüz karar verilmedi, konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:eef06176cb83",
+   "ozet": "İsmet İnönü Mahallesi Mehmet Ağa Sokak'taki 262 ada 34 parselin yanındaki yaya yolunun, anfitiyatro binası ve duvarı korunacak şekilde parsele doğru kaydırılması için henüz karar verilmedi; Çeşme Atılım Yapı'nın isteği İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:f37d2a8363fb",
+   "ozet": "Abdurrahman Aras'ın, Marmara mevkisindeki 6431 ada 1 ile 6430 ada 7 ve 8 numaralı konut arsalarına 9.80 metre yüksekliğinde otel yapma isteği için henüz karar verilmedi; dilekçe İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:10bc5953380e",
+   "ozet": "İsmet İnönü Mahallesi'nde 6140 ada 1 parseldeki parka, Danıştay'a yapılan saldırıda yaşamını yitiren Danıştay üyesi Mustafa Yücel Özbilgin'in adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:3228a9dfe490",
+   "ozet": "Konaklama yerlerinin yakınındaki inşaatlarda ve uygun görülen yerlerde 15 Mayıs-15 Ekim arasında ağır nakliyat, kazı ve harçlı inşaat işleri yasaklandı. Yasağa uymayana en az 1.000 YTL, en fazla 5.000 YTL ceza kesilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cesme:3c629a2a0182",
+   "ozet": "İsmet İnönü Mahallesi'nde spor alanındaki 232 ada 1 parsel ile 321 ada 1, 456 ada 1 ve 43 parsellerin bir kısmının otopark, 6799 ada 1 parselin ilkokul yerine spor alanı olması kabul edildi; spor alanı için Koruma Kurulu onayı istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:11ac76230e87",
+   "ozet": "İsmet İnönü Mahallesi'nde kale koruma alanındaki 243 ada 7 ile 244 ada 4, 5, 14 ve 39 numaralı belediye arsalarının satışı için Belediye Başkanı'na yetki verildi. Arsaları kullanan ve satın almak isteyenler: Vacıt Çatıkkaş, Azize Güneş, İsmet Ildır (yerine Münevver Ildır), Taner Pınar, Hikmet Pınar, Recep Pınar, Gülşen Menengiç ve Nuri Menengiç.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:d359bfd64307",
+   "ozet": "İsmet İnönü Mahallesi'nde Naci Ulusoy adına vekili Avni Demir'in istediği, korunan alana ek yapılaşma planı onaylanmadı; yerin içinde kaldığı bölgenin parça parça değil, bir bütün olarak planlanması gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:f826c00889c7",
+   "ozet": "İsmet İnönü Mahallesi'nde Evren Konut Yapı Kooperatifi'ne ait 321 ada 2 parseldeki arsanın spor alanından çıkarılması onaylanmadı; arsa planda kısmen yol, yeşil alan, otopark ve spor alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:a5c78d0b0d33",
+   "ozet": "İsmet İnönü Mahallesi'nde 5505 ada 13 parseldeki arsanın turistik tesis alanına çevrilmesini mahkeme iptal etti; belediye meclisi bu karara uymayı kabul etti. Arsa önceden pansiyon tercihli konut alanındaydı.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:685ac28e08b5",
+   "ozet": "İsmet İnönü Mahallesi'nde 6434 ada 5 parseldeki ticaret arsasında bina ölçüsünün 10'a 20 metreden 11'e 20 metreye çıkarılması onaylanmadı. Talep Muharrem Güzelsoy'a aitti.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:ba70be529644",
+   "ozet": "İsmet İnönü Mahallesi'nde 5516 ada 3 ve 6 numaralı arsalar için Ali Yalçınkaya, Mustafa Kan ve Osman Kan'ın talebi kabul edildi: bodrum katlar tüm dairelere eşit bağlanmak yerine istenilen dairelere bağlanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:0eab87e44e5f",
+   "ozet": "İsmet İnönü Mahallesi'nde Neşe Yapıcıoğlu'na ait 7699 ada 2 parseldeki arsada 2 katlı ticaret yapısı yerine 3 katlı apart otel yapılması onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:46d06e66be85",
+   "ozet": "2003 bütçesinde ödenek aktarımı için henüz karar verilmedi, konu Bütçe Komisyonu'na gönderildi. İsmet İnönü Mahallesi'nde Ertan Lisesi bahçesine yapılacak ek bina için bırakılması gereken boşluk mesafelerinin değişmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:a2683ec1b2e0",
+   "ozet": "Ertan Lisesi bahçesine (232 ada, 1 ve 10 parseller) ek bina yapılabilecek: eğitime ayrılmış komşu arsa tarafında boşluk bırakılmayacak, 2052 nolu sokak tarafında 7 metre boşluk kalacak, yükseklik sınırı olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:428514e16889",
+   "ozet": "İsmet İnönü Mahallesi'nde Veysi Öncel'e ait, konut alanındaki 5505 ada 13 parsel turistik tesis alanına çevrildi; turistik tesis olarak kullanılan yer planda da bu amaca ayrıldı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:8636567c8c8b",
+   "ozet": "İsmet İnönü Mahallesi'nde Güç Pazarlama adına Coşkun Erenay'ın istediği, 5524 ada 8 ile 6665 ada 1 parsel arasındaki 3 metrelik yolun kaydırılması için henüz karar verilmedi; Başkan Faik Tütüncüoğlu konuyu hukuki durum çözülene dek gündemden çekti.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:c19ab293c369",
+   "ozet": "İsmet İnönü Mahallesi'nde Hazine'ye ait 15 numaralı arsa spor alanından spor ve eğitim alanına, 132 numaralı arsanın yalnızca günübirlik tesis kısmı eğitim alanına çevrildi; bu arsanın kalan kısmının kullanımı değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:db33763c8d77",
+   "ozet": "İsmet İnönü Mahallesi'nde Emin Okyay'a ait 248 ada 35 parseldeki arsanın yol tarafındaki plan sınırının eski parsel sınırına kaydırılması kabul edildi; sınır mevcut yola göre düzeltilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:94c53384537a",
+   "ozet": "İsmet İnönü Mahallesi'nde Özgekent Konut Yapı Kooperatifi'ne ait 7640 ada 1 parseldeki elektrik trafosu binasının resmen kaydedilebilmesi için yerinin planda \"trafo yeri\" olarak gösterilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:bad3d0a9ab40",
+   "ozet": "İsmet İnönü Mahallesi'nde Kadri Karataş'a ait 330 ada 2 parseldeki arsanın kaybını azaltacak plan değişikliği isteği için henüz karar verilmedi; istek, bölgenin 1/25000 ölçekli üst planı onaylandıktan sonra değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:5a9ebd08d5bc",
+   "ozet": "İsmet İnönü Mahallesi'nde Niyazi Sayar'a ait 7638 ada 1 parsel numaralı arsa, belediye hizmet alanından konut alanına çevrildi; buraya 2 katlı konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:3509ccafab48",
+   "ozet": "İsmet İnönü Mahallesi'nde İsmail Erdemir'e ait 259 ada 7 parseldeki arsanın önünden geçmesi planlanan 8 metrelik yolun daraltılması ve arsadan yola yer bırakma şartının kaldırılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:ff31d9e485ef",
+   "ozet": "İsmet İnönü Mahallesi'nde Ethem Bayraktargil'in 7705 ada 4 parseldeki arsası için istediği değişiklik genişletilerek kabul edildi: 7705, 7706 ve 7707 adalarda konut için geçerli yapı şartlarıyla isteyen ticaret de yapabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:99012f465e39",
+   "ozet": "İsmet İnönü Mahallesi'nde Çelebi Kabadayı'ya ait 370 ada 42 parseldeki arsanın bir kısmının yola bırakılması şartı kaldırıldı; böylece arsadaki koruma altındaki tarihi bina korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:281db2d6e9dc",
+   "ozet": "İsmet İnönü Mahallesi Adnan Menderes Bulvarı'nda, dershane olarak işletilmek üzere Osman Aslan'a kiralanan belediye binasının kira sözleşmesi aynı şartlarla 5 yıl uzatıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:c947365120ca",
+   "ozet": "İsmet İnönü Mahallesi'nde Kadri Karataş'ın çoğu yeşil alanda kalan 330 ada 2 parseldeki arsası için istediği plan değişikliğine henüz karar verilmedi; talep ileride yapılacak koruma planında ele alınacak, bu sırada takas olanağı araştırılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:df749ebcba13",
+   "ozet": "İsmet İnönü Mahallesi'nde Fazlı İlen'e ait 321 ada 134 parsel numaralı arsanın yapılaşmaya açılması için henüz karar verilmedi; istek, bakanlığın üst ölçekli planı onaylamasından sonra yapılacak yeni imar planı çalışmasında ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:593fa0173122",
+   "ozet": "İsmet İnönü Mahallesi'nde Hüseyin Akman'a ait 331 ada 12 parseldeki arsanın imara açılması için henüz karar verilmedi; talep, bölgenin koruma amaçlı imar planları yapılırken ele alınmak üzere ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:4f01d8684ee9",
+   "ozet": "İsmet İnönü Mahallesi'nde 5525 ada 6 parseldeki Ufuk Kısa'ya ait otel binasına kat eklenmesi, çevredeki yapılaşmaya ve siluete uygun bulunmadığı için onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:6e48ffa9e289",
+   "ozet": "Özer Tırnaklı'nın vekili Nedim Aksoy, 7438 ada 12 parseldeki arsanın yola cephesinin sağlanmasını istedi. Başkan Faik Tütüncüoğlu konuyu geri çekti; mecliste karar verilmedi, talebi başkanlık ve encümen değerlendirecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cesme:6e8ed5e30742",
+   "ozet": "İsmet İnönü Mahallesi'nde Rüştü Alphayta'ya ait 256 ada 38 parsel numaralı konut arsasında binaya 3. kat eklenmesi isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:7d8e21b4a394",
+   "ozet": "İsmet İnönü Mahallesi Boyalık mevkisindeki 7549 ada 1 parselde, 3564 m²'lik Hazine arsası konut alanından emniyet lojmanı alanına çevrildi; en fazla 9.80 metre yükseklikte 3 ayrı bina yapılabilecek (oy çokluğuyla). Talebi Ali Ceylan iletti.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:03162d38094a",
+   "ozet": "Hayrettin Barbaros'un önerisi kabul edilmedi: Su borcunun ana parasını 1 ay içinde yatıranlardan bir defaya mahsus gecikme cezası alınmaması onaylanmadı. Gerekçe, su paralarının %90 oranında toplanmış olması.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cesme:8d4f0927f4da",
+   "ozet": "İsmet İnönü Mahallesi'ndeki Çeşme Alper Çizgenakat Devlet Hastanesi'ne ek bina yapılması kabul edildi; binanın arsa sınırına bırakması gereken boşluk şartı da kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:63363fd0009e",
+   "ozet": "İsmet İnönü Mahallesi'nde Figen Üstgül'ün Çeşme-İzmir yoluna cepheli, 331 adadaki arsasının ticaret alanına dönüştürülmesi uygun bulundu; arsa birinci derece doğal sit alanında olduğu için Koruma Kurulu'nun onayı ya da görüşü alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:76bc95930d04",
+   "ozet": "İsmet İnönü Mahallesi'nde Hakkı Kocakara'ya ait 7548 ada 10 parsel numaralı arsa, konut alanından ticaret alanına çevrildi; yapılaşma şartları konuttaki gibi kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:86a426b2882a",
+   "ozet": "Engin Pak'ın İnönü'deki 507 ada 2, 23-29 ve 102 parsellerde toplam 495.828 m2'lik doğal sit alanını turistik yatırıma açma isteği için henüz karar verilmedi; konu, plan çalışmalarında ele alınmak üzere danışman plancıya gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:c1829765a88e",
+   "ozet": "İsmet İnönü Mahallesi'nde çevre yoluna cepheli 6434 ada 3 parseldeki yeşil alanın içinde 1990 metrelik ticaret alanı açılması kabul edildi. Yeşil alanda hissesi kalan 8 kişinin hisseleri burada toplanacak; bina yüksekliği en fazla 9.80 metre olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cesme:75e364b4654c",
+   "ozet": "İsmet İnönü Mahallesi'nde 7699 ada yakınındaki yeşil alana trafo binası yapılması kabul edildi. Trafo için önceden ayrılan yer özel mülkiyette kaldığı için yeri değiştirildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "İsmet İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

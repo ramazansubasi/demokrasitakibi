@@ -1,0 +1,86 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:ac2242c26834",
+   "ozet": "Hilal Mahallesi'nde 1238 Sokak'ta, 2135 ada 17 ve 18 parsellerin planda yol görünen kısmına GDZ Elektrik'in 39,87 m²'lik trafo yeri ayrılması isteği, yolu daraltacağı ve parsellerin cephesini kısıtlayacağı için onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Hilal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:66889e8bf6a0",
+   "ozet": "Konak'ta bina yükseklikleri belirlendi: İsmet Kaptan 1019 ada 6, Akdeniz 7491 ada 1 ve Alsancak 3646 ada 26 parselde 84 metre, Akarcalı 11153 ada 1 parselde 60 metre. Diğer arsalarda önerilen yükseklikler aynen kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Akarcalı"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Akdeniz"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Alsancak"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Güneşli"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Hilal"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Mehmet Ali Akman"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Mersinli"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yeşiltepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zeytinlik"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İsmet Kaptan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d26f3df88bed",
+   "ozet": "Hilal Mahallesi'nde 2128 ada 2 parsel ile 3330 ada 5 parsel numaralı arsalar, mahkeme kararı gereği imar planında demiryolu alanı olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Hilal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:5e03ef8d4087",
+   "ozet": "Hilal Mahallesi'nde 2128 ada 2 parsel ile 3330 ada 5 parseldeki arsaların imar planı, mahkeme kararı gereği değiştirildi; arsalara ne yapılabileceği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Hilal"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

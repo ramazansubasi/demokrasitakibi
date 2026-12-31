@@ -1,0 +1,50 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:bc0b743b45dd",
+   "ozet": "Pınarköy Mahallesi'nde cemevi için 25 yıllığına İzmir Büyükşehir Belediyesi'ne bedelsiz verilen 168 ada 2 parseldeki arsanın kullanım hakkı iptal edildi; cemevi, aynı mahalledeki 135 ada 8 parsele yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Pınarköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4c37b911fc4f",
+   "ozet": "Bergama'nın Pınarköy Mahallesi'ne cemevi yapılması için Büyükşehir ile Bergama Belediyesi arasındaki iş birliği anlaşması onaylandı.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Pınarköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:4fc535ff885e",
+   "ozet": "Pınarköy Mahallesi'nde 168 ada 2 parseldeki 256,90 m²'lik belediye arsası, cemevi yapılması için 25 yıllığına İzmir Büyükşehir Belediyesi'nin kullanımına verildi; iş birliği protokolünü Belediye Başkanı imzalayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Pınarköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:88573516e988",
+   "ozet": "Bergama'nın Pınarköy Mahallesi'ndeki 116 ada 21 parsel numaralı arsa (eski 103 parsel), artan ihtiyaç nedeniyle mezarlık alanı olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Pınarköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

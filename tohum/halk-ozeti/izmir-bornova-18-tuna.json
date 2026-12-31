@@ -1,0 +1,333 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bornova:06b247a3766a",
+   "ozet": "Tuna Mahallesi'ndeki 5533 Sokak'ın adı \"Güreler Sokak\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8fd64be00387",
+   "ozet": "Bornova Tuna Mahallesi'nde 5501/1 Sokak ile 5627/3 Sokak'ın kesişiminde, elektrik trafosu için ayrılan alanın ölçüsü 4.60 m x 7.50 m'den 6.00 m x 7.00 m'ye çıkarıldı; trafo binası zaten yerinde bulunuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:a7f3adea17e2",
+   "ozet": "Tuna Mahallesi'nde 5501/1 Sokak ile 5627/3 Sokak'ın kesişimindeki parkta elektrik trafosuna ayrılan yer, mevcut iki trafoyu kapsaması için 4.60 x 7.50 metreden 6.00 x 7.00 metreye çıkarıldı; can ve mal güvenliği önlemlerinin alınması şart.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f89503f2ae95",
+   "ozet": "Tuna Mahallesi'nde 5501/1 Sokak ile 5627/3 Sokak kesişimindeki elektrik trafosu yerinin 4.60 x 7.50 metreden 6.00 x 7.00 metreye çıkarılması için henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f745b9bb7cdf",
+   "ozet": "Tuna Mahallesi'nde 5632 ve 5639 sokakların kesişimindeki 15095 ve 9704 parsellerin bulunduğu yapı adasının 2 ayrı adaya bölünmesi kabul edildi; ticaret alanındaki bu arsalarda binalar ön bahçe bırakılmadan yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:ddc34601a507",
+   "ozet": "Tuna Mahallesi'nde 5632 ve 5639 sokakların kesişimindeki 15095 parselin bulunduğu yapı adasında, binaların yola ve komşuya bırakacağı mesafe ile yol sınırlarının düzenlenmesi için henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1ea907c89224",
+   "ozet": "Tuna Mahallesi'nde 5632 ve 5639 sokakların kesişimindeki 4 katlı ticaret alanında, 15095 parselin bulunduğu yapı adasının 2'ye bölünmesi ve bahçe mesafesinin sıfıra indirilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:1701365fbf37",
+   "ozet": "Tuna Mahallesi'nde 5632 ve 5639 sokakların kesişimindeki 15095 parsel ile kuzeyindeki 9704 parsel, aralarındaki 5633 sokağa göre 2 ayrı yapı adasına bölündü; binalar yola bakan cephede 5 metre bahçe bırakmadan yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:594e08a7e05b",
+   "ozet": "Kazımdirik, Tuna, Kemalpaşa, Doğanlar, Işıklar ve Egemenlik mahallelerindeki 5 imar planı değişikliği dosyası için henüz karar verilmedi; arazi çalışmaları ve yazışmalar sürdüğü için dosyalar komisyonda bekleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Doğanlar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Egemenlik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Işıklar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:85fa89b5d55c",
+   "ozet": "Kazımdirik Mahallesi'nde 364 ve 364/12 sokaklar civarındaki 174, 175 ve 187 parseller ile Tuna Mahallesi'nde 5632 ve 5639 sokakların kesişimindeki 15059 parselin imar planı değişikliğine henüz karar verilmedi; görüşme ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:d9df5fd4fe43",
+   "ozet": "Tuna Mahallesi'nde 5632 ve 5639 numaralı sokakların kesişimindeki 15059 parselin bulunduğu yapı adasında imar planının değiştirilmesi için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3081a883fad4",
+   "ozet": "Bornova'da Pınarbaşı-Kemalpaşa, Erzene, Çamdibi-Tuna ve Doğanlar mahallelerinde, GDZ Elektrik'in talebiyle toplam 5 yer elektrik trafosu alanı olarak ayrıldı; imar planına 2 yeni not eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Doğanlar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:c4120f352168",
+   "ozet": "Kemalpaşa, Tuna ve Doğanlar'da birer, Erzene'de 26 Sokak çevresindeki iki noktada park ve yeşil alanlara elektrik trafosu yapılabilecek. İstenen 10 trafodan 16, 17, 19, 26 ve 31 numaralı olanlar onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Doğanlar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:31c828df698e",
+   "ozet": "Tuna Mahallesi'nde belediyeye ait 137,00 m²'lik 14960 parseldeki arsayı, üzerindeki 3 katlı binanın sahibi Muammer Ülçay satın almak istedi. Satışa henüz karar verilmedi; talep gündemden kaldırıldı, yeni mevzuat yürürlüğe girince değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:21c725eb7408",
+   "ozet": "Tuna Mahallesi'nde üzerinde 3 katlı bina bulunan 137,00 m²'lik belediye arsasının (14960 parsel) bina sahibi Muammer Ülçay'a satışı için henüz karar verilmedi; talep, yeni mevzuat yürürlüğe girdikten sonra değerlendirilmek üzere ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:8bbd589fd29b",
+   "ozet": "Tuna Mahallesi'nde belediyeye ait 137,00 m²'lik arsanın (14960 parsel), üzerindeki 3 katlı binanın sahibi Muammer Ülçay'a satışı için henüz karar verilmedi; konu yeni mevzuat yürürlüğe girdikten sonra görüşülmek üzere ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:33122f434700",
+   "ozet": "Tuna Mahallesi'nde belediyeye ait 137,00 m²'lik 14960 parsel numaralı arsanın, üzerindeki 3 katlı binanın sahibi Muammer Ülçay'a satışı için henüz karar verilmedi; talep, yeni mevzuat yürürlüğe girdikten sonra değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:46453a36a6d9",
+   "ozet": "Tuna Mahallesi'nde 14960 parseldeki 137,00 m²'lik belediye arsasının, üzerindeki 3 katlı binanın sahibi Muammer Ülçay'a satılması için henüz karar verilmedi; konu yeni mevzuat yürürlüğe girince görüşülmek üzere ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:96d3273ca9cf",
+   "ozet": "Tuna Mahallesi'nde Muammer Ülçay'ın, üzerinde 3 katlı binası bulunan 137,00 m²'lik belediye arsasını (14960 parsel) satın alma talebi için henüz karar verilmedi; konu, yeni mevzuat yürürlüğe girdikten sonra değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:52a3b3ecc440",
+   "ozet": "Tuna Mahallesi'nde belediyeye ait 137,00 m²'lik 14960 parsel numaralı arsanın, üzerindeki 3 katlı binanın sahibi Muammer Ülçay'a satışı için henüz karar verilmedi; konu, yeni mevzuat yürürlüğe girdikten sonra görüşülmek üzere ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:ab5a419c3d9b",
+   "ozet": "Tuna Mahallesi'nde 14960 parseldeki 137,00 m²'lik belediye arsasını, üzerindeki 3 katlı binanın sahibi Muammer Ülçay satın almak istiyor. Satış için henüz karar verilmedi, talep komisyonlara gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:840915d6ce2e",
+   "ozet": "GDZ Elektrik'in Kazımdirik Mahallesi 232 Sokak'taki otopark alanına ve Tuna Mahallesi 5531/4 Sokak'taki parka 3 m x 5 m boyutunda birer elektrik trafosu yeri ayrılması isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:060343cc5ad2",
+   "ozet": "Kazımdirik'te 232 Sokak'taki otoparka ve Tuna'da 5531/4 Sokak'taki parka 3 m x 5 m'lik birer elektrik trafosu yeri ayrılması için henüz karar verilmedi; GDZ Elektrik'in talebi imar ile çevre ve sağlık komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:d99521eef58e",
+   "ozet": "Tuna Mahallesi 5501 Sokak No: 2/3'teki futbol sahasına merhum futbolcu \"Tatlı Mustafa\" lakaplı Mustafa Küçükoğullarından'ın adının verilmesi için henüz karar verilmedi; teklif Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:41da03306fde",
+   "ozet": "Tuna Mahallesi'nde 5501 ve 5639 sokaklar arasındaki Çamdibi spor sahasının yanına 3.00 x 5.00 metrelik 1 elektrik trafosu yeri ayrılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:c148b809cd10",
+   "ozet": "Tuna Mahallesi'nde 5501 ve 5639 sokaklar arasındaki Çamdibi spor sahasının yanına 3.00 X 5.00 metrelik 1 elektrik trafosu yeri ayrılması için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a7c846b01457",
+   "ozet": "Bornova Tuna Mahallesi'nde park alanının içindeki elektrik trafosuna ayrılan yerin 3.00 x 5.00 metreden 4.60 x 7.50 metreye büyütülmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b7f5113f8337",
+   "ozet": "Bornova Tuna Mahallesi'nde Kartal durağı 53/1 Sokak'taki 3138 m²'lik parka \"Gazi Mustafa Kemal Parkı\", Evka-3 126/5 Sokak'taki 2400 m²'lik parka \"Profesör Doktor Fevzi Önder Parkı\" adının verilmesi ele alındı; metinde sonuç yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Tuna"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

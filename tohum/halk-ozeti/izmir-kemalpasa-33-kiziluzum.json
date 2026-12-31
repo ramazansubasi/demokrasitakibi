@@ -1,0 +1,138 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kemalpasa:08547e43881b",
+   "ozet": "Çınarköy ve Kızılüzüm mahallelerinde düşük yoğunluklu ikinci konut ve turizm alanı olarak ayrılan bölge için arsa sahiplerinin hazırlattığı, yapılaşma kurallarını belirleyen ayrıntılı imar planı kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Kızılüzüm"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çınarköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:4f3724a60e01",
+   "ozet": "Çınarköy ve Kızılüzüm mahallelerinde az yoğun ikinci konut ve turizm alanı için arsa sahiplerinin hazırlattığı ayrıntılı imar planı önerisi hakkında henüz karar verilmedi; öneri incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:5973c1a7800d",
+   "ozet": "Çınarköy ve Kızılüzüm mahallelerinde düşük yoğunluklu ikinci konut ve turizm alanı için arsa sahiplerinin hazırlattığı imar planı onaylanmadı; Çınarköy yerleşimiyle bağlantısı planda yeterince anlaşılamadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Kızılüzüm"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çınarköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:a5d6cfad926d",
+   "ozet": "Çınarköy ve Kızılüzüm mahallelerinde düşük yoğunluklu ikinci konut ve turizm alanı için arsa sahiplerinin hazırlattığı ayrıntılı yapılaşma planı hakkında henüz karar verilmedi; plan İmar ve Çevre komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4b3857d67458",
+   "ozet": "Kemalpaşa'nın Kızılüzüm Mahallesi'nde, 104 ada 15 ve 147 ada 1 numaralı arsaların arasından başlayıp 151 ada 1 ve 150 ada 3 numaralı arsaların bitiminde sona eren isimsiz yola \"Şehit Ünal Sipahi Sokak\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Kızılüzüm"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e9a2390adb4c",
+   "ozet": "Kemalpaşa'da Kızılüzüm ve Çınarköy mahallelerindeki 5010 Sokak'ın, Kemalpaşa OSB Mahallesi'ndeki 16 Sokak'a kadar uzatılmasıyla oluşan yeni yolun adı da \"5010 Sokak\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Kızılüzüm"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çınarköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:0ea51dc26567",
+   "ozet": "Kızılüzüm Mahallesi'ndeki 101 ada 1 parsel numaralı arsanın orman sınırı içinde kalan 77.84 m²'lik kısmı ayrılıp bedelsiz olarak Orman Genel Müdürlüğü'ne bırakılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Kızılüzüm"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:6811e0ee69e5",
+   "ozet": "Kızılüzüm Mahallesi'nde belediyeye ait 342,00 m²'lik arsanın (101 ada 1 parsel) orman sınırında kalan 77.84 m²'lik kısmının ayrılıp Orman Genel Müdürlüğü'ne devri için henüz karar verilmedi; konu komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:43f4b5df6da4",
+   "ozet": "Kızılüzüm Mahallesi'nde 101 ada 1 parseldeki arsanın orman sınırı içinde kalan 77.84 m²'lik kısmının Orman Genel Müdürlüğü'ne devrine henüz karar verilmedi; konu, bu kısım arsadan ayrıldıktan sonra yeniden görüşülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Kızılüzüm"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:8e9cca847a9c",
+   "ozet": "Kızılüzüm Mahallesi'ndeki 342,00 m²'lik belediye arsasının (101 ada 1 parsel) orman sınırında kalan 77,84 m²'lik kısmının Orman Genel Müdürlüğü'ne devri için henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5f682793582e",
+   "ozet": "Kemalpaşa'da Çınarköy ve Kızılüzüm mahallelerindeki turizm tesisi alanlarının planda \"tercihli kullanım alanı\"na, yani birden fazla kullanım türünden birinin seçilebileceği alana çevrilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Kızılüzüm"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çınarköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5b03035cd0e1",
+   "ozet": "Kemalpaşa'da köyden mahalleye dönüşen Çınar'da 2 m²'lik çeşme ve meydan (488 parsel) ile Kızılüzüm'de 2, 3 ve 31 m²'lik çeşme yerleri (261, 428 ve 478 parseller) tapuda Kemalpaşa Belediyesi adına kaydedilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Kızılüzüm"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çınarköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

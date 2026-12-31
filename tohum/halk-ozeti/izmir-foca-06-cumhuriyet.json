@@ -1,0 +1,88 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:ee89ad743e30",
+   "ozet": "Foça'nın Fevzi Çakmak Mahallesi'nde, karar ekindeki krokide gösterilen alana \"100. Yıl Cumhuriyet Meydanı\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Fevzi Çakmak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:49cf09878783",
+   "ozet": "Foça'nın Cumhuriyet Mahallesi'nde yeni açılacak sokağa \"Kazlı\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e3b1be7d75e5",
+   "ozet": "Foça'da Bağarası, Yenibağarası, Hacıveli, Mustafa Kemal Atatürk, Fevzi Çakmak, Cumhuriyet ve Gerenköy'de istenen 17 trafo yerinden Hacıveli'de otopark alanındaki onaylanmadı, diğerleri kabul edildi. Her trafo yeri 4.00 m x 6.00 m olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Fevzi Çakmak"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Hacıveli"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Mustafa Kemal Atatürk"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Yenibağarası"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5175120b79a3",
+   "ozet": "Foça'nın Cumhuriyet Mahallesi'nde, Barbaros Caddesi ile Donatım Caddesi arasında yeni açılacak yola \"Gazi Yusuf Orhan Yurdun Sokak\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:007675da564f",
+   "ozet": "Foça'nın Cumhuriyet Mahallesi'ndeki isimsiz yola \"Çitlembik Sokak\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a20fc07c6a53",
+   "ozet": "Foça Cumhuriyet Mahallesi'ndeki Zafer Caddesi'ne Hüseyin Karslı adının verilmesi onaylanmadı. 21 ilçe ve bağlı köylerinde mevcut bulvar, cadde, sokak ve meydanların ad ve numaralarının değiştirilmemesi ilkesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,54 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-dikili:1e266ddc6422",
+   "ozet": "Yenice Mahallesi'nde belediyeye ait 117 ada 8 parsel numaralı tarlanın satışı için henüz karar verilmedi; konu İmar Komisyonu ile Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:fe3d3d1a4d1c",
+   "ozet": "Belediyenin 5 arsası satılacak: Kıratlı'da 108 ada 13 parsel, Kabakum'da 243 ada 1 parsel, Yenice'de 130 ada 86 parsel, Demirtaş'ta 173 ada 75 ve 38 parseller (oy çokluğuyla). Satış bedelleri metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Demirtaş"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kabakum"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Kıratlı"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Yenice"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:dee7ae6eab65",
+   "ozet": "Arsa ve arazi kayıtlarının yenilenmesinde görev alacak bilirkişiler seçildi: Yenice'de İbrahim Korkmaz; Bahçeli'de Ahmet Can, Azem Pınar ve Mehmet Acar; Gökçeağıl'da Kadir Aktaş; metinde \"Samanlık\" diye geçen yerde Hayati Gültekin.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Bahçeli"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gökçeağıl"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Yenice"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

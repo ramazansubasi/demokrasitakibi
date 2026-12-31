@@ -1,0 +1,132 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kemalpasa:20a1f1743d25",
+   "ozet": "Kapatılan eski belediyelerin adları mahalle adlarının önüne eklendi: Armutlu, Bağyurdu, Ören, Ulucak ve Yukarı Kızılca. Örneğin Hürriyet Mahallesi \"Armutlu Hürriyet\", Egemen Mahallesi \"Ören Egemen\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Armutlu 85. Yıl Cumhuriyet"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Yukarıkızılca Merkez"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Ören 75. Yıl Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a41bc61fc405",
+   "ozet": "Kemalpaşa'da Belediye Caddesi ile Demirciler Sokağı arasındaki hal, pazar, konut ve park alanının pazaryeri, yer altı otoparkı, park, yol ve 4-5 katlı konut için yeniden düzenlenmesi onaylanmadı; mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Armutlu 85. Yıl Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f0947a244fe6",
+   "ozet": "Armutlu'da Belediye Caddesi ile Demirciler Sokağı arasındaki hal, pazar, park ve konut alanının pazar yeri, yer altı otoparkı, park, yol ve 4-5 katlı konut olarak yeniden düzenlenmesi, Kemalpaşa Belediye Meclisi'nin geri çekme isteğiyle onaylanmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:217ad6d98084",
+   "ozet": "Kemalpaşa'da aynı adı taşıyan yolların karışmaması için 65 yol ve meydanlık liste onaylandı; bir kısmının adı değişti, kalanı aynı kaldı. Örneğin Halilbeyli'de Yıldız Sokak \"Kuzey Sokak\", Hürriyet'te İnönü Sokak \"Lozan Sokak\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "8 Eylül"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Armutlu 85. Yıl Cumhuriyet"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Halilbeyli"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Mehmet Akif Ersoy"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Soğukpınar"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Yukarıkızılca Merkez"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Ören 75. Yıl Cumhuriyet"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Örnekköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7b9af0c95234",
+   "ozet": "Armutlu 85. Yıl Cumhuriyet Mahallesi'nde sanayi için ayrılan 259 ada 3 parsel park alanına çevrildi; 354 ada 1 parselin doğusundaki park alanı ise sanayi alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Armutlu 85. Yıl Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fcef30ccb5ac",
+   "ozet": "Kemalpaşa'nın 85. Yıl Cumhuriyet Mahallesi'nde, planda park ve 10 metrelik yol olarak ayrılan 4929 parsel numaralı arsanın parayla satın alınması, Kemalpaşa Belediyesi'nin 5 yıllık programına alındı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7844a3e26d1a",
+   "ozet": "Armutlu 85. Yıl Cumhuriyet Mahallesi'nde Sanayi Caddesi No: 90/2'deki park alanının 3 m x 4 m'lik kısmı doğalgaz regülatörüne ayrıldı. Kemalpaşa'nın şartı: Örnekköy, Armutlu ve Kızılca'ya da doğalgaz verilmesi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Armutlu 85. Yıl Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:693ecae55aea",
+   "ozet": "Kemalpaşa'da mahalle adlarının başına eski belde adları eklendi: Bağyurdu, Ulucak, Ören ve Armutlu. Örneğin 29 Ekim \"Bağyurdu Cumhuriyet\", Egemen \"Ören İstiklal\", Hürriyet \"Armutlu İstiklal\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Armutlu 85. Yıl Cumhuriyet"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Ulucak Cumhuriyet"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Ulucak İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

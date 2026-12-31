@@ -1,0 +1,69 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:17d5fc041155",
+   "ozet": "Kahraman Mescit Mahallesi'nde 120 ada 13 parselin korunması gereken kültür varlığı olarak plana işlenmesi ve 120 adadaki sınırların güncel tapu haritasına göre düzeltilmesi kabul edildi; plan Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kahraman Mescit"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:f5f5913ca2c8",
+   "ozet": "Kahraman Mescit Mahallesi'nde 120 ada 13 parseldeki yapı, korunması gerekli kültür varlığı olarak imar planına işlenecek; plandaki yapılaşma sınırları ve bina yerleşimleri güncel tapu haritasına göre düzeltilecek. Teklif kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kahraman Mescit"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:414f3d947613",
+   "ozet": "Konak'ta Kahraman Mescit Mahallesi'ndeki 533 m²'lik belediye arsasını (120 ada 27 parsel) 5 yıl boyunca İZELMAN şirketi otopark olarak işletecek; şirket, otopark gelirinin %30'unu ve bu tutarın KDV'sini ödeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kahraman Mescit"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6b461cb646ee",
+   "ozet": "Yıldız Mahallesi'nde 122 ada 18 ve 19 parsel ile Kahraman Mescit Mahallesi'nde 120 ada 24 parselin korunması gereken tarihi yapı olarak imar planında gösterilmesi kabul edildi; plan, koruma kuruluna gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kahraman Mescit"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yıldız"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:34ca95e0fac0",
+   "ozet": "Yıldız Mahallesi'nde 122 ada 18 ve 19 parsel ile Kahraman Mescit Mahallesi'nde 120 ada 24 parsel numaralı arsaların korunması gereken kültür varlığı kaydının imar planına işlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kahraman Mescit"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Yıldız"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

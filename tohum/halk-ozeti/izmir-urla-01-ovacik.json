@@ -1,0 +1,382 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:e378cc3a20c5",
+   "ozet": "Urla'da Bademler, Balıklıova, Barbaros, Çamlıçay, Kadıovacık, Kalabak, Kuşçular, Nohutalan, Ovacık, Şirinkent, Uzunkuyu, Yenice ve Zeytineli mahallelerinin adres sisteminde kullanılacak dijital harita sınırları onaylandı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Bademler"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Balıklıova"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Kadıovacık"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Kalabak"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Kuşçular"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Nohutalan"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Ovacık"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Uzunkuyu"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yenice"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytineli"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Çamlıçay"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Şirinkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:746390b4447c",
+   "ozet": "Bademler, Balıklıova, Barbaros, Çamlıçay, Kadıovacık, Kalabak, Kuşçular, Nohutalan, Ovacık, Şirinkent, Uzunkuyu, Yenice ve Zeytineli mahallelerinin sınırları, komşu ilçelerle anlaşılan ilçe sınırına göre belirlenip kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Bademler"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Balıklıova"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Kadıovacık"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Kalabak"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Kuşçular"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Nohutalan"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Ovacık"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Uzunkuyu"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yenice"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytineli"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Çamlıçay"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Şirinkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:546c554eb79a",
+   "ozet": "Ovacık Mahallesi'nde 2928 ada 1 ve 3 numaralı arsaların kuzeyinde, her biri 5*5 m² olan 2 alan, su kuyusu açılması için 25 yıllığına İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Ovacık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:0fd2f48599eb",
+   "ozet": "Ovacık Mahallesi'nde 2928 ada, 1 ve 3 numaralı arsaların kuzeyindeki alanların su kuyusu açılması için İzmir Su ve Kanalizasyon İdaresi'nin kullanımına verilmesine henüz karar verilmedi; konu Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Ovacık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:92e201cd2177",
+   "ozet": "Urla ile Seferihisar arasındaki yaklaşık 27.447 metrelik ilçe sınırı, adres sistemi için harita üzerinde belirlendi ve kabul edildi. Sınır Bademler, Ovacık ve Kuşçular mahallelerinden geçip Ege Denizi'nde bitiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Bademler"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Kuşçular"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Ovacık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:c6308685386e",
+   "ozet": "Urla ile Güzelbahçe arasındaki yaklaşık 21.099 metrelik ilçe sınırı, haritada koordinatlarla belirlenerek kabul edildi. Sınır Çamlıçay, Şirinkent, Kalabak, Yenice, Ovacık ve Bademler mahallelerinden geçiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Bademler"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Kalabak"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Ovacık"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yenice"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Çamlıçay"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Şirinkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:34bf5a621209",
+   "ozet": "2020 bütçesi 110.000.000,00 TL olarak kabul edildi. 01.01.2020'den itibaren merkezde konut başına aylık çöp ücreti 17 TL, şehit, gazi ve engelli ailelerine 8,5 TL; pazarcıların yıllık belge onay ücreti 150,00 TL olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:847c03de15cd",
+   "ozet": "Belediyenin 2019 bütçesi 136.000.000,00 TL olarak kabul edildi. Merkezde evlerin çöp ücreti ayda 13 TL, şehit, gazi ve engelli ailelerine 6,5 TL olacak; belediye salonunda nikah ücretsiz, hafta içi dışarıda nikah 200,00 TL.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-urla:928ce484c9ca",
+   "ozet": "Altıntaş, İskele, Zeytinalanı ve Yenikent'in de aralarında olduğu mahallelerde kadastro haritalarını yenileme çalışmasında görev alacak altı bilirkişi henüz seçilemedi; karar verilmedi, konu gündemde bırakıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Altıntaş"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Camiatik"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Denizli"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Kalabak"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "M. Fevzi Çakmak"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Naipli"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Ovacık"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Sıra"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Torasan"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yelaltı"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yeni"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yenice"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yenikent"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Çamlıçay"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "İskele"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "İçmeler"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Şirinkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:a96de15e696b",
+   "ozet": "Belediyenin 2018 bütçesi 126.600.000,00 TL olarak kabul edildi. 2018 ücretleri de belirlendi: belediye salonunda nikah ücretsiz, hafta içi dışarıda 200,00 TL, hafta sonu 250,00 TL; pazarda yeni tezgâh yeri bir defalık 1.250,00 TL.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-urla:ddb3b9d0a4da",
+   "ozet": "2017 bütçesi 104.000.000,00 TL olarak kabul edildi. 1 Ocak 2017'den itibaren Urla merkezde konutlar ayda 7,00 TL, şehit, gazi ve engelli aileleri 3,50 TL çöp ücreti ödeyecek; belediye kreşi çalışan çocuklarına 250,00 TL, diğer kurumlarınkine 550,00 TL.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:07e450ae621a",
+   "ozet": "Belediyenin 2016 bütçesi 78.500.000,00 TL olarak kabul edildi. 1 Ocak 2016'dan itibaren Urla merkezde konutlar ayda 7,00 TL, şehit, gazi ve engelli aileleri 3,50 TL çöp ücreti ödeyecek; plajda şemsiye ve şezlong 5,00'er TL olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:eae21566917a",
+   "ozet": "Bademler, Ovacık, Kuşçular, Demircili, Yağcılar, Özbek, Balıklıova, Barbaros, Kadıovacık, Birgi, Uzunkuyu, Zeytinler, Zeytineli ve Nohutalan mahallelerinin adına \"Köyü\" eklenmesi kabul edildi; örneğin \"Bademler Köyü Mahallesi\" (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Bademler"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Balıklıova"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Barbaros"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Birgi"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Demircili"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Kadıovacık"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Kuşçular"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Nohutalan"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Ovacık"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Uzunkuyu"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yağcılar"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytineli"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinler"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Özbek"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:7c524ae9fe96",
+   "ozet": "Bademler, Ovacık, Kuşçular ve Özbek gibi köyden mahalleye dönüşen yerlerin adına \"Köyü\" eklenmesi (ör. \"Bademler Köyü Mahallesi\") için henüz karar verilmedi; öneri Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

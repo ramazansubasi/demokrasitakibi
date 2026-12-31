@@ -1,0 +1,34 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:b19d2fc3b1fa",
+   "ozet": "Zeybek Mahallesi'ndeki 2388 Sokak'ın adının \"Dora İbrahim Sokak\" olarak değiştirilmesi onaylanmadı; sokağın adı aynı kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:90a42c293a1c",
+   "ozet": "Zeybek Mahallesi'ndeki 5108 parselde bitişik düzende bina yüksekliğinin 2 kattan 4 kata çıkarılması onaylanmadı; 2 kat sınırı sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Zeybek"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:37b9e273163c",
+   "ozet": "Zeybek Mahallesi'ndeki 5108 parselde bitişik bina yüksekliğinin 2 kattan 4 kata çıkarılması kabul edildi. İnşaat için önce arsanın yolda ve yeşil alanda kalan kısmı bedelsiz olarak kamuya bırakılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Zeybek"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

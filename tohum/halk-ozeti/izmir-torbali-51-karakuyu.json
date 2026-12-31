@@ -1,0 +1,366 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:48605a6d3b1a",
+   "ozet": "Karakuyu Mahallesi'ndeki Mermer Sanayi Alanı'nda Fetrek Çayı ile Fatih Caddesi arasına, mermercilik öncelikli olmak üzere tehlikesiz ve kirletmeyen başka sanayiler de açılabilecek; çay ile Torbalı-Kemalpaşa yolu arasında yalnızca mermercilik yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:4c14077b5b82",
+   "ozet": "Karakuyu'daki Mermer Sanayi Alanı'nın yapılaşma kuralları değişti. Fortüne Hayim, Rober Hayim ve Yıldız Estreya Simsolo'nun Yazıbaşı, Beyhan Sayır'ın ilçe merkezi için açtığı davalardaki mahkeme kararlarına göre imar planları da değişti; ayrıntılar metinde yok.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yazıbaşı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:f938dbd593c8",
+   "ozet": "Karakuyu Mahallesi'ndeki Mermer Sanayi Alanı'nın yapılaşma kurallarında değişiklik önerisi için henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi. Değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:262f36c43910",
+   "ozet": "Karakuyu Mahallesi'ndeki Mermer Sanayi Alanı'nın planında, Abdurrahim Görer'in açtığı dava üzerine kabul edilen değişiklik iptal edildi; çünkü üst mahkeme davayı reddetti.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:9d2a3ef81053",
+   "ozet": "Karakuyu Mahallesi'ndeki Mermer Sanayi Alanı'nın imar planı, Abdurrahim Görer'in açtığı davadaki mahkeme kararına göre değiştirildi. Ertuğrul Mahallesi'nde 304 ada 1 parselin batısındaki parkta 4 metre x 4 metrelik yer doğalgaz regülatörüne ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ertuğrul"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:27121f1c6507",
+   "ozet": "Karakuyu Mahallesi'ndeki 2298 parselin sahibi Ali İpekli'nin, arsasının tarım alanından sanayi alanına çevrilmesi için yaptığı itiraz kabul edilmedi; parsel tarım alanı olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:32e77ea05103",
+   "ozet": "Karakuyu Mahallesi'ndeki 2301 parselin sahibi Bilal Özerkan'ın, arsasının tarım alanından sanayi alanına çevrilmesi için yaptığı itiraz kabul edilmedi; parsel tarım alanı olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4b005eb3683e",
+   "ozet": "Karakuyu Mahallesi'ndeki Mermer Sanayi Alanı planında, Hadi Güzeloğlu'nun 2490 parseldeki arsasının sanayi alanına çevrilmesi için yaptığı itiraz kabul edilmedi; arsa planda tarım alanı ve 10 m'lik taşıt yolu olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:528ef61ce482",
+   "ozet": "Karakuyu Mahallesi'nde Zülkadir Kars'ın, sahibi olduğu 2436 parsel numaralı arsanın tarım alanından sanayi alanına çevrilmesi için yaptığı itiraz kabul edilmedi; arsa tarım alanı olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6da286663a74",
+   "ozet": "Karakuyu Mahallesi'ndeki 2307 parselin sahibi Pakize Uysal'ın, arsasının tarım alanından sanayi alanına çevrilmesi için yaptığı itiraz kabul edilmedi; arsa tarım alanı olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:895ec7e2d313",
+   "ozet": "Karakuyu Mahallesi'ndeki Mermer Sanayi Alanı planına İzmir Defterdarlığı'nın itirazı kabul edilmedi (oy çokluğuyla); kaldırılması istenen \"bedelsiz olarak\" ifadesi planda kalıyor. 2016 parsel tarım, 2020 parsel park ve yeşil alan.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:966d78ec6669",
+   "ozet": "Karakuyu Mahallesi'ndeki 2433 parsel numaralı arsanın sahibi Ali Kılınç'ın, arsanın tarım alanından sanayi alanına çevrilmesi için yaptığı itiraz kabul edilmedi; arsa tarım alanı olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9ea2733db801",
+   "ozet": "Karakuyu Mahallesi'ndeki 2297 parselin sahibi Ahmet Akyürük'ün, arsasının tarım alanından sanayi alanına çevrilmesi için yaptığı itiraz kabul edilmedi; arsa tarım alanı olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a0ba25bf0e01",
+   "ozet": "Karakuyu Mahallesi'ndeki 2304 parsel numaralı arsanın sahibi Atalay Uysal'ın, arsanın tarım alanından sanayi alanına çevrilmesi için yaptığı itiraz kabul edilmedi; arsa tarım alanı olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c15993f159b6",
+   "ozet": "Karakuyu Mahallesi'nde 2306 parselin sahibi Süleyman Paşa'nın, arsasının tarım alanından sanayi alanına çevrilmesi için yaptığı itiraz kabul edilmedi; parsel tarım alanı olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f830618f0bd1",
+   "ozet": "Karakuyu Mahallesi'nde 2417 parsel numaralı arsanın sahibi Volkan Fesçi'nin, arsasının tarım alanından sanayi alanına çevrilmesi için yaptığı itiraz kabul edilmedi; arsa tarım alanı olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:1c2a0d16197e",
+   "ozet": "Ahmet Akyürük'ün, Karakuyu Mahallesi'ndeki Mermer Sanayi Alanı'nın imar planına 2297 numaralı arsa için yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:2e57e2e3ebd2",
+   "ozet": "Karakuyu Mahallesi'ndeki Mermer Sanayi Alanı imar planına Şükriye Şenyüz'ün 2287 numaralı arsa için yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:36ab3d45b8bc",
+   "ozet": "Pakize Uysal'ın, Karakuyu Mahallesi'ndeki mermer sanayi alanı planına 2307 numaralı arsa için yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:4a334bb1b2fd",
+   "ozet": "Atalay Uysal'ın, Karakuyu Mahallesi'ndeki Mermer Sanayi Alanı'nın imar planına 2304 numaralı arsa için yaptığı itiraz hakkında henüz karar verilmedi; itiraz, incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:621603053d9b",
+   "ozet": "Karakuyu Mahallesi'ndeki Mermer Sanayi Alanı'nın imar planına İzmir Valiliği Milli Emlak Dairesi Başkanlığı itiraz etti. İtiraz hakkında henüz karar verilmedi, konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:64be1eae6115",
+   "ozet": "Abdullah Zülkadir Kars'ın, Karakuyu Mahallesi'ndeki mermer sanayi alanının imar planına 2436 parsel için yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:7746780c4f3e",
+   "ozet": "Ali İpekli'nin, Karakuyu Mahallesi Mermer Sanayi Alanı'nın yapılaşma planına 2298 numaralı arsa için yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:919831fd2e49",
+   "ozet": "Karakuyu Mahallesi'ndeki Mermer Sanayi Alanı planına, Abdurrahim Görer'in 2445 numaralı arsa için yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:9e65b852513d",
+   "ozet": "Karakuyu Mahallesi'ndeki Mermer Sanayi Alanı'nın imar planına Volkan Fesçi'nin 2417 numaralı arsa için yaptığı itiraz hakkında henüz karar verilmedi; itiraz, incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:a533c5d327b5",
+   "ozet": "Karakuyu Mahallesi'ndeki Mermer Sanayi Alanı planına, Mesut Örnek'in 2535 numaralı arsa için yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:e05a4ab2eb16",
+   "ozet": "Bilal Özerkan'ın, Karakuyu Mahallesi'ndeki mermer sanayi alanının yapılaşma planına 2301 numaralı arsa için yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1fb921ac2cce",
+   "ozet": "Torbalı'nın Karakuyu Mahallesi'ndeki Mermer Sanayi Alanı'nın yapılaşma planı değişiklikle kabul edildi: karayolu kenarındaki 10 metrelik taşıt yolu, karayolu için ayrılan arazinin sınırı dışında kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6bd86ac733ef",
+   "ozet": "Karakuyu Mahallesi'ndeki Mermer Sanayi Alanı'nın yapılaşma planı değişiklikle kabul edildi: tarlalara bakan 15 m'lik şerit ağaçlandırılmadan inşaat ya da işletme ruhsatı verilmeyecek, binalar karayolu sınırından 25 m geride olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:5eaf5a62520d",
+   "ozet": "Karakuyu Mahallesi'nde batıda Philsa Caddesi (Torbalı-Kemalpaşa Karayolu), güney ve doğuda Fatih Caddesi ile çevrili, üst planda sanayi alanı olarak ayrılan bölgenin ayrıntılı yapılaşma planı kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:7b084d9df1a7",
+   "ozet": "Karakuyu Mahallesi'nde Philsa Caddesi ile Fatih Caddesi arasındaki sanayi alanı için hazırlanan yapılaşma planı hakkında henüz karar verilmedi; öneri İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:cf7943f829c2",
+   "ozet": "Karakuyu Mahallesi'nde üzerinde mezar olduğu anlaşılan 133 ada 6 ve 7 numaralı arsalar için sahibi Ender Subakan, başka arsayla değişim ya da belediyenin satın almasını istedi. Henüz karar verilmedi, konu imar ve bütçe komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fc608ec726be",
+   "ozet": "Torbalı Karakuyu Mahallesi'ndeki 2286 parsel numaralı arsanın bir kısmına akaryakıt ve LPG satış istasyonu ile servis tesisi yapılmasına izin veren plan kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5d2b0122b326",
+   "ozet": "Torbalı'nın Karakuyu Mahallesi'nde, Torbalı Belediyesi'ne ait 3200 m²'lik arsaya (120 ada 2 parsel) atık su arıtma tesisi yapılabilmesi için plan değişikliği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b4fbf31a88f3",
+   "ozet": "Torbalı Karakuyu Mahallesi'ndeki 2469 ve 2470 parsel numaralı arsaların sahipleri Leyla Ülfet Cerit ve Ali Nabi Cerit'in, arsaların planda sanayi alanı olması için yaptığı itiraz reddedildi; arsalar sanayi alanı yapılmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8883cd9d4b95",
+   "ozet": "Karakuyu Mahallesi'nde sanayi alanı olan 269 ve 270 parsel numaralı arsalar konut alanına çevrildi; buraya bitişik olmayan, 3 katlı evler yapılabilecek. Arsaların kuzeyine yeşil alan eklenmesi şart koşuldu.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:732217de5882",
+   "ozet": "Torbalı Karakuyu'da 836 parselin kuzeyindeki, içinde trafo yeri ayrılan yeşil alanın parası ödenerek sahibinden alınması, Karakuyu Belediyesi'nin imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

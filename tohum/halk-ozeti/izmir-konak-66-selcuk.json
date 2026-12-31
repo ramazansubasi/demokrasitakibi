@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:e58fcf30c877",
+   "ozet": "Selçuk Mahallesi'nde 668 ve 671 sokakların kesişimindeki Cicipark için yapılan plan değişikliği talebi onaylanmadı; 1. derece arkeolojik sit olan alan planda park olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Selçuk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:92114d3ad6ef",
+   "ozet": "Selçuk Mahallesi'nde 101 ada 97 parseldeki binada cep sineması şartı kalktı; yerine sinema, tiyatro, kütüphane, müze veya sergi salonu gibi en az 200 kişilik kültür alanı ayrılması zorunlu oldu. Binanın yapılaşma koşulları değişmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Selçuk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7a98fad963cc",
+   "ozet": "Konak'ın Selçuk Mahallesi'nde, 676 Sokak'ın kuzeyindeki yeşil alanda elektrik trafosu için 3x4 metrelik yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Selçuk"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

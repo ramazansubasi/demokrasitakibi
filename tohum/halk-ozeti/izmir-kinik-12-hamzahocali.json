@@ -1,0 +1,50 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kinik:891f2749876c",
+   "ozet": "Hamzahocalı Mahallesi'nde tarımda kullanılan 5008,59 m²'lik Hazine arazisinin (128 ada 68 parsel) belediye adına 1.001.718,00 TL'ye satın alınması kabul edildi; işlemler için belediye başkanına ve belediye yönetimine yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Hamzahocalı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e2d92f440c5b",
+   "ozet": "Hamzahocalı Mahallesi'nde tapuda harman yeri olarak kayıtlı 1033 numaralı arsa yeni mezarlık alanı oldu; arsanın dört gözlü beton foseptik çukuru bulunan kısmı ise su ve kanalizasyon idaresi İZSU'nun hizmetine ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Hamzahocalı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7c72429e2007",
+   "ozet": "Kınık'ın Hamzahocalı Mahallesi'ndeki 1167 parsel numaralı arsa, elektrik trafosu alanı olarak belirlendi; buraya trafo yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Hamzahocalı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bbeb7996b780",
+   "ozet": "Kınık'ın Hamzahocalı Mahallesi'ndeki 1167 numaralı arsaya elektrik kurumu TEİAŞ'ın 154 kV'lık trafo tesisi yapabilmesi için plan değişikliği kabul edildi; tesise ulaşım Millet Caddesi ile Çiftlik Sokak'tan sağlanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Hamzahocalı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

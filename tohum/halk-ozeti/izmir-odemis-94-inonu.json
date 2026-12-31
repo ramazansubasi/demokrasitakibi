@@ -1,0 +1,871 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:e4ea6dd3c01e",
+   "ozet": "İnönü Mahallesi'nde belediyenin 311 ada 123 parseldeki arsasının 509.92 m²'si yola bırakılacak, 189.78 m²'si Vakıflar'ın yanındaki 65 parsel numaralı arsasına katılacak. Vakıflar'ın bu talebi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4e4a6980c615",
+   "ozet": "Ödemiş İnönü Mahallesi'nde kütüphane ve sanat merkezi yapılması planlanan 136 ada 18 ve 62 numaralı arsalarda (eski Tuğla Fabrikası), İclal Barutoğlu'na ait olan ve daha önce alınamayan 11/64 ve 81/320 hisselerin satın alınması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:16a2395d22fd",
+   "ozet": "İnönü Mahallesi'nde 799 ada 30 parselin sahibi Özcan Subatan'ın, arsadan geçen yüksek gerilim hattının altının yeşil alan yapılması için Kuzey Çevre Yolu imar planına itirazı kabul edilmedi; plan değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1b80debdd084",
+   "ozet": "Halide İlkay Aygördü, Zümral Dedebaş, Emine Kabar ve Güner Çakırer adına Ahmet Çelik'in, İnönü Mahallesi 718 ada 154 ve 155 parsellerde inşaat alanını küçülten Kuzey Çevre Yolu imar planına itirazı reddedildi; plan bu arsalar için değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1cf9332615bd",
+   "ozet": "Yunus Köse'nin İnönü Mahallesi'ndeki 718 ada 149 parsel numaralı arsası için Kuzey Çevre Yolu imar planına yaptığı itiraz reddedildi; plan bu arsa için değişmedi, arsadan yol, park gibi ortak alanlara ayrılan pay %45.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:25a435e6594b",
+   "ozet": "İnönü Mahallesi'nde Osman Duran'ın 718 ada 205, 206, 207, 208, 209, 210 ve 211 parsel numaralı arsaları için yaptığı itiraz kabul edildi; arsaların yapılaşma hakkı korunacak, Kuzey Çevre Yolu imar planı buna göre düzeltilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:496e146bcd89",
+   "ozet": "Serhan Gaçar'ın, İnönü Mahallesi'ndeki 799 ada 2 parsel ve 718 ada 164 parsel numaralı arsaları için Kuzey Çevre Yolu imar planına yaptığı itiraz reddedildi; plan bu arsalar için değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4cf617fca5f7",
+   "ozet": "Müjgan Görgen'in, İnönü Mahallesi'ndeki 799 ada 9 ve 10 parsel numaralı arsaları için Kuzey Çevre Yolu imar planına yaptığı itiraz reddedildi; plan bu arsalar için değişmedi, düzenlemede arsalardan kesilecek pay %45.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:65b8bfa8c763",
+   "ozet": "İnönü Mahallesi'nde 718 ada 215 parsel numaralı arsanın sahibi Fatma Duran'ın, Kuzey Çevre Yolu planında arsasının daraltılmasına itirazı kabul edildi; arsanın yapılaşma hakkı korunacak, plan buna göre düzeltilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6fabf7a78739",
+   "ozet": "Hasan Bayrakdar'ın İnönü Mahallesi'nde, yarısı okul alanında kalan 799 ada 31 parseldeki arsası için yaptığı itiraz reddedildi; arsanın konut alanına çevrilmesi ve 6 kat izni verilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:70a5faceb2f4",
+   "ozet": "Atatürk Mahallesi'nde Mücahit Pezük, Mukaddes Özkaya, Ali Pezük ve Mehmet Pezük'ün, okul alanı olarak ayrılan 783 ada 129 parsel numaralı arsalarının konut alanına çevrilmesi için yaptığı itiraz reddedildi; arsa okul alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b61ba69d1d31",
+   "ozet": "İnönü Mahallesi'nde 799 ada 29 parselin sahipleri İsmail Subatan ve Kadir Eşme'nin Kuzey Çevre Yolu imar planına itirazı reddedildi; yüksek gerilim hattının altının yeşil alan yapılması isteği kabul edilmedi, plan değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b67dc895b29b",
+   "ozet": "İnönü Mahallesi'nde 718 ada 196, 199 ve 200 parsellerin sahibi Kırsoy şirketinin, arsaların doğusundaki otoparkın konut alanına çevrilmesine itirazı kabul edildi; yapılaşma oranının artırılıp 3 kat bahçeli düzene geçilmesi isteği reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b980a6022d40",
+   "ozet": "Rüşdi Akarsu'nun, İnönü Mahallesi'nde 799 ada 2 ve 12 numaralı arsaları için Kuzey Çevre Yolu imar planına yaptığı itiraz reddedildi; plan değişmedi. Arsalardan yol ve park gibi ortak alanlara ayrılan pay %45 olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c7d7834783b7",
+   "ozet": "Atatürk Mahallesi'nde Sevil Bağlan'ın 783 ada 61 parseldeki arsasının okul alanından çıkarılıp konuta çevrilmesi için yaptığı itiraz reddedildi; arsa yeni imar planında okul alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:cbeb6b0fd9dd",
+   "ozet": "İnönü Mahallesi'nde 799 ada 9 ve 10 parsel ile 718 ada 147 parseldeki arsaların sahibi Ercan Akbaş'ın Kuzey Çevre Yolu imar planına itirazı kabul edilmedi; plan bu arsalar için değişmedi, yasal kesinti oranı %45.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:0b052f618d96",
+   "ozet": "İnönü Mahallesi'nde 718 ada 154 ve 155 parsellerin sahipleri Halide İlkay Aygördü, Zümral Dedebaş, Emine Kabar ve Güner Çakırer adına vekilleri Ahmet Çelik'in, yeni planda inşaat alanının küçülmesine itirazı için henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:29a50c05e743",
+   "ozet": "İnönü Mahallesi'ndeki 718 ada 196, 199 ve 200 parsellerin sahibi Kırsoy Mimarlık şirketinin Kuzey Çevre Yolu imar planına itirazı hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3f63904ee707",
+   "ozet": "İnönü Mahallesi'nde İsmail Subatan ve Kadir Eşme'nin, arsalarından yüksek gerilim hattı geçtiği için hattın altının yeşil alan yapılması istemiyle imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:440a9c8eaee2",
+   "ozet": "Fatma Duran'ın, İnönü Mahallesi'ndeki 718 ada 215 parsel numaralı arsasının Kuzey Çevre Yolu planında daraltıldığı gerekçesiyle yaptığı itiraz için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4a1e8405d2bb",
+   "ozet": "İnönü Mahallesi'nde 799 ada 9 ve 10 parsel ile 718 ada 147 parselin hissedarı Ercan Akbaş'ın Kuzey Çevre Yolu imar planına itirazı için henüz karar verilmedi; itiraz incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:52bb5fe329aa",
+   "ozet": "Yunus Köse'nin, Kuzey Çevre Yolu imar planına İnönü Mahallesi'ndeki 718 ada 149 parsel numaralı arsası için yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:579f706c06b7",
+   "ozet": "Rüşdi Akarsu'nun, İnönü Mahallesi'ndeki 799 ada 2 ve 12 parsel numaralı arsaları için Kuzey Çevre Yolu imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:8f41bad47109",
+   "ozet": "İnönü Mahallesi'nde 799 ada 9 ve 10 numaralı arsaların hissedarı Müjgan Görgen'in Kuzey Çevre Yolu imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere imar ve hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c75c38bb562b",
+   "ozet": "İnönü Mahallesi'nde 799 ada 30 parselin sahibi Özcan Subatan, yüksek gerilim hattının altının yeşil alan yapılması için imar planına itiraz etti. İtiraz hakkında henüz karar verilmedi, konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d4a305bafdf2",
+   "ozet": "Serhan Gaçar'ın İnönü Mahallesi'ndeki 799 ada 2 parsel ve 718 ada 164 parsel numaralı arsalar için Kuzey Çevre Yolu imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fad1a0cc0b93",
+   "ozet": "Hasan Bayrakdar'ın İnönü Mahallesi'nde yarısı okul alanında kalan 799 ada 31 parseldeki arsasının konut alanı olması ve 6 kat izni verilmesi için yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fc28287e4b25",
+   "ozet": "İnönü Mahallesi'nde 718 ada 205, 206, 207, 208, 209, 210 ve 211 parsellerin sahibi Osman Duran'ın, arsalarındaki inşaat hakkının 0.30'dan 0.25'e düşürülmesine itirazı hakkında henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:06da00dce657",
+   "ozet": "Gülser Görmüş'ün İnönü Mahallesi'ndeki 62 ada 79 parselde bulunan taşınmazdaki 112/325 hissesini belediyeye bağışlaması kabul edildi. Şarta göre taşınmazı ölümüne kadar kendisi, ardından eşi Özcan Görmüş ölümüne kadar kullanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5b499833a43e",
+   "ozet": "Ödemiş İnönü Mahallesi'nde 136 ada 18 numaralı 132,50 m²'lik arsa, üstündeki tek katlı tarihi yapıyla, ve 62 numaralı 227,25 m²'lik eski Tuğla Fabrikası arsası, Ödemiş Kütüphane ve Sanat Merkezi için satın alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:9a0e7a33c709",
+   "ozet": "İnönü Mahallesi'nde belediyenin 311 ada 123 parseldeki arsasının Vakıflar'ın 65 parseliyle birleştirilmesi kabul edildi; 509.92 m² yola ayrılacak, kalan arsada belediye 56500/204351 oranında hissedar olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:2beacdf2c801",
+   "ozet": "İnönü Mahallesi'nde belediyenin 311 ada 123 parseldeki arsasının yola ayrılacak kısmı dışında kalan 665,46 m²'sinin Vakıflar'a ait 65 parselle birleştirilmesi için henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:20a957b90728",
+   "ozet": "İnönü Mahallesi'nde Fatma Duran'ın, yolun 718 ada 215 parseldeki arsasının sınırına girmeden kenarından geçirilmesi isteği reddedildi. Arsa Kuvvetli Deresi'nin kenarında kaldığı için plan değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:401e0fe6c78a",
+   "ozet": "İnönü Mahallesi'nde 718 ada 196, 199 ve 200 numaralı arsaların sahibi Kırsoy Mimarlık şirketinin yeni imar planına itirazı reddedildi; arsalarda bitişik değil, ayrı duran binalar yapılması kuralı değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:9eea0e6fd2e6",
+   "ozet": "İnönü Mahallesi'nde 718 ada 205, 206, 207, 208, 209, 210 ve 211 numaralı arsaların sahibi Osman Duran'ın, yeni imar planında arsa sınırlarının değiştiği yönündeki itirazı reddedildi; planda mevcut sınırların korunduğu belirtildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0d8d4a75abb7",
+   "ozet": "Ödemiş İnönü Mahallesi'nde, imar planına yapılan itirazla ilgili önceki kararda yanlış yazılan arsa numarası düzeltildi: \"178 ada\" ifadesi \"718 ada, 196, 199 ve 200 parsel\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:542d8d879d06",
+   "ozet": "Osman Duran'ın, İnönü Mahallesi'nde 718 ada 208 parseldeki arsasının sınırının yol genişletmesi için değiştirilmesine yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:8adba3d28784",
+   "ozet": "İnönü Mahallesi'nde 718 ada 196, 199 ve 200 numaralı arsaların sahibi Kırsoy Mimarlık şirketinin, yol ve yapılaşma düzenini değiştiren imar planına itirazı için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ce95e2f55088",
+   "ozet": "Fatma Duran'ın, İnönü Mahallesi'nde 718 ada 215 parseldeki arsasına yeni planda giren yolun eskisi gibi arsanın kenarından geçirilmesi için yaptığı itiraz hakkında henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:0be037e400a0",
+   "ozet": "İnönü Mahallesi'nde 798 ve 799 adalardaki arsalarda site tarzı yapılaşma öngören, Selma Kısa'nın başvurduğu plan değişikliği uygun bulundu; İzmir Büyükşehir Belediyesi'ne gönderilecek. Yapılaşma hakkı artmıyor, sosyal alanlar 38.371 m² olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:2f898a98a6e8",
+   "ozet": "İnönü Mahallesi'nde 798 ada 18, 19, 20, 21 ve 799 ada 3, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 17, 24 numaralı arsalarda yapılaşma planının değiştirilmesi talebine henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0a63cd3bef5c",
+   "ozet": "Ödemiş İnönü Mahallesi'nde 799 ada 25, 26 ve 27 parsel numaralı arsaların sahiplerinin yeni imar planına itirazı kabul edildi; bu arsalar için plan değişecek. Değişikliğin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1c40960bf3fd",
+   "ozet": "Ödemiş İnönü Mahallesi'nde 718 ada 215 parsel numaralı arsanın sahiplerinin yeni imar planına yaptığı itiraz kabul edildi; arsa için önerilen yeni düzenleme onaylandı. Düzenlemenin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:286c5f8e9382",
+   "ozet": "Ödemiş İnönü Mahallesi'nde 178 ada 196, 199 ve 200 parsel numaralı arsaların sahibinin yeni imar planına itirazı kabul edildi; bu arsalar için önerilen yeni düzenleme onaylandı. Düzenlemenin ayrıntısı karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:35653b224ddf",
+   "ozet": "Ödemiş'in İnönü Mahallesi'nde 718 ada 195 parsel numaralı arsanın sahibinin yeni imar planına yaptığı itiraz kabul edildi; plan bu arsa için itiraza göre yeniden düzenlenecek. Düzenlemenin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6f63ee1f02f5",
+   "ozet": "İnönü Mahallesi'nde 828 ada 58 parseldeki arsanın sahibinin yeni imar planına itirazı kabul edilmedi. Çevredeki adalarda da bulunan köşe kırıkları (köşelerin eğik kesilmesi) planda kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:829f613fd5c9",
+   "ozet": "Ödemiş İnönü Mahallesi'ndeki 799 ada 11 parsel numaralı arsanın sahibinin yeni imar planına yaptığı itiraz kabul edildi; plan bu itiraza göre değişecek. Değişikliğin ayrıntısı karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d27dce069325",
+   "ozet": "Ödemiş İnönü Mahallesi'nde 718 ada 205, 206, 207, 208, 209, 210 ve 211 parsel numaralı arsaların sahibinin yeni imar planına itirazı kabul edildi; plan burada mevcut yolun çizgisi dikkate alınarak yeniden düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1cfcfd55d0ec",
+   "ozet": "İnönü Mahallesi'nde 718 ada 196, 199 ve 200 parsellerin ortasından yol geçirilmesine arsa sahibi Kırsoy şirketinin itirazı kabul edildi; plan, mevcut yol ve mevcut yapılar dikkate alınarak yeniden düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:219878a2e853",
+   "ozet": "İnönü Mahallesi'nde Osman Duran'ın 718 ada 205, 206, 207, 208, 209, 210 ve 211 parsel numaralı arsaları için yaptığı itiraz kabul edildi; imar planı, mevcut yol ve yapılar dikkate alınarak yeniden düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:27eef44bc156",
+   "ozet": "İnönü Mahallesi'nde 718 ada 215 parseldeki arsanın sahipleri Fatma Duran ve Yaşar Kaçar'ın yeni imar planına itirazı kabul edildi; plan, mevcut yol ve yapılar dikkate alınarak yeniden düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:2da3e1105c6b",
+   "ozet": "İnönü Mahallesi'nde 62 ada 11 parseldeki arsanın sahibi Gündüz Belkıran'ın, 3 kat olan yapılaşma izninin 4 kata çıkarılması isteği kabul edilmedi; arsada izin 3 kat olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3931522d0561",
+   "ozet": "Uğur Uşarer, İrfan Uşarer ve Tufan Uşarer'in İnönü'de 800 ada 1 ve 2, 718 ada 174 ve 175, Atatürk Mahallesi'nde 719 ada 65 parsel numaralı arsalarına 4 kattan fazla kat ve %40 taban alanı verilmesi isteği reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:405d8711ef07",
+   "ozet": "Hasan Takavucu ve Fatih Aydın'ın İnönü Mahallesi 828 ada 58 parsel için plana itirazı kısmen kabul edildi: Yapı adasının köşe çizgileri düzeltilecek. Arsa Yenileme Alanı'nda kaldığı için adanın bütün olarak ele alınması şartının kaldırılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:476d9f646633",
+   "ozet": "İnönü Mahallesi'nde 107 ada 31 parselin sahipleri Fatih Gülcü ve Gülçin Eryılmaz'ın yeni imar planına itirazı reddedildi; arsayı bölen çizginin, mevcut 6 katlı binanın bittiği yerden geçirilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:79b7c42e5510",
+   "ozet": "İnönü Mahallesi'nde 799 ada 25, 26 ve 27 parsellerin sahipleri İrfan Yünlüoğlu ve Emine Özcan'ın, arsalarının yeşil alan ve okul yeri ayrılmasına itirazı reddedildi. Ancak bu arsaların planı, üst ölçekli plana uygun hale getirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:8babc06d0b35",
+   "ozet": "İnönü Mahallesi'ndeki 799 ada 23 parsel numaralı arsanın sahipleri Yaşar Uruklu ve Naime Barış'ın, arsanın yeni imar planında yeşil alan ve okul yeri olarak ayrılmasına yaptığı itiraz reddedildi; plan bu arsa için değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:bd4b788a9d5c",
+   "ozet": "İnönü Mahallesi'nde 799 ada 25 parseldeki arsanın sahibi Aynur Babayiğit'in, arsanın yeni imar planında yeşil alana ayrılmasına yaptığı itiraz reddedildi; düzeltme isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c9d1c3582607",
+   "ozet": "İnönü Mahallesi'nde 799 ada 11 parseldeki arsasının yeşil alan ve okul olarak ayrılmasına Ömrüye Çukur'un yaptığı itiraz reddedildi; ancak arsanın planı, üst ölçekli ana plana uygun hale getirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d1e7d2158a62",
+   "ozet": "İnönü Mahallesi'nde Fatma Selçuk, Sevgi Hadim, Sevinç Ceylan ve Selda Adabaşı'nın, bir kısmı yeşil alan ve yolda kalan 718 ada 145 parseldeki arsalarının tamamının imar planı içine alınması isteği reddedildi; plan sınırı genişletilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:da13d1fca5df",
+   "ozet": "Ömrüye Çukur'un İnönü Mahallesi'ndeki 799 ada 28 parsel numaralı arsasının planda yeşil alan ve okul olarak ayrılmasına yaptığı itiraz reddedildi; arsa, arazi ve arsa düzenlemesi yapılacak alanda kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e6f92baaeb5d",
+   "ozet": "İnönü Mahallesi'nde 718 ada 195 parseldeki arsanın sahibi M.Nurittin Gülşen'in, bina cephesinin 4.50 metreye düştüğü yönündeki itirazı kabul edildi; imar planı mevcut yol ve binalar dikkate alınarak yeniden düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f570cef1028a",
+   "ozet": "Güler Uruklu'nun, İnönü Mahallesi'ndeki 799 ada 21 parsel numaralı arsasının yeni imar planında yeşil alan ve okul yeri olarak ayrılmasına yaptığı itiraz reddedildi; arsanın plandaki durumu değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fb46b8c0fe46",
+   "ozet": "İnönü Mahallesi'nde Fatma Pezük'ün 799 ada 22 parseldeki arsasının konuta açılması isteği reddedildi. İmar planında yeşil alan ve okul olarak ayrılan arsa, arazi ve arsa düzenlemesi yapılacak bölgede kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fc2092aa976f",
+   "ozet": "İnönü Mahallesi'ndeki 829 ada 177 parselin sahipleri A. Mürüvvet Yıldız, Mustafa Fikri Akseki, Vildan Akseki, Halide Şentürk ve Seher Akseki'nin yeni imar planına itirazı reddedildi; kat sayısının 4'ten 8'e, inşaat alanı oranının 0.30'dan 0.40'a çıkarılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:03b37b1298a3",
+   "ozet": "İnönü Mahallesi'nde 799 ada 25, 26 ve 27 parsel sahipleri İrfan Yünlüoğlu ve Emine Özcan'ın yeni imar planına itirazı hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:0f5576a3780c",
+   "ozet": "İnönü Mahallesi'ndeki 799 ada 11 parselin sahibi Ömrüye Çukur'un yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:193e9d433bcb",
+   "ozet": "Hasan Takavucu'nun, İnönü Mahallesi'ndeki 828 ada 58 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1c0f299cabdc",
+   "ozet": "Osman Duran'ın, İnönü Mahallesi'nde 718 ada 205, 206, 207, 208, 209, 210 ve 211 parsel numaralı arsaları için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:49ed2b863fb7",
+   "ozet": "Fatma Duran ve Yaşar Kaçar'ın, İnönü Mahallesi'nde sahibi oldukları 718 ada 215 parsel numaralı arsa için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:506e8c4f385b",
+   "ozet": "İnönü Mahallesi'ndeki 718 ada 145 parsel numaralı arsanın sahipleri Fatma Selçuk, Sevgi Hadim, Sevinç Ceylan ve Selda Adabaşı'nın yeni imar planına itirazı için henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:58d3db7ab956",
+   "ozet": "Güler Uruklu'nun, İnönü Mahallesi'ndeki 799 ada 21 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6a986f853f9f",
+   "ozet": "İnönü Mahallesi'ndeki 799 ada 28 parsel numaralı arsanın sahibi Ömrüye Çukur'un yeni imar planına yaptığı itiraz için henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:84457bfb75d3",
+   "ozet": "İnönü Mahallesi'ndeki 718 ada 196, 199 ve 200 parsel numaralı arsaların sahibi Kırsoy şirketinin yeni imar planına itirazı hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a5694ddbb38c",
+   "ozet": "Fatma Pezük'ün İnönü Mahallesi 799 ada 22 parseldeki arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b2e4c52e1b6d",
+   "ozet": "Aynur Babayiğit'in, İnönü Mahallesi'ndeki 799 ada 25 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:be80249bcb33",
+   "ozet": "Gündüz Belkıran'ın, İnönü Mahallesi'ndeki 62 ada 11 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d312b5417c5e",
+   "ozet": "İnönü Mahallesi'ndeki 829 ada 177 parselin sahipleri A. Mürüvvet Yıldız, Mustafa Fikri Akseki, Vildan Akseki, Halide Şentürk ve Seher Akseki'nin yeni imar planına itirazı için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e1451abaaa13",
+   "ozet": "İnönü Mahallesi'ndeki 107 ada 31 parsel numaralı arsanın sahipleri Fatih Gülcü ve Gülçin Eryılmaz'ın yeni imar planına itirazı için henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:eba18603b4eb",
+   "ozet": "İnönü Mahallesi'nde 799 ada 23 parselin sahipleri Yaşar Uruklu ve Naime Barış'ın yeni imar planına yaptığı itiraz için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:eea7f7331f91",
+   "ozet": "Nurittin Gülşen'in, İnönü Mahallesi'ndeki 718 ada 195 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fb49caf3e491",
+   "ozet": "Uğur Uşarer, İrfan Uşarer ve Tufan Uşarer'in İnönü Mahallesi'ndeki 800 ada 1 ve 2, 718 ada 174 ve 175 ile Atatürk Mahallesi'ndeki 719 ada 65 parsel için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ff986a23024a",
+   "ozet": "Ödemiş'te Atatürk Mahallesi'ndeki Nuh Sokak'ın adı \"Şehit Ali Yücel Öner\", İnönü Mahallesi'ndeki Şehit Ali Yücel Öner Caddesi'nin adı ise \"Şehit Ömer Halisdemir\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:94e1bdcc447d",
+   "ozet": "Atatürk Mahallesi'ndeki Nuh Sokak'ın adının \"Şehit Ali Yücel Öner Sokak\", İnönü Mahallesi'ndeki Şehit Ali Yücel Öner Caddesi'nin adının \"Şehit Ömer Halisdemir Caddesi\" olması kabul edildi; öneri İzmir Büyükşehir Belediyesi'ne sunulacak. Nuh Sokak için ilk başvuruyu şehidin annesi Nuray Önder yapmıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fbf0b413af5e",
+   "ozet": "Ödemiş'te şehit Ali Yücel Öner'in adının İnönü Mahallesi'ndeki caddeden alınıp Atatürk Mahallesi'ndeki Nuh Sokak'a verilmesi ve caddenin adının \"Nuh Caddesi\" olması onaylanmadı; iki yolun adı da değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:bf8d4a794f3f",
+   "ozet": "İnönü Mahallesi Kanuni Sokak'ta 139 ada 38 parseldeki binanın zemin katındaki 4 numaralı işyerinin, muhtarlık yapılmak üzere belediyece parayla satın alınması 2013 yılı programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:11ff8d18380b",
+   "ozet": "İnönü Mahallesi Lise Caddesi'ndeki tarihi Eski Ortaokul (Halk Eğitim) binasının onarımı 2013'te bitmeyecek; maliyetin %20'sinin 2013, %80'inin 2014 bütçesinden karşılanması kabul edildi. İş yaklaşık 960.965,50 TL'ye ihale edilmişti.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:9191470223d8",
+   "ozet": "Atatürk Mahallesi Denizciler Sokak ve İnönü Mahallesi Kışla Sokak'taki kargo firmalarının Üstün Sokak ile Bozdağ, Gediz ve Dikmen caddelerindeki iş yerlerine taşınması uygun bulundu; yeni imar planında da kargo firmaları için yer belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:8cf2ea839e9e",
+   "ozet": "İnönü Mahallesi'nde Yayla Caddesi'nin Havuzlu Park ile Sefa Sokak arasında 7,56 metreye kadar daralan kısmının doğu yönünde 15.00 metreye kadar genişletilmesi için plan değişikliği kabul edildi; plan notları da düzeltilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b0d450ee4975",
+   "ozet": "İnönü Mahallesi'nde Yayla Caddesi'nin Sefa Sokak'a kadar olan, 7.56 metreye daralan bölümünün 15.00 metreye genişletilmesi için plan değişikliği önerisi görüşüldü; henüz karar verilmedi, konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e95ecaf823a3",
+   "ozet": "İnönü Mahallesi Lise Caddesi'ndeki eski ortaokul (Halk Eğitim) binasının onarımı 2012'de bitmeyeceği için, yaklaşık 1.250.000,00 TL olacağı tahmin edilen maliyetin %30'unun 2013 bütçesinden karşılanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}
