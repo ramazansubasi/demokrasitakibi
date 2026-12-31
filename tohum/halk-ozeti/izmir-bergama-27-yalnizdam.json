@@ -1,0 +1,61 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:455ea863a70b",
+   "ozet": "Bergama'da Atatürk, Bahçelievler, Fatih ve Zafer'in de aralarında olduğu, başka ilçeye komşu olmayan mahallelerin sınırları adres sistemi için harita koordinatlarıyla belirlendi. İlçe sınırındaki mahalleler için çalışma sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yalnızdam"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yalnızev"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yeniler"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yerlitahtacı"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yortanlı"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yukarıada"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yukarıcuma"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yukarıkırıklar"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Zafer"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Zağnoz"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ürkütler"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Üçtepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

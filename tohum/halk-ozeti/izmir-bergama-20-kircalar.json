@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:4fd505f8aeed",
+   "ozet": "Kırcalar Mahallesi'nde tamamı belediyeye ait 993,40 m²'lik zeytinli tarlanın (114 ada 25 parsel) satılmasına karar verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kırcalar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

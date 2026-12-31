@@ -1,0 +1,34 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:160a13a95e96",
+   "ozet": "Güneş Mahallesi'nde 197 ada 96 numaralı arsa ve çevresinde yapılaşma koşullarını belirleyen koruma planının değiştirilmesi uygun bulundu; öneri Koruma Bölge Kurulu'na gönderilecek. Değişikliğin içeriği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Güneş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:606166dbad2f",
+   "ozet": "Güneş Mahallesi'nde 197 ada 96 parsel numaralı arsanın tamamı koruma kurulu kararıyla Abacıoğlu Han sınırlarına alındığı için, arsa ve çevresinin koruma amaçlı imar ve yerleşim planlarının değiştirilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Güneş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:0f98cb6aa0e4",
+   "ozet": "2005 ücretleri yeniden belirlendi: dükkân tabelasının vergisi metrekaresi yıllık 20 YTL, sokak ve pazar yeri işgali metrekaresi günlük bölgeye göre 0.5 ile 1 YTL, lokanta, market ve fırınların tatil günü çalışma ruhsatı 250 YTL oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

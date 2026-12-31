@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:309f26ff2a5d",
+   "ozet": "Bergama'nın Tavukçukuru Mahallesi'nde, 157 ada 1 parselin batısındaki tapuda kayıtlı olmayan yaklaşık 2000 m²'lik alan atık su arıtma tesisi yeri olarak belirlendi; buraya paket atık su arıtma tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Tavukçukuru"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

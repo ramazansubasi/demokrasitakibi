@@ -1,0 +1,413 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:f31dea193e7f",
+   "ozet": "Bornova Rafet Paşa Mahallesi'nde 5371 numaralı sokağın bir kısmı aynı kalacak, bir kısmı ise 5372/1 numaralı sokağın devamı sayılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:eec26e310748",
+   "ozet": "Rafet Paşa Mahallesi'nde 21 Nolu Çamdibi Aile Sağlığı Merkezi'nin arsasında (9023 ada 1 parsel) 8.00 x 5.00 m'lik elektrik trafosu yeri ayrıldı; trafo, yıkılan binanın yerine yapılacak yeni sağlık merkezine elektrik sağlayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:57bd1262b4df",
+   "ozet": "Rafet Paşa Mahallesi'nde aile sağlığı merkezi için ayrılan 9023 ada 1 parsele 8.00 x 5.00 m'lik 1 elektrik trafosu yeri ayrılması için henüz karar verilmedi; GDZ Elektrik'in talebi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:8a647532ea96",
+   "ozet": "Rafet Paşa Mahallesi'nde 5058/7 Sokak'taki parka, mahallelinin zaten kullandığı \"Cumhuriyet Parkı\" adı resmen verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:b59aa2019af7",
+   "ozet": "Rafet Paşa Mahallesi'nde 5058 Sokak ile 5058/3 Sokak'ın kesişimindeki parka, Mardin'de görevi sırasında şehit olan polisin anısına \"Şehit Polis Özel Harekat Memuru Kubilay Karaman\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:bd22de74783f",
+   "ozet": "Rafet Paşa Mahallesi'nde Burak Reis Caddesi No:183/A adresi, yasal kurallara uyulması şartıyla içkili işyeri açılabilecek yerler arasına alındı; caddenin tamamı için istenen izin ise verilmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:159b461510a4",
+   "ozet": "Rafet Paşa Mahallesi'ndeki Burak Reis Caddesi'nin tamamında içkili yer açılmasına izin verilip verilmeyeceğine henüz karar verilmedi, konu komisyonlara gönderildi. Emniyet, güvenlik açısından uygun görmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:e4a1acacdaca",
+   "ozet": "Rafet Paşa Mahallesi'ndeki 5180 Sokak'ın tamamının içkili yer açılabilen bölgeye alınması onaylanmadı; sokakta içkili işyeri açılamayacak. Emniyet de güvenlik ve asayiş yönünden uygun görmemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:8f8abeba8472",
+   "ozet": "Rafet Paşa Mahallesi'ndeki 5180 Sokak'ın tamamında içkili yer açılmasına izin verilip verilmeyeceğine henüz karar verilmedi; konu komisyonlara gönderildi. Emniyet, güvenlik açısından uygun görmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:605b6b1b39fb",
+   "ozet": "Rafet Paşa Mahallesi'ndeki Burak Reis Caddesi'nin tamamının içkili işyeri açılabilecek yerler arasına alınması onaylanmadı; başvuru caddedeki 183 numara için yapılmıştı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:92dade7cdb74",
+   "ozet": "Belediyenin Sosyal ve İktisadi İşletmesi'nin merkezi, Rafet Paşa Mahallesi 5351/1 Sokak No:2/1'den Ergene Mahallesi 554 Sokak No:7/A, kat 1, iç kapı 12 adresine taşınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8d8f54381423",
+   "ozet": "Rafetpaşa Mahallesi'nde 5499/1 Sokak ile 5373 Sokak arasında, plandaki yapılaşma çizgileri arsaların tapu sınırlarına uyacak şekilde düzeltildi. Değişiklik 9021, 9022, 9023 ve 9024 adalar ile 15195, 11733 ve 11734 parselleri kapsıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d27dec23a555",
+   "ozet": "Rafet Paşa Mahallesi'nde 5366, 5371 ve 5356 sokaklar arasındaki 9020 ada 1 ve 2 parseller özel eğitim alanı oldu. Toplam inşaat 17965 m2 ile sınırlandı; yol ve otopark yerleri bedelsiz kamuya geçmeden inşaat yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:240082f96ca7",
+   "ozet": "Rafetpaşa Mahallesi'nde Yıldırım Beyazıt Caddesi No:268'deki yeni parka, Handan Bozkurt'un başvurusu üzerine şehit eşi Ömer Bozkurt'un adı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:ae50c5215795",
+   "ozet": "Rafet Paşa Mahallesi'nde 5499/1 ile 5373 sokaklar arasında imar sınırları arsa sınırlarına uyduruldu; eğitim alanları meslek lisesi türü okul (9022 ada) ve ortaokul (9024 ada), sağlık alanı (9023 ada) aile sağlığı merkezi oldu (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:1fca07f35ecf",
+   "ozet": "Rafet Paşa Mahallesi'nde 5499/1 Sokak'taki okul arsasında (9024 ada 1 parsel) binanın sınıra uzaklığının 30 metreden 5 metreye inmesi teklifi, İl Milli Eğitim Müdürlüğü vazgeçtiği için gündemden kaldırıldı; 30 metre kuralı sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:6084c676f00d",
+   "ozet": "Rafet Paşa Mahallesi'nde 5499/1 Sokak ile 5373 Sokak arasındaki alanda ne yapılabileceğini belirleyen planın değiştirilmesi için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f393a0795784",
+   "ozet": "Rafet Paşa Mahallesi'nde 5356, 5366 ve 5371 sokaklar arasındaki okul arsasına (9020 ada 1 ve 2 parsel) özel okul yapılabilecek; inşaat hakkı 1.00'den 1.5 katına çıktı, güney ve doğudaki yaya yolları 15 metrelik araç yolu olacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:a3c8c9be1b96",
+   "ozet": "Rafet Paşa Mahallesi'nde 5366, 5371 ve 5356 sokaklarla çevrili 9020 ada 1 ve 2 numaralı arsalarda ne yapılabileceğinin değişmesi teklifi için henüz karar verilmedi, teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dc36e1e6b281",
+   "ozet": "Rafet Paşa ve Yeşilova mahallelerinde Manda Çayı ile Yıldırım Beyazıt Caddesi arasındaki 21.8 hektarlık yenileme alanının imar planındaki teknik hatalar düzeltildi; ana kararlar aynı kaldı. Trafolar yalnızca yapıya izin verilen kısımda yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yeşilova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:3f40e3ba2951",
+   "ozet": "Rafet Paşa ve Yeşilova mahallelerinde Manda Çayı çevresindeki yaklaşık 21.8 hektarlık alanın imar planı yeni çizim kurallarına göre yenilendi, hatalı imar çizgileri düzeltildi. Yapılaşma hakları değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yeşilova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:6d867b1c35cb",
+   "ozet": "Rafet Paşa Mahallesi'nde Yıldırım Beyazıt Caddesi ile 5164, 5159 ve 5158 sokaklar arasındaki, bitişik 4 katlı konut alanında kalan 6961 parsel için binanın bahçe mesafesinin planda belirlenmesi talebi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:5dc9cdc93742",
+   "ozet": "Rafet Paşa Mahallesi'nde 5143 Sokak'taki 6225, 6226, 5652 ve 5653 parsel numaralı arsalarda bina ile arsa sınırı arasında bırakılacak bahçe mesafesinin plana yazılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:7bfb97fd9b53",
+   "ozet": "Rafet Paşa Mahallesi'nde Yıldırım Beyazıt Caddesi ile 5164, 5159 ve 5158 sokaklar arasındaki, 4 kat bitişik yapı izni olan 6961 parselin imar planının değiştirilmesi için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:93ad2d2fa18b",
+   "ozet": "Rafet Paşa Mahallesi'nde 5143 sokaktaki 6225, 6226, 5652 ve 5653 numaralı arsalarda binaların bahçe mesafelerinin belirlenmesi için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3da0db63c40d",
+   "ozet": "Bornova Rafet Paşa Mahallesi'nde 5184 Sokak civarında yol ortasında kalan 3.00 m x 8.00 m'lik trafo yeri, halkın itirazı üzerine otopark alanına kaydırıldı; trafoyu yapacak kurum can ve mal güvenliği için her önlemi alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f4807feda5d3",
+   "ozet": "Rafet Paşa Mahallesi'nde 5184 Sokak civarında, yol ortasında kaldığı için mahallelinin itiraz ettiği 3.00 x 8.00 metrelik trafo yerinin yakındaki otopark alanına kaydırılması, güvenlik önlemleri alınması şartıyla kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f716d61ca61c",
+   "ozet": "Rafet Paşa Mahallesi'nde 5184 sokak civarında, yol ortasında kaldığı için mahallelinin itiraz ettiği 3.00 x 8.00 metrelik trafo yerinin değiştirilmesi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e36060672002",
+   "ozet": "Bornova Rafet Paşa Mahallesi'nde 2 katlı bitişik konut alanındaki 12075, 12076 ve 12077 numaralı arsalarda ön bahçe mesafesi sıfır oldu; binalar önde bahçe boşluğu bırakılmadan yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:d7c2165c28aa",
+   "ozet": "Rafet Paşa Mahallesi'nde 5499/1 ve 5480 sokaklar civarındaki 12075, 12076 ve 12077 numaralı arsalarda ön bahçe bırakma zorunluluğu kaldırıldı; 2 katlı bitişik konut alanındaki bu arsalara yola sıfır bina yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8350f7da34ce",
+   "ozet": "Rafet Paşa Mahallesi'nde 11255 parsel ve çevresinde yapılara ayrılan alanın sınır çizgileri düzeltildi. Bu arsaya bitişik düzende 3 kat (B-3) yapı koşulu getirilmesi onaylanmadı; arsanın yapı koşullarını Bornova Belediyesi değerlendirecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:44d71fc7fd86",
+   "ozet": "Bornova Rafet Paşa Mahallesi'nde konut alanındaki 8777 numaralı arsanın güneydoğu sınırında, plan haritasındaki belirsizliği gidermek için yapılaşma sınırı çizgisinin düzeltilmesi kabul edildi; arsa konut alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:636673997fdc",
+   "ozet": "Rafet Paşa Mahallesi'nde 5379 Sokak'taki 11255 numaralı arsaya, planda unutulan bitişik düzende 3 kat yapı hakkı yeniden işlendi; arsadaki ve kuzeyindeki yapı adalarındaki çizim kaymaları düzeltilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:bdca551d56cd",
+   "ozet": "Rafet Paşa Mahallesi'nde Yıldırım Beyazıt Caddesi civarındaki yeşil alana ve 5185 Sokak civarındaki otoparka 3.00 x 8.00 metrelik 2 trafo yeri ayrıldı. Trafoyu yapacak kurum can ve mal güvenliği için önlem alacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:b2ceb4a1bc3b",
+   "ozet": "Rafet Paşa Mahallesi'nde 5366 ile 5351 sokaklar arasındaki 8777 numaralı arsanın imar planındaki sınır çizgisi, eski çizim hatasından doğan belirsizliği gidermek için düzeltildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:3ca8957f7486",
+   "ozet": "Rafet Paşa Mahallesi'nde 5366 ile 5351 sokaklar arasındaki 8777 parselde, imar planındaki çizim kaynaklı belirsizliğin giderilmesi için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:15d435c85a91",
+   "ozet": "Rafet Paşa Mahallesi'nde 8798, 8799, 8800 ve 10247'den 10255'e kadar numaralı arsalarda binalar bitişik düzende 2 katlı olacak. 8777 numaralı arsa için istenen değişiklik onaylanmadı; orada bitişik 4 kat hakkı sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:339a02c2b249",
+   "ozet": "Rafet Paşa Mahallesi'nde 5366 Sokak'taki plan çizim hataları düzeltildi: 8777 parsel ile 8798, 8799, 8800 ve 10247'den 10255'e kadarki parseller planda \"B-2\" yapı koşuluyla konut alanı olarak gösterilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:9d78fba3e916",
+   "ozet": "Rafet Paşa Mahallesi'nde 5366 sokak üzerindeki yapı adalarında, imar planının çiziminden kaynaklanan belirsizliğin giderilmesi teklifi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9d94ce174298",
+   "ozet": "Rafet Paşa Mahallesi'nde, planda yol ve yeşil alanda kalan 14264 parseldeki yapının belediyece parayla satın alınması, Bornova Belediyesi'nin imar programına eklenmek üzere ele alındı; metinde kabul ya da ret sonucu yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Rafet Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

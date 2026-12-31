@@ -1,0 +1,49 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kinik:61057c7ea7bd",
+   "ozet": "Belediyenin 2023 faaliyet raporu kabul edildi: gelir 149.115.780,19 TL, gider 182.243.004,94 TL oldu. Poyracık'ta yarı olimpik kapalı yüzme havuzu, Yayakent'te 20.000 m2'lik Çocuk Köyü, Fatih'te kapalı halı saha tamamlandı.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Cumalı"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Işıklar"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Kalemköy"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Poyracık"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Taştepe"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Yayakent"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Yeni"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Örtülü"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

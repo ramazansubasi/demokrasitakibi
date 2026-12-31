@@ -1,0 +1,51 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:db39fe9fdc05",
+   "ozet": "Seklik Mahallesi'nde belediyeye ait 30.575,00 m²'lik tarla (177 ada 316 parsel) 30 yıla kadar kiraya verilebilecek ya da kâr paylı işletilebilecek; yetki Belediye Başkanı'na verildi. Firmalar buraya rüzgar enerji santrali kurmak istiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Seklik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:0ad0144e1252",
+   "ozet": "Belediyenin Ertuğrul'da 74 m², Çamtepe'de 580,63 m² arsa hissesi ile Seklik'te 508,56 m² ve Kurfallı'da 788 m² arsası satılacak (son ikisi oy çokluğuyla). Bozyerler'deki 398,87, 315,02 ve 336,04 m²'lik arsaların satışı onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Bozyerler"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ertuğrul"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kurfallı"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Seklik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f151f3964b68",
+   "ozet": "Bergama'nın Seklik Mahallesi'nde 57 ortağından süt toplayan Seklik Köyü Tarımsal Kalkınma Kooperatifi'ne, mevcut tankları yetmediği için 3.000 litrelik 1 sabit süt soğutma tankı verilecek; tankı belediye karşılayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Seklik"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

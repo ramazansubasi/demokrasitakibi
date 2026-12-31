@@ -1,0 +1,710 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:51d82956ffa0",
+   "ozet": "Yaka Mahallesi'ndeki 1405 ada 10 parselde, binaların arsanın bulunduğu yapı adasının kuzey ve batı sınırına en az 5 metre uzakta yapılması önerisi, gerekçesi belirtilmediği için onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:86e04027717d",
+   "ozet": "Yaka Mahallesi'nde 1405 ada 10 parselin sahibi Levent Bilge'nin başvurusu kabul edildi: 1405 adanın tamamında binalar arsa sınırına en fazla 5 metre yaklaşabilecek. Arsanın kullanım amacı değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:481346581b7c",
+   "ozet": "Yaka Mahallesi'ndeki 1405 ada 10 parsel numaralı arsada ne yapılabileceğini belirleyen planın değiştirilmesi için henüz karar verilmedi; konu incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:cd198045f66a",
+   "ozet": "Belediye, Denizli Mahallesi'ndeki Kaymakamlık Konutu ile Yaka Mahallesi'ndeki Hükümet Konağı'nda bahçe kapısı, korkuluk ve diğer onarım işlerini yapacak; Hükümet Konağı'na jeneratör alıp tesisatını kuracak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Denizli"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:bab17e52ba99",
+   "ozet": "Yaka Mahallesi'nde 1386 ada 2 parseldeki 653,00 m²'lik Gündüz Çocuk Bakım Evi ve bahçesinin 10 yıllık kullanım hakkı, kreş olarak işletilmek üzere sermaye olarak URİT Urla İnşaat şirketine verildi; bedeli mahkeme belirleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:1771e85d940a",
+   "ozet": "Yaka Mahallesi'nde 1386 ada 2 parseldeki 653,00 m²'lik Gündüz Çocuk Bakım Evi ve Bahçesi'nin kreş olarak 10 yıllığına URİT Urla şirketine verilmesi için henüz karar verilmedi; konu Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:934024511e9d",
+   "ozet": "Yaka Mahallesi'nde, 215 ada 16 parseldeki 301,28 m²'lik çeşme, ev ve arsasının belediyeye ait 106,33 m²'lik payı, taşınmazın diğer ortağına satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:4eb6f4f24342",
+   "ozet": "Yaka Mahallesi'nde 215 ada 16 parseldeki 301,28 metrekarelik çeşmeli kâgir ev ve arsasında belediyeye ait 106,33 metrekarelik payın satışı için henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:0fa7b5bfd1db",
+   "ozet": "Yaka Mahallesi'nde belediyeye ait 226 ada 14 parseldeki 94,00 m²'lik arsanın satılması kabul edildi. Satışı, bitişikteki 7 ve 11 parsellerin sahibi Nedim Duran'ın vasisi Hatice Özkıranlar adına verilen dilekçe istemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:bbc79f21d452",
+   "ozet": "Yaka Mahallesi'nde belediyeye ait 94,00 metrekarelik arsanın (226 ada 14 parsel) satışı için henüz karar verilmedi; konu incelenmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:cbf348fcdb72",
+   "ozet": "Suzan Eskioğlu'nun Kalabak'ta yol ve yeşil alanda kalan arsası (4523 ada 2 parsel) için Kalabak, Yaka, Yenice ve Sıra'daki belirlenen arsaların, diğer takas talepleri de dikkate alınarak takas için değerlendirilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Kalabak"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Sıra"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yenice"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:042e74717aa6",
+   "ozet": "Yaka Mahallesi'ndeki Sanat Sokak'ın adı \"Rana\" oldu; bu ad, Yeni Mahalle'de Zafer Caddesi üzerinde \"Sanat Sokağı\" olarak anılan bölgeyle karıştırılıyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:0ebe6b7941e3",
+   "ozet": "Yaka Mahallesi'ndeki Sanat Sokak'ın adının, Yeni Mahalle'de Zafer Caddesi üzerindeki \"Sanat Sokağı\" ile karıştığı için değiştirilmesi istendi; henüz karar verilmedi, konu Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:f7ba93023d34",
+   "ozet": "Yaka Mahallesi'nde belediyeye ait 184 ada 16 parseldeki 88,00 m²'lik arsanın satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:62c437948dd8",
+   "ozet": "Yaka Mahallesi'nde belediyeye ait 88,00 m²'lik arsanın (184 ada 16 parsel) satışı için henüz karar verilmedi; konu incelenmek üzere imar, hukuk ve bütçe komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:3d5f16bf01d7",
+   "ozet": "Yaka Mahallesi'ndeki Sanat Sokak'ın adı \"Rana\" oldu. Yeni Mahalle'de Zafer Caddesi'nin 1 ile 87 numaraları arasında kalan bölümü ise temsili olarak \"Sanat Sokağı\" kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:c40b855051b7",
+   "ozet": "Yaka Mahallesi'nde belediyeye ait 1405 ada 9 parseldeki yerin kiracısı Özel Çağlı Fen ve Sosyal Bilimler Dershanesi'nin, 19.11.2020'de ödeyeceği kiranın 3 ay ertelenmesi ve sözleşmesinin 3 ay uzatılması isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:6c7c41e15642",
+   "ozet": "Yaka Mahallesi'ndeki Sanat Sokağı'nın adının değiştirilmesi ve yeni adının belirlenmesi için henüz karar verilmedi; konu incelenmek üzere Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:72409a457bcd",
+   "ozet": "Yaka Mahallesi'ndeki 1405 ada 9 parsel numaralı taşınmazın yeni dönem kirasının COVİD-19 salgını nedeniyle 3 ay ertelenmesi ve sözleşmenin bu süre kadar uzatılması için henüz karar verilmedi; talep Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:b137a68e5241",
+   "ozet": "Yaka Mahallesi'nde 1404 ada 1 parseldeki belediye hissesinden 24,00 m²'lik trafo yeri ile yer altı kablosunun geçtiği 6,11 m²'lik alanın kullanım hakkı, toplam 2.859,17 TL karşılığında elektrik dağıtım kurumu TEDAŞ'a devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:854d01e8f97e",
+   "ozet": "Yaka Mahallesi'nde belediyenin hissedarı olduğu 1404 ada 1 parseldeki DM 3/13 elektrik trafosu ve yer altı kablo hattının Türkiye Elektrik Dağıtım Anonim Şirketi'ne devri için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:ee1ab463bd4f",
+   "ozet": "Yaka Mahallesi'nde 2. Çay Sokak'ın 1 ile 8 numaraları arası (tek ve çift numaralar) içkili işyeri açılabilecek yerler arasına alındı. Talep, 4 numaradaki işyeri için yapılmıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:76ed51ba340c",
+   "ozet": "Yaka Mahallesi 2. Çay Sokak No:4'teki işyerinin içkili yerler krokisine, yani içki satışına izin verilebilecek yerleri gösteren haritaya alınması için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:8af1655340e2",
+   "ozet": "Yaka Mahallesi'nde Çay Sokak No:35/A'daki işyerinin içkili olarak çalışma isteği onaylanmadı; işyeri Atatürk İlkokulu'nun karşısında ve okul yolu üzerinde bulunuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:2ff675f07f9a",
+   "ozet": "Yaka Mahallesi'nde Çay Sokak No:35/A adresinin içkili yer açılabilecek alanlara eklenmesi için henüz karar verilmedi; konu incelenmek üzere İmar, Hukuk ile Kent ve Çevre komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:a92e6b0ea73f",
+   "ozet": "Yaka Mahallesi'nde belediyeye ait 82,00 metrekarelik arsanın (211 ada, 10 parsel) satılması kabul edildi (oy çokluğuyla). Satış bedeli metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:3c71dfa076c7",
+   "ozet": "Yaka Mahallesi'nde belediyeye ait 82,00 m²'lik arsanın (211 ada 10 parsel) satışı için henüz karar verilmedi; konu incelenmek üzere İmar, Hukuk ile Plan ve Bütçe komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:b46f29a0235b",
+   "ozet": "Yaka Mahallesi'nde Sümer Sokak'ın 2 ile 4 numaraları arasında kalan kısmı, içkili işletme açılabilecek yerler arasına eklendi; 4/A numaradaki iş yeri içkili kafeterya olarak çalışmak için başvurmuştu (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:c5787f45a54b",
+   "ozet": "Yaka Mahallesi'nde Sümer Sokak No: 4/A adresinin içkili işletme açılabilecek yerler arasına alınması için henüz karar verilmedi; konu incelenmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:699b3e48ae0a",
+   "ozet": "Urla Yaka Mahallesi'nde 1404 ada 1 parselin belediye hizmetlerine ayrılan kısmında yapılabilecek toplam inşaat alanı arsa alanının 0.40 katından 1.00 katına çıktı; yükseklik sınırı 8.50 metre yerine en fazla 3 kat oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:3e02ba5894b6",
+   "ozet": "Yaka Mahallesi'nde 1404 ada 1 parselin belediye hizmet binası yapılabilen kısmında inşaat hakkı arttı: arsa alanına göre toplam inşaat oranı 0.40'tan 1'e çıktı, yükseklik sınırı 8.50 metre yerine en çok 3 kat oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:f4afbfa53cb7",
+   "ozet": "Yaka Mahallesi'ndeki 1404 ada 1 parsel numaralı arsada ne yapılabileceğini değiştirecek plan teklifi için henüz karar verilmedi; teklif incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:5b8c6a60bc2c",
+   "ozet": "Yaka Mahallesi'nde 478 ada 23 parseldeki 128 m²'lik belediye arsasının satılması onaylanmadı; arsaya tek başına 2 katlı bina yapılabiliyor ve üzerinde belediyenin yaptığı bir bina var.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:adfec2bf6ae8",
+   "ozet": "Yaka Mahallesi'ndeki 478 ada 23 numaralı taşınmazın satışı için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu ve Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:a87b4ade5dfc",
+   "ozet": "Yaka Mahallesi'nde 225 ada 8 parsel numaralı arsa için 1999'da kabul edilen plan değişikliğinin haritası bulunamadı; konu, hazırlığı süren yeni merkez imar planında değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4aea218a9444",
+   "ozet": "Yaka Mahallesi'nde 1405 ada 6 parselin parktan konut alanına, 1405 ada 8 parselin konuttan park alanına çevrilmesi onaylanmadı; 6 parsel kent parkı, 8 parsel konut alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:40ffc60e1da5",
+   "ozet": "Yaka Mahallesi'nde Rüya Sokak No:2/A adresindeki (1462 ada 1 parsel) işyerinin içkili olarak çalışabilmesi için Ajlan Mert Uzun'un yaptığı başvuru reddedildi; işyeri içkili yerler bölgesine alınmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:561e64a76ea0",
+   "ozet": "Yaka Mahallesi'nde belediyeye ait 2 katlı Kentpark binası, sosyal ve kültürel amaçla işletilmek üzere 10 yıllığına kiraya verilecek. 2016'daki iki ihalede sözleşme imzalanmadığı için eski kiralama kararı iptal edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:357a340425bc",
+   "ozet": "Ajlan Mert Uzun'un, Yaka Mahallesi Rüya Sokak No: 2/A'daki işyerinin içkili yerler bölgesine alınması isteği hakkında henüz karar verilmedi; konu incelenmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:4ab22e1199a6",
+   "ozet": "Yaka Mahallesi'nde belediyeye ait 1405 ada 9 parseldeki taşınmazın 10 yıllığına kiraya verilmesi için henüz karar verilmedi; konu incelenmek üzere Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:2be53fd5dafa",
+   "ozet": "Yaka, İskele, Zeytinalanı, Yenice, Sıra ve Yeni mahallelerindeki 11 arsada belediyeye ait paylar, aynı arsaların diğer ortaklarına payları oranında satılacak. Yaka'daki arsalar 2882 ada 6 ve 7 parsel.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Sıra"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yeni"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yenice"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "İskele"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:9f872e98cbb1",
+   "ozet": "Yaka Mahallesi'nde belediyeye ait 479 ada 14 parsel numaralı arsanın satın alınma talebi kabul edildi; bu arsaya tek başına bina yapılamıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:f046e625c38c",
+   "ozet": "Yaka Mahallesi'nde belediyeye ait 479 ada 14 parsel numaralı arsanın satışı için henüz karar verilmedi; konu incelenmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dfc4dab5a932",
+   "ozet": "Urla Yaka Mahallesi'nde 762 ve 201 numaralı adalar arasındaki 6 metrelik yaya yolunun kaldırılıp konut alanına çevrilmesi onaylanmadı; burası planda yaya yolu olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:743e75c40b3e",
+   "ozet": "Urla'nın Altıntaş ve Yaka mahallelerindeki Yanyol Sokak'ın adı \"Babacan\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Altıntaş"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8f737386b39e",
+   "ozet": "Urla'da Yaka Mahallesi'ndeki 188 ada 2 parsel ile Denizli Mahallesi'ndeki 206 parselde elektrik trafosu için yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Denizli"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:b22449a83629",
+   "ozet": "Yaka Mahallesi'nde 762 ve 201 numaralı yapı adaları arasındaki alanda ne yapılabileceğini değiştirecek plan teklifi için henüz karar verilmedi; teklif incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7ad5d6a34f90",
+   "ozet": "Urla'da Altıntaş, Hacı İsa, Rüstem ve Yaka mahallelerindeki Erdoğan Ker Caddesi'nin adının değiştirilmesi onaylanmadı; Kenan Uçar'ın istediği değişiklik yapılmayacak, caddenin adı aynı kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Altıntaş"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Hacı İsa"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:11d7551afec1",
+   "ozet": "Yaka Mahallesi'ndeki 188 ada 2 parsel numaralı arsada ve Denizli Mahallesi'ndeki 206 parsel numaralı arsada elektrik trafosu için yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Denizli"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:170a5b264772",
+   "ozet": "Yaka Mahallesi'ndeki 188 ada 2 parsel ile Denizli Mahallesi'ndeki 206 parsel numaralı arsalarda elektrik trafosu için yer ayrılması konusunda henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:1b65b90620f9",
+   "ozet": "Gediz Elektrik'in 8 yeni trafo yeri teklifinden 6'sı kabul edildi. Denizli Mahallesi'nde 262 parselin güneyindeki ve Yaka Mahallesi'nde 194 ada 2 parselin kuzeyindeki trafo yerleri onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Denizli"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:730f3f537bd3",
+   "ozet": "Mart 2016'da alınan bir meclis kararında yanlışlıkla \"Altıntaş Mahallesi\" yazılmıştı; bu ad \"Yaka Mahallesi\" olarak düzeltildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Altıntaş"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:3482e873b53c",
+   "ozet": "Yaka Mahallesi'ndeki 1404 ada 1 parsel numaralı arsanın 10000 m²'lik kısmının terminal alanı olması için plan değişikliği hazırlanması kabul edildi; değişiklik İzmir Büyükşehir Belediyesi'nin onayına gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Altıntaş"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:3c875345c250",
+   "ozet": "Yaka Mahallesi'ndeki 1404 ada 1 parsel numaralı arsada ne yapılabileceğinin değişmesi önerisi için henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:406031c1639b",
+   "ozet": "Yaka Mahallesi'nde 1405 ada 9 numaralı arsanın güneyindeki otopark ve yaya yolunun yanına 3 m x 7 m'lik elektrik trafosu yeri ayrıldı; trafo, belediye hizmet binaları için bırakılan 5 m'lik yapı yaklaşma mesafesinin dışına kaydırılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:4b89b28d1fd8",
+   "ozet": "Yaka Mahallesi'ndeki Kentpark Sosyal ve Kültürel Hizmet Binası'nın elektrik ihtiyacı için 1405 ada 9 parselin güneyinde 3 m x 7 m'lik trafo yeri ayrılması kabul edildi; yeri Gediz Elektrik Dağıtım uygun buldu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:3b3485adf987",
+   "ozet": "Yaka Mahallesi'nde 1405 ada 9 parsel numaralı arsanın güneyine 1 trafo eklenmesi için henüz karar verilmedi; teklif incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5b66bea170f5",
+   "ozet": "Urla Yaka Mahallesi'nde 511 ada 7 parsel numaralı arsanın bulunduğu yapı adasını bölen plan çizgisinin yeniden düzenlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e5fb796c49c0",
+   "ozet": "Urla Yaka Mahallesi'ndeki 177 ada 2 parselin sahibi Meliha Pekaydın'ın İzmir geneli çevre düzeni planına itirazı reddedildi; Urla'daki daha ayrıntılı imar planları zaten geçerli sayılıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e72c7119a205",
+   "ozet": "Urla'nın Yaka, Yenice, Rüstem, Yelaltı ve Zeytinalanı mahallelerindeki arsa sahiplerinin İzmir geneli çevre düzeni planına itirazları reddedildi; nüfusu ve yapılaşmayı artıracak talepler kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yelaltı"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yenice"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5ccc9c3154e5",
+   "ozet": "Yaka Mahallesi'nde 1405 ada 9 parselin belediye hizmet alanına, 1404 ada 1 parselin bir kısmının parka çevrilmesine dair önceki kararda yanlış yazılan Urla Meclisi karar sayısı düzeltildi; arsalarla ilgili yeni bir değişiklik yapılmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b82d7c235564",
+   "ozet": "Yaka Mahallesi'nde park olarak ayrılan 1405 ada 9 parsel belediye hizmet alanına çevrildi; buna karşılık belediye hizmet alanındaki 1404 ada 1 parselin eşdeğer büyüklükteki bir kısmı park alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cd6cb5cd56c0",
+   "ozet": "Yaka Mahallesi'nde 1405 ada 9 parsel belediye hizmet alanı, 1404 ada 1 parselin bir kısmı kent parkı oldu; 1405 ada 6 ve 8 parsellerde ise mevcut kullanım kararı değişmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8ada6f1f0bde",
+   "ozet": "Urla'da üç yer bölge otoparkı olarak belirlendi: Hacı İsa'da yaklaşık 670 m²'lik otopark, Yaka'da yaklaşık 1.941 m²'lik otopark ve yeşil alan, Zeytinalanı'nda yaklaşık 881 m²'lik otopark.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Hacı İsa"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yaka"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Zeytinalanı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

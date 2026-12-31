@@ -1,0 +1,50 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:b0b5cb302fd7",
+   "ozet": "Kemal Reis Mahallesi'nde belediyeye ait 6608 ada 7 parsel numaralı arsa konut alanından çıkarıldı; buraya konut yerine en fazla 4 katlı, idari, sosyal ve kültürel amaçlı belediye hizmet binası yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kemal Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:23cab32577f7",
+   "ozet": "Konak'ta Kemal Reis Mahallesi'ndeki 1727 numaralı yapı adasında uygulama sorunlarını çözmek için hazırlanan imar planı değişikliği kabul edildi; kültür varlıklarını koruma kurallarına göre işlem yapılacak. Neyin değiştiği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kemal Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:b1a95bc22050",
+   "ozet": "Kemal Reis Mahallesi'nde 1727 ada 45 parselin baktığı 281/1 Sokak cephesinde, okul alanının plandaki açık kalan sınır çizgisinden doğan sorunu çözecek plan değişikliği kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kemal Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:1efbdcf182c6",
+   "ozet": "Kemal Reis Mahallesi'nde 1727 ada 45 parselin okul alanında kalan kısmına 5 katlı bitişik konut yapılabilmesi onaylanmadı; bu kısım okul alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Kemal Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

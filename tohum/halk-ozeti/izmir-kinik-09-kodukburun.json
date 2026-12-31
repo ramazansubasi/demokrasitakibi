@@ -1,0 +1,41 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:4729beb677b5",
+   "ozet": "Kınık'ın başka ilçeye komşu olmayan iç mahallelerinin sınırları, konuma dayalı adres sistemi için dijital haritada koordinatlarla belirlendi. Aralarında Kalemköy, Köseler, Yaylaköy ve Türkcedit'in de olduğu mahallelerin sınırları kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Kodukburun"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Köseler"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Mıstıklar"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Taştepe"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Türkcedit"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Yaylaköy"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Yukarı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:7527f5798fa3",
+   "ozet": "Kınık'ın Yaylaköy Mahallesi'ndeki Zakkum Sokağı'nın adı \"Kır Çiçeği\" olarak değiştirildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Yaylaköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,40 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:7b4618f04342",
+   "ozet": "Bornova'nın Kurudere Mahallesi kırsal mahalle sayıldı. Kırsal özellik taşımayan konut, turizm, ticaret, sanayi, depo ve akaryakıt yapıları ile bu amaçlarla imar planı olan ya da yapılacak alanlar, kırsal mahalle muafiyet ve indirimlerinden yararlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kurudere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:5658719df6a8",
+   "ozet": "Karaçam, Kayadibi, Kurudere, Laka ve kararda \"Yaka\" diye geçen yerde arsa ve arazi kayıtları güncellenecek; kadastro ekiplerine yardım edecek, yöreyi bilen 6'şar kişi seçildi. Seçilenler: Mustafa Özbek, Mustafa Kemal Koç, Mustafa Çetin, İsmail Hakkı Demyen, Mesut Hayran, İrfan Yılmazdağ, İrfan Özbilgin, Halil Çetin, Nihal Gedikli, Mehmet Çifteöz, Mustafa Savran, Mehmet Kaptan, Ahmet Durum, Harun Topuz, Ümit Davulcioğlu, Ekrem Uysal, Ali Aclan Karatepe, Kamil Davran, Süleyman Karabaş, Yakup Davran, İsmail Dutalanı, Hüseyin Karakaya, Hasan Kabak, Mustafa Karakaya, Lütfü Yaşar Güleşçi, Hasan Güleşçi, Yaşar Güleşçi, Ramazan Yaşar Koç, Yusuf Gül ve Mustafa Işık.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karaçam"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kayadibi"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kurudere"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Laka"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:a4447337acac",
+   "ozet": "Konak ile Karabağlar arasındaki yaklaşık 7.371 metrelik ilçe sınırı, harita koordinatlarıyla belirlendi. Sınır, batıda Balçova'dan başlıyor, Mehmet Ali Akman Mahallesi'nden Zafertepe Mahallesi'ne uzanıyor ve Buca sınırında bitiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Altıntaş"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Atilla"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Göztepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Güneşli"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Güzelyalı"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kılıç Reis"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Mehmet Ali Akman"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Murat Reis"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Piri Reis"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zafertepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çankaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:c801a958b1d0",
+   "ozet": "Piri Reis Mahallesi ile 200 Sokak arasındaki Bahçelievler Parkı'nın adı \"Bahçelievler Metin Oktay Parkı\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Piri Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8b3ef8e67fb4",
+   "ozet": "Konak'ın Piri Reis Mahallesi'ndeki yeşil alanın içinde 3x4 metrelik bir yer elektrik trafosu için ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Piri Reis"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

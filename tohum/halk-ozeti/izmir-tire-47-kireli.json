@@ -1,0 +1,50 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-tire:25c5fa497e26",
+   "ozet": "Kireli Mahallesi'nde belediyeye ait 2.936,40 m²'lik 138 ada 1 parselin, açtıkları davadan anlaşarak vazgeçmeleri karşılığında İbrahim Küçük, Ayşe Küçük ve Fatma Küçük'e değeri üzerinden satılması onaylanmadı; arsa mera sayıldığı için satılamıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Kireli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-tire:1381f3c619b1",
+   "ozet": "Kireli Mahallesi'nde belediyeye ait 126 ada 2 parsel numaralı arsanın 209,519 m²'lik bölümü, atık su depolama tankı konulması için İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Kireli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-tire:748528c0e4bc",
+   "ozet": "Kireli Mahallesi'nde 123 ada 11 parseldeki 8823,65 m2'lik arsanın vatandaşlara ait 102/2560 hissesi, belediye hizmetlerinde kullanılmak üzere belediyenin 5 yıllık satın alma programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Kireli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-tire:439fcbe305db",
+   "ozet": "Kireli Mahallesi'ndeki 138 ada 1 parsel numaralı arsanın tapusunun Yusuf Küçük'ün mirasçılarına devri onaylanmadı. İbrahim Küçük'ün başvurusunda, 1968 tarihli köy kararında satış parasının alındığı net olmadığı için konunun mahkemelik olduğu belirtildi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Kireli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

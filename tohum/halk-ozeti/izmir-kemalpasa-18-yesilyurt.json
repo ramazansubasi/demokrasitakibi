@@ -1,0 +1,55 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:265a3228f592",
+   "ozet": "Halilbeyli'de İsmail Fırtına'nın (151 ada 16 parsel), Yeşilyurt'ta Merve Kaya'nın (102 ada 1 parsel) ve Abdülkadir Ak'ın (102 ada 14 parsel) arsalarının tarım alanı olması için yaptığı itirazlar kabul edilmedi; tarım ve hayvancılık bölgesi planı değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Halilbeyli"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Yeşilyurt"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3cc1160e89bc",
+   "ozet": "Güldan Akgün'ün Halilbeyli'deki 151 ada 11 ve 12, Cengiz Akgün'ün Yeşilyurt'taki 102 ada 23 parsel için plana itirazı kabul edilmedi. Tarım alanı olan bu arsalar, belediyenin satın alması veya arsa birleştirme kapsamında değil.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Halilbeyli"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Yeşilyurt"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:11245afd7d26",
+   "ozet": "Kemalpaşa'nın Halilbeyli, Gökçeyurt ve Yeşilyurt mahallelerinde yaklaşık 1050 hektarlık alanı tarım ve hayvancılık bölgesi olarak düzenleyen plan kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Gökçeyurt"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Halilbeyli"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Yeşilyurt"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

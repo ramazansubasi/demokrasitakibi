@@ -1,0 +1,129 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-seferihisar:1b1517e4dc60",
+   "ozet": "Cumhuriyet Mahallesi'nde 6345 ada 10 parseldeki 439,17 m²'lik iki katlı kâgir ev ve arsasında belediyeye ait 18,24 m²'lik pay, diğer hisse sahibine satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-seferihisar:2083d5bd0934",
+   "ozet": "Cumhuriyet Mahallesi ve çevresinde, elektrik ihtiyacını karşılamak için Gediz Elektrik'in 11 trafosuna yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:482809606e4b",
+   "ozet": "Seferihisar Hıdırlık Mahallesi'nde 80. Yıl Cumhuriyet Meydanı No: 1A'daki sosyal tesisi, yıllık 53.000,00 TL artı KDV karşılığında 5 yıl boyunca Grand Plaza A.Ş. işletecek; tesisi daha önce İZELMAN A.Ş. işletiyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d7d22c3466ab",
+   "ozet": "Seferihisar Cumhuriyet Mahallesi'nde, 6149 ada 1 parselin kuzeyindeki park alanının içinde 4.00 metre x 4.00 metrelik yer, regülatör (basınç ya da gerilim ayarlayan şebeke tesisi) için ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f814bd30549a",
+   "ozet": "Seferihisar Hıdırlık Mahallesi'nde 80. Yıl Cumhuriyet Meydanı No:1A'daki belediyeye ait sosyal tesisin işletmesi 5 yıllığına İZELMAN şirketine verildi; ilk yılın bedeli 18.300,00 TL + KDV.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7a782876fa25",
+   "ozet": "Belediyenin otobüs, metro, vapur ve tramvaylarında yalnız 19 Mayıs günü biniş ücreti tam, öğrenci, öğretmen ve 60 yaş kartlarında 0,01 TL (bir kuruş) olacak; Bilet 35 ve personel kartlarından 1 kontör düşecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-bb:2b77dce36bb3",
+   "ozet": "Belediyenin toplu ulaşım araçları 29.04.2019'dan itibaren 06.00-07.00 ve 19.00-20.00 saatlerinde yarı fiyatına olacak; merkez ilçelerde tam bilet 3,00 TL yerine 1,50 TL. Havalimanı ve Baykuş hatları ile Bilet 35 indirime dahil değil.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2acf504fc33c",
+   "ozet": "Belediyenin toplu ulaşım araçları, Cumhurbaşkanı izin verirse 29 Ekim 2018 Cumhuriyet Bayramı'nda ücretsiz olacak. İzin çıkmazsa yalnız o gün tam, öğrenci, 60 yaş ve öğretmen binişleri 0,01 TL olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-bb:63f10a65a0d3",
+   "ozet": "2018 Kurban Bayramı'nda toplu ulaşımın %50 indirimli, mezarlık otobüslerinin ücretsiz olması kabul edildi; indirim için Cumhurbaşkanı kararı gerekiyor. Merkezde tam biniş 1,50 TL olacak; Havaalanı, Baykuş ve Bilet 35 indirim dışında.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0c67e880a452",
+   "ozet": "Hıdırlık Mahallesi'nde 80. Yıl Cumhuriyet Meydanı No:1A'daki sosyal tesisin (Seferihisar Kültür Merkezi'nin ikram alanı) işletmesi, ilk yıl KDV dahil 13.000,00 TL bedelle 5 yıllığına belediye şirketi Grand Plaza'ya verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0ab6304b5c1d",
+   "ozet": "Seferihisar Cumhuriyet Mahallesi'nde 320 ada 1 parseldeki akaryakıt ve LPG istasyonunda, pompaların üstünü örten çatı (kanopi) için sınıra uzaklık 10 metre olarak belirlendi; binalar için 25 metrelik uzaklık aynen kaldı.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c0d467d36634",
+   "ozet": "Seferihisar'ın Cumhuriyet Mahallesi'nde (Doğanbey) 70 numaralı parselin etrafından geçen yolun plandaki genişliği 15 metreden 10 metreye düşürüldü.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d72b8004270f",
+   "ozet": "Seferihisar'da Hıdırlık Mahallesi Cumhuriyet Meydanı'ndaki büfede ilçede yaşayanlara ucuz ekmek satılması kabul edildi; 300 gr ekmeğin fiyatı 0,50 TL olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

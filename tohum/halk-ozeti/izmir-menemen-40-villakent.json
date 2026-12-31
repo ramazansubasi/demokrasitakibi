@@ -1,0 +1,94 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:b989547130b9",
+   "ozet": "Menemen'in Koyundere ve Seyrek-Villakent mahallelerinde, elektrik ya da gaz gibi hatlarda akışı dengeleyen cihazlar (regülatör) için 4 m x 4 m büyüklüğünde 3 yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Villakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:57574c599dde",
+   "ozet": "Menemen'in Villakent Mahallesi'ndeki cadde ve sokakların imar planına uygun olarak güncellenmesi kabul edildi; hangi cadde ve sokakların değiştiği karar ekindeki krokilerde, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Villakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a56bed04a7d0",
+   "ozet": "Menemen'in Villakent Mahallesi'nde (metinde \"Seyrek Villakent\") evlerden alınan çöp toplama ücretinin 13,00 TL olması kabul edildi. Ücretin aylık mı yıllık mı olduğu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Villakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:889c9c30401e",
+   "ozet": "Villakent Mahallesi'nde cami yeri ile resmi kurum yerinin değiştirilmesi uygun bulundu: 445 ada 1 parsel resmi kuruma, 760 ada 1 parsel camiye ayrılacak. Cami yeri için Çevre ve Şehircilik Bakanlığı'nın onayı bekleniyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Villakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:593d3a9382fa",
+   "ozet": "Menemen'in Villakent Mahallesi'nde her konuttan alınacak evsel çöp toplama ücretinin 34,70 TL olması onaylanmadı; gerekçe, ilçe içindeki ücret bütünlüğünü bozması.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Villakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:83c1b24c6399",
+   "ozet": "Villakent Mahallesi'nde 568 ada 3 parsel numaralı arsanın konut alanından park alanına çevrilmesi onaylanmadı; arsa konut alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Villakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:43e94e04ee17",
+   "ozet": "Villakent Mahallesi'nde eğitim alanı olan 603, 668, 416, 483 ve 499 adalardaki 1 numaralı arsalar konut alanına çevrildi; konut alanındaki 530 ile 539 arası adalarda bulunan arsalar ise eğitim tesisi alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Villakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6e122efda519",
+   "ozet": "Villakent Mahallesi'nde 603, 668, 416, 483 ve 499 adaların 1 numaralı arsaları eğitim alanından konut alanına çevrildi; 530 ada 1, 531 ada 2 ve 532'den 539'a kadarki adaların 1 numaralı arsaları ise konuttan eğitim tesisi alanına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Villakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

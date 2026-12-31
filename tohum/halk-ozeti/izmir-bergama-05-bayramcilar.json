@@ -1,0 +1,37 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:5fce443f822e",
+   "ozet": "Belediyenin Ertuğrul (14,20 m² hisse) ve Tiyelti'deki (472,50 m²) arsaları ile Ayaskent, Ferizler (3.607,00 m²), Bayramcılar (5.895,92 m²) ve Paşaköy'deki (4.300,00 m²) tarlaları, değerleri belirlendikten sonra satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ayaskent"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Bayramcılar"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ertuğrul"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ferizler"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Paşaköy"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Tiyelti"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

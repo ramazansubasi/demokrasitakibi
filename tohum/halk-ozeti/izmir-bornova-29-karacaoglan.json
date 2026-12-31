@@ -1,0 +1,537 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:02e999abee8f",
+   "ozet": "Bornova'da Kazımdirik, Karacaoğlan ve Yeşilova mahallelerinin bir kısmını kapsayan yaklaşık 23.8 hektarlık alanın yeni imar planı onaylanmadı; doğu-batı yol bağlantısının güçlendirilmesi için yapı adalarının yeniden incelenmesi istendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yeşilova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:726921aa8536",
+   "ozet": "Bornova'da Kazımdirik, Yeşilova ve Karacaoğlan mahallelerinde Manda Çayı, 364 Sokak, 364/1 Sokak, 364/11 Sokak ve Çevre Yolu arasındaki bölgenin yeni yapılaşma planı onaylanmadı; doğu-batı yol bağlantısı ve inşaat alanı yeniden incelenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yeşilova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:1d1f7817c322",
+   "ozet": "Karacaoğlan Mahallesi'nde 6210, 6216 ve 6205/1 sokakların kesişimindeki çocuk parkına şehit Piyade Er Tekin Ulu'nun adı verildi. Öneriyi Ethem Ok, Hatice Yıldırım, Cihan Dağlıer, Mehmet Turu ve Selma Kısa verdi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:9dbe183ad060",
+   "ozet": "Karacaoğlan Mahallesi'nde 6210 ve 6205/1 sokakların kesişimindeki çocuk parkına şehit Piyade Er Tekin Ulu'nun adının verilmesi uygun bulundu ama henüz karar verilmedi; bakanlıkla yazışmalar sürüyor. Teklifi Ethem Ok, Hatice Yıldırım, Cihan Dağlıer, Mehmet Turu ve Selma Kısa verdi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:62775188d825",
+   "ozet": "Kazımdirik, Yeşilova ve Karacaoğlan'da Manda Çayı ile çevre yolu arasındaki bölgenin yeni imar planı kabul edildi: Kazımdirik'te 1 ada 64-68 parseller ile 22703 ada 2 ve 9 parseller konut, kalan çalışma alanları ticaret alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yeşilova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:ee69a31b84af",
+   "ozet": "Karacaoğlan Mahallesi'nde 6205/2 Sokak'taki çocuk parkına veya 6240 Sokak'taki parka şehit er Tekin Ulu'nun adının verilmesi için henüz karar verilmedi; Ethem Ok, Cihan Dağlıer, Hatice Yıldırım, Sema Kısa ve Mehmet Turu'nun önerisi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:336bdb27df7b",
+   "ozet": "Kazımdirik'te 364 Sokak civarındaki 4 ada 174, 175 ve 187 numaralı arsalar ile Kazımdirik, Yeşilova ve Karacaoğlan'da Manda Çayı ile çevre yolu arasındaki bölgenin imar planı değişikliklerine henüz karar verilmedi; görüşmeler komisyonda sürecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yeşilova"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:77091c8e3c1d",
+   "ozet": "Kazımdirik, Yeşilova ve Karacaoğlan'da Manda Çayı ile çevre yolu arasındaki bölgenin ve mahkemenin planını iptal ettiği 1 ada 64, 65, 66, 67 ve 68 numaralı arsaların yapılaşma planının yenilenmesine henüz karar verilmedi, teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:ed14add624cc",
+   "ozet": "Karacaoğlan Mahallesi'nde, Bornova Caddesi üzerindeki 8896 ada 18 parsele bitişik 432,18 m²'lik alanın, bu arsanın sahiplerine payları oranında satılması kabul edildi. Satış bedeli daha sonra belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:18b0f35c78cf",
+   "ozet": "Karacaoğlan Mahallesi'nde Bornova Caddesi üzerindeki 432,18 m²'lik yerin, bitişiğindeki 8896 ada 18 parsel numaralı arsanın sahiplerine satılıp satılmayacağına henüz karar verilmedi; konu komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:98d4cbf6dc23",
+   "ozet": "Mehmet Turu ve Selma Kısa'nın, Karacaoğlan Mahallesi'nde 6240 ve 6252 sokakların kesişimindeki kamuya ayrılmış alana halı saha yapılması önerisi onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:9091576882f6",
+   "ozet": "Karacaoğlan Mahallesi 6252 Sokak'taki basketbol sahası ve yanındaki küçük parkın yerine halı saha yapılmasını Mehmet Turu ve Selma Kısa önerdi. Henüz karar verilmedi, öneri incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2f1aa3fb1072",
+   "ozet": "Bornova'da kat sınırı olmayan yerlere sınır geldi: Erzene ve Evka 3'te en fazla 12, Doğanlar'da 8, Karacaoğlan'da 15, Altındağ-Çamdibi yenileme alanında 20 kat. Daha yüksek ruhsatlı binalar yıkılıp yeniden yapılana kadar korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Doğanlar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Evka 3"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:31c06b3f3811",
+   "ozet": "Yüksekliği serbest olan boş arsalara kat sınırı kondu: Erzene ve Evka 3'te 12, Doğanlar'da 8 (iki yapı adası serbest kaldı), Karacaoğlan'da 10 ve 15, Kazımdirik'te 15, Altındağ-Çamdibi yenileme alanında 20 kat.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Doğanlar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Evka 3"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:bfad6a3b4d42",
+   "ozet": "Bornova'da sınırsız bina yüksekliği kaldırıldı. Boş arsalarda üst sınır Erzene ve Evka 3'te 12, Karacaoğlan'da 10 ve 15, Kazımdirik'te 15, Doğanlar'da 8 kat oldu; Doğanlar'da yalnızca iki kentsel çalışma adasında yükseklik serbest kaldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Doğanlar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Evka 3"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:15e4b13433cf",
+   "ozet": "Karacaoğlan Mahallesi'ndeki İzmir Otogarı arsasında ilçe belediyesine ait 118,20 m²'lik pay İzmir Büyükşehir Belediyesi'ne devredilecek. Pay kamu hizmetinde kullanılacak, amacına uygun kullanılmazsa geri alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:4d7db8b77cc3",
+   "ozet": "Karacaoğlan Mahallesi'nde İzmir Otogarı'nın bulunduğu 11000 ada 3 numaralı arsadaki 118,20 m²'lik belediye payının İzmir Büyükşehir Belediyesi'ne devri için henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:93db9ca0ec17",
+   "ozet": "Işıklar'da 6159 Sokak'taki 3611,00 m²'lik belediye arsasının motosiklet sürüş eğitimi tesisi için Derya Yüce ve Aybars Yüce'nin kullanımına verilmesi onaylanmadı; arsanın belediye hizmetlerinde kullanılması planlanıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Işıklar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:6745cf25e590",
+   "ozet": "6159 Sokak'taki 3611,00 m²'lik belediye arsasının motosiklet sürüş eğitimi tesisi için Derya Yüce ve Aybars Yüce'nin kurumuna verilmesi konusunda henüz karar verilmedi; dosya yeniden değerlendirilmek üzere komisyonlara gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Işıklar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:6b3563fd4bd4",
+   "ozet": "Işıklar'da 6159 Sokak'taki 3611,00 m²'lik belediye arsasının ücretsiz motosiklet eğitim tesisi için Derya Yüce ve Aybars Yüce'nin kurumu Deniz Motosiklet'e verilmesi konusunda henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:9b1b49adead3",
+   "ozet": "Karacaoğlan Mahallesi'nde 6240 Sokak'taki belediyeye ait yeşil alana, Bilfen Eğitim Kurumları ile ortak projeyle herkese açık park yapılıp belediyeye bağışlanacak. Protokolü imzalama yetkisi Belediye Başkanı Mustafa İduğ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2fa4cd5ff980",
+   "ozet": "Karacaoğlan Mahallesi'nde 6159 Sokak ile 6157/2 Sokak arasındaki 11103 ada 3 parsel numaralı arsanın, imar planında arsa sınırlarının yeniden düzenleneceği alana katılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:34deaabacf7d",
+   "ozet": "Karacaoğlan Mahallesi'nde 6159 Sokak ile 6157/2 Sokak arasındaki 11103 ada 3 numaralı arsa, yanındaki 2, 4 ve 6 numaralı arsaların bulunduğu imar düzenlemesi sınırına alındı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:dfe144f41b63",
+   "ozet": "Karacaoğlan Mahallesi'nde 6159 Sokak ile 6157/2 Sokak arasındaki 11103 ada 3 numaralı arsanın imar planında düzenleme sınırı içine alınması için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:13a5bd29ea4e",
+   "ozet": "Karacaoğlan Mahallesi'ndeki 6170 Sokak'ın tamamının içkili işyeri açılabilecek bölgeye alınması onaylanmadı; polis de güvenlik açısından uygun bulmamıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:5868acaeb8ac",
+   "ozet": "Karacaoğlan Mahallesi'ndeki 6170 Sokak'ın tamamında içkili işyeri açılmasına izin verilip verilmeyeceğine henüz karar verilmedi; konu komisyonlara gönderildi. Emniyet, güvenlik açısından uygun görmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:e39318e98871",
+   "ozet": "Karacaoğlan Mahallesi 6172 Sokak'taki yaklaşık 4500 m²'lik park alanına, Erke Özel Sporcular Spor Kulübü Derneği ile birlikte engelli bireylere ve normal gelişim gösteren çocuklara yönelik terapi bahçesi yapılacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:25cb3749cb11",
+   "ozet": "Bornova Karacaoğlan Mahallesi'nde 399 numaralı arsanın batısındaki yeşil alanın kuzeyinde, 4.00 m x 3.00 m'lik yer doğalgaz bölge regülatörüne (gazın basıncını düşüren tesis) ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:4105f61f400a",
+   "ozet": "Karacaoğlan Mahallesi 6172 Sokak'taki yaklaşık 4500 m2'lik park alanına Erke Özel Sporcular Spor Kulübü Derneği ile engelli bireyler ve çocuklar için terapi bahçesi yapılmasına henüz karar verilmedi; teklif Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:2793174a79ec",
+   "ozet": "Karacaoğlan Mahallesi'nde Kemalpaşa Caddesi ile 6166 Sokak kesişimindeki yeşil alanın kuzeyinde, güvenlik önlemleri alınması şartıyla 4 m x 3 m'lik doğalgaz basınç düşürme istasyonuna yer ayrıldı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8248e45f7944",
+   "ozet": "Karacaoğlan Mahallesi'nde Arap Deresi kanalının 6205/1 Sokak ile 6253 Sokak arasındaki bölümünün plandaki yeri, derenin kayıtlı yatağı olan 11015 ada 1 parselin sınırına göre düzeltildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:7ae4c5a61022",
+   "ozet": "Karacaoğlan Mahallesi'nde Kemalpaşa Caddesi ile 6166 sokak kesişimindeki yeşil alana 4 m x 3 m'lik doğalgaz basınç düşürme istasyonu yapılması için henüz karar verilmedi; teklif İmar ile Çevre ve Sağlık komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:c2df0983b907",
+   "ozet": "Karacaoğlan Mahallesi'nde 6236/1 Sokak'taki parkın adı \"Azerbaycan Dostluk Parkı\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0a7310e13dd6",
+   "ozet": "Karacaoğlan Mahallesi 6244 Sokak'taki 10965 ada 7 parselde artık konutun yanında ticaret de yapılabilecek, arsanın kuzeydoğusuna otopark ayrılacak. Binanın zeminde daha geniş yer kaplaması onaylanmadı; inşaat hakkı aynı kaldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:04a302d6bfa6",
+   "ozet": "Karacaoğlan Mahallesi'nde 6236/1 Sokak'taki parka \"Azerbaycan Dostluk Parkı\" adının verilmesi için henüz karar verilmedi; teklif Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:94b5703245ce",
+   "ozet": "Karacaoğlan Mahallesi'nde 6244 Sokak'taki 10965 ada 7 parsel numaralı arsaya ticaret ve konut yapılması kabul edildi. İnşaatın %60'ı ticaret, %40'ı konut olacak, kat sınırı olmayacak; arsanın kuzeydoğusuna otopark ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:50e00ebeee74",
+   "ozet": "6244 Sokak'taki 10965 ada 7 parsel numaralı arsanın ticaret ve konut alanı olması teklifi için henüz karar verilmedi; teklif incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9849678da69e",
+   "ozet": "Bornova Karacaoğlan Mahallesi'nde sağlık tesisi alanı olan 10953 ada 1 parsel numaralı arsa, özel sağlık tesisi alanına çevrildi; burada özel sağlık tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:bdffc47c9d8b",
+   "ozet": "Karacaoğlan Mahallesi'nde 6172 Sokak'taki 8897 ada 2 parsel numaralı sanayi ve depolama arsasının doğusunda, binayla arsa sınırı arasında bırakılması gereken boşluğun 10 metreden 5 metreye indirilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:897f7827fefa",
+   "ozet": "Karacaoğlan Mahallesi 6172 Sokak'taki 8897 ada 2 parsel numaralı arsada yapılaşma kurallarının değiştirilmesi talebi için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:735bcbacd0cf",
+   "ozet": "Karacaoğlan Mahallesi'nde 6201 ve 6206 sokaklar arasındaki 34905 ada 12, 13, 18 ve 19 parsel numaralı arsaların imar planının değiştirilmesi istendi; henüz karar verilmedi, konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c053644a1898",
+   "ozet": "Karacaoğlan Mahallesi'nde yeşil alanın 3.00 m x 5.00 m'lik bölümü, Yeşilova Höyüğü'nün elektrik ihtiyacını karşılayacak 1 trafo için ayrıldı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:af1f6c1b409f",
+   "ozet": "Karacaoğlan Mahallesi'nde 6209 Sokak civarındaki yeşil alanda, Yeşilova Höyüğü'ne elektrik verecek belediyeye ait trafo için 3.00 x 5.00 metrelik yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:4301db3432b6",
+   "ozet": "Karacaoğlan Mahallesi'nde 6209 Sokak civarında 3.00 x 5.00 metrelik 1 trafo yeri ayrılması için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1d25caa86469",
+   "ozet": "Bornova'nın Karacaoğlan Mahallesi'ndeki Yeşilova Höyüğü'nün bulunduğu alan, imar planına 1. derece arkeolojik sit alanı, yani en sıkı korunan tarihi kalıntı alanı olarak işlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e45ac058c50a",
+   "ozet": "Karacaoğlan Mahallesi'nde Yeşilova Höyüğü olarak belirlenen alanın, en sıkı korunan tarihi alan türü olan 1. derece arkeolojik sit olarak imar planına işlenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Karacaoğlan"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-dikili:670b4372b547",
+   "ozet": "Nebiler ve Yahşibey'de arsa sınırlarını güncelleme çalışması bitene kadar arsaya ne yapılabileceğini gösteren imar durum belgesi verilmeyecek. Ruhsatlı yapılar sürecek; belgesi olanlar, arsa ölçüm krokisi güncellenirse ruhsat alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Nebiler"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Yahşibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:2b6b8be887dd",
+   "ozet": "Nebiler ve Yahşibey mahallelerinde arsa ve arazi sınır kayıtlarının güncellenmesi nedeniyle ilgili taşınmazlarda yapılacak işlemler için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-dikili:15275e75b408",
+   "ozet": "Tapu ve arsa haritalarının güncellenmesi çalışmasında görev alacak bilirkişiler seçildi. Yahşibey: Ekrem Güven, Sezgin Gürel, Acar Çakır, İbrahim Erden, Turgay Çevik, Ömer İnan; Nebiler: Hasan Hüseyin Kanat, Musa Taşkıran, Kazım İnal, Mustafa Özer, Seyfettin Esen, Mehmet İnal, Mehmet Remzi Cuca.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Nebiler"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Yahşibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:13595cd434e0",
+   "ozet": "Bergama Kozluca'daki sulama tesisine 2 havuz ve güneş enerjisi sistemi, Dikili Yahşibey'deki tesise Katıralan'da meradan geçecek ana su hattı kurulması kamu yatırımı sayıldı. Mera ve harman yeri için İl Tarım ve Orman Müdürlüğü'nden izin istenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Yahşibey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:68b999c9b5f8",
+   "ozet": "Belediyeye ait dört taşınmaz satılacak: İslamlar'da 427,85 m² arsa, Merdivenli'de 181,90 m² bahçe, Yahşibey'de 78,00 m² kargir ahır, Katıralanı'nda 183,71 m² arsa (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Merdivenli"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "Yahşibey"
+    },
+    {
+     "ilce": "Dikili",
+     "mahalle": "İslamlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

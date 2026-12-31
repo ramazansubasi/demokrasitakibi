@@ -1,0 +1,73 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:d8dd0e26454e",
+   "ozet": "Dolaplıkuyu, 1. Kadriye ve tapuda \"Sultaniye\" olarak geçen bölgede Vakıflar Genel Müdürlüğü'ne ait, imar planını mahkemenin iptal ettiği arsalar için yeni plan kabul edildi; arsalarda önceki planın yapılaşma kuralları aynen korundu.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "1. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:409138e21328",
+   "ozet": "Dolaplıkuyu Mahallesi'nde tarihi eser olarak koruma altına alınan 487 ada 5 ve 6 parsellerin plana işlenmesi ve yapılaşma sınırının bu yerleri koruyacak şekilde değişmesi kabul edildi; öneri Koruma Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:fe6f79e58296",
+   "ozet": "Dolaplıkuyu Mahallesi'nde 487 ada 5 ve 6 parseller, korunması gerekli kültür varlığı olarak imar planına işlenecek; buradaki yapılaşma sınırı çizgisi de yeniden düzenlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:9628465284d1",
+   "ozet": "Dolaplıkuyu ve Aziziye mahallelerinde 726, 711 ve 731 sokaklar ile Rakım Elkutlu Caddesi arasındaki Antik Stadyum Alanı için hazırlanan, tarihi alanı koruma amaçlı yapılaşma planı kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Aziziye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:278b0362d8bc",
+   "ozet": "Altay ve Dolaplıkuyu mahallelerinin birleştirilmesi için henüz karar verilmedi; talep, meclis gündemindeki 146/2009 numaralı önergeyle birlikte görüşülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Altay"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

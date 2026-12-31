@@ -1,0 +1,25 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:c0868417447e",
+   "ozet": "Menemen'de Cumhuriyet ve Ulus mahallelerinde İzmir-Çanakkale Asfaltı'nın batısındaki sanayi bölgesi, konut dışı kentsel çalışma alanına çevrildi. Kazımpaşa'da Plastik İhtisas Organize Sanayi'nin kuzeyindeki küçük sanayi alanı sanayi bölgesi oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Kazımpaşa"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Ulus"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

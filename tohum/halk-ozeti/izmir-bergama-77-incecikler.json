@@ -1,0 +1,57 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:638f40ba1a64",
+   "ozet": "İncecikler Mahallesi'ndeki 193 ada 5 parsel numaralı arsaya akaryakıt, LPG ve servis istasyonu yapılmasına izin verecek plan onaylanmadı; arsanın gerekli bölünme işlemi yapılmamış, planda kamu yararı kararı da yok.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "İncecikler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:4dcdd93534be",
+   "ozet": "İncecikler Mahallesi'nde 193 ada 5 parsel numaralı arsaya akaryakıt ve servis istasyonu yapılması önerisi için henüz karar verilmedi; inceleme sürdüğünden konu yeniden imar, hukuk ve çevre-sağlık komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:1a45be21d0cb",
+   "ozet": "İncecikler Mahallesi'nde 193 ada 5 parsel numaralı arsaya akaryakıt ve servis istasyonu yapılması için henüz karar verilmedi, görüşme ertelendi. Önce arsanın doğal koruma alanı olup olmadığı yeniden sorulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "İncecikler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:34d50a1f56c4",
+   "ozet": "İncecikler Mahallesi'nde 193 ada 5 numaralı arsaya akaryakıt, LPG ve servis istasyonu yapılmasına izin verecek plan için henüz karar verilmedi; konu incelenmek üzere imar, hukuk ve çevre komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:30477d27a20b",
+   "ozet": "İncecikler Mahallesi'ndeki 193 ada 5 parsel numaralı arsaya akaryakıt ve servis istasyonu yapılmasını öngören plan önerisi için henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ed65589b68cf",
+   "ozet": "Bergama'nın İncecikler Mahallesi'ndeki 193 ada 5 parsel numaralı arsa, sahiplerinin önerisiyle akaryakıt ve servis istasyonu alanı olarak belirlendi; burada LPG istasyonu da yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "İncecikler"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

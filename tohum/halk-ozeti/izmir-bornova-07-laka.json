@@ -1,0 +1,54 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:91498f0b4688",
+   "ozet": "Laka Mahallesi'nde Şehir Hastanesi'ne bağlantı sağlayacak kara yolu köprüsü ve taşıt yolu bağlantıları imar planına işlendi; bölgedeki ulaşım güzergâhı ve imar hatları buna göre düzenlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Laka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:88d72504ffb5",
+   "ozet": "Laka Mahallesi'nde yapılacak orman kadastrosu (orman sınırlarının belirlenmesi) çalışması için Himmet Durum asıl, Mehmet Ali Alem yedek bilirkişi seçildi; görev yapmayacak olan İrfan Durum ve Arif Ergeçmiş'in yerini aldılar.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Laka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:3f419741967c",
+   "ozet": "Orman sınırlarını belirleme çalışması için bilirkişiler seçildi. Eğridere: Mustafa Ortaboğaz, Ömer Avcı, Mustafa Top, Ahmet Boğaziçi, Süleyman Kayalı, Bekir Karatepe; Laka: Hüseyin Karabaş, Ali Karatepe, Süleyman Karatepe, Arif Ergeçmiş, İrfan Durum, İsmail Kabak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Eğridere"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Laka"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ada6ca3cfb4a",
+   "ozet": "Bornova'nın Laka Mahallesi'ndeki Laka Küçük Sanayi Sitesi'nin yeri, imar planında belediye hizmet alanı olarak yeniden düzenlendi; burada belediye hizmetlerine yönelik tesisler yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Laka"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-tire:cd8810f5470d",
+   "ozet": "Alacalı Mahallesi'nde 108 ada 1 parselin doğusundaki yol boşluğunun 200,00 m²'lik bölümü, atık su depolama tankı konulması için İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Alacalı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:841fde913c43",
+   "ozet": "Tire'nin Alacalı Mahallesi'ndeki 527 parsel numaralı arsa, güneş enerjisi santrali alanı olarak belirlendi; burada güneş enerjisinden elektrik üreten bir santral kurulabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Alacalı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:99f15f21c7c2",
+   "ozet": "Tire'nin Alacalı Mahallesi'ndeki 527 parsel numaralı arsa, güneş enerjisi santrali alanı olarak belirlendi; plan önerisi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Alacalı"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:a6864746edcf",
+   "ozet": "Ödemiş ile Tire arasındaki yaklaşık 50.816 metrelik ilçe sınırı belirlendi. Sınır Kayaköy, İlkkurşun, Seyrekli, Karakova, Kazanlı, Balabanlı, Çamlıca, Küre, Küçükören, Hamam ve Güney mahallelerinden geçiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Balabanlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Güney"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Hamam"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Karakova"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kayaköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kazanlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küre"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küçükören"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Seyrekli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çamlıca"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İlkkurşun"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3fb9f73f7ecd",
+   "ozet": "Ödemiş ile Tire arasındaki yaklaşık 50.816 metrelik ilçe sınırının, konuma dayalı yeni adres sistemi için belirlenmesi görüşüldü; henüz karar verilmedi, konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

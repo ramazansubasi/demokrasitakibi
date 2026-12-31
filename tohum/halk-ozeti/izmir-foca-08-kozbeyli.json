@@ -1,0 +1,78 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:c197ac094d42",
+   "ozet": "Foça'nın Kozbeyli Mahallesi'nde 512107 ada 141 parsel ile 512109 ada 148 parsel numaralı arsaların arasındaki isimsiz yola \"Volkan Sucukcu\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Kozbeyli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c651af94b66b",
+   "ozet": "Foça Kozbeyli Mahallesi'nde konut alanındaki binaların zemin katlarında ticarete izin verilmesi bu aşamada onaylanmadı. Talep uygun bulundu ancak cadde ve sokak isimleri belirlenip iletilirse yeniden değerlendirilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Kozbeyli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:714d25045c23",
+   "ozet": "Foça'nın Kozbeyli Mahallesi'ndeki isimsiz bir yola \"Kıvılcım Kemal Anadol Sokak\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Kozbeyli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-foca:c061ae4d9df1",
+   "ozet": "Kozbeyli Mahallesi'nde tarihi koruma alanı (kentsel sit) dışında kalan yerler için hazırlanan imar planlarına henüz karar verilmedi; planlar görüşülmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Kozbeyli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-foca:c6c2158df564",
+   "ozet": "Kozbeyli Mahallesi'ndeki tarihi dokusu korunan alanda yapılaşma kurallarını belirleyecek koruma planları için henüz karar verilmedi; konu İmar ve Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-foca:f0be6d2ca2b7",
+   "ozet": "Kozbeyli Mahallesi'nde, tarihi dokusu korunan kentsel sit alanı dışında kalan yerlerde nereye ne yapılabileceğini belirleyen imar planları kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Kozbeyli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-foca:f7dbb0b241cf",
+   "ozet": "Kozbeyli Mahallesi'nde köyiçi için hazırlanan yeni imar planı onaylanmadı. Plan, arsalara yapılabilecek inşaat oranını 0.50'den 0.30'a düşürüyordu; bazı arsalar küçülüyor, bazı ruhsatlı yapılar korunamıyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Kozbeyli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

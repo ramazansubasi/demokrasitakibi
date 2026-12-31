@@ -1,0 +1,51 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-dikili:680c31354d51",
+   "ozet": "Demirtaş Mahallesi'nde belediyeye ait 765,27 m²'lik arsanın (129 ada 30 parsel) satışı şimdilik onaylanmadı; arsanın yola cephesi yok, satış bu sağlandıktan sonra yeniden görüşülecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Demirtaş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:7252f7250760",
+   "ozet": "Demirtaş Mahallesi'nde belediyeye ait 765,27 m²'lik arsanın (129 ada 30 parsel) satışı için henüz karar verilmedi; konu Plan ve Bütçe Komisyonu ile İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:5adbd2f44884",
+   "ozet": "Demirtaş Mahallesi Balat mevkisindeki 221 parsel numaralı tarlanın satışıyla ilgili komisyon kararları aynen kabul edildi (oy çokluğuyla). Komisyonların satışa ilişkin görüşü ve satış bedeli metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Demirtaş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:91ca08460214",
+   "ozet": "Demirtaş Mahallesi Balat Mevkii'ndeki 221 parsel numaralı tarlanın satışı için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu ile Plan ve Bütçe Komisyonu'na gönderildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:7d9842a7e4ea",
+   "ozet": "28. Geleneksel Dikili Deve Güreşi Festivali'nin 24 Aralık 2017 Pazar günü Demirtaş Mahallesi'nde yapılması kabul edildi; Dikili Deveciler Derneği festivali belediyeyle ortaklaşa düzenlemek istemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Demirtaş"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

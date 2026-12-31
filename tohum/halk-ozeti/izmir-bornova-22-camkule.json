@@ -1,0 +1,324 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bornova:dc5744f68c91",
+   "ozet": "Çamkule Mahallesi 4708 Sokak No: 46'daki, 2 katlı konut yapılabilen 241,00 m²'lik belediye arsasının (13946 parsel) satılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:11839302e048",
+   "ozet": "Çamkule Mahallesi 4708 Sokak No: 46'daki 241,00 m²'lik, 2 katlı konut yapılabilen belediye arsasının (13946 parsel) satılması için henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:53db35de3da4",
+   "ozet": "Çamkule Mahallesi'nde Fevzi Paşa Caddesi'ndeki yol projesi alanında kalan elektrik dağıtım hatları ve tesisleri başka yere taşınacak; bunun için GDZ Elektrik Dağıtım A.Ş ile anlaşma yapılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ddf87c7c5d70",
+   "ozet": "Bornova Çamkule, Konak Ege ve Menderes Hürriyet mahallelerindeki 3 ekmek satış büfesini 5 yıl Grand Plaza şirketi işletecek. Şirket ilk yıl sırasıyla 133,00 TL, 523,00 TL ve 117,00 TL artı KDV ödeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Ege"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Hürriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:1ca5000015d5",
+   "ozet": "Bornova'da 9 bölgede, depremde orta ve ağır hasar alan, 1998 öncesi ruhsatlı ya da riskli binaların yıkılıp yenilenmesi için ek yapılaşma kuralları kabul edildi. Nüfus yoğunluğu artırılamayacak; karar Büyükşehir'in onayına sunulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Doğanlar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Naldöken"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ümit"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7bda8c421241",
+   "ozet": "Çamkule Mahallesi'nde 1208 Sokak'taki park alanında, doğalgazın basıncını ayarlayan bir bölge regülatörü için 4.00 m x 3.00 m'lik yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:a87a75daee42",
+   "ozet": "Çamkule Mahallesi'nde 1208 sokaktaki park alanında, İZMİRGAZ'ın 4.00 m x 3.00 m'lik doğalgaz basınç düzenleme istasyonu için yer ayrılması kabul edildi. Ağaçlar korunacak, güvenlik önlemleri alınacak ve ilgili kurumların onayı aranacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:03a3ab8cce45",
+   "ozet": "Çamkule Mahallesi'nde 14964 parselin kuzeyindeki açık pazar alanına, pazarın yanı sıra en fazla 4.50 m yüksekliğinde sosyal ve kültürel merkez de yapılabilecek. Uygulama için önce TEİAŞ ve GDZ Elektrik'in görüşü alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:54f1b1cdad8c",
+   "ozet": "Bornova Çamkule Mahallesi'nde 14964 numaralı arsanın kuzeyindeki pazarlama alanı, belediye hizmet alanına çevrildi; burada artık belediye hizmetleri için tesis yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:3d80ed6a51ac",
+   "ozet": "Çamkule Mahallesi 1208 sokaktaki parkta 4.00 x 3.00 metrelik doğalgaz regülatörü yeri ayrılması ve Bornova'da GDZ Elektrik için 8 trafo yeri belirlenmesi hakkında henüz karar verilmedi; iki talep de komisyonda bekleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:e842e0cef0a4",
+   "ozet": "Erzene, Kazımdirik ve Çamkule'deki talepler ile Çamdibi-Altındağ pilot bölgeleri dahil 8 imar dosyası için henüz karar verilmedi; yazışmalar ve mahkeme süreci sürdüğü için komisyonda bekleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:2258cd0b88f9",
+   "ozet": "Erzene'deki plan değişikliği, Kazımdirik'te 2 ada 74 parsel ve iki trafo yeri, Çamkule'de 1208 Sokak'taki parka doğalgaz regülatörü ve Çamdibi-Altındağ planındaki 8, 9, 10 ve 11 numaralı bölgeler için henüz karar verilmedi; görüşmeler sürecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:efe16e52be6c",
+   "ozet": "Çamkule Mahallesi'nde 5746 Sokak'taki Çamkule Pazaryeri'ne düğün salonu yapılabilmesi için muhtarlığın istediği plan değişikliğine henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:d298fe054aa9",
+   "ozet": "Çamkule Mahallesi'nde 1208 sokaktaki park alanına İZMİRGAZ'ın 4.00 m x 3.00 m boyutlarında 1 doğalgaz basınç düşürme istasyonu kurma isteği için henüz karar verilmedi; konu İmar, Çevre ve Sağlık komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1aabe83618d6",
+   "ozet": "Bornova'da aynı adlı yollar ayrıştı: Ergene ve Erzene'deki Cumhuriyet Meydanı \"Bornova Cumhuriyet\", Naldöken'deki Fevzi Çakmak Sokağı \"Mareşal Fevzi Çakmak\", Yakaköy'deki Güneş Sokağı \"Güneşli\", Çiçekli'deki Pınar Sokağı \"Pınarlı\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Erzene"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Naldöken"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ümit"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b096191ff5d9",
+   "ozet": "Bornova Çamkule Mahallesi'nde, Fevzipaşa Caddesi ile 5746/9 ve 4764 sokaklar arasındaki Çamkule Açık Pazar Alanı'nın güneydoğusundaki yeşil alanda 4.60 m x 7.50 m'lik bir yer elektrik trafosu için ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:7ebaba96e426",
+   "ozet": "Çamkule Mahallesi'nde Fevzipaşa Caddesi ile 5746/9 ve 4764 sokaklar arasındaki yeşil alanda 4.60 x 7.50 m'lik elektrik trafosu yeri ayrılması için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b920c63fc52c",
+   "ozet": "Bornova'nın Çamkule Mahallesi'nde açık pazar yeri, park ve otopark için yer ayrılması kabul edildi; belirlenen alanda bunlar yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e7b4299fa58f",
+   "ozet": "Bornova'nın Çamkule Mahallesi'nde 7 metrelik yaya yolunun 12 metrelik taşıt yoluna dönüştürülmesi kabul edildi; mahallede doğal ve ağaçlık yapısı korunacak bir alan da belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cf07650c0ebc",
+   "ozet": "Bornova'nın Çamkule Mahallesi'nde doğal hali korunacak alan olarak ayrılan yerin içinde pazarlama alanı, genel otopark, park ve sağlık tesisi yapılabilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d5e37f7cee76",
+   "ozet": "Çamkule Mahallesi'nde sağlık ocağının kuzeyinde, 12 m genişliğindeki yolun güneyinde kalan ağaçlandırılacak alanın açık pazar alanına çevrilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b629ed465a0f",
+   "ozet": "Çamkule Mahallesi'nde 764 Sokağın doğusu ile Çamkule Sağlık Ocağı'nın kuzeyindeki bölgeye açık pazar yeri ve otopark yapılması onaylanmadı; burası ağaçlandırılacak alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4a5b94151967",
+   "ozet": "Çamkule Mahallesi'nde planda park olarak ayrılan alandaki 2249, 2250, 14148 ve 14164 numaralı arsaların belediyece parayla satın alınması, Bornova Belediyesi'nin imar programına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fa1a65120bd4",
+   "ozet": "Çamkule Mahallesi'nde 5346 parsel numaralı arsanın yola denk gelen kısmının belediyece parayla satın alınması, Bornova'nın imar programına ek olarak alınması konusu görüşüldü; metinde sonuç yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

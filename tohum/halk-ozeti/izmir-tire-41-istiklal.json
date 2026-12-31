@@ -1,0 +1,68 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:585a274767aa",
+   "ozet": "Tire'de park ve otopark alanlarında 5.00 m x 8.00 m'lik 8 elektrik trafosu yeri ayrılması kabul edildi: İhsaniye, Fatih ve Atatürk mahallelerinde 2'şer, Turan ve İstiklal mahallelerinde 1'er adet.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Turan"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "İhsaniye"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ec1926bc78a2",
+   "ozet": "Tire'de Gediz Elektrik'in istediği, her biri yaklaşık 32 m²'lik 13 trafo yerinden 5'i kabul edildi, 8'i onaylanmadı. Onaylanmayanlardan 2'si 782 ada 2 parsel ile 1488 ada 8 parseldeki özel mülkiyetli arsalarda.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Dere"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Duatepe"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "Karaca Ali"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "İhsaniye"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "İpekçiler"
+    },
+    {
+     "ilce": "Tire",
+     "mahalle": "İstiklal"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

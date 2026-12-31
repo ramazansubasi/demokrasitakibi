@@ -1,0 +1,32 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:aedeafce62c7",
+   "ozet": "Menemen'in Buruncuk Mahallesi'nde yeni açılan isimsiz yola \"Vakıflar\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Buruncuk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6bb0e3b82a69",
+   "ozet": "Şehitler ve Eğerci mahallelerinin Çaybaşı'na, Kesik Mahallesi'nin Seyrek'e, Buruncuk'un Menemen Belediyesi'ne bağlanmasıyla ilgili rapor kabul edildi (oy çokluğuyla); raporun bağlanmayı uygun bulup bulmadığı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Buruncuk"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Kesik"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

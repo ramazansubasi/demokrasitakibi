@@ -1,0 +1,71 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-menderes:a12b54fc889f",
+   "ozet": "Torbalı ile aramızdaki yaklaşık 48.262 metrelik ilçe sınırı kabul edildi. Sınır, kuzeyde Buca sınırından başlayıp Oğlananası, Bulgurca, Tekeli, Çileme, Karakuyu, Çakaltepe ve Gölova'dan geçerek Selçuk sınırında bitiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Bulgurca"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Gölova"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Karakuyu"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Oğlananası Atatürk"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Oğlananası Cumhuriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Tekeli Atatürk"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Tekeli Fevzi Çakmak"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Çakaltepe"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Çileme"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b7990153bdfa",
+   "ozet": "Menderes'in Oğlananası Cumhuriyet Mahallesi'nde 358 ada 1, 2 ve 3 numaralı arsaların sınır çizgilerinin ve kullanım amaçlarının değişmesi kabul edildi; yeni kullanımın ne olduğu karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Oğlananası Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:40f32a1f1aa8",
+   "ozet": "Menderes Oğlananası Cumhuriyet Mahallesi'nde 358 ada 1, 2 ve 3 numaralı arsalardaki ibadet yeri ve park alanlarının yeniden düzenlenip belediye hizmet alanı ayrılması, su idaresi İZSU'nun görüşü tamamlanmadığı için onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Oğlananası Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

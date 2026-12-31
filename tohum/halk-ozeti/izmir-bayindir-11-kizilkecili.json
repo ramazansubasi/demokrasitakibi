@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bayindir:4b16664509b9",
+   "ozet": "Kızılkeçili Mahallesi Köy İçi Sokak No:181'deki köy konağı, muhtar Sezgin Kızıl'ın dilekçesi üzerine, mahallede oturan kadınlara açılacak Kur'an kursu süresince ücretsiz olarak İlçe Müftülüğü'nün kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Kızılkeçili"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayindir:1633cb61f762",
+   "ozet": "Kızılkeçili Mahallesi'nde 324 ada 3 parsel numaralı 6708,22 m²'lik zeytinlikteki belediyeye ait 5 zeytin ağacı, değeri belirlendikten sonra arazinin sahibi Yiğit Ulaş'a satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Kızılkeçili"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

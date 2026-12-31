@@ -1,0 +1,53 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:36524784ec17",
+   "ozet": "Seferihisar'da Orhanlı, Kavakdere, Beyler, Turgut, Ulamış, Düzce, İhsaniye, Gölcük, Gödence ve Çamtepe'nin köy yerleşim alanları kırsal mahalle sayıldı. Buralardaki kırsal nitelik taşımayan konut, turizm, ticaret ve sanayi yapıları kapsam dışı.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Beyler"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Düzce"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Gödence"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Gölcük"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Kavakdere"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Orhanlı"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Turgut"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Ulamış"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Çamtepe"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "İhsaniye"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

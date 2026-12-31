@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:b03ee2fc479a",
+   "ozet": "Torbalı Yeşilköy Mahallesi'nde 718 parsel numaralı arsanın güneydoğusundaki 7 metrelik servis yolunun yeri değişti; yol, arsanın sınırına kaydırılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yeşilköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:664a69812634",
+   "ozet": "Torbalı Yeşilköy'deki 72 parsel numaralı arsa için sahibinin vekili Ebru Arıcı'nın İzmir'in kentsel bölge planına yaptığı itiraz, su havzası koruma kurallarına ve üst ölçekli plana aykırı bulunarak reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yeşilköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

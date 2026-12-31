@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:3bb7feee444b",
+   "ozet": "Kiraz'ın Suludere Mahallesi'nde dere üzerine yapılacak köprünün çalışmalarına engel olan elektrik direkleri ve hatları başka yere taşınacak; bunun için GDZ Elektrik ile anlaşma imzalanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kiraz",
+     "mahalle": "Suludere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d65d9360a11d",
+   "ozet": "Kiraz'ın Suludere Mahallesi'nde 265 ortağından süt toplayan Suludere Sulama Kooperatifi'ne 5.000 litrelik 1 adet sabit süt soğutma tankı verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kiraz",
+     "mahalle": "Suludere"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

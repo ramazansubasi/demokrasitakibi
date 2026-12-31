@@ -1,0 +1,173 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:9b01edea88ed",
+   "ozet": "Karaburun'da ilçe sınırına komşu Eğlenhoca ve Mordoğan mahallelerinin sınırları, adres sisteminde kullanılmak üzere harita üzerinde koordinatlarıyla belirlendi ve kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Eğlenhoca"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Mordoğan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karaburun:efb2d51addc4",
+   "ozet": "Arsa ve arazi kayıtlarının güncellenmesinde yerel bilgisine başvurulacak kişiler seçildi. Hasseki: Osman Sevgi, Levent Balıkçı, Özel Çatır, Mehmet Uysal, Mustafa Kemal Şahin, Ali Balıkçı; Parlak: Nesligan Ufacık, Ahmet Özaydın, Mustafa Alkış, Coşkun Atılgan, Engin Yavaş, Kenan Özaydın; Yayla: Yusuf Arıcı, Mustafa Doymaz, Özcan Balaban, Hamza Tokaç, Ekrem Balaban, Hasan Arıcı.",
+   "mahalleler": [
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Hasseki"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Parlak"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Yayla"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karaburun:c35d519f84e1",
+   "ozet": "Tapu haritalarını güncelleme çalışmasında yerel bilgisine başvurulacak kişiler seçildi: Hasseki'de Mustafa Kemal Şahin ve Ali Balıkçı, Yayla'da Ekrem Balaban ve Hasan Arıcı, Parlak'ta Engin Yavaş ve Kenan Özaydın.",
+   "mahalleler": [
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Hasseki"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Parlak"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Yayla"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d03ee9599a4a",
+   "ozet": "Karaburun'da Anbarseki, Bozköy, Hasseki, İnecik, İskele, Kösedere, Küçükbahçe, Merkez, Parlak, Saip, Salman, Sarpıncık, Tepeboz ve Yayla mahallelerinin adres sistemi için haritada koordinatlarla belirlenen sınırları kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Anbarseki"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Bozköy"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Hasseki"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Kösedere"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Küçükbahçe"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Parlak"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Saip"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Salman"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Sarpıncık"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Tepeboz"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Yayla"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "İnecik"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "İskele"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karaburun:3f012e6bbada",
+   "ozet": "14 mahallenin koordinatlı sınır haritaları kabul edildi; adres sisteminde bu sınırlar kullanılacak. Lügen Tektepe'nin 31.12.2020'ye kadar tam zamanlı sözleşmeli veteriner hekim olarak çalıştırılması da kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Kösedere"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Küçükbahçe"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Merkez"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Parlak"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Saip"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Salman"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Sarpıncık"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Tepeboz"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "Yayla"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "İnecik"
+    },
+    {
+     "ilce": "Karaburun",
+     "mahalle": "İskele"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

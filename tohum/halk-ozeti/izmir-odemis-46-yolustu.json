@@ -1,0 +1,80 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:e19ac27a9546",
+   "ozet": "Yolüstü Mahallesi'nde belediyeye ait 428,69 m²'lik arsa (117 ada 12 parsel), içme suyu kuyusu açılması için 5 yıllığına ücretsiz olarak İZSU'nun kullanımına verildi; süre bitince meclis yeniden değerlendirecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yolüstü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:64002d6c36fc",
+   "ozet": "Yolüstü Mahallesi'nde 117 ada 12 parseldeki 428,69 m²'lik belediye arsasının içme suyu kuyusu için İZSU'nun kullanımına verilmesi konusunda henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:5cd49fba48b9",
+   "ozet": "Belediye, gelir sağlamak için Balabanlı, Gereli, Kazanlı ve Umurbey'in de aralarında olduğu mahallelerdeki 84 taşınmazını satacak; listede tarla, arsa, ev ve Umurbey'de zemin kat işyerleri var (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Balabanlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bozdağ"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kazanlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yolüstü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c832f1184b06",
+   "ozet": "Yolüstü Mahallesi'nde 121 ada 15 parseldeki 12.560,00 m²'lik mera için planlanan halı saha ve fitness aletli spor ve sosyal tesis alanı kamu yatırımı sayıldı; bu karar, meranın kullanım amacının değiştirilmesi için gerekiyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yolüstü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fe2187a54e08",
+   "ozet": "Belediye, gelir sağlamak için birçok mahalledeki arsa, tarla ve ağaçlarını satacak (oy çokluğuyla). Üç Eylül'deki mezbaha ve buz fabrikası, Umurbey'deki 7.513 m²'lik, Kuvvetli'deki 15.322 ve 6.117 m²'lik arsalar da satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yolüstü"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

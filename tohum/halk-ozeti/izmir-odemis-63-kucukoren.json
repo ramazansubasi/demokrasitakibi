@@ -1,0 +1,77 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:4f80b7f2c85f",
+   "ozet": "Ödemiş'in Küçükören Mahallesi'nde 60 aktif üyesinden süt toplayan Tarımsal Kalkınma Kooperatifi'nin 6000 litrelik sabit süt soğutma tankı ihtiyacının karşılanması için kooperatifle protokol imzalanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küçükören"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f20e3a1394ef",
+   "ozet": "2022 ücretleri 01.01.2022'den itibaren geçerli: Kültürpark havuzuna giriş 20,00 TL, öğrenciye 10,00 TL, 0-10 yaş çocuklara ve engellilere ücretsiz. Düğün salonlarında engellilere, şehit ailelerine ve gazilere %40 indirim var.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Gölcük"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Türkmen"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:847743d773cf",
+   "ozet": "01.01.2021'den itibaren Kültürpark havuzuna giriş 17,00 TL, öğrenciye 8,50 TL, 0-10 yaşa ücretsiz olacak. Türkmen'de Perşembe Pazarı'nda tören 630,00 TL, Üç Eylül düğün salonu 4 saat için KDV hariç 900,00-1.500,00 TL olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Gölcük"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Türkmen"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7a638231c975",
+   "ozet": "Ödemiş'in Küçükören Mahallesi'ndeki tarımsal sulama tesisinin 2020 yılı ücreti, KDV dâhil saatte 19,00 TL olarak onaylandı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küçükören"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:cbb8dfcb4f2e",
+   "ozet": "Küçükören Mahallesi'nde özel ağaçlandırma alanlarını sulayan, güneş enerjisiyle çalışan belediye tesisinde sulama suyunun saatlik ücreti 2020 yılı için KDV dahil 19,00 TL oldu; önerilen ücret 20,00 TL idi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küçükören"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

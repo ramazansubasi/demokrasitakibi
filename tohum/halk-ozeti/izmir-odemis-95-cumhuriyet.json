@@ -1,0 +1,823 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:e7aa0383dc68",
+   "ozet": "Ödemiş Cumhuriyet Mahallesi'nde 485 ada 324 parseldeki parkta 8.00 x 5.00 metrelik elektrik trafosu için konan yeraltında olma şartına Gediz Elektrik'in itirazı kabul edildi; trafo binasının yerinde zaten bulunduğu belirtildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:29a23228dccb",
+   "ozet": "Ödemiş Cumhuriyet Mahallesi'nde 641 ada 95 parseldeki arsanın bulunduğu alanda, Güney Çevre Yolu planına yapılan itirazlar üzerine hazırlanan yapılaşma planı değişikliği kabul edildi; değişikliğin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d15307912b78",
+   "ozet": "Ödemiş Cumhuriyet Mahallesi'ndeki 641 ada 95 parsel numaralı arsa, itirazlar üzerine hazırlanan plan değişikliğiyle ticaret ve konut alanı oldu; burada hem iş yeri hem konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:37b41a2483b1",
+   "ozet": "Cumhuriyet Mahallesi'nde 485 ada 324 parseldeki parka yapılacak trafonun yer altında olması şartına Gediz Elektrik'in itirazı kabul edildi; belediye meclisi trafonun yer üstünde yapılmasını uygun buldu.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d07719f5c7dc",
+   "ozet": "Ödemiş Cumhuriyet Mahallesi'nde, Güney Çevre Yolu planına yapılan itirazlar üzerine 228 ada 20 parseldeki arsanın bulunduğu alanda imar planının değiştirilmesi kabul edildi; değişikliğin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:40557ac0e736",
+   "ozet": "Ödemiş Cumhuriyet Mahallesi'nde 485 ada 324 parseldeki park alanında 8.00 m x 5.00 m'lik yer elektrik trafosu için ayrıldı; trafo yer altında olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:23b63b54fc5c",
+   "ozet": "Anafartalar'da Salı Pazarı, Cumhuriyet'te Nizam Sokak ve Eski Garaj, Zafer'de Kültürpark, Birgi, Bozdağ, Gölcük, Kaymakçı ve Ovakent'in de olduğu listedeki yerler, elektrikli araç şarj noktası için 3 yıldan fazla, en çok 10 yıllığına kiraya verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:09e6df8aabe6",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 641 ada 31 parselin sahipleri Gülsim Dolgun, Aysim Dolgun Ildız, Güler Dolgun ve Nursim Dolgun'un avukatları Ruhi Ilgaz aracılığıyla Güney Çevre Yolu imar planına yaptığı itiraz reddedildi; arsadan %45 kesinti öngören plan değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:0a7bd91b1bc9",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 407 ada 84 parselin sahipleri Reyyan Çimen, Yavuz Çimen ve Halide Solmaz, arsanın bir kısmının yeşil alandan çıkarılmasını istedi; itiraz reddedildi, arsa planda yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:2d8e0f1eb9e4",
+   "ozet": "Cumhuriyet Mahallesi'nde 407 ada 23 parsel numaralı arsanın sahipleri Nazmiye Kara ve Zekiye Gürkan'ın itirazı reddedildi; arsa, Güney Çevre Yolu planında arsaların birlikte yeniden düzenleneceği 11. Etap bölgesinden çıkarılmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:5bbc932eaa92",
+   "ozet": "Cumhuriyet Mahallesi'nde 1232 ada 83, 84, 86, 87, 88 ve 89 numaralı arsalar için İlyas Çakır, İlyas Kayval, Murat İpek ve Mehmet Bakır'ın yeni imar planına itirazı reddedildi; binaların arsada kaplayabileceği alan oranı 0.30'dan 0.40'a çıkarılmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:5f4a87bdaf88",
+   "ozet": "Cumhuriyet Mahallesi'nde 408 ada 316 (eski 28) parseldeki arsanın sahipleri Ömriye Halıcıoğlu, Sait Halıcıoğlu, Emine Solmaz, Nuriye Öz ve Fatma Diler'in, arsanın Güney Çevre Yolu planında yeşil alanda kalmasına yaptığı itiraz reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:60e1f9386033",
+   "ozet": "Cumhuriyet Mahallesi'nde 641 ada 95 parselin sahibi Mehmet Karcı'nın itirazı kısmen kabul edildi: arsada konutla birlikte ticaret de yapılabilecek. Menderes Caddesi'nden cephe alma isteği reddedildi, yapılaşma oranları plandaki gibi kaldı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6e6b88aea1eb",
+   "ozet": "Cumhuriyet Mahallesi'nde Kaymakamlığın kullandığı 228 ada 20 parsel, planda askeri alandan resmi kurum alanına çevrilecek; arsanın sahibi İzmir Valiliği Yatırım İzleme ve Koordinasyon Başkanlığı'nın itirazı kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:7c781b52087e",
+   "ozet": "Keriman Ülker ve Perihan Uygurer'in, Cumhuriyet Mahallesi'ndeki 641 ada 31 parsel numaralı arsalarından Güney Çevre Yolu planında park, otopark ve sosyal tesis için fazla yer ayrıldığı itirazı reddedildi; %45'lik kesinti oranı değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b452651e4552",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 720 ada 44 parsel numaralı arsanın sahipleri Feridun Ardıç ve Haldun Ardıç'ın, 3 kat olan yapılaşma hakkının 5 kata çıkarılması isteği, bölgede yoğunluğu artıracağı gerekçesiyle reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d782a6d24adf",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 408 ada 9 parselin sahipleri Ömriye Halıcıoğlu ve Erol Diler'in, arsalarının Güney Çevre Yolu planında yeşil alanda kaldığı yönündeki itirazı reddedildi; arsa bu planın sınırları dışında.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f62b300b71a2",
+   "ozet": "Cumhuriyet Mahallesi'nde 407 ada 84 parseldeki arsanın sahipleri Muzaffer Çimen, Nimet Özgüler, Minire Daday ve Gülgün Aksoy'un, arsanın bir kısmının yeşil alandan çıkarılması için yaptığı itiraz reddedildi; arsa planda yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b48db484b61b",
+   "ozet": "Cumhuriyet Mahallesi'nde 485 ada 11 parseldeki yeşil alana trafo yapılması, çocuk parkının yanında ve yürüyüş yolunda olduğu için onaylanmadı. Trafonun 485 ada 324 parsele yapılması kabul edildi; son onayı Büyükşehir Belediyesi verecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ed76e59ce462",
+   "ozet": "Cumhuriyet Mahallesi'nde 745 ada 30 numaralı arsanın doğusundaki 25 m²'lik belediye alanı, tarımsal sulama sondajı için 3 yıldan fazla, en çok 10 yıllığına kiraya verilecek. Alanı Yolüstü Köyü Sulama Kooperatifi istemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:58f9194e0624",
+   "ozet": "Cumhuriyet Mahallesi'nde Ali Oba Sokak'taki 320 ada 60 parselin doğusundaki park alanına, bölgenin elektrik ihtiyacı için 1 trafo yeri ayrılması kabul edildi; karar Büyükşehir Belediyesi onaylarsa kesinleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9d61e6696d98",
+   "ozet": "Ödemiş Cumhuriyet Mahallesi'nde belediye hizmetlerine ayrılan 1225 ada 502 parseldeki arsada yer altı otoparkı yapılabilmesi, plan notu değiştirilerek kabul edildi. Plan, Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ab2a53cb38f6",
+   "ozet": "Cumhuriyet Mahallesi'nde 322 ada 69 parseldeki trafonun 321 ada 78 parselin batısındaki parka taşınması, dükkana 5 metreden yakın olduğu ve trafiği engelleyeceği için onaylanmadı; Ali Oba Sokak'taki park için plan sunulursa konu yeniden görüşülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:84db87a45fe2",
+   "ozet": "Cumhuriyet Mahallesi'nde belediyeye ait 1225 ada 502 parseldeki arsaya yer altı otoparkı, yeme-içme ve satış alanları yapılabilmesi kabul edildi; değişiklik Büyükşehir Belediyesi onaylarsa kesinleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:0bba4613d2fd",
+   "ozet": "Cumhuriyet Mahallesi'nde belediyeye ait 1225 ada 502 parsel numaralı arsaya yer altı otoparkı ve yeme-içme-satış alanları yapılabilmesi için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fcf05ffcb9b6",
+   "ozet": "Cumhuriyet Mahallesi'nde Polat Sokak ile 2. Altınordu Sokak arasındaki yenilenen isimsiz parka, Ödemişli tarih öğretmeni ve yazar rahmetli Behiç Galip Yavuz'un adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b6576ddcd109",
+   "ozet": "Ödemiş Cumhuriyet Mahallesi'ndeki 500 ada 3 parsel numaralı arsa, bedel ödenmeden kamuya geçtiği için belediyenin 2020-2025 imar programından çıkarıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:40fec5465dff",
+   "ozet": "Ödemiş Cumhuriyet Mahallesi'nde Atatürk Caddesi No:20'deki Eski Şehir Salonu 1. Blok, meslek eğitimleri verilecek Mesleki Beceri ve Eğitim Merkezi olacak; Ödemiş Belediyesi ile bunun için protokol imzalanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:2f5f2bb31330",
+   "ozet": "Cumhuriyet Mahallesi'nde 739 ada 1 parseldeki 1.610,00 m²'lik belediye mezarlığı, mezarlık olarak kullanılmak üzere İzmir Büyükşehir Belediyesi'ne bedelsiz devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4c86941ee9a7",
+   "ozet": "Cumhuriyet'te 641 ada 157, 485 ada 11 ve Zile Sokak'taki 289 ada 6 parsel ile Atatürk'te 410 ada 106 parselin oradaki parklara 4 elektrik trafosu kurulması ve yerlerin Gediz Elektrik'e verilmesi kabul edildi; Büyükşehir onayı bekleniyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:72250fa3ae3a",
+   "ozet": "Cumhuriyet Mahallesi'nde 739 ada 1 parseldeki 1.610,00 m²'lik belediye mezarlığının, mezarlık olarak kullanılmak üzere İzmir Büyükşehir Belediyesi'ne devri için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:0d3daf22a823",
+   "ozet": "Cumhuriyet ve Atatürk mahallelerindeki park alanlarına Gediz Elektrik için 5x6 metrelik 4 trafo yeri ayrılması teklifi hakkında henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:2251a90f141e",
+   "ozet": "Cumhuriyet Mahallesi Atatürk Caddesi No:20'deki Eski Şehir Salonu'nun bir bölümü, Mesleki Beceri ve Eğitim Merkezi olması için 10 yıl bedelsiz olarak İzmir Büyükşehir Belediyesi'nin kullanımına verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:7d627e26fdda",
+   "ozet": "Belediyenin yeni İktisadi ve Sosyal Tesisler İşletmesi'nin adresi Cumhuriyet Mahallesi Atatürk Caddesi No:14, sermayesi 1.000.000,00 TL oldu. Belediyeyle işletme arasındaki para aktarımı için Başkan Mehmet Eriş'e yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:deb9af04839b",
+   "ozet": "Aktepe'de Hürriyet Caddesi ile Baraj Çevre Yolu Sokağı arasındaki sokağa Mehmet Emin Balcı, stadyuma giden yola Stadyum Yolu Sokağı adı verildi. Cumhuriyet'teki 2 Eylül Kurtuluş Parkı Sokağı'nın Enver Kırcan Sokağı olması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Beydağ",
+     "mahalle": "Aktepe"
+    },
+    {
+     "ilce": "Beydağ",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8481e173e564",
+   "ozet": "Ödemiş Cumhuriyet Mahallesi'nde 428 ada 244 parseldeki arsanın sahibinin yeni imar planına yaptığı itiraz kabul edilmedi; arsa için mevcut plan aynen geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dfe15d952de5",
+   "ozet": "Ödemiş'in Cumhuriyet Mahallesi'ndeki 407 ada 1 parsel numaralı arsanın sahibinin yeni imar planına yaptığı itiraz kabul edilmedi; plan bu arsa için değişmeden kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:15e86d7811c4",
+   "ozet": "Ödemiş Cumhuriyet Mahallesi'ndeki 485 ada 560 parselin sahibinin plana itirazı kabul edildi: arsanın Namık Kemal Caddesi'ne bakan kısmına 6 kat yapılabilecek, Menderes Caddesi'ne bakan kısmında mevcut plan korunacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:0263609dbf42",
+   "ozet": "Cumhuriyet Mahallesi'nde 407 ada 1 parselin sahibi Ataç Dayanıklı Tüketim Malları'nın plana itirazı kabul edildi: arsa ile doğusundaki akaryakıt istasyonu arasına güvenlik için yol konacak, arsa yeniden arsa düzenlemesi yapılacak alana alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:08fb90c22954",
+   "ozet": "Cumhuriyet Mahallesi'nde Mehmet Seyda Ulukent'e ait 720 ada 44 parsel numaralı arsada kat sayısının 3'ten 6'ya, inşaat alanının %70'e çıkarılması talebi reddedildi; arsa 3 katlı ticaret alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1157ee987350",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 407 ada 31 parsel numaralı arsanın sahibi Adnan Kükrer'in yeni imar planına itirazı reddedildi. Binaların ayrık yerine bitişik yapılması isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:164309ebe82d",
+   "ozet": "Cumhuriyet Mahallesi'nde 723 ada 3 parseldeki arsanın sahipleri Gizem Açıkgöz, Nevin Özgün, Selin Gülez ve Pelin Genç'in imar planına itirazı reddedildi; arsanın çevredeki arsalarla birleştirilip yeniden düzenlenmeden, tek başına imara açılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1aa17038d2c7",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 641 ada 51 parselin sahipleri Muhammed Mustafa Algün ve Bülent Kandemir'in, arsalarının %60-70 civarının yeşil alan ve yol olarak planlanmasına yaptığı itiraz reddedildi; plan bu arsa için değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:265e85f5c89f",
+   "ozet": "Cemile Aydoğar, Halil İbrahim Gözlü ve Nilüfer Karaman'ın, Cumhuriyet Mahallesi'ndeki 641 ada 59 parsel numaralı arsalarının yarıdan fazlasının yol ve yeşil alanda kalmasına itirazı reddedildi; arsaya ticari depolama alanından yer verilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:2c9810776035",
+   "ozet": "Cumhuriyet Mahallesi'nde 407 ada 51 parseldeki arsanın yol ve yeşil alan yapılmasına, sahibi Ödemiş Tarım Kredi Kooperatifi adına avukat Hüseyin Topal'ın yaptığı itiraz kabul edilmedi; arsa planda yol ve yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3632700a7aa5",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 641 ada 68 parselin yarısının yeşil alan ve otoparka ayrılmasına Orhan Hallıoğlu ve İsmail Hallıoğlu adına avukatları İlker Er ve Taylan Hallıoğlu'nun yaptığı itiraz reddedildi. Arsa, kayıtlarda Gül Hallıoğlu ve İsmail Hallıoğlu adına görünüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:96534962106f",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 641 ada 152 parsel numaralı arsa için Tahir Küstü ile Abdullah Küstü, Emine Demirtaş ve İbrahim Küstü'nün vekili Adem Kocadağ'ın yeni imar planına itirazı reddedildi; binanın arsada kaplayabileceği alan en fazla %40 kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c6e9025cf802",
+   "ozet": "Cumhuriyet Mahallesi'nde Ferit Yurtseven'in 485 ada 560 parseldeki arsası için yaptığı itiraz kabul edildi; arsanın Ş. Özpolat Caddesi'ndeki 6 katlı yapının bulunduğu kısmında kat sınırı 5'ten 6'ya çıkarılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ce6f7ea5f4c5",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 407 ada 36 parselin sahibi Nimet Özgüler adına avukatları Ünsal Özgüler, Safiye Özçelik ve Zeliha Ertel'in yeni imar planına itirazı reddedildi; arsanın yol, yeşil alan ve konut dışı çalışma alanı olarak ayrılması değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:df20cd57022a",
+   "ozet": "Cumhuriyet Mahallesi'nde 428 ada 244 parselin sahibi Fahri Bayrakçı adına Uğur Bayrakçı'nın yaptığı itiraz kabul edildi: arsanın önündeki cep plandan kaldırılacak, sokak boyunca plan çizgisi düz geçecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f5b0432ec082",
+   "ozet": "Cumhuriyet Mahallesi'nde 641 ada 59, 66 ve 155 parsel numaralı arsaların sahipleri Neriman Çakır, Ayhan Turan Karagözlü ve Zafer Karagözlü'nün, arsalarının yarısından fazlasının yol ve park alanına ayrılmasına yaptığı itiraz reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:65e8aa805648",
+   "ozet": "Ödemiş Tarım Kredi Kooperatifi adına Hüseyin Topal'ın, Cumhuriyet Mahallesi'ndeki 407 ada 51 parsel numaralı arsa için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:7072890867a3",
+   "ozet": "Ferit Yurtseven'in, Cumhuriyet Mahallesi'ndeki 485 ada 560 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:8aa8b41a5f52",
+   "ozet": "Cumhuriyet Mahallesi 641(341) ada 152 parseldeki arsanın sahipleri Tahir Küstü, Abdullah Küstü, Emine Demirtaş ve İbrahim Küstü ile vekil Adem Kocadağ'ın yeni imar planına itirazı için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a924424704f7",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 428 ada 244 parselin sahibi Fahri Bayrakçı adına Uğur Bayrakçı'nın yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:abb14b02eb72",
+   "ozet": "Neriman Çakır, Ayhan Turan Karagözlü ve Zafer Karagözlü'nün Cumhuriyet Mahallesi'nde 641 ada 59, 66 ve 155 parsel numaralı arsaları için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ac4fcd3ec31f",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 407 ada 36 parsel numaralı arsanın sahibi Nimet Özgüler adına avukatları Ünsal Özgüler, Safiye Özçelik ve Zeliha Ertel'in yeni imar planına yaptığı itiraz için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c4af1c30d5aa",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 641 ada 59 parselin sahipleri Cemile Aydoğar, Halil İbrahim Gözlü ve Nilüfer Karaman'ın yeni imar planına itirazı için henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:cca420ee7f52",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 407 ada 1 parselin sahibi Ataç Dayanıklı Tüketim Malları şirketinin yeni imar planına yaptığı itiraz için henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:dd62bac3c105",
+   "ozet": "Muhammed Mustafa Algün ve Bülent Kandemir'in, Cumhuriyet Mahallesi'ndeki 641 ada 51 parsel numaralı arsaları için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:eecbc243b574",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 723 ada 3 parselin sahipleri Gizem Açıkgöz, Nevin Özgün, Selin Gülez ve Pelin Genç'in yeni imar planına itirazı hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fafbd322f5d5",
+   "ozet": "Mehmet Seyda Ulukent'in, Cumhuriyet Mahallesi'ndeki 720 ada 44 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:fbd068cb5280",
+   "ozet": "Cumhuriyet Mahallesi'nde 641 ada 48 parseldeki arsanın sahipleri Orhan Hallıoğlu ve İsmail Hallıoğlu adına İlker Er ile Taylan Hallıoğlu'nun yeni imar planına yaptığı itiraz için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ffe752e24532",
+   "ozet": "Adnan Kükrer'in, Cumhuriyet Mahallesi'ndeki 407 ada 31 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d10df426d2bd",
+   "ozet": "Birgi'deki Sarı Berber Medresesi (3371 parsel) ile İmam Birgivi Medresesi'nin (529 parsel) kültür hizmetleri için bedeli karşılığında 10 yıl daha belediyenin kullanımına verilmesi, Vakıflar Genel Müdürlüğü'nden istenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:650046b4ddbc",
+   "ozet": "Cumhuriyet Mahallesi'ndeki 500 ada 3 parsel numaralı arsanın, planda 30 metre genişliğindeki yolda kalan kısmının belediyece parayla satın alınması 5 yıllık programa eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6756bc5373bd",
+   "ozet": "Ödemiş Cumhuriyet Mahallesi'nde imar planında otogar alanında kalan taşınmazların belediyece parayla satın alınması, belediyenin 5 yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a4e21014ce0b",
+   "ozet": "Cumhuriyet Mahallesi'nde 228 ada 41 parseldeki 1.966,00 m2'lik, Hazine'ye ait boş eski Adliye Binası'nın belediye hizmet binası olarak kullanılmak üzere belediyeye verilmesi işlemleri için Belediye Başkanı'na yetki verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:70835fbed8fb",
+   "ozet": "Cumhuriyet Mahallesi Atatürk Caddesi'nde Katal İnşaat'a ait 228 ada 4, 48 ve 49 parsel numaralı arsaların plan değişikliği kabul edildi; Koruma Kurulu'nun görüşüne uyularak buradaki yapılaşma bitişik düzende 3 kat olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:762a54b0d093",
+   "ozet": "Cumhuriyet Mahallesi Atatürk Caddesi'nde, eski Tekel binası yakınındaki 228 ada 4, 48 ve 49 parsel numaralı arsaların yeni planı kabul edildi; Koruma Kurulu'nun istediği gibi bitişik düzende 3 katlı bina yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:13dad7e0c0dd",
+   "ozet": "Cumhuriyet Mahallesi Atatürk Caddesi'ndeki 228 ada 4, 48 ve 49 parsel numaralı arsaların, koruma kurulu görüşüne göre yeniden hazırlanan plan değişikliği için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:41b63719c29b",
+   "ozet": "Cumhuriyet Mahallesi, Atatürk Caddesi'ndeki 228 ada 4, 48 ve 49 parsel numaralı arsalarda yapılaşma çizgilerini yeniden düzenleyen plan değişikliği için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:98b358069737",
+   "ozet": "Kaymakçı Belediyesi'nin Cumhuriyet Mahallesi, Eselli Köyü mevkisindeki 12.700 m2'lik 829 numaralı arsasına beton santrali kurmak için plan yapmasına onay verildi. Arsa, yapımı süren açık ve kapalı cezaevinin yanında.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:37c11b15366f",
+   "ozet": "Kaymakçı Belediyesi'nin Cumhuriyet Mahallesi'ndeki 12,700.00 m²'lik 829 numaralı arsasına beton santrali kurulması için plan yapılmasına izin konusunda henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:7dfedd465f60",
+   "ozet": "Cumhuriyet Mahallesi, Atatürk Caddesi'nde 228 ada 4, 48 ve 49 parsellerin yapı sınırının değişmesi kabul edildi; Cumhuriyet Caddesi'nde yol 14.82 m² genişleyecek. Koruma Kurulu'ndan uygun görüş alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:544e9c10f69b",
+   "ozet": "Cumhuriyet Mahallesi, Atatürk Caddesi'nde Katal İnşaat'a ait 228 ada 4, 48 ve 49 parsellerde yapılaşma sınırlarını yeniden düzenleyecek plan hazırlanmasına izin verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d85c73e7aafc",
+   "ozet": "Cumhuriyet Mahallesi Atatürk Caddesi'nde, Katal İnşaat'ın 228 ada 4, 48 ve 49 parsel numaralı arsalarda yapılaşma sınırlarının yeniden düzenlenmesi talebi için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f60f23c131f2",
+   "ozet": "Cumhuriyet Mahallesi Atatürk Caddesi'ndeki 228 ada 4, 48 ve 49 parsel numaralı arsalarda yapılaşma sınırlarının yeniden düzenlenmesi için Katal İnşaat'ın istediği plan değişikliğine henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e85c9d91d582",
+   "ozet": "Katal İnşaat'ın, Cumhuriyet Mahallesi Atatürk Caddesi'ndeki 228 ada 4, 48 ve 49 parsel numaralı arsalarda yapılaşma sınırlarını yeniden düzenlemek için istediği izne henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:946ae53cafae",
+   "ozet": "Kaymakçı Belediyesi'nin, cezaevi inşaatının yanındaki 12.700 m²'lik 829 parsel numaralı arsasına beton santrali kurmak için imar planı yapma isteği uygun bulundu; şart, planın kurallara göre hazırlanması ve onaylı zemin raporuyla sunulması.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:84b5a674cec0",
+   "ozet": "Cumhuriyet Mahallesi'nde arsa sahibi Muzaffer Cingöz'ün, 723 ada 18 parselin altyapı tesislerine ve otoparka ayrılan 1564 m2'lik kısmının bu kullanımdan çıkarılması talebi kabul edilmedi; planda değişiklik yapılmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:7585dab9a074",
+   "ozet": "Cumhuriyet Mahallesi Türbe Caddesi'ndeki itfaiye binasının arsasının (522 ada 6 parsel) fen işleri, araç, iş makinesi, kamyon otoparkı ve itfaiye yeri olarak planlanması için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e5d260fe7255",
+   "ozet": "Cumhuriyet Mahallesi Türbe Caddesi'nde itfaiye binasının bulunduğu 522 ada 16 parseldeki belediye arsasının 3690 m²'si fen işleri, araç, iş makinesi ve kamyon otoparkına, 1000 m²'si itfaiyeye ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:33ddaa35a244",
+   "ozet": "Cumhuriyet Mahallesi Kurtuluş Caddesi'nde 27 ada 65 parselde yapılacak binanın zemin katındaki 36.35, 49.90 ve 33 m2'lik işyerleri belediyenin olacak; bağımsız bölümlerin inşaat bitmeden tapuya yazılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

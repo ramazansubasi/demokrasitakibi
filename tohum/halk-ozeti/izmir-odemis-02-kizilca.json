@@ -1,0 +1,128 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:79e857928d38",
+   "ozet": "Büyükavulcuk, Çayır, Şirinköy, Gölcük ve Kayaköy'ün de aralarında olduğu mahallelerdeki belediye evleri ve binaları, imam evi ve Kuran kursu olarak 5 yıl ücretsiz İlçe Müftülüğü'nün kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bucak"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Büyükavulcuk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Demircili"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Gerçekli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Gölcük"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kayaköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kurucuova"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Köfündere"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kızılca"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kızılcaavlu"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ocaklı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Veliler"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yusufdere"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çayır"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çağlayan"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Şirinköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:322bcb9e98ca",
+   "ozet": "Kızılcaavlu'daki Kuran kursu ile Gölcük, Kayaköy, Kurucuova, Yusufdere, Gerçekli, Kızılca, Köfündere, Bucak, Çağlayan, Çayır ve tapuda \"Hamamköy\" geçen yerdeki cami lojmanları, süresiz değil 5 yıllığına İlçe Müftülüğü'nün kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bucak"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Gerçekli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Gölcük"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kayaköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kurucuova"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Köfündere"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kızılca"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kızılcaavlu"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yusufdere"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çayır"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çağlayan"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

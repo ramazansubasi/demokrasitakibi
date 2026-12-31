@@ -1,0 +1,36 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:5c696fdafa47",
+   "ozet": "Zeytindağ, Ferizler, Ayasköy, Yukarıkırıklar ve Kaplan (Kozak) mahallelerindeki belediyeye ait mezarlık arsaları, mezarlık olarak kullanılması şartıyla İzmir Büyükşehir Belediyesi'ne bedelsiz devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ferizler"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yukarıkırıklar"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Zeytindağ"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:d6120ce8ec50",
+   "ozet": "Yukarıkırıklar Mahallesi'nde belediyeye ait 101 ada 4 parseldeki tarlanın 25,00 m²'lik kısmı, yeni su kuyusu açılması için İzmir'in su idaresi İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Yukarıkırıklar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

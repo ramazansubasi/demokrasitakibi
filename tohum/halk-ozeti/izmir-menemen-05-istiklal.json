@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:8511487e05a1",
+   "ozet": "Menemen'in Fatih Mahallesi'ndeki 1 numaralı sokağın adı \"Lale\" oldu; sokağın numarası, 30 Ağustos, İstiklal ve 29 Ekim mahallelerinden geçen 1. Cadde ile karışıyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Fatih"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

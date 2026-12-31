@@ -1,0 +1,619 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:d1834d77f477",
+   "ozet": "Ödemiş Umurbey Mahallesi'nde Güney Çevre Yolu planına yapılan itirazlar üzerine, 762 ada 398 parsel numaralı arsanın bulunduğu alanda yapılaşma planının değiştirilmesi kabul edildi; yeni kullanımın ne olacağı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:0b47b6094766",
+   "ozet": "Umurbey Mahallesi'nde 762 ada 398 parseldeki arsanın bir kısmının yola ayrılmasına Emine Davran, Nezahat Soyuer, Hikmet Çetin ve Müşerref Gülenç'in yaptığı itiraz kabul edildi; plan, arsanın yapılaşma hakkı korunacak şekilde düzeltilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1347a75e3faa",
+   "ozet": "Umurbey Mahallesi'ndeki 611 ada 46 parselin sahibi Özbil Tarım'ın itirazı kabul edildi: 7.00 metre olan bina yüksekliği sınırını belediye, üretim teknolojisi için zorunlu olduğu belgelenirse arsa bazında 9.50 metreye kadar çıkarabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:43bc8244a1e3",
+   "ozet": "Umurbey Mahallesi'ndeki 611 ada 44 parsel için Özbil Tarım'ın bina yüksekliği itirazı kabul edildi: 7.00 metre olan sınır, teknolojik zorunluluk belgelenirse belediye izniyle arsa bazında en fazla 9.50 metre olabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:51d3ec04133e",
+   "ozet": "Umurbey Mahallesi'ndeki 611 ada 44 parselin sahibi Özbil Tarım şirketinin, arsasının Güney Çevre Yolu planında arsaların yeniden düzenleneceği alandan çıkarılması için yaptığı itiraz reddedildi; arsa bu alanda kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:98f78cc5c372",
+   "ozet": "Umurbey Mahallesi'nde 760 ada 412, 413 ve 414 parsel numaralı arsaların sahipleri Tahir Uncu, Osman Uncu ve Gökhan Eşmen'in Güney Çevre Yolu imar planına itirazı reddedildi; yolun düzleştirilmesiyle hak kaybettiklerini söylüyorlardı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b6b84588d7a7",
+   "ozet": "Umurbey Mahallesi'nde 611 ada 45 parseldeki arsanın sahibi Özbil Tarım şirketinin Güney Çevre Yolu imar planına itirazı reddedildi; arsa, parsellerin yeniden düzenleneceği alanın dışına çıkarılmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:d11ec46eedb3",
+   "ozet": "Umurbey Mahallesi'ndeki 611 ada 46 parselin sahibi Özbil Tarım ve Ziraat Aletleri şirketinin Güney Çevre Yolu planına itirazı reddedildi; arsa, parsellerin yeniden düzenleneceği alanın dışına çıkarılmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f1fdacc77901",
+   "ozet": "Umurbey Mahallesi'ndeki 611 ada 34 parselin sahibi Resmiye Yoldaş'ın Güney Çevre Yolu planına itirazı reddedildi; arsa, belediyenin arsaları yeniden düzenleyip bir kısmını yol, park gibi ortak alanlara ayırdığı uygulamanın kapsamında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:adfbd7a7fc16",
+   "ozet": "Emmioğlu ve Umurbey mahallelerinde, İstasyon Caddesi'nin kuzeyi ile Yunus Emre Caddesi'ni de kapsayan 59.860,00 m²'lik alan kentsel dönüşüm alanı olmaktan çıkarıldı; 2011'de alınan dönüşüm kararı iptal edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cfb4e58bc2bf",
+   "ozet": "Umurbey Mahallesi'ndeki 611 ada 10 parsel numaralı arsanın sahibinin yeni imar planına yaptığı itiraz kabul edilmedi. Ödemiş Belediye Meclisi itirazı uygun bulmuştu; arsa için mevcut plan aynen geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1592cfab8dd8",
+   "ozet": "Aliye İzgiol'un, Umurbey Mahallesi'ndeki 76 ada 9 parsel numaralı arsasının konuta açılması isteği reddedildi; arsa planda yol, otopark ve yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1ebe1e513cf9",
+   "ozet": "Umurbey Mahallesi'nde Ayser Yağ'ın, 276 ada 50 parseldeki arsasının ortasından geçen, henüz açılmamış yolun plandan kaldırılması ve yerinin değiştirilmesi isteği onaylanmadı; yol planda kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:317b4ddda53f",
+   "ozet": "Umurbey Mahallesi'nde Vesile Börekçi'nin 76 ada 7 parseldeki arsasının ortasından geçen, henüz açılmamış yolun plandan kaldırılıp yerin konuta açılması isteği reddedildi; yol planda kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:5379765370d4",
+   "ozet": "Umurbey Mahallesi'nde Gülten Bircan'ın 269 ada 369 parseldeki arsası için yeni imar planına yaptığı itiraz reddedildi; arsanın plandaki durumu değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6204dc41f78c",
+   "ozet": "Umurbey Mahallesi'nde Saim Yüksek ve Mehmet Yüksek'in 611 ada 10 parseldeki arsaları için yaptığı itiraz kabul edildi; yol, otopark ve yeşil alana denk gelen arsa, belediyenin arsaları birleştirip yeniden dağıtacağı alana alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a0ee7aa3dcef",
+   "ozet": "Umurbey Mahallesi'ndeki 612 ada 3 parselin sahipleri Mehmet Dalcıoğlu, Nimet Hürmüs Karamanlıoğlu ve Ahmet Çimen'in imar planına itirazı reddedildi; arsa, parsellerin yeniden düzenleneceği alanda kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a652cf00cbe4",
+   "ozet": "Umurbey Mahallesi'nde 613 ada 1 parseldeki akaryakıt istasyonunun imar planına işlenmesi için Mavioğlu Petrol adına İlhami Mavioğlu'nun yaptığı itiraz reddedildi; arsa planda ticaret alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c56a141b1aa4",
+   "ozet": "Hüseyin Metin İzgiol ve Türkan İzgiol'un Umurbey Mahallesi'ndeki 76 ada 84 parsel numaralı arsası için plan itirazı reddedildi; arsadaki yol, otopark ve yeşil alanın kaldırılıp konuta açılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:f9b3f60148a4",
+   "ozet": "Umurbey Mahallesi'nde 1215(515) ada 174 parseldeki arsanın sahibi Gürol Uyan'ın, zemin kattaki işyerine asma kat yasağının plandan kaldırılması isteği reddedildi; plan notlarında böyle bir yasak bulunmadığı belirtildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:15784651d3ec",
+   "ozet": "Hüseyin Metin İzgiol ve Türkan İzgiol'un, Umurbey Mahallesi'ndeki 76 ada 84 parsel numaralı arsaları için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:2eae1b537bad",
+   "ozet": "Umurbey Mahallesi'ndeki 611 ada 10 parsel numaralı arsanın sahipleri Saim Yüksek ve Mehmet Yüksek'in yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3b70a7d47529",
+   "ozet": "Umurbey Mahallesi'ndeki 613 ada 1 parsel için, Mavioğlu Petrol İnşaat ve Tarım Ürünleri şirketi adına İlhami Mavioğlu'nun yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:43c81e7892ee",
+   "ozet": "Gürol Uyan'ın, Umurbey Mahallesi'ndeki 1215(515) ada 174 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:7b0f821431ab",
+   "ozet": "Umurbey Mahallesi'ndeki 612 ada 3 parselin sahipleri Mehmet Dalcıoğlu, Nimet Hürmüs Karamanlıoğlu ve Ahmet Çimen'in yeni imar planına yaptığı itiraz için henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:9810164f6ba2",
+   "ozet": "Aliye İzgiol'un, Umurbey Mahallesi'ndeki 76 ada 9 parsel numaralı arsası için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b720b18c4957",
+   "ozet": "Umurbey Mahallesi'ndeki 76 ada 7 parsel numaralı arsanın sahibi Vesile Börekçi'nin yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:eb2950efa612",
+   "ozet": "Gülten Bircan'ın, Umurbey Mahallesi'nde sahibi olduğu 269 ada 369 parsel numaralı arsa için yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ec81abd7bfa8",
+   "ozet": "Umurbey Mahallesi'ndeki 276 ada 50 parsel numaralı arsanın sahibi Ayser Yağ'ın yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e455aba4cd0a",
+   "ozet": "Umurbey Mahallesi Mesci Sokak'ta belediyeye ait 515 ada 45 parseldeki tarihi bina gündüz çocuk bakımevi olacak. Restorasyon masrafını Serpil Yanbastı'nın karşılaması ve yere \"Serpil Yanbastı Gündüz Çocuk Bakımevi\" adının verilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4a08acc56b8a",
+   "ozet": "Emmioğlu Mahallesi'nde 606 ada 5, 6, 8, 15, 16, 96 ve 98 parsellerin bir kısmını belediye hizmet alanı ve park yapan plana Sadık Hazer'in itirazı için henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:96ffa6d6496d",
+   "ozet": "Ödemiş Umurbey Mahallesi'ndeki mevcut parkın içinde trafo alanı ayrılması kabul edildi; trafoyu elektrik şirketi GEDİZ A.Ş. yapacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0ebf3790b312",
+   "ozet": "Umurbey Mahallesi'nde toptancı hali ve 25 m'lik taşıt yolu için ayrılan 679 ada 1 parsel ile 680 ada 1 parseldeki arsaların belediyece parayla satın alınması 5 yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1de276fcdff0",
+   "ozet": "Emmioğlu Mahallesi'ndeki Saraçoğlu Toplu Konutları'nda (32 ada 86 parsel) satılan dairelerin tapusunun verilebilmesi için \"kentsel dönüşüm alanı\" notu kaldırılacak; 32 ada 89 parseldeki sosyal konutlarda her daireye ayrı tapu düzeni kurulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e09fe4e00287",
+   "ozet": "Umurbey Mahallesi'nde Kayalı Otoparkı'nın güneyindeki Soylu Sokak'ta bulunan parkın belediyeye ait kısmına, Çevre ve Şehircilik Bakanlığı'nın 240 * 350 cm'lik hava kalitesi ölçüm kabini kurmasına izin verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:15544b3a2a76",
+   "ozet": "Umurbey Mahallesi'nde Soylu Sokak'taki park alanına Hava Kalitesi İzleme İstasyonu kurulmasına izin verilip verilmeyeceğine henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:6cd929e69ff4",
+   "ozet": "Umurbey Mahallesi Arif Sokak'taki 400 kVA'lık direk tipi trafonun 630 kVA'lık bina tipi trafoya dönüşmesi için park alanında 1 trafo yeri ayrılması kabul edildi; plan, Büyükşehir Belediyesi onaylarsa kesinleşecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:5788c64fa8d5",
+   "ozet": "Umurbey Mahallesi Arif Sokak'taki direk tipi trafonun yerine, planda park olarak ayrılan alana 630 kVA'lık bina tipi trafo yapılması için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c3a343fcb102",
+   "ozet": "Umurbey Mahallesi'ndeki Ödemiş Yeni Toptancı Hali'ni İzmir Büyükşehir işletecek; bunun için alınan iptal kararı düzeltildi: Ödemiş Belediyesi'yle yapılan hem ilk anlaşma hem ek anlaşma iptal edilmiş sayılacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fefa836b676a",
+   "ozet": "Ödemiş Umurbey Mahallesi'nde 5 ada 109 parseldeki yeni toptancı hali için Ödemiş Belediyesi'yle yapılan destek anlaşması iptal edildi; arsa Büyükşehir'e geçtiği için hali Ödemiş Belediyesi değil Büyükşehir işletecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:1b03c71d6a67",
+   "ozet": "Umurbey Mahallesi'ndeki 35 Sokak'ın genişletilmesi için 611 ada 12 parseldeki arsanın yolda kalan kısmının belediyece parayla satın alınması 2014 yılı programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:68804653fc67",
+   "ozet": "Umurbey Mahallesi'nde 35 Sokak'ı genişletmek için 611 ada 12 parseldeki arsanın yolda kalan kısmının 2014'te belediyece parayla satın alınması teklifi için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:866ddbd29dcf",
+   "ozet": "Umurbey Mahallesi'nde Helvacı Çıkmazı'nı Helvacı ve Kayalı sokaklara bağlamak için 276 adadaki 42, 50, 115, 116 ve 386 parsel numaralı taşınmazların belediyece parayla satın alınması 2014 programına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:0c37f0af9a25",
+   "ozet": "Umurbey Mahallesi'nde Helvacı Çıkmazı'nı Helvacı ve Kayalı sokaklarına bağlamak için 276 adadaki 42, 50, 115, 116 ve 386 parsellerin 2014'te satın alınması teklifine henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:dc931cd6e0fd",
+   "ozet": "Mutahhar Yiyen'in Umurbey Mahallesi'nde mandıra bulunan 614 ada 4 parseldeki arsası için imar planı hazırlatma isteği kabul edildi; plana kurum görüşlerini, onaylı çevre etki raporunu ve onaylı zemin raporunu eklemesi şart.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3fe7a20fc6a5",
+   "ozet": "Mutahhar Yiyen'in Umurbey Mahallesi'nde imar planı dışındaki 614 ada 4 parsel numaralı arsaya mandıra yapmak için istediği plan hazırlama izni hakkında henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ff919a769fbe",
+   "ozet": "Umurbey Mahallesi'nde 630 ada 5, 6, 37 ve 38 numaralı arsaları belediyenin parayla satın alması iptal edildi. 6 ve 38 için davalardan vazgeçilecek; 5 ve 53 numaralı arsalar, aldıkları parayı geri öderlerse eski sahiplerine verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c608fe28cb74",
+   "ozet": "Umurbey Mahallesi'nde Karşıyaka Caddesi, demiryolu ve Sanayi Sitesi girişinin buluştuğu yerde kavşağın yeniden düzenlenmesi kabul edildi; eski planda sanayi girişinde önerilen köprü plandan çıkarıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:efc1d21b8958",
+   "ozet": "Umurbey Mahallesi'nde Karşıyaka Caddesi, demiryolu ve Sanayi Sitesi girişinin olduğu yere kavşak düzenlemesi yapılmasını sağlayacak plan değişikliği için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:ab09ab4b93ab",
+   "ozet": "Umurbey Mahallesi Fakülte Caddesi'nde Küçük Sanayi Sitesi Kooperatifi'ne ait, planda park ve yol görünen 1500, 1650 ve 1950 m2'lik arsaların (678, 679 ve 680 ada 1 parsel) belediyece parayla satın alınması 2012 programına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:2e3048cd22a8",
+   "ozet": "Umurbey Mahallesi Fakülte Caddesi'nde Küçük Sanayi Sitesi Kooperatifi'ne ait, planda yol ve yeşil alan olan 678, 679 ve 680 ada 1 parsel numaralı arsaların 2012'de satın alınması için henüz karar verilmedi; konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:3a82a4e01b16",
+   "ozet": "Umurbey Mahallesi'nde 35. Sokak, Umut Caddesi, 39. Sokak, Karşıyaka Caddesi ve Çevre Yolu arasındaki orta ölçekli sanayi alanında bina yüksekliklerinin değişmesine henüz karar verilmedi; konu İmar Komisyonu'na gönderildi. Kat sayısı aynı kalacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e0eb1b6c9861",
+   "ozet": "Umurbey Mahallesi'nde 35. Sokak, Umut Caddesi, 39. Sokak, Karşıyaka Caddesi ve Çevre Yolu arasındaki orta ölçekli sanayi alanında 6,50 m'lik bina yüksekliği sınırı kaldırıldı; kat sayısı ve inşaat hakkı aynı kaldı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:9bb3eeb550d5",
+   "ozet": "Umurbey Mahallesi'nde Fakülte Caddesi köşesine yapılacak Yeni Toptancı Hali, ihale itirazları sürdüğü için 2012'de bitmeyecek; maliyetin % 80'i olan 1.500.000,00 TL'nin 2013 bütçesinden ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:eb986f73d842",
+   "ozet": "Umurbey Mahallesi Sanayi Sitesi'ndeki 611 ada 16 parsel dahil tüm orta ölçekli sanayi alanlarında 6,50 metrelik bina yüksekliği sınırının kaldırılması için plan değişikliği hazırlanması kabul edildi; kat sayısı ve yapılaşma hakkı aynı kalacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c1dafdc91a6a",
+   "ozet": "Emmioğlu ve Umurbey'deki Saraçoğlu Toplu Konutları'nda, 2 bloktaki 40 daire ile yapılacak diğer konutların maliyet bedelini 6 kişilik bir kurul belirleyecek. Kurula meclis üyelerinden Kadir Coşar, Recep Ar ve Şevket Hasırcı seçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:dbca3f2e470b",
+   "ozet": "Umurbey Mahallesi'nde Fakülte Caddesi köşesindeki 5 ada 109 parsele yapılacak yeni toptancı hali için İller Bankası'ndan uzun vadeli 1.000.000,00 TL kredi alınacak; başvuru ve sözleşme yetkisi Belediye Başkanı Bekir Keskin'e verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:a0797a8eaf5c",
+   "ozet": "Emmioğlu Mahallesi'nde İstasyon, Millet ve Fabrika caddeleri ile Mercan Sokak arasındaki 18.919 m²'lik alana belediye Saracoğlu Toplu Konutları'nı yapacak. Başkan kredi başvurusu yapabilecek; konutların satış şartları henüz belirlenmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b08c1c0be21f",
+   "ozet": "Umurbey'de Mesci Sokak'taki tarihi yapının mimar ve mühendis odalarına lokal, İnönü'de Tütüncüler Sokak'takinin Fatih İş Eğitim Merkezi olması için belediyece satın alınıp onarılması 2012 programına ve 5 yıllık imar programına alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b6b0c777b05d",
+   "ozet": "Umurbey Mahallesi'ndeki 515 ada 45 parsel ile İnönü Mahallesi'ndeki 64 ada 22 parselde bulunan koruma altındaki tarihi yapıların belediyece 2012'de satın alınması için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:8bf386eab367",
+   "ozet": "Emmioğlu Mahallesi'nde İstasyon, Millet ve Fabrika caddeleri ile Mercan Sokak arasındaki 18.919 m²'lik alana belediye \"Saracoğlu Toplu Konutları\" adıyla sosyal konut yapacak. Satış şartları henüz belli değil; komisyonlar 20 gün çalışacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:9414820ab45a",
+   "ozet": "Emmioğlu ve Umurbey mahallelerindeki 59860.00 m2'lik kentsel dönüşüm alanının ve Sebze Hali'nin Çevre Yolu'nun kuzeyine taşınmasının yer aldığı plan değişikliği için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

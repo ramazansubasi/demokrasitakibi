@@ -1,0 +1,542 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-cigli:40378223d0f2",
+   "ozet": "Belediyenin 2025 hedef ve harcama programı kabul edildi (oy çokluğuyla): hedeflere 270.873.000,00 TL ayrıldı; bunun 42.407.000,00 TL'si temizlik ve çöp toplamaya, 30.550.000,00 TL'si yeşil alanlara, 19.002.000,00 TL'si sosyal yardıma gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cigli:83a05f1649f8",
+   "ozet": "Yeni Mahalle ve Ataşehir Mahallesi'nde yaklaşık 330 hektarlık Ova Kesimi'nin yenilenen yapılaşma planı onaylanmadı; dosyadaki eksikler giderilince yeniden değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:c1c528ab13d1",
+   "ozet": "2025-2029 yıllarında yapılacak işlerin beş yıllık planı kabul edildi (oy çokluğuyla). Planda yeni spor tesisleri, sağlıklı yaş alma merkezi, güvenli oyun alanları, afet hazırlığı, sosyal yardım ve daha çok yeşil alan hedefleri var.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cigli:e1de7cbb5a63",
+   "ozet": "Yeni Mahalle'de 22256 ada 8 parselin kuzeyindeki otoparkta bulunan elektrik trafosu alanı imar planına yeniden işlenecek; daha önce onaylanan bu alan, yenilenen plana yanlışlıkla işlenmemişti.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:258ed6475f0f",
+   "ozet": "Çiğli'de Ataşehir, Yeni Mahalle ve Küçük Çiğli'nin bir kısmında arazilerin nasıl kullanılacağını belirleyen plan değişikliğine Şehir Plancıları Odası İzmir Şubesi'nin yaptığı itiraz kabul edilmedi; plan değişikliği olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:8ca10babdf5f",
+   "ozet": "Küçük Çiğli'de 21777 ada 1, 2 ve 3 parseller ilkokul yerine özel sağlık tesisine, 5811, 5812 ve 5849 parseller açık spor alanı yerine ilkokula, 16 ve 17 parseller konuta ayrıldı. 22019 ada 1 parsel özel sosyal tesis alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:87f9f041d5fb",
+   "ozet": "Çiğli'de Ataşehir, Yeni Mahalle ve Küçük Çiğli'nin bir kısmını kapsayan planda 4 numaralı alanın sosyal tesis ve eğitim alanı olması kabul edildi; 1, 2 ve 3 numaralı alanlardaki değişiklikler onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:96e8d8b6af26",
+   "ozet": "Çiğli'de Ataşehir, Yeni Mahalle ve Küçük Çiğli'nin bir kısmındaki yapılaşma planında 1, 2 ve 4 numaralı alanlara istenen değişiklikler onaylanmadı. 3 numaralı alanda en çok 8 kat, 5 numaralı alanda kreş kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:5cbb54a0f93c",
+   "ozet": "Ataşehir'de 8280 Sokak'taki dere üstü köprü plana eklenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:973782aaaabd",
+   "ozet": "Küçük Çiğli'de 21777 ada 1, 2 ve 3 parseller ilkokul yerine özel sağlık tesisi alanı oldu, 16 ve 17 parsellere konut alanı ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:ecbc7236257d",
+   "ozet": "Belediyenin 2024 hizmet hedefleri ve harcama planı kabul edildi (oy çokluğuyla). Hedeflere 357.053.000,00 TL ayrıldı; bunun 168.900.000,00 TL'si altyapı yapımına, 34.270.000,00 TL'si çevre temizliğine, 26.370.000,00 TL'si yeşil alanlara gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-bb:1b7e8263cf58",
+   "ozet": "Çiğli'de Ataşehir, Yeni Mahalle ve Küçük Çiğli'nin bir kısmını kapsayan yeni imar planındaki yapılaşma koşullarına yapılan 3 itiraz kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:391d4c960259",
+   "ozet": "Çiğli'de Ataşehir, Yeni Mahalle ve Küçük Çiğli mahallelerinin bir kısmını kapsayan yenilenmiş imar planına Şehir Plancıları Odası İzmir Şubesi'nin yaptığı itiraz kabul edilmedi; plan değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4cda6e99b636",
+   "ozet": "Çiğli'de Ataşehir, Yeni Mahalle ve Küçük Çiğli'nin bir kısmını kapsayan yaklaşık 330 hektarlık yapılaşma planında, itirazlar üzerine önerilen değişikliklerin bir kısmı kabul edildi, bir kısmı onaylanmadı. Hangi arsaların etkilendiği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d009ba8a5051",
+   "ozet": "Çiğli'de Ataşehir, Yeni Mahalle ve Küçük Çiğli'nin bir kısmını kapsayan yenilenmiş imar planına, Münire Kahya adına vekili Abdullah Öndeş'in yaptığı itiraz kabul edilmedi; arsaların kullanımı ve yapılaşma koşulları yeniden değerlendirilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3f360aeab958",
+   "ozet": "Çiğli Yeni Mahalle'de, planda 10 metrelik taşıt yoluna denk gelen 22254 ada 33 numaralı arsa, Çiğli Belediyesi'nin 2020-2025 imar programına eklendi; böylece belediye arsayı parayla satın alma işlemlerini yapabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:879c0fd049d0",
+   "ozet": "Çiğli Yeni Mahalle'de planda otopark olarak ayrılan 22230 ada 25, 26, 27 ve 28 parsel numaralı arsaların Çiğli Belediyesi'nce parayla satın alınabilmesi için 2020-2025 imar programına eklenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7f4f5cf98f50",
+   "ozet": "Çiğli'de Ataşehir, Yeni Mahalle ve Küçük Çiğli mahallelerinin bir kısmını kapsayan yaklaşık 330 hektarlık alanın yenilenen yapılaşma planı, yeniden düzenlenmesi ve hatalarının düzeltilmesi şartıyla kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:80dc0a1cf309",
+   "ozet": "Çiğli Tramvay Hattı'nın Ataşehir, Yeni Mahalle, Küçük Çiğli ve Balatçık mahallelerinden geçen kısımlarının güzergâhı, yenilenen projeye göre değiştirildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Balatçık"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8d8e82543816",
+   "ozet": "Çiğli'de Ataşehir, Yeni Mahalle ve Küçük Çiğli'nin bir kısmında arazinin nasıl kullanılacağını gösteren ana plan yenilendi. Plan, bazı kesimlerde yürürlükteki kullanım ve yapılaşma koşulları dikkate alınıp hatalar düzeltilmek şartıyla kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a62cda9f57f1",
+   "ozet": "Çiğli Yeni Mahalle'de Anadolu Caddesi üzerindeki parka, Çiğli Kent Konseyi Başkanı İbrahim İncesu'nun başvurusuyla \"8 Mart Dünya Kadın Parkı\" adı verildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:59e7f20ff948",
+   "ozet": "Yeni Mahalle'de planda otopark alanında kalan 22230 ada 25, 26, 27 ve 28 numaralı arsalar, belediyenin parayla satın alması için 2020-2025 yıllarını kapsayan 5 yıllık programa eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:91fd6a426c6d",
+   "ozet": "Yeni Mahalle'de planda tamamı yol ve kaldırım olarak görünen 22254 ada 33 parsel numaralı arsa, belediyenin parayla satın alması için 2020-2025 yıllarını kapsayan 5 yıllık programa eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f1e8f2cf07e4",
+   "ozet": "Çiğli'de Yeni Mahalle'deki otopark alanının 40 m²'lik (8.00 m x 5.00 m) bölümü elektrik trafosu yeri olarak ayrıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:0ef4f808091a",
+   "ozet": "2023 hizmet programı kabul edildi (oy çokluğuyla): hedeflere toplam 204.337.800,00 TL ayrıldı. Bunun 115.000.000,00 TL'si altyapı yapımına, 11.903.000,00 TL'si yeşil alanlara, 3.480.000,00 TL'si engellilere yönelik hizmetlere gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cigli:fb7889192e3c",
+   "ozet": "Mehmet Latif Yeşil'in başvurusu kabul edildi: Yeni Mahalle'de Ataşehir Park Yaşam Sitesi'nin 8200/4 Sokak ve Eski Havaalanı Caddesi'ndeki iş yerleri, emniyetin olumsuz görüşüne rağmen içkili yer bölgesine alındı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b1152cf4ad2d",
+   "ozet": "Çiğli'de Balatçık, Yeni Mahalle ve Küçük Çiğli mahallelerinin ortak yolu olan 8780/1 numaralı sokak bulvara çevrildi; adı \"Murat Karayalçın Bulvarı\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Balatçık"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:77965c5bd6f3",
+   "ozet": "Yeni Mahalle'deki otopark alanının içinde, 8.00x5.00 metre boyutlarında yaklaşık 40 m²'lik yer elektrik trafosu için ayrıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:9b82e50ea549",
+   "ozet": "Yeni Mahalle ve Ataşehir Mahallesi'nde yaklaşık 330 hektarlık Ova Kesimi'nin yenilenen imar planı kabul edildi; nerede ne yapılabileceğini bu plan belirleyecek. Yapılan değişikliklerin ayrıntısı karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:12ba28a8dfad",
+   "ozet": "2020-2024 Stratejik Planı'nın 2022 için güncellenen hali kabul edildi. 2022-2024 hedefleri arasında yeşil alanların artırılması, iklim eylem planı, Yerel Eşitlik Planı, afete hazırlık ve her mahallede aynı standartta temizlik var.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cigli:baf7c6a64211",
+   "ozet": "2022 yılı hizmet programı kabul edildi (oy çokluğuyla). Programda hizmet hedeflerine toplam 87.624.850,00 TL ayrıldı; bunun 30.500.000,00 TL'si altyapıya, 9.650.000,00 TL'si çevre temizliğine, 8.223.000,00 TL'si yeşil alanlara gidecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-bb:8c5a2c5601ac",
+   "ozet": "Çiğli Yeni Mahalle'de 22249 adadaki 32-37 ve 41-46 numaralı arsalarda, 3 ve 4 katlı bitişik konut yerine en fazla 8 katlı konut yapılabilecek. Bunun için yol ve park alanlarının bedelsiz bırakılması şart.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:797934348009",
+   "ozet": "2021 hizmet hedefleri ve harcama planı kabul edildi (oy çokluğuyla). Hedeflere toplam 40.462.500,00 TL ayrıldı; bunun 8.720.000,00 TL'si çevre temizliği, 6.942.500,00 TL'si yeşil alanlar için.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cigli:eb45fc9f4282",
+   "ozet": "Yeni Mahalle'de 22249 adadaki 32-37 ve 41-46 numaralı arsalarda 3 ve 4 katlı bitişik yapı düzeni yerine, en çok 8 katlı ayrı binalar yapılabilecek. Şart: yol ve park alanları belediyeye bedelsiz bırakılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6144628582bb",
+   "ozet": "Çiğli Yeni Mahalle'de 22249 adadaki 32-37 ve 41-46 numaralı arsaların bulunduğu, 3 ve 4 katlı bitişik konut, yol ve park alanının en fazla 8 katlı konut alanına çevrilmesi onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:fe640f3bc244",
+   "ozet": "Yeni Mahalle, Ataşehir ve Balatçık'ta 1671 ve 8022/1 sokakları ile Eski Havaalanı, Anadolu ve Semra Aksu caddelerindeki belirli adresler içkili yer bölgesinden çıkarıldı; buralardaki mevcut işletmecilerin kazanılmış hakları korunuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Balatçık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:aa341fe27aee",
+   "ozet": "Ataşehir'de 8022/1 Sokak ve Semra Aksu Caddesi, Yeni Mahalle'de 1671 Sokak, iki mahallede Eski Havaalanı Caddesi, Balatçık'ta Anadolu Caddesi'ndeki belirli içkili mekanların ruhsatları donduruldu; artık ruhsat değişikliği yapılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Balatçık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:7f309882c37c",
+   "ozet": "Yeni Mahalle'de 22249 ada 32-37 ve 41-46 numaralı arsalarda 3 ve 4 kat olan bina yüksekliği sınırı en çok 8 kata çıktı; binalar ayrık yapılacak. Şart, yol ve park alanlarının bedelsiz bırakılması.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:a17c1dd1f1f8",
+   "ozet": "Belediyenin 2020-2024 yıllarındaki işlerine yön verecek beş yıllık planı kabul edildi. Planda yeşil alanların artırılması, yeni spor tesisleri, mahalle bazlı temizlik, engellilere ve yoksul hanelere destek hedefleri var.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-cigli:e41b9be3e915",
+   "ozet": "Ataşehir Mahallesi'ndeki kapalı spor salonunun 48,00 m²'si ile Yeni Mahalle'deki futbol sahasının 12,00 m²'si, 10 yıllığına belediyenin ortağı olduğu Çiğli Gıda İnşaat Turizm şirketinin kullanımına verildi; bedeli mahkeme belirleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:80c857988c32",
+   "ozet": "Şirintepe'de 8128, Güzeltepe'de 8171 ve 8168, Esentepe'de 8809/26, Yeni Mahalle'de Öğretmen Emel Subaşı Ay Sokak ticaret yapılan yol sayıldı; bu sokaklara cepheli konut arsalarında ticari faaliyet yürütülebilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ac0be21c4535",
+   "ozet": "Çiğli Yeni Mahalle'deki bir parkın içinde, doğalgaz basıncını düzenleyen bölge regülatörü için 4.00 m x 4.00 m büyüklüğünde yer ayrılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:05183332dd16",
+   "ozet": "Üç isimsiz parka ad verildi: Yeni Mahalle 8003/1 Sokak'taki park \"Atiye-İ. Rahmi Yağcı\", 9504 Sokak'taki park \"Erdal İnönü\", Tuzla Caddesi'ndeki park \"Nazım Hikmet Ran\" adını aldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:2ede2c07c493",
+   "ozet": "Yeni Mahalle'deki yeşil alanın yaklaşık 16 m²'lik bölümü (4.00 x 4.00 m) doğalgaz bölge regülatörüne, yani gazın basıncını düzenleyen tesise ayrıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:39c6c2ada8ce",
+   "ozet": "Ataşehir Mahallesi 8229/1 Sokak'taki parka \"Profesör Doktor Türkan Saylan\", Yeni Mahalle 8765 Sokak'taki parka \"Şehit Onbaşı Sefanur Parhan\" adı verildi; önergede yanlışlıkla \"Şehit Er Sefa Parhan\" yazılan isim düzeltildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b13240cc9d77",
+   "ozet": "Yeni Mahalle'de otopark alanındaki 22248 ada 29-30 parseller ile yola denk gelen 22245 ada 15 ve 22249 ada 14 parsellerin belediyece parayla satın alınması, Çiğli Belediyesi'nin 5 yıllık imar programına eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:66b088fe5d5e",
+   "ozet": "Yeni Mahalle'de otopark alanındaki 22248 ada 29 ve 30 parseller ile yol alanındaki 22245 ada 15 ve 22249 ada 14 parseller, belediyenin parayla satın alabilmesi için 5 yıllık imar programına eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:8f53c1f762b4",
+   "ozet": "Yeni Mahalle, Evka-2, Evka-5, Uğur Mumcu, Şirintepe, Balatçık, Egekent, Atatürk, Maltepe, Küçük Çiğli ve Ataşehir'de, Cemil Meriç Bulvarı ile listedeki sokaklara (8764, 6760, 8145 gibi) bakan konut arsalarında ticari faaliyetin önü açıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f2e61269f40b",
+   "ozet": "Çiğli'de Yeni Mahalle'deki Yenimahalle Üst Geçidi'nin, bölgede nereye ne yapılabileceğini gösteren ayrıntılı şehir planına eklenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:e7c1481d4e3a",
+   "ozet": "Yeni Mahalle'de yapılması planlanan yaya geçidi projesinin imar planına işlenmesi kabul edildi. Projeyi İzmir Büyükşehir Belediyesi hazırladı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f7e258e7b7c4",
+   "ozet": "Çiğli Ataşehir'deki 8019/11 Sokağı'na \"Nazım Hikmet Ran\", yine Ataşehir'deki 8229/1 ile Yeni Mahalle ve Küçük Çiğli'deki 8780/1 sokaklarına \"Gazi Mustafa Kemal\" adının verilmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f9fc2c9f10b0",
+   "ozet": "Çiğli Yeni Mahalle'de 31661 ada 1 parsel ile çevresindeki 31662 ada 1 parsel ve 21576 ada 1 ve 2 parseller, Türk Standartları Enstitüsü için resmi tesis ve otopark alanı oldu; burada en çok 8 katlı bina yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:ad3f3dfbf3b5",
+   "ozet": "Yeni Mahalle'de Hazine'ye ait 31661 ada 1 parsel numaralı arsanın yönetim merkezi (resmi tesis) alanına çevrilmesi kabul edildi; burada resmi kurum binası yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:31936b926a35",
+   "ozet": "Yeni Mahalle'de konut dışı kentsel çalışma alanı (iş yeri ağırlıklı, konut yapılamayan alan) olan 21629 ada 1 parsel numaralı arsada yapılabileceklerin değiştirilmesi, dosyası eksik olduğu ve ne istendiği anlaşılmadığı için onaylanmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:14ac8ae70123",
+   "ozet": "Yeni Mahalle'de 22254 ada 43, 44 ve 45 parsel numaralı arsalara denk gelen 7 metrelik planlı yolun, kuzeydoğu yönünde yola bırakılmış alana kaydırılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:69853dcc4897",
+   "ozet": "Yeni Mahalle'de bir yapı adasının imar planına, yanlışlıkla işlenmeyen \"B-3\" yapı koşulu (bitişik düzende 3 kat) yeniden eklendi. Adanın numarası metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:86abd5f529aa",
+   "ozet": "Çiğli Yeni Mahalle'de sağlık tesisine ayrılan 1 parsel numaralı arsa (ada numarası karar başlığında 31662, raporda 31661) resmi kurum alanına çevrildi; burada sağlık tesisi yerine resmi kurum binası yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ca3d431f5a9b",
+   "ozet": "Çiğli Yeni Mahalle'de, planda yol ve yeşil alan olarak görünen 22240 ada 1 ve 2 parsel numaralı arsaların Çiğli Belediyesi'nin 5 yıllık imar uygulama programına eklenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3815d53c798f",
+   "ozet": "Van depreminde hayatını kaybeden iki öğretmenin adı sokaklara verildi: Çiğli Yeni Mahalle'deki 8034 Sokak \"Öğretmen Emel Subaşıay\", Karşıyaka Cumhuriyet Mahallesi'ndeki 6700 Sokak \"Öğretmen Tuğba Özbek\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5fecf808486b",
+   "ozet": "Çiğli Yeni Mahalle'deki 22207 ada 9 parsel numaralı arsada 5.60x6.20 metrelik trafo yeri ayrıldı; arsanın kalanı yeşil alan olacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:db8770342fdf",
+   "ozet": "Çiğli Yeni Mahalle'nin elektrik ihtiyacı için yeşil alanın içinde 5,60 x 6,20 metrelik trafo yeri ayrılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

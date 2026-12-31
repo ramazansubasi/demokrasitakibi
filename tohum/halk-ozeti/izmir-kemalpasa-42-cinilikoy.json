@@ -1,0 +1,544 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kemalpasa:3dec63218322",
+   "ozet": "Çiniliköy Mahallesi Torbalı Caddesi'ndeki 4964,59 m²'lik belediye arsasının (2061 ada 1 parsel) satılması ya da arsa payı karşılığında üzerine inşaat yaptırılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:78b52cb3487f",
+   "ozet": "Çiniliköy Mahallesi Torbalı Caddesi'ndeki 4964,59 m²'lik belediye arsasının (2061 ada 1 parsel) gelir amacıyla satılması için henüz karar verilmedi; konu İmar, Çevre, Hukuk ve Plan Bütçe komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:f19defdfd178",
+   "ozet": "Çiniliköy Mahallesi'ndeki yerleşik konut alanlarında ve birden fazla arsaya ayrılan gelişme konut alanlarında \"bir arsaya en fazla iki bağımsız birim (daire gibi) yapılabilir\" sınırının kaldırılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:4270ddcaac01",
+   "ozet": "Çiniliköy Mahallesi'ndeki konut alanlarında bir arsaya en fazla iki bağımsız birim (ev, daire gibi) yapılabilmesi sınırının kaldırılması için henüz karar verilmedi; öneri İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c9004dc8140d",
+   "ozet": "Kemalpaşa Çiniliköy Mahallesi'ndeki 764 ada 1 parsel numaralı arsanın ticaret alanına çevrilmesi onaylanmadı; arsaya araç yolu bağlantısı yok, mevcut kullanım kararı sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:672075ddd90a",
+   "ozet": "Kemalpaşa'nın Çiniliköy Mahallesi'nde KM-18 numaralı yeni otopark bölgesinin sınırları ve yapı ruhsatı işlemlerinde uygulanacak otopark bedelleri kabul edildi; bedeller karar ekinde, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3854ac7c9e5c",
+   "ozet": "Çiniliköy Mahallesi'ndeki 583 ada 15 numaralı arsa için İzmir Orman İşletme Müdürlüğü'nün plana yaptığı itiraz kabul edildi ve arsanın imar planı değişti; yeni kullanımın ne olduğu karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:975e7351a6e6",
+   "ozet": "Çiniliköy Mahallesi'nde Yücel Peker, Hülya Peker ve Arif Peker'in 227 ada 90 parsel numaralı arsa için yaptığı itiraz kabul edildi; arsanın imar planı değişti. Yeni kullanımın ne olduğu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a6b0ae3bcb8e",
+   "ozet": "Kemalpaşa Çiniliköy Mahallesi'nde imar planı kuralı değişti: arsa düzenlemesi etap etap yapılabilecek, ancak yol ve park gibi ortak alanlar için arsalardan kesilen pay, planda hesaplanan genel oranın altına düşmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ba5a49f8522b",
+   "ozet": "Çiniliköy Mahallesi'nde Ali Burak Şen'in 583 ada 19 numaralı arsa için imar planına yaptığı itiraz kabul edildi; arsanın plandaki durumu değişti. Yeni kullanımın ne olduğu karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c0028a9f691a",
+   "ozet": "Çiniliköy Mahallesi'nde Atiye Sarıkaya ve Yücel Hakaramaz'ın 172 ada 45 ve 47 numaralı arsalar için yaptığı itiraz üzerine hazırlanan yapılaşma planı değişikliği kabul edildi; plandaki otopark alanına \"Bölgesel Otopark Alanı\" ifadesi eklenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:da51dc3b6de9",
+   "ozet": "Çiniliköy Mahallesi'nde planda park ve otopark görünen 583 ada 15 ve 16 parsellerin orman nedeniyle imar planından çıkarılması kabul edildi; eksilen yeşil alan aynı düzenleme bölgesinde ayrılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:68787a7d209a",
+   "ozet": "Orman idaresi, Çiniliköy Mahallesi'nde 583 ada 15 ve 16 numaralı arsaların orman sayıldığı için imar planından çıkarılmasını istedi. Belediye meclisi henüz karar vermedi, itirazı İmar ve Hukuk komisyonlarına gönderdi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:c35b63ede3fc",
+   "ozet": "Çiniliköy Mahallesi'nde orman idaresinin 583 ada 15 ve 16 parsel numaralı arsaların imar planı dışına çıkarılması için yaptığı itirazın meclis gündemine alınması kabul edildi; itiraz hakkında henüz karar verilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:148c379bf01a",
+   "ozet": "Çiniliköy Mahallesi'nin yeni imar planı değişikliklerle kabul edildi: Konut alanlarında bir arsaya en fazla iki konut ya da iş yeri birimi yapılabilecek; 15 m ve üzeri yollara bakan konutların zemin katında günlük ihtiyaç dükkânları açılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:778c5f53ef99",
+   "ozet": "Çiniliköy Mahallesi'nde nerede ne yapılabileceğini gösteren ayrıntılı yapılaşma planının yenilenmesi ve genişletilmesi kabul edildi; hangi arsada neyin değiştiği karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:a4729ed6171a",
+   "ozet": "Çiniliköy Mahallesi'nde nereye ne yapılabileceğini belirleyen ayrıntılı imar planının genişletilmesi ve yenilenmesi önerisi için henüz karar verilmedi; öneri İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:344aa7a3e52f",
+   "ozet": "Çiniliköy Mahallesi'ndeki 582 ada 6 parselin sahibi Nazarköy Turizm adına Hayri Arıcan'ın yeni imar planına itirazı kabul edilmedi; arsanın itiraz edilen bölümü planda yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cb08dfabd118",
+   "ozet": "Kemalpaşa Çiniliköy Mahallesi'nde Zuhal Hocaoğlu'nun, 583 ada 14 parseldeki arazisinin yeni imar planının dışında bırakılmasına yaptığı itiraz kabul edilmedi; tapuda zeytinli tarla olan arazi plan dışında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d4db7735ea78",
+   "ozet": "Çiniliköy Mahallesi'nde Atiye Sarıkaya'nın, sahibi olduğu 172 ada 47 parseldeki arsanın park ve yeşil alandan konut alanına çevrilmesi için yaptığı itiraz kabul edilmedi; arsa planda park ve yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:212d502906e6",
+   "ozet": "Çiniliköy Mahallesi'ndeki kongre merkezinin adı \"Kemalpaşa Alpaslan Türkeş Kongre Merkezi\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:955a29b4ac0e",
+   "ozet": "Sedanur Özer, Çiniliköy Mahallesi'ndeki kongre merkezine \"Alpaslan Türkeş Kongre Merkezi\" adının verilmesini önerdi; henüz karar verilmedi, öneri incelenmek üzere Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:b93b8b8b7822",
+   "ozet": "Çiniliköy'deki Kongre Merkezi'ne Alpaslan Türkeş ya da Şehit Fethi Sekin, Millet Bahçesi'ne Binali Yıldırım, Gölpark'a Kemalpaşa adı verilmesi gündeme alındı, adlar henüz kesinleşmedi. Gölpark'a Alpaslan Türkeş adı verilmesi reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4585ad1a1477",
+   "ozet": "Kemalpaşa'nın Çiniliköy Mahallesi'nde nereye ne yapılabileceğini belirleyen planın yenilenmesi bu aşamada onaylanmadı; plan, DSİ ve İZSU'nun güncel görüşleri alındıktan sonra yeniden değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:4f02c0a2b2db",
+   "ozet": "Başkan Rıdvan Karakayalı'ya, eski belediye binası, Çiniliköy'deki Kongre Merkezi ve iskele ile eski Ulucak Belediyesi binasının eğitim, kültür ve sosyal işler için İzmir Demokrasi Üniversitesi'nin kullanımına verilmesi yetkisi verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:9dd9a05acf88",
+   "ozet": "Orman yangınları nedeniyle PKK'yı ve destekçilerini kınama önerisi ile eski belediye binası, Çiniliköy'deki kongre merkezi ve Ulucak'taki eski hizmet binasının da olduğu yerlerin İzmir Demokrasi Üniversitesi'ne verilmesi önergesi gündeme alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:228394e8a0e1",
+   "ozet": "Eski belediye binası, Çiniliköy Mahallesi'ndeki kongre merkezi ve eski Ulucak Belediyesi binasının İzmir Demokrasi Üniversitesi'ne verilmesi ve Başkan Rıdvan Karakayalı'ya yetki için henüz karar verilmedi; konu komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:78bfd071d2fc",
+   "ozet": "Üç öneri görüşülmek üzere gündeme alındı: Çiniliköy'deki iskelenin İzmir Demokrasi Üniversitesi'ne verilmesi ve Başkan Rıdvan Karakayalı'ya yetki, eski belde adlarının mahalle adlarına eklenmesi, evlenecek çiftlere eğitim. Henüz karar verilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:a93019d0dfc2",
+   "ozet": "Çiniliköy Mahallesi'nde 271 ada 100 parseldeki kullanılmayan iskelenin İzmir Demokrasi Üniversitesi'ne verilmesi ve Başkan Rıdvan Karakayalı'ya protokol yetkisi için henüz karar verilmedi; konu Hukuk ve İmar komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:d8c15032cc31",
+   "ozet": "Çiniliköy Mahallesi 4101 Sokak No:7'deki, belediyenin yaptırdığı dinlenme ve eğlence alanının yanında bulunan cami, mülkiyet sorunu çözülünceye kadar Kemalpaşa İlçe Müftülüğü'nün kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8d2d2335a56f",
+   "ozet": "Kemalpaşa'nın Çiniliköy Mahallesi için hazırlanan yeni yapılaşma planı onaylanmadı. Kurum görüşleri güncel değildi; derelerin ve Savanda Göleti'nin güvenlik mesafeleri plana uygun şekilde işlenmemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:41cc313211a8",
+   "ozet": "Çiniliköy Mahallesi'ndeki Çiftlikevleri için hazırlanan yeni imar planının Büyükşehir'den geri çekilmesi reddedildi. Plan önerisi Büyükşehir'de incelenmeye devam edecek; belediye arsalarının kullanımı plan onaylandıktan sonra değiştirilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:cdf317ad0d13",
+   "ozet": "Çiniliköy Mahallesi'ndeki Çiftlikevleri için 04.02.2019'da kabul edilen yapılaşma planının iptali ve Büyükşehir'den geri çekilmesi hakkında henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:2669d7353fd3",
+   "ozet": "Çiniliköy Mahallesi'ndeki Çiftlikevleri için geçmiş yıllarda parça parça yapılan imar planlarını tek planda birleştiren, eklemeler de içeren yeni ayrıntılı yapılaşma planı kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:7e35681c9bcd",
+   "ozet": "Çiniliköy Mahallesi'nde 271 ada 101 parseldeki 7.734,27 m²'lik arsaya \"Kent Müzesi ve Miniatürk Yapılar\" yapılması için arsanın sahibi 35 Proje Harekatı Derneği ile protokol önerisi gündeme alındı; protokole henüz karar verilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:e31f9d8eb977",
+   "ozet": "Çiniliköy Mahallesi'nde 35 Proje Harekatı Derneği'nin 7.734,27 m²'lik arsasına (271 ada 101 parsel) yapılacak \"Kent Müzesi ve Miniatürk Yapılar\" için derneğe 450.000.00 TL yardım verilmesi kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:3c5100344231",
+   "ozet": "Çiniliköy Mahallesi'ndeki Çiftlikevleri için geçmiş yıllarda yapılan imar planlarını tek planda birleştiren öneri hakkında henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:44eeeec0f403",
+   "ozet": "Çiniliköy Mahallesi'nde 174 ada 9 numaralı arsadaki akaryakıt ve LPG istasyonu alanında, batıdaki karayolu cephesine yapılacak sundurmaların, yola bırakılacak kısım ayrıldıktan sonra oluşacak yeni arsa sınırından 10 m geride olması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5e8faf463f3f",
+   "ozet": "Kemalpaşa Çiniliköy Mahallesi'nin Demirliçay mevkisindeki 174 ada 9 numaralı arsanın bir kısmı akaryakıt ve LPG istasyonu alanı oldu; burada akaryakıt ve LPG tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:53312af2a7e3",
+   "ozet": "Çiniliköy Mahallesi'nde 758 ada 2 parsel ile 759, 760, 761, 762 ve 763 adalarda konut ve yeşil alanların yerinin, yapılaşma koşullarının değiştirilmesi onaylanmadı; yeşil alanların bir kısmı karayolu sınırında kalacaktı.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:80cb8d220e73",
+   "ozet": "Çiniliköy Mahallesi'nde Kemalpaşa Belediyesi'ne ait 172 ada 48 ve 50 parseller idari, sosyal ve kültürel merkez yapılabilecek belediye hizmet alanı, 632 ada 20 parsel ise lise alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e1efab1c1a7c",
+   "ozet": "Çiniliköy Mahallesi'nde Kemalpaşa Belediyesi'ne ait 172 ada 48 ve 50 parseller idari, sosyal ve kültürel merkez alanı, 632 ada 20 parsel ise lise alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:93b9bb232fcd",
+   "ozet": "Çiniliköy Mahallesi'nde KEMBEL şirketine ait 172 ada 36, 48 ve 50 parseller ile 37 parsel ve çevresinin üniversite gibi yükseköğretim yapılarına ayrılması onaylanmadı; Kemalpaşa Belediyesi dosyayı geri çekmişti.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a66a731dee97",
+   "ozet": "Çiniliköy Mahallesi'nde 172 ada 36, 37, 48 ve 50 parseller ile çevresinin üniversite alanı yapılmasından vazgeçildi; Kemalpaşa Belediyesi'nin başka bir yer düşündüğü için planı geri çekme isteği kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:838e482af5e3",
+   "ozet": "Kemalpaşa'nın Çiniliköy Mahallesi'nde, Demirliçay mevkisindeki 174 ada 9 numaralı arsanın bir kısmı akaryakıt ve LPG tesisi alanı oldu; burada akaryakıt ve LPG istasyonu yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:45e525ee0a1b",
+   "ozet": "Kemalpaşa Çiniliköy Mahallesi'nde belediyeye ait 271 ada 95 parsel ve 270 ada 36 parsel numaralı arsalar ile Savanda Sulama Göleti alanının sınırına kadar olan çevresi, dinlenme ve eğlenme alanı olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c40be69d57a0",
+   "ozet": "Kemalpaşa Çiniliköy'de 270 ada 27, 29 ve 30 parsel numaralı arsaların bir kısmına akaryakıt ve LPG satış ile servis istasyonu yapılabilecek; toplam inşaat alanı, arsa alanının 0,30 katını geçemeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:13b5d4bf17c0",
+   "ozet": "Kemalpaşa Çiniliköy'de 270 ada 27, 29 ve 30 parsel numaralı arsaların az yoğun konut için ayrılan alanının bir kısmı, akaryakıt ve LPG satış ile servis tesisi alanına çevrildi; burada konut yerine akaryakıt istasyonu yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dfb38daa2d4e",
+   "ozet": "Çiniliköy Mahallesi'nde 270 ada 27, 28, 29 ve 30 parsel numaralı arsalar konut alanı oldu; buralara konut yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7d5422386c99",
+   "ozet": "Çiniliköy Mahallesi'nde 172 ada 84, 85 ve 86 parsel numaralı arsaların konut alanı yapılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a4311197a12c",
+   "ozet": "Çiniliköy Mahallesi'nde 172 ada 84, 85 ve 86 parsel numaralı arsaların konut alanı olması önerisi için henüz karar verilmedi; öneri komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3cbb8b43f137",
+   "ozet": "Çiniliköy Mahallesi'nde akaryakıt istasyonu için ayrılmış 179 ada 19 ve 81 numaralı arsaların, üst ölçekli planda akaryakıt ve LPG istasyonu olarak belirlenmesi talebi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e37a48cf1f51",
+   "ozet": "Çiniliköy Mahallesi'ndeki 589 ada 6 numaralı arsanın konut alanı yapılması onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çiniliköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

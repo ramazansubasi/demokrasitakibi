@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:5cd2a6947001",
+   "ozet": "Tülbentli Mahallesi'nde kamu binası alanındaki 359 ada 84 parsel ile yeşil alandaki 5304 ada 7 parselde, Gediz Elektrik'in istediği 5 m x 7 m'lik trafo yerlerinin ayrılması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Tülbentli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

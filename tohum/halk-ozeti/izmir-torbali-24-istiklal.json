@@ -1,0 +1,45 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-torbali:cd8f868a99c7",
+   "ozet": "Torbalı Mahallesi'nde 49 ada 24 parseldeki arsanın yeni yapılaşma planına Gülbin Şenol Arıcı, Nermin Şenol ve Zeynep Şenol'un itirazları reddedildi. Çapak Mahallesi'nin ikiye bölünmesi, bir kısmının \"Beşevler\" adıyla ayrı mahalle olması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Torbalı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Çapak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:1b25463c3de4",
+   "ozet": "Sultan İpekli Aksoy, Mesut Güler, Arif Yaşlak, Göksel Dinçer ve Ali Rıza Çalışkan'ın hazırladığı, belediyenin 2022 gelir ve giderlerine ilişkin denetim raporu meclisin bilgisine sunuldu. Cumhur İttifakı üyeleri, alımların hep aynı kişilerden yapıldığını belirterek rapora itiraz notu ekledi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-torbali:9492bb4d9aa7",
+   "ozet": "Mesut Güler, Sıla İlgi Akkaş, Arif Yaşlak, Göksel Dinçer ve Ali Rıza Çalışkan'ın hazırladığı 2021 hesap denetim raporu meclisin bilgisine sunuldu. Raporda personel gideri 15.934.136,41 TL; elektrik, haberleşme ve akaryakıtta tasarruf istendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-torbali:f74c8b0a8cf3",
+   "ozet": "Mithat Tekin, Sıla İlgi Akkaş, Mustafa Akbıyık, Göksel Dinçer ve Ali Rıza Çalışkan'ın hazırladığı 2020 denetim raporu Meclis'te görüşüldü. Personel gideri 2019'da 15.760.114,28 TL iken 2020'de 14.469.673,63 TL oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-torbali:b120b74b26e0",
+   "ozet": "Mithat Tekin, Sıla İlgi Akkaş, Mustafa Akbıyık, İlknur Demirtaş ve Göksel Dinçer'in hazırladığı 2019 hesap denetimi raporu mecliste görüşüldü. Raporda elektrik, haberleşme ve akaryakıtta tasarruf istendi; Dinçer kira tahsilatında hassasiyet istedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  }
+ ]
+}

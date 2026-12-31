@@ -1,0 +1,56 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:58b5a0e29727",
+   "ozet": "Çimentepe Mahallesi'nde okul alanı olarak ayrılmış, Hazine'ye ait 2928 ada 53 parselin güneyinde trafo yeri ayrılması kabul edildi. Trafo, ileride okulun elektrik ihtiyacını karşılayacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:307513b509e8",
+   "ozet": "Çimentepe Mahallesi'nde 1594, 1796 ve 2928 numaralı yapı adalarının sınırlarını ve buradaki inşaat koşullarını yeniden düzenleyen plan değişikliği kabul edildi; yeni koşulların ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:87d2b411d3ec",
+   "ozet": "Çimentepe Mahallesi'nde 1594, 1796 ve 2928 numaralı adalarda yapılaşma kurallarını belirleyen planın değişmesi kabul edildi; şart, arsa sınırlarının yeniden düzenlenmesi. Yeni yapılaşma koşulları metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:6d3346a7ec5d",
+   "ozet": "Cuma kurulan Gürçeşme ve Bozyaka (başvuran Abdullah Dalar), 2580 Sokak'ta cumartesi kurulan Millet pazarının (başvuran Kurban Öztürk) kaldırılması ve Çimentepe pazarına yeni yer bulunması teklifi karara bağlanmadan gündemden düşürüldü.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:8d9bf80cebeb",
+   "ozet": "Hatay pazarının sokağa kurulan kısımları ile Çimentepe'de 628 sokaktaki pazarın yangın riski için meclis karar almadı; konuları belediye yönetimi değerlendirecek. Bozyaka pazarı, satın alınan yaklaşık 14.000 m²'lik yere taşınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,272 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:f7529ffc9d3d",
+   "ozet": "İzkent Mahallesi'ndeki 8843 no'lu sokağa \"Eğitimci Ali Özbalık\" adının verilmesi onaylanmadı, sokağın adı değişmiyor; bu isim gerektiğinde anı tabelasıyla yaşatılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İzkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:fa701f7579e1",
+   "ozet": "İzkent Mahallesi'ndeki 8843 Sokak'ın adı, meclis üyeleri Barbaros Kiriş, Ali Üstün ve İbrahim İncesu'nun başvurusu üzerine \"Eğitimci Ali Özbalık\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İzkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:eb31f563a599",
+   "ozet": "Çiğli'de Şirintepe'de 8418, Küçükçiğli'de 8714 ve 8714/3, Egekent ve İzkent'te 8846 numaralı cadde ve sokaklara bakan konut arsalarında ticarete izin verildi. Sasalı'daki 34 Sokak için aynı istek onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Egekent"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Sasalı Merkez"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İzkent"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Şirintepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:4eb4e2dbd304",
+   "ozet": "İzkent'te Şehit Piyade Osman Karadoğan Parkı'ndaki kafeterya, Egekent'te 8831 Sokak'taki büfe ve Harmandalı Gazi Mustafa Kemal Atatürk'te 9 Eylül Caddesi'ndeki kreş binası, 10 yıl kullanması için belediye ortaklığı Çiğli Gıda'ya verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Egekent"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Harmandalı Gazi Mustafa Kemal Atatürk"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İzkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:29f956c938ad",
+   "ozet": "Çiğli'de Atatürk, Çağdaş, Egekent, Esentepe, Evka-5, İzkent, Güzeltepe, Köyiçi, Küçük Çiğli, Maltepe, Şirintepe ve Yeni Mahalle'nin sınırları, adres sistemi için dijital haritada koordinatlarla belirlendi; sınırlar kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Egekent"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Esentepe"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Evka-5"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Güzeltepe"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Köyiçi"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Maltepe"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Çağdaş"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İzkent"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Şirintepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fa6a8fbff4ac",
+   "ozet": "İzkent Mahallesi 8831 Sokak No:154'teki İzkent Halı Saha Tesisi'nin kullanımı için Çiğli Belediyesi'yle anlaşma yapılması kabul edildi; imza yetkisi Büyükşehir Belediye Başkanı'na verildi. Kullanım şartları karar ekinde, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İzkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:c18426ccd75b",
+   "ozet": "Atatürk, Çağdaş, Egekent, Esentepe, Evka-5, İzkent, Güzeltepe, Köyiçi, Küçük Çiğli, Maltepe, Şirintepe ve Yeni Mahalle'nin sınırlarının değişmesi kabul edildi; yeni sınırlar karar ekindeki krokide, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Egekent"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Esentepe"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Evka-5"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Güzeltepe"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Köyiçi"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Maltepe"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Çağdaş"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İzkent"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Şirintepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-cigli:b8761889fb39",
+   "ozet": "İzkent 8843 Sokak'taki Numan Akay Parkı'nın adı Yaşar Kemal, Güzeltepe 8172 Sokak'taki Akasya Parkı'nın adı Sado Turgay Tekin oldu. Ataşehir 8019/6 Sokak'taki yeni parka Hayrettin Karaca'nın adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Güzeltepe"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İzkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:31c6572311d6",
+   "ozet": "Çiğli'nin Ataşehir, Maltepe, Güzeltepe ve Evka-2 dahil 13 mahallesinde, belirlenen cadde ve sokaklara bakan konut arsalarında yol boyu ticarete izin verilmesi kabul edildi; cadde ve sokak adları metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Ataşehir"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Egekent"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Esentepe"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Evka-2"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Güzeltepe"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Köyiçi"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Küçük Çiğli"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Maltepe"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Uğur Mumcu"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İzkent"
+    },
+    {
+     "ilce": "Çiğli",
+     "mahalle": "Şirintepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4d3930751c30",
+   "ozet": "Çiğli İzkent Mahallesi'ndeki 1134 ada 1 numaralı arsa sosyal ve kültürel tesis alanı oldu; \"Engelli Eğitim ve Kültür Merkezi\" ifadesi ise plandan çıkarıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Çiğli",
+     "mahalle": "İzkent"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

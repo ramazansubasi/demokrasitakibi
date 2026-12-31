@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:ed98f56744ca",
+   "ozet": "Tepeköy Mahallesi'nde içinden ulaşım yolları geçen 109 ada 4 ve 17 ile 103 ada 20, 76 ve 81 parsel numaralı meraların kullanım amacının değişmesi için İl Tarım ve Orman Müdürlüğü'ne başvurulması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Tepeköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4a86a967fa84",
+   "ozet": "Bergama Tepeköy Mahallesi'nde şantiye, belediye hizmet tesisleri ve 15 m'lik taşıt yolu için ayrılan yerdeki 10 parsel numaralı arsanın belediyece parayla satın alınması 5 yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Tepeköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

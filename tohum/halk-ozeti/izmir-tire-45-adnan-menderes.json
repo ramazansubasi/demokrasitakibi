@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-tire:d6bcd0614128",
+   "ozet": "Adnan Menderes Mahallesi'ndeki Köprülü Caddesi, yol boyunca ticaret yapılabilen caddeler arasına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Adnan Menderes"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:016dbef9ee22",
+   "ozet": "Adnan Menderes Mahallesi'nde 1327 ada 36 parselin özel anaokulu, 1328 ada 1 parselin özel eğitim tesisi alanı yapılması, kurum görüşleri tamamlanmadığı için onaylanmadı; iki arsada mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Adnan Menderes"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3511e98e66c6",
+   "ozet": "Tire Adnan Menderes Mahallesi'nde 1327 ada 36 parselin özel anaokulu, 1328 ada 1 parselin özel eğitim tesisi alanına çevrilmesi onaylanmadı; iki arsanın plandaki mevcut kullanımı değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Adnan Menderes"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:62fb589399d9",
+   "ozet": "Aliağa'da isimsiz yollara ad verildi: Uzunhasanlar-Karakuzu'da Eski Manisa Yolu Kümeevleri, Çaltılıdere'de Karadut Kümeevleri, Aşağışakran-Yenişakran'da Aşağışakran Köy Yolu Sokak, Aşağışakran'da Yukarışakran Kümeevleri.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Aşağışakran"
+    },
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Karakuzu"
+    },
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Uzunhasanlar"
+    },
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Yenişakran"
+    },
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Çaltılıdere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8fce449510a5",
+   "ozet": "Aliağa'da Güzelhisar, Uzunhasanlar ve Karakuzu mahallelerinin sınırları içinde kalan isimsiz yola \"Güzelhisar Barajı Yolu Kümeevleri\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Güzelhisar"
+    },
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Karakuzu"
+    },
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Uzunhasanlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

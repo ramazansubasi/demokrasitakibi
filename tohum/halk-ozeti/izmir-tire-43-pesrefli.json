@@ -1,0 +1,50 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-tire:8cac5f631ccb",
+   "ozet": "Peşrefli Mahallesi'nde belediyeye ait 141 ada 5 parseldeki 6310,54 m²'lik ve 10 parseldeki 4296,07 m²'lik tarlaların satışı onaylanmadı; satış yeniden değerlendirilip meclise tekrar sunulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Peşrefli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-tire:6bfc8e5c29f7",
+   "ozet": "Peşrefli Mahallesi'nde belediyeye ait 172 ada 19 parseldeki 1366,88 m²'lik arsa, su kuyusu açılması için İzmir Büyükşehir Belediyesi'nin su idaresi İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Peşrefli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7ee338511b38",
+   "ozet": "Tire'nin Peşrefli Mahallesi'nde 110 ada 7 ve 8 parsel numaralı arsaların akaryakıt ve servis istasyonu alanı olması kabul edildi; burada benzin istasyonu yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Peşrefli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1d51f8a839ce",
+   "ozet": "Tire'nin Peşrefli Mahallesi'nde 110 ada 7 ve 8 parsel numaralı arsalar akaryakıt ve servis istasyonu alanı olarak belirlendi; plan önerisi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Peşrefli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

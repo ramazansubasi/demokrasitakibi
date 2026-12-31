@@ -1,0 +1,130 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-torbali:80a5b79210f6",
+   "ozet": "Belediyenin 2023 bütçesi 713.000.000 TL olarak kabul edildi (oy çokluğuyla). Kazı izni, yol kaplama ve araç çekme gibi hizmetlerin yeni ücretleri 01.01.2023'ten itibaren geçerli; örneğin 1 metrekare asfalt kaplama 120 TL'den 240 TL'ye çıktı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-torbali:e956e4a89214",
+   "ozet": "Belediye, Çapak Mahallesi'nde planda tarım alanı olan 8.959,99 m²'lik 130 ada 27 numaralı arsada Rüstem Yalçın'a ait 4.090,430217 m²'lik payı satın alacak; arsanın diğer ortağı Makbule Alaca.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Çapak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:dd8a0f39725b",
+   "ozet": "Çapak Mahallesi'nde yapımına başlanan sosyal tesis binası için İzmir Valiliği'ne 446.512 TL aktarılacak. Gerekli protokolü hazırlayıp yürütme yetkisi Belediye Başkanı'na verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Çapak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:cd661597775a",
+   "ozet": "Çapak Mahallesi'nde 146 ada 30 numaralı arsanın Erdem Cin'e ait 301.70 m²'lik hissesinin belediye hizmetleri için satın alınması konusunda henüz karar verilmedi; teklif İmar Komisyonu ile Bütçe ve Kesin Hesap Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:df7575e649a1",
+   "ozet": "Çapak Mahallesi'nde mezarlık olarak kullanılan 2213 (2.875,00 m²), 2214 (2.250,00 m²) ve 2215 (8.125,00 m²) numaralı arsalar, mezarlık olarak kullanılmak üzere bedelsiz olarak İzmir Büyükşehir Belediyesi'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Çapak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4389d0675351",
+   "ozet": "Torbalı Belediyesi'nin bölge planına itirazlarının neredeyse tümü onaylanmadı; Muratbey, Pancar ve Yazıbaşı'nda tarım alanı kararı sürüyor. Yalnızca imar affıyla onaylanmış eski planların, yapılaşma artırılmadan geçerli sayılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ayrancılar"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Muratbey"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Pancar"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Subaşı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yazıbaşı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Çapak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6c447a8fe767",
+   "ozet": "Çapak Mahallesi'ndeki 2462 numaralı arsanın sahibi Muharrem Hakan Koca'nın, İzmir'in yeni kentsel bölge planına yaptığı itiraz kabul edilmedi; plan bu arsa için değişmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Çapak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d4ef8725d9bf",
+   "ozet": "Torbalı'da, metinde hem Yazıbaşı hem Çapak Mahallesi'nde gösterilen 635 ve 1258 numaralı arsaların sahibi Yazıbaşı Çağdaş Arsa ve Konut Yapı Kooperatifi'nin bölge imar planına itirazı reddedildi; plan bu arsalar için değişmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yazıbaşı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Çapak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:769b568e5293",
+   "ozet": "Çapak Mahallesi'ndeki 1578 parselde yalnızca konfeksiyon tesisine izin veren kuralın \"Her tür sanayi tesisi yapılabilir\" diye değiştirilmesi önerisi, değişiklik yapılarak kabul edildi; yapılan değişikliğin ne olduğu metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Çapak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1a4a75d0d1ea",
+   "ozet": "Torbalı'da Çapak Mahallesi'nin Ortaköy denilen kısmının Karakuyu Belediyesi'ne bağlanması onaylanmadı; Ortaköy'ün bağlı olduğu yer değişmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Çapak"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

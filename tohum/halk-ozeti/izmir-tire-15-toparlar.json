@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:59c1bd1366ac",
+   "ozet": "Tire'nin Toparlar Mahallesi'ndeki Karşıyaka Sokak'ın adı \"Düzyaka Sokak\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Toparlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

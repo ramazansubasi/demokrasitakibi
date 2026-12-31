@@ -1,0 +1,104 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:999d026c5121",
+   "ozet": "Güney Mahallesi'nde 3290 ada 771 parsel ile Emir Sultan Mahallesi'nde 3290 ada 745 numaralı hastane arsalarının yapılaşma koşulları bu teklifle karara bağlanmadı; konu, yeniden düzenlenen 112/2024 numaralı teklifle ele alınacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:9fadca661ef1",
+   "ozet": "Güney Mahallesi'nde 3290 ada 771 parseldeki hastane yıkılıp yeniden yapılacak; yeni binaya en fazla 8 kat izni verildi. Emir Sultan Mahallesi'ndeki 745 parselin plandaki sınır çizgisi de düzeltildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Emir Sultan"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Güney"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7b8764428073",
+   "ozet": "Emir Sultan Mahallesi'nde 30 numaralı bölgesel otopark alanının doğusundaki dinlenme ve eğlenme alanı, İl Emniyet Müdürlüğü'nün yazısı doğrultusunda kamu hizmet alanına çevrildi; burada artık kamu hizmeti için yapı yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Emir Sultan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b2d0dab6c3ab",
+   "ozet": "Emir Sultan Mahallesi'nde 30 numaralı bölge otoparkının doğusundaki dinlenme ve eğlenme alanı, resmi kurum ve genel otopark alanına çevrildi; burada artık resmi kurum binası ve otopark yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Emir Sultan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5861ab0f4787",
+   "ozet": "Emir Sultan Mahallesi'nde 2312 ada 17 parseldeki 7 kat izinli özel sağlık tesisi arsası için plana mevcut binalarla ilgili not eklenmesi onaylanmadı; yürürlükteki yapılaşma kuralları aynen kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Emir Sultan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8144ea545503",
+   "ozet": "Emir Sultan Mahallesi'nde 1172 ve 1173 sokakların kesişimindeki parkın güney köşesine, istinat duvarının önüne 15 m²'lik elektrik trafosu yeri ayrılması kabul edildi; mevcut ağaçlara zarar verilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Emir Sultan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:04bae8ad3073",
+   "ozet": "Emir Sultan Mahallesi'nde 1172 ve 1173 sokakların kesişimindeki parkın güney köşesine, istinat duvarının önüne 3m.x5m. boyutunda 1 elektrik trafosu yeri ayrılması kabul edildi; park düzeni ve ağaçlar zarar görmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Emir Sultan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:a30db5d6ef95",
+   "ozet": "Emir Sultan Mahallesi'nde 1189 Sokak'taki yeşil alanda cami yeri ayrılması onaylanmadı; alan, küçük camiler için gereken en az 2500 m²'yi sağlamıyor ve çevrede cami var. Yer yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Emir Sultan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:c7d551cc1817",
+   "ozet": "Emir Sultan Mahallesi'ndeki Atatürk Parkı içinde cami yeri ayrılması onaylanmadı; çevrede cami bulunduğu için park yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Emir Sultan"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

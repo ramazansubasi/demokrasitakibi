@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-torbali:89d1e0a1a82e",
+   "ozet": "Naime Mahallesi'nde 403 Sokak'taki parka Zafer Dinçer'in adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Naime"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:38e4f38e0de7",
+   "ozet": "Torbalı'nın Naime Mahallesi'ndeki 89 parsel numaralı arsanın bir kısmı mezarlık alanı olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Naime"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

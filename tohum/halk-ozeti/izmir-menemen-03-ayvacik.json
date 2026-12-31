@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:5c0e1284dcd9",
+   "ozet": "Menemen'in Ayvacık Mahallesi'ndeki 246 numaralı arsa, İZSU'nun atık su arıtma tesisi için belediye hizmet alanı olarak belirlendi; burada arıtma tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Ayvacık"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

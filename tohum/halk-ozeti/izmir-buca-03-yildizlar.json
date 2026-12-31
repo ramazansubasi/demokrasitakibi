@@ -1,0 +1,147 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-buca:4ed06b4c96a5",
+   "ozet": "Buca'nın Bornova, Gaziemir, Karabağlar, Kemalpaşa, Konak, Menderes ve Torbalı ile anlaşarak kesinleştirdiği ilçe sınırına göre düzenlenen mahalle sınırları kabul edildi. Karar, 29 Ekim'den Zafer'e ilçe sınırındaki mahalleleri kapsıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "29 Ekim"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Adatepe"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Akıncılar"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Aydoğdu"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Doğancılar"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Göksu"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Hürriyet"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Karacaağaç"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Kaynaklar Merkez"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Kırklar"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Mustafa Kemal"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Seyhan"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Ufuk"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Yıldızlar"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Zafer"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Çaldıran"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Çamlık"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "İnkılap"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bb4fbc927d9e",
+   "ozet": "Buca'da Belenbaşı, Doğancılar, Karaağaç, Kaynaklar, Zafer, Kırklar ve Yıldızlar kırsal mahalle sayıldı. Konut, turizm, ticaret, sanayi, depo ve akaryakıt gibi kırsal olmayan yapılar ile imar planlı alanları muafiyet ve indirimden yararlanamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Kırklar"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Yıldızlar"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:7fdfc4e23c6b",
+   "ozet": "Yıldızlar'ın tamamı, Zafer'in plan revizyonu dışındaki, Kaynaklar Merkez, Belenbaşı, Doğancılar, Kırklar ve Karacaağaç'ın ayrıntılı imar planı dışındaki kısımları kırsal mahalle sayıldı; 29 Ekim için istek onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "29 Ekim"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Belenbaşı"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Doğancılar"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Karacaağaç"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Kaynaklar Merkez"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Kırklar"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Yıldızlar"
+    },
+    {
+     "ilce": "Buca",
+     "mahalle": "Zafer"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

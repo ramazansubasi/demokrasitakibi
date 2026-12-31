@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:d2c965927e46",
+   "ozet": "Elmadere Mahallesi'nde eski adı \"Doğan\" olan küme evlere yanlışlıkla \"Güneş\" ve \"Seçkin\" diye iki ad verilmişti; \"Güneş\" adı iptal edildi, evlerin adı \"Seçkin Küme Evleri\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Elmadere"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

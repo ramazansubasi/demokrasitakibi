@@ -1,0 +1,356 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-seferihisar:ee0abd87d4f8",
+   "ozet": "Çolak İbrahim Bey Mahallesi'nde Jandarma Muhabere Eğitim Komutanlığı'nın kuzeyindeki 17573,65 m2'lik yeşil alan, Badem Çiçeği Ağaçlandırma Projesi için TÜLOV Vakfı'nın kullanımına verildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Çolak İbrahim Bey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-seferihisar:6cb70ecfe0c7",
+   "ozet": "Çolak İbrahim Bey Mahallesi'nde 3309 ada 25 parseldeki, üzerinde kerpiç evler ve ahırlar bulunan 1.310,94 m²'lik taşınmazın belediyeye ait 36,18 m²'lik payı diğer hissedarlara satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Çolak İbrahim Bey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-seferihisar:77442c1ad2e2",
+   "ozet": "Çolak İbrahim Bey Mahallesi'ndeki 3126 ada 2 parsel numaralı 384,27 m²'lik arsanın belediye tarafından satın alınması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Çolak İbrahim Bey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:35b119be81ef",
+   "ozet": "Seferihisar Çolakibrahim Mahallesi'nde, 1373 ada 7 numaralı arsanın batısındaki park alanında 8.00 m x 5.00 m'lik bir yer elektrik trafosu için ayrıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e37b61450b76",
+   "ozet": "Seferihisar'ın Çolakibrahim Mahallesi'nde, 3360 ada 1 numaralı arsanın doğusundaki park alanında 4.00 m x 4.00 m'lik bir yer regülatör (hat basıncını ya da gerilimini ayarlayan tesis) için ayrıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-seferihisar:8dfdb52a45ec",
+   "ozet": "Çolak İbrahim Bey Mahallesi'nde 3310 ada 18 parseldeki 1805,70 m²'lik ahırlı arsanın belediyeye ait 48,00 m²'lik payı, arsanın diğer ortaklarına satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Çolak İbrahim Bey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a6c91d35f0a7",
+   "ozet": "Seferihisar'ın Çolak İbrahim Bey Mahallesi'ndeki 3301 ada 70 parsel numaralı arsaya öğrenci yurdu yapılabilecek; binanın tabanı arsanın en fazla 0,30'unu kaplayacak, toplam inşaat alanı arsanın en fazla 1,20 katı olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Çolak İbrahim Bey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7de7359fda24",
+   "ozet": "Seferihisar Çolak İbrahim Bey Mahallesi'nde 3319 ada 1, 2, 8, 9, 10, 11 ve 12 parsel numaralı arsaların yapılaşma planındaki değişiklik kabul edildi; neyin değiştiği karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Çolak İbrahim Bey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bfe0e2f0b37a",
+   "ozet": "Seferihisar Çolakibrahim Mahallesi'nde 536 ada 1, 21 ve 25 numaralı arsalarda kat sınırı 5'ten 4'e indi, toplam inşaat hakkı arsa alanının 0,90 katından 1,20 katına çıktı. Değer artış payı ödenmeden inşaat izni verilmeyecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6df38b7647e9",
+   "ozet": "Seferihisar'ın Çolakibrahim Mahallesi'ndeki 1278 ada 3 parsel numaralı arsada elektrik trafosu için yer ayrılması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6ed20267269c",
+   "ozet": "Çolakibrahim Mahallesi'nde lise ve meslek okulu için ayrılan 151 ada 1 ve 2 parsel numaralı arsalar depolama alanına çevrildi; burada artık okul yerine depo yapılabilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2a5452eba987",
+   "ozet": "Seferihisar'ın Camikebir, Çolakibrahim, Turabiye ve Hıdırlık mahallelerindeki yapılaşma planına yapılan itiraz üzerine hazırlanan değişiklik, yeşil alanı azalttığı için onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Camikebir"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Turabiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f02f7bb3f546",
+   "ozet": "Seferihisar Çolakibrahim Mahallesi'nde 171 ada 19 parsel ve çevresinde yapılaşma kurallarının değiştirilmesi onaylanmadı; alan, dönüşüm uygulamaları hayata geçene kadar imar işlemlerinin durdurulduğu bölgede kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7f178c0e3622",
+   "ozet": "Seferihisar'da Camikebir, Çolakibrahim, Turabiye ve Hıdırlık mahallelerinin yeni yapılaşma planı değişiklikle kabul edildi: Jandarma Alanı'nın doğusundaki 7 m'lik yaya yolu 10 m'lik taşıt yolu olacak, aynı bölgeye ek park alanı ayrılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Camikebir"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Turabiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e3a20152e867",
+   "ozet": "Seferihisar Çolakibrahim Mahallesi'nde 168 ada 114 numaralı arsanın bir kısmı ve çevresinin planına, arsa sahibi Suena Turizm adına avukat Selin Kocabaş'ın yaptığı itiraz kabul edildi; mahkeme kararı gereği 2013'teki plana dönülecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:88f8a95ce40f",
+   "ozet": "Çolakibrahim Mahallesi'nde 168 ada 114 parseldeki arsayı kapsayan alanın planını Suena Tur. ve Seyahat şirketinin davasında mahkeme iptal etti; yerine hazırlanan yeni plan kabul edildi. Yeni kullanım metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d8db1e6266a0",
+   "ozet": "Seferihisar Çolakibrahim Mahallesi'nde planda yanlışlıkla 169 ada 10 parseldeki ruhsatlı binanın üzerinden geçirilen yol, binayı koruyacak şekilde kaydırıldı; değişiklik 2, 3, 9 ve 10 parselleri kapsıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0319ef8488b6",
+   "ozet": "Seferihisar'da Camikebir, Çolakibrahim, Turabiye ve Hıdırlık'ı kapsayan 316 hektarda yapılaşma kuralları kısmen değişti: ada bütününde yapılaşmada bir arsaya birden fazla yapı yapılabilecek. Yapı düzenine ilişkin diğer değişiklikler onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Camikebir"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Turabiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2d55b1b69f4c",
+   "ozet": "Seferihisar'da Camikebir, Çolakibrahim, Turabiye ve Hıdırlık'ta arsa sınırlarının imara göre yeniden düzenlenmesinin etap etap yapılabilmesi kabul edildi. Sulama alanı kuralının kaldırılması ve yapı düzeni kurallarının değişmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Camikebir"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Turabiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6dfc83bc5010",
+   "ozet": "Seferihisar Çolakibrahim Mahallesi'nde 169 ada 10 parsel numaralı arsa için istenen ve 7 metrelik yaya yolunu kaydıran plan değişikliği onaylanmadı; mevcut plan aynen geçerli kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:733988357ab0",
+   "ozet": "Seferihisar Çolakibrahim Mahallesi'ndeki 1113 ada 1 parsel numaralı arsada yapılaşma koşullarını belirleyen planın mahkeme kararı doğrultusunda değiştirilmesi kabul edildi; değişikliğin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8e01e80361e1",
+   "ozet": "Seferihisar Çolakibrahim Mahallesi'nde 168 ada 114 parseli içeren bölgede konut alanını ve yapılabilecek inşaat miktarını artıran plan değişikliği onaylanmadı; mevcut plan aynen kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c1ac390a046f",
+   "ozet": "Seferihisar'da Camikebir, Çolakibrahim, Turabiye ve Hıdırlık'taki 110 hektarlık alanın yapılaşma kuralları kısmen değişti: ada bütününde yapılaşmada bir parsele birden fazla yapı yapılabilecek; yapı sayısı, ada büyüklüğünün 600 m²'ye bölümünü geçemeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Camikebir"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Turabiye"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Çolak İbrahim Bey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:401cb18952f8",
+   "ozet": "Çolakibrahim Mahallesi'ndeki 168 ada 114 parsel numaralı arsa için Suena Turizm ve Seyahat şirketinin bölgenin yeni imar planına yaptığı itiraz kabul edilmedi; plan bu arsa için değişmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:82aaf3661bf6",
+   "ozet": "Seferihisar'ın Camikebir, Çolakibrahim, Turabiye ve Hıdırlık mahallelerinde 110 hektarlık alanda nereye ne yapılabileceğini belirleyen ayrıntılı imar planının yenilenmesi kabul edildi (3. etap).",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Camikebir"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Turabiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a01af6570994",
+   "ozet": "Seferihisar'da Camikebir, Çolakibrahim, Turabiye ve Hıdırlık mahallelerindeki 329 hektarlık alan için hazırlanan yeni yapılaşma planı onaylanmadı; kat yükseklikleri, yoğunluk ve arazi kullanımındaki değişiklikler üst ölçekli plana uymuyor.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Camikebir"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Turabiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f1e360842690",
+   "ozet": "Seferihisar merkezde müftülük için ayrılan 144 ada 4 parsele bitişik düzende 4 katlı konut yapılabilecek. 184 ada 28 parselin yeşil alandan konuta çevrilmesi ve diğer parsellerdeki kat artışı istekleri onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Camikebir"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Turabiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:59fbcdf044e2",
+   "ozet": "Seferihisar'da Camikebir, Çolakibrahim, Hıdırlık ve Turabiye mahallelerindeki yaklaşık 370 hektarlık alanın imar planında, itirazlar üzerine hazırlanan değişiklikler onaylanmadı; değişiklik haritası gönderilmediği için öneri incelenemedi.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Camikebir"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Turabiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b3b380041bbe",
+   "ozet": "Seferihisar'da Camikebir, Çolakibrahim, Hıdırlık ve Turabiye mahallelerindeki yaklaşık 370 hektarlık alanın yeni yapılaşma planı değiştirilerek kabul edildi; kat yüksekliğini artıran ya da azaltan öneriler alınmadı, önceki planlardaki kat yükseklikleri sürecek.",
+   "mahalleler": [
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Camikebir"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Hıdırlık"
+    },
+    {
+     "ilce": "Seferihisar",
+     "mahalle": "Turabiye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:86cb5d100a41",
+   "ozet": "Seferihisar Çolakibrahim Mahallesi'ndeki 546 ada 1 numaralı arsanın sahibi Eşref Dolgun'un imar planına itirazı reddedildi; arsa planda sosyal ve kültürel tesis alanı olarak kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3223d8e26645",
+   "ozet": "Seferihisar Çolakibrahim Mahallesi'nde 1244 ada 2 ve 6 parsellerde bina yüksekliği 5 kattan 4 kata, yan bahçe mesafesi 5 metreden 3 metreye indi; ön bahçe mesafesi 10 metre kaldı (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

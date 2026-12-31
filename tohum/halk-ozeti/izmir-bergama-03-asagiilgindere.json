@@ -1,0 +1,37 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:82848784bd01",
+   "ozet": "Arsa ve arazi kayıtlarının güncellenmesinde yerel bilgisine başvurulacak kişiler seçildi: Sarıdere'de Nihat Can, Fatih Bigar, Ali İhsan Çam, Suat Can, Ceylan Sert ve Adnan Bigar; Yukarıılgındere'de Halil İbrahim Şahan, Şakir Güneş, Abdülkadir Yılmaz, Şerafettin Değirmenci, Erdoğan Tınaz ve Teslime Sav; Aşağıılgındere'de Ramazan Söğüt, Şevket Sögüt, Ali Kurt, Hüseyin Mersin, Ali Çakal ve Ramazan Uysal; Örlemiş'te Süleyman Orcan, İbrahim Orcan, Mehmet Emin Ürküt, Serkan Tavlı, İsmail Uç ve Abdurrahman Orcan; Kızıltepe'de Tahsin Boz, Ali Kuzu, Mehmet Boz, Mustafa Koç, Abdullah Aktaş ve Ahmet Ali Koç; Muratlar'da Halil İbrahim Çelik, Erdoğan Doğan, Erol Kabakçı, İbrahim Bacak, Mustafa Kaplan ve Yaşar Şakrak; Selçuk'ta Faik Deryal, Erol Karataş, İbrahim Parlak, Özcan Razlık, Musa Ateş ve Cihangir Över.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Aşağıılgındere"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kızıltepe"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Muratlar"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Sarıdere"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Selçuk"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Örlemiş"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

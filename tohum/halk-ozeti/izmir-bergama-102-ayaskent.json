@@ -1,0 +1,64 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:a434d2c8df18",
+   "ozet": "Belediyenin Ertuğrul, Zafer, İslamsaray ve Ayasköy mahallelerindeki 5 arsa, tarla ve merası, vergi borcuna karşılık Hazine'ye ya da sigorta borcuna karşılık Sosyal Güvenlik Kurumu'na devredilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ertuğrul"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Zafer"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "İslamsaray"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:0a99f44bcfa3",
+   "ozet": "Nezih Özuyar'ın, meclis toplantılarının sırayla Zeytindağ, Yenikent, Bölcek, Ayaskent ve Göçbeyli mahallelerinde yapılması önerisi hakkında henüz karar verilmedi; görüşme sonraki meclis toplantılarına ertelendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:93a90a6ecaff",
+   "ozet": "Ayasköy Mahallesi'nde 111 ada 3 parseldeki 379,00 m²'lik arsanın belediyeye ait 12,00 m²'lik payının, değeri belirlendikten sonra satılması kabul edildi. Konu başlığında Caner Bahadır'ın adı geçiyor; görüşmede meclis üyesi Ali Bor söz aldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:e6549306ad04",
+   "ozet": "Ayaskent'te 153 ada 6 parseldeki 8,75 m² ve Ertuğrul'da 971 ada 13 parseldeki 23,49 m² belediye hissesi, değeri belirlendikten sonra satılacak. Soma'daki 5.680,00 m²'lik tarlanın (493 parsel) satışı onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ayaskent"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ertuğrul"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:5ef872a9fa7f",
+   "ozet": "Ayasköy Mahallesi'nde 439 m²'lik 114 ada 12 parseldeki 49/439 ve 2.597,00 m²'lik 155 ada 1 parseldeki 37/1200 belediye hissesi satılacak; satış, değer tespitinden sonra yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:64c84e952453",
+   "ozet": "Ayasköy Mahallesi'ndeki 156,73 m²'lik 1661 parsel ile 297,47 m²'lik 1662 parselde belediyeye ait hisselerin (her birinde 5713/45420) satılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

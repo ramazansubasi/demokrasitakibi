@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-torbali:e1ac55cd9e21",
+   "ozet": "Şehitler Mahallesi İlkokulu bahçesindeki parka \"Emekli Öğretmen Zübeyir Can Parkı\", basketbol ve voleybol sahasının bulunduğu alana \"Emekli Öğretmen Hasan Direksiz\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Şehitler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:3360d52bad64",
+   "ozet": "İnönü Mahallesi'nde İzmir Aydın Asfaltı üzerinde yeni yapılan meydana, meclis üyesi Özgür Erman Çağlar'ın önerisiyle \"15 Temmuz Şehitler Meydanı\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:a07a5816e494",
+   "ozet": "Şehitler Mahallesi'nde zaten mezarlık olarak kullanılan, belediyeye ait 6.140,00 m²'lik 150 ve 10.000,00 m²'lik 241 numaralı arsalar, mezarlık olarak kullanılmak üzere İzmir Büyükşehir Belediyesi'nin kullanımına ücretsiz verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Şehitler"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

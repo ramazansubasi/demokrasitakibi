@@ -1,0 +1,62 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kemalpasa:8ae258f0318e",
+   "ozet": "Sinancılar Mahallesi'nde belediyeye ait 2790,27 m²'lik arsa (108 ada 15 parsel), arama kurtarma ekibinin eğitim alanı olarak 25 yıllığına ücretsiz İzmir İl Milli Eğitim Müdürlüğü'nün kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sinancılar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:f1259a6c3682",
+   "ozet": "Sinancılar Mahallesi'nde belediyeye ait 2790,27 m²'lik arsanın (108 ada 15 parsel) eğitim alanı olarak İl Milli Eğitim Müdürlüğü'nün arama kurtarma ekibine ücretsiz verilmesi için henüz karar verilmedi; talep komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:0dfeb87003c8",
+   "ozet": "Sinancılar Mahallesi'nde mezarlık olarak kullanılan 1.413,00 m²'lik belediye arsası (170 ada 60 parsel), İzmir Büyükşehir Belediyesi'ne bedelsiz devredilecek. Önceki devir kararında bedelli mi bedelsiz mi olduğu yazmıyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sinancılar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:a225edd330ee",
+   "ozet": "Sinancılar Mahallesi'nde mezarlık olarak kullanılan 320,92 m²'lik belediye arsası (143 ada 16 parsel), İzmir Büyükşehir Belediyesi'ne bedelsiz devredilecek. Önceki devir kararında bedelli mi bedelsiz mi olacağı yazmıyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sinancılar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:315f95067f55",
+   "ozet": "Sinancılar Mahallesi'nde mezarlık olarak kullanılan 320,92 m²'lik belediye arsası (143 ada 16 parsel) İzmir Büyükşehir Belediyesi'ne devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sinancılar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:ab061d2cfa95",
+   "ozet": "Sinancılar Mahallesi'nde mezarlık olarak kullanılan 320,92 m²'lik belediye arsasının (143 ada 16 parsel) İzmir Büyükşehir Belediyesi'ne devri için henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,1030 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bornova:83b3b3432c9e",
+   "ozet": "Atatürk Mahallesi'nde Hürriyet Caddesi üzerindeki, Barbaros ve Türkay caddelerinin kesişiminde bulunan parka \"Kuzey Kıbrıs Türk Cumhuriyeti Parkı\" adı verildi; parka Rauf Raif Denktaş'ın büstü konulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:d22fc4d216bf",
+   "ozet": "Belediyenin Kemalpaşa ilçesi Örencik Mevkii'ndeki 4.719,24 m²'lik zeytinliğinin (985 ada 40 parsel) satılması kabul edildi (oy çokluğuyla). Arazi doğal sit alanında kalıyor; satış bedeli metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f7bb4e19c9a5",
+   "ozet": "Belediyenin Kemalpaşa ilçesinde, Ulucak'ın Örencik mevkisindeki 5.999,80 m²'lik armutlu tarlasının (985 ada 28 parsel) satılması kabul edildi (oy çokluğuyla). Sit alanında kalan tarlanın yola cephesi yok.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2004f3ae6e05",
+   "ozet": "Bornova Atatürk Mahallesi'nde 3577 ada 3 parselin güneyindeki park alanında 6.50 m x 7.00 m'lik yer elektrik trafosuna ayrıldı; trafonun yer altında olması şart koşuldu (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:63970ffed39b",
+   "ozet": "Kemalpaşa ilçesinde, Örencik Mevkii'ndeki belediyeye ait 4.719,24 m²'lik zeytinliğin (985 ada 40 parsel) satılması konusunda henüz karar verilmedi; teklif incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:99b322d14f48",
+   "ozet": "Ergene (Atatürk) Mahallesi'nde 3577 ada 3 parselin güneyindeki parkta 6.50 m x 7.00 m'lik yer elektrik trafosuna ayrıldı. GDZ Elektrik'in istediği kuzeydeki park alanı uygun bulunmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:56d936a25945",
+   "ozet": "3 imar dosyasında henüz karar verilmedi, görüşme ertelendi: Kazımdirik'te 4 ada 174, 175, 187 ile akaryakıt istasyonu istenen 2 ada 20 ve 145 parseller (oy çokluğuyla); Ergene–Atatürk'te 3577 ada 3 parselin kuzeyindeki parka trafo.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f13b1b51c2f9",
+   "ozet": "3 plan değişikliği için henüz karar verilmedi, görüşmeler sürecek: Kazımdirik'te 4 ada 174, 175, 187 parseller; Işıklar'da 34960 ada 1, 5, 6 parseller; Ergene–Atatürk'te 3577 ada 3 parselin kuzeyindeki parka trafo yeri ayrılması.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Işıklar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kazımdirik"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:043a24538c6c",
+   "ozet": "Ergene ve Atatürk mahallelerindeki 3577 ada 3 numaralı arsanın kuzeyindeki parkta 1 elektrik trafosuna yer ayrılması için henüz karar verilmedi; GDZ Elektrik'in talebi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bcef711ebe92",
+   "ozet": "Atatürk Mahallesi'nde dinlenme ve eğlenme alanının bir bölümüne İZSU'nun su pompalama tesisi (terfi merkezi) yapılmasına gelen 1 itiraz kabul edilmedi; alan tesis yeri olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:af50376f12d9",
+   "ozet": "Bornova Atatürk Mahallesi'nde planda dinlenme ve eğlenme (rekreasyon) alanı olan yerde, İZSU'nun suyu pompayla yükseğe basan tesisi (terfi merkezi) için yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:26cdf524ce75",
+   "ozet": "Atatürk Mahallesi'nde 879, 836 ve 834/1 sokaklar arasındaki parka, 30.10.2020 depreminde hayatını kaybeden, Ayda Gezgin'in annesi Fidan Gezgin'in adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f2b8ef1b3914",
+   "ozet": "Altındağ Atatürk Kültür Merkezi'ndeki Sivil Toplum Kuruluşları Bölümü'nün adı \"Altındağ Atatürk Kültür Merkezi Sivil Toplum Kuruluşları Yerleşkesi\" oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:eea18a849b67",
+   "ozet": "Atatürk Kültür Merkezi'nin sivil toplum kuruluşlarına ofis, eğitim ve toplantı alanı sunan bir yerleşke olması ve adının \"Atatürk Sivil Toplum Örgütleri Yerleşkesi\" yapılması için henüz karar verilmedi; teklif Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:439ed6c75ea3",
+   "ozet": "Atatürk Mahallesi'nde Barbaros ve Hürriyet caddelerinin birleşimindeki parka, 30.10.2020 depreminde hayatını kaybeden kardeşler Feryal Özge Tekin ve Ömer Yiğit Tekin anısına \"Feryal & Ömer Tekin Parkı\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0f247625f39c",
+   "ozet": "Ergene Atatürk Mahallesi'nde 958, 943 ve 956 sokaklar arasındaki ilkokul arsasında (3522 ada 1 parsel) toplam inşaat hakkı arsa alanının 0.60 katından 2.00 katına çıktı. Binalar arsa sınırından 5 m çekilecek; 4 kat şartı kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:de781aeb3d08",
+   "ozet": "Atatürk Mahallesi 928 Sokak No:5'teki Şehit Kara Pilot Yüzbaşı Mehmet İlker Karaman Pazaryeri, dik giriş rampaları nedeniyle geçici olarak üst kısımdaki sosyal tesisin girişinde, planda açık otopark görünen alana taşınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2470ce84dd40",
+   "ozet": "Atatürk Mahallesi'ndeki 3566 ada 23 parsel, belediye sosyal tesisi alanından yeniden konut alanına çevrildi. Buraya planlanan Masalevi, Ergene Mahallesi'ndeki 3427 ada 1 parselde yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:1892d86a6ca9",
+   "ozet": "Atatürk Mahallesi'nde 958, 943 ve 956 sokaklar arasındaki ilkokul arsasında (3522 ada 1 parsel) 4 katlı bina yapılabilecek; binanın arsa sınırına bırakacağı mesafe 25 metreden 5 metreye indi, toplam inşaat hakkı arsa alanının 0.60 katından 2.00 katına çıktı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f62127c13c42",
+   "ozet": "Atatürk Mahallesi'nde 958, 943 ve 956 sokaklar arasındaki ilkokul arsasında (3522 ada 1 parsel) binanın 25 m olan çekme mesafesinin 5 m'ye inmesi ve inşaat hakkının değişmesi için henüz karar verilmedi; teklif komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:545490805993",
+   "ozet": "Bornova Atatürk Mahallesi'nde konut alanındaki 3566 ada 23 parsel numaralı arsa, Masalevi projesi için belediyenin sosyal tesis alanına çevrildi; burada konut yerine sosyal tesis yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:950a48335cca",
+   "ozet": "Atatürk Mahallesi'nde Süleymaniye Caddesi No:44/A, içkili işyeri açılabilecek yerler arasına alındı; yasal kurallara uymak şart. Karar caddenin tamamını değil, yalnızca bu adresi kapsıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:68a90aa8e61c",
+   "ozet": "Atatürk Mahallesi'nde Süleymaniye Caddesi'nin tamamında içkili yer açılmasına izin verilip verilmeyeceğine henüz karar verilmedi; 44/A numara için yapılan başvuru üzerine konu Hukuk, Esnaf, Çevre ve Sağlık komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:da60df42f9d2",
+   "ozet": "Meclis üyesi Fikret Mısırlı'nın, belediyenin 11 şirketi ile 9 restoran ve kafeteryasında hizmet kalitesini artırmak için Şirketler Komisyonu'nun çalışma yapması önerisi, somut bir konu içermediği gerekçesiyle onaylanmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": true
+  },
+  {
+   "id": "izmir-bornova:3ccce4c9b760",
+   "ozet": "Atatürk Mahallesi 928 Sokak No:5'teki sosyal tesisin yanlış yazılan adı düzeltildi: \"Şehit Kurmay Pilot Yüzbaşı\" yerine \"Şehit Kara Pilot Yüzbaşı Mehmet İlker Karaman Sosyal Tesisleri\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:3e5cb0d808a2",
+   "ozet": "Atatürk Mahallesi'nde Barbaros Caddesi'nin tamamı değil, yalnızca 103 numara (eski 131) içkili yer açılabilecek alana alındı (oy çokluğuyla). İlçe emniyeti, caddenin tamamı için güvenlik yönünden olumsuz görüş vermişti.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:e0b49ac55d63",
+   "ozet": "Atatürk Mahallesi'nde Barbaros Caddesi'nin tamamında içkili yer açılmasına izin verilip verilmeyeceğine henüz karar verilmedi; konu komisyonlara gönderildi. Başvuru 131 numara için yapılmıştı, emniyet uygun görmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:c553929c09d7",
+   "ozet": "Ergene-Atatürk Mahallesi'nde 873 Sokak ile 931 Sokak'ın kesiştiği yerdeki kamuya ayrılmış alanda 4 m x 4 m'lik doğalgaz basınç düşürme istasyonuna yer ayrıldı; yapan kurum can ve mal güvenliği için her önlemi almak zorunda.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:241415361fe3",
+   "ozet": "Atatürk Mahallesi'nde İstiklal Caddesi'nin tamamı içkili yer bölgesine alındı; caddede içkili işyeri açılmasının önü açıldı (oy çokluğuyla). İlçe Emniyet Müdürlüğü güvenlik açısından uygun görmemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:74eb17b54a89",
+   "ozet": "Ergene ve Atatürk mahallelerinde, 873 Sokak ile 931 Sokak'ın kesiştiği yerdeki kamu alanına 4 m X 4 m'lik doğalgaz basınç düşürme istasyonu yeri ayrılması için henüz karar verilmedi; İzmir Doğalgaz'ın talebi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:82d018ff29c6",
+   "ozet": "Atatürk Mahallesi'nde İstiklal Caddesi'nin tamamının içkili işyeri açılabilen bölgeye alınması için henüz karar verilmedi, konu komisyonlara gönderildi. Emniyet, güvenlik açısından uygun bulmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9fd640356192",
+   "ozet": "Atatürk Mahallesi'nde Barbaros Caddesi No:131'deki Macera Parkı'nın sosyal tesisini 5 yıl boyunca Grand Plaza şirketi işletecek; şirket ilk yıl için KDV dahil 30.000,00 TL ödeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:9248e770bd2d",
+   "ozet": "Atatürk Mahallesi 928 Sokak No:5'te yapımı tamamlanmakta olan sosyal tesise, Afrin harekatında düşen helikopterde şehit olan pilotun adı verildi: \"Şehit Kurmay Pilot Yüzbaşı Mehmet İlker Karaman Sosyal Tesisleri\".",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f03c430aeb5e",
+   "ozet": "Atatürk Mahallesi'ndeki Macera Parkı'nın macera parkuru, zipline hattı ve tırmanma duvarını 5 yıl İZULAŞ işletecek. Şirket, gelirin %30'u yerine ilk yıl KDV dahil 45.000,00 TL ödeyecek; önceki karar iptal edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:3bc53e0ec193",
+   "ozet": "Atatürk Mahallesi'ndeki Yavuz Caddesi'nin tamamında içkili yer açılmasına izin verilip verilmeyeceğine henüz karar verilmedi; konu komisyonlara gönderildi. Emniyet, güvenlik açısından uygun görmedi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fbb5328e8f6b",
+   "ozet": "Atatürk Mahallesi'nde 3558 ada 1 parseldeki Macera Parkı'nın macera parkuru ve zipline hattını 5 yıl boyunca belediye şirketi İZULAŞ işletecek; şirket, gelirin %30'unu ve bunun KDV'sini belediyeye ödeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6dd95656557c",
+   "ozet": "Bornova'da Süleymaniye Caddesi ile 906/3 Sokak'ın kesiştiği ilkokul arsasında (3564 ada 1 parsel) binanın arsa sınırına uzaklığı ve yapılaşma ölçüsünün değiştirilmesi kabul edildi; yeni ölçüler metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:423ad6b170d0",
+   "ozet": "Ergene Mahallesi'nde Süleymaniye Caddesi ile 906/3 Sokak kesişimindeki ilkokul arsasında (3564 ada 1 parsel) toplam inşaat alanı en fazla arsa büyüklüğü kadar olabilecek; güneyde binanın bırakacağı mesafe 50 metreden 10 metreye indi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:e07032801d3b",
+   "ozet": "Süleymaniye Caddesi ile 906/3 Sokak kesişimindeki 3564 ada 1 parselde, İl Milli Eğitim Müdürlüğü'nün istediği imar planı (arsada ne yapılabileceği) değişikliği için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:31ab3ab3ade8",
+   "ozet": "Atatürk Mahallesi'nde 909 Sokak'taki parka, 18/11/2017'de vefat eden dünya ve olimpiyat şampiyonu milli halterci Naim Süleymanoğlu'nun adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:11a59c202ff5",
+   "ozet": "Belediye, ortağı olduğu İZBAŞ şirketinin sermayesine 1.767.598,46 TL nakit koyacak; Atatürk Mahallesi 829/2 Sokak No:16'daki 354 m2'lik düğün salonunun kullanım hakkını da 5 yıllığına şirkete verecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:2a63c3ec08b6",
+   "ozet": "Belediyenin ortağı olduğu İZBAŞ şirketinin 2.122.396,01 TL'lik sermaye artışına katılıp katılmayacağına henüz karar verilmedi, konu komisyonlara gönderildi. Artış, Atatürk Mahallesi'ndeki 354 m2 düğün salonunun 5 yıllık kullanım hakkını da içeriyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:ef0120322aaf",
+   "ozet": "Atatürk Mahallesi 829/2 Sokak No: 16'da zemin kattaki 354 m2'lik düğün salonunun kullanım hakkı 354.797,55 TL bedelle 5 yıllığına belediyenin ortağı olduğu İZBAŞ'a verildi; bodrumdaki 286 m2'lik salon nikah salonu olacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:021050c429f6",
+   "ozet": "Atatürk Mahallesi 829/2 Sokak No: 16'daki 354 m²'lik düğün salonunun kullanım hakkının belediyenin ortak olduğu İZBAŞ şirketine verilmesine henüz karar verilmedi; bedeli belirleyecek mahkeme beklenecek. 286 m²'lik bodrum salonu nikah salonu olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:5f15c9695a8b",
+   "ozet": "Atatürk Mahallesi 829/2 Sokak No: 16'daki 354 m²'lik düğün salonunun kullanım hakkının belediye ortağı İZBAŞ'a verilmesine henüz karar verilmedi; mahkemenin bedel kararı bekleniyor. 286 m²'lik bodrum kat nikah salonu olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:ad3e733deebc",
+   "ozet": "Atatürk Mahallesi 829/2 Sokak No: 16'daki 354 m²'lik düğün salonunun kullanım hakkının belediyenin ortağı olduğu İZBAŞ şirketine verilmesine henüz karar verilmedi; bedeli belirleyecek mahkeme bekleniyor. 286 m²'lik alt salon nikâh salonu olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:0eec14d5ef1a",
+   "ozet": "Atatürk Mahallesi 829/2 Sokak No: 16'daki belediye arsasının (14035 ada 3 parsel) 14,20 m²'lik kısmını trafo yeri ve geçiş yolu olarak 30 yıl kullanma hakkı TEDAŞ'a verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:4c4bf30400e2",
+   "ozet": "Atatürk Mahallesi 829/2 Sokak No: 16'daki 286 m² ve 354 m²'lik iki düğün salonunun kullanım hakkının belediyenin ortağı olduğu İZBAŞ şirketine verilmesine henüz karar verilmedi; mahkemenin bedeli belirlemesi beklendiği için konu ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:acd66f19a5c9",
+   "ozet": "Atatürk Mahallesi'nde 954 ve 956 sokakların kesişimindeki parka, Bulgaristan'da 1984'te Türklere yönelik asimilasyona karşı yürüyüşlerde 17 aylıkken şehit olan Türkan Feyzullah anısına \"Şehit Bebek Türkan Feyzullah Parkı\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:d08b4a0459c1",
+   "ozet": "Atatürk Mahallesi 829/2 Sokak No: 16'daki 286 m² ve 354 m²'lik iki düğün salonunun kullanım hakkının 5 veya 10 yıllığına belediyenin ortağı olduğu İZBAŞ'a verilmesine henüz karar verilmedi; salonların içi döşenip mahkeme bedeli belirleyince görüşülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:2e7c775a1dc2",
+   "ozet": "Atatürk Mahallesi 829/2 Sokak No:16'daki S. Sırrı Aydoğan Kültür Merkezi'nde 354 m²'lik düğün salonunun ücreti KDV dahil 850 TL, bodrum kattaki 286 m²'lik çok amaçlı salonun ücreti KDV dahil 300 TL oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:e8aef3f898e2",
+   "ozet": "Atatürk Mahallesi 829/2 Sokak No: 16'daki 286 ve 354 m2'lik iki düğün salonunun kullanım hakkının İZBAŞ şirketine 5 veya 10 yıllığına verilmesine henüz karar verilmedi; salonların içi döşenip mahkeme bedeli belirleyene kadar ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:15aa364c2de3",
+   "ozet": "Atatürk Mahallesi 829/2 Sokak No:16'daki Sırrı Aydoğan Kültür Merkezi'nin 354 m² ve 286 m²'lik iki düğün salonunun ücretleri için henüz karar verilmedi; konu Plan ve Bütçe Komisyonu ile Esnaf Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:11a785216e9d",
+   "ozet": "Atatürk Mahallesi'nde 829/2 Sokak No:16'da açılacak kültür merkezine \"Doktor Süleyman Sırrı Aydoğan Kültür Merkezi\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:0c22046a1b8a",
+   "ozet": "Atatürk Mahallesi'ndeki 915 Sokak'ın tamamının içkili yer bölgesine alınması onaylanmadı; bu sokakta içkili işyeri açılamayacak. Emniyet de güvenlik ve asayiş açısından uygun bulmamıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:17e2f5b390d4",
+   "ozet": "Atatürk Mahallesi 829/2 Sokak No:16'daki 286 m² ve 354 m²'lik iki düğün salonunun kullanım hakkının 5 veya 10 yıllığına belediyenin ortağı olduğu İZBAŞ şirketine verilmesine henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:c5c0fd1ebddb",
+   "ozet": "Atatürk Mahallesi'nde 915 Sokak'ın tamamında içkili işyeri açılabilmesi için henüz karar verilmedi, teklif komisyonlara gönderildi. İlçe Emniyet Müdürlüğü güvenlik açısından uygun bulmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6c886fb9fd57",
+   "ozet": "Bornova Atatürk Mahallesi'nde 3558 ada 1 parsel ile 3545 ada 13 parseldeki arsalar dinlenme ve eğlenme (rekreasyon) alanı oldu; yaya üst geçidinin de imar planına eklenmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:89f0da5e74f0",
+   "ozet": "Atatürk Mahallesi'nde 3558 ada 1 parsel ile 3545 ada 13 parseldeki arsalar, hazırlanan çevre düzenleme projesi kapsamında planda dinlenme ve eğlenme (rekreasyon) alanı olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:13a4b8df9308",
+   "ozet": "Altındağ'da hizmet veren kültür merkezinin adı \"Altındağ Atatürk Kültür Merkezi\" oldu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:4f78e645e00e",
+   "ozet": "Atatürk Mahallesi'nde Ziya Gökalp Caddesi'nin tek numaralı 41-195 ve çift numaralı 38-192 kapı numaraları arasında teklifte sayılan binaların içkili yer bölgesine alınması onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:826ae941be21",
+   "ozet": "Atatürk Mahallesi'nde 893/2 ve 893/4 sokakların kesişimindeki yeşil alana, can ve mal güvenliği önlemleri alınması şartıyla 3.00 x 5.00 metrelik 1 elektrik trafosu yapılabilecek. 829 ve 830 sokakların kesişimi için istenen trafo yeri plana alınmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:b0fbf5c64874",
+   "ozet": "Atatürk Mahallesi'nde 943/2 Sokak'taki parkın adı \"30 Ağustos Zafer Parkı\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:11c4b3f63cc4",
+   "ozet": "Atatürk Mahallesi'nde 908 Sokak'taki parkın adı \"Bornova-Bialystok Dostluk Parkı\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:355c6789b517",
+   "ozet": "Atatürk Mahallesi 943/2 Sokak'taki parka \"30 Ağustos Zafer Parkı\" adının verilmesi için henüz karar verilmedi; teklif Hukuk ve Kadın Erkek Eşitliği komisyonlarına gönderildi. Parkın açılışı 30.08.2015'te yapılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:a1f68f42130c",
+   "ozet": "Atatürk Mahallesi'nde Ziya Gökalp Caddesi'ndeki 41-195 arası tek ve 38-192 arası çift kapı numaralarından listelenen yerlerin içkili yer bölgesine alınmasına henüz karar verilmedi; teklif yeniden incelenmek üzere komisyonlara gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:0d447628dc50",
+   "ozet": "Atatürk Mahallesi'nde Ziya Gökalp Caddesi'ndeki 41-195 arası tek ve 38-192 arası çift numaralardan listelenen adreslerde içkili yer açılabilmesi için henüz karar verilmedi; teklif komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:7cc9cfce751d",
+   "ozet": "Ergene ve Atatürk mahallelerinde, 829 ile 830 ve 893/2 ile 893/3 sokaklarının kesişimindeki yeşil alanlara 3.00 m x 5.00 m'lik iki elektrik trafosu yeri ayrılması için henüz karar verilmedi; Gediz Elektrik'in talebi İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1867b0c8f22a",
+   "ozet": "Atatürk Mahallesi'nde 915 ve 919 sokaklar arasında, planda konut ve çarşı alanı görünen ve daha önce kamuya bırakılmış yerler park alanına çevrildi; buraları Bornova Belediyesi kullanabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:e1cebbc02d98",
+   "ozet": "Atatürk Mahallesi'nde 918 ve 919 sokaklar arasındaki yaklaşık 2000 m²'lik alan ile güneyindeki yaklaşık 1900 m² ve 3720 m²'lik alanlar park alanı oldu; buralar planda konut ve ticaret alanı görünüyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:07ad628604d9",
+   "ozet": "Atatürk Mahallesi'nde 915 ve 919 sokaklar arasındaki, planda konut ve ticaret alanı görünen kamuya bırakılmış yerlerin belediyece kullanılabilmesi için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:262978c823a0",
+   "ozet": "4169/2 Sokak 5 numaradaki Atatürk Kültür Merkezi'nin zemin katında bulunan 17,76 m2'lik ofis, vezne olarak kullanılması için 10 yıllığına İZSU'ya verildi. Belediye ihtiyaç duyarsa ofis boşaltılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8e33cc58b99d",
+   "ozet": "Bornova Atatürk Mahallesi'nde 919 ve 927 sokakların kesişimindeki 3567 ada 31 numaralı arsanın çarşı alanından ticaret alanına çevrilmesi onaylanmadı; arsa, en fazla 5.75 metre yükseklikte yapıya izinli çarşı alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:57af56333b21",
+   "ozet": "Bornova Atatürk Mahallesi'nde 3418 ada 1 parseldeki arsa sosyal tesis alanından dini tesis alanına çevrildi; burada ibadet yeri yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ba37006472ad",
+   "ozet": "Bornova Atatürk Mahallesi'nde üzerinde cami bulunan 3418 ada 1 parsel numaralı arsa, planda sosyal bina ve tesis alanı olmaktan çıkarılıp dini tesis alanına çevrildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:2d404c8d1337",
+   "ozet": "Atatürk Mahallesi'nde 835 Sokak ile 895 Sokak arasındaki 3598 ada 9 ve 17 numaralı arsalarda ne yapılabileceğinin değişmesi istendi; henüz karar verilmedi, istek İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:eb80b57f9dfa",
+   "ozet": "Atatürk Mahallesi'nde 919 ve 927 sokakların kesişimindeki çarşı arsası (3567 ada 31 parsel) ticaret alanı oldu; toplam inşaat alanı arsanın en fazla 0.80 katı olabilecek. Arsaya konut yapılması isteği onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:102f2c3014e2",
+   "ozet": "Atatürk Mahallesi 850 sokaktaki Ata Camisi'nin bulunduğu 3418 ada 1 parsel numaralı arsada, binanın yola ve komşu arsalara bırakması gereken boşluk zorunluluğu kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:0c2838934e36",
+   "ozet": "Atatürk Mahallesi 850 Sokak'taki Ata Camii'nin arsasında (3418 ada 1 parsel) binanın yola ve komşu arsalara bırakması gereken boşlukların kaldırılması isteği için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:29d7a50259b3",
+   "ozet": "Atatürk Mahallesi 843 Sokak'ta (tapuda Ergene), 3093 ada 10 parseldeki arsaya bitişik 91,81 m²'lik yer belediye adına kaydedilip bu arsanın sahiplerine satılacak. Satış bedeli sonra belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ergene"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bf12582e8dcc",
+   "ozet": "Bornova Atatürk Mahallesi'nde 14035 ada 3 parseldeki arsa ticaret alanı olarak kalıyor, \"Çarşı\" ifadesi kalktı. 5.75 metrelik bina yüksekliği sınırı yerine, toplam inşaat alanını arsa alanı kadar (E=1.00) sınırlayan kural geldi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a9537b165bac",
+   "ozet": "Bornova Atatürk Mahallesi'nde ağaçlandırılacak alandan rekreasyon (dinlenme ve eğlence) alanına çevrilen yerin planındaki yazım hatası düzeltildi: yapıların toplam inşaat alanı arazinin en fazla %5'i olabilecek; planda yanlışlıkla %0,05 yazılmıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3577057ad396",
+   "ozet": "Atatürk Mahallesi'nde gecekondu önleme bölgesinden çıkarılan konut alanında yapı kuralları değişti: bodrum ve zemin kat en fazla 100 m² olacak, dubleksler hariç her katta tek daire olacak, arsalar sınır düzeltmesi dışında bölünüp birleştirilemeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:ac3f1e98559e",
+   "ozet": "Atatürk Mahallesi'nde Aşık Veysel Rekreasyon Alanı'nın batısındaki ağaçlandırma alanının dinlenme ve eğlenme alanına çevrilmesine eski arsa sahiplerinin itirazı reddedildi. Planda yanlış yazılan %0,05 yapılaşma sınırı %5 olarak düzeltildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:df3ba69c3894",
+   "ozet": "Atatürk Mahallesi'ndeki 14035 ada 3 numaralı arsanın belediye hizmet binaları için ayrılması teklifi hakkında henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:46cab2e827ab",
+   "ozet": "Atatürk Mahallesi'nde bir alanın dinlenme ve eğlenme alanı yapılmasına 143 ada 14 parseldeki arsanın sahipleri itiraz etti. İtiraz için henüz karar verilmedi, konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:8f4bbf8d0e4d",
+   "ozet": "Atatürk Mahallesi'ndeki gecekondu önleme bölgesi için imar planına yeni yapılaşma kuralı eklenmesi teklifi hakkında henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bf3be61f5e2e",
+   "ozet": "Bornova Atatürk Mahallesi'nde ağaçlandırılacak alan olarak ayrılan yer, dinlenme ve eğlenme (rekreasyon) alanına çevrildi; buraya yapılacak yapıların toplam inşaat alanı, arazinin %5'ini geçemeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:ad2bbe68be8f",
+   "ozet": "Atatürk Mahallesi Muhtarı Pakize Namdar'ın başvurusu üzerine, mahallede spor salonu olarak kullanılacak boş bir dükkan kiralanması kabul edildi. Belediyenin elinde uygun boş dükkan yok.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:6bdaf597adb8",
+   "ozet": "Atatürk Mahallesi'nde planda \"ağaçlandırılacak alan\" olarak görünen yer, dinlenme ve eğlenme (rekreasyon) alanına çevrildi. Üst ölçekli plandaki nota göre burada yapıların toplam inşaat alanı, arsanın % 5'ini geçemez.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0c4489140c48",
+   "ozet": "Bornova Atatürk Mahallesi'nde konut alanındaki 12 parsel numaralı arsada binaların ayrı ayrı yerine bitişik blok halinde yapılabilmesi onaylanmadı; 2 katlı, ayrı bina kuralı sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c85434ec0c0a",
+   "ozet": "Bornova Atatürk Mahallesi'ndeki yeşil alanın 3.00 x 4.00 metrelik bölümü, doğalgaz dağıtım hattının basınç düzenleme istasyonu (bölge regülatörü) için ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:773ee122f37c",
+   "ozet": "Bornova'da pazarcıların ödeyeceği yıllık yer ücreti değişti: Çamdibi Kapalı Pazaryeri 1.500,00 TL, Bornova Merkez 1.200,00 TL, Atatürk Mahallesi 600,00 TL oldu. Yerler 3 yıllığına verilecek, 3 yılın ücreti peşin alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:044670cfd75c",
+   "ozet": "Bornova'nın Atatürk Mahallesi'nde elektrik trafosu için 5.00x3.00 metrelik yer ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ad54be9c6faa",
+   "ozet": "Bornova Atatürk Mahallesi'ndeki otopark alanında 5,00 x 3,00 metrelik bir yer, elektrik trafosu için ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4d1f776f53a2",
+   "ozet": "Bornova'da Atatürk Mahallesi'nde 4.60 x 7.50 m ölçülerinde bir elektrik trafosu yeri ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1fca884ab7f7",
+   "ozet": "Bornova Atatürk Mahallesi'nde 4.60 x 7.50 m'lik elektrik trafosu yeri ayrılması için henüz karar verilmedi; öneri İmar ve Bayındırlık Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3c544c5bd2b9",
+   "ozet": "Bornova Atatürk Mahallesi'nde 4.60 x 7.50 metrelik bir alan, elektrik trafosu yeri olarak ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6f3abc3714f7",
+   "ozet": "Bornova Atatürk Mahallesi'nde 3614 ada ile 3581 ada 1 ve 2 numaralı arsaların sahiplerinin, yeni planla yapılaşma haklarının azaltıldığı yönündeki itirazı reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8e0b55d33538",
+   "ozet": "Bornova Atatürk Mahallesi'nde 3581 ada 1 ve 2 parsel ile 3614 adadaki arsalarda ne yapılabileceğini belirleyen planın değiştirilmesi kabul edildi; değişikliğin ayrıntısı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3884f0d5ba3e",
+   "ozet": "Bornova Atatürk Mahallesi'nde 919 Sokak'a bakan 3559 numaralı yapı adasının imar sınırı, daha önce yola bırakılan yerlere uyacak şekilde geriye çekildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:71942625febf",
+   "ozet": "Bornova'nın Atatürk Mahallesi'ndeki park alanı, planda piknik, mesire ve eğlence alanına çevrildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

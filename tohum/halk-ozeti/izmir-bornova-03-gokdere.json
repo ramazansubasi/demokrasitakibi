@@ -1,0 +1,151 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bornova:484ddc82e4b7",
+   "ozet": "Bornova ile Buca arasındaki yaklaşık 24091 metrelik ilçe sınırı belirlendi. Sınır Çamkule, Gökdere, Gürpınar, Kemalpaşa ve Kavaklıdere mahallelerinin Buca'ya komşu kenarından geçiyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gökdere"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kavaklıdere"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:da6d641deb6b",
+   "ozet": "Eğridere ve Gökdere mahallelerinde orman sınırları ile orman niteliğini yitirmiş yerler belirlenecek. Bölgeyi bilen bilirkişi olarak Eğridere için Ahmet Avcı (yedeği Ahmet Boğaziçi), Gökdere için Mustafa Budak (yedeği Hakkı Arlun) seçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Eğridere"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gökdere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:f6c51bd652b6",
+   "ozet": "Naldöken, Yunus Emre ve Doğanlar mahallelerindeki arsa sınırı ve harita yenileme çalışmalarında kadastro ekiplerine eşlik edecek bilirkişiler seçildi (oy çokluğuyla): İbrahim Karabacak, Selahattin Özdemir, Eyüp Küçük, Hüseyin Aslan, Mahmut Parlak, Hanife Ünal, Cemil Aksu, Şerafettin Özdemir, Nurettin Cengiz, Yahya Kuyulu, Özkan Sağlam, Seyhan Akarbulut ve Hüseyin Erçelik.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Doğanlar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Naldöken"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Yunus Emre"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bornova:1815d715060a",
+   "ozet": "Arsa ve arazi sınırlarını gösteren kadastro kayıtlarını yenileme çalışmasında görev yapacak bilirkişiler seçildi. Naldöken: Mustafa Özgen, Ali Koçkuyruk, Nihat Balkan, Durmuş Gökgen, Veli Alkan, Kemal Tahir Karaşahin; Işıklar: Necati Karabulut, Mahmut Saim Akbulut, Mustafa Çıtak, Ali Bakadul, Hüseyin Işıklı, Ali Küçükağrı; Gökdere: Darmuş Gonca, Ali Budak, Hüseyin Karaca, Durmuş Koşar, Ferudun Karataş, Hüseyin Bozkurt; Gürpınar: Osman Özdemir, Ali Özdemir, Recep Albayrak, Mustafa Tatış, Nami Satılmış, Ahmet Özdemir; Kavaklıdere: Namık Topaklı, Şerafettin Çıtak, Ferudun Çetinkaya, Mehmet Soysal, İlyas Tugay, Ahmet Kaça; Ümit: Ayhan Polat, Kasım Ünveren, Remzi Yüzügüllü, Süreyya Demirtaş, Kemal Hasret, Cemal Yılmaz; Kemalpaşa: Koray Doğru, Arif Poryaz, Özcan Tamerler, Ali Uylas, Mahir Çakır, Habip Ötünç.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gökdere"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gürpınar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Işıklar"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kavaklıdere"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Kemalpaşa"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Naldöken"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Ümit"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5afb448604c5",
+   "ozet": "Bornova'nın Gökdere Mahallesi'nde yeni açılan yola \"Kızılcık Sokak\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gökdere"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7124f2ddfb94",
+   "ozet": "Bornova'nın Çamkule, Egemenlik ve Gökdere mahallelerinde, orman idaresinden 2 yıllık ön izin alınan yaklaşık 9,7 hektarlık alana köpek bakım ve rehabilitasyon merkezi yapılabilmesi için plan kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Egemenlik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gökdere"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e0abd471c46c",
+   "ozet": "Bornova'nın Çamkule, Egemenlik ve Gökdere mahallelerinde, orman idaresinden 2 yıllık ön izin alınan yaklaşık 9.7 hektarlık alana köpek bakım ve rehabilitasyon merkezi yapılabilmesini sağlayan plan kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bornova",
+     "mahalle": "Egemenlik"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Gökdere"
+    },
+    {
+     "ilce": "Bornova",
+     "mahalle": "Çamkule"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

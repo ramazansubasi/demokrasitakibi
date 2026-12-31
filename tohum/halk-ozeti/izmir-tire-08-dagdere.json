@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-tire:cc276c4b722e",
+   "ozet": "Dağdere Mahallesi'nde 129 ada 5 ve 6 parsel numaralı taşınmazlar, belediye hizmetlerinde kullanılmak üzere belediyenin 5 yıllık imar ve satın alma (kamulaştırma) programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Dağdere"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

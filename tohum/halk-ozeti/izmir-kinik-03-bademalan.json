@@ -1,0 +1,65 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:4d3c57a9f2e9",
+   "ozet": "Kınık'ın ilçe sınırındaki Bademalan, Balaban, Cumalı, Dündarlı, Fatih, İbrahimağa, Musacalı, Osmaniye, Örtülü, Poyracık, Sucahlı, Yayakent ve Yeni mahallelerinin adres sisteminde kullanılacak dijital harita sınırları kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Bademalan"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Balaban"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Cumalı"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Dündarlı"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Fatih"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Musacalı"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Osmaniye"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Poyracık"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Sucahlı"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Yayakent"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Yeni"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Örtülü"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "İbrahimağa"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

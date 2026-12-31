@@ -1,0 +1,112 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:af8b602c6751",
+   "ozet": "Belediyenin 2025 bütçesi 1.670.000.000,00 TL oldu; 185.000.000,00 TL'si borçlanmayla karşılanacak. Ayaskent'teki yeni düğün salonunun kirası hafta içi 10.000,00 TL'den 18.000,00 TL'ye, hafta sonu 14.000,00 TL'den 30.000,00 TL'ye çıktı.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ayaskent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:aba3f3cff6a6",
+   "ozet": "Kaşıkçı Mahallesi'nde belediyeye ait 103 ada 1 parsel numaralı tarla, mezarlık yapılmak üzere İzmir Büyükşehir Belediyesi'ne bedelsiz verildi. Amacı dışında kullanılır ya da başkasına devredilirse geri alınabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kaşıkçı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:8a417af3e7b8",
+   "ozet": "Belediyenin 2024 bütçesinde gider 1.180.262.000,00 TL, gelir 876.898.000,00 TL olarak belirlendi; aradaki 303.364.000,00 TL borçla karşılanacak. 2024 ücretleri de belirlendi: gezici seyyar izin belgesi 3.000,00 TL'den 5.000,00 TL'ye çıkıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a5cf239d4e33",
+   "ozet": "Bergama'nın Kaşıkçı Mahallesi'ndeki bir taşınmazın elektrik ihtiyacı için dağıtım hattını Büyükşehir kuracak; GDZ Elektrik Dağıtım ile yapılacak sözleşme kabul edildi, imza yetkisi Büyükşehir Belediye Başkanı'na verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kaşıkçı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:3ac2069318a1",
+   "ozet": "2023 bütçesi 533.000.000,00 TL gider, 482.000.000,00 TL gelirle hazırlandı. 2023 tarifesinde kapalı pazarda 1. sınıf yerin gider payı 8.500,00 TL'den 10.000,00 TL'ye, üreticininki 600,00 TL'den 700,00 TL'ye çıkıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:03e203576f99",
+   "ozet": "Bergama'nın Kaşıkçı Mahallesi'ndeki çöp depolama tesisinin (Bergama Düzenli Katı Atık Depolama Tesisi) alanının büyütülmesi kabul edildi; burada çöpten çıkan gazla (biyogaz) enerji üreten bir tesis de yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kaşıkçı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:097e04881edd",
+   "ozet": "Bergama Kaşıkçı Mahallesi'ndeki 279.362,78 m²'lik çöp depolama alanına Bergama, Dikili ve Kınık'ın çöpleri için geri kazanım ve elektrik üretim tesisi kurulması kabul edildi; iş ihaleye çıkacak, tesis 15 yıl kira karşılığı işletilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kaşıkçı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:305335ad96b2",
+   "ozet": "Kaşıkçı Mahallesi'nde belediyeye ait 106 ada 4 parseldeki 6.736,00 m²'lik tarlanın 25,00 m²'lik kısmı, yeni su kuyusu açılması için İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kaşıkçı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a441a4729136",
+   "ozet": "Bergama'nın Kaşıkçı Mahallesi'ndeki göletten tarla sulayanlar 2016'da dekar başına 60,00 TL ödeyecek; ücretin %25'i peşin, kalan %75'i Kasım ayında alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kaşıkçı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:64e0cfdcb9cb",
+   "ozet": "Kaşıkçı Mahallesi'ndeki sulama göletinden tarla sulamak için alınan suyun ücreti 2016 yılında dekar başına 60,00 TL oldu. Ücretin %25'i peşin, kalan %75'i Kasım ayında ödenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Kaşıkçı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:667e624fb374",
+   "ozet": "Kaşıkçı Mahallesi'nde tarlaların sulama suyu ücretleri için henüz karar verilmedi; konu incelenmek üzere Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

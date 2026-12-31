@@ -37,6 +37,8 @@ GENEL_ADLAR = {
     "belediye", "belediyesi", "belediyesinin", "büyükşehir", "meclis", "meclisi", "mahalle", "mahallesi",
     "mahalleleri", "sokak", "sokağı", "sokakları", "cadde", "caddesi", "bulvarı", "park", "parkı",
     "başkanlığı", "başkanı", "müdürlüğü", "ilçe", "ilçesi", "istanbul", "türkiye", "mah", "sok", "cad",
+    # kısaltmaların açılımı: "Av." → Avukat, "Koop." → Kooperatifi
+    "avukat", "doktor", "profesör", "vekili", "şirketi", "limited", "kooperatifi", "camii", "camisi",
 }
 # Hukuk dili: sade karşılığı olan sözcükler
 HUKUK_DILI = ["mezkur", "müdürlüğünce", "tadilen", "istinaden", "binaen", "işbu", "muhtelif",
@@ -46,6 +48,8 @@ HUKUK_DILI = ["mezkur", "müdürlüğünce", "tadilen", "istinaden", "binaen", "
 
 
 # Sonunda "2." gibi sıra sayısı kalan parça. "... No:14." ve "... 1.200." cümle sonudur.
+# "M. Kemal", "Ord. Prof. Dr. ...", "Deri San. Tic. A.Ş. ..." kısaltmaları da cümleyi bitirmez.
+_KISALTMA = re.compile(r"(?:^|[\s(\"“.])(?:[A-ZÇĞİÖŞÜ]|Dr|Av|Prof|Doç|Ord|Yrd|Op|Uz|Dt|Müh|Mim|Sn|St|San|Tic|Ltd|İnş|Şti|Org|Alb|Yzb|Ütğm|Mah|Cad|Sok)\.$")
 _SIRA_SAYISI = re.compile(r"(?:^|[\s(\"“])\d{1,3}\.$")
 
 
@@ -55,7 +59,7 @@ def cumleler(s: str) -> list[str]:
     sonuc: list[str] = []
     for p in parca:
         # "2. Etap 3. Bölge", "50. Yıl" gibi sıra sayılarından sonra cümle bitmez
-        if sonuc and _SIRA_SAYISI.search(sonuc[-1]):
+        if sonuc and (_SIRA_SAYISI.search(sonuc[-1]) or _KISALTMA.search(sonuc[-1])):
             sonuc[-1] += " " + p
         else:
             sonuc.append(p)

@@ -1,0 +1,21 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:9cc8ab92fd06",
+   "ozet": "Belediyenin Ayaskent'teki 3.403,00 m²'lik (196 ada 13 parsel) ve Ferizler'deki 1.630,00 m²'lik (136 ada 1 parsel) tarlalarının satılması kabul edildi. Satıştan önce tarlaların değeri belirlenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ayaskent"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ferizler"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

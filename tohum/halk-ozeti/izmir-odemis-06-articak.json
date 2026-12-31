@@ -1,0 +1,83 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:73005bd274d4",
+   "ozet": "Ödemiş'in Mursallı, Günlüce, Dolaylar, Çağlayan ve Artıcak mahallelerindeki Subatan Yaylası Küme Evleri'nin adının başına kendi mahallesinin adı eklendi (ör: \"Mursallı Subatan Yaylası Küme Evleri\"); kapı numaraları mahalleler arasında çakışıyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Artıcak"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Dolaylar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Günlüce"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Mursallı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çağlayan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:68bf631eba7e",
+   "ozet": "Mursallı, Günlüce, Dolaylar, Çağlayan ve Artıcak'taki Subatan Yaylası Küme Evleri'nin adının başına kendi mahallesinin adının eklenmesi (ör. Mursallı Subatan Yaylası Küme Evleri) kabul edildi; son kararı İzmir Büyükşehir Belediye Meclisi verecek.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Artıcak"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Dolaylar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Günlüce"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Mursallı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çağlayan"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:753f715ebd4a",
+   "ozet": "Belediyenin Umurbey, Artıcak, Bıçakçı, Kutlubeyler, Konaklı, Demircili, Ortaköy, Küçükavulcuk ve Kemer mahalleleri ile listede \"Derebebekler\" diye geçen yerdeki 26 arsa, tarla, bahçe ve benzeri taşınmazı satılacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Artıcak"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bıçakçı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kemer"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

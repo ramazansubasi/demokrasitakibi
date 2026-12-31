@@ -1,0 +1,62 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:ae873ade70d5",
+   "ozet": "Foça'da aynı adı taşıyan yollar ayrıştırıldı: Fevzi Çakmak Mahallesi'ndeki İsmetpaşa Sokağı'nın adı İnönü Sokak oldu, Kemal Atatürk Mahallesi'ndeki İsmet Paşa Caddesi'nin adı değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Fevzi Çakmak"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Kemal Atatürk"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-foca:2ef64b87bbc5",
+   "ozet": "Cumhuriyet, Kozbeyli, Ilıpınar, Mareşal Fevzi Çakmak, Kemal Atatürk, Kazım Dirik ve Yenibağarası mahallelerinin sınırlarının belirlenmesi için henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-foca:642348f67857",
+   "ozet": "Cumhuriyet, Kozbeyli, Ilıpınar, Mareşal Fevzi Çakmak, Kemal Atatürk, Kazım Dirik ve Yenibağarası mahallelerinin sınırları, komşu Aliağa ve Menemen ilçeleriyle varılan anlaşma dikkate alınarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Foça",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Ilıpınar"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Kazım Dirik"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Kemal Atatürk"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Kozbeyli"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Mareşal Fevzi Çakmak"
+    },
+    {
+     "ilce": "Foça",
+     "mahalle": "Yenibağarası"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

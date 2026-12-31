@@ -1,0 +1,23 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bayindir:928303df24c2",
+   "ozet": "Çamlıbel Mahallesi'ne tarımsal sulama suyu hattı kurulacak ve sondaj kuyusu açılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Çamlıbel"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayindir:aea6fc5d14f3",
+   "ozet": "Çamlıbel Mahallesi'nde tarımsal sulama suyu hattı kurulması ve sondaj kuyusu açılması için henüz karar verilmedi; konu görüşülmek üzere Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-aliaga:d6b508eb3f98",
+   "ozet": "Kurtuluş Mahallesi, Güzelhisar Caddesi No:41/1'deki yapının 10 yıllığına Ağrılılar Derneği'ne kiralanması için henüz karar verilmedi; talep Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c0a38701356f",
+   "ozet": "Aliağa Kurtuluş Mahallesi'nde 299 Sokak'a cephesi olan arsalardaki binaların zemin katlarında, yönetmelikte sayılan türden ticari işyerleri açılabilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Kurtuluş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e43c40ea6da3",
+   "ozet": "Aliağa Kurtuluş Mahallesi'nde 299 Sokak'taki 7459 numaralı arsada zemin katın ticari olarak kullanılması onaylanmadı; gerekçe, tek bir arsa için böyle bir uygulama yapılamaması.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Kurtuluş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:98398924b2b8",
+   "ozet": "Aliağa Kurtuluş Mahallesi'ndeki Profesör Doktor Zekeriya Aydın Sokağı'nın adının eski numarası olan 303 olarak değiştirilmesi onaylanmadı; sokağın adı aynı kalıyor. Talebi mahalle muhtarı Mehmet İşlek yapmıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Kurtuluş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:370a84043f43",
+   "ozet": "Aliağa Kurtuluş Mahallesi'ndeki 981 ada 1 parsel numaralı arsa belediye hizmet alanı olarak kalıyor; ancak buraya artık sosyal ve kültürel tesisler de yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Kurtuluş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e3471f11b27d",
+   "ozet": "Aliağa Kurtuluş Mahallesi'ndeki 981 ada 1 parsel numaralı arsa, belediye hizmetlerine ayrılan alan olarak belirlendi; arsa için plana ek bir yapılaşma notu da konuldu, notun içeriği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Kurtuluş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1a7c2f62e8ce",
+   "ozet": "Aliağa Kurtuluş Mahallesi'nde Aliağa Belediyesi'ne ait 847 ada 2 parsel numaralı arsa, 5 katlı bitişik konut alanından yeşil alana çevrildi; burada artık konut yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Kurtuluş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c2a9ffed2e98",
+   "ozet": "Kurtuluş Mahallesi'nde 2528, 4930 ve 4929 numaralı arsaların arasından geçip otoparkta biten 8 metrelik yol, imar planından kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Kurtuluş"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bdc76ca87f1e",
+   "ozet": "Aliağa'da Kurtuluş Mahallesi, Kültür Mahallesi'nin Cici Sokak çevresi ve Yeni Mahalle'nin Örnekkent bölgesi kentsel dönüşüm alanı ilan edildi. TOKİ ve Aliağa Belediyesi ile yapılacak protokolü belediye meclisi ayrıca değerlendirecek.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Kurtuluş"
+    },
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Kültür"
+    },
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

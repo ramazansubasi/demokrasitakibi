@@ -1,0 +1,65 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:49f8f7213078",
+   "ozet": "Bergama'nın Örenli Mahallesi'nde 71 aktif üyesinden süt toplayan Tarımsal Kalkınma Kooperatifi'ne, biri 2000 diğeri 1000 litrelik sabit süt soğutma tankı sağlanması için yapılacak anlaşma kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Örenli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:57b3426232c5",
+   "ozet": "Gülsüm Dönmez'in Örenli Mahallesi'ndeki 150 ada 23 parsel numaralı 2.942,59 m²'lik tarlayı belediyeye bağışlaması kabul edildi; şartlara göre tarla satılmayacak, içindeki hayrat çeşme korunup yaşatılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Örenli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0046d9f3bfdd",
+   "ozet": "Bergama'nın Örenli Mahallesi ve yakın çevresindeki üreticiler için 1 dal parçalama makinesi ve 1 adet 5 tonluk hayvan gübresi dağıtma makinesi konusunda Örenli Tarımsal Kalkınma Kooperatifi'yle iş birliği yapılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Örenli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:0f74939d53f6",
+   "ozet": "Örenli Mahallesi'ndeki 321 parselin 200,00 m²'si ile Karahıdırlı Mahallesi'ndeki 954 parselin 100,00 m²'si, içme suyu arıtma tesisleri yapılması için bedelsiz olarak İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Karahıdırlı"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Örenli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:021c01f60bc1",
+   "ozet": "Bergama'nın Örenli Mahallesi'nde 120 ortağından süt toplayan Tarımsal Kalkınma Kooperatifi'ne, mevcut tankları yetmediği için 3.000 litrelik 1 sabit süt soğutma tankı verilecek; tankı belediye karşılayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Örenli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

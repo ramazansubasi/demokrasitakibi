@@ -1,0 +1,29 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:580d76a46731",
+   "ozet": "Çeşme'de Alaçatı, Germiyan, Ildır ve Karaköy mahallelerinin konuma dayalı adres sisteminde kullanılacak dijital harita sınırları, Çeşme Belediye Meclisi'nin onayladığı haliyle kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Alaçatı"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Germiyan"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Ildır"
+    },
+    {
+     "ilce": "Çeşme",
+     "mahalle": "Karaköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

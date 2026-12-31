@@ -1,0 +1,292 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:02444593250c",
+   "ozet": "Torbalı'da İnönü, Pancar, Subaşı, Yazıbaşı ve Çaybaşı dahil listedeki mahalleler kırsal mahalle sayıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Demirci"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Dirmil"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Düverlik"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Eğerci"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Gazi Mustafa Kemal"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Göllüce"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Helvacı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Kaplancık"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakızlar"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karaot"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Kazım Karabekir"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Kuşçuburun"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Kırbaş"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Naime"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ormanköy"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ortaköy"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Pamukyazı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Pancar"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Saipler"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Sağlık"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Subaşı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Taşkesik"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Tulum"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Türkmenköy"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yazıbaşı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yeniköy"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yeşilköy"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yoğurtçular"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "İnönü"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "İstiklal"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Şehitler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:844e64f85d96",
+   "ozet": "Ahmetli'den Yoğurtçular'a listedeki mahallelerin belirlenen alanları \"kırsal mahalle\", İnönü'deki alan \"kırsal yerleşik alan\" sayıldı. Buralardaki kırsal özellik taşımayan konut, ticaret, turizm ve sanayi yapıları indirim ve muafiyet alamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Demirci"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Dirmil"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Düverlik"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Eğerci"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Gazi Mustafa Kemal"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Göllüce"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Helvacı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Kaplancık"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakuyu"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karakızlar"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Karaot"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Kazım Karabekir"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Kuşçuburun"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Kırbaş"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Naime"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ormanköy"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ortaköy"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Pamukyazı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Pancar"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Saipler"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Sağlık"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Subaşı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Taşkesik"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Tulum"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Türkmenköy"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yazıbaşı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yeniköy"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yeşilköy"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yoğurtçular"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "İnönü"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "İstiklal"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Şehitler"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

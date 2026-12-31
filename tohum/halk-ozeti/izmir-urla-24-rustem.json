@@ -1,0 +1,779 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-urla:0e698b1178af",
+   "ozet": "Yağcılar, Demircili, Denizli, Rüstem ve Özbek'te 30 ve 31 Temmuz 2024'te yanan orman alanlarının yeniden ağaçlandırılması için kamu kurumları, üniversiteler, dernekler ve kooperatiflerle iş birliği yapma yetkisi Belediye Başkanı'na verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Denizli"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Özbek"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:7150136c069e",
+   "ozet": "Rüstem Mahallesi'nde 4173 ada 1 parselin doğusundaki imar sınırının sit sınırına göre düzenlenmesi ve taşıt yolu sağlanması onaylanmadı. Başvuruyu Ahmed Elakdar adına vekili Mükerrem Leloğlu yapmıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9b65722dc774",
+   "ozet": "Urla'da Rüstem ve İskele mahallelerinin ortak yolu olan Bebek Sokak, bugünkü bitiş noktasından kuzeye doğru, Denizli, Rüstem ve İskele mahallelerinin sınırlarının kesiştiği noktaya kadar uzatılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Denizli"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "İskele"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:856702101293",
+   "ozet": "Rüstem Mahallesi'nde 4173 ada 1 parseldeki arsanın doğusunda 10 metrelik araç yolunun devam etmesi, güneyinde de 10 metrelik araç yolu planlanması için henüz karar verilmedi; konu daha detaylı incelenmek üzere ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:db8e04755634",
+   "ozet": "Rüstem Mahallesi'nde 4231 ada 1 parseldeki 2.000,21 m²'lik belediye arazisi, hizmet binası yapması ve iş makinesi, araç ve ekipmanlarını yerleştirmesi için 25 yıllığına İzmir Su ve Kanalizasyon İdaresi'nin kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:d710bc97a3e7",
+   "ozet": "Rüstem Mahallesi'nde 4231 ada 1 parseldeki 2.000,21 metrekarelik belediye arsasının 25 yıllığına İZSU'nun kullanımına verilmesi için henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:214cf9bd9f76",
+   "ozet": "Rüstem Mahallesi'nde park alanı olarak belirlenen 4210 ada 5 parsel numaralı arsanın belediyece parayla satın alınması talebi, 5 yıllık imar programı bulunmadığı için reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:2984857652f1",
+   "ozet": "Rüstem Mahallesi'nde park alanı olarak belirlenen 4210 ada 5 parsel numaralı arsayı belediyenin parayla satın alıp almayacağına henüz karar verilmedi; konu incelenmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:3ac3d9a24c85",
+   "ozet": "Rüstem Mahallesi'nde Barbaros Sokak'taki 4209 ada 1 parsel, 4207 ada 1 parsel ve 4206 ada 4 parsel numaralı arsaların arasında kalan yeşil alana \"Sevgi Parkı\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c478d3e40f2a",
+   "ozet": "Urla'nın Rüstem Mahallesi'ndeki 4215 ada 10 parsel numaralı arsanın yeni konut alanı yapılması, İl Tarım ve Orman Müdürlüğü'nün görüşü doğrultusunda onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:09eaa8760eab",
+   "ozet": "Urla'nın Rüstem Mahallesi'nde 4187 ada 21, 22, 23, 24 ve 25 numaralı arsalardaki imar planı sınırı, yenilenen tapu haritasındaki (kadastro) değişikliklere göre yeniden düzenlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:78cb41591465",
+   "ozet": "Rüstem Mahallesi'nde Huzur Sokak No:23 içkili işletme açılabilecek yerler arasına alındı. Talep No:17 ile No:24 arasındaki tüm binalar içindi; yalnızca No:23 kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:72ff2f144822",
+   "ozet": "Rüstem Mahallesi'nde Huzur Sokak'ın 17 ile 24 numaraları arasının içkili yerler bölgesine alınması için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:41ece0c661b4",
+   "ozet": "Rüstem Mahallesi'nde 4187 ada 21, 22, 23, 24 ve 25 parsel numaralı arsaların tapu haritası yenilenince sınırları değişmişti; imar planının sınırı da bu yeni arsa sınırlarına göre düzeltildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:5777997e2212",
+   "ozet": "Rüstem Mahallesi'nde 4187 ada 21, 22, 23, 24 ve 25 numaralı arsalarda ne yapılabileceğini belirleyen planın değiştirilmesi için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:079001fab15d",
+   "ozet": "Urla'nın Rüstem Mahallesi'ndeki 4222 ada 1 parsel numaralı arsa için hazırlanan yapılaşma planı onaylanmadı; planda yeterli altyapı ve sosyal hizmet alanı ayrılmamıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:a669d0b78e37",
+   "ozet": "Rüstem Mahallesi'ndeki Çiçek Sokak'ın tamamı içkili işyeri açılabilecek yerler arasına alındı. Başvuru 2/1, 2/2, 4 ve 5 numaralardaki işyeri için yapılmıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:6fb44f2b475b",
+   "ozet": "Rüstem Mahallesi Çiçek Sokak'taki 2/1, 2/2, 4 ve 5 numaralı işyerlerinin içkili yer açılabilen bölgeye alınması için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:92161adcbbed",
+   "ozet": "Rüstem Mahallesi'ndeki 4222 ada 1 parsel numaralı arsada (eski 456 ada 5 parsel) yapılaşma koşullarını belirleyen ayrıntılı imar planı kabul edildi; arsada ne yapılabileceği karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:48b5b8d18f9c",
+   "ozet": "Rüstem Mahallesi'ndeki 4222 ada 1 parsel numaralı arsada (eski 456 ada 5 parsel) ne yapılabileceğini belirleyecek plan için henüz karar verilmedi; ilgili kurumların görüşleri tamamlanmadığından konu ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:f0ee9f83b04b",
+   "ozet": "Rüstem Mahallesi'ndeki 4222 ada 1 parsel numaralı arsada (eski 456 ada 5 parsel) ne yapılabileceğini belirleyen plan teklifi için henüz karar verilmedi; teklif incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d6062daa7f68",
+   "ozet": "Rüstem Mahallesi'nde resmî kurum alanındaki 4217 ada 3 parselde (eski 459 ada 42 parsel) yükseklik sınırı 8 metreden 3 kata, arsa alanına göre yapılabilecek inşaat oranı 0.75'ten 1.00'e çıkarıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:0517773475d4",
+   "ozet": "Rüstem Mahallesi'nde Koca Dere Sokak'ın No:80 ile No:82 arasında kalan kısmı içkili yerler haritasına eklendi; No:82/6'daki işyerinin de yer aldığı bu bölümde içkili işyeri çalıştırılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:9621098420f2",
+   "ozet": "Rüstem Mahallesi'nde Kocadere Sokak No:82/6 adresinin içkili yer açılabilecek bölgeye alınması için henüz karar verilmedi; konu İmar, Hukuk ile Kent ve Çevre komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:20ff7c25e82f",
+   "ozet": "Rüstem Mahallesi'nde 628 ada 89 parselde plan sınırının arsa sınırına çekilmesi onaylanmadı. Arsa zaten plan içinde sayıldığı için imar durumu ve yapı ruhsatı başvuruları mevcut plana göre sürecek; 44 parsel ise planın dışında.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:6a8ff6a4325e",
+   "ozet": "Rüstem Mahallesi'nde Çiçek Sokak No:5'teki işyerinin içkili olarak çalışabilmesi için içkili yerler krokisine eklenmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:8f32524bb214",
+   "ozet": "Rüstem Mahallesi'nde Çiçek Sokak No:4, No:2/2 ve No:2/1 adresindeki işyerinin içkili olarak çalışabilmesi için içkili yerler haritasına eklenmesi onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:6ceeadebcc97",
+   "ozet": "Rüstem Mahallesi'nde Çiçek Sokak No:5'in içkili yer açılabilecek yerler arasına alınması için henüz karar verilmedi; konu incelenmek üzere İmar, Kent ve Çevre ile Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:838b3c05656b",
+   "ozet": "Rüstem Mahallesi'nde Çiçek Sokak 4, 2/1 ve 2/2 numaraların içkili işletme açılabilecek yerler arasına alınması için henüz karar verilmedi; konu İmar, Kent ve Çevre ile Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:d690d6da5993",
+   "ozet": "Rüstem Mahallesi'nde Hazine'ye ait 459 ada 42 parsel numaralı arsada ne yapılabileceğini değiştirecek plan için henüz karar verilmedi; konu İmar, Kent ve Çevre ile Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:f3fd0716980f",
+   "ozet": "Rüstem Mahallesi'nde 628 ada 89 parsel numaralı arsada ne yapılabileceğinin değişmesi teklifi için henüz karar verilmedi; teklif incelenmek üzere İmar, Kent ve Çevre ile Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7e8d7d9e77e1",
+   "ozet": "Songül Bağkuran'ın başvurusu üzerine, Urla Rüstem Mahallesi'ndeki 2018/14 numaralı sokağa trafik kazasında yitirilen Çağlar Yılmaz'ın adı temsili olarak, bir tabelayla verilecek. Üyeler Nilay Kökkılınç ve Hakan Yıldız ismin verilmesini savunmuştu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:c34d740cc67c",
+   "ozet": "Rüstem Mahallesi'nde Sefa Sokak'ın No:13 ile No:15 arasında kalan kısmı içkili yer açılabilecek bölgeye alındı; No:13/1'deki Urla Şavkar Yaşam Köyü şirketinin işyeri için içkili çalışma yolu açıldı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:f4c72cec1948",
+   "ozet": "Rüstem Mahallesi'nde Sefa Sokak No:13/1 adresinin içkili yer açılabilecek alanlara eklenmesi için henüz karar verilmedi; konu incelenmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ea1e90ad1136",
+   "ozet": "Urla'nın Rüstem Mahallesi'ndeki 628 ada 96 parsel numaralı arsa için Urla Belediye Meclisi'nin aldığı karar onaylanmadı; arsanın imar planının onay ve ilan belgelerine ulaşılamadığı için planın iptal edilemeyeceği belirtildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:bcfb934b1e9e",
+   "ozet": "Rüstem Mahallesi'nde 628 ada 96 parsel numaralı arsadaki imar işlemlerine, daha önce olduğu gibi 1/5000 ölçekli genel imar planına göre devam edilmesi kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:17675656158f",
+   "ozet": "Rüstem Mahallesi'ndeki 628 ada 96 parsel numaralı arsayla ilgili daha önce alınan meclis kararının yeniden değerlendirilmesi konusunda henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:cd96ebf9539c",
+   "ozet": "Rüstem Mahallesi'ndeki 628 ada 96 parsel numaralı arsanın yapılaşma planıyla ilgili talep reddedildi; plan için alınmış bir meclis kararı bulunamadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7728ef5be5ed",
+   "ozet": "Urla'nın Rüstem Mahallesi'nde, Bilgi Sokak'tan doğuya doğru 619 ada 10 numaralı arsaya kadar uzanan yolun adı \"Püren Sokak\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:86ac695ca459",
+   "ozet": "Rüstem Mahallesi'ndeki 628 ada 96 parsel numaralı arsanın imar planı için henüz karar verilmedi, konu ertelendi. Onaylı plan paftası var ama plana ait meclis kararı bulunamadığından konu daha ayrıntılı incelenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:3850d5c594ac",
+   "ozet": "Rüstem Mahallesi'ndeki 628 ada 96 parsel numaralı arsada ne yapılabileceğini belirleyen plan için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:eb845d3152b9",
+   "ozet": "Rüstem Mahallesi'nde 617 ada 3 parseldeki arsanın cephesindeki sokağa, burada inşaat yapacak Hamza Niyazi Öndes'in isim verilmesi talebi üzerine \"Püren\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:1a78dcfc78dd",
+   "ozet": "Rüstem Mahallesi'nde 617 ada 3 parseldeki yola isim verilmesi konusunda henüz karar verilmedi; konu incelenmek üzere Hukuk ve İmar komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:2e4acc1cf60c",
+   "ozet": "Rüstem Mahallesi'nde Pınarlı Sokak'ın 2 ile 4 numaraları arası içkili işyeri açılabilecek yerlere eklendi. Gülden Bozkurt'un buradaki işyeri için yaptığı başvuru kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:9b99079d60fd",
+   "ozet": "Gülden Bozkurt'un, Rüstem Mahallesi Pınarlı Sokak No: 2'deki işyerinin içkili yerler bölgesine alınması talebi için henüz karar verilmedi; konu incelenmek üzere İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2365874a01a1",
+   "ozet": "Urla'nın Rüstem Mahallesi'nde Huzur ve Bilim sokakları arasında kalan, 622 ada 2 numaralı arsanın baktığı isimsiz yola \"Balaban Sokak\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:701422441984",
+   "ozet": "Rüstem Mahallesi'nde belediyeye ait 639 ada 2 parsel numaralı 99 m²'lik arsanın, bitişikteki 1 parselin sahibi Merih Balaban'a satılması kabul edildi. Arsaya tek başına bina yapılamıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:da0d7a66bc4e",
+   "ozet": "Rüstem Mahallesi'ndeki belediyeye ait 639 ada 2 parsel numaralı arsanın satın alınma talebi için henüz karar verilmedi; konu incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b3f1e3e70d5d",
+   "ozet": "Rüstem Mahallesi'nde yapımı süren adliyenin bitişiğindeki 459 ada 41 parselin öğretmenevi alanından resmî kurum alanına çevrilmesi onaylanmadı; arsa planda öğretmenevi alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:64e35d7796c1",
+   "ozet": "Rüstem Mahallesi'nde yapımı süren adliyenin yanındaki, planda öğretmenevi için ayrılan arsanın (459 ada 41 parsel) resmi kurum alanına çevrilmesi kabul edildi; değişiklik, hazırlanan yeni Urla Merkez imar planında yapılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:eb16f700e2a7",
+   "ozet": "Rüstem Mahallesi'nde yapımı süren adliyenin yanındaki, öğretmenevi için ayrılmış 459 ada 41 parselin resmi kurum alanına çevrilmesi için henüz karar verilmedi; konu gündemde bırakıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0c5f23d14e8e",
+   "ozet": "Rüstem Mahallesi'nde öğretmen evi için ayrılan 459 ada 41 parseldeki arsanın resmi kurum alanına çevrilmesi, Milli Eğitim Bakanlığı'ndan görüş alınmadığı için onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:62018f81d783",
+   "ozet": "Rüstem Mahallesi'nde yapımı süren adliye binasının bitişiğindeki 459 ada 41 parsel numaralı Hazine arsası, öğretmenevi ve sosyo-kültürel tesis alanı olmaktan çıkarılıp resmî kurum alanına çevrildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:759f838c0452",
+   "ozet": "Rüstem Mahallesi'ndeki 459 ada 41 parsel numaralı arsada ne yapılabileceğini değiştirecek plan önerisi için henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:ae6110f97a6f",
+   "ozet": "Rüstem Mahallesi muhtarı ve sakinlerinin Rüstem Mahallesi'ne bağlanma isteği, adres kayıtlarında karışıklığa yol açacağı gerekçesiyle kabul edilmedi; mahalle sınırları değişmiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-urla:cda099ba5ea7",
+   "ozet": "Rüstem Mahallesi'ne bağlanmak isteyen sakinlerin talebi üzerine mahalle sınırının belirlenmesi konusunda henüz karar verilmedi; konu incelenmek üzere İmar ve Hukuk Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:73804e73085e",
+   "ozet": "Urla Rüstem Mahallesi'nde 456 ada 2, 3 ve 4 numaralı arsalarda imar planı sınırının değiştirilmesi onaylanmadı; değişiklik, plandaki 10 metrelik taşıt yolunun kalkmasına yol açıyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:93a9eb585148",
+   "ozet": "Urla'da Yelaltı Mahallesi'ndeki 646 ada 34 ve 65 parsellerin sahipleri Elif Turgut ile Sami Kurt'un ve Rüstem Mahallesi'ndeki 583 ada 12 parselin sahibi Ahmed Elekdar'ın İzmir geneli çevre düzeni planının kurallarına itirazları reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Yelaltı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9e0ffa01ac0b",
+   "ozet": "Urla'nın İskele, Rüstem ve Altıntaş mahallelerindeki arsa sahiplerinin İzmir geneli çevre düzeni planına itirazları reddedildi; plan, İskele'de 52 ada 27 parsel ve Altıntaş'ta 415 ada 8 parsel gibi itiraz edilen arsalar için değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Altıntaş"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "İskele"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2aaf1b609e7b",
+   "ozet": "Urla Rüstem Mahallesi'nde, 183 ada 3 parselden sahibinin onayı alınmadan geçirilen 10 metrelik taşıt yolunun 456 ada 2, 3 ve 4 parsellere kaydırılması, dosyada yeterli bilgi ve belge bulunmadığı için onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:45f32a6d31ba",
+   "ozet": "Urla Rüstem Mahallesi'nde 460 ada 212 parsel numaralı arsa (komisyon raporunda 22 parsel yazıyor), yeni konut yapımına ayrılan alandan çıkarılıp askeri alana katıldı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bd2f8419585a",
+   "ozet": "Urla Rüstem Mahallesi'nde Hazine'ye ait 1485 ada 3 ve 459 ada 10 parselin resmî tesis alanında inşaat yoğunluğu 0,50'den 0,75'e çıktı, yükseklik sınırı 8 metre oldu. İstenen 1,50 yoğunluk ve 4 kat onaylanmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:81993076a566",
+   "ozet": "Rüstem Mahallesi'ndeki 454 ada 17 ve 18 numaralı arsaların sahibi Nurullah Ercan'ın, İzmir'in yapılaşma kurallarını belirleyen kent planına yaptığı itiraz reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a9b4daaa5829",
+   "ozet": "Derviş Balcı'nın Urla Rüstem Mahallesi'ndeki 628 ada 26 parsel için plana itirazı reddedildi (oy çokluğuyla). Planın 6.15 maddesindeki tesislerin korunacak tarım alanlarında, meralarda ve makiliklerde yapılmasına izin verilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bffc999f6627",
+   "ozet": "Urla Rüstem Mahallesi'ndeki 597 ada 12 parsel numaralı arsanın sahibi Erdal Çorlu adına vekili Şehrazat Mercan'ın, İzmir'in kentsel bölge planına yaptığı itiraz reddedildi; plan bu arsa için değişmedi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:378497dfe1df",
+   "ozet": "Urla'da Hacı İsa Mahallesi'nde 1297 adanın kuzeyindeki oyun alanında ve Rüstem Mahallesi'nde 1299 adanın güneyindeki yeşil alanda bulunan trafo yerleri için sınırdan belli bir uzaklık bırakma şartı kaldırıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Hacı İsa"
+    },
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5bed4071308f",
+   "ozet": "Rüstem Mahallesi'nde 628 ada 22 parsel numaralı arsadan geçen 10 metrelik yolun yerinin kaydırılması onaylanmadı; yol planda olduğu yerde kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:10776c14bf5c",
+   "ozet": "Urla'nın Rüstem Mahallesi'nde, 459 ada 36-37 ve 1299 ada 4 numaralı arsaların yanındaki yeşil alanda 4m x 5m büyüklüğünde 1 elektrik trafosu yeri ayrıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3ee724a0192f",
+   "ozet": "Rüstem Mahallesi Üçahırlı mevkisindeki 628 ada 33 parselin sahibi Miralem Çelen'in plana itirazı reddedildi; arsa korunacak özel ürün tarım alanı olarak kalıyor. Tarım alanlarıyla ilgili plan kuralları, plan yenilenirken ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f8040f9e8fe4",
+   "ozet": "Urla'nın Rüstem Mahallesi'ndeki 597 ada 12 parsel numaralı arsa için Erdal Çorlu'nun bölge planına yaptığı itiraz kabul edilmedi; arsa planda doğal yapısı korunacak, ağaçlandırılacak ve özel ürün yetiştirilen tarım alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:78a4f14859cb",
+   "ozet": "Rüstem Mahallesi'nde Malaşkara-Hayıt mevkisindeki 572 ada 28 parselin sahibi Ayşen Çağlar'ın plana itirazı kabul edilmedi; arsa, tarımsal niteliği korunacak alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f3b6d3251916",
+   "ozet": "Rüstem Mahallesi'nde Hazine'ye ait 1485 ada 3 parsel ile 459 ada 10 parselin bir kısmındaki anaokulu alanı, resmî kurum binalarına ayrılan alana çevrildi; burada anaokulu yerine resmî tesis yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2690f82fb1a2",
+   "ozet": "Miralem Çelen'in, Urla Rüstem Mahallesi'ndeki 628 ada 33 parsel numaralı arsasının planda korunacak özel tarım alanında kalmasıyla ilgili itirazı için henüz karar verilmedi; itiraz komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9920a578e5ea",
+   "ozet": "Erdal Çorlu'nun, Urla Rüstem Mahallesi'ndeki 597 ada 12 parsel numaralı arsa için bölge imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar ve Bayındırlık Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ea6190388589",
+   "ozet": "Ayşen Çağlar'ın, Urla Rüstem Mahallesi'nde planda tarım alanı olarak korunan 572 ada 28 parseldeki arsası için plana yaptığı itiraz hakkında henüz karar verilmedi; itiraz komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b9b31b56d8b8",
+   "ozet": "Rüstem Mahallesi Karaalan mevkisindeki 597 ada 10 parsel numaralı arsanın afet konutları alanı olarak belirlenmesine ilişkin plan hakkındaki rapor kabul edildi; raporun içeriği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Urla",
+     "mahalle": "Rüstem"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

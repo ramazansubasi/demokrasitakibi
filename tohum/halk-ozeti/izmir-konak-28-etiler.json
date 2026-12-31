@@ -1,0 +1,82 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:27b3ce38191f",
+   "ozet": "Etiler Mahallesi'nde 1591 ada 41 parselin kuzeyindeki park alanına GDZ Elektrik'in 6.00 m x 4.00 m'lik trafo yeri ayırma isteği onaylanmadı; alan park olarak kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8dc3f1d670cb",
+   "ozet": "Etiler Mahallesi'ndeki 1526 ada 5 parselin korunması gereken tarihi yapı olarak imar planına işlenmesi kabul edildi; plan değişikliği Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Etiler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:f697c0602ba8",
+   "ozet": "Etiler Mahallesi'nde 1526 ada 5 parseldeki taşınmaz, korunması gerekli 2. grup kültür varlığı olarak Kemeraltı koruma imar planına işlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Etiler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:071d76a7ae2e",
+   "ozet": "Konak'ta Etiler Mahallesi'ndeki 1588 ada 10 parselde bulunan çeşmenin restorasyon projeleri onaylandı; çeşmenin onarımı için ihaleye çıkılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Etiler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:091c94bc0e37",
+   "ozet": "Etiler Mahallesi'nde 7987 ada 5 parseldeki korunması gereken tarihi yapı için yapılaşma sınırının yapıyı koruyacak biçimde değiştirilmesi ve yapının plana işlenmesi kabul edildi; plan Koruma Bölge Kurulu'na gönderilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Etiler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0dfe12882922",
+   "ozet": "Konak'ta Gaziler Caddesi ile 1270 Sokak arasında, Bıçakçı Han ve Eski Yıldız Sinemaları'nın bulunduğu arsalar ile buraya bağlanacak yoldaki 7987 ada 5 parsel, belediyenin parayla satın alacağı yerler arasına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Etiler"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Faik Paşa"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:fd250a4db0e2",
+   "ozet": "Etiler Mahallesi'nde 7987 ada 5 parseldeki arsanın bir kısmında bulunan yapı, korunması gereken tarihi yapı olarak plana işlendi; arsadaki yapılaşma sınırı bu yapıyı koruyacak şekilde yeniden çizildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Etiler"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

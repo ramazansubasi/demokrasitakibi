@@ -1,0 +1,94 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:c9cda76a2d18",
+   "ozet": "Menderes'in Kısık ve Bulgurca mahalleleri, otopark bölgelerini gösteren haritada MD-5 numaralı bölgesel otopark alanına eklendi; yeni harita kabul edildi. Alanın sınırları karar ekindeki haritada, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Bulgurca"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kısık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:831c7dbbf766",
+   "ozet": "Menderes'teki Kısık Mahallesi kırsal mahalle kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kısık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:a493de49af8e",
+   "ozet": "Muhtar Halis Balcı'nın başvurusu üzerine Kısık Mahallesi'nin \"kırsal mahalle\" olarak belirlenmesi belediye meclisinde uygun bulundu.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kısık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:878011e6da89",
+   "ozet": "Kısık Mahallesi Muhtarı Halis Balcı'nın, mahallenin \"kırsal mahalle\" sayılması isteği için henüz karar verilmedi; konu İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:968273b2a87f",
+   "ozet": "Kısık Mahallesi'nin Köycivarı bölgesinde zaten mezarlık olarak kullanılan 134 ada 7 parsel numaralı arsa ile kuzeyindeki tapuda kayıtlı olmayan alan, imar planına \"Mezarlık Alanı\" olarak işlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kısık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:87a043b0ee1e",
+   "ozet": "Gaziemir ile ilçe sınırı kabul edildi: Görece Cumhuriyet, Ata, Hürriyet ve Kısık mahallelerinden geçen sınır, Karabağlar sınırından Buca sınırına kadar yaklaşık 12.780 metre uzunluğunda.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Ata"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Hürriyet"
+    },
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kısık"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a137056abe26",
+   "ozet": "Kısık Mahallesi'nde 109 ada 1 ve 7, 110 ada 8 ile 135 ada 1 parsellerdeki orman alanı sınırları, orman idaresinin görüşüne göre yeniden düzenlendi. Plandaki \"Sağlık Alanı\" yazısı da \"Sağlık Tesis Alanı\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Kısık"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

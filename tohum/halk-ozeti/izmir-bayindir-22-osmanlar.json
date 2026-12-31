@@ -1,0 +1,45 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bayindir:d3cc46e437c8",
+   "ozet": "Osmanlar Mahallesi'nde belediyeye ait 181 ada 25 parseldeki 259,19 m²'lik bahçenin 54,85 m²'si, 1.049,61 TL bedelle Türkiye Elektrik Dağıtım Anonim Şirketi'ne devredilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Osmanlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayindir:9e5336f689e6",
+   "ozet": "Osmanlar Mahallesi'nde belediyeye ait 259,19 m²'lik bahçenin (181 ada 25 parsel) 54,85 m²'sinin bedeli karşılığında Türkiye Elektrik Dağıtım Anonim Şirketi'ne devri için henüz karar verilmedi; konu Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Osmanlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayindir:4e5dc17a7c68",
+   "ozet": "Osmanlar Mahallesi'nde Ercan Erçelebi'nin satın almak istediği 207 ada 4 parseldeki 146,75 m2'lik bahçenin satılması kabul edildi; önce bedeli belirlenecek, sonra herkesin teklif verebileceği açık artırmayla satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayındır",
+     "mahalle": "Osmanlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayindir:d9b4526ebddf",
+   "ozet": "Ercan Erçelebi'nin Osmanlar Mahallesi'ndeki 146,75 m²'lik bahçeyi (207 ada 4 parsel) satın alma talebi hakkında henüz karar verilmedi; talep Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

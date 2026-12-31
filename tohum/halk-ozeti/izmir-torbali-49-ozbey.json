@@ -1,0 +1,324 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:f8feabc310d6",
+   "ozet": "Torbalı'nın Özbey Mahallesi'nde zaten mezarlık olarak kullanılan, tapuya kayıtlı olmayan alan, imar planına resmen \"Mezarlık Alanı\" olarak işlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:078bd11df8a9",
+   "ozet": "Özbey Mahallesi'nde 1142 parsel numaralı arsanın bir kısmına akaryakıt ve servis istasyonu yapılabilmesi onaylanmadı; arsa korunması gereken tarım arazisi. Konu, belediyenin itirazı sonuçlandıktan sonra yeniden değerlendirilebilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cbbdfeecea55",
+   "ozet": "Torbalı ilçesinde Torbalı ile Özbey mahallelerini bağlayan Kaplancık Deresi Taşıt Köprüsü'nün yenilenmesi için hazırlanan imar planı kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Torbalı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:2828022d4582",
+   "ozet": "Özbey Mahallesi'nde 1142 parsel numaralı 14.016,91 m²'lik tarım arazisine akaryakıt ve LPG satış istasyonu yapılması için \"kamu yararı\" kararı alınması kabul edildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:84ec50b95e94",
+   "ozet": "Özbey Mahallesi'nde Hazine'ye ait 237 parselin içinden geçen 5 metre genişliğindeki yaya yolunun kaldırılması için Cemile Özlü'nün yaptığı itiraz kabul edilmedi; yaya yolunun yeri daha ayrıntılı olan başka bir planda belirleniyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:0ad72a3c6087",
+   "ozet": "Özbey Mahallesi'nde Hazine'ye ait 196 numaralı arsayı izinsiz kullanan Raife Karabey'in, mahallenin imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:11a3e697b2d0",
+   "ozet": "Özbey Mahallesi'ndeki 551 numaralı arsanın sahiplerinden Mirelay Demir, İsmail Demir, Femil Demir, Şahin Demir ve Hüseyin Demir'in imar planına itirazı hakkında henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:41167c3525d2",
+   "ozet": "Özbey Mahallesi'nin imar planına, Hazine'ye ait 223 numaralı parseli kullanan Mahmut Şahin'in yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:47e05832e494",
+   "ozet": "Bekir Çoban'ın, Özbey Mahallesi'nde Hazine'ye ait 189 numaralı arsayla ilgili olarak mahallenin yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:757f4ce6d35b",
+   "ozet": "Özbey Mahallesi'nin imar planına, Hazine'ye ait 175 numaralı arsayı izinsiz kullanan Salih Aydemir'in yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:7611b0652445",
+   "ozet": "Özbey Mahallesi'ndeki 792 parselin sahibi Ayşe Avşar ile 793 parselin sahibi İbrahim Naki Avşar'ın mahallenin yeni imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:7c487073b0b0",
+   "ozet": "Özbey Mahallesi'ndeki 845 ve 591 numaralı arsaların sahibi Murat Taşcan'ın, mahallede yapılaşma kurallarını belirleyen plana itirazı hakkında henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:a747bb77478a",
+   "ozet": "Özbey Mahallesi'nin yeni imar planına, Hazine'ye ait 185 numaralı arsayı izinsiz kullanan Maksut Tashan'ın yaptığı itiraz için henüz karar verilmedi; itiraz incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:a9af95f892c3",
+   "ozet": "Özbey Mahallesi'ndeki 600 numaralı arsanın sahibi Nevriye Bal'ın, mahallenin imar planına yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:aefacce3afe9",
+   "ozet": "Fatma Demirel'in, Özbey Mahallesi'nin yeni imar planına Hazine'ye ait 217 numaralı arsayla ilgili yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:c64b09a71d2a",
+   "ozet": "Özbey Mahallesi'nin imar planına 590 numaralı arsanın sahibi Ayhan Taşcan'ın yaptığı itiraz için henüz karar verilmedi; itiraz, incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:cb2e044df226",
+   "ozet": "Hüseyin Kara ve Nurullah Kara'nın, Özbey Mahallesi'nde Hazine'ye ait 74 numaralı arsayla ilgili olarak mahallenin imar planına yaptığı itirazlar için henüz karar verilmedi; itirazlar İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:ccdee79b1c42",
+   "ozet": "Özbey Mahallesi'nin imar planına, Hazine'ye ait 221 numaralı arsayı izinsiz kullanan Arif Şahin'in yaptığı itiraz hakkında henüz karar verilmedi; itiraz İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:d0b9fe05aeea",
+   "ozet": "Özbey Mahallesi'ndeki 552 numaralı arsanın sahibi Orhan Gazi Dinçer'in mirasçısı Nilgün Kepez, mahallenin imar planına itiraz etti. İtiraz hakkında henüz karar verilmedi, İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:d3d19464900d",
+   "ozet": "Cemile Özlü'nün Özbey Mahallesi'nin imar planına yaptığı itiraz için henüz karar verilmedi, itiraz İmar Komisyonu'na gönderildi. İtiraz, Hazine'ye ait 237 numaralı arsayla ilgili.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:097bd3f8f5f1",
+   "ozet": "Özbey Mahallesi'nde İbrahim Naki Avşar ve Ayşe Avşar'ın, 792 ve 793 numaralı arsaların yeni imar planının sınırları içine alınması için yaptığı itiraz kabul edilmedi; arsalar planın dışında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:152585d7319b",
+   "ozet": "Özbey Mahallesi'nde Mehmet Emin Kaynar'ın, 794 numaralı arsanın mahalle için hazırlanan imar planının sınırları içine alınması için yaptığı itiraz kabul edilmedi; arsa plan dışında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2fe5e068a771",
+   "ozet": "Özbey Mahallesi'ndeki 551 numaralı arsanın imar planı sınırları içine alınması için Miralay Demir, Femil Demir, Hüseyin Demir, İsmail Demir, İsmet Demir, Nihat Demir, Şahin Demir, Naci Al, Server Al, Cevdet Al, Muhsin Bayat, Nusret Çetinkaya, Adnan Vatan ve Abdulkerim Bayat adına yapılan itiraz kabul edilmedi; arsa planın dışında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4b0c1e421e09",
+   "ozet": "Şerihbek Karaküt'ün, Torbalı Özbey Mahallesi'ndeki 833 parsel ile çevresindeki tapuya kayıtlı olmayan arazinin imar planı sınırları içine alınması için yaptığı itiraz kabul edilmedi; bu alan planın dışında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8ab11a051716",
+   "ozet": "Özbey Mahallesi'nde Murat Taşcan'ın 845 ve 591 numaralı arsaların yeni imar planının sınırları içine alınması için yaptığı itiraz kabul edilmedi; bu arsalar planın dışında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c3d777c54bda",
+   "ozet": "Özbey Mahallesi'ndeki 167 parselden yol ve park kullanımının kaldırılması için İsmail Sönmez adına Gıyasettin Deniz'in yaptığı itiraz kabul edilmedi. Parselde park yok; 5 ve 7 metrelik yaya yolları ise daha ayrıntılı olan başka bir planda yer alıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d3d0d0b39abd",
+   "ozet": "Torbalı Özbey Mahallesi'nde Hazine arsalarını kullanan ya da burada yapısı olduğunu söyleyenlerin, bu arsaların imar planına alınması için yaptığı itirazlar reddedildi; arsalar plan sınırı dışında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dd70d5c0fa86",
+   "ozet": "Özbey Mahallesi'nde Rida Deniz'in, 168 numaralı parselden geçen yaya yollarının plandan kaldırılması için yaptığı itiraz kabul edilmedi; 7 metrelik yaya yolu planda kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e06febb5b929",
+   "ozet": "Özbey Mahallesi'nde Serpil Göçmen'in, 797 parselin tamamının yeni konut alanı sayılması için plana yaptığı itiraz kabul edilmedi; arsanın köy gelişme sınırı dışında kalan kısmı plana alınmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f6a24e6a9fa2",
+   "ozet": "Özbey Mahallesi'nde Hazine arazisini ve tapuda kayıtlı olmayan alanı kullananların ya da burada yapısı olduğunu söyleyenlerin, plandaki yol ve yeşil alanların kaldırılması için yaptığı itirazlar kabul edilmedi; yol ve yeşil alanlar planda kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9019fe3771aa",
+   "ozet": "Torbalı'nın Özbey Mahallesi için daha önce kabul edilen ayrıntılı yapılaşma planının kararındaki yazım hatası düzeltildi: plan numarası UİP-23859 yerine UİP-23330, ölçeği 1/5000 yerine 1/1000 oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:01f77f53cdb3",
+   "ozet": "Torbalı'nın Özbey Mahallesi için hazırlanan, nerede ne yapılabileceğini ana hatlarıyla gösteren 1/5000 ölçekli imar planı kabul edildi; planın ayrıntıları karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:107e1c35c169",
+   "ozet": "Torbalı'nın Özbey Mahallesi için hazırlanan, nereye ne yapılabileceğini gösteren ayrıntılı imar planı kabul edildi. Yapılaşma ayrıntıları karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:fa160cf29d2d",
+   "ozet": "Özbey Mahallesi'nde nereye ne yapılabileceğini belirleyen ayrıntılı imar planı önerisi hakkında henüz karar verilmedi; öneri incelenmek üzere İmar Komisyonu'na gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Özbey"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:8e024d00df37",
+   "ozet": "Aliağa'da 11/4 sokak 11/2'ye (Aşağışakran); 21/18, 21/14 ve 21/15 sokaklar 21/4, 21/6 ve 21/13'e (Kapukaya) katıldı. Yeni adlar: Çaltıdere'de Eylül Sokak, Kapukaya Karaahmetli Yolu, Yüksekköy Atçılar Yolu.",
+   "mahalleler": [
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Aşağışakran"
+    },
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Güzelhisar"
+    },
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Kapukaya"
+    },
+    {
+     "ilce": "Aliağa",
+     "mahalle": "Yüksekköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

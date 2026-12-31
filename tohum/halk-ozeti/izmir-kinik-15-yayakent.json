@@ -1,0 +1,80 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kinik:0e10a8555b61",
+   "ozet": "2024 düğün salonu ücreti Poyracık Mahallesi'nde 1.500,00 TL'den 2.500,00 TL'ye, Yayakent Mahallesi'nde 1.000,00 TL'den 2.000,00 TL'ye çıktı. Diğer toplantı salonlarının ücreti 500,00 TL'den 2.000,00 TL'ye yükseldi.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Poyracık"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Yayakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kinik:9be0ea76d7ab",
+   "ozet": "Yayakent Mahallesi'nde 211 ada 1 parseldeki Trafik Eğitim Parkı için İçişleri Bakanlığı'nın 2.500.000,00 TL'lik hibesi kabul edildi; dernekle protokol, kredi ve ipotek yetkisi Belediye Başkanı Sadık Doğruer'e verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Yayakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:296541ff2c61",
+   "ozet": "Kınık Belediyesi'nin 2021 ücretleri kabul edildi, 1 Ocak 2021'den geçerli: konutlarda katı atık ücreti 14,00 TL, düğün salonu Poyracık'ta 600,00 TL, Yayakent'te 500,00 TL; bu ücretler 2020 ile aynı kaldı.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Poyracık"
+    },
+    {
+     "ilce": "Kınık",
+     "mahalle": "Yayakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:634a61dd5838",
+   "ozet": "Kınık'ın Yayakent Mahallesi'nde Hazine'ye ait yaklaşık 30.089 m²'lik arsa (184 ada 1 parsel), İZSU'nun atık su arıtma tesisi için ayrıldı; burada arıtma tesisi yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Yayakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f7028bb9674f",
+   "ozet": "Kınık'ta Yayakent Mahallesi ve yakın çevresindeki üreticilere 1 hassas ekim makinesi ve 1 gübre dağıtma makinesiyle hizmet verilmesi için Yayakent Tarımsal Kalkınma Kooperatifi ile iş birliği yapılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Yayakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:48b48529a50e",
+   "ozet": "Yayakent Mahallesi'nde 139 ada 9 parseldeki akaryakıt ve LPG istasyonunda, pompaların üstünü örten çatılar (kanopi) arsanın bulunduğu yapı adasının karayolu tarafındaki sınırından en az 15 metre geride olacak; kural değiştirilerek kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kınık",
+     "mahalle": "Yayakent"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

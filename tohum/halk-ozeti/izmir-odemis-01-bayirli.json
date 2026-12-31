@@ -1,0 +1,858 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:35b00e52c7f9",
+   "ozet": "Ödemiş'in Beydağ, Kiraz, Bayındır ve Tire ilçelerine komşu mahallelerinin dijital haritadaki sınırları onaylandı; Bozdağ, Kayaköy, Çaylı ve İlkkurşun da bu mahalleler arasında.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Alaşarlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Balabanlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bozdağ"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bucak"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bıçakçı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cevizalan"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emirli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Güney"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Hamam"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Karakova"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kayaköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kazanlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kerpiçlik"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kutlubeyler"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Köfündere"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küre"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küçükören"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kızılcaavlu"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Orhangazi"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Seyrekli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Süleymanlar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Uzundere"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Veliler"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yeşilköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yusufdere"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yılanlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çamlıca"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çaylı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İlkkurşun"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d11003a28339",
+   "ozet": "Ödemiş'in Birgi, Bademli, Kaymakçı ve Gölcük dahil, başka ilçeye komşu olmayan iç mahallelerinin sınırları harita koordinatlarıyla belirlendi ve kabul edildi. Diğer ilçelere komşu mahallelerin sınır çalışması sürüyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Akıncılar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Anafartalar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Artıcak"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bademli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bayırlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bebekler"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bengisu"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Beyazıtlar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Birgi"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bozcayaka"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bülbüller"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Büyükavulcuk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Demircili"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Demirdere"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Dereuzunyer"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Dolaylar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ertuğrul"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Gereli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Gerçekli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Gölcük"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Günlüce"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Hacıhasan"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Horzum"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Hürriyet"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Işık"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Karadoğan"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kaymakçı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kemenler"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kemer"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Konaklı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kurucuova"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Köseler"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küçükavulcuk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kızılca"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kışla"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Mescitli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Meşrutiyet"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Mimar Sinan"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Mursallı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ocaklı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ortaköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ovacık"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ovakent"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Oğuzlar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Pirinççi"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Sekiköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Suçıktı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Süleyman Demirel"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Tekke"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Tosunlar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Türkmen"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Türkönü"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yeniceköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yeniköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yolüstü"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çamyayla"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çayır"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çağlayan"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çobanlar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üzümlü"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üçkonak"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Şirinköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:9dcd1d38c2cb",
+   "ozet": "Ödemiş'te Birgi, Bademli, Kaymakçı, Ovakent ve Zafer'in de aralarında olduğu 70 mahallenin, yeni adres kayıt sisteminde kullanılacak koordinatlı sınırları kabul edildi. Sınırları gösteren kroki karar ekinde, metinde yer almıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Akıncılar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Anafartalar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Artıcak"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bademli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bayırlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bebekler"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bengisu"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Beyazıtlar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Birgi"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bozcayaka"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bülbüller"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Büyükavulcuk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Demircili"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Demirdere"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Dereuzunyer"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Dolaylar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emmioğlu"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ertuğrul"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Gereli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Gerçekli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Gölcük"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Günlüce"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Hacıhasan"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Horzum"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Hürriyet"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Işık"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Karadoğan"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kaymakçı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kemenler"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kemer"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Konaklı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kurucuova"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kuvvetli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Köseler"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Küçükavulcuk"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kızılca"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kışla"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Mescitli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Meşrutiyet"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Mimar Sinan"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Mursallı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ocaklı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ortaköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ovacık"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ovakent"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Oğuzlar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Pirinççi"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Sekiköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Suçıktı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Süleyman Demirel"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Tekke"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Tosunlar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Türkmen"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Türkönü"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Umurbey"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yeniceköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yeniköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yolüstü"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Zafer"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çamyayla"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çayır"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çağlayan"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çobanlar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üzümlü"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üç Eylül"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üçkonak"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "İnönü"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Şirinköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c1ac6fd20e32",
+   "ozet": "Kurucuova, Kaymakçı ve Konaklı dahil 39 mahallede kadastro (arazi sınırı ve tapu kaydı) ekipleriyle çalışacak, yöreyi bilen kişiler belirlendi; adları kararda mahalle mahalle yazıyor. Kalan 6 mahalle için henüz karar verilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Alaşarlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Balabanlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bayırlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Beyazıtlar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bozcayaka"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bucak"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Bülbüller"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Dolaylar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Emirli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ertuğrul"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Gerçekli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Günlüce"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Işık"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Karadoğan"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Karakova"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kayaköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kaymakçı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kazanlı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kemenler"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Konaklı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kurucuova"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kutlubeyler"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Köfündere"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Kızılcaavlu"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Mescitli"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Mursallı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Ocaklı"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Orhangazi"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Oğuzlar"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Tekke"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Türkönü"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yeniköy"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Yusufdere"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Çağlayan"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üzümlü"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Üçkonak"
+    },
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Şirinköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

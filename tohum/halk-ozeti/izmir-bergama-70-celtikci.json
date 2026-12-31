@@ -1,0 +1,25 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:5f7ce8dfacf9",
+   "ozet": "Çeltikçi'de 4.200,00 m²'lik zeytinli tarla (40 parsel) ile Göçbeyli'de 209,00 ve 391,00 m²'lik iki belediye arsası satılacak. Atatürk Mahallesi'ndeki 108,00 ve 475,00 m²'lik arsaların (137 ada 26 ve 27 parsel) satışı reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Göçbeyli"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Çeltikçi"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

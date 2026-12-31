@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-tire:dfa4b76184cf",
+   "ozet": "Karaca Ali Mahallesi'ndeki 1743 ada 1 parsel numaralı belediye arsasının, burayı zeytin ağaçları dikerek zeytinliğe çeviren Rahmi İnce'ye satılması kabul edildi; satış bedeli metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Karaca Ali"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

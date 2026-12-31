@@ -1,0 +1,45 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kemalpasa:fc5d50ffcdb1",
+   "ozet": "Beşpınar Mahallesi'ndeki \"Dağ Evleri\" alanında, mülk sahiplerinin talebiyle yol, su gibi altyapıya ilişkin yapı ruhsatı kurallarının günümüz koşullarına göre değiştirilmesi kabul edildi; konu İzmir Büyükşehir Belediye Meclisi'ne iletilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Beşpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:46d7e140520d",
+   "ozet": "Beşpınar Mahallesi'ndeki \"Dağ Evleri\" alanında, kurumlar altyapıyı yapana kadar arsa sahiplerinin ruhsat için gereken altyapıyı kendi arsasında yapabilmesi önerisine henüz karar verilmedi; öneri İmar ve Çevre komisyonlarına gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:1da1c52db11b",
+   "ozet": "Beşpınar Mahallesi'ndeki \"Dağ Evleri\" imar planında, yapı ruhsatı için aranan yol, su gibi altyapı kurallarının değiştirilmesi şimdilik onaylanmadı; önce İzmir Büyükşehir Belediyesi'nin görüşü alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Beşpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:00d2a409535d",
+   "ozet": "Beşpınar Mahallesi'ndeki \"Dağ Evleri\" alanında, yapı ruhsatı için aranan altyapı kurallarının güncellenmesi önerisine henüz karar verilmedi; mülk sahiplerinin istediği değişiklik İmar ve Hukuk komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Beşpınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

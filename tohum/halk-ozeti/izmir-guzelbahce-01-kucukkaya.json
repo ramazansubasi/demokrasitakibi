@@ -1,0 +1,326 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:bc95a26f6aea",
+   "ozet": "Güzelbahçe'nin Küçükkaya Mahallesi'nde, Göksu Sokak'tan başlayıp Küçükkaya Caddesi'nde biten isimsiz sokağa \"Avcı\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Küçükkaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e3d78ea16d34",
+   "ozet": "Küçükkaya Mahallesi'nde Umut Sokağı 1970 ada 11 numaralı arsaya, Dere Sokağı ise 1086 ada 1 ve 2 numaralı arsaların kesiştiği yere kadar kuzeydoğuya uzatıldı; uzayan kısımlar da aynı adları taşıyacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Küçükkaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:12333eb847bd",
+   "ozet": "Güzelbahçe'de diğer ilçelere komşu Çamlı, Maltepe, Payamlı, Siteler, Yaka ve Yelki mahallelerinin adres sisteminde kullanılacak dijital harita sınırları onaylandı.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Maltepe"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Payamlı"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Siteler"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yaka"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yelki"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4b9923b0d1e8",
+   "ozet": "Güzelbahçe'de Payamlı \"kırsal mahalle\", Küçükkaya ve Çamlı'nın mevcut köy yerleşim alanları \"kırsal yerleşik alan\" sayıldı.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Küçükkaya"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Payamlı"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:454623b7ac77",
+   "ozet": "Muhtarlar Ersin Ergin, Mehmet Çakır ve Tuncer Arslan'ın başvurusuyla, Payamlı'nın tamamının kırsal mahalle, Çamlı ve Küçükkaya'da ise eski köy yerleşim sınırının kırsal yerleşik alan sayılması kabul edildi. Teklif Büyükşehir Belediyesi'ne sunulacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Küçükkaya"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Payamlı"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0ecd71d2e47b",
+   "ozet": "Güzelbahçe'de Atatürk, Çelebi, Kahramandere, Küçükkaya, Mustafa Kemal Paşa ve Yalı mahallelerinin sınırları, harita üzerinde konuma dayalı yeni adres kayıt sistemi için koordinatlarla belirlendi; bu sınırlar kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Kahramandere"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Küçükkaya"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Mustafa Kemal Paşa"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yalı"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çelebi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:6035bca4cfca",
+   "ozet": "Kahramandere'ye 1, Mustafa Kemal Paşa'ya 4, Küçükkaya'ya 1 acil toplanma alanı eklendi; Özan Parlar'ın önerisiyle uzak sitelerin sosyal tesisleri ve yeşil alanları da eklendi. Çelebi, Yalı ve Yelki'deki spor alanları afette geçici barınma yeri olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Kahramandere"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Küçükkaya"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Mustafa Kemal Paşa"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yalı"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yelki"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çelebi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:55e4c8d98f56",
+   "ozet": "Belediye, Payamlı ve Küçükkaya mahallelerinde faaliyet gösteren Payamlı ve Küçükkaya Tarımsal Kalkınma Kooperatifi'ne üye olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Küçükkaya"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Payamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:9ccdcc7c5154",
+   "ozet": "Kadastro yenileme çalışmasında görev alacak bilirkişiler değişti: Maltepe'de Fuat Bora yerine Haydar Duman, Siteler'de Gürcan Gürler yerine Şefik Güler, Çamlı'da Mehmet Çakır yerine Mustafa Turan, Yelki'de Turgay Çetin yerine İsmail Hakkı Yüksel, Mustafa Kemal Paşa'da Hüseyin Aykurt yerine Remzi Çakır, Yalı'da Erol Cengiz yerine Necdet Karabulut seçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Maltepe"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Mustafa Kemal Paşa"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Siteler"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yalı"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yelki"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:d37daea5d559",
+   "ozet": "Kadastro haritalarının yenilenmesinde görev yapacak 6’şar bilirkişi seçildi: Atatürk: Hasan Doğan Özdiler, Mehmet Kocaman, Muzaffer Çetin, Atilla Erbay, Cemal Dalyan, Muammer Erbay; Siteler: İbrahim Hocek, Mehmet Dolgun, Abuzer Kılıç, Şahin Uzun, Ali Dinç, Gürcan Gürler; Yaka: Abbas Türkkelli, Ali Kemal İnce, Süleyman Bulut, Ahmet Tekin, Akif Merttürk, Mehmet Tekin; Yalı: Erol Cengiz, Ahmet Sarıgül, Ziya Arslan, Kanber Acar, Mustafa Özerdin, Erol Merttürk; Çelebi: Ali Fuat Yılmaz, Ali Caba, Mehmet Güven, Yaşar Özet, Turgut İnel, Ünsal Altunbaş; Kahramandere: Musayıp Bayram, Hasan Atila, Mahmut Gülten, Hilmi Tatlıcıoğlu, Ali Berkand, Mehmet Türkkan; Maltepe: Nebil Baydar, Aziz Üner, Bayram Ali Şengüler, Hasan Menteşe, Nebil Çalışan, Fuat Bora; Yelki: Turgay Çetin, Özcan Yılmaz, Ali Ertürk, Salih Demir, Ferit Koçaş, Kemalettin Çetin; Mustafa Kemal Paşa: Erdoğan Çil, Rıza Özkan, Mustafa Aksu, Süleyman Kazan, Mustafa Öktem, Hüseyin Aykurt; Çamlı: Hasan Su, Turgut Ergüçlü, Mehmet Çakır, Ahmet Altıntaş, Abdullah Gün, Mehmet Abuşka; Küçükkaya: Mehmet Koyuncu, Ercan Yalçın, Mustafa Kemal Özel, Tunçer Arslan, Halil Koyuncu, Adem Yalçın; Payamlı: Orhan Dalyan, Enver Yalçın, İsa Kahya, Ahmet Kahya, Halil Koç, Güngör Kırıcı.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Kahramandere"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Küçükkaya"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Maltepe"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Mustafa Kemal Paşa"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Payamlı"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Siteler"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yaka"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yalı"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yelki"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çelebi"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:e7635de9a456",
+   "ozet": "Küçükkaya Mahallesi'nde belediyeye ait 451 parseldeki 8762 m²'lik arsa, ilçede koyun ve keçi yetiştiren üyelerinin kullanması şartıyla İzmir İli Damızlık Koyun ve Keçi Yetiştiricileri Birliği'ne 3 yıllığına ücretsiz verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Küçükkaya"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-guzelbahce:522a8090e292",
+   "ozet": "Güzelbahçe'de içkili yer açılabilecek cadde ve sokaklar yeniden belirlendi; Mithatpaşa, Seferihisar ve İstikbal caddeleri de listede. İbadethane, okul, dershane ve anaokullarına 100 metreden yakında içkili yer açılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Atatürk"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Kahramandere"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Küçükkaya"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Maltepe"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Mustafa Kemal Paşa"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Payamlı"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Siteler"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yaka"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yalı"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Yelki"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çamlı"
+    },
+    {
+     "ilce": "Güzelbahçe",
+     "mahalle": "Çelebi"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

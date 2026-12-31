@@ -1,0 +1,65 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:5c70c73ef453",
+   "ozet": "Göktepe Mahallesi'nde hâlen mezarlık olarak kullanılan 169 ada 4 parsel ile Hazine'ye ait 169 ada 3 parselin bir kısmı, imar planında resmen mezarlık alanı oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Göktepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:dff49e0e9bb8",
+   "ozet": "Göktepe Mahallesi'nde yeşil alan ve konut alanındaki 1131 ada 1 parsel ile 1132 ada 2 ve 5 parsel numaralı arsalara akaryakıt, LPG ve servis istasyonu ile park yapılması onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Göktepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:124a2ed73aca",
+   "ozet": "Menemen'in Göktepe Mahallesi'nde, Maşat mevkisindeki 467, 473, 474, 855 ve 857 numaralı arsalara güneş enerjisi santrali kurulmasına izin veren imar planı kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Göktepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fa764c42955a",
+   "ozet": "Menemen'in Göktepe Mahallesi'nde, Maşat mevkisindeki 467, 473, 474, 855 ve 857 numaralı arsalara güneş enerjisi santrali kurulmasına imkân veren plan kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Göktepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c1d6e0252312",
+   "ozet": "Menemen merkezde 79 ada 9, 373 ada 23 ve 5283 ada 3 parsellerle bir çocuk oyun alanına da trafo yeri ayrıldı. Emiralem, Türkelli, Yahşelli ve Göktepe'deki direk tipi trafoların plana işlenmesi onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Menemen",
+     "mahalle": "Göktepe"
+    },
+    {
+     "ilce": "Menemen",
+     "mahalle": "Yahşelli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

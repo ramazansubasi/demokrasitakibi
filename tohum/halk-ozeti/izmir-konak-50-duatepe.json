@@ -1,0 +1,641 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-konak:f1af4cfa171f",
+   "ozet": "Vakıflar İzmir Bölge Müdürlüğü'nün Dolaplıkuyu, Duatepe, Çimentepe ve 1. Kadriye'deki vakıf arsalarının imar planına itirazı reddedildi; arsalar için planlanan park, yol, otopark, spor, pazar, anaokulu ve cami kullanımları değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "1. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Duatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3574dc0b7ccd",
+   "ozet": "Konak'ta Duatepe, 1. Kadriye, Dolaplıkuyu ve Çimentepe mahallelerinde Vakıflar Genel Müdürlüğü'ne ait arsaların yapılaşma planı, mahkeme kararlarına göre yeniden hazırlandı ve kabul edildi; arsalara ne yapılabileceği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "1. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Duatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e935e0705146",
+   "ozet": "Konak'ın Beştepeler bölgesini ilgilendiren KN-16, KN-22 ve KN-26 numaralı otopark bölgelerinin sınırları ve yapı ruhsatı alırken uygulanacak otopark bedelleri yeniden belirlendi; bedeller karar ekinde, metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "1. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Aziziye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dayıemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Duatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Hasan Özdemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Selçuk"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tınaztepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zafertepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İmariye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:47396fc19cf8",
+   "ozet": "Vakıflar İzmir Bölge Müdürlüğü'nün Beştepeler imar planına itirazı reddedildi; plan değişmedi. Kurum, Dolaplıkuyu'daki 470 ada 2 parsel gibi yol, park ve benzeri kamu alanında kalan arsalarının gelir getirme özelliğinin korunmasını istemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "1. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Aziziye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dayıemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Duatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Hasan Özdemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Selçuk"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tınaztepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zafertepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İmariye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:af490278b05d",
+   "ozet": "Beştepeler Bölgesi'ndeki mahallelerin yeni imar planına vatandaşların yaptığı 704 itiraz reddedildi (oy çokluğuyla). Plan değişmedi; park, yol gibi ortak alanlara denk gelen arsaların sahiplerine en yakın yapı adasından yer verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "1. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Aziziye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dayıemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Duatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Hasan Özdemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Selçuk"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tınaztepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zafertepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İmariye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:cd4ea4c76e71",
+   "ozet": "19 Mayıs Mahallesi'nde bir kısmı parka ayrılan 36517 ada 22 parsel için Milli Eğitim'in itirazı kabul edildi: Arsa, en fazla 4 katlı ilkokul ve ortaokul alanı olacak. Üst ölçekli planı Büyükşehir Belediyesi değerlendirecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "19 Mayıs"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:338b54ea0456",
+   "ozet": "Konak'ta 14 mahalleyi kapsayan Beştepeler Bölgesi imar planına, tapuda \"Orhaniye\" olarak geçen bölgedeki 101 ada 97 parselin sahibinin yaptığı itiraz kabul edilmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "1. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Aziziye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dayıemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Duatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Hasan Özdemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Selçuk"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tınaztepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zafertepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İmariye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6d1a3ecb6954",
+   "ozet": "Konak'ta Dayıemir, Kocatepe, Çimentepe ve Zafertepe'nin de bulunduğu Beştepeler Bölgesi'nin yapılaşma planına Şehir Plancıları Odası İzmir Şubesi'nin yaptığı itiraz kabul edilmedi; plan değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "1. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Aziziye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dayıemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Duatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Hasan Özdemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Selçuk"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tınaztepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zafertepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İmariye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7b57db3d12c7",
+   "ozet": "Konak'ta 14 mahalleyi kapsayan Beştepeler Bölgesi'nin genel imar planına Aşkın Karip, Cengiz Özeğmir ve arkadaşları, Ethem Dayıoğlu, Hadi Kaygısız, Halil Yurter, İbrahim Aydeniz, İbrahim Ayhan, İhsan Ayhan, Nafiz Okan, Necat Ayhan ve Zeliha Pak'ın 11 dilekçeyle yaptığı itirazlar kabul edilmedi; plan değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "1. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Aziziye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dayıemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Duatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Hasan Özdemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Selçuk"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tınaztepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zafertepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İmariye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9b3d351e6b1d",
+   "ozet": "Konak'ta Dayıemir, Dolaplıkuyu, İmariye, Selçuk, Aziziye, Tınaztepe, Duatepe, Kocatepe, Çimentepe, 1. Kadriye, 2. Kadriye, Hasan Özdemir, 19 Mayıs ve Zafertepe'yi kapsayan Beştepeler Bölgesi'nin genel imar planı kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "1. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Aziziye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dayıemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Duatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Hasan Özdemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Selçuk"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tınaztepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zafertepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İmariye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:35c388df5734",
+   "ozet": "Beştepeler Bölgesi'ndeki 14 mahallede yapılaşma kurallarını yenileyen ayrıntılı imar planı kabul edildi. Bölgenin üst ölçekli planını Büyükşehir Belediyesi'nin değerlendirmesi gerekiyor; yeni kat sayıları metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "1. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Aziziye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dayıemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Duatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Hasan Özdemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Selçuk"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tınaztepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zafertepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İmariye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:b191735ccfa5",
+   "ozet": "14 mahalleyi kapsayan yaklaşık 200 hektarlık Beştepeler'de imar planı yenileneceği için mevcut plan ve uygulamaları durduruldu. Zafertepe'nin bir kısmı, okul alanları ve piknik alanı hariç; karardan önceki ruhsat başvuruları değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "1. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "19 Mayıs"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "2. Kadriye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Aziziye"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dayıemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Dolaplıkuyu"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Duatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Hasan Özdemir"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Kocatepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Selçuk"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Tınaztepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Zafertepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "Çimentepe"
+    },
+    {
+     "ilce": "Konak",
+     "mahalle": "İmariye"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-konak:31fab555b4ee",
+   "ozet": "Zafertepe Mahallesi'ndeki 2705 numaralı yapı adasında yapılaşma koşullarının değiştirilmesi önerisi karara bağlanmadı; konu, Beştepeler Bölgesi için hazırlanacak yeni imar planının bütünü içinde ele alınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Konak",
+     "mahalle": "Zafertepe"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

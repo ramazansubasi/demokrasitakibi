@@ -1,0 +1,32 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-torbali:5bd0856fe5e7",
+   "ozet": "Arsa sınırlarını belirleyen kadastro çalışmasında Dağkızılca'da Mehmet Güven'in, Yoğurtçular'da Mustafa Öncül ve Abdullah Ünal'ın yerine yöreyi bilen yeni bilirkişiler seçilmesi kabul edildi; yeni adlar kararda yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Dağkızılca"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yoğurtçular"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:f2a99956ea90",
+   "ozet": "Ahmetli Mahallesi'ndeki kadastro (arsa ve arazi sınırı) çalışmaları için, görevi kabul etmeyen Ahmet Kılıç'ın yerine mahalleden 1 yeni bilirkişi seçilmesi kabul edildi; yeni kişinin adı kararda yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Ahmetli"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

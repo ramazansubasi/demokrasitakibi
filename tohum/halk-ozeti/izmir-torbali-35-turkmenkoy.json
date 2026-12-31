@@ -1,0 +1,39 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:27a8ddacd708",
+   "ozet": "Torbalı'da Türkmenköy Mahallesi'ni de kapsayan Ayrancılar yerleşiminin ana imar planı, Şehir Plancıları Odası'nın itirazı üzerine iptal edildi; zeytinlik alanlar için güncel tarım görüşü alınıp plan yeniden hazırlanacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Türkmenköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0bc37ca9b9af",
+   "ozet": "Torbalı'nın Türkmenköy Mahallesi'nde 209 Sokak No:13'teki düğün salonunun ücreti 190,00 TL olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Türkmenköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-torbali:12e18ccca616",
+   "ozet": "Türkmenköy Mahallesi'nde 209 Sokak No:13'teki yeni düğün salonunun ücreti 190,00 TL olarak belirlendi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Türkmenköy"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

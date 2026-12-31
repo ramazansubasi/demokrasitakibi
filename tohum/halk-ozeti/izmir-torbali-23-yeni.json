@@ -1,0 +1,58 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-torbali:3c5bf0843633",
+   "ozet": "Çapak Mahallesi'nin ikiye bölünmesi, Torbalı ve Yedi Eylül tarafında kalan kısmın \"Beşevler\" adıyla yeni mahalle olması teklif edildi. Henüz karar verilmedi; teklif imar ve hukuk komisyonlarına gönderildi.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Çapak"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8ea169d922ce",
+   "ozet": "Torbalı'da yaklaşık 5,7 hektarlık alanın kentsel dönüşüm alanı olması ve projeyi TOKİ'yle Torbalı Belediyesi'nin yürütmesi kabul edildi; Bakanlar Kurulu onayı bekleniyor. TOKİ'yle ön protokol yetkisi Torbalı Belediye Başkanı İsmail Uygur'da.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Kuşçuburun"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Pamukyazı"
+    },
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ca43700a9735",
+   "ozet": "Torbalı Yeni Mahallesi'nde (Çaybaşı) TOKİ ile yapılması planlanan gecekondu dönüşüm projesi onaylanmadı; alanın sınırı değişeceği için Torbalı Belediyesi dosyayı geri istedi. Ön protokol yetkisi Başkan R. İsmail Uygur'a verilmişti.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:cdc203122f7e",
+   "ozet": "Torbalı Çaybaşı'nda, Yenimahalle'deki 227 parsel numaralı arsanın güneybatısında trafo yeri ayrıldı; trafo, arsadaki çok amaçlı belediye hizmet alanının elektrik ihtiyacını karşılayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Yeni"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

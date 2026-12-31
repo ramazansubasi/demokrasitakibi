@@ -1,0 +1,787 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-buca:8e318bf9e70b",
+   "ozet": "Dumlupınar Mahallesi'ndeki 10184 ada 1 numaralı arsanın yaklaşık 3.000,00 m²'lik kısmının cemevi yapılması için İzmir Büyükşehir Belediyesi'ne 25 yıllığına ücretsiz verilmesi onaylanmadı; arsanın mülkiyet sorunu sürüyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:cff3bab9c2cc",
+   "ozet": "Dumlupınar Mahallesi'nde 8056 ada 2 parsel numaralı 150,00 m²'lik arsanın belediyeye ait 3,00 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:1b616c769665",
+   "ozet": "Dumlupınar Mahallesi'nde belediyenin 1.440,25 m²'lik arsasına bağışla kreş binasının kaba inşaatının yapılması kabul edildi. Kreşin adı \"Fatma-Osman Gökdemir\" olacak; adı ve kreş olarak kullanımı değiştirilemeyecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:9fc283ebd228",
+   "ozet": "Dumlupınar Mahallesi'nde 40388 ada 9 parseldeki 140,00 m²'lik arsanın belediyeye ait 8,00 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:e84318051842",
+   "ozet": "Dumlupınar Mahallesi'ndeki 50 ada 21 parsel numaralı 106,97 m²'lik arsada belediyeye ait 5,64 m²'lik payın satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:ee2a105972f6",
+   "ozet": "Dumlupınar Mahallesi'nde 42867 ada 17 parseldeki 440,07 m²'lik arsanın belediyeye ait 25,58 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:3598e89692c7",
+   "ozet": "Dumlupınar Mahallesi'nde 10184 ada 1 parseldeki arsanın belediye hizmet alanı yapılmasına askı süresinde gelen itiraz kabul edilmedi; arsa belediye hizmet alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9d33aefa3d36",
+   "ozet": "Buca'nın Dumlupınar Mahallesi'ndeki 10184 ada 1 parsel numaralı arsa, belediye hizmetlerine ayrılan alan oldu; burada belediye hizmet binası ve tesisi yapılabilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:88e3631cc2fc",
+   "ozet": "Dumlupınar Mahallesi'nde \"101 84 ada parseli\" olarak yazılan arsada ne yapılabileceğine ilişkin plan değişikliği kabul edildi (oy çokluğuyla). Yeni kullanımın ne olduğu karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:e97f4586ff82",
+   "ozet": "Dumlupınar Mahallesi'nde 42867 ada 13 parseldeki 256,19 m²'lik arsanın belediyeye ait 30,19 m²'lik payı satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:d21e7cfe8a9e",
+   "ozet": "Dumlupınar Mahallesi'nde 45082 ada 2 parseldeki 213,00 m²'lik arsanın belediyeye ait 66,00 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7630d7760335",
+   "ozet": "Buca'nın Dumlupınar Mahallesi'ndeki 50 ada 4 parsel numaralı arsada, yapılaşmaya ayrılan alanın sınırını gösteren çizginin planda yeniden düzenlenmesi kabul edildi; çizginin nasıl değiştiği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:5fcee0b69e0f",
+   "ozet": "Dumlupınar Mahallesi'nde 40372 ada 3 parseldeki arsada ve kuzeyindeki kamuya bırakılmış alanda yapılaşma kurallarının değiştirilmesi onaylanmadı; mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:a9bfa2e01dc0",
+   "ozet": "Dumlupınar Mahallesi'ndeki 50 ada 4 parsel numaralı arsada ne yapılabileceğini belirleyen planın değiştirilmesi kabul edildi; değişikliğin ayrıntısı karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:dab0286a2b56",
+   "ozet": "İnönü Mahallesi'nde iki yere elektrik trafosu yapılması onaylanmadı: semt spor alanına 45.00 m²'lik, 40376 ada 6 parseldeki çocuk oyun alanına 24.00 m²'lik trafo yeri ayrılmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "İnönü"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:29e01abd7844",
+   "ozet": "Buca Dumlupınar Mahallesi'nde kreş alanı olarak ayrılan 8340 ada 1 parsel numaralı arsanın parayla satın alınması, Buca Belediyesi'nin 2020-2024 programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:05dd48eeee7f",
+   "ozet": "Dumlupınar Mahallesi'nde 121 ve 83 sokaklara bakan yapıları kapsayan sokak yenileme projesi için ihale yapılması kabul edildi. Projedeki tüm yapıların sahiplerinden onay alınması gerekiyor; İzmir Valiliği ile mali destek protokolü imzalandı.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:8a132425ab2f",
+   "ozet": "Dumlupınar Mahallesi'nde planda kreş alanı olarak ayrılan 8340 ada 1 parsel numaralı arsa, belediyenin parayla satın alabilmesi için 2020-2024 imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4d05a47ac436",
+   "ozet": "Dumlupınar Mahallesi'nde 180 ada 4 parsel numaralı arsayı kapsayan alandaki konut, otopark ve park yerlerinin yeniden düzenlenmesi onaylanmadı; arsa sahibinin istediği değişiklik yapılmayacak, mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:2d9e4132fa67",
+   "ozet": "Dumlupınar Mahallesi'nde 40490 ada 27 parseldeki 263,00 m²'lik arsanın belediyeye ait 24,00 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:f03aecd3de3d",
+   "ozet": "Dumlupınar Mahallesi'ndeki 180 ada 4 numaralı arsada yapılaşma kurallarının değiştirilmesi isteği onaylanmadı; bunun için önce bölgenin daha geniş ölçekli üst planının değişmesi gerekiyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:7c92f2ab53f8",
+   "ozet": "Dumlupınar Mahallesi'nde 42870 ada 20 parseldeki 131,50 m²'lik arsanın belediyeye ait 12,52 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a5f4fde1e3af",
+   "ozet": "Dumlupınar Mahallesi'nde Hasanağa Bahçesi'nin bitişiğindeki, planda 10 m'lik taşıt yolu olarak görünen 88 ada 3 parselin Buca Belediyesi'nin 2020-2024 programına eklenmesi kabul edildi; belediye arsayı üzerindekilerle birlikte satın alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:0e9719c0c8d7",
+   "ozet": "Dumlupınar Mahallesi'nde 65 ada 47 numaralı arsanın baktığı 91 ve 82 sokakların, binaların zemin katında ticarete izin verilen yol sayılması isteği reddedildi (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ffb08b48f5fc",
+   "ozet": "Buca'nın Dumlupınar Mahallesi'ndeki 7648 ada 1 parsel numaralı arsa, özel kreş yapılabilecek alan olarak belirlendi; plan değişikliği bu şartla kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c35b4166750e",
+   "ozet": "Dumlupınar Mahallesi'nde 181 ada 26 parsel numaralı arsanın kullanım kararlarını ve yapı adası sınırlarını yeniden düzenleyen plana Şehir Plancıları Odası İzmir Şubesi'nin itirazı reddedildi; plan değişikliği geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:c4cbf71aa8d8",
+   "ozet": "Dumlupınar Mahallesi'nde 615,54 m²'lik 40412 ada 13 parsel numaralı arsanın belediyeye ait 28,64 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:a98c10257524",
+   "ozet": "Dumlupınar Mahallesi'nde 729 ada 181 parseldeki 159,83 m²'lik arsanın belediyeye ait 5,95 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1f6ba0482f87",
+   "ozet": "Dumlupınar Mahallesi'nde 181 ada 26 numaralı arsadaki yapı adaları tek adada birleştirildi; konut alanı aynı kaldı, yeşil alan kısmen arttı. Yol, otopark ve park yerleri kamuya geçmeden, değer artış payı ödenmeden inşaat izni verilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:adfafff0b582",
+   "ozet": "Dumlupınar Mahallesi'nde 45118 ada 13 parseldeki 134,00 m²'lik arsanın belediyeye ait 36,00 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:63216ec617ee",
+   "ozet": "Dumlupınar Mahallesi'nde 10533 ada 11 parseldeki 98,00 m²'lik arsanın belediyeye ait 5,00 m²'lik payının satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ef69e6c15a92",
+   "ozet": "Buca Dumlupınar Mahallesi'nde planda \"Kreş Alanı\" olan 7648 ada 1 parsel numaralı arsa, \"Özel Sosyal Tesis Alanı (Kreş)\" yapıldı; arsa kreş yeri olarak kalıyor, plandaki türü özel tesise çevrildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:1ce30c1272e7",
+   "ozet": "Dumlupınar Mahallesi'nde 45128 ada 29 parseldeki 140,00 m²'lik arsanın belediyeye ait 16,00 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:eccbba4f4a42",
+   "ozet": "Dumlupınar Mahallesi'nde 45093 ada 13 parseldeki 236,00 m²'lik arsanın belediyeye ait 30,00 m²'lik payının satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:0522ade37590",
+   "ozet": "Dumlupınar Mahallesi'nde 45118 ada 10 parseldeki 128,00 m²'lik arsanın belediyeye ait 30,00 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:324bc2c0064d",
+   "ozet": "Dumlupınar Mahallesi'nde 10533 ada 15 parseldeki 96,00 m²'lik arsanın belediyeye ait 3,00 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:47812be7222c",
+   "ozet": "Dumlupınar Mahallesi'nde 7600 ada 10 parseldeki 115,00 m²'lik arsanın belediyeye ait 19,00 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:d9e85552eccf",
+   "ozet": "Dumlupınar Mahallesi'nde 10002 ada 2 parseldeki 66,00 m²'lik arsanın belediyeye ait 2,42 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:eaf7229d26dd",
+   "ozet": "Dumlupınar Mahallesi'nde 10002 ada 3 parseldeki 128,00 m²'lik arsanın belediyeye ait 4,69 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:0f0bc1b21fe2",
+   "ozet": "Dumlupınar Mahallesi'ndeki 109 Sokak'a, merhum Işılay Saygın'ın anısını yaşatmak için \"Işılay Saygın\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-buca:625663ffac5c",
+   "ozet": "Dumlupınar Mahallesi'nde 10269 ada 17 parseldeki 126,07 m²'lik arsanın belediyeye ait 25,56 m²'lik hissesinin satılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ebccb1b0caf0",
+   "ozet": "Buca Dumlupınar Mahallesi'nde 173 ada 10 parseldeki arsanın, 20 metre genişliğindeki 206/5 Sokak'ın yoluna denk gelen kısmının belediyece parayla satın alınması 2015-2020 programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bf73d009acb2",
+   "ozet": "Buca'nın Dumlupınar Mahallesi'nde, bir kısmı 17 m genişliğindeki planlı yolda kalan 171 ada 15 parsel numaralı arsa, belediyenin bu arsayı kısmen satın alabilmesi için 2015-2020 imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:659a9221e3ac",
+   "ozet": "Buca Dumlupınar Mahallesi'nde 39737 ada 3 parseldeki 80,57 m²'lik arsanın belediyeye ait 6,82 m²'lik payı, arsanın diğer ortağı Hüseyin Yılmaz'a satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bb6f4fafe38f",
+   "ozet": "Buca Dumlupınar Mahallesi'nde 181 ada 26 parseldeki arsanın kullanım kararlarının ve bulunduğu yapı adasının biçiminin yeniden düzenlenmesi onaylanmadı; mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:065c615cc0b7",
+   "ozet": "Buca Dumlupınar Mahallesi'nde pazar alanı olarak ayrılan 10184 ada 1 parseldeki arsanın konut ile park ve yeşil alana çevrilmesi onaylanmadı; arsa pazar alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8d49a57bbca5",
+   "ozet": "Buca Dumlupınar Mahallesi'ndeki 181 ada 26 numaralı arsada ne yapılabileceğinin değiştirilmesi, yeşil alanın bütünlüğünü bozduğu için onaylanmadı; mevcut plan geçerli kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8587297f07a7",
+   "ozet": "Dumlupınar Mahallesi'nde 39723 ada 9 parseldeki 138,13 m²'lik arsanın belediyeye ait 12,13 m²'lik payı, arsanın diğer ortağı Süleyman Yanıkdağ'a satılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9cbc241b10ef",
+   "ozet": "Dumlupınar Mahallesi'nde ESHOT garajı için alınan 643 ada 19 parsel için mirasçılar Ergün Özçeriye, Güner Baki ve Günay Kutluözen'e toplam 610.638,00 TL ödenmesi onaylanmadı; mahkeme kararı olmadan ödeme yapılmayacak. Talebi vekilleri Sebahat Burcu Bingül iletmişti; pay, İrfan Selçuk Özçile ve Zeliha Özçile'den kalmıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:424842098e8c",
+   "ozet": "Buca Dumlupınar Mahallesi'nde 8 metrelik yaya yolu üzerinde kalan 7415 ada 3 parseldeki geçici ruhsatlı yapının Buca Belediyesi'nce parayla satın alınması, 5 yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:61ba98b91c62",
+   "ozet": "Dumlupınar Mahallesi'nde 254/24, 254/25 ve 220/20 sokaklardaki yapılar ile 32 ada 14 ve 28 parsellerin 20 m'lik yolda kalan kısmının belediyece parayla satın alınması 5 yıllık programa eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1f79227afcf9",
+   "ozet": "Buca'da 8161 numaralı yapı adasında arsaların yalnızca tek taraflı bölünmesini şart koşan plan işaretinin kaldırılması onaylanmadı; çünkü bu işaret 1995'te onaylanan değişiklikle zaten kaldırılmıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f2ae1ec4042a",
+   "ozet": "Buca Dumlupınar Mahallesi'nde itfaiye tesisi ve eğitim alanı olarak ayrılan 8201 ada 4 parseldeki arsa, çöplerin toplanıp aktarılacağı Gediz Katı Atık Transfer İstasyonu'na ayrıldı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2ca7a5599ef7",
+   "ozet": "Dumlupınar Mahallesi'nde 10697 ada 5, 10698 ada 1, 2, 3, 4 ve 10699 ada 1 parsel numaralı arsaların kullanımının değiştirilmesi onaylanmadı; arsalar konut ve otopark alanı olarak kalıyor (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fcc991d3feac",
+   "ozet": "Dumlupınar Mahallesi'nde 171 ada 16 numaralı arsanın batısından geçen 17 metrelik yolda kalan kısmının belediyece parayla satın alınması 5 yıllık programa eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1b35771450a7",
+   "ozet": "Dumlupınar Mahallesi'nde 641 ada 5 parsel numaralı arsanın doğusundan geçen 25 metrelik yola denk gelen kısmının belediyece parayla satın alınması 5 yıllık imar programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a14287c4f5df",
+   "ozet": "Buca Dumlupınar Mahallesi'ndeki 647 ada 105 parsel numaralı arsanın planda ağaçlandırılacak alan ve yol olarak ayrılmasına Şerafettin Özkan ve Ali İhsan Özkan'ın yaptığı itirazlar reddedildi; plan değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:48a52161a28a",
+   "ozet": "Fikret Zühtü Ural, Nurten Ural, Emine Ural ve Huriye Yalçınkaya'nın Dumlupınar Mahallesi'ndeki 171 ada 15 numaralı arsanın plandaki kullanımına itirazı reddedildi; konunun daha ayrıntılı imar planı uygulamasında çözülmesi gerektiği belirtildi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6e22f632277e",
+   "ozet": "Dumlupınar Mahallesi'nde 7748 ada 2 parseldeki arsanın konut alanından ticaret alanına çevrilmesi onaylanmadı; Yıldırım Kardeşler Marketçilik şirketinin itirazı reddedildi, arsa konut alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:8c3a404ba7de",
+   "ozet": "Buca Dumlupınar Mahallesi'ndeki 181 ada 5 parsel numaralı arsanın dinlenme ve eğlence alanı olarak planlanmasına yapılan itiraz kabul edilmedi; plan değişmedi.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a4ced2f91926",
+   "ozet": "Dumlupınar Mahallesi'ndeki 175 ada 2 parsel için Hüsniye Bingöl'ün yapılaşma hakkı isteyen itirazı reddedildi. Arsa, sanıldığı gibi ağaçlandırma alanında değil; planda konut, dini tesis, park ve yol alanında kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d2f0337b9eaa",
+   "ozet": "Dumlupınar Mahallesi'ndeki 181 ada 36 parsel numaralı arsanın plandaki kullanımına Nail Erakın'ın yaptığı itiraz reddedildi; arsa dinlenme ve eğlence (rekreasyon) alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f75b295f9b13",
+   "ozet": "Buca Dumlupınar Mahallesi'nde 7652 ada 1 parsel ile 639 ada 12 parseldeki arsaların imar planında yazan \"BHZ\" notunun kaldırılması kabul edildi; notun ne anlama geldiği kararda açıklanmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:a35ddd330655",
+   "ozet": "Dumlupınar Mahallesi'nde 7652 ada 1 parsel ile 639 ada 12 ve 13 parseldeki arsaların plandaki \"Belediye Hizmet Alanı\" (toplu iş merkezi, sanayi ve küçük sanatlar) yazısından \"Belediye Hizmet Alanı\" sözü kaldırıldı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:10609ad15a12",
+   "ozet": "Dumlupınar Mahallesi'ndeki 644 ada 57 parsel numaralı arsanın sahibi Tevfik Vatansever'in, kentin genel imar planına yaptığı itiraz kabul edilmedi (oy çokluğuyla). Arsanın bulunduğu bölge planda dinlenme ve eğlenme alanı olarak ayrılmış durumda.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c45a87699e3f",
+   "ozet": "Dumlupınar Mahallesi'nde 643 ada içindeki çocuk oyun alanı, 1, 2, 21 ve 23 parsellerdeki okul alanına katıldı. Okul alanının doğusundaki cep otoparkı da güneye doğru büyütülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f1e520a4f229",
+   "ozet": "Dumlupınar Mahallesi'nde Uğur Mumcu Caddesi ile 107 Sokak arasındaki çocuk bahçesinde 3 x 6 m. boyutunda yer altı trafosu için yer ayrılması, Koruma Kurulu görüşü bulunmadığından onaylanmadı; alanın planı aynı kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:541f30554e2c",
+   "ozet": "Buca'nın Dumlupınar Mahallesi'ndeki 7652 ada 1 parsel numaralı arsada belediyeye ait 517/240 oranındaki payın Otokent Kooperatifi'ne devriyle ilgili rapor kabul edildi; raporun ayrıntısı ve devir bedeli metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6f34a3e0e1af",
+   "ozet": "Dumlupınar Mahallesi'ndeki 40219 ada 17 parsel ile 141 ada 17 parselin akaryakıt satış istasyonu yapılmasıyla ilgili öneri hakkındaki rapor kabul edildi; raporun öneriyi uygun bulup bulmadığı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d4e1aca5dd0e",
+   "ozet": "Dumlupınar Mahallesi'nde 40129 ada 17 parsel ile 141 ada 17 parsel numaralı arsaların akaryakıt istasyonu yapılması önerisine ilişkin rapor kabul edildi; raporun öneriyi uygun bulup bulmadığı metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:fe2ef495a115",
+   "ozet": "Dumlupınar Mahallesi'nde Fakir ve Muhtaçlara Yardım Derneği'ne ait 647 ada numaralı yerdeki arsalarda ağaçlandırılacak alan konusu belediye meclisinde ele alındı; kabul mü ret mi edildiği metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Buca",
+     "mahalle": "Dumlupınar"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

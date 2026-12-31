@@ -1,0 +1,58 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-kemalpasa:dcef3fa6cded",
+   "ozet": "Belediyenin vergi borcuna karşılık Ören 75. Yıl Cumhuriyet, Yiğitler, Bağyurdu 29 Ekim, Halilbeyli, Çambel, Akalan ve Sütçüler mahallelerindeki cami, Kuran kursu ve okul arsaları Hazine'ye devredilecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Akalan"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Bağyurdu 29 Ekim"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Halilbeyli"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Sütçüler"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Yiğitler"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Çambel"
+    },
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Ören 75. Yıl Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:2f3af4f39140",
+   "ozet": "Yiğitler Mahallesi Çeltikarığı mevkisindeki 107 ada 5 numaralı, 37.901,18 m²'lik tarlanın ihaleyle kiraya verilmesi kabul edildi; süre teklifteki 10 yıl yerine 5 yıl olacak (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Kemalpaşa",
+     "mahalle": "Yiğitler"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-kemalpasa:7310da955362",
+   "ozet": "Yiğitler Mahallesi Çeltikarığı mevkisindeki 37.901,18 m²'lik belediye tarlasının (107 ada 5 parsel) tarım için 10 yıllığına kiraya verilmesine henüz karar verilmedi; konu komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

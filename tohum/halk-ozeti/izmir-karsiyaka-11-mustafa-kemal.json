@@ -1,0 +1,435 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:8bd528d0e0b6",
+   "ozet": "Karşıyaka'nın Mustafa Kemal Mahallesi'nde, artan doğal gaz talebi nedeniyle İzmir Doğal Gaz Dağıtım A.Ş. için 66 m²'lik (6 m x 11 m) doğal gaz vana alanı ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:3d3d2652dab6",
+   "ozet": "Mustafa Kemal Mahallesi'nde, artan doğalgaz talebi nedeniyle İzmir Doğalgaz Dağıtım A.Ş.'nin gaz vanaları için 6mx11m ölçülerinde 66 m²'lik bir alan ayrılması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:0a1cac172761",
+   "ozet": "Mustafa Kemal Mahallesi'nde Bülent Ecevit Caddesi'ndeki 25085 ada 1 numaralı arsanın PTT alanından sağlık tesisi alanına çevrilmesi, İl Sağlık Müdürlüğü uygun bulmadığı için onaylanmadı; arsa PTT alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3d9114bcd64d",
+   "ozet": "Mustafa Kemal Mahallesi'nde 6 m x 11 m ölçülerinde 66 m²'lik yerin vana grubu (regülatör) alanı olarak ayrılması bu aşamada onaylanmadı; önce aynı bölgedeki diğer plan değişikliğinin onayı bekleniyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:4418c907db13",
+   "ozet": "Karşıyaka Mustafa Kemal Mahallesi'nde botanik parkı, park ve yeşil alan olarak ayrılan yerlerin planda yeniden düzenlenmesi kabul edildi; yeni düzenin ayrıntıları karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:8d8a32db5d6b",
+   "ozet": "Mustafa Kemal Mahallesi 6753/7 Sokak No:5'teki pazaryerinde bulunan 5/Y nolu dükkanın 10 yıllık kullanım hakkı, %96'sı belediyeye ait Kent A.Ş.'ye sermaye olarak verilecek; değerini mahkeme belirleyecek (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:260ff70c9c29",
+   "ozet": "Mustafa Kemal Mahallesi'nde imar planındaki Botanik Parkı, park ve yeşil alanların yeniden düzenlenmesi kabul edildi; zemini sakıncalı alanların plandaki sınırları da 30.09.2016 onaylı zemin raporuna göre güncellenecek.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3c575db4fd30",
+   "ozet": "Mustafa Kemal Mahallesi'nde Bülent Ecevit Caddesi ile 6753/6 Sokak kesişimindeki parkın 20 m²'lik kısmının doğal gaz vanalarına ayrılması, muhtarlık ve çevre halkının itirazları üzerine onaylanmadı; burası park olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:ff820b30feff",
+   "ozet": "Mustafa Kemal Mahallesi'nde kamuya ait alanda, İzmir Doğalgaz'ın vana grubu için 5mx4m ölçülerinde 20 m2'lik yer ayrılması kabul edildi. Ağaçları ve altyapıyı korumak için yeri 3 m'ye kadar kaydırılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7a868701bfc0",
+   "ozet": "Mustafa Kemal Mahallesi'nde Bülent Ecevit Caddesi'nin güneyindeki bölge otoparkı alanında 5.00 m x 4.00 m'lik regülatör yeri ayrılması, otoparkın kullanımını kısıtlayacağı için onaylanmadı; alan otopark olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:23c8c04e5c9f",
+   "ozet": "Mustafa Kemal Mahallesi'nde Bülent Ecevit Caddesi'nin güneyindeki bölge otoparkı alanında, 25088 ada 1 parselin doğusunda, İzmir Doğal Gaz'ın vanaları için 20 m2'lik yer ayrılması kabul edildi; bu yer 3 metreye kadar kaydırılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:1132fd96eb26",
+   "ozet": "Mustafa Kemal Mahallesi'nde 6753/7 Sokak No:5'teki pazaryerinde bulunan 5/A numaralı dükkanın 10 yıllık kullanım hakkı, %96'sı belediyeye ait KENT A.Ş.'ye sermaye olarak verilecek; değerini Asliye Ticaret Mahkemesi belirleyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:65e48c6f228d",
+   "ozet": "Mustafa Kemal Mahallesi'nde Şehit Pilot Üsteğmen Osman Onur Özkaya Caddesi No:8'deki belediyeye ait kafe restoran ve gıda satış yerinin 10 yıllık kullanım hakkı, mahkemenin belirleyeceği değerle, %96'sı belediyenin olan KENT A.Ş.'ye sermaye olarak verilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:ab6b74d8db1c",
+   "ozet": "Mustafa Kemal Mahallesi'nde Şehit Pilot Üsteğmen Osman Onur Özkaya Caddesi No:8'deki belediyeye ait sosyal tesis, içkili yer bölgesine alındı.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:b2b142afaa33",
+   "ozet": "Mustafa Kemal Mahallesi'ndeki botanik alanı, Bostanlı Deresi kenarları, Afet Evleri'nin kuzeyi, parklar ve kaldırımlar ağaçlandırılacak. Otoban kenarı, su hatlarının üstü ve Mavişehir İZBAN çevresi için ilgili kurumlarla görüşülecek.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:caa2771e39f1",
+   "ozet": "Mustafa Kemal Mahallesi'nde 25080 ada 1 parseldeki yeşil alana en fazla 9.80 metre yükseklikte belediye idari, sosyal ve spor tesisi yapılabilecek; oyun alanı ile 25071 ada 1 parseldeki resmi kurum ve oyun alanı parka çevrildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:489c60fb4b93",
+   "ozet": "Mustafa Kemal Mahallesi'nde Bülent Ecevit Bulvarı'ndaki parka \"Muhtarlar Parkı\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:8a46ad5dfaae",
+   "ozet": "Mustafa Kemal Mahallesi'nde 6753/10 Sokak'taki parka \"Ali Rıza Efendi\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d0bee052eaf6",
+   "ozet": "Mustafa Kemal Mahallesi'nde spor lisesi, 200 öğrencilik pansiyon ve spor salonu düşünülen 25061 ada 1 parselde yeni yapı koşulları kabul edildi: toplam inşaat alanı arsanın 1,5 katı olabilecek, ön bahçe 5 m olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:c9af9bc90c88",
+   "ozet": "Mustafa Kemal Mahallesi 6753/13 Sokak No:3'teki belediye binasında açılması planlanan anaokuluna \"Karşıyaka'nın Filizleri Muzaffer İzgü Anaokulu\" adı verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2a9ebd75f339",
+   "ozet": "Konak-Karşıyaka Tramvayı işleri nedeniyle Konak'ta Mustafa Kemal Sahil Bulvarı ve Karşıyaka'da Cemal Gürsel Caddesi'nin ortasındaki aydınlatma direklerinin yerini belediye değiştirecek; GDZ Elektrik'le yapılacak 2 anlaşma kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:50e2a8b991f3",
+   "ozet": "Karşıyaka'daki Bostanlı Pazar Yeri ve Mustafa Kemal Pazar Yeri tuvaletlerine giriş ücretinin kişi başı 1,00 TL olması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bostanlı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:214052705c41",
+   "ozet": "Bostanlı Pazar Yeri ile Mustafa Kemal Pazar Yeri'ndeki tuvaletleri belediye işletecek; tuvaletlerin ücret listesi kabul edildi. Ücretlerin ne kadar olduğu karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Bostanlı"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:60529da6b1ca",
+   "ozet": "Karşıyaka'da pazar tezgahını isteğiyle devreden pazarcıdan ücret alınacak: Bostanlı 1.500 TL; Bahçelievler Çok Katlı, Şemikler/Yalı ve Zübeyde Hanım 1.000 TL; Cumhuriyet ve Mustafa Kemal 500 TL.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Cumhuriyet"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    },
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Zübeyde Hanım"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:40e02f47222d",
+   "ozet": "Karşıyaka Mustafa Kemal Mahallesi'nde 25060 ada 1 parseldeki sağlık ve 2 parseldeki kreş arsalarında binaların arsa sınırına bırakacağı en az mesafe güneyde 10 metre, diğer yönlerde 5 metre oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:83860b314014",
+   "ozet": "Mustafa Kemal Mahallesi'nde 6753/10 Sokak'taki parkın adı \"Barış Şehitleri Genç Fidanlar\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:b69954668f42",
+   "ozet": "Mustafa Kemal Mahallesi'nde belediyeye ait sağlık tesisi ve kreş arsalarında (25060 ada 1 ve 2 parsel) binaların arsa sınırına bırakacağı bahçe mesafesi değişti: güneyde 10 metre, diğer yönlerde 5 metre olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:48460c1c6c8f",
+   "ozet": "Karşıyaka Mustafa Kemal Mahallesi'nde pazar yeri olarak ayrılan 25086 ada 1 parseldeki arsanın kapalı pazar ve ticaret alanına çevrilmesi onaylanmadı; arsa pazar yeri alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:bd2a56d1801b",
+   "ozet": "Mustafa Kemal Mahallesi'nde 6753/19 Sokak ile güneye devamında 6718 Sokağa kadar olan yaklaşık 720 metrelik yolun adı \"Şehit Pilot Üsteğmen Osman Onur Özkaya Caddesi\" oldu.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:97d5d816fb26",
+   "ozet": "Mustafa Kemal Mahallesi'nde 25044, 25045, 25047, 25052, 25054, 25055, 25063 ve 25064 adaların 1 numaralı parsellerindeki konut alanları yeniden düzenlendi; kamuya ait alanlar kamuya geçmeden uygulama yapılamayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:67a68b2debb3",
+   "ozet": "Mustafa Kemal Mahallesi'nde 25086 ada 1 parseldeki pazar yerine kapalı pazar, cep sineması, düğün salonu ve çok amaçlı salon yapılabilmesi için Büyükşehir'e tavsiye kararı alındı; konu, Büyükşehir'in hazırladığı planda değerlendirilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:e2ef97eff139",
+   "ozet": "Mustafa Kemal Mahallesi'nde 25086 ada 1 parseldeki pazar yeri, kapalı pazar ve ticaret alanına çevrildi; cep sineması, düğün salonu ve çok amaçlı salon da yapılabilecek. Toplam inşaat alanı en fazla arsa büyüklüğü kadar olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:77ddf782e2f6",
+   "ozet": "Mustafa Kemal Mahallesi'nde Bülent Ecevit Bulvarı'ndaki parka 200 ağaç dikilmesi için Zehra Zihnioğlu'nun 10.000 TL bağışı kabul edildi; parka kardeşi Ulviye Kafalı ve teyzesi Nazime Akarcalı adına isim tabelası konacak.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:e736d87cbe57",
+   "ozet": "Mustafa Kemal Mahallesi'nde 25044, 25045, 25047, 25052, 25054, 25055, 25063 ve 25064 adalardaki 1 numaralı arsaların imar planında değişiklik kabul edildi; neyin değiştiği karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-karsiyaka:22ec0bb44990",
+   "ozet": "Mustafa Kemal Mahallesi'nde 25086 ada 1 parsel numaralı arsada açık pazar yeri açılması kabul edildi; pazardaki 11 satış yeri kiraya verilerek ya da kullanım hakkı tanınarak işletilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e4c5ce5bc522",
+   "ozet": "Mustafa Kemal Mahallesi'nde 25088 numaralı adanın güneyindeki yeşil alanda, pazar yerinin elektriği için 4.60 m x 7.50 m'lik trafo yeri ayrılması, kurum görüşü bulunmadığından onaylanmadı; alan yeşil alan olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:89c6c983732a",
+   "ozet": "Mustafa Kemal Mahallesi'nde 25806 ada 1 parseldeki pazar yerinin, en fazla 6.80 m yüksekliğinde küçük ölçekli çarşı ve kapalı pazar alanına çevrilmesi onaylanmadı; arsa pazar alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:f2315b564e21",
+   "ozet": "Karşıyaka Mustafa Kemal Mahallesi'nde otopark alanında son bulan 12 m'lik araç yolunun devam ettirilmesi onaylanmadı; yürürlükteki plan olduğu gibi kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Karşıyaka",
+     "mahalle": "Mustafa Kemal"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

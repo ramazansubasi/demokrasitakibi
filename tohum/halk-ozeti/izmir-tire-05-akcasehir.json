@@ -1,0 +1,17 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-tire:3d164ec88ee4",
+   "ozet": "Akçaşehir Mahallesi'nde belediyeye ait 120 ada 3 parsel numaralı taşınmazın satılması için yetki verildi; tapu işlemlerini belediye başkanı yapacak.",
+   "mahalleler": [
+    {
+     "ilce": "Tire",
+     "mahalle": "Akçaşehir"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-odemis:66511d218eb8",
+   "ozet": "Tekke Mahallesi'nde 416 numaralı arsanın 700 m²'lik kısmının Ülkü Poyraz'a satışı kabul edildi. Köy yönetimi burayı 2011'de 4.100,00 TL'ye satıp parasını almış, ancak tapusu devredilmemişti.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Tekke"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:be7dad2a79d8",
+   "ozet": "Tekke Mahallesi'nde Ülkü Poyraz'ın 2011'de köy muhtarlığından 4.100,00 TL'ye aldığı 416 parseldeki yaklaşık 700,00 m²'lik yerin tapusunun ona devri için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:b88e1f1473b6",
+   "ozet": "Tekke Mahallesi'ndeki Kırkoluk Çeşmeleri ve çevresindeki sergi yerlerinin 70 ve 71 parsel numaralı tarlalara taşınması kabul edildi. 1906 m² ve 6048 m²'lik bu arsaların satın alınması ya da takasla edinilmesi 2015 programına eklendi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Tekke"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:4881d0a80a4f",
+   "ozet": "Tekke Mahallesi'ndeki Kırkoluk Çeşmesi ve çevresindeki sergi yerleri, trafik tehlikesi ve görüntü kirliliği nedeniyle Bozdağ-Salihli yolunun sağ tarafında uygun bir alana taşınacak.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Tekke"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:9baa19d4ce47",
+   "ozet": "Tekke Mahallesi'ndeki Kırkoluk Çeşmeleri ve sergi yerlerinin taşınması için 70 ve 71 parsel numaralı arsaların satın alınması ya da takasla edinilmesi konusunda henüz karar verilmedi; konu İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-torbali:bb495cf41450",
+   "ozet": "Demirci Mahallesi'nde 6250 Sokak No: 7'deki belediye binasının üst kat dairesi, 5 yıl süreyle ücretsiz olarak Torbalı İlçe Müftülüğü'nün kullanımına verildi; belediye ihtiyaç duyarsa daireyi geri alabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Demirci"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:3a4986d2d427",
+   "ozet": "Demirci Mahallesi'ndeki 6263 numaralı sokağa \"Fevzi Coşkun\" adının verilmesi onaylanmadı; Şükran Coşkun Efe'nin istediği değişiklik, önceki meclis kararları ve yaratacağı teknik sorunlar nedeniyle uygun bulunmadı.",
+   "mahalleler": [
+    {
+     "ilce": "Torbalı",
+     "mahalle": "Demirci"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

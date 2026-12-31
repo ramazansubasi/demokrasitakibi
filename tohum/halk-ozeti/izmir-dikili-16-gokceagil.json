@@ -1,0 +1,40 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-dikili:d178b60c2197",
+   "ozet": "Gökçeağıl Mahallesi'nde belediyeye ait 4 arsa ve arazi satılacak (oy çokluğuyla). Belirlenen bedeller: 607 parsel 150.000,00 TL, 601 parsel 660.741,00 TL, 627 ve 645 parseller 175.000,00'er TL.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gökçeağıl"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:c6eb41d6bfe2",
+   "ozet": "Gökçeağıl Mahallesi'nde belediyeye ait 607, 601, 627 ve 645 numaralı arsaların satışı için henüz karar verilmedi; konu imar ve bütçe komisyonlarına gönderildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:1f3d04171bab",
+   "ozet": "Gökçeağıl Mahallesi'ndeki 28.000 m²'lik 254 parsel numaralı zeytinli tarlada belediyeye ait 7.000 m²'lik payın satılması kabul edildi; paya 120.000,00 TL değer biçildi.",
+   "mahalleler": [
+    {
+     "ilce": "Dikili",
+     "mahalle": "Gökçeağıl"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-dikili:30c6b1d43d58",
+   "ozet": "Gökçeağıl Mahallesi'ndeki zeytinli tarlada (254 parsel) belediyeye ait 7.000 m²'lik payın satışı için henüz karar verilmedi; konu İmar Komisyonu ile Plan ve Bütçe Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

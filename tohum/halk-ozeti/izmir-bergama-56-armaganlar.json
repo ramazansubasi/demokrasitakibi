@@ -1,0 +1,55 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bergama:5fd36db6e87d",
+   "ozet": "Armağanlar Mahallesi'nde Hazine'ye ait olan ve belediyenin kullanımına ön izinle ayrılan 11.895,62 m²'lik alana geçici hayvan bakımevi yapılacak; işlemleri yürütmesi için Belediye Başkanı'na yetki verildi. Görüşmede Mahmut Sağlık söz aldı.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Armağanlar"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:a488aa5caffc",
+   "ozet": "Belediyenin Göçbeyli'deki 6.829,00 m²'lik tarlası (158 ada 14 parsel) ile Armağanlar'daki 6.000,00 m²'lik tarlası (290 parsel) değeri belirlendikten sonra satılacak. Armağanlar'da yarısı belediyeye ait 17.250,00 m²'lik 380 parselin satışı reddedildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Armağanlar"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Göçbeyli"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bergama:b6920f56c6cd",
+   "ozet": "Ertuğrul'da 640 ada 18 parseldeki 244,00 m² ve Zeytindağ'da 216 ada 1 parseldeki 46,00 m² belediye hissesinin satışı kabul edildi. Göçbeyli'deki 1, Armağanlar'daki 290 ve 380 numaralı tarlaların satışı ertelendi.",
+   "mahalleler": [
+    {
+     "ilce": "Bergama",
+     "mahalle": "Armağanlar"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Ertuğrul"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Göçbeyli"
+    },
+    {
+     "ilce": "Bergama",
+     "mahalle": "Zeytindağ"
+    }
+   ],
+   "ozet_belirsiz": false
+  }
+ ]
+}

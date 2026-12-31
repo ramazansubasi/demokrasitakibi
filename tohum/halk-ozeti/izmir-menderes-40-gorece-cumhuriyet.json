@@ -1,0 +1,327 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:b1be9df81c92",
+   "ozet": "Menderes'in Görece Mahallesi'nde, 917 ada 4 parselin kuzeyindeki park alanının 4.00 m x 4.00 m'lik bölümü regülatör (şebeke basıncını ya da gerilimini dengeleyen tesis) yeri olarak ayrıldı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:9d9775c0e8d8",
+   "ozet": "Görece'de 917 ada 4 numaralı arsanın kuzeyindeki park alanının bir kısmına 1 adet regülatör (şebeke basıncını ya da gerilimini ayarlayan tesis) yapılması için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ba1d0746b74f",
+   "ozet": "Menderes'in Görece Cumhuriyet Mahallesi'nde, 550 ada 2 parselin doğusundaki park alanında 10.00 m x 20.00 m'lik yerin elektrik trafosuna ayrılması onaylanmadı; burası park alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:93d841f75f40",
+   "ozet": "Menderes'in Görece Mahallesi'nde yapılaşma kurallarını belirleyen ayrıntılı planın değiştirilmesi onaylanmadı; bölgenin çevresiyle birlikte, güncel kurum görüşlerine göre planlanması istendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:eb7c4575ba39",
+   "ozet": "Görece Cumhuriyet Mahallesi'nde 550 ada 2 parselin doğusundaki park alanının bir kısmı trafo alanına çevrildi; bu kısma elektrik trafosu yapılabilecek.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:28e2e4e84c01",
+   "ozet": "Görece Cumhuriyet Mahallesi'nde 550 ada 2 parselin doğusundaki park alanının bir kısmına trafo yapılabilmesi için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:daa7c17081f1",
+   "ozet": "Görece Cumhuriyet Mahallesi'ndeki günübirlik tesis ve belediye hizmet alanının ayrıntılı yapılaşma planında, ilgili kurumların görüşleri alınarak hazırlanan değişiklik kabul edildi; değişikliğin ayrıntıları metinde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:a23fa9074639",
+   "ozet": "Görece Cumhuriyet Mahallesi'ndeki günübirlik tesis ve belediye hizmet alanında yapılaşma kurallarını belirleyen planın değiştirilmesi için henüz karar verilmedi; teklif İmar Komisyonu'na gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-menderes:959ac6681501",
+   "ozet": "Tapuda \"Oğlananası\" ve \"Görece\" olarak geçen bölgelerdeki iki park alanına 3x8 m ve 10x20 m'lik 2 trafo yeri ayrılması için henüz karar verilmedi; Gediz Elektrik'in talebi komisyonlara gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2a10eb1b2a93",
+   "ozet": "Menderes'in Görece Cumhuriyet Mahallesi'nde yaklaşık 26 hektarlık alanda yeni yerleşim yeri açan ve daha yoğun yapılaşma getiren plan değişikliği onaylanmadı; gerekçeler arasında dere ve su havzası koruma kurallarına aykırılık var.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e2a5c25eeedc",
+   "ozet": "Görece Cumhuriyet Mahallesi'nde yaklaşık 26 hektarlık alanı kentsel dönüşüme açacak plan değişikliği onaylanmadı; öneri, yapı yasağı olan dere koruma alanına konut koyuyor ve yapı yoğunluğunu artırıyordu.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:76c04f1565fc",
+   "ozet": "Menderes'in Görece Mahallesi'nde, Sürmenli Mevkii'ndeki 882 ada 7 parsel numaralı arsa mezarlık alanı olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d3e228946ab6",
+   "ozet": "Menderes'in Görece Mahallesi'nde, Pirce Mevkii'ndeki 807 ada 4 parsel ile 921 ada 4, 5 ve 8 parsel numaralı arsalar mezarlık alanı olarak belirlendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:c67ccf86304d",
+   "ozet": "Görece Cumhuriyet Mahallesi'nde 194 ada 4 ve 5 parsel ile çevresindeki kamuya bırakılmış alanın kullanımı yeniden düzenlendi; yeni kullanım metinde yazmıyor. Arsanın değer artışından doğan pay ödenmeden inşaat izni verilmeyecek.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:df914396cc65",
+   "ozet": "Görece Cumhuriyet Mahallesi'nde 138 ve 139 numaralı adaların kuzeyindeki parkın içinde regülatör (gaz ya da elektrik gibi şebekelerde ayar yapan tesis) için yer ayrılması, parkta yapılmış düzenlemelerin dikkate alınması şartıyla kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7c561996d317",
+   "ozet": "Görece Cumhuriyet Mahallesi'nde 138 ve 139 numaralı adaların kuzeyindeki parkın içinde regülatör (gaz basıncını ayarlayan tesis) yeri ayrılması onaylanmadı; İZSU, elektrik ve doğal gaz dağıtım şirketlerinin görüşleri tamamlanmamıştı.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:aedffb413975",
+   "ozet": "Görece Cumhuriyet Mahallesi'nde 194 ada 4 ve 5 parsel numaralı arsalar ile yakın çevresinin kullanımının değiştirilmesi onaylanmadı; arsalar kısmen konut, kısmen yaya yolu, 4 numaralı arsa ayrıca kısmen park ve su hattı alanı olarak kalıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:e7e6aa61ddd3",
+   "ozet": "Menderes'in Görece bölgesindeki 500 ada 12 parsel numaralı arsa ve yakın çevresinde imar planının Karayolları'nın görüşüne göre değiştirilmesi kabul edildi; arsada neyin değiştiği karar metninde yazmıyor.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6e9f66d64001",
+   "ozet": "Görece Cumhuriyet Mahallesi'nde, Tahtalı Havzası içindeki yaklaşık 41,4 hektarlık tarım alanı için Menderes Belediyesi'nin hazırlattığı plan değişikliği, su havzasını koruma kurallarına uymadığı için onaylanmadı (oy çokluğuyla).",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:498dc1f7074d",
+   "ozet": "Menderes'in Görece Mahallesi'nde 894 ada 24, 25, 26, 27, 29, 30, 31 ve 32 numaralı arsaların bulunduğu alandaki 7 m'lik yaya yolunun kaldırılması onaylanmadı; yaya yolu planda kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:d609f6115db3",
+   "ozet": "Menderes'in Görece Mahallesi'nde, Pirce mevkisindeki yaklaşık 19 hektarlık alanın günübirlik tesis (konaklamasız dinlenme ve eğlenme yeri) ve belediye hizmet alanı olarak kullanılmasını öngören plan kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b6d2581c6bef",
+   "ozet": "Menderes Görece'de 507 ada 1 parsel ile Göçmen Konutları-Keresteciler Sitesi Kavşağı çevresindeki yol değişikliği onaylanmadı; 25 metrelik taşıt yolu 12 metreye daraltılmayacak, bir kısmı depolama alanı olmayacak.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0d0c59cbc9cd",
+   "ozet": "Menderes'in Görece Mahallesi'nde 547 adanın kuzeyindeki park alanına 9.00 m x 19.00 m'lik elektrik trafosu yeri ayrılması onaylanmadı; trafo alanı büyük bulundu ve parkı küçültüyordu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:48d6493a319b",
+   "ozet": "Menderes'in Görece Mahallesi'ndeki 260 ada 1 parselde yapılaşma kurallarının değişmesi onaylanmadı; çizim, sahiplerinin izni olmadan 960 ada 13 parseli de kapsıyordu ve dere kenarındaki yolların ölçüsü çizimle uyuşmuyordu.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ed6b35b8d218",
+   "ozet": "Menderes'te Görece Cumhuriyet Mahallesi'nde, İzmir-Torbalı Devlet Yolu'nun 17+831. kilometresindeki Görece Kavşağı projesi için hazırlanan imar planı değişikliği, ulaşım ve karayolları kurumlarının görüşlerine göre düzeltilerek kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1c815a8756f5",
+   "ozet": "Menderes'in Görece Mahallesi'ndeki Adnan Menderes Farklı Seviyeli Kavşağı ve servis yolları için plan değişikliği, düzeltilerek kabul edildi; plan sınırı kavşağın tamamını kapsayacak, Karayolları'nın kamulaştırma sınırı doğru işlenecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:34de8c15f09a",
+   "ozet": "Görece Mahallesi'nde 333 ada 14 numaralı arsanın tamamen konut alanı kalması için Milli Emlak'ın yaptığı itiraz reddedildi; arsanın bir kısmı 10 m'lik taşıt yolu, bir kısmı konut alanı olarak kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:0e0c9272cc52",
+   "ozet": "Menderes'in Görece Mahallesi'nde 331, 332 ve 333 numaralı adaların bulunduğu yerde yeşil alan, belediye hizmet alanı ve yakın çevresinin mevcut yola göre yeniden düzenlenmesi kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b88ae839cb31",
+   "ozet": "Görece Mahallesi'nde 331, 332 ve 333 numaralı yapı adalarının bulunduğu yerde yeşil alan, belediye hizmet alanı ve yakın çevresinin planı, mevcut yola göre yeniden düzenlendi; değişiklik kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1a5e83e1acb1",
+   "ozet": "Menderes'in Görece Cumhuriyet Mahallesi'nde, İzmir-Torbalı Devlet Yolu'nun 17+831. kilometresindeki Görece Kavşağı projesinin imar planına işlenmesi kabul edildi; plandaki yollar kavşağa göre değişecek.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:7e010912e1d4",
+   "ozet": "Menderes'in Görece Mahallesi'nde 606 numaralı arsanın 17 m'lik yolda (Gülçırpı Caddesi) kalan kısmının belediyece parayla satın alınması, 5 yıllık imar programına eklendi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:ec4e82335070",
+   "ozet": "Menderes'te Görece Göçmen Konutları'nın güneyindeki 345, 346, 354, 355 numaralı arsalar ve çevresi için hazırlanan yeni imar planı onaylanmadı; mevcut plan geçerli kalıyor. Planın İZSU'nun görüşüne göre yeniden hazırlanması gerekiyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:6008c547d7f7",
+   "ozet": "Menderes'in Görece Mahallesi'nde Bedri Yeşilmen, Cevdet Demircioğlu, Nejla Gargun, Methi Gargun, Mehmet Gargun, Gökhan Şahin Gargun, Nuris Adalıoğlu, Ali Pehlivanoğlu (vekili Kurtuluş Ürkmez), Emin Önür, Jantsan ve Afaprefabrik (adına Alirıza Gürçoşkun) arsalarının korunan tarım alanından çıkarılmasını istedi; itirazları reddedildi. 873, 786, 784, 789, 790, 1710, 1712, 801, 793, 794 ve 1327 parseller tarım alanı kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:9121cb0b0e10",
+   "ozet": "Menderes'in Görece Mahallesi'nde 1653, 1654, 1752 ve 1753 numaralı arsaların bulunduğu alanda ne yapılabileceğini belirleyen planın değiştirilmesi kabul edildi; yeni kullanımın ne olduğu metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5c23b25fc7d1",
+   "ozet": "Menderes'in Görece Mahallesi'nde 311 ile 111 parsel numaralı arsalar arasındaki yeşil alanın içinde bölge regülatörü (doğal gaz ya da benzeri şebekede basınç düzenleyen tesis) için yer ayrılması kabul edildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:739e17bab898",
+   "ozet": "Menderes Görece'deki depolama alanlarında yapılaşma kuralları değişti: iki plandaki eski notlar tümüyle kaldırıldı, bundan sonra Tahtalı Havzası için geçerli yapılaşma koşulları uygulanacak.",
+   "mahalleler": [
+    {
+     "ilce": "Menderes",
+     "mahalle": "Görece Cumhuriyet"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:2471246d6e24",
+   "ozet": "Menderes Görece'de 511 ada 1 ve 4 ile 516 ada 3 parselin sahibinin istediği 15 m depo yüksekliği, değiştirilerek kabul edildi: Tahtalı Havzası'ndaki depo alanlarında sınır 6.80 m; ara kat ve ayrı bölüm yapılmazsa 12.80 m olabilecek (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1c278ce99cba",
+   "ozet": "Menderes'in Görece Mahallesi'nde 194 numaralı ada ve çevresinde yapılabilecekleri değiştirecek plan onaylanmadı; Menderes Belediyesi teklifini geri çektiği için değerlendirme yapılmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:5a0f2858c0bc",
+   "ozet": "Menderes'in Görece Mahallesi'nde belediye park ve piknik alanını rekreasyon (eğlenme ve dinlenme) alanına çeviren yeni imar planı onaylanmadı; mevcut plan aynen geçerli kalıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b68d238db8e3",
+   "ozet": "Menderes merkezde önerilen 83 ve Görece'de önerilen 55 elektrik trafosu yerinin çoğu kabul edildi; okul, sağlık tesisi, dere ve kaldırım gibi yerlere denk gelenler onaylanmadı. Özdere'de önerilen 55 trafo yerinin ise hiçbiri onaylanmadı.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:b880402aefea",
+   "ozet": "Menderes'in Görece Mahallesi'ndeki 616 parsel numaralı arsanın sahibi Erdin Dinmez'in, İzmir'in kentsel bölge planına yaptığı itiraz su havzası koruma kurallarına aykırı bulunarak reddedildi (oy çokluğuyla).",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}

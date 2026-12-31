@@ -1,0 +1,62 @@
+{
+ "saglayici": "anthropic",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bb:185f2afab07f",
+   "ozet": "Ödemiş'in Mursallı Mahallesi'ndeki tarım kooperatifine 6000 litrelik süt soğutma tankı verilmesi için hazırlanan anlaşma, kooperatif başkanı değiştiği için yenilendi; yeni hali kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Mursallı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bb:1e06c6f225c2",
+   "ozet": "Ödemiş'in Mursallı Mahallesi'nde 50 ortağından süt toplayan Mursallı Halkapınar Tarımsal Kalkınma Kooperatifi'ne 1 adet 6000 litrelik sabit süt soğutma tankı sağlanması için kooperatifle protokol imzalanması kabul edildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Mursallı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:786805d5e06e",
+   "ozet": "Mursallı Mahallesi'nin içme suyunun bir kısmını sağlayan, tapuda \"Halkapınar\" olarak geçen bölgedeki 376 parsel numaralı 1060 m²'lik belediye arsası, su kuyuları ve deposuyla birlikte 5 yıl süreyle bedelsiz olarak İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Mursallı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:c682360ece5e",
+   "ozet": "Tapuda \"Halkapınar\" olarak geçen bölgedeki 376 numaralı 1060 m²'lik belediye arsasının, Mursallı'ya su veren kuyu ve su deposuyla İZSU'nun kullanımına verilmesi için henüz karar verilmedi; konu incelenmek üzere komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:95c36f6320b2",
+   "ozet": "Mursallı Mahallesi'nin içme suyu yetersiz kaldığı için Gören Deresi mevkisindeki belediyeye ait 365 parsel numaralı tarlanın 25 m²'lik kısmı, 1 su kuyusu açılması için 5 yıllığına İZSU'nun kullanımına verildi.",
+   "mahalleler": [
+    {
+     "ilce": "Ödemiş",
+     "mahalle": "Mursallı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-odemis:e637bdb8a568",
+   "ozet": "Mursallı Mahallesi'nde belediyeye ait 365 parsel numaralı tarlanın 25,00 m2'lik kısmının su kuyusu açılması için İZSU'nun kullanımına verilmesi görüşüldü; henüz karar verilmedi, konu komisyona gönderildi.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
