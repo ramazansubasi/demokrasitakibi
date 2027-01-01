@@ -101,3 +101,11 @@ def test_ankara_sinirlari_kaynakli():
     abb = [m for m in v.values() if m.get("s") == "abb"]
     assert len(abb) > 50 and all(len(h) >= 4 and h[0] == h[-1] for m in abb for h in m["g"])
     assert "Şeffaf Ankara" in (Path(__file__).resolve().parents[1] / "site/index.html").read_text("utf-8")
+
+
+def test_eksik_sinirlar_tamam():
+    """Ankara'nın bütün mahallelerinin sınırı var; İstanbul'da yalnız bugün mahalle olmayan eski adlar eksik."""
+    from demokrasitakibi.kayit import ilceler, mahalleler
+    eksik = {il: [m for kod in ilceler(il) for m in mahalleler(kod)
+                  if "g" not in konum.yukle(kod, onbellek=Path("/yok"))["mahalle"].get(m, {})] for il in ("Ankara", "İstanbul")}
+    assert eksik["Ankara"] == [] and len(eksik["İstanbul"]) == 11
