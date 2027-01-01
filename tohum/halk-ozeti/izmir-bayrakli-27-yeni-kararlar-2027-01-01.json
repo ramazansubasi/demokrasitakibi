@@ -1,0 +1,57 @@
+{
+ "saglayici": "claude",
+ "model": "claude-opus-5-6",
+ "kararlar": [
+  {
+   "id": "izmir-bayrakli:ae576fafd0cd",
+   "ozet": "Belediyede çalışan memurların dolu kadrolarında derece değişikliği yapılacak; hangi kadroların değiştiği metinde yazmıyor.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:2f53354de6df",
+   "ozet": "Belediyenin demirbaş kayıtlarındaki 11 araç hurdaya ayrılacak.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:def3491c7536",
+   "ozet": "Mansuroğlu Mahallesi'nde 23 ada 287 parselin kuzeyindeki park alanında, bölgenin elektrik ihtiyacı için 11 m x 4 m boyutlarında 1 trafo yeri ayrılacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Mansuroğlu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:5396ec31ccdc",
+   "ozet": "Manavkuyu Mahallesi'nde 54 ada 103 parselin batısındaki parkta planlanan ama yapılmamış trafo yeri, ağaçlar dikkate alınarak parkın güneyine kaydırılacak ve 4,00 m × 4,00 m yerine 6,00 m × 4,00 m olacak.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Manavkuyu"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:b8a4165a3384",
+   "ozet": "Bayraklı Mahallesi'nde 32998 ada 2 parselin kuzeyindeki kaldırıma trafo alanı ayrılması reddedildi; trafonun yaya ulaşımını ve trafik güvenliğini olumsuz etkileyebileceği belirtildi.",
+   "mahalleler": [
+    {
+     "ilce": "Bayraklı",
+     "mahalle": "Bayraklı"
+    }
+   ],
+   "ozet_belirsiz": false
+  },
+  {
+   "id": "izmir-bayrakli:33380b84f96d",
+   "ozet": "Belediye Spor Kulübü'ne, Gençlik ve Spor Hizmetleri Müdürlüğü bütçesinden 1.000.000 TL nakdi yardım verilecek.",
+   "mahalleler": [],
+   "ozet_belirsiz": false
+  }
+ ]
+}
