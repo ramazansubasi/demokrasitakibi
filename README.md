@@ -81,3 +81,7 @@ Bu proje, yalnızca Tuzla için yapılmış [demokrasitakip](https://github.com/
 ## Lisans
 
 MIT. Bkz. [LICENSE](LICENSE).
+
+`tohum/konum/` altındaki sınırlar MIT kapsamında değildir: mahalle, ilçe ve yer sınırları OpenStreetMap'ten (ODbL);
+`"s": "abb"` taşıyan Ankara mahalleleri [Ankara Büyükşehir Belediyesi, Şeffaf Ankara](https://seffaf.ankara.bel.tr/)
+verisidir ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr)), sadeleştirilerek alınmıştır.

@@ -1,4 +1,5 @@
 import json
+from pathlib import Path
 
 from demokrasitakibi import konum
 from demokrasitakibi.parsel import parseller
@@ -92,3 +93,11 @@ def test_tkgm_mahalle_numarasi():
     assert konum.tkgm_no(p("bilinmeyen mahallesi"), no) == 0
     assert konum.tkgm_no(p("187 pafta"), no) == 0
     assert konum.tkgm_no(p("petrol iş mahallesi"), no) == 206211   # listede "Petrol-iş"
+
+
+def test_ankara_sinirlari_kaynakli():
+    """OSM'de olmayan Ankara mahalleleri Şeffaf Ankara'dan; kaynağı kayıtta ve sitede yazar (CC BY 4.0)."""
+    v = konum.yukle("ankara-polatli", onbellek=Path("/yok"))["mahalle"]
+    abb = [m for m in v.values() if m.get("s") == "abb"]
+    assert len(abb) > 50 and all(len(h) >= 4 and h[0] == h[-1] for m in abb for h in m["g"])
+    assert "Şeffaf Ankara" in (Path(__file__).resolve().parents[1] / "site/index.html").read_text("utf-8")
