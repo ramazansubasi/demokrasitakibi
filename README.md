@@ -85,3 +85,5 @@ MIT. Bkz. [LICENSE](LICENSE).
 `tohum/konum/` altındaki sınırlar MIT kapsamında değildir: mahalle, ilçe ve yer sınırları OpenStreetMap'ten (ODbL);
 `"s": "abb"` taşıyan Ankara mahalleleri [Ankara Büyükşehir Belediyesi, Şeffaf Ankara](https://seffaf.ankara.bel.tr/)
 verisidir ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.tr)), sadeleştirilerek alınmıştır.
+`"s": "thv"` taşıyan 8 İstanbul mahallesi [ttezer/turkiye-harita-verisi](https://github.com/ttezer/turkiye-harita-verisi)
+deposundandır; depo bu sınırların ilk kaynağını ve lisansını belirtmiyor.

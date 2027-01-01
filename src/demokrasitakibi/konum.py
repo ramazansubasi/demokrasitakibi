@@ -24,7 +24,8 @@ Dosya biçimi:
 
 `g` bir ya da daha çok halkadan (dış sınır) oluşur; koordinatlar 6 haneye yuvarlanır,
 mahalle sınırları sadeleştirilir. `"s": "abb"` taşıyan Ankara mahalle sınırları OSM'den değil, Ankara
-Büyükşehir Belediyesi Şeffaf Ankara'dandır (CC BY 4.0, araclar/ankara_sinirlari.py). Sitede yalnız kararı olan yerler yayımlanır.
+Büyükşehir Belediyesi Şeffaf Ankara'dandır (CC BY 4.0); `"s": "thv"` taşıyan
+8 İstanbul mahallesi github.com/ttezer/turkiye-harita-verisi'nden (araclar/eksik_sinirlar.py). Sitede yalnız kararı olan yerler yayımlanır.
 
 Geometri sırası (site.py _konum_yaz): parsel → yer adı → mahalle sınırları (en çok EN_COK_SINIR mahalle)
 → mahalle anmayan il kararında adıyla sayılan ilçelerin sınırları (ilce.py).
