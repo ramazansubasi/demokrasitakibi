@@ -23,7 +23,8 @@ Dosya biçimi:
      "yer":     {"Kömürcü Sokak Parkı": {"g": [...], "c": [lon, lat]}}}
 
 `g` bir ya da daha çok halkadan (dış sınır) oluşur; koordinatlar 6 haneye yuvarlanır,
-mahalle sınırları sadeleştirilir. Sitede yalnız kararı olan yerler yayımlanır.
+mahalle sınırları sadeleştirilir. `"s": "abb"` taşıyan Ankara mahalle sınırları OSM'den değil, Ankara
+Büyükşehir Belediyesi Şeffaf Ankara'dandır (CC BY 4.0, araclar/ankara_sinirlari.py). Sitede yalnız kararı olan yerler yayımlanır.
 
 Geometri sırası (site.py _konum_yaz): parsel → yer adı → mahalle sınırları (en çok EN_COK_SINIR mahalle)
 → mahalle anmayan il kararında adıyla sayılan ilçelerin sınırları (ilce.py).
