@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Tüm iller · Demokrasi Takibi</title>
+<title>Tüm iller · Meclis Kararı</title>
 <meta name="description" content="İstanbul, Ankara ve İzmir'deki belediye meclis kararlarını mahallene göre gör: Halk Özeti, karar metni ve kaynağı.">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="Demokrasi Takibi">
-<meta property="og:title" content="Demokrasi Takibi · Mahallendeki meclis kararları">
+<meta property="og:site_name" content="Meclis Kararı">
+<meta property="og:title" content="Meclis Kararı · Mahallendeki meclis kararları">
 <meta property="og:description" content="İstanbul, Ankara ve İzmir'deki belediye meclis kararları, mahalle mahalle ve sade dille: Halk Özeti, resmî metin ve kaynak.">
 <meta property="og:image" content="https://ramazansubasi.github.io/demokrasitakibi/apple-touch-icon.png">
 <meta name="twitter:card" content="summary">
@@ -207,7 +207,7 @@ dialog.hd::backdrop{background:rgb(8 12 30/.7)}
 </head>
 <body>
 <section class="hero" id="hero"><div class="in">
-  <div class="top"><a class="marka" id="ana" href="./" title="Ana sayfaya dön"><img src="logo.svg" alt="" width="28" height="28"><b>Demokrasi Takibi</b></a><button type="button" class="tema" id="tema" aria-pressed="false" aria-label="Koyu tema" title="Koyu tema"></button>
+  <div class="top"><a class="marka" id="ana" href="./" title="Ana sayfaya dön"><img src="logo.svg" alt="" width="28" height="28"><b>Meclis Kararı</b></a><button type="button" class="tema" id="tema" aria-pressed="false" aria-label="Koyu tema" title="Koyu tema"></button>
     <div class="yer" id="yer"><button type="button" class="yerb" id="yerb" aria-haspopup="dialog" aria-expanded="false" aria-controls="yerp"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg><span id="yert">Tüm iller</span><span class="ok" aria-hidden="true">▾</span></button>
       <div class="yerp" id="yerp" role="dialog" aria-label="İl, ilçe ya da mahalle seç" hidden>
         <input type="search" id="yera" placeholder="İlçe ya da mahalle ara" autocomplete="off" aria-label="İlçe ya da mahalle ara">
@@ -328,7 +328,7 @@ async function open(ilceSlug,mahSlug){
   if(!m)return openScope(i||null);
   const my=++seq;begin({kind:'mahalle',i,m,yillar:{}});
   $('ilce').textContent=i.ad+' ilçesi';$('ad').textContent=m.ad+' Mahallesi';
-  document.title=`${m.ad}, ${i.ad} · Demokrasi Takibi`;
+  document.title=`${m.ad}, ${i.ad} · Meclis Kararı`;
   const url=`veri/mahalle/${i.slug}/${m.slug}.json.gz`;cur.json=m.sayi?url:'veri/index.json';
   let d=[];
   if(m.sayi){try{const r=await fetch(url);d=r.ok?await gzJson(r):[]}catch(e){d=[]}}
@@ -344,7 +344,7 @@ async function openScope(i,il){
   const my=++seq,k=i||il||{sayi:0,yillar:{}};
   begin({kind:i?'ilce':'tum',i,il,m:null,slug:i?i.slug:il.slug,yillar:k.yillar||{},yillar_il:k.yillar_il||{},sayi:k.sayi||0,cache:{}});
   $('ilce').textContent=i?'Tüm mahalleler':il.hepsi?`${IDX.iller.length} il, ${IDX.ilceler.length} ilçe`:'Tüm ilçeler';$('ad').textContent=i?i.ad+' ilçesi':il.ad;
-  document.title=(i?i.ad:il.ad)+' · Demokrasi Takibi';
+  document.title=(i?i.ad:il.ad)+' · Meclis Kararı';
   const y0=yorder(cur.yillar)[0];cur.json=y0&&!il.hepsi?`veri/kapsam/${cur.slug}/${y0}.json.gz`:'veri/index.json';
   if(i&&i.gundem){const g=await gundemKartlari(i);if(my!==seq)return;cur.gundem=g}
   render();
@@ -654,13 +654,13 @@ function renderKarar(){
   const c=cur,k=c.k,i=c.i;seq++;
   side();
   if(!k){
-    $('ad').textContent='Karar bulunamadı';document.title='Karar bulunamadı · Demokrasi Takibi';
+    $('ad').textContent='Karar bulunamadı';document.title='Karar bulunamadı · Meclis Kararı';
     $('lede').textContent='Bu linkteki karar havuzda yok. Link eksik kopyalanmış olabilir.';
     $('more').innerHTML=`<p class="geri">${ilLink(c.il)}</p>`;return;
   }
   $('ilce').textContent=`${k.belediye_ad} meclisi · ${gun(k)}${k.karar_no?' · Karar '+k.karar_no:''}`;
   $('ad').textContent=k.halk_ozeti?'Halk Özeti':'Meclis kararı';
-  document.title=`${k.baslik||'Meclis kararı'} · ${k.belediye_ad} · Demokrasi Takibi`;
+  document.title=`${k.baslik||'Meclis kararı'} · ${k.belediye_ad} · Meclis Kararı`;
   $('kpis').innerHTML=[[gun(k),'karar tarihi'],[k.kategori,'konu'],k.oylama&&[k.oylama,'ile kabul']].filter(Boolean).map(x=>`<div><b>${esc(x[0])}</b>${esc(x[1])}</div>`).join('');
   $('lede').textContent='Bu sayfanın linkiyle karar doğrudan açılır; “Linki paylaş” düğmesiyle gönderebilirsin.';
   $('alert').innerHTML=k.aski_bitis&&days(k.aski_bitis)>=0?`<div class="alert"><span class="n">${days(k.aski_bitis)} gün</span><p><b>İtiraz süresi işliyor.</b> Bu karar askıda. ${fmt(k.aski_bitis)} tarihine kadar belediyeye dilekçeyle itiraz edebilirsin.</p></div>`:'';

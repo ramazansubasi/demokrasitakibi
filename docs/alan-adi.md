@@ -40,4 +40,4 @@ Site şu an `https://ramazansubasi.github.io/demokrasitakibi/` adresinde, GitHub
 ## Sonraya kalanlar
 
 - Arama motorları `#` sonrasını ayrı sayfa saymaz; şu an yalnız ana sayfa dizine girer. Mahalle ve karar sayfalarının Google'da çıkması için her mahalleye ayrı, statik bir sayfa (`/tuzla/aydintepe/` gibi) üretmek gerekir. Bu ayrı bir iştir; sitemap o zaman bu sayfaları da listeler.
-- Sayfadaki marka adı ("Demokrasi Takibi") ve başlıklar isim kararı verilince değişecek.
+- Sayfadaki marka adı 2 Ocak 2027'de "Meclis Kararı" oldu; depo adı ve adres ayrıca değişecek.

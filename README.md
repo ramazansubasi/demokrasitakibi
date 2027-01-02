@@ -1,4 +1,4 @@
-# demokrasitakibi
+# Meclis Kararı
 
 Türkiye'deki il ve ilçe belediyelerinin yayımladığı **belediye meclis kararlarını** tek bir açık havuzda toplayan, her kararın hangi **mahalleleri** etkilediğini çıkaran ve kararlara herkesin anlayabileceği bir **Halk Özeti** ekleyen açık kaynak proje.
 
